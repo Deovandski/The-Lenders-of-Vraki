@@ -1,6 +1,8 @@
 # 04 — Faction backers
 
-Drafted by Claude, December 24, 2026, at Deovandski's yes to a draft. **The six opening backers are decided,** and every faction here is approved ([chapter 07](07-faction-history.md)). The bonuses and catches are proposals he hasn't ruled on yet.
+Drafted by Claude, December 24, 2026, at Deovandski's yes to a draft. **He approved the six opening backers, and every bonus and catch below, the same day.** Every faction here is approved too ([chapter 07](07-faction-history.md)). He wants all of it reviewable and editable in [vraki-atlas](https://github.com/Deovandski/vraki-atlas), so expect changes from there.
+
+Still proposals: which three to prototype first, who the main rivals are, and which backer leads to which ending.
 
 - **Lore** columns come from the World Lore. **Bonus and catch are Game:** invented here, they change no canon and never go into the World Lore.
 - **Every year** comes from the [faction history](07-faction-history.md), which he approved on December 24, 2026.

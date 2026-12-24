@@ -4,7 +4,7 @@ Drafted by Claude, December 24, 2026. **Spoilers:** this chapter uses the Behind
 
 Deovandski asked for it: the factions the lore describes today are as of 1039 A.G., and the game needs to know when each one "rose in fame and then decreased. Or got destroyed". It serves the game and enriches the World Lore.
 
-**He approved it on December 24, 2026,** except for one faction and the four dates under [Still proposed](#still-proposed). It goes into the World Lore in [HusbandOutWorld](https://github.com/Deovandski/HusbandOutWorld), which wins if the two ever differ. He'll make further changes in [vraki-atlas](https://github.com/Deovandski/vraki-atlas). His rulings are in the [history document](https://claude.ai/artifact/4NLwDwD3UA68vFyikNY6b6), and the [slider](https://claude.ai/artifact/PcYnqQC6HM6xdMuaGprPsh) shows it all on the map, five years at a time. Both links open for Deovandski only.
+**He approved it on December 24, 2026,** except for one faction and what's under [Still proposed](#still-proposed). It goes into the World Lore in [HusbandOutWorld](https://github.com/Deovandski/HusbandOutWorld), which wins if the two ever differ. He'll make further changes in [vraki-atlas](https://github.com/Deovandski/vraki-atlas). His rulings are in the [history document](https://claude.ai/artifact/4NLwDwD3UA68vFyikNY6b6), and the [slider](https://claude.ai/artifact/PcYnqQC6HM6xdMuaGprPsh) shows it all on the map, five years at a time. Both links open for Deovandski only.
 
 ## Decided
 
@@ -17,18 +17,18 @@ Deovandski asked for it: the factions the lore describes today are as of 1039 A.
 - **New Winga** is the new name of Loose Chokers: "basically a splinter group that got sick of the bs of Red Winga."
 - **The Sand Toll rise up and fail.** They "hold the gandew region hostage and force a separation from Forway.... But ultimately failing."
 - **Loan sharks can become a faction.** Thirty Days got a yes.
-- **The alcohol tax paid for a new war,** "a war against Bahyum during one of its biggest 'Furious mood'".
+- **The alcohol tax paid for a new war,** "a war against Bahyum during one of its biggest 'Furious mood'". It starts in 815, just after the three sisters and when the Dry Throats begin, and the uprising comes around 855.
+- **The Sand Toll's uprising runs from 1325 to 1335.** They put out the tower fires and close the desert, starve themselves first, and lose the towers one by one.
 
 **An idea of his, not settled yet:** Forway corrodes, with very few people holding too much money, and then the treaty is re-established. "That would probably maybe happen close to the 2000s A.G.", long after this game. So the draft shows stability and stagnation by 1390, and no corrosion yet.
 
 ## Still proposed
 
-Claude's answers to what his rulings left open. They wait for his yes.
+Claude's answers to what his rulings left open. He thinks Perderhora's age is fine, "as he is a weird humanoid", but first asked for a check of the oldest Wozefaries on record. That check is under way.
 
-- **The war against Bahyum starts in 815,** just after the three sisters and when the Dry Throats begin. The uprising stays around 864.
-- **The Sand Toll's uprising runs from 1325 to 1335.** They put out the tower fires and close the desert, starve themselves first, and lose the towers one by one. The last of them are guides again by 1360.
 - **Perderhora is 270 in 1039, not 70.** The birth year stays 769. The lore's soul energy sheet gives Perderhora a lifespan of 450 years, and Deovandski says "the character can be much older than the normal as it is a strange humanoid."
 - **The PPs raid the circus that holds Perderhora in 1005,** when they are near their 273 members. Perderhora is then free by 1015, when Sinoi takes place.
+- **The last of the Sand Toll are guides again by 1360.** He approved the uprising's years; this end wasn't part of that question.
 
 ## The timeline at a glance
 
