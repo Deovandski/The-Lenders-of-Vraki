@@ -1,6 +1,6 @@
 # "Start building the blocks" (December 24, 2026)
 
-Deovandski's message that started the game's code, word for word. The time is UTC.
+Deovandski's message that started the game's code, word for word. The one after it came once he had the playable version. Times are UTC.
 
 ## 13:31
 
@@ -11,6 +11,10 @@ Deovandski's message that started the game's code, word for word. The time is UT
 > Take as as far as possible.
 >
 > There will be more stuff to settle as well, specifically on the world map points and city/kingdom layouts but you can certainly start a solid start
+
+## 15:12, The sounds
+
+> Go ahead and generate the sound fx. I will generate music later
 
 ## How Claude read it
 

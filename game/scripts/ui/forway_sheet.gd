@@ -77,13 +77,17 @@ func _loan() -> void:
 	var rate := roundi(float(Forway.rules().loan.rate) * 100.0)
 	var takes := roundi(float(Forway.rules().loan.takes) * 100.0)
 	if float(f.loan) > 0.0:
-		var b := Ui.button("", func() -> void: Game.act(func() -> void: Forway.pay_loan(Game.g)))
+		var b := Ui.button("", func() -> void:
+			Sound.play("paid")
+			Game.act(func() -> void: Forway.pay_loan(Game.g)))
 		live(func() -> void:
 			b.text = "Pay back %s" % Balls.words(minf(float(Game.g.forway.loan), float(Game.g.money)))
 			b.disabled = float(Game.g.money) < 1.0)
 		add_child(Ui.card([Ui.row([Ui.text("You owe Forway", 14, Ui.DIM), money(func() -> float: return float(Game.g.forway.loan), 18, Ui.BAD)]),
 			Ui.text("It grows %d%% a day and takes %d%% of what you earn." % [rate, takes], 13, Ui.DIM), b]))
 	elif not f.called_in:
-		var b := Ui.button("", func() -> void: Game.act(func() -> void: Forway.borrow(Game.g)))
+		var b := Ui.button("", func() -> void:
+			Sound.play("gift")
+			Game.act(func() -> void: Forway.borrow(Game.g)))
 		live(func() -> void: b.text = "Borrow %s from Forway" % Balls.words(Forway.loan_offer(Game.g)))
 		add_child(Ui.card([Ui.text("%d%% a day, and %d%% of what you earn until it's paid. You know how this works." % [rate, takes], 13, Ui.DIM), b]))

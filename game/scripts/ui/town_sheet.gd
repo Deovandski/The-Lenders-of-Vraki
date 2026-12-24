@@ -85,6 +85,7 @@ func _not_open() -> void:
 	add_child(Ui.card(facts.map(func(f: Array) -> Control: return Ui.row([Ui.text(f[0], 14, Ui.DIM), Ui.label(f[1], 14, Ui.INK_LIGHT, "bold")]))))
 	add_child(buy(func() -> String: return "Open an office", func() -> float: return Lending.open_cost(Game.g, town), func() -> void:
 		if Lending.open_office(Game.g, town):
+			Sound.play("open")
 			Toasts.say("Open for business in %s" % Vraki.town(town).name, Ui.GOLD), Ui.RAISED))
 
 
@@ -106,10 +107,13 @@ func _office() -> void:
 		row.add_child(buy(
 			func() -> String: return "Better office (%d)" % (int(Game.g.towns[town].level) + 1),
 			func() -> float: return Lending.level_cost(Game.g, town),
-			func() -> void: Lending.level_up(Game.g, town)))
+			func() -> void:
+				if Lending.level_up(Game.g, town):
+					Sound.play("bigger")))
 	if not Game.g.towns[town].clerk:
 		row.add_child(buy(func() -> String: return "Hire a clerk", func() -> float: return Lending.clerk_cost(Game.g, town), func() -> void:
 			if Lending.hire_clerk(Game.g, town):
+				Sound.play("clerk")
 				Toasts.say("The clerk collects and lends by itself now")))
 	if row.get_child_count() > 0:
 		add_child(row)
@@ -127,11 +131,13 @@ func _all_button() -> Button:
 		var ready_ := _count("ready")
 		if ready_ > 0:
 			var got := 0.0
+			Sound.play("pour" if ready_ > 1 else "collect")
 			for i in (Game.g.towns[town].shops as Array).size():
 				if Game.g.towns[town].shops[i].s == "ready":
 					got += _collect(i)
 		else:
-			Lending.lend_all(Game.g, town)))
+			if Lending.lend_all(Game.g, town) > 0:
+				Sound.play("lend")))
 	live(func() -> void:
 		var ready_ := _count("ready")
 		var idle := _count("idle")
@@ -205,21 +211,26 @@ func _tap(i: int) -> void:
 	var t: Dictionary = Game.g.towns[town]
 	if i >= (t.shops as Array).size():
 		_shop = -1
+		Sound.play("tap")
 		Toasts.say("Nobody borrows here yet. A better office brings the next one.")
 		rebuild()
 		return
 	match str(t.shops[i].s):
 		"ready":
 			_shop = -1
+			Sound.play("collect")
 			Game.act(func() -> void: _collect(i))
 			rebuild()
 		"idle":
 			_shop = -1
 			Game.act(func() -> void:
-				if not Lending.lend(Game.g, town, i):
+				if Lending.lend(Game.g, town, i):
+					Sound.play("lend")
+				else:
 					Toasts.say("Not enough money for a loan of %s" % Balls.words(Lending.loan_size(Game.g, town)), Ui.BAD))
 			rebuild()
 		_:
+			Sound.play("tap")
 			_shop = -1 if _shop == i else i
 			rebuild()
 
@@ -271,13 +282,16 @@ func _late_card(s: Dictionary, i: int) -> void:
 		first.add_child(Ui.button("Another month\n%s" % ("free" if price <= 0.0 else "+" + Balls.words(price)), func() -> void: _deal(i, func() -> String:
 			var got := Lending.extension_price(Game.g.towns[town].shops[i], int(Game.g.day))
 			if Lending.extend(Game.g, town, i):
+				Sound.play("extend")
 				_view.pop(i, "+" + Ui.short(got) if got > 0.0 else "OK", Ui.GOLD)
 				return ""
+			Sound.play("no")
 			return "They can't pay for another month.")))
 	elif s.get("f", false):
 		pieces.append(Ui.text("They can't pay for another month.", 13, Ui.DIM))
 	if not rules.get("no_knocking", false):
 		first.add_child(Ui.button("Knock on the door", func() -> void: _deal(i, func() -> String:
+			Sound.play("knock")
 			var got := Lending.knock(Game.g, town, i)
 			_view.pop(i, "+" + Ui.short(got), Ui.GOLD)
 			return "")))
@@ -285,10 +299,12 @@ func _late_card(s: Dictionary, i: int) -> void:
 	var second := Ui.row([], 6)
 	if not rules.get("no_seizing", false):
 		second.add_child(Ui.button("Take the shop", func() -> void: _deal(i, func() -> String:
+			Sound.play("seize")
 			var got := Lending.seize(Game.g, town, i)
 			_view.pop(i, "+" + Ui.short(got), Ui.BAD)
 			return "The shop is boarded up. The whole street saw it."), Color("6b2f33")))
 	second.add_child(Ui.button("Forgive it", func() -> void: _deal(i, func() -> String:
+		Sound.play("forgive")
 		Lending.forgive(Game.g, town, i)
 		return "Forgiven. People will talk about it."), Color("2f5a41")))
 	pieces.append(second)

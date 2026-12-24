@@ -92,6 +92,7 @@ func _pick() -> void:
 			_build()
 			_scroll.set_deferred("scroll_vertical", at), b.id == _backer))
 	var go := Ui.main_button("Open the book" if _backer != "" else "Pick who stands behind it", func() -> void:
+		Sound.play("open")
 		Game.start(_name.strip_edges() if _name.strip_edges() != "" else "The Lenders", _backer))
 	go.disabled = _backer == ""
 	_box.add_child(go)

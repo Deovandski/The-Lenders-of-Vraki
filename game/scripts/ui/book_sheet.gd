@@ -18,6 +18,7 @@ func build() -> void:
 		add_child(Ui.text("At every gathering, in Paulin, there's a small question for the house. It waits here until the next one.", 13, Ui.DIM))
 	else:
 		add_child(question(e, func(i: int) -> void:
+			Sound.play("answer")
 			Game.act(func() -> void: Choices.answer_yearly(Game.g, i))))
 	var news: Array = (Game.g.news as Array).slice(-60)
 	news.reverse()

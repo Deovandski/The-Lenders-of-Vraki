@@ -128,6 +128,7 @@ static func button(words: String, press: Callable, fill := RAISED, color := INK_
 	b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	b.add_theme_font_override("font", font("bold"))
 	paint(b, fill, color)
+	b.pressed.connect(func() -> void: Sound.play("tap"))   # not heard when `press` has a sound of its own
 	b.pressed.connect(press)
 	return b
 
