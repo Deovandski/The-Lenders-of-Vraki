@@ -1,0 +1,27 @@
+# 11 — Inspired by
+
+**Kept up to date:** whenever an idea comes from another game (or a book, a site, anything else), it gets a line here. **The rule:** we take mechanics and feelings only, never names, characters or assets.
+
+## The foundation
+
+| Source | What we take | Where |
+| --- | --- | --- |
+| **#HusbandOutWorld** (Deovandski's series) and its World Lore | The whole world: the map, Forway and its treaty, the factions, loan sharks and their terms, balls as money, the Vraki calendar | Every chapter |
+| **Deovandski's college game proposal** (CSCI 313) | A resource panel that ticks up beside an isometric city you watch grow | [01](01-research-analysis.md) |
+| **Realm Grinder** | Pick a side, then a faction that changes how you play. Deovandski: "a very similar game to kind of what I was thinking" | [02](02-design-direction.md), [04](04-faction-backers.md) |
+| **Civilization 5** | Halfway to it: strategy, a final year, several endings | [06](06-clock-endings-game-over.md) |
+| **Sinoi the Fisherman** (Deovandski's other game in this world) | The loan shark rules, the name's pattern, and the form of this paper | [02](02-design-direction.md), [03](03-plan-and-roles.md) |
+
+## From the research *(proposed, not ruled on)*
+
+| Source | What we could take | Where |
+| --- | --- | --- |
+| **Cookie Clicker** | A bribe that costs more each time, loans that are a bad deal on purpose, a rumor ticker | [02](02-design-direction.md) |
+| **Time Clickers** | A hired team that works without you | [01](01-research-analysis.md) |
+| **AdVenture Capitalist** | A manager for each office | [02](02-design-direction.md) |
+| **CivIdle** | Eras, and people who carry over | [01](01-research-analysis.md) |
+| **Mobsteria: Rise** | The reset as "Pass the Torch", here the next heir | [02](02-design-direction.md) |
+| **Against the Storm** | A meter that fills until you lose, a last stand, and something kept after a loss | [06](06-clock-endings-game-over.md) |
+| **Universal Paperclips**, **Magic Research** | An ending in an incremental game | [06](06-clock-endings-game-over.md) |
+| **Progress Knight** | Aging, dying and starting again stronger | [06](06-clock-endings-game-over.md) |
+| **My Empire**, **CivClicker** | The two halves the college proposal looks like | [01](01-research-analysis.md) |

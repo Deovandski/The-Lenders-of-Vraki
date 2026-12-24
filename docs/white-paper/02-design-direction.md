@@ -1,0 +1,66 @@
+# 02 — Design direction
+
+Recorded December 24, 2026 from Deovandski. Items marked **decided** are settled; the rest are proposals to refine.
+
+## Core pillar: you lend, and the world shows it (decided)
+
+- **You are a lender,** not a bandit chief. Both were on the table. Loan sharks won because the idle loop is already in the lore: loans run for 30 days and grow by themselves.
+- **Mostly idle, but visible.** "You are a mostly idle game, but you can see the effects in the world, and you are gathering money over time and expanding business across the world Of the story."
+- **An isometric kind of view of building stuff,** on top of the series' own world map, with overlays.
+- **Halfway between a grinder and Civilization 5.** "Because I do want to have some strategy taking place."
+
+## Fair or shark (decided), and how it works (proposed)
+
+The player can "go neutral to good, but slow growth, or actually go into really cranking out the [debt] but at the cost of drawing ire."
+
+The proposal: the loan terms set the lane, and the lane sets which backers will have you. Forway's own rate is the dividing line.
+
+|  | Fair | Neutral | Shark |
+| --- | --- | --- | --- |
+| Daily interest | 1% (Game) | 3%, the same as Forway (Lore) | 4% to 5.5%, by region (Lore) |
+| 100 Pearls after 30 days unpaid | 135 | 243 | 324 to 498 |
+| Extensions (Game) | Free, once | One, at a flat fee | Unlimited |
+| Best when (Game) | You're away | Mixed | You're clicking |
+| Ire (Game) | Falls slowly | Holds steady | Climbs with every extension |
+
+- **Fair must not be only the slow option.** It earns best while you're away and brings loyalty and steady repayments. Realm Grinder does the opposite: there, the good side rewards active play.
+- **The snowball, in the lore's own numbers:** a borrower takes 100 Pearls at 4% and buys another month three times, for a fifth, two fifths and three fifths of the debt. After 90 days they have paid 1,384 Pearls and still owe 655.
+- That matches Deovandski's ruling on loan sharks for the World Lore: some give the impression that the loan isn't bad, "but things snowball with extensions."
+
+## The loop (proposed)
+
+1. Open an office in a town and lend.
+2. The loan comes due after 30 days, which is 30 seconds.
+3. Collect, or sell an extension. An extension pays more and raises ire.
+4. The money buys the next office.
+5. Ire gets too high: pay Forway to calm it, or lose the head of the house and carry on with the next heir.
+
+## Ire (proposed)
+
+- **It belongs to each region,** never to the whole map at once. Civilization 5's lead designer says its global happiness "didn't quite work out", because it punished expanding.
+- **It is a price, not a wall.** High ire brings raids, higher Forway bills and borrowers who flee.
+
+## Paying off Forway (decided), and how (proposed)
+
+Deovandski: "But also having to pay off [Forway] and deal with all the stuff and having some events like that."
+
+- **The regular bill** follows the Prosperity Treaty's taxes (Lore): 20% in cities, 15% in villages, 10% in kingdoms. Ire adds to it.
+- **A bribe on top** calms the ire at once, and costs more each time. A fair lender rarely needs it. A shark budgets for it.
+- **Contract abuse:** a contract holds only if it has near equal value for both sides (Lore), so sharks can be taken to court.
+- **The yearly gathering in Paulin** (Lore) is when Forway can change the rules, such as capping rates or banning extensions.
+- **The player can borrow too.** Forway's personal loan costs 3% a day and takes 70% of what you sell (Lore). A short boost with a painful tail shows the player how their own borrowers feel.
+
+## You play a guild, not a person (proposed)
+
+In the lore, a guild is a registered household, and an embassy recognizes one for a Sapphire. The guild outlives everyone in it, so one player can cross seven centuries. When a generation ends, the heir picks a new backer on the same map, with different factions on it.
+
+## The world shows it (proposed)
+
+- Shops grow, get boarded up or change owners, depending on how you treated the town. A shark's town is boarded up around one very nice office.
+- Rumors in the markets do the job of Cookie Clicker's news ticker.
+- **Every choice is explained in the game:** what a backer does, what it costs, and why a raid came.
+- Managers take over old towns, so each century brings a new problem and not more clicking.
+
+## Rivals (proposed)
+
+Two proposed factions do the player's job worse: **Fine Print** in the early centuries, and **Thirty Days** after the novels ([chapter 07](07-faction-history.md)). Neither is lore yet. Biny, who funds adventurers for 30% of every quest, was also suggested as a rival for the years of the novels.
