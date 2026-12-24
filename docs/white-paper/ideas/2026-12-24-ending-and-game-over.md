@@ -11,3 +11,4 @@
 | 2026-12-24 | A game over sends you back ten years, or back to the last heir | Claude | Replaced | Deo chose a real game over with free saving | [06](../06-clock-endings-game-over.md) |
 | 2026-12-24 | A game over is final, and players save as often as they want | Deo | Decided | Deo: "actual gameover. We will let them save as many times as they want. Like Skyrim." | [06](../06-clock-endings-game-over.md) |
 | 2026-12-24 | The game also saves by itself at each council | Claude | Proposed | A player who never saves would lose up to 70 hours | [06](../06-clock-endings-game-over.md) |
+| 2026-12-24 | A clear warning before a game over | Claude | Proposed | A loss can come 60 hours in, so it should never be a surprise | [06](../06-clock-endings-game-over.md) |

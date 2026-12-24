@@ -71,6 +71,13 @@ In the lore, loan sharks hold a late borrower's family. **The game leaves that t
 - **Steam is wanted too.** Deovandski: "mostly would be nice to push on steam as I want to play it there and get the achivements too." So achievements are part of the plan. Working well on a Steam Deck is nice to have.
 - **No ads, no timers to pay past, no purchases,** the same rule as Sinoi the Fisherman.
 
+*Proposed:*
+
+- **Built in Godot, like Sinoi,** which already runs in browsers and on Android and is aiming for Steam. The new game could reuse that work.
+- **On a phone, expect short visits.** Phones stop an app you've left, so the pause at the next council will come up all the time.
+- **Saves can move between devices.** Sinoi's export and import of a save is the simplest way.
+- **Plan early for a controller and a small screen,** which keeps the Steam Deck possible.
+
 ## Rivals (proposed)
 
 Two of the new factions do the player's job worse: **Fine Print** in the early centuries, and **Thirty Days** after the novels ([chapter 07](07-faction-history.md)). Both are approved as factions. Biny, who funds adventurers for 30% of every quest, was also suggested as a rival for the years of the novels.

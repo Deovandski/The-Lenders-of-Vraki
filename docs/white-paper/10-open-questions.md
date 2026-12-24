@@ -15,12 +15,14 @@ Everything that waits for Deovandski, in one list. When he answers, the answer g
 2. **Do the bonuses and catches of the backers feel right?** ([04](04-faction-backers.md))
 3. **Do the four endings and the four ways to lose feel right?** ([06](06-clock-endings-game-over.md))
 4. **Is a council every five years, and a small choice every year, the right rhythm?** ([06](06-clock-endings-game-over.md))
-5. **Should the game also save by itself at each council?** ([06](06-clock-endings-game-over.md))
+5. **Should the game also save by itself at each council, and warn before a game over?** ([06](06-clock-endings-game-over.md))
+6. **Should a game started on the phone continue in the browser or on Steam?** ([02](02-design-direction.md))
+7. **Is it built in Godot, like Sinoi?** ([02](02-design-direction.md))
 
 ## Before a store page
 
-6. **A trademark check on the name.** Only web searches were made. ([01](01-research-analysis.md))
+8. **A trademark check on the name.** Only web searches were made. ([01](01-research-analysis.md))
 
 ## For vraki-atlas
 
-7. **Names and spots he'll set in vraki-atlas:** the 24 split zones' real names, and where The Deep is. ([08](08-world-map.md))
+9. **Names and spots he'll set in vraki-atlas:** the 24 split zones' real names, and where The Deep is. ([08](08-world-map.md))

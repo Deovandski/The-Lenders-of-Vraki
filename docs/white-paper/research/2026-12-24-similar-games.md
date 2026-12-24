@@ -29,7 +29,7 @@ The pictures themselves aren't in this repository, because they are screenshots 
 
 ## Realm Grinder, up close
 
-- **Sides:** the [good factions reward active play and the evil ones reward idling](https://realm-grinder.fandom.com/wiki/Alignments). Ours would flip that: fair lenders earn while you're away, sharks earn while you click.
+- **Sides:** the [good factions reward active play and the evil ones reward idling](https://realm-grinder.fandom.com/wiki/Alignments). Ours would flip that: fair lenders earn while you let it run, sharks earn while you click.
 - **Factions:** each one [asks for its own habits](https://www.pcgamer.com/realm-grinder-guide/). Elves reward clicking and Undead gain while you're offline.
 - **Resets come in layers:** Abdication gives gems worth 3% production each. Reincarnation comes much later and resets the gems too.
 - **Its weakness:** PC Gamer says the tutorial "barely scratches the surface", and hidden requirements push players to outside guides.

@@ -61,7 +61,7 @@ Deovandski: "Unlike other [grinders]/clickers where there's no ending, I do want
 
 Reach 1390 without any of these and the guild simply survives.
 
-**The ending can point at the corrosion.** Deovandski has an idea for the lore close to the 2000s A.G., long after this game: Forway corrodes, very few people hold too much money, and the Prosperity Treaty is re-established. The endings can hint at it: by 1390 too few people already own too much, whichever ending you get.
+**The ending can point at the corrosion.** Deovandski has an idea for the lore close to the 2000s A.G., long after this game: Forway corrodes, very few people hold too much money, and the Prosperity Treaty is re-established. The endings can hint at it: by 1390 too few people already own too much, whichever ending you get. The corrosion comes whichever way you played.
 
 **Every ending leaves the world in the same state (decided).** The years after 1039 are official lore, and four different endings can't all be true. So an ending changes what became of your house, never the world.
 
@@ -82,4 +82,5 @@ Losing a backer, or skipping town with too much ire, is only a setback. The next
 
 - **Players save whenever they like, as often as they like,** and load an older save after a loss. Nothing is taken back for them.
 - *Proposed:* the game also saves by itself at each council, so someone who never saves loses half an hour and not 70 hours.
+- *Proposed:* it warns clearly before the last signature or a missed Forway payment, so a loss is never a surprise.
 - *Proposed:* a brand new game keeps something small, such as an heirloom or a new backer.
