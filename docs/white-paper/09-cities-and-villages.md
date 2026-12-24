@@ -16,8 +16,8 @@ Recorded December 24, 2026. The layouts are for the whole series, not only this 
 | Forway's badge line | The middle ring |
 | Gandew's number 9 | Randy's Payupfront |
 | Triangle Central and Triangle Hall | The same building, unless the World Lore says otherwise |
-| The twelve small green buildings on the Forway sketch | The Lishin Ruins |
-| Aldemeri | Ruins on the outskirts of Forway, with villages and bandits inside them. That's where the population estimate (6,200) comes from |
+| The twelve small green buildings on the Forway sketch | The Lishin Ruins, which are around Forway. Villages and bandits live there too |
+| Aldemeri | Just ruins, east of Sanbi, and bigger than the Lishin Ruins. Its population estimate (6,200) is the villages and bandits inside. He first placed it by Forway: "I confused it with the Lishin ruins around Forway" |
 
 ## The layout format (proposed)
 
@@ -33,16 +33,21 @@ One file per city, with the same seven parts: ground, ways, walls and gates, dis
 
 ## Where the layouts stand
 
+Checked December 24, 2026. **All 126 are drafts,** until Deovandski approves them in vraki-atlas.
+
 | | Count | Which |
 | --- | --- | --- |
-| Drafted from his sketches | 5 | Forway, Sanbi, Tolerideme, Gandew, Freeish |
-| Sketched, still to trace | 12 | Triangle, Flatland, Blood, Waterfall, Deltacross, Endlessfog, Sundeath, Sweetlake, Ganyrami, Old Fuhrair, Wingarest, Tastyleaf |
-| No streets drawn yet | 6 | Cruro, Fuhrair, Bahyum, Aldemeri, Endlessboil, Hifuna |
-| Villages | 49 | A few shared templates by region, with exceptions where the lore is specific |
+| Streets traced from his sketch | 17 | Forway, Sanbi, Tolerideme, Gandew, Freeish, Triangle, Flatland, Blood, Waterfall, Deltacross, Endlessfog, Sundeath, Sweetlake, Ganyrami, Old Fuhrair, Wingarest, Tastyleaf |
+| A few shapes, no street plan | 4 | Cruro, Aldemeri, Bahyum, Fuhrair |
+| Nothing drawn but the camp and, at Endlessboil, its lake | 2 | Endlessboil, Hifuna |
+| Villages with a name | 49 | Claude's proposals, built along the map's roads |
+| Villages with no name yet | 54 | The same |
 
-Work is still going on in the [layouts draft](https://claude.ai/artifact/HGdskjyAuB1W3dSNc1BLgh), which opens for Deovandski only.
+## A town that changes with how you treat it
 
-## What an isometric view still needs
+**The layout stays the same, and the game draws the change on top** *(proposed, and playable)*. Shops that grow, get boarded up or change hands are the game's own ([chapter 14](14-screens-and-art.md)), so the layouts don't need several versions of a town. What they do need for it:
 
-- **Heights.** Gandew's three terraces and Waterfall's two halves sit above one another, and the lore doesn't say how high.
-- **Dates for buildings.** Only about ten landmarks have any hint of when they were built. A game that starts in 700 needs to know what stood then, even if the layout stays the same.
+- **Houses of their own.** The 17 traced cities have streets and hardly any houses. The game puts its shops along the streets by itself, so a redrawn street can move a shop the player knows. Houses with ids in the layout would keep each shop in its place.
+- **Heights.** Gandew's three terraces and Waterfall's two halves sit above one another, the layouts have no key for it, and the lore doesn't say how high.
+- **Gandew needs its own drawing in the game.** Its layout is a mountainside seen from the front and says so (`"view": "front"`). The game doesn't read that yet, and turns it as if it were seen from above.
+- **Dates for buildings.** Every item has room for its years, and none is filled in. Only about ten landmarks have any hint of when they were built. A game that starts in 700 needs to know what stood then, even if the layout stays the same.
