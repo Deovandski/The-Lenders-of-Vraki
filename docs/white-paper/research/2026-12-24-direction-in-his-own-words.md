@@ -70,3 +70,13 @@ He picked **The Lenders of Vraki**, over Generational Debt, Balls Deep in Debt a
 He was answering Claude: "One thing to design around is that a night away would cover about 79 years if the game kept running at full speed. I'd have it pause at the next big decision while you're away, so nobody wakes up to a game over."
 
 > I agree with that. And we can also set up a decide for me type of thing if the person really just wants to do autoplay.
+
+## 12:38, The 53 zones become official
+
+> 1. Do these 53 zones become the official zoning? Yes.
+> 2. What are the 24 split pieces called? "North" and "west" are placeholders. Have the names also be editable on vraki-atlas for me to tweak as needed.
+> 3. Is Endlessboil its own highland? yes
+> 4. What is the nature level of Flatland's Oasis? 1
+> 5. Are the Nari Mountains nature 1 or 2? 2
+> 6. Where is The Deep? Leave it on the "To place" like the umaned villages and other stuff without x/y for me to decide on the atlas.
+> 7. Who owns the strip by Bahyum? Tolerideme but that's basically the village by it

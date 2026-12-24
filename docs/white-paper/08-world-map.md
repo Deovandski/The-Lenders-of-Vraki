@@ -1,16 +1,28 @@
 # 08 — The world map
 
-Drafted by Claude, December 24, 2026. The idea of one shared zoning is Deovandski's and decided. The 53 zones themselves are a proposal waiting for his approval.
+Drafted by Claude, December 24, 2026. The idea of one shared zoning is Deovandski's, and he made the 53 zones the official zoning the same day.
 
 ## Decided
 
 - **The game reuses the series' world map** for its whole timeline, with overlays on top. The map itself doesn't change between the 700s and 1390 A.G.
 - **One universal zoning** sits under fauna, beasts, factions, Hash and everything else. Once it's updated in [HusbandOutWorld](https://github.com/Deovandski/HusbandOutWorld), Sinoi the Fisherman and this game take it from there.
+- **The 53 zones are the official zoning.** They're being built into HusbandOutWorld first, then Sinoi and the campaign.
+- **His rulings on the zones:**
+
+| Question | Ruling |
+| --- | --- |
+| What the 24 split pieces are called | "North", "West" and the like are placeholders. He'll edit the names in [vraki-atlas](https://github.com/Deovandski/vraki-atlas) |
+| Endlessboil | Its own highland |
+| Flatland's Oasis, nature level | 1 |
+| Nari Mountains, nature level | 2 |
+| Where The Deep is | Not placed yet. It waits under "To place" in vraki-atlas |
+| The strip by Bahyum | "Tolerideme but that's basically the village by it" |
+
 - **No second copy.** The game reads the published zones and never draws its own.
 
-## The proposal: 53 zones
+## The 53 zones
 
-Today's layers draw 112 outlines by hand. About 10% of the land lies in two regions at once, and copies of the same region have drifted apart. The proposal replaces them with 53 zones in 39 regions that fit together with no gaps and no overlaps. Every region name Deovandski approved stays. The [interactive proposal](https://claude.ai/artifact/7wNhegnwmiSnetpWKdpECY) opens for him only.
+The older layers draw 112 outlines by hand. About 10% of the land lies in two regions at once, and copies of the same region have drifted apart. The new zoning replaces them with 53 zones in 39 regions that fit together with no gaps and no overlaps. Every region name Deovandski approved stays. The [interactive map of the zones](https://claude.ai/artifact/7wNhegnwmiSnetpWKdpECY) opens for him only.
 
 | Kind | Zones |
 | --- | --- |
@@ -41,4 +53,4 @@ Today's layers draw 112 outlines by hand. About 10% of the land lies in two regi
 - **Factions that move.** Rule 7 is the faction overlay: the same zones in 700 and 1390, held by different factions.
 - **Ire per zone or region** ([chapter 02](02-design-direction.md)).
 
-The faction slider runs on today's zones until the 53 are approved. A split zone will start with its parent's history, and then each piece gets corrected.
+The faction slider was drafted on the older zones and moves to the 53. A split zone starts with its parent's history, and then each piece gets corrected.
