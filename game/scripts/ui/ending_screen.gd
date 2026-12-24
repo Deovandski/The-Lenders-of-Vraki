@@ -19,17 +19,17 @@ func _ready() -> void:
 	card.set_anchors_and_offsets_preset(PRESET_FULL_RECT)
 	add_child(card)
 	var facts: Array = [
-		["The house stood for", "%d years" % (VrakiDate.year(int(g.day)) - VrakiDate.first_year())],
-		["Heads of the house", str(int(g.generation))],
-		["Earned", Balls.words(float(g.lifetime))],
-		["Offices at the end", str(g.towns.size())],
-		["Loans paid back", Balls.number(g.stats.get("loans_paid", 0))],
+		[Words.say("The house stood for"), Words.count("{n} year", "{n} years", VrakiDate.year(int(g.day)) - VrakiDate.first_year())],
+		[Words.say("Heads of the house"), str(int(g.generation))],
+		[Words.say("Earned"), Balls.words(float(g.lifetime))],
+		[Words.say("Offices at the end"), str(g.towns.size())],
+		[Words.say("Loans paid back"), Balls.number(g.stats.get("loans_paid", 0))],
 	]
 	var box := Ui.paper([
-		Ui.text("Game over" if lost else VrakiDate.words(int(g.day)), 14, Color("8a4438") if lost else Color("6b5147"), "bold"),
-		Ui.text(how.get("name", ""), 26, Ui.INK, "title"), Ui.text(how.get("text", ""), 16, Ui.INK)]
+		Ui.text(Words.say("Game over") if lost else VrakiDate.words(int(g.day)), 14, Color("8a4438") if lost else Color("6b5147"), "bold"),
+		Ui.text(Words.of(how.get("name", "")), 26, Ui.INK, "title"), Ui.text(Words.of(how.get("text", "")), 16, Ui.INK)]
 		+ facts.map(func(f: Array) -> Control: return Ui.row([Ui.text(f[0], 14, Color("6b5147")), Ui.label(f[1], 14, Ui.INK, "bold")]))
-		+ [Ui.text("This is final, but every save you made is still there." if lost else "The world is as it was. Only the book is different.", 13, Color("6b5147")),
-		Ui.main_button("Back to the title", func() -> void: done.emit())])
+		+ [Ui.text(Words.say("This is final, but every save you made is still there.") if lost else Words.say("The world is as it was. Only the book is different."), 13, Color("6b5147")),
+		Ui.main_button(Words.say("Back to the title"), func() -> void: done.emit())])
 	box.custom_minimum_size.x = minf(420.0, get_viewport_rect().size.x - 28.0)
 	card.add_child(box)

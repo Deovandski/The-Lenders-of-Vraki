@@ -74,18 +74,18 @@ static func _new_year(g: Dictionary) -> void:
 	if (g.mods as Array).size() != before:
 		Mods.dirty()
 	for e: Array in Vraki.events(year):
-		News.add(g, "world", e[0])
+		News.tell(g, "world", e[0])
 	var bank: Dictionary = Mods.rules(g).get("banks_until", {})
 	if float(g.get("banked", 0.0)) > 0.0 and (bank.is_empty() or year >= int(bank.year)):
 		var won := not bank.is_empty()
 		if won:
 			Forway.earn(g, float(g.banked) * float(bank.times), str(bank.region), 0.1)
-			News.add(g, "good", "The uprising won, and it pays its debts: many times over.")
+			News.add(g, "good", "uprising-won")
 		g.banked = 0.0
 	for y: Dictionary in Mods.rules(g).get("yearly", []):
 		if Lending.roll(g) < float(y.chance) and g.over == "":
 			Choices.apply(g, y.effects)
-			News.add(g, "family", str(y.text))
+			News.tell(g, "family", str(y.text))
 
 
 static func _gathering(g: Dictionary) -> void:

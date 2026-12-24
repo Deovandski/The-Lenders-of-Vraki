@@ -29,4 +29,13 @@ for (const file of ['index.html', 'index.js', 'index.wasm', 'index.pck']) {
   if (size < 1000) throw new Error(`The export has no ${file}`);
   console.log(`${file.padEnd(12)} ${(size / 1e6).toFixed(1)} MB`);
 }
+
+// The letters of Chinese, Japanese, Korean, Arabic, Thai and Hindi stay out of the game's own download (export_presets.cfg
+// leaves them out). Each is a file next to it, fetched when somebody picks that language (scripts/autoload/language.gd).
+const letters = path.join(out, 'fonts');
+fs.mkdirSync(letters, { recursive: true });
+for (const file of fs.readdirSync(path.join(game, 'assets', 'fonts')).filter((f) => /^noto_sans_\w+\.ttf$/.test(f))) {
+  fs.copyFileSync(path.join(game, 'assets', 'fonts', file), path.join(letters, file));
+  console.log(`fonts/${file} ${(fs.statSync(path.join(letters, file)).size / 1e3).toFixed(0)} KB`);
+}
 console.log(`The game is in ${path.relative(ROOT, out)}/`);

@@ -18,6 +18,11 @@ static func get_one(id: String) -> Dictionary:
 	return {}
 
 
+## A backer's name, in the game's language.
+static func name_of(id: String) -> String:
+	return Words.named(get_one(id).get("name", id))
+
+
 static func effects(id: String) -> Dictionary:
 	return Db.data("backer_effects").get("backers", {}).get(id, {})
 
@@ -52,7 +57,7 @@ static func lane(b: Dictionary, year: int) -> String:
 	return str(b.lane)
 
 
-## The bonus in a year: [name, words].
+## The bonus in a year: [name, words], in English.
 static func bonus(b: Dictionary, year: int) -> Array:
 	if b.get("later_bonus", "") != "" and year >= int(b.get("later_from", 9999)):
 		return [str(b.later_bonus_name), str(b.later_bonus)]

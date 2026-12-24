@@ -1,0 +1,52 @@
+{
+	"_about": [
+		"What the house's book, the warnings and the steward's report say. A save keeps only the id and the values (scripts/sim/news.gd), so the words can be changed or translated at any time, in old saves too. Never reuse an id for something else.",
+		"Proposed, and all Game.",
+		"{town}, {region}, {money}, {backer}, {rival}, {question} and {answer} are filled in from what the save keeps, {n} is a number and {nth} the same number as '3rd'. 'one' and 'many' are for texts that count.",
+		"What a data file already words itself (the world's history, a backer's yearly surprise, a gamble) isn't here: the book keeps that English, and shows its translation."
+	],
+	"news": {
+		"first-book": "{house} opened its first book in {town}.",
+		"office-opened": "An office opened in {town}.",
+		"heir": "The {nth} head of {house} took the chair, with {backer} behind the house.",
+		"threatened": "You threatened a family, and your backers heard. They've turned on you.",
+		"rival-bought": {
+			"one": "{rival} bought a late loan of yours in {town}. That shop is theirs for a year.",
+			"many": "{rival} bought {n} late loans of yours, one of them in {town}. Those shops are theirs for a year."
+		},
+		"battalion": "{town} owed half of what it earns. Forway sent a battalion, and your office there is gone.",
+		"uprising-won": "The uprising won, and it pays its debts: many times over.",
+		"debt-paid": "Forway's debt is paid. The embassies open their doors again.",
+		"loan-paid": "Forway's loan is paid back.",
+		"loan-signed": "You signed for a loan of {money} from Forway. It takes {n}% of what you earn until it's paid.",
+		"raid": "Forway raided the office in {town}, because people in the {region} are angry with you. Contracts over {money} are gone.",
+		"signature-back": "An authority took its signature back. {n} left on the paper for your exile.",
+		"signature": "An authority signed for your exile to Hifuna. That makes {n} of {need}.",
+		"bill-paid": "Forway's bill is paid.",
+		"called-in-bill": "The bill wasn't paid. Forway called the debt in: {money}.",
+		"called-in-loan": "The loan from Forway has grown past anything it was. Forway called the debt in: {money}.",
+		"gift": "A small gift reached the right desk. People are less angry than they were this morning.",
+		"lent-to-forway": "Forway borrowed {money} from you. It asked you not to mention it."
+	},
+	"warnings": {
+		"signatures": {
+			"title": "One signature left",
+			"text": "Three of the four authorities have signed for your exile to Hifuna. The next signature ends the house, and it's a final end. Bring the ire under {n} in every region before the next gathering: lend fairly, forgive, or pay a bribe at the council."
+		},
+		"called-in-bill": {
+			"title": "Forway calls in the debt",
+			"text": "The bill wasn't paid. You owe {money}. Until it's paid, Forway takes nine tenths of everything you earn. If any of it is still owed after the next council, the house is finished, and it's a final end."
+		},
+		"called-in-loan": {
+			"title": "Forway calls in the debt",
+			"text": "The loan from Forway has grown past anything it was. You owe {money}. Until it's paid, Forway takes nine tenths of everything you earn. If any of it is still owed after the next council, the house is finished, and it's a final end."
+		}
+	},
+	"steward": {
+		"opened": "Opened an office in {town}, because it pays itself back first.",
+		"paid-forway": "Paid Forway {money}, on the day.",
+		"bribed": "Paid a bribe, because people were angry enough to raid us.",
+		"answered": "{question}: \"{answer}\". It was the careful answer.",
+		"heir": "The heir took the chair, with {backer} behind the house."
+	}
+}

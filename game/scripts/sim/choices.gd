@@ -133,9 +133,9 @@ static func apply(g: Dictionary, effects: Dictionary) -> void:
 				var stake := float(g.money) / 0.9 * 0.1
 				if Lending.roll(g) < float(v.chance):
 					g.money = float(g.money) + stake * float(v.earn)
-					News.add(g, "good", str(v.won))
+					News.tell(g, "good", str(v.won))
 				else:
-					News.add(g, "bad", str(v.lost))
+					News.tell(g, "bad", str(v.lost))
 
 
 static func _pick(g: Dictionary, from: Array) -> Variant:

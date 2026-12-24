@@ -2,6 +2,10 @@ extends Node
 ## Takes a picture of every screen, to look at after a change. It never
 ## touches a real save.
 ##   xvfb-run -s "-screen 0 1600x1600x24" godot --path game res://tests/shots.tscn --resolution 720x1280 -- /tmp/shots phone
+## In another language, add its code: … -- /tmp/shots phone-ar ar
+## With a made-up translation, to see what doesn't fit before anybody has
+## translated it, make one first: node tools/game-i18n.ts pseudo --lang ar
+## (it's used when it's in game/build/; delete it to see the real one).
 
 var _dir := "/tmp/shots"
 var _tag := "phone"
@@ -19,6 +23,9 @@ func _ready() -> void:
 	Saves.medals_path = "user://shots_medals.json"
 	Saves.settings_path = "user://shots_settings.json"
 	Saves.clear_now()
+	if args.size() > 2:
+		await Language.choose(args[2])
+		_made_up(args[2])
 	_main = load("res://scenes/main.tscn").instantiate()
 	add_child(_main)
 	await _shot("title")
@@ -108,6 +115,21 @@ func _ready() -> void:
 	await _after()
 	Saves.clear_now()
 	get_tree().quit()
+
+
+func _made_up(id: String) -> void:
+	var text := FileAccess.get_file_as_string("res://build/pseudo-%s.json" % id)
+	if text == "":
+		return
+	var t := Translation.new()
+	t.locale = str(Words.about(id).locale)
+	t.plural_rules_override = str(Words.about(id).plural)
+	for item: Dictionary in JSON.parse_string(text).items:
+		if item.many != "":
+			t.add_plural_message(item.en, PackedStringArray(item.t))
+		else:
+			t.add_message(item.en, item.t[0])
+	Words.show_translation(t)
 
 
 ## smoke.gd's own checks.

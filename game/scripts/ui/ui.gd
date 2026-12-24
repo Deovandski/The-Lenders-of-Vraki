@@ -25,6 +25,29 @@ const TAP := 42.0
 
 static var _theme: Theme
 static var _fonts := {}
+## What letters Alegreya doesn't have are taken from.
+static var _others: Array[Font] = []
+
+
+## Called by Language when the language changes: its letters come first, so
+## Japanese and Chinese each get their own shapes.
+static func use_letters(fonts: Array[Font]) -> void:
+	_others = fonts
+	for name: String in _fonts:
+		_fonts[name].fallbacks = _letters_for(name)
+
+
+static func _letters_for(name: String) -> Array[Font]:
+	if name == "text":
+		return _others
+	# They come in one weight. The bold one is made from it.
+	var out: Array[Font] = []
+	for f in _others:
+		var bold := FontVariation.new()
+		bold.base_font = f
+		bold.variation_embolden = 0.7
+		out.append(bold)
+	return out
 
 
 static func font(name: String) -> Font:
@@ -42,6 +65,7 @@ static func font(name: String) -> Font:
 				var server := TextServerManager.get_primary_interface()
 				f.opentype_features = {server.name_to_tag("lnum"): 1, server.name_to_tag("tnum"): 1}
 				_fonts[name] = f
+		_fonts[name].fallbacks = _letters_for(name)
 	return _fonts[name]
 
 
@@ -211,15 +235,15 @@ static func bar(value: float, color: Color, height := 8.0) -> ProgressBar:
 	return b
 
 
-## "3%", "5.5%".
-static func percent(share: float) -> String:
-	var n := snappedf(share * 100.0, 0.1)
-	return "%d%%" % roundi(n) if is_equal_approx(n, roundf(n)) else "%.1f%%" % n
+## "Two gates: Open offices in both regions."
+static func titled(name: String, words: String) -> String:
+	# i18n: A name or a year, and what's said about it
+	return Words.say("{title}: {text}", {"title": name, "text": words})
 
 
 ## "1.3", "24".
 static func times(n: float) -> String:
-	return "%.1f" % n if n < 10.0 else "%d" % roundi(n)
+	return Words.number("%.1f" % n) if n < 10.0 else "%d" % roundi(n)
 
 
 static func lane_color(lane: String) -> Color:
@@ -238,6 +262,14 @@ static func scroll(child: Control) -> ScrollContainer:
 	pad.add_child(child)
 	s.add_child(pad)
 	return s
+
+
+## Places a control. The size goes first: in a language read from the right, a
+## control keeps its right edge when its size changes, so a place set before
+## the size would move.
+static func put(what: Control, at: Vector2, size: Vector2) -> void:
+	what.size = size
+	what.position = at
 
 
 ## Everything out of a box, now.

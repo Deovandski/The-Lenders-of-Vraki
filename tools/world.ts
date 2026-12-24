@@ -13,6 +13,7 @@
 //   factions.json  who holds which ground and when, and what happened, from vraki-atlas's drafts/factions.json
 //   layouts.json   the city and village layouts, from vraki-atlas's drafts/layouts/
 //   backers.json   data/backers.json of this repository, unchanged
+//   names.json     how each language spells the names the game shows, from HusbandOutWorld's glossaries
 //   index.json     which commits all of it came from
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
@@ -173,6 +174,24 @@ for (const town of towns) {
 }
 fs.writeFileSync(path.join(OUT, 'layouts.json'), JSON.stringify(layouts));
 fs.copyFileSync(path.join(ROOT, 'data', 'backers.json'), path.join(OUT, 'backers.json'));
+
+// How each language spells those names (HusbandOutWorld's glossaries). A name that isn't in one yet can be translated with
+// the game's own words (tools/game-i18n.ts), and the glossary wins as soon as it has it.
+const { languages } = JSON.parse(fs.readFileSync(path.join(ROOT, 'game', 'data', 'languages.json'), 'utf8')) as { languages: { id: string }[] };
+const { backers } = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'backers.json'), 'utf8')) as { backers: { name: string; ruling: string }[] };
+const { months } = JSON.parse(fs.readFileSync(path.join(ROOT, 'game', 'data', 'calendar.json'), 'utf8')) as { months: { name: string }[] };
+const shown = [...new Set([
+  'Forway', ...towns.map((t) => t.name), ...map.economy.flatMap((r) => [r.name, r.name.replace(/ Region$/, '')]), ...months.map((m) => m.name),
+  ...factions.factions.filter((f) => kept.has(f.id)).map((f) => f.name), ...backers.filter((b) => b.ruling === 'approved').map((b) => b.name),
+])].sort();
+const names: Record<string, Record<string, string>> = {};
+await Promise.all(languages.filter((l) => l.id !== 'en').map(async ({ id }) => {
+  const g = JSON.parse((await lore.read(`content/i18n/${id}/glossary.json`)).toString('utf8')) as Record<'names' | 'landmarks' | 'terms', Record<string, string> | undefined>;
+  const all = { ...g.terms, ...g.landmarks, ...g.names };
+  // Some have a note behind them: "PPs (Latin letters in every language, …)".
+  names[id] = Object.fromEntries(shown.filter((n) => all[n]).map((n) => [n, n.includes('(') ? all[n] : all[n].replace(/ \(.*\)$/, '')]));
+}));
+fs.writeFileSync(path.join(OUT, 'names.json'), JSON.stringify({ all: shown, ...Object.fromEntries(Object.entries(names).sort(([a], [b]) => a.localeCompare(b))) }));
 fs.writeFileSync(path.join(OUT, 'index.json'), `${JSON.stringify({ lore: lore.commit, atlas: atlas.commit }, null, 1)}\n`);
 atlas.done();
-console.log(`game/world/: HusbandOutWorld ${lore.commit.slice(0, 7)} and vraki-atlas ${atlas.commit.slice(0, 7)}: ${zones.length} zones, ${towns.length} towns, ${roads.length} roads, ${Object.keys(layouts).length} layouts, ${kept.size} factions.`);
+console.log(`game/world/: HusbandOutWorld ${lore.commit.slice(0, 7)} and vraki-atlas ${atlas.commit.slice(0, 7)}: ${zones.length} zones, ${towns.length} towns, ${roads.length} roads, ${Object.keys(layouts).length} layouts, ${kept.size} factions, ${shown.length} names in ${Object.keys(names).length} other languages.`);

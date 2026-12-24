@@ -19,7 +19,7 @@ func _ready() -> void:
 	Game.medal.connect(func(id: String) -> void:
 		for a: Dictionary in Achievements.all():
 			if a.id == id:
-				say("Achievement: %s" % a.name, Ui.GOLD))
+				say(Words.say("Achievement: {name}", {"name": Words.of(a.name)}), Ui.GOLD))
 
 
 func say(text: String, color := Ui.INK_LIGHT) -> void:

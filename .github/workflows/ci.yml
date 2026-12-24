@@ -122,6 +122,12 @@ jobs:
       - name: The Godot project imports, and the game's tests pass
         if: steps.project.outputs.found == 'true'
         run: node tools/game-tests.ts
+      # A text nobody can translate or a broken translation fails. How much is translated is only reported.
+      - name: The game's texts can all be translated
+        if: steps.project.outputs.found == 'true'
+        run: |
+          node tools/game-i18n.ts --check
+          node tools/game-i18n.ts status | sed 's/$/  /' | tee -a "$GITHUB_STEP_SUMMARY"
 
   white-paper:
     name: White paper (ideas log, links and backers)

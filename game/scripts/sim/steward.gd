@@ -8,8 +8,9 @@ extends RefCounted
 const LEANING := {"fair": "fair", "neutral": "neutral", "shark": "shark"}
 
 
-static func _wrote(g: Dictionary, text: String) -> void:
-	g.steward.report.append({"d": g.day, "t": text})
+## A line of the report: an id of data/news.json's "steward", and its values.
+static func _wrote(g: Dictionary, id: String, values := {}) -> void:
+	g.steward.report.append({"d": g.day, "id": id, "v": values})
 	while (g.steward.report as Array).size() > 30:
 		(g.steward.report as Array).pop_front()
 
@@ -73,7 +74,7 @@ static func _buy(g: Dictionary) -> bool:
 		"level":
 			return Lending.level_up(g, what[1])
 	if Lending.open_office(g, what[1]):
-		_wrote(g, "Opened an office in %s, because it pays itself back first." % Vraki.town(what[1]).name)
+		_wrote(g, "opened", {"town": what[1]})
 		return true
 	return false
 
@@ -98,15 +99,15 @@ static func hold_council(g: Dictionary) -> bool:
 	if not c.settled:
 		var bill := Forway.due(g)
 		House.settle(g, true)
-		_wrote(g, "Paid Forway %s, on the day." % Balls.words(bill))
+		_wrote(g, "paid-forway", {"money": bill})
 	if Forway.most_ire(g) > 55.0 and Forway.bribe_cost(g) < float(g.money) * 0.4:
 		if Forway.bribe(g):
-			_wrote(g, "Paid a bribe, because people were angry enough to raid us.")
+			_wrote(g, "bribed")
 	if not c.answered:
 		var e := Choices.event("councils", c.event)
 		var i := Choices.safe_option(e)
 		House.answer(g, i)
-		_wrote(g, "%s: \"%s\". It was the careful answer." % [e.title, e.options[i].label])
+		_wrote(g, "answered", {"question": e.id, "answer": "%s/%d" % [e.id, i]})
 	if c.heir:
 		var year := VrakiDate.year(int(g.day))
 		# Never a backer who only allows shark terms: there'd be no way to calm down.
@@ -116,5 +117,5 @@ static func hold_council(g: Dictionary) -> bool:
 		var b: Dictionary = pool[int(Lending.roll(g) * pool.size())]
 		if not House.succeed(g, b.id, "" if (c.offers as Array).is_empty() else c.offers[0]):
 			return false
-		_wrote(g, "The heir took the chair, with %s behind the house." % b.name)
+		_wrote(g, "heir", {"backer": b.id})
 	return House.end_council(g)

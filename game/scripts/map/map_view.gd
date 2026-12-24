@@ -230,7 +230,7 @@ func _draw_pins() -> void:
 		_pins.draw_circle(at, r + 1.5, Color(Ui.NIGHT, 0.75), true, -1.0, true)
 		_pins.draw_circle(at, r, Ui.PAPER if t.lends else Ui.DIM, true, -1.0, true)
 		if (names and t.kind != "village") or _k > 0.7 or t.kind == "kingdom" or t.id == chosen:
-			_name(at + Vector2(0, r + 11), t.name, 12, Ui.INK_LIGHT)
+			_name(at + Vector2(0, r + 11), Words.named(t.name), 12, Ui.INK_LIGHT)
 	for id: String in g.towns:
 		var t := Vraki.town(id)
 		var at := to_screen(Vector2(t.x, t.y))
@@ -265,7 +265,7 @@ func _office(g: Dictionary, id: String, t: Dictionary, at: Vector2, names: bool)
 	if late > 0:
 		_badge(at + Vector2(-r - 1, -r - 1), late, Ui.SHARK, Color.WHITE)
 	if names or id == chosen or g.towns.size() < 6:
-		_name(at + Vector2(0, r + 14), t.name, 13, Color.WHITE)
+		_name(at + Vector2(0, r + 14), Words.named(t.name), 13, Color.WHITE)
 
 
 func _badge(at: Vector2, n: int, fill: Color, ink: Color) -> void:
@@ -315,4 +315,4 @@ func _draw_factions(g: Dictionary, view: Rect2) -> void:
 		var at := to_screen(Vector2(z.label[0], z.label[1]))
 		if not here.is_empty() and view.has_point(at):
 			var f := Vraki.faction(here[0][0])
-			_name(at, str(f.name), 12, Color(str(f.color)).lightened(0.45))
+			_name(at, Words.named(f.name), 12, Color(str(f.color)).lightened(0.45))

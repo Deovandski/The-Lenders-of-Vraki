@@ -46,17 +46,24 @@ static func regions() -> Array:
 	return Db.world("world").get("regions", [])
 
 
+## A town's name, in the game's language.
+static func town_name(id: String) -> String:
+	return Words.named(town(id).get("name", id))
+
+
+## "Sanbi Region", in the game's language.
 static func region_name(id: String) -> String:
 	for r: Dictionary in regions():
 		if r.id == id:
-			return str(r.name)
+			return Words.named(r.name)
 	return id
 
 
-static func zone_name(id: String) -> String:
-	for z: Dictionary in Db.world("world").get("zones", []):
-		if z.id == id:
-			return str(z.name)
+## Only "Sanbi", where there's little room.
+static func region_short(id: String) -> String:
+	for r: Dictionary in regions():
+		if r.id == id:
+			return Words.named(str(r.name).trim_suffix(" Region"))
 	return id
 
 

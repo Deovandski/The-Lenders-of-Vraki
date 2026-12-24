@@ -27,4 +27,6 @@ Desktop.ini
 game/world/
 game/build/
 /build/
+game/i18n/messages.pot
+__pycache__/
 *.tmp

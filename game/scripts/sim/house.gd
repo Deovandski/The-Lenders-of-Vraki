@@ -16,7 +16,7 @@ static func new_game(name: String, backer: String, seed_ := 0) -> Dictionary:
 	}
 	g.money = float(Lending.eco().start_money)
 	_take_backer(g, backer)
-	News.add(g, "family", "%s opened its first book in %s." % [name, Vraki.town(g.towns.keys()[0]).name])
+	News.add(g, "family", "first-book", {"house": name, "town": g.towns.keys()[0]})
 	return g
 
 
@@ -43,9 +43,10 @@ static func _take_backer(g: Dictionary, id: String) -> void:
 	g.forway.signatures = mini(3, int(g.forway.signatures) + int(e.get("signatures", 0)))
 
 
-## Something the player has to see before the clock goes on.
-static func warn(g: Dictionary, title: String, text: String) -> void:
-	g.notices.append({"title": title, "text": text})
+## Something the player has to see before the clock goes on: a warning of
+## data/news.json.
+static func warn(g: Dictionary, id: String, values := {}) -> void:
+	g.notices.append({"id": id, "v": values})
 
 
 static func lose(g: Dictionary, why: String) -> void:
@@ -172,7 +173,7 @@ static func succeed(g: Dictionary, backer: String, tradition: String) -> bool:
 	for id: String in g.towns:
 		Lending.fill(g, id)
 	c.heir = false
-	News.add(g, "family", "The %s head of %s took the chair, with %s behind the house." % [VrakiDate.ordinal(int(g.generation)), g.name, Backers.get_one(backer).name])
+	News.add(g, "family", "heir", {"n": g.generation, "house": g.name, "backer": backer})
 	return true
 
 

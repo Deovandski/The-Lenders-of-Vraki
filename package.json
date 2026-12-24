@@ -17,6 +17,7 @@
     "init": "node tools/init.ts",
     "game:world": "node tools/world.ts",
     "game:test": "node tools/game-tests.ts",
+    "game:i18n": "node tools/game-i18n.ts",
     "game:sounds": "node tools/sounds.ts",
     "game:web": "node tools/web-game.ts",
     "photos:strip-gps": "node tools/strip-gps.ts"

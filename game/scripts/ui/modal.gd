@@ -64,18 +64,18 @@ func close() -> void:
 	queue_free()
 
 
-static func tell(over: Node, title: String, words: String, button := "All right", then := Callable()) -> Modal:
+static func tell(over: Node, title: String, words: String, button := "", then := Callable()) -> Modal:
 	var m := open(over, [Ui.text(title, 22, Ui.INK, "title"), Ui.text(words, 16, Ui.INK)], false, not then.is_valid(), true)
-	m.body.add_child(Ui.main_button(button, func() -> void:
+	m.body.add_child(Ui.main_button(button if button != "" else Words.say("All right"), func() -> void:
 		m.close()
 		if then.is_valid():
 			then.call()))
 	return m
 
 
-static func ask(over: Node, title: String, words: String, yes: String, then: Callable, no := "Not now") -> Modal:
+static func ask(over: Node, title: String, words: String, yes: String, then: Callable, no := "") -> Modal:
 	var m := open(over, [Ui.title(title), Ui.text(words)])
-	m.body.add_child(Ui.row([Ui.button(no, func() -> void: m.close()), Ui.main_button(yes, func() -> void:
+	m.body.add_child(Ui.row([Ui.button(no if no != "" else Words.say("Not now"), func() -> void: m.close()), Ui.main_button(yes, func() -> void:
 		m.close()
 		then.call())]))
 	return m

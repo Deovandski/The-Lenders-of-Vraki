@@ -3,7 +3,9 @@ extends RefCounted
 ## One save: written, read, checked, and turned into text and back
 ## (docs/SAVE_FORMAT.md). Saves (scripts/autoload/saves.gd) keeps the list.
 
-const VERSION := 1
+const VERSION := 2
+## The oldest one checked() still opens.
+const OLDEST := 1
 
 
 static func write(path: String, data: Dictionary) -> bool:
@@ -27,10 +29,19 @@ static func read(path: String) -> Dictionary:
 	return parsed if typeof(parsed) == TYPE_DICTIONARY else {}
 
 
-## {} when the file isn't a game this version can open.
+static func opens(g: Dictionary) -> bool:
+	return int(g.get("version", 0)) >= OLDEST and int(g.get("version", 0)) <= VERSION
+
+
+## {} when the file isn't a game this version can open. An older one is turned
+## into today's form.
 static func checked(g: Dictionary) -> Dictionary:
-	if int(g.get("version", 0)) != VERSION or typeof(g.get("towns")) != TYPE_DICTIONARY or typeof(g.get("forway")) != TYPE_DICTIONARY:
+	if not opens(g) or typeof(g.get("towns")) != TYPE_DICTIONARY or typeof(g.get("forway")) != TYPE_DICTIONARY:
 		return {}
+	# 1 to 2: the book, the report and the warnings were finished sentences
+	# ("t"). News still shows those as they were written, in English.
+	if int(g.version) < 2:
+		g.version = 2
 	# A town the world map no longer has (Vraki Atlas can remove one) closes.
 	for id: String in (g.towns as Dictionary).keys():
 		if not Vraki.town(id).get("lends", false):

@@ -4,7 +4,6 @@ extends Control
 ## phone), the line of money on top and the pages' names at the bottom.
 
 const TABS := ["map", "town", "house", "forway", "book"]
-const NAMES := {"map": "Map", "town": "Town", "house": "House", "forway": "Forway", "book": "Book"}
 const TOP := 58.0
 const BOTTOM := 50.0
 const SIDE := 372.0
@@ -56,6 +55,19 @@ func _ready() -> void:
 		show_waiting()
 
 
+## What a tab at the bottom is called.
+static func tab_name(id: String) -> String:
+	match id:
+		"map": return Words.say("Map")
+		"town": return Words.say("Town")
+		# i18n: The family's house: a page about the player's own family of lenders
+		"house": return Words.say("House")
+		"forway": return Words.named("Forway")
+		# i18n: The book of days, with the news and the question of the year
+		"book": return Words.say("Book")
+	return id
+
+
 func _make_pages() -> void:
 	var town := TownSheet.new()
 	town.go_to.connect(show_town)
@@ -89,13 +101,19 @@ func _make_top() -> void:
 		money.text = Balls.words(float(g.money))
 		var free := Lending.free_money(g)
 		var monthly := Sim.monthly(g)
-		month.text = "+%s a month" % Balls.words(monthly) if monthly >= 1.0 else ("%s lent out" % Balls.words(Lending.lent_out(g)) if Lending.lent_out(g) >= 1.0 else "Lend to somebody")
 		if g.forway.called_in:
-			month.text = "Forway takes nine tenths"
+			month.text = Words.say("Forway takes nine tenths")
+		elif monthly >= 1.0:
+			month.text = Words.say("+{money} a month", {"money": Balls.words(monthly)})
+		elif Lending.lent_out(g) >= 1.0:
+			month.text = Words.say("{money} lent out", {"money": Balls.words(Lending.lent_out(g))})
+		else:
+			month.text = Words.say("Lend to somebody")
 		month.add_theme_color_override("font_color", Ui.BAD if g.forway.called_in or (free <= 0.0 and Forway.due(g) > 0.0) else Ui.GOOD)
-		date.text = VrakiDate.words(int(g.day)).trim_suffix(" " + VrakiDate.config().era)
+		date.text = VrakiDate.short_words(int(g.day))
 		var left := VrakiDate.next_council(int(g.day)) - int(g.day)
-		council.text = "Paused" if Game.paused else "Council in %s" % VrakiDate.real_time(left))
+		# i18n: {time} is real time: "12 min"
+		council.text = Words.say("Paused") if Game.paused else Words.say("Council in {time}", {"time": VrakiDate.real_time(left)}))
 	var left_side := Ui.column([Ui.row([dot, money], 6), month], 0)
 	var right := Ui.column([date, council], 2)
 	right.size_flags_horizontal = SIZE_SHRINK_END
@@ -111,7 +129,7 @@ func _square(sign_: String, press: Callable) -> Button:
 	var b := Ui.button("", press)
 	b.size_flags_horizontal = SIZE_SHRINK_END
 	b.custom_minimum_size = Vector2(38, Ui.TAP)
-	b.tooltip_text = "Pause" if sign_ == "pause" else "Menu"
+	b.tooltip_text = Words.say("Pause") if sign_ == "pause" else Words.say("Menu")
 	var art := Control.new()
 	art.mouse_filter = MOUSE_FILTER_IGNORE
 	art.set_anchors_and_offsets_preset(PRESET_FULL_RECT)
@@ -133,7 +151,7 @@ func _make_tabs() -> void:
 	add_child(_tabs)
 	_tabs.add_theme_constant_override("separation", 2)
 	for id: String in TABS:
-		var b := Ui.button(NAMES[id], func() -> void:
+		var b := Ui.button(tab_name(id), func() -> void:
 			Sound.play("page")
 			show_tab(id), Ui.NIGHT)
 		b.autowrap_mode = TextServer.AUTOWRAP_OFF
@@ -163,7 +181,8 @@ func _wants(id: String) -> bool:
 func _make_over_map() -> void:
 	add_child(_over_map)
 	_over_map.add_theme_constant_override("separation", 6)
-	for o: Array in [["ire", "Ire"], ["factions", "Factions"]]:
+	# i18n: Ire is how angry people are with the lender, from 0 to 100
+	for o: Array in [["ire", Words.say("Ire")], ["factions", Words.say("Factions")]]:
 		var b := Ui.button(o[1], func() -> void:
 			map.show_overlay("none" if map.overlay == o[0] else o[0])
 			refresh(), Color(Ui.NIGHT, 0.85))
@@ -183,7 +202,7 @@ func _make_over_map() -> void:
 				if s.s == "ready":
 					n += 1
 		_collect.visible = n > 0
-		_collect.text = "Collect %d" % n)
+		_collect.text = Words.count("Collect {n}", "Collect {n}", n))
 	_ticker = Ui.label("", 13, Ui.PAPER)
 	_ticker.clip_text = true
 	_ticker.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
@@ -197,7 +216,7 @@ func _make_over_map() -> void:
 	_live.append(func() -> void:
 		var news: Array = Game.g.news
 		if not news.is_empty():
-			_ticker.text = news[-1].t)
+			_ticker.text = News.words(news[-1]))
 
 
 func _collect_everywhere() -> void:
@@ -208,7 +227,7 @@ func _collect_everywhere() -> void:
 	var more := float(Game.g.money) - before
 	if more > 0.0:
 		Sound.play("pour")
-		Toasts.say("+%s, and lent again" % Balls.words(more), Ui.GOLD)
+		Toasts.say(Words.say("+{money}, and lent again", {"money": Balls.words(more)}), Ui.GOLD)
 
 
 # ---------------------------------------------------------------- where things go
@@ -220,27 +239,21 @@ func _fit() -> void:
 		show_tab(tab)
 	var side := clampf(size.x * 0.36, SIDE, 460.0) if wide else 0.0
 	_buttons.map.visible = not wide
-	_top.position = Vector2.ZERO
-	_top.size = Vector2(size.x, TOP)
+	Ui.put(_top, Vector2.ZERO, Vector2(size.x, TOP))
 	var h := size.y - TOP - BOTTOM
 	if wide:
-		map.position = Vector2(0, TOP)
-		map.size = Vector2(size.x - side, size.y - TOP)
-		_panel.position = Vector2(size.x - side, TOP)
-		_panel.size = Vector2(side, h)
-		_tabs.position = Vector2(size.x - side, size.y - BOTTOM)
-		_tabs.size = Vector2(side, BOTTOM)
+		# The panel is on the right, or on the left where people read from the right.
+		var mirrored := is_layout_rtl()
+		var beside := 0.0 if mirrored else size.x - side
+		Ui.put(map, Vector2(side if mirrored else 0.0, TOP), Vector2(size.x - side, size.y - TOP))
+		Ui.put(_panel, Vector2(beside, TOP), Vector2(side, h))
+		Ui.put(_tabs, Vector2(beside, size.y - BOTTOM), Vector2(side, BOTTOM))
 	else:
-		map.position = Vector2(0, TOP)
-		map.size = Vector2(size.x, h)
-		_panel.position = Vector2(0, TOP)
-		_panel.size = Vector2(size.x, h)
-		_tabs.position = Vector2(0, size.y - BOTTOM)
-		_tabs.size = Vector2(size.x, BOTTOM)
-	_ticker.position = Vector2(map.position.x, map.position.y + map.size.y - 26)
-	_ticker.size = Vector2(map.size.x, 26)
-	_over_map.position = Vector2(map.position.x + 8, _ticker.position.y - Ui.TAP - 8)
-	_over_map.size = Vector2(map.size.x - 16, Ui.TAP)
+		Ui.put(map, Vector2(0, TOP), Vector2(size.x, h))
+		Ui.put(_panel, Vector2(0, TOP), Vector2(size.x, h))
+		Ui.put(_tabs, Vector2(0, size.y - BOTTOM), Vector2(size.x, BOTTOM))
+	Ui.put(_ticker, Vector2(map.position.x, map.position.y + map.size.y - 26), Vector2(map.size.x, 26))
+	Ui.put(_over_map, Vector2(map.position.x + 8, _ticker.position.y - Ui.TAP - 8), Vector2(map.size.x - 16, Ui.TAP))
 
 
 func show_tab(id: String) -> void:
@@ -294,7 +307,8 @@ func show_waiting() -> void:
 		add_child(end)
 	elif not (g.notices as Array).is_empty():
 		if _notice == null or not is_instance_valid(_notice):
-			_notice = Modal.tell(self, g.notices[0].title, g.notices[0].text, "I understand", func() -> void:
+			var said := News.warning(g.notices[0])
+			_notice = Modal.tell(self, said[0], said[1], Words.say("I understand"), func() -> void:
 				_notice = null
 				Game.dismiss_notice())
 	elif not (g.council as Dictionary).is_empty() and _council == null:
@@ -303,4 +317,7 @@ func show_waiting() -> void:
 
 
 func _came_back(r: Dictionary) -> void:
-	Modal.tell(self, "While you were away", "%s went by, and the house earned %s.%s" % [VrakiDate.span(int(r.days)).capitalize() if int(r.days) < 60 else VrakiDate.span(int(r.days)), Balls.words(float(r.earned)), " Then it was time for a council, so the clock stopped and waited for you." if r.stopped else ""])
+	Modal.tell(self, Words.say("While you were away"), Words.join([
+		# i18n: {time} is "40 days" or "3 months"
+		Words.say("{time} went by, and the house earned {money}.", {"time": VrakiDate.span(int(r.days)), "money": Balls.words(float(r.earned))}),
+		Words.say("Then it was time for a council, so the clock stopped and waited for you.") if r.stopped else ""]))
