@@ -149,3 +149,9 @@ Claude had asked:
 > 4) seems fair
 > 5) approved! Make sure all of that is editable and review-able on the atlas website.
 > 6) yep!
+
+## 13:28, The last faction year
+
+Claude had asked whether the last of the Sand Toll are guides again by 1360, 25 years after their uprising fails.
+
+> Good on the Sand Toll guides. I will crosscheck everything on atlas

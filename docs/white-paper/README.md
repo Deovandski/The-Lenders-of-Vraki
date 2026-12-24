@@ -19,7 +19,7 @@ This folder is the foundation **The Lenders of Vraki** will be built on: an idle
 | [04 — Faction backers](04-faction-backers.md): six to start, the ones that join later, each with a bonus and a catch | Decided, rivals proposed, Dec 24, 2026 |
 | [05 — Ideas log](05-ideas-log.md) and [ideas/](ideas/): every idea so far, kept or cut, and why | Kept up to date |
 | [06 — Clock, endings and game over](06-clock-endings-game-over.md): 1 second a day, 700 to 1390 A.G., away time, how it ends and how you lose | Clock and game over decided, endings proposed, Dec 24, 2026 |
-| [07 — Faction history](07-faction-history.md): who holds ground from 680 to 1390 A.G. | Approved, one year proposed, Dec 24, 2026 |
+| [07 — Faction history](07-faction-history.md): who holds ground from 680 to 1390 A.G. | Approved, Dec 24, 2026 |
 | [08 — The world map](08-world-map.md): one shared zoning under everything, and how the factions move on it | Zones decided, Dec 24, 2026 |
 | [09 — Cities and villages](09-cities-and-villages.md): one layout per city, the villages along the roads, the map editor | Some rulings, format proposed, Dec 24, 2026 |
 | [10 — Open questions](10-open-questions.md): what still needs Deovandski | Kept up to date |
