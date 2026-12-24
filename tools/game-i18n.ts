@@ -307,7 +307,7 @@ function check(texts: Map<string, Text>): void {
   const latin = letters('AlegreyaSans-Medium.ttf');
   for (const l of languages) {
     const own = l.font ? letters(l.font) : latin;
-    const lacks = (s: string): string => [...new Set(s)].filter((c) => /\S/.test(c) && !latin.has(c.codePointAt(0)!) && !own.has(c.codePointAt(0)!)).join(' ');
+    const lacks = (s: string): string => [...new Set(s)].filter((c) => !/[\s\p{Cf}]/u.test(c) && !latin.has(c.codePointAt(0)!) && !own.has(c.codePointAt(0)!)).join(' ');
     const fix = l.font ? ' Run python3 tools/game_fonts.py' : '';
     const said = lacks([...load(l).values()].flat().join('')), names = lacks(Object.values(spelled[l.id] ?? {}).join(''));
     if (said) problems.push(`game/i18n/${l.id}.po: the game's font has no ${said}.${fix}`);
