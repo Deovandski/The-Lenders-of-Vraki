@@ -58,13 +58,17 @@ func _build() -> void:
 	if c.settled:
 		if not c.answered:
 			_box.add_child(BookSheet.question(Choices.event("councils", c.event), func(i: int) -> void:
+				Sound.play("answer")
 				Game.act(func() -> void: House.answer(Game.g, i))))
 		elif c.heir:
 			_heir(g, c)
 		else:
-			_box.add_child(Ui.main_button("Read how it ended" if c.last else "Back to work", func() -> void: Game.close_council()))
+			_box.add_child(Ui.main_button("Read how it ended" if c.last else "Back to work", func() -> void:
+				Sound.play("go")
+				Game.close_council()))
 	_box.add_child(Ui.button("Save here", func() -> void:
 		if Saves.save_as_new(Game.g):
+			Sound.play("save")
 			Toasts.say("Saved. The game also saves itself at every council.")))
 	_scroll.set_deferred("scroll_vertical", held)
 
@@ -86,8 +90,13 @@ func _bill(g: Dictionary, c: Dictionary) -> void:
 	if short:
 		pieces.append(Ui.text("There isn't enough. %s" % ("You already owe from last time, so this ends the house." if g.forway.called_in else "Forway will call in the rest, and take nine tenths of what you earn until it's paid."), 14, Ui.BAD))
 		if Forway.can_borrow(g) and float(g.money) + Forway.loan_offer(g) >= all:
-			pieces.append(Ui.button("Borrow %s from Forway to pay Forway" % Balls.words(Forway.loan_offer(g)), func() -> void: Game.act(func() -> void: Forway.borrow(Game.g))))
-	pieces.append(Ui.main_button("Pay %s" % Balls.words(minf(all, float(g.money))) if all >= 1.0 else "Nothing to pay", func() -> void: Game.act(func() -> void: House.settle(Game.g, true))))
+			pieces.append(Ui.button("Borrow %s from Forway to pay Forway" % Balls.words(Forway.loan_offer(g)), func() -> void:
+				Sound.play("gift")
+				Game.act(func() -> void: Forway.borrow(Game.g))))
+	pieces.append(Ui.main_button("Pay %s" % Balls.words(minf(all, float(g.money))) if all >= 1.0 else "Nothing to pay", func() -> void:
+		if minf(all, float(Game.g.money)) >= 1.0:
+			Sound.play("paid")
+		Game.act(func() -> void: House.settle(Game.g, true))))
 	if not g.forway.called_in and all >= 1.0:
 		pieces.append(Ui.button("Don't pay", func() -> void:
 			Modal.ask(self, "Don't pay Forway?", "It calls the debt in at once and takes nine tenths of everything you earn. If any of it is left after the next council, the house is finished for good.", "Don't pay", func() -> void: Game.act(func() -> void: House.settle(Game.g, false)))))
@@ -102,12 +111,16 @@ func _have(g: Dictionary) -> Control:
 func _extras(g: Dictionary) -> void:
 	if Forway.most_ire(g) >= 10.0:
 		var cost := Forway.bribe_cost(g)
-		var b := Ui.button("A gift for the right desk\n%s" % Balls.words(cost), func() -> void: Game.act(func() -> void: Forway.bribe(Game.g)))
+		var b := Ui.button("A gift for the right desk\n%s" % Balls.words(cost), func() -> void:
+			Sound.play("gift")
+			Game.act(func() -> void: Forway.bribe(Game.g)))
 		b.disabled = float(g.money) < cost
 		_box.add_child(Ui.card([Ui.text("The angriest region is at %d of 100. A gift takes %d off everywhere, and the next one costs more." % [roundi(Forway.most_ire(g)), int(Forway.rules().bribe.calms)], 14), b]))
 	if Forway.can_lend(g) and not g.council.last and Forway.lend_offer(g) >= 1.0:
 		_box.add_child(Ui.card([Ui.text("Forway needs money, and it would rather ask you than its citizens.%s" % (" It owes you %s already." % Balls.words(float(g.forway.owes)) if float(g.forway.owes) > 0.0 else ""), 14),
-			Ui.button("Lend Forway %s" % Balls.words(Forway.lend_offer(g)), func() -> void: Game.act(func() -> void: Forway.lend(Game.g)))]))
+			Ui.button("Lend Forway %s" % Balls.words(Forway.lend_offer(g)), func() -> void:
+				Sound.play("gift")
+				Game.act(func() -> void: Forway.lend(Game.g)))]))
 
 
 # ---------------------------------------------------------------- the heir
@@ -136,7 +149,9 @@ func _heir(g: Dictionary, c: Dictionary) -> void:
 			_backer = b.id
 			_build(), b.id == _backer))
 	var go := Ui.main_button("Hand over the book", func() -> void:
-		Game.act(func() -> void: House.succeed(Game.g, _backer, _tradition)))
+		Game.act(func() -> void:
+			if House.succeed(Game.g, _backer, _tradition):
+				Sound.play("heir")))
 	go.disabled = _backer == "" or (_tradition == "" and not (c.offers as Array).is_empty())
 	if go.disabled:
 		go.text = "Pick what they learned and a backer"

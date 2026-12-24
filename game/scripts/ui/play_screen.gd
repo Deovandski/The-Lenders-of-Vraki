@@ -29,7 +29,9 @@ func _ready() -> void:
 	theme = Ui.theme()
 	set_anchors_and_offsets_preset(PRESET_FULL_RECT)
 	add_child(map)
-	map.picked.connect(show_town)
+	map.picked.connect(func(id: String) -> void:
+		Sound.play("page")
+		show_town(id))
 	_panel.add_theme_stylebox_override("panel", Ui.box(Ui.ROOM, 0, Ui.EDGE, 0, 12))
 	add_child(_panel)
 	_make_pages()
@@ -97,7 +99,9 @@ func _make_top() -> void:
 	var left_side := Ui.column([Ui.row([dot, money], 6), month], 0)
 	var right := Ui.column([date, council], 2)
 	right.size_flags_horizontal = SIZE_SHRINK_END
-	var pause := _square("pause", func() -> void: Game.set_paused(not Game.paused))
+	var pause := _square("pause", func() -> void:
+		Game.set_paused(not Game.paused)
+		Sound.play("pause" if Game.paused else "go"))
 	_live.append(func() -> void: pause.get_child(0).queue_redraw())
 	_top.add_child(Ui.row([left_side, right, pause, _square("menu", func() -> void: Menus.menu(self))], 6))
 
@@ -129,7 +133,9 @@ func _make_tabs() -> void:
 	add_child(_tabs)
 	_tabs.add_theme_constant_override("separation", 2)
 	for id: String in TABS:
-		var b := Ui.button(NAMES[id], show_tab.bind(id), Ui.NIGHT)
+		var b := Ui.button(NAMES[id], func() -> void:
+			Sound.play("page")
+			show_tab(id), Ui.NIGHT)
 		b.autowrap_mode = TextServer.AUTOWRAP_OFF
 		b.size_flags_vertical = SIZE_EXPAND_FILL
 		_tabs.add_child(b)
@@ -185,6 +191,7 @@ func _make_over_map() -> void:
 	_ticker.mouse_filter = MOUSE_FILTER_STOP
 	_ticker.gui_input.connect(func(e: InputEvent) -> void:
 		if e is InputEventMouseButton and not e.pressed and e.button_index == MOUSE_BUTTON_LEFT:
+			Sound.play("page")
 			show_tab("book"))
 	add_child(_ticker)
 	_live.append(func() -> void:
@@ -200,6 +207,7 @@ func _collect_everywhere() -> void:
 			Lending.collect_all(Game.g, id))
 	var more := float(Game.g.money) - before
 	if more > 0.0:
+		Sound.play("pour")
 		Toasts.say("+%s, and lent again" % Balls.words(more), Ui.GOLD)
 
 

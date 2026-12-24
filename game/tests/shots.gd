@@ -92,6 +92,13 @@ func _ready() -> void:
 	Game.changed.emit()
 	Menus.menu(_main.screen)
 	await _shot("menu")
+	Saves.set_setting("dev", true)
+	var settings := Menus.settings(_main.screen)
+	await _shot("settings")
+	Menus.sounds(settings)
+	await _shot("sounds")
+	settings.close()
+	Saves.set_setting("dev", false)
 	for m: Modal in [Menus.saves(_main.screen), Menus.settings(_main.screen), Menus.medals(_main.screen)]:
 		await _shot("modal")
 		m.close()

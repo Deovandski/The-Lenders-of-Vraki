@@ -20,6 +20,7 @@ static func open(over: Node, pieces: Array, tall := false, can_leave := true, pa
 	for p: Control in pieces:
 		m.body.add_child(p)
 	over.add_child(m)
+	Sound.play("letter" if paper else "page")
 	return m
 
 

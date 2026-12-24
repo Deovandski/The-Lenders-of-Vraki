@@ -23,6 +23,8 @@ func _ready() -> void:
 
 
 func say(text: String, color := Ui.INK_LIGHT) -> void:
+	if color == Ui.BAD:
+		Sound.play("no")
 	while _box.get_child_count() > 2:
 		var old := _box.get_child(0)
 		_box.remove_child(old)

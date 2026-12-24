@@ -51,4 +51,20 @@ func _after() -> void:
 	for b: Vector2 in [Vector2(390, 844), Vector2(1179, 2556), Vector2(844, 390), Vector2(1280, 800), Vector2(1920, 1080), Vector2(320, 480)]:
 		var c := ScreenFit.content_size(b)
 		check.call(c.x >= (719 if b.x > b.y else 359) and c.y >= 399, "%s shows %s" % [b, c])
+	# Sounds: what happens by itself is heard, and a button only when nothing else is.
+	check.call(["council", "back", "letter", "page"].all(func(id: String) -> bool: return Sounds._last.has(id)), "the council, the letters and coming back were heard")
+	await get_tree().process_frame
+	Sounds._last.clear()
+	Game.paused = true
+	Game.g.stats.raids = int(Game.g.stats.get("raids", 0)) + 1
+	Game.day_passed.emit()
+	Sound.play("tap")
+	await get_tree().process_frame
+	await get_tree().process_frame
+	check.call(Sounds._last.has("raid") and not Sounds._last.has("tap"), "a raid is heard, over the tap of a button")
+	var before: String = Sound.volume()
+	Sound.set_volume("off")
+	check.call(AudioServer.is_bus_mute(AudioServer.get_bus_index(Sound.BUS)) and Sound.volume() == "off", "sounds can be turned off, and it's remembered")
+	Sound.set_volume(before)
+	check.call(not AudioServer.is_bus_mute(AudioServer.get_bus_index(Sound.BUS)), "and on again")
 	print("SMOKE OK" if bad == 0 else "SMOKE FAILED (%d)" % bad)

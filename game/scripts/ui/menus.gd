@@ -18,6 +18,7 @@ static func _fill_saves(m: Modal) -> void:
 	if Game.playing() and Game.g.over == "":
 		m.body.add_child(Ui.main_button("Save now", func() -> void:
 			if Saves.save_as_new(Game.g):
+				Sound.play("save")
 				Toasts.say("Saved")
 			_fill_saves(m)))
 	m.body.add_child(Ui.button("Move a save to another device", func() -> void: carry(m)))
@@ -88,6 +89,15 @@ static func _fill_settings(m: Modal) -> void:
 			ScreenFitter.set_text_size(id)
 			_fill_settings(m), Ui.GOLD if on else Ui.RAISED, Ui.INK if on else Ui.INK_LIGHT))
 	m.body.add_child(sizes)
+	m.body.add_child(Ui.text("Sounds", 14, Ui.DIM))
+	var loud := Ui.row([], 6)
+	for id: String in Sound.data().volumes:
+		var on: bool = Sound.volume() == id
+		loud.add_child(Ui.button(id.capitalize(), func() -> void:
+			Sound.set_volume(id)
+			Sound.play("collect")
+			_fill_settings(m), Ui.GOLD if on else Ui.RAISED, Ui.INK if on else Ui.INK_LIGHT))
+	m.body.add_child(loud)
 	var dev: bool = Saves.settings().get("dev", false)
 	m.body.add_child(Ui.button("Dev Mode: %s" % ("on" if dev else "off"), func() -> void:
 		Saves.set_setting("dev", not dev)
@@ -103,11 +113,23 @@ static func _fill_settings(m: Modal) -> void:
 				Game.speed = n
 				_fill_settings(m), Ui.GOLD if Game.speed == n else Ui.RAISED, Ui.INK if Game.speed == n else Ui.INK_LIGHT))
 		m.body.add_child(speeds)
+		m.body.add_child(Ui.button("Hear every sound", func() -> void: sounds(m)))
 		if Game.playing():
 			m.body.add_child(Ui.button("A Sapphire for every Pearl you have", func() -> void:
 				Game.act(func() -> void: Game.g.money = float(Game.g.money) * 5000.0)))
 	m.body.add_child(Ui.text("Version %s. The world comes from %s." % [ProjectSettings.get_setting("application/config/version"), "HusbandOutWorld and Vraki Atlas"], 13, Ui.DIM))
 	m.body.add_child(Ui.button("Close", func() -> void: m.close()))
+
+
+## Dev Mode's list: every sound, and when it plays.
+static func sounds(over: Node) -> Modal:
+	var m := Modal.open(over, [Ui.title("Sounds"), Ui.text("Press one to hear it, as loud as it is in the game.", 14, Ui.DIM)], true)
+	for id: String in Sound.data().sounds:
+		m.body.add_child(Ui.column([
+			Ui.button(id.capitalize(), func() -> void: Sound.hear(id)),
+			Ui.text(Sound.data().sounds[id]["for"], 13, Ui.DIM)], 2))
+	m.body.add_child(Ui.button("Close", func() -> void: m.close()))
+	return m
 
 
 # ---------------------------------------------------------------- achievements

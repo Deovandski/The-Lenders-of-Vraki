@@ -11,4 +11,13 @@ Drafted December 24, 2026, with the first playable version. **All proposed.**
 
 ## What stands in for real art
 
-The buildings, trees, pins and the icon are simple shapes drawn in code ([shop_art.gd](../../game/scripts/town/shop_art.gd)), so there is something to look at until Deovandski decides what a town looks like. There is no sound and no music yet.
+The buildings, trees, pins and the icon are simple shapes drawn in code ([shop_art.gd](../../game/scripts/town/shop_art.gd)), so there is something to look at until Deovandski decides what a town looks like.
+
+## Sound
+
+- **The sound effects are made in code** ([tools/sounds.ts](../../tools/sounds.ts)), 34 of them. Money is glass balls, the book is paper and pen, Forway is stamps and bells, and trouble is somebody at a wooden door. *(proposed)*
+- **What each one is for, how loud it is and how often it may play** is in [game/data/sounds.json](../../game/data/sounds.json). A loan that's ready or late makes a small sound at most every 12 and 20 seconds, and none while the steward is on. *(proposed)*
+- **They're quiet on purpose,** to sit under the music. In Sinoi the Fisherman he asked for them to be turned down twice.
+- **Settings has Off, Quiet, Normal and Loud.** Dev Mode lists every sound, to hear one at a time.
+- **No sound is the only sign of anything.** What it says is also on the screen.
+- **The music is Deovandski's (decided).** "I will generate music later." Nothing here writes music. A bus for it is ready, so it gets its own volume.
