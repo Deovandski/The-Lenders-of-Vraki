@@ -130,3 +130,22 @@ Claude had asked twelve questions, each with a pick (question 7 just asked if th
 > 12) Browser and mobile. Steamdeck nice to have, but mostly would be nice to push on steam as I want to play it there and get the achivements too.
 >
 > Everything else I agree wit hthe answer
+
+## 13:16, The last dates, the backers and the autosave
+
+Claude had asked:
+
+1. Perderhora: is 270 years old in 1039 right, with the PPs' circus raid in 1005?
+2. War against Bahyum: does it start in 815, with the uprising around 855?
+3. Sand Toll uprising: does it run from 1325 to 1335?
+4. A question about Sinoi's road events, not about this game.
+5. The faction backers: are the bonuses and catches good as drafted?
+6. Autosave: should the game save by itself at every council?
+
+> 1) Can you check the oldest reported wozefaries?  I think that's fine as he is a weird humanoid
+>
+> 2) that tracks
+> 3) ok!
+> 4) seems fair
+> 5) approved! Make sure all of that is editable and review-able on the atlas website.
+> 6) yep!

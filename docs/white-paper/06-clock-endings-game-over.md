@@ -81,6 +81,6 @@ Losing a backer, or skipping town with too much ire, is only a setback. The next
 **A game over is final (decided).** Deovandski: "actual gameover. We will let them save as many times as they want. Like Skyrim."
 
 - **Players save whenever they like, as often as they like,** and load an older save after a loss. Nothing is taken back for them.
-- *Proposed:* the game also saves by itself at each council, so someone who never saves loses half an hour and not 70 hours.
+- **The game also saves by itself at every council,** so someone who never saves loses about half an hour and not 70 hours. (How often a council comes is still a proposal, above.)
 - *Proposed:* it warns clearly before the last signature or a missed Forway payment, so a loss is never a surprise.
 - *Proposed:* a brand new game keeps something small, such as an heirloom or a new backer.
