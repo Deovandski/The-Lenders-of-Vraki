@@ -3,7 +3,8 @@
 This repository was built with an AI assistant, **Claude** (by Anthropic), working from Deovandski's originals and direction. This page says plainly which parts are human work, which parts the AI wrote, and how the two fit together. Keep it up to date as the project grows.
 
 ## The short version
-- **The ideas and the originals are human-made.** _(Say what they are: the story, the art, the 2017 code, the design files…)_ They are Deovandski Skibinski Junior's _(and name any artists)_.
+- **The game's idea and the world it lives in are human-made.** They are Deovandski Skibinski Junior's: the concept, every decision marked "decided" in the [white paper](docs/white-paper/README.md), and the #HusbandOutWorld series with its World Lore.
+- **The white paper is written by the AI, from his direction.** Claude did the research on other games, drafted the proposals (backers, bonuses, endings, faction dates, new factions) and wrote the chapters. Proposals are marked as such until he rules on them. His own words are quoted as he wrote or dictated them.
 - **No AI-generated images.** _(Keep this line only if it stays true.)_
 - **Some things are AI-written, and they're labeled.** The website's code and its own text (menus, buttons, help), the build and translation tools, and the docs. _(List anything else.)_
 - **The translations are AI-written, and every translated page says so.** The website is offered in Chinese, Japanese, Portuguese, Spanish, Arabic, Korean, Malay, Thai, German, Vietnamese, Italian, French, Hindi and Indonesian. Claude translated the English ahead of time (not machine translation on the fly), following the author's rules: names are written by sound, never translated. Each translated page carries a banner saying it was AI-translated from the original, with a link to the English. English is the source; if a translation and the English disagree, the English wins.
@@ -22,9 +23,10 @@ Modeled on the questions in IBM's [AI Attribution Toolkit](https://www.research.
 
 | Path | Where it comes from | What the AI did |
 |---|---|---|
+| [docs/white-paper/](docs/white-paper) | Deovandski's concept, decisions and messages; the World Lore of [HusbandOutWorld](https://github.com/Deovandski/HusbandOutWorld). | Researched and written by the AI, proposals included. The [research note in his own words](docs/white-paper/research/2026-12-24-direction-in-his-own-words.md) is his text, with headings by the AI. |
 | [src/](src) | _(the author's content and design choices)_ | Designed and coded the layout, components, pages, the Settings menu (Language, Text size) and the styles. The site's own interface text is AI-written. |
 | [tools/](tools) | `i18n.ts` is a TypeScript port of [HusbandOutWorld's](https://github.com/Deovandski/HusbandOutWorld) `tools/i18n.py`. | Written by the AI. |
-| [assets/](assets) | The README banner, supplied by Deovandski. | Converted from PNG to JPEG by the AI (same size, metadata removed); the picture is unchanged. |
+| [assets/](assets) | The template's README banner, supplied by Deovandski (not used here yet). | Converted from PNG to JPEG by the AI (same size, metadata removed); the picture is unchanged. |
 | [public/icons/](public/icons) | Placeholders rendered from `public/icon.svg`. | Converted to app icons by the AI. Replace them with the project's own. |
 | [public/link-preview.jpg](public/link-preview.jpg) | A placeholder made from `public/icon.svg` with `tools/link-preview.html`. | Laid out by the AI in HTML and CSS. Replace it with the project's own. |
 | [content/i18n](content/i18n) | The website's English. | **Translated by the AI**, segment by segment. Name spellings in each `glossary.json` follow the author's rule (by sound, never translated) and match HusbandOutWorld's. |
