@@ -5,7 +5,7 @@ Recorded December 24, 2026 from Deovandski.
 ## The plan (decided)
 
 1. **Foundation first.** The research, the lore and the decisions are gathered here until they make one paper. Deovandski: "we're just trying to build the foundation so that once we get all that figured out, we can just get one research paper done."
-2. **Then a new project builds the game.** "And then I'm going to create a new project, and that's going to be cranking out the game itself." Nothing in this repository is the game yet.
+2. **Then a new project builds the game.** "And then I'm going to create a new project, and that's going to be cranking out the game itself." *Later the same day he asked for it to start [in this repository](research/2026-12-24-start-building.md), so an early playable version is in [game/](../../game/).*
 3. **The paper keeps growing** as the research goes on, in the format of [Sinoi the Fisherman's](https://github.com/Deovandski/Sinoi-the-fisherman/tree/main/docs/white-paper).
 
 ## What has to be settled first *(proposed order)*

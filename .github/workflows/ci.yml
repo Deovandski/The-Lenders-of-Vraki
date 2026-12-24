@@ -113,11 +113,15 @@ jobs:
       - name: Download Godot, checked against tools/godot.sha512
         if: steps.project.outputs.found == 'true' && steps.godot-cache.outputs.cache-hit != 'true'
         run: node tools/godot.ts
-      - name: The Godot project imports
+      # The map, zones, factions and layouts live in HusbandOutWorld and vraki-atlas; this gathers their newest version.
+      - name: Gather the world
         if: steps.project.outputs.found == 'true'
-        env:
-          PROJECT_DIR: ${{ steps.project.outputs.dir }}
-        run: ~/godot/godot --headless --path "$PROJECT_DIR" --import
+        run: |
+          npm ci
+          node tools/world.ts
+      - name: The Godot project imports, and the game's tests pass
+        if: steps.project.outputs.found == 'true'
+        run: node tools/game-tests.ts
 
   white-paper:
     name: White paper (ideas log, links and backers)

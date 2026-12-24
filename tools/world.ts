@@ -1,0 +1,178 @@
+// Gathers the world the game is played on into game/world/ (never committed). Run it before opening or exporting the
+// game; CI and the Website workflow do.
+//
+//   node tools/world.ts                             the newest commits on GitHub
+//   node tools/world.ts --lore ../HusbandOutWorld   a clone on this computer, as it is right now
+//   node tools/world.ts --atlas ../vraki-atlas      the same for the drafts (city layouts, faction history)
+//
+// This repository never keeps a second copy of the map, the zones or the city layouts (CLAUDE.md, "The white paper"),
+// so a border, a town or a layout that Deovandski changes is in the game at its next build:
+//   map.webp       the map's picture without names, from HusbandOutWorld (the original in Legacy/ is only read)
+//   zones.png      which zone each spot is in: the grey of a pixel is the zone's place in world.json's list, plus one
+//   world.json     the zones, the towns (cities and villages) and the roads, cut down to what the game reads
+//   factions.json  who holds which ground and when, and what happened, from vraki-atlas's drafts/factions.json
+//   layouts.json   the city and village layouts, from vraki-atlas's drafts/layouts/
+//   backers.json   data/backers.json of this repository, unchanged
+//   index.json     which commits all of it came from
+import { execFileSync } from 'node:child_process';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import sharp from 'sharp';
+
+type Point = [number, number];
+interface Zone { id: string; name: string; region: string; kind: string; economy: string[]; label: Point; shapes: Point[][] }
+interface Place { id: string; name: string; kind: string; x: number; y: number; pop?: number; ruins?: boolean }
+interface Shape { kind: string; points: Point[]; closed: boolean; from: number | null; to: number | null; width?: number }
+interface Layout { id: string; frame: { space: string; bounds: number[] }; ground: Shape[]; ways: Shape[]; walls: Shape[]; districts: Shape[]; buildings: Shape[] }
+interface Hold { faction: string; ground: string; years: Point[] }
+interface FactionEvent { faction: string; year: number | null; basis: string; text: string }
+
+const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
+const OUT = path.join(ROOT, 'game', 'world');
+const LORE = 'Deovandski/HusbandOutWorld', ATLAS = 'Deovandski/vraki-atlas';
+/** One pixel of zones.png is this many of the map's. */
+const ZONE_STEP = 4;
+/** How near salt water a town has to be, in the map's pixels, to count as on the coast. */
+const COAST = 45;
+
+const args = process.argv.slice(2);
+const value = (name: string): string | undefined => (args.includes(name) ? args[args.indexOf(name) + 1] : undefined);
+const git = (...words: string[]): string => execFileSync('git', words, { encoding: 'utf8' }).trim();
+const round = (n: number): number => Math.round(n * 10) / 10;
+
+/** A repository's files: a clone on this computer, or the newest commit on GitHub. */
+async function source(repo: string, local: string | undefined): Promise<{ commit: string; read: (file: string) => Promise<Buffer> }> {
+  if (local) return { commit: git('-C', local, 'rev-parse', 'HEAD'), read: async (file) => fs.readFileSync(path.join(local, file)) };
+  const commit = git('ls-remote', `https://github.com/${repo}`, 'refs/heads/main').split(/\s/)[0];
+  return {
+    commit,
+    read: async (file) => {
+      const res = await fetch(`https://raw.githubusercontent.com/${repo}/${commit}/${file.split('/').map(encodeURIComponent).join('/')}`);
+      if (!res.ok) throw new Error(`${repo} ${file}: ${res.status} ${res.statusText}`);
+      return Buffer.from(await res.arrayBuffer());
+    },
+  };
+}
+
+/** vraki-atlas's drafts/ folder: from a clone, or a small clone of only that folder. */
+function atlasDrafts(): { commit: string; dir: string; done: () => void } {
+  const local = value('--atlas');
+  if (local) return { commit: git('-C', local, 'rev-parse', 'HEAD'), dir: path.join(local, 'drafts'), done: () => {} };
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'vraki-atlas-'));
+  git('clone', '-q', '--depth', '1', '--filter=blob:none', '--sparse', `https://github.com/${ATLAS}`, tmp);
+  git('-C', tmp, 'sparse-checkout', 'set', 'drafts');
+  return { commit: git('-C', tmp, 'rev-parse', 'HEAD'), dir: path.join(tmp, 'drafts'), done: () => fs.rmSync(tmp, { recursive: true, force: true }) };
+}
+
+/** Is the point inside the rings (the outline, then its holes and other pieces)? */
+function inside([x, y]: Point, rings: Point[][]): boolean {
+  let hit = false;
+  for (const ring of rings) {
+    for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+      const [ax, ay] = ring[i], [bx, by] = ring[j];
+      if (ay > y !== by > y && x < ((bx - ax) * (y - ay)) / (by - ay) + ax) hit = !hit;
+    }
+  }
+  return hit;
+}
+
+/** Every zone painted into one small grey picture, row by row. */
+function paintZones(zones: Zone[], width: number, height: number): Buffer {
+  const out = Buffer.alloc(width * height);
+  zones.forEach((zone, n) => {
+    for (let row = 0; row < height; row++) {
+      const y = (row + 0.5) * ZONE_STEP, cuts: number[] = [];
+      for (const ring of zone.shapes) {
+        for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+          const [ax, ay] = ring[i], [bx, by] = ring[j];
+          if (ay > y !== by > y) cuts.push(((bx - ax) * (y - ay)) / (by - ay) + ax);
+        }
+      }
+      cuts.sort((a, b) => a - b);
+      for (let i = 0; i + 1 < cuts.length; i += 2) {
+        const from = Math.max(0, Math.ceil(cuts[i] / ZONE_STEP - 0.5)), to = Math.min(width - 1, Math.floor(cuts[i + 1] / ZONE_STEP - 0.5));
+        for (let col = from; col <= to; col++) out[row * width + col] = n + 1;
+      }
+    }
+  });
+  return out;
+}
+
+const shape = (s: Shape): object => ({ kind: s.kind, points: s.points.map(([x, y]) => [round(x), round(y)]), closed: s.closed, from: s.from, to: s.to, ...(s.width ? { width: s.width } : {}) });
+
+const lore = await source(LORE, value('--lore'));
+const [mapFile, zonesFile] = await Promise.all([lore.read('content/world-map.json'), lore.read('content/zones.json')]);
+const map = JSON.parse(mapFile.toString('utf8')) as { size: Point; scale: { km_per_px: number }; pictures: { plain: string }; places: Place[]; circles: { id: number; x: number; y: number }[]; routes: { from: string; to: string; ids: number[] }[]; economy: { id: string; name: string; color: string }[] };
+const zones = (JSON.parse(zonesFile.toString('utf8')) as { zones: Zone[] }).zones;
+if (zones.length > 60) throw new Error(`${zones.length} zones: the map's shader (game/shaders/zones.gdshader) has room for 60`);
+
+fs.rmSync(OUT, { recursive: true, force: true });
+fs.mkdirSync(OUT, { recursive: true });
+
+// Towns: the cities and villages, each with its zone and whether the sea is close.
+const [w, h] = map.size;
+const gridW = Math.round(w / ZONE_STEP), gridH = Math.round(h / ZONE_STEP);
+const grid = paintZones(zones, gridW, gridH);
+const salt = new Set(zones.flatMap((z, i) => (z.kind === 'salt' ? [i + 1] : [])));
+function coast(x: number, y: number): boolean {
+  const r = Math.ceil(COAST / ZONE_STEP), cx = Math.floor(x / ZONE_STEP), cy = Math.floor(y / ZONE_STEP);
+  for (let dy = -r; dy <= r; dy++) for (let dx = -r; dx <= r; dx++) {
+    const px = cx + dx, py = cy + dy;
+    if (dx * dx + dy * dy <= r * r && px >= 0 && py >= 0 && px < gridW && py < gridH && salt.has(grid[py * gridW + px])) return true;
+  }
+  return false;
+}
+const towns = map.places.filter((p) => p.kind === 'city' || p.kind === 'village').map((p) => {
+  const zone = zones.find((z) => inside([p.x, p.y], z.shapes));
+  if (!zone) console.warn(`::warning::${p.id} (${p.x}, ${p.y}) is in no zone.`);
+  return { id: p.id, name: p.name, kind: p.kind, x: p.x, y: p.y, pop: p.pop ?? 0, ruins: p.ruins ?? false, zone: zone?.id ?? '', economy: zone?.economy ?? [], coast: coast(p.x, p.y) };
+}).sort((a, b) => a.id.localeCompare(b.id));
+
+const circles = new Map(map.circles.map((c) => [c.id, [c.x, c.y] as Point]));
+const at = new Map(map.places.map((p) => [p.id, [p.x, p.y] as Point]));
+const roads = map.routes.filter((r) => at.has(r.from) && at.has(r.to)).map((r) => {
+  const [a, b] = [at.get(r.from)!, at.get(r.to)!];
+  const between = r.ids.flatMap((id) => (circles.has(id) ? [circles.get(id)!] : []));
+  const far = (p: Point | undefined, q: Point): number => (p ? Math.hypot(p[0] - q[0], p[1] - q[1]) : 0);
+  if (far(between[0], a) > far(between.at(-1), a)) between.reverse();
+  return { from: r.from, to: r.to, points: [a, ...between, b] };
+});
+const world = {
+  size: map.size, km_per_px: map.scale.km_per_px, zone_step: ZONE_STEP,
+  regions: map.economy,
+  zones: zones.map((z) => ({ id: z.id, name: z.name, region: z.region, kind: z.kind, economy: z.economy, label: z.label })),
+  towns, roads,
+};
+fs.writeFileSync(path.join(OUT, 'world.json'), JSON.stringify(world));
+await sharp(grid, { raw: { width: gridW, height: gridH, channels: 1 } }).png().toFile(path.join(OUT, 'zones.png'));
+await sharp(await lore.read(map.pictures.plain)).flatten({ background: '#3f62a0' }).webp({ quality: 80 }).toFile(path.join(OUT, 'map.webp'));
+// Smaller copies of the picture, so the map doesn't shimmer when it's zoomed out. Godot fills in the rest of the file.
+fs.writeFileSync(path.join(OUT, 'map.webp.import'), '[remap]\n\nimporter="texture"\ntype="CompressedTexture2D"\n\n[deps]\n\nsource_file="res://world/map.webp"\n\n[params]\n\ncompress/mode=1\ncompress/lossy_quality=0.85\nmipmaps/generate=true\n');
+
+// The faction history and the layouts.
+const atlas = atlasDrafts();
+/** The history's notes to us ("The heist is written; the year is approved.") aren't news anyone in Vraki would tell. */
+const spoken = (text: string): string => text.replace(/ [^.]*; the years? (?:is|are) approved\./g, '').replace(/ \(The notes [^)]*\)/g, '');
+const factions = JSON.parse(fs.readFileSync(path.join(atlas.dir, 'factions.json'), 'utf8')) as { factions: { id: string; name: string; color: string; ruling: string; about: string }[]; holds: Hold[]; events: FactionEvent[]; world: { year: number; text: string }[] };
+const kept = new Set(factions.factions.filter((f) => f.ruling === 'approved').map((f) => f.id));
+fs.writeFileSync(path.join(OUT, 'factions.json'), JSON.stringify({
+  factions: factions.factions.filter((f) => kept.has(f.id)).map(({ id, name, color, about }) => ({ id, name, color, about })),
+  holds: factions.holds.filter((x) => kept.has(x.faction)).map(({ faction, ground, years }) => ({ faction, ground, years })),
+  // What still waits for Deovandski's word stays out of the game.
+  events: factions.events.filter((e) => e.year !== null && e.basis !== 'proposed' && kept.has(e.faction)).map(({ faction, year, text }) => ({ faction, year, text: spoken(text) })),
+  world: factions.world.map(({ year, text }) => ({ year, text })),
+}));
+const layouts: Record<string, object> = {};
+for (const town of towns) {
+  const file = path.join(atlas.dir, 'layouts', `${town.id}.json`);
+  if (!fs.existsSync(file)) { console.warn(`::warning::${town.id} has no layout yet: the game draws a plain street.`); continue; }
+  const l = JSON.parse(fs.readFileSync(file, 'utf8')) as Layout;
+  layouts[town.id] = { bounds: l.frame.bounds, ground: l.ground.map(shape), ways: l.ways.map(shape), walls: l.walls.map(shape), buildings: l.buildings.map(shape) };
+}
+fs.writeFileSync(path.join(OUT, 'layouts.json'), JSON.stringify(layouts));
+fs.copyFileSync(path.join(ROOT, 'data', 'backers.json'), path.join(OUT, 'backers.json'));
+fs.writeFileSync(path.join(OUT, 'index.json'), `${JSON.stringify({ lore: lore.commit, atlas: atlas.commit }, null, 1)}\n`);
+atlas.done();
+console.log(`game/world/: HusbandOutWorld ${lore.commit.slice(0, 7)} and vraki-atlas ${atlas.commit.slice(0, 7)}: ${zones.length} zones, ${towns.length} towns, ${roads.length} roads, ${Object.keys(layouts).length} layouts, ${kept.size} factions.`);

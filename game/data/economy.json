@@ -1,0 +1,56 @@
+{
+	"_about": [
+		"How lending works. Every number that isn't marked Lore is Game: a first guess by Claude, tuned with tests/full_run.gd, and free to change.",
+		"Lore (World Lore, Embassies & Guilds > Banking Services): a loan runs 30 days and grows every day; Forway asks 3% a day; sharks 4% to 5.5% by region; another month costs a fifth of what is owed, then two fifths, three fifths and four fifths; seized belongings count at half their worth.",
+		"'terms': 'rate' a day (0 means the region's own shark rate), 'size' how much of a shop's usual loan people dare to take, 'pays' the share who pay on time in a calm town, 'by_itself' true when people bring the money to the office with nobody sent for it, 'extensions' how many extra months they may buy (-1 is no limit), 'standing' where the family's name drifts to (100 is fair, -100 a shark), by 'standing_drift' a month.",
+		"'towns': a town has a set number of borrowers and a loan size it can carry (white paper 01, 'The money math'). Both come from its population on the world map; a village has none there, so 'village_pop' stands in.",
+		"'office': each level opens a borrower until the town is full and makes loans bigger ('per_level', and 'double_at' doubles them). 'cost' grows by 'cost_growth' a level; opening costs more with every office ('open_growth') and with distance.",
+		"'strain' is how deep a town is in debt, as a share of what it earns. At 50% Forway sends a battalion (Lore, the Prosperity Treaty, Section #5): the office is lost for 'closed_years'. 'gain' turns profit past 'free' into strain, spread over the town's borrowers; 'recovers' a day.",
+		"'loyalty' (0 to 1) grows where loans are fair and makes them bigger.",
+		"'late': a late loan keeps growing up to 'most' times what was owed on the day, and the borrower flees after 'flees_after' days. 'knock' is the share of the debt one knock on the door brings in.",
+		"'renown' is what the family name is worth: every next generation lends more, by the square root of everything ever earned, so doubling it takes four times the earnings (Realm Grinder's pace, white paper 01)."
+	],
+	"loan_days": 30,
+	"terms": {
+		"fair": {"rate": 0.01, "size": 2.0, "pays": 0.97, "by_itself": true, "extensions": 1, "standing": 100},
+		"neutral": {"rate": 0.03, "size": 1.0, "pays": 0.88, "by_itself": false, "extensions": 1, "standing": 0},
+		"shark": {"rate": 0.0, "size": 0.9, "pays": 0.62, "by_itself": false, "extensions": -1, "standing": -100}
+	},
+	"extension_share": [0.2, 0.4, 0.6, 0.8],
+	"extension_chance": [0.85, 0.7, 0.5, 0.35],
+	"seize_share": 0.5,
+	"towns": {
+		"village_pop": 400,
+		"size": 40,
+		"size_power": 0.35,
+		"borrowers": 2.6,
+		"borrowers_per_doubling": 1.0,
+		"most_borrowers": 12
+	},
+	"office": {
+		"first_borrowers": 2,
+		"per_level": 0.25,
+		"double_at": [10, 20, 30, 40, 50],
+		"village_levels": 20,
+		"city_levels": 50,
+		"cost": 260,
+		"cost_growth": 1.6,
+		"open": 420,
+		"open_growth": 1.32,
+		"distance": 1200,
+		"clerk": 3.0,
+		"clerk_wage": 0.08
+	},
+	"strain": {"most": 50, "gain": 0.55, "free": 1.0, "recovers": 0.008, "worries_at": 30, "thrives_under": 8, "closed_years": 10},
+	"standing_drift": 0.012,
+	"loyalty": {"most": 1.0, "per_loan": 0.012, "loses": 0.04, "size": 1.5},
+	"late": {"most": 1.5, "flees_after": 90, "shut_days": 240, "knock": 0.25, "knock_ire": 0.25, "hand_bonus": 1.0, "seize_ire": 6.0, "seize_strain": 4.0, "rival_after": 45, "rival_chance": 0.25, "rival_days": 365, "rival_pays": 0.4},
+	"away": 1.0,
+	"steward": 0.8,
+	"start_money": 700,
+	"inherit": 0.5,
+	"inherit_levels": 0.85,
+	"guild_fee": 5000,
+	"renown": {"per": 1000000, "worth": 0.1},
+	"ground_bonus": 0.2
+}

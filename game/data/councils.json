@@ -1,0 +1,46 @@
+{
+	"_about": [
+		"The council every five years: the clock stops, Forway's bill is settled, and one question about the house is answered. Proposed, and all Game.",
+		"An event with a 'year' comes at the first council on or after it, once. The others are drawn at random; 'needs', 'effects' and 'safe' work as in gatherings.json, and 'safe' is what a steward picks."
+	],
+	"events": [
+		{"id": "essential-goods", "year": 705, "title": "Forway takes over bread", "text": "A ninth section was added to the treaty: Forway now manages the goods nobody can live without. The small traders who sold them all need money, and they need it today.", "options": [
+			{"label": "Lend to the traders kindly", "note": "Towns grow loyal. A little ire goes away.", "safe": true, "effects": {"loyalty": 0.15, "ire": -10, "standing": 8}},
+			{"label": "Lend to them while they panic", "note": "Loans are a quarter bigger for five years. Ire goes up everywhere.", "effects": {"mod": {"size": 1.25, "years": 5}, "ire": 12, "standing": -8}},
+			{"label": "Buy their empty shops", "note": "Costs a fifth of your money. Offices open at half the price for five years.", "effects": {"money_share": -0.2, "mod": {"open": 0.5, "years": 5}}}]},
+		{"id": "expand", "title": "Where the house grows next", "text": "The family sits down with the map. There are more towns on it than chairs in the room.", "options": [
+			{"label": "New towns", "note": "Offices are a third cheaper to open for five years.", "effects": {"mod": {"open": 0.67, "years": 5}}},
+			{"label": "Deeper in the towns we have", "note": "Improving an office is a third cheaper for five years.", "effects": {"mod": {"level": 0.67, "years": 5}}},
+			{"label": "Nowhere. Fix the roof", "note": "Ire falls, and towns breathe.", "safe": true, "effects": {"ire": -8, "strain": -4}}]},
+		{"id": "book-or-door", "title": "The book or the door", "text": "The collectors say the money is at the door. The clerks say it's in the book. They've stopped having lunch together.", "options": [
+			{"label": "Back the clerks", "note": "A quarter fewer borrowers miss the day for five years.", "safe": true, "effects": {"mod": {"unpaid": 0.75, "years": 5}}},
+			{"label": "Back the collectors", "note": "Knocking brings in half as much again for five years. Ire goes up.", "effects": {"mod": {"hand": 1.5, "years": 5}, "ire": 8, "standing": -4}}]},
+		{"id": "drought", "title": "The wells are low", "text": "Three regions report the same thing in three different handwritings. People will borrow for water.", "options": [
+			{"label": "Stop the clock on their debts", "note": "Late loans are forgiven. Towns climb out of debt.", "safe": true, "effects": {"forgive_late": true, "strain": -10, "loyalty": 0.08, "standing": 8}},
+			{"label": "Lend for buckets", "note": "Loans are a fifth bigger for five years. Towns sink deeper.", "effects": {"mod": {"size": 1.2, "years": 5}, "strain": 6, "standing": -6}}]},
+		{"id": "grant", "title": "The trade grants are renewed", "text": "Every five years Forway hands out who may sell what. A signature in the right place would help your borrowers.", "options": [
+			{"label": "Help them apply", "note": "Costs a fifth of last year's earnings. Loans are 15% bigger for five years.", "effects": {"earn_share": -0.2, "mod": {"size": 1.15, "years": 5}, "loyalty": 0.05}},
+			{"label": "Stay out of it", "note": "Nothing changes.", "safe": true, "effects": {}}]},
+		{"id": "court", "title": "Near equal value", "text": "A contract only holds if it has near equal value for both sides. A borrower has read that sentence out loud, in court, twice.", "needs": {"shark": true}, "options": [
+			{"label": "Settle", "note": "Costs a tenth of your money. Ire falls everywhere.", "safe": true, "effects": {"money_share": -0.1, "ire": -20}},
+			{"label": "Fight it", "note": "You win the case and lose the room. Ire goes up.", "effects": {"ire": 15, "standing": -6}}]},
+		{"id": "adventurers", "title": "Adventurers at the door", "text": "They have a quest, a map, and no money for rope. They offer you a part of whatever is at the end of it.", "options": [
+			{"label": "Pay for the rope", "note": "Costs a tenth of your money. Two in five come back rich, with three times that.", "effects": {"money_share": -0.1, "gamble": {"chance": 0.4, "earn": 3.0, "won": "The adventurers came back, one short, with a chest. Your part was as good as they said.", "lost": "The adventurers' rope came back. That's all that did."}}},
+			{"label": "Wish them luck", "note": "It's free.", "safe": true, "effects": {}}]},
+		{"id": "deserted", "title": "Boarded windows", "text": "A traveller asks what happened to the towns you lend in. The office is very nice, the traveller says. It's the rest.", "needs": {"strained": true}, "options": [
+			{"label": "Tear up the worst contracts", "note": "Costs a tenth of your money. Towns climb far out of debt.", "safe": true, "effects": {"money_share": -0.1, "strain": -18, "loyalty": 0.05, "standing": 8}},
+			{"label": "Paint the office", "note": "Nothing else changes.", "effects": {"standing": -4}}]},
+		{"id": "heirloom", "title": "What the heir wants", "text": "The one who comes after you has opinions, and has started to say them at dinner.", "options": [
+			{"label": "Teach the heir the book", "note": "The next heir inherits a tenth more.", "safe": true, "effects": {"mod": {"inherit": 0.1, "years": 30}}},
+			{"label": "Send the heir out to collect", "note": "Knocking brings in 40% more for ten years.", "effects": {"mod": {"hand": 1.4, "years": 10}, "standing": -2}}]},
+		{"id": "good-name", "title": "People say please", "text": "Your borrowers have begun to send their children to you with their first pearl, to keep it safe.", "needs": {"fair": true}, "options": [
+			{"label": "Keep every one of them safe", "note": "Towns grow very loyal.", "safe": true, "effects": {"loyalty": 0.2, "standing": 6}},
+			{"label": "Lend the pearls out", "note": "Loans are 15% bigger for five years.", "effects": {"mod": {"size": 1.15, "years": 5}, "standing": -4}}]},
+		{"id": "embassy-friend", "title": "A friend at the embassy", "text": "Your friend at the embassy has a new desk, closer to the window, and to the bills.", "options": [
+			{"label": "Congratulate the friend properly", "note": "Costs a tenth of last year's earnings. Forway's bill is a fifth smaller for five years.", "effects": {"earn_share": -0.1, "mod": {"bill": 0.8, "years": 5}}},
+			{"label": "Send flowers", "note": "Ire falls a little.", "safe": true, "effects": {"ire": -6}}]},
+		{"id": "rumour", "title": "A rumour about the money", "text": "People say your cellar is empty. People are standing outside the office, waiting to see if people are right.", "options": [
+			{"label": "Open the cellar and let them look", "note": "Towns grow loyal. Thieves look too: a twentieth of your money goes missing.", "safe": true, "effects": {"money_share": -0.05, "loyalty": 0.1}},
+			{"label": "Lock the door", "note": "Loans are a tenth smaller for five years.", "effects": {"mod": {"size": 0.9, "years": 5}}}]}
+	]
+}

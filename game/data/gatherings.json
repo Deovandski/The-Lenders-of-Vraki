@@ -1,0 +1,57 @@
+{
+	"_about": [
+		"The smaller choice every year, when kings and city representatives gather at the Forway Palace in Paulin (Lore, the Prosperity Treaty, Section #7). Proposed, and all Game: nobody named here is canon.",
+		"It never stops the clock. An answer nobody gave by the next gathering is the one marked 'safe'.",
+		"'from' and 'to' are years, 'needs' what has to be true (scripts/sim/choices.gd: min_towns, min_ire, max_ire, late, shark, fair). 'effects' are what an option does, with the names in the same script."
+	],
+	"events": [
+		{"id": "seat", "title": "A seat at the back", "text": "The palace still has a bench free. Merchants on it hear things a year early.", "options": [
+			{"label": "Buy the seat", "note": "Costs a tenth of last year's earnings. Offices open 25% cheaper for two years.", "effects": {"earn_share": -0.1, "mod": {"open": 0.75, "years": 2}}},
+			{"label": "Listen from the street", "note": "Nothing changes.", "safe": true, "effects": {}}]},
+		{"id": "harvest", "title": "A bad year for gyut", "text": "The berries were small and the days were long. Half your borrowers ask to be let off a little.", "options": [
+			{"label": "Let them off", "note": "Late loans are forgiven, and towns remember it.", "safe": true, "effects": {"forgive_late": true, "loyalty": 0.05, "standing": 4}},
+			{"label": "A deal is a deal", "note": "Loans are 15% bigger this year. Ire goes up.", "effects": {"mod": {"size": 1.15, "years": 1}, "ire": 6, "standing": -4}}]},
+		{"id": "badge-check", "title": "Badge check", "text": "Forway counts badges this month. Somebody at the embassy asks if you'd like to be counted last.", "options": [
+			{"label": "Be counted first", "note": "Ire falls a little.", "safe": true, "effects": {"ire": -6}},
+			{"label": "Pay to be last", "note": "Costs a twentieth of last year's earnings. Forway's next bill is a tenth smaller.", "effects": {"earn_share": -0.05, "due_share": -0.1}}]},
+		{"id": "printing-press", "title": "The press is stuck again", "text": "The printers can't make contracts until somebody pays for a new roller.", "options": [
+			{"label": "Pay for the roller", "note": "Costs a tenth of last year's earnings. Loans are a fifth bigger for two years.", "effects": {"earn_share": -0.1, "mod": {"size": 1.2, "years": 2}}},
+			{"label": "Write by hand", "note": "Slower, but free.", "safe": true, "effects": {"mod": {"size": 0.97, "years": 1}}}]},
+		{"id": "song", "title": "They wrote a song about you", "text": "It rhymes your name with something you'd rather not repeat. Every tavern on the road knows it.", "needs": {"shark": true}, "options": [
+			{"label": "Buy a round and sing along", "note": "Costs a twentieth of last year's earnings. Ire falls.", "safe": true, "effects": {"earn_share": -0.05, "ire": -10}},
+			{"label": "Find the singer", "note": "Knocking brings in half as much again for a year. Ire goes up.", "effects": {"mod": {"hand": 1.5, "years": 1}, "ire": 8, "standing": -3}}]},
+		{"id": "school", "title": "A school without a roof", "text": "One of your towns asks if the lender with the nicest office could help with the roof.", "options": [
+			{"label": "Pay for the roof", "note": "Costs a tenth of last year's earnings. Every town grows more loyal.", "effects": {"earn_share": -0.1, "loyalty": 0.12, "strain": -3, "standing": 6}},
+			{"label": "Offer a loan for it", "note": "A small profit now, and some muttering.", "safe": true, "effects": {"earn_share": 0.03, "ire": 2}}]},
+		{"id": "cap", "title": "Somebody says the word cap", "text": "A city representative wants to limit what a lender may ask. The vote is close, and the hallway is full of lenders.", "needs": {"shark": true}, "options": [
+			{"label": "Buy lunch for the hallway", "note": "Costs a tenth of last year's earnings. The vote fails.", "effects": {"earn_share": -0.1, "standing": -4}},
+			{"label": "Let it pass", "note": "Loans are a tenth smaller for two years. Ire falls.", "safe": true, "effects": {"mod": {"size": 0.9, "years": 2}, "ire": -12}}]},
+		{"id": "clerk-raise", "title": "The clerks want a raise", "text": "They've written it down, in three copies, with a very good argument on page two.", "needs": {"min_towns": 3}, "options": [
+			{"label": "Read page two", "note": "Costs a twentieth of last year's earnings. Fewer borrowers miss the day for two years.", "safe": true, "effects": {"earn_share": -0.05, "mod": {"unpaid": 0.8, "years": 2}}},
+			{"label": "File it", "note": "More borrowers miss the day this year.", "effects": {"mod": {"unpaid": 1.25, "years": 1}}}]},
+		{"id": "wedding", "title": "A borrower's wedding", "text": "You're invited. It's not clear if that's because they like you or because they owe you.", "options": [
+			{"label": "Bring a gift", "note": "Costs a little. Towns grow more loyal.", "safe": true, "effects": {"earn_share": -0.02, "loyalty": 0.04, "standing": 2}},
+			{"label": "Bring the contract", "note": "One awkward evening, one good week of payments.", "effects": {"earn_share": 0.05, "ire": 4, "standing": -3}}]},
+		{"id": "road", "title": "The road is mud", "text": "The carts are stuck between two of your offices. Forway will fix it in five years, it says, as it said five years ago.", "needs": {"min_towns": 2}, "options": [
+			{"label": "Pay for stones", "note": "Costs a tenth of last year's earnings. Offices are 30% cheaper to open for three years.", "effects": {"earn_share": -0.1, "mod": {"open": 0.7, "years": 3}, "loyalty": 0.02}},
+			{"label": "Walk around it", "note": "Nothing changes.", "safe": true, "effects": {}}]},
+		{"id": "widow", "title": "An old contract", "text": "A widow brings a paper your grandfather signed. The debt was paid twice, by mistake.", "options": [
+			{"label": "Pay it back", "note": "Costs a twentieth of last year's earnings. Word gets around, the good kind.", "safe": true, "effects": {"earn_share": -0.05, "ire": -8, "loyalty": 0.05, "standing": 5}},
+			{"label": "Say the ink has faded", "note": "Nothing to pay. Ire goes up.", "effects": {"ire": 5, "standing": -5}}]},
+		{"id": "auditor", "title": "An auditor with a small notebook", "text": "Every time you say a number, the auditor writes down two.", "needs": {"min_ire": 40}, "options": [
+			{"label": "Open every drawer", "note": "Forway's next bill is a tenth bigger. Ire falls.", "safe": true, "effects": {"due_share": 0.1, "ire": -12}},
+			{"label": "Lose the key", "note": "Ire goes up.", "effects": {"ire": 8}}]},
+		{"id": "thieves", "title": "Somebody dug a tunnel", "text": "It ends under the money. They'd got the wrong wall by one hand's width.", "options": [
+			{"label": "Brick it up and hire a guard", "note": "Costs a twentieth of last year's earnings.", "safe": true, "effects": {"earn_share": -0.05}},
+			{"label": "Offer them work", "note": "Knocking brings in 30% more for two years. Ire goes up.", "effects": {"mod": {"hand": 1.3, "years": 2}, "ire": 6, "standing": -2}}]},
+		{"id": "quiet-year", "title": "Nothing happened", "text": "Everyone at the gathering agrees that nothing happened. They discuss it for four days.", "options": [
+			{"label": "Send your regards", "note": "Ire falls a little.", "safe": true, "effects": {"ire": -3}},
+			{"label": "Use the quiet", "note": "Towns are 10% quicker to borrow this year.", "effects": {"mod": {"size": 1.1, "years": 1}, "ire": 2}}]},
+		{"id": "price-of-cheese", "title": "The price of everything", "text": "Everything costs one pearl more than last year, and everyone has decided it's the lenders.", "options": [
+			{"label": "Lower your fees for a season", "note": "Loans earn a little less this year. Ire falls.", "safe": true, "effects": {"mod": {"size": 0.94, "years": 1}, "ire": -8, "standing": 2}},
+			{"label": "Lend them the pearl", "note": "Loans are a tenth bigger this year. Towns sink a little deeper.", "effects": {"mod": {"size": 1.1, "years": 1}, "strain": 3, "standing": -2}}]},
+		{"id": "rival-ledger", "title": "A ledger in the river", "text": "Another lender's book washed up. It lists everybody who can't say no.", "options": [
+			{"label": "Give it back", "note": "Ire falls, and nobody thanks you.", "safe": true, "effects": {"ire": -5, "standing": 3}},
+			{"label": "Dry it and read it", "note": "Loans are a fifth bigger this year. Ire goes up.", "effects": {"mod": {"size": 1.2, "years": 1}, "ire": 7, "standing": -4}}]}
+	]
+}

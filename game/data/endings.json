@@ -1,0 +1,19 @@
+{
+	"_about": [
+		"How the game ends in 1390 A.G. (white paper 06). That there is an ending, and that every one leaves the world as it was, is decided; these four, and what they need, are proposed.",
+		"They are checked in this order, and the first that fits is the one. 'survived' is what is left."
+	],
+	"endings": [
+		{"id": "one-nation", "name": "One nation", "backer": "black-sapphires", "text": "The kingdoms still stand. So does the plan, and it has never been this well paid for. Nobody will write down where the money came from. You taught them that."},
+		{"id": "forway-owes-you", "name": "Forway owes you", "owes_over_bill": 1.0, "standing_under": 0, "text": "By now a handful of people own most of Forway, and you are one of them. Its bill still comes every five years. You take it off what it owes you, and send back the change."},
+		{"id": "trusted-house", "name": "The trusted house", "standing_over": 25, "thriving_share": 0.6, "min_towns": 8, "text": "You got rich slowly, and people are glad you did. In most towns where you have an office, the shops are taller than it is."},
+		{"id": "never-noticed", "name": "Never noticed", "every_region": true, "ire_under": 25, "clean_years": 60, "text": "There is an office of yours in every region, and a clean page with your name on it in every embassy. Everyone owes you something. Nobody has noticed that it's everyone."},
+		{"id": "survived", "name": "Still here", "text": "The house stands, the book is open, and there is a chair ready for the next one. Twenty-three heirs, and nobody closed the door behind them."}
+	],
+	"game_overs": {
+		"exile": {"name": "Exile to Hifuna", "text": "Four authorities signed. You walk north with what you can carry, and the badge is taken off you at the last lamp. The house has no name now, so nobody owes it anything."},
+		"debt": {"name": "Forway calls it in", "text": "The bill wasn't paid, and then it wasn't paid again. They took the balls, the desks and the sign over the door. Someone from the embassy is already measuring the windows."},
+		"bled-dry": {"name": "The towns bled dry", "text": "The last town you lent in has a battalion in its square and a new leader in its hall. There's nobody left who can borrow, and nobody left who would."},
+		"no-name": {"name": "Nobody left to carry the name", "text": "Putting a guild back in the book costs one Sapphire. The heir turned out every pocket in the house, and then the pockets of the coats of the dead. It wasn't enough."}
+	}
+}

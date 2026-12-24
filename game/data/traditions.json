@@ -1,0 +1,21 @@
+{
+	"_about": [
+		"What a family adds for good when an heir takes over (white paper 06, 'Generations': the 30 years are decided, the traditions proposed). All Game.",
+		"One is picked from 'offer' at random; each can be picked up to 'ranks' times. 'mods' multiply, once per rank (see scripts/sim/mods.gd for the names); 'add' adds."
+	],
+	"offer": 3,
+	"traditions": [
+		{"id": "deep-pockets", "name": "Deep pockets", "about": "Every loan is 15% bigger.", "ranks": 5, "mods": {"size": 1.15}},
+		{"id": "good-paper", "name": "Good paper", "about": "A quarter fewer borrowers miss the day.", "ranks": 3, "mods": {"unpaid": 0.75}},
+		{"id": "strong-knuckles", "name": "Strong knuckles", "about": "Knocking on doors brings in 30% more.", "ranks": 3, "mods": {"hand": 1.3}},
+		{"id": "quiet-shoes", "name": "Quiet shoes", "about": "You draw 15% less ire.", "ranks": 3, "mods": {"ire": 0.85}},
+		{"id": "cheap-rent", "name": "Cheap rent", "about": "Opening and improving offices costs 15% less.", "ranks": 4, "mods": {"open": 0.85, "level": 0.85}},
+		{"id": "night-candles", "name": "Night candles", "about": "You earn 20% more while you're away.", "ranks": 3, "mods": {"away": 1.2}},
+		{"id": "friends-at-the-embassy", "name": "Friends at the embassy", "about": "Forway's bill is 10% smaller.", "ranks": 3, "mods": {"bill": 0.9}},
+		{"id": "remembered-birthdays", "name": "Remembered birthdays", "about": "Towns grow loyal a third faster.", "ranks": 3, "mods": {"loyal": 1.33}},
+		{"id": "loyal-clerks", "name": "Loyal clerks", "about": "Clerks cost a third less, and keep less for themselves.", "ranks": 2, "mods": {"clerk": 0.67}},
+		{"id": "iron-chest", "name": "Iron chest", "about": "The next heir inherits a tenth more of everything.", "ranks": 3, "add": {"inherit": 0.1}},
+		{"id": "light-hand", "name": "Light hand", "about": "Towns sink into debt 15% slower.", "ranks": 3, "mods": {"strain": 0.85}},
+		{"id": "old-name", "name": "An old name", "about": "The family name is worth 20% more.", "ranks": 3, "mods": {"renown": 1.2}}
+	]
+}

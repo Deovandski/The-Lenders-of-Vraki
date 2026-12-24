@@ -1,6 +1,6 @@
 # White paper (in progress)
 
-This folder is the foundation **The Lenders of Vraki** will be built on: an idle game about lending money across seven centuries of the #HusbandOutWorld world. Deovandski Skibinski Junior directs it. Claude does the research, writes it down and keeps it current. The game itself will be built later, in a project of its own ([chapter 03](03-plan-and-roles.md)).
+This folder is the foundation **The Lenders of Vraki** will be built on: an idle game about lending money across seven centuries of the #HusbandOutWorld world. Deovandski Skibinski Junior directs it. Claude does the research, writes it down and keeps it current. An early playable version is in [game/](../../game/) since December 24, 2026 ([chapter 15](15-technical-architecture.md)).
 
 > **Spoilers.** Parts of this paper use the Behind The Scenes layer of the World Lore and unreleased story notes, above all [chapter 07](07-faction-history.md).
 
@@ -24,8 +24,12 @@ This folder is the foundation **The Lenders of Vraki** will be built on: an idle
 | [09 — Cities and villages](09-cities-and-villages.md): one layout per city, the villages along the roads, the map editor | Some rulings, format proposed, Dec 24, 2026 |
 | [10 — Open questions](10-open-questions.md): what still needs Deovandski | Kept up to date |
 | [11 — Inspired by](11-inspired-by.md): every game and work the ideas come from | Kept up to date |
+| [12 — Economy](12-economy.md): a loan, a town, Forway's bill, seven centuries | Proposed, and playable, Dec 24, 2026 |
+| [13 — Events](13-events.md): the yearly question, the council, losing, the steward | Proposed, and playable, Dec 24, 2026 |
+| [14 — Screens and art](14-screens-and-art.md): the map, the town, phones and computers | Proposed, and playable, Dec 24, 2026 |
+| [15 — Technical architecture](15-technical-architecture.md): the engine, the world's data, saves, and testing it on people | Proposed, and playable, Dec 24, 2026 |
 
-Research notes: [similar games](research/2026-12-24-similar-games.md) (the comparison behind chapter 01) and [Deovandski's direction in his own words](research/2026-12-24-direction-in-his-own-words.md), both Dec 24, 2026.
+Research notes, all Dec 24, 2026: [similar games](research/2026-12-24-similar-games.md) (the comparison behind chapter 01), [Deovandski's direction in his own words](research/2026-12-24-direction-in-his-own-words.md), and [his message that started the code](research/2026-12-24-start-building.md).
 
 ## Fixed requirements
 
@@ -43,11 +47,3 @@ All from Deovandski, December 24, 2026.
 - **Browser and mobile first, and Steam with achievements.** Steam Deck is nice to have.
 - **No ads, timers or purchases.**
 - **The years after 1039 A.G. are official lore,** so anything set there needs his ruling first.
-
-## Chapters still to write
-
-- Economy: loan sizes, costs, growth curves, how much a town can borrow.
-- Events: what the big decisions are, and how often they come.
-- Screens and art: the building view, the world map, on phones and in a browser window.
-- Technical architecture: engine, data files, saves.
-- Prototype and playtest plan.

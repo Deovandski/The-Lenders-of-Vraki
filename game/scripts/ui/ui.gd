@@ -1,0 +1,246 @@
+class_name Ui
+extends RefCounted
+## The game's look, in one place: colours, letters, and the few pieces every
+## screen is made of. Night ink for the room, warm paper for anything somebody
+## wrote to you.
+
+const NIGHT := Color("16121c")
+const ROOM := Color("221b2b")
+const RAISED := Color("33283f")
+const EDGE := Color("4a3b59")
+const PAPER := Color("f3e6cf")
+const PAPER_EDGE := Color("cdb48a")
+const INK := Color("2b1d22")
+const INK_LIGHT := Color("f0e6da")
+const DIM := Color("a899b0")
+const GOLD := Color("f0b94d")
+const GOOD := Color("86c98a")
+const BAD := Color("ef7361")
+const SHARK := Color("e0574a")
+const NEUTRAL := Color("8fa3c9")
+const FAIR := Color("77bd86")
+
+## Wide enough for a thumb.
+const TAP := 42.0
+
+static var _theme: Theme
+static var _fonts := {}
+
+
+static func font(name: String) -> Font:
+	if not _fonts.has(name):
+		match name:
+			"title":
+				var f := FontVariation.new()
+				f.base_font = load("res://assets/fonts/Alegreya.ttf")
+				f.variation_opentype = {"wght": 700}
+				_fonts[name] = f
+			_:
+				# Numbers of one height and one width, so they don't dance as they count.
+				var f := FontVariation.new()
+				f.base_font = load("res://assets/fonts/AlegreyaSans-%s.ttf" % ("Bold" if name == "bold" else "Medium"))
+				var server := TextServerManager.get_primary_interface()
+				f.opentype_features = {server.name_to_tag("lnum"): 1, server.name_to_tag("tnum"): 1}
+				_fonts[name] = f
+	return _fonts[name]
+
+
+static func box(fill: Color, radius := 8, edge := Color.TRANSPARENT, width := 0, pad := 10) -> StyleBoxFlat:
+	var b := StyleBoxFlat.new()
+	b.bg_color = fill
+	b.set_corner_radius_all(radius)
+	if width > 0:
+		b.border_color = edge
+		b.set_border_width_all(width)
+	b.set_content_margin_all(pad)
+	return b
+
+
+static func theme() -> Theme:
+	if _theme != null:
+		return _theme
+	var t := Theme.new()
+	t.default_font = font("text")
+	t.default_font_size = 15
+	t.set_color("font_color", "Label", INK_LIGHT)
+	t.set_stylebox("panel", "PanelContainer", box(ROOM, 10, EDGE, 1))
+	_button(t, "Button", RAISED, INK_LIGHT, EDGE)
+	t.set_constant("separation", "VBoxContainer", 8)
+	t.set_constant("separation", "HBoxContainer", 8)
+	t.set_constant("h_separation", "HFlowContainer", 6)
+	t.set_constant("v_separation", "HFlowContainer", 6)
+	t.set_stylebox("normal", "LineEdit", box(NIGHT, 8, EDGE, 1))
+	t.set_stylebox("focus", "LineEdit", box(NIGHT, 8, GOLD, 1))
+	t.set_color("font_color", "LineEdit", INK_LIGHT)
+	t.set_stylebox("normal", "TextEdit", box(NIGHT, 8, EDGE, 1))
+	t.set_stylebox("focus", "TextEdit", box(NIGHT, 8, GOLD, 1))
+	t.set_stylebox("background", "ProgressBar", box(NIGHT, 4, EDGE, 1, 0))
+	t.set_stylebox("fill", "ProgressBar", box(GOLD, 4, EDGE, 0, 0))
+	t.set_stylebox("scroll", "VScrollBar", box(Color.TRANSPARENT, 3, EDGE, 0, 2))
+	t.set_stylebox("grabber", "VScrollBar", box(EDGE, 3, EDGE, 0, 2))
+	t.set_stylebox("grabber_highlight", "VScrollBar", box(DIM, 3, EDGE, 0, 2))
+	t.set_stylebox("grabber_pressed", "VScrollBar", box(DIM, 3, EDGE, 0, 2))
+	_theme = t
+	return t
+
+
+static func _button(t: Theme, type: String, fill: Color, text: Color, edge: Color) -> void:
+	t.set_stylebox("normal", type, box(fill, 8, edge, 1, 8))
+	t.set_stylebox("hover", type, box(fill.lightened(0.08), 8, edge.lightened(0.15), 1, 8))
+	t.set_stylebox("pressed", type, box(fill.darkened(0.2), 8, GOLD, 1, 8))
+	t.set_stylebox("disabled", type, box(Color(fill, 0.35), 8, Color(edge, 0.4), 1, 8))
+	t.set_stylebox("focus", type, box(Color.TRANSPARENT, 8, GOLD, 2, 8))
+	t.set_color("font_color", type, text)
+	t.set_color("font_hover_color", type, text)
+	t.set_color("font_pressed_color", type, text)
+	t.set_color("font_focus_color", type, text)
+	t.set_color("font_disabled_color", type, Color(DIM, 0.75))
+
+
+# ---------------------------------------------------------------- pieces
+
+static func label(text: String, size := 15, color := INK_LIGHT, face := "text") -> Label:
+	var l := Label.new()
+	l.text = text
+	l.add_theme_font_override("font", font(face))
+	l.add_theme_font_size_override("font_size", size)
+	l.add_theme_color_override("font_color", color)
+	return l
+
+
+## Text that wraps to the width it gets.
+static func text(words: String, size := 15, color := INK_LIGHT, face := "text") -> Label:
+	var l := label(words, size, color, face)
+	l.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	l.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	return l
+
+
+static func title(words: String, size := 22, color := INK_LIGHT) -> Label:
+	return text(words, size, color, "title")
+
+
+static func button(words: String, press: Callable, fill := RAISED, color := INK_LIGHT) -> Button:
+	var b := Button.new()
+	b.text = words
+	b.custom_minimum_size.y = TAP
+	b.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	b.add_theme_font_override("font", font("bold"))
+	paint(b, fill, color)
+	b.pressed.connect(press)
+	return b
+
+
+## The one button on a screen that moves things on.
+static func main_button(words: String, press: Callable) -> Button:
+	return button(words, press, GOLD, INK)
+
+
+static func paint(b: Button, fill: Color, color := INK_LIGHT) -> void:
+	var edge := fill.lightened(0.18)
+	b.add_theme_stylebox_override("normal", box(fill, 8, edge, 1, 8))
+	b.add_theme_stylebox_override("hover", box(fill.lightened(0.07), 8, edge, 1, 8))
+	b.add_theme_stylebox_override("pressed", box(fill.darkened(0.18), 8, GOLD, 1, 8))
+	b.add_theme_stylebox_override("disabled", box(Color(fill.darkened(0.45), 0.55), 8, Color(edge, 0.25), 1, 8))
+	for state in ["font_color", "font_hover_color", "font_pressed_color", "font_focus_color", "font_hover_pressed_color"]:
+		b.add_theme_color_override(state, color)
+	b.add_theme_color_override("font_disabled_color", Color(DIM, 0.8))
+
+
+static func row(children: Array, gap := 8) -> HBoxContainer:
+	var h := HBoxContainer.new()
+	h.add_theme_constant_override("separation", gap)
+	for c: Control in children:
+		h.add_child(c)
+	return h
+
+
+static func column(children: Array, gap := 8) -> VBoxContainer:
+	var v := VBoxContainer.new()
+	v.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	v.add_theme_constant_override("separation", gap)
+	for c: Control in children:
+		v.add_child(c)
+	return v
+
+
+static func card(children: Array, fill := RAISED, edge := EDGE) -> PanelContainer:
+	var p := PanelContainer.new()
+	p.add_theme_stylebox_override("panel", box(fill, 10, edge, 1, 10))
+	p.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	p.add_child(column(children, 6))
+	return p
+
+
+## A letter: paper with ink on it.
+static func paper(children: Array) -> PanelContainer:
+	return card(children, PAPER, PAPER_EDGE)
+
+
+static func gap() -> Control:
+	var c := Control.new()
+	c.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	c.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	return c
+
+
+static func ball(size := 16.0) -> BallDot:
+	var b := BallDot.new()
+	b.custom_minimum_size = Vector2(size, size)
+	b.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+	return b
+
+
+## The ball and the number: the shortest way to write money.
+static func short(pearls: float) -> String:
+	return Balls.number(Balls.unit(pearls)[1])
+
+
+static func bar(value: float, color: Color, height := 8.0) -> ProgressBar:
+	var b := ProgressBar.new()
+	b.show_percentage = false
+	b.max_value = 100.0
+	b.step = 0.1
+	b.value = value
+	b.custom_minimum_size.y = height
+	b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	b.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+	b.add_theme_stylebox_override("fill", box(color, 4, color, 0, 0))
+	return b
+
+
+## "3%", "5.5%".
+static func percent(share: float) -> String:
+	var n := snappedf(share * 100.0, 0.1)
+	return "%d%%" % roundi(n) if is_equal_approx(n, roundf(n)) else "%.1f%%" % n
+
+
+## "1.3", "24".
+static func times(n: float) -> String:
+	return "%.1f" % n if n < 10.0 else "%d" % roundi(n)
+
+
+static func lane_color(lane: String) -> Color:
+	return {"fair": FAIR, "neutral": NEUTRAL, "shark": SHARK}.get(lane, DIM)
+
+
+static func scroll(child: Control) -> ScrollContainer:
+	var s := ScrollContainer.new()
+	s.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
+	s.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	s.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	var pad := MarginContainer.new()
+	pad.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	pad.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	pad.add_theme_constant_override("margin_right", 6)
+	pad.add_child(child)
+	s.add_child(pad)
+	return s
+
+
+## Everything out of a box, now.
+static func empty(box_: Node) -> void:
+	for c in box_.get_children():
+		box_.remove_child(c)
+		c.queue_free()

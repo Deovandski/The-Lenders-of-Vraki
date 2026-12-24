@@ -1,0 +1,32 @@
+// Exports the game for the browser into the built site, at /play/.
+//
+//   node tools/web-game.ts              into _site/play/, after npm run build
+//   node tools/web-game.ts build/web    somewhere else, to try it (serve the folder with any web server)
+//
+// It runs after npm run build and not before: everything in public/ is copied once per language (15 of them), and the
+// game is about 40 MB. Needs Godot with its web templates (node tools/godot.ts --templates web) and the world
+// (node tools/world.ts).
+import { execFileSync } from 'node:child_process';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
+const GODOT = process.env.GODOT ?? path.join(os.homedir(), 'godot', 'godot');
+const out = path.resolve(ROOT, process.argv[2] ?? '_site/play');
+const game = path.join(ROOT, 'game');
+
+if (!fs.existsSync(path.join(game, 'world', 'world.json'))) throw new Error('No world yet. Run: node tools/world.ts');
+fs.mkdirSync(out, { recursive: true });
+const godot = (...args: string[]): string => execFileSync(GODOT, ['--headless', '--path', game, ...args], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'inherit'] });
+godot('--import');
+godot('--export-release', 'Web', path.join(out, 'index.html'));
+
+// Godot can say it's done and still have skipped a file.
+for (const file of ['index.html', 'index.js', 'index.wasm', 'index.pck']) {
+  const size = fs.statSync(path.join(out, file), { throwIfNoEntry: false })?.size ?? 0;
+  if (size < 1000) throw new Error(`The export has no ${file}`);
+  console.log(`${file.padEnd(12)} ${(size / 1e6).toFixed(1)} MB`);
+}
+console.log(`The game is in ${path.relative(ROOT, out)}/`);

@@ -1,0 +1,298 @@
+class_name PlayScreen
+extends Control
+## The game itself: the map, one page beside it (or over it, on an upright
+## phone), the line of money on top and the pages' names at the bottom.
+
+const TABS := ["map", "town", "house", "forway", "book"]
+const NAMES := {"map": "Map", "town": "Town", "house": "House", "forway": "Forway", "book": "Book"}
+const TOP := 58.0
+const BOTTOM := 50.0
+const SIDE := 372.0
+
+var tab := "map"
+var map := MapView.new()
+var _pages := {}
+var _panel := PanelContainer.new()
+var _tabs := HBoxContainer.new()
+var _top := PanelContainer.new()
+var _over_map := HBoxContainer.new()
+var _ticker := Label.new()
+var _collect: Button
+var _buttons := {}
+var _live: Array[Callable] = []
+var _council: CouncilScreen
+var _notice: Modal
+var _wide := false
+
+
+func _ready() -> void:
+	theme = Ui.theme()
+	set_anchors_and_offsets_preset(PRESET_FULL_RECT)
+	add_child(map)
+	map.picked.connect(show_town)
+	_panel.add_theme_stylebox_override("panel", Ui.box(Ui.ROOM, 0, Ui.EDGE, 0, 12))
+	add_child(_panel)
+	_make_pages()
+	_make_over_map()
+	_make_top()
+	_make_tabs()
+	resized.connect(_fit)
+	Game.day_passed.connect(refresh)
+	Game.changed.connect(refresh)
+	Game.council_began.connect(show_waiting)
+	Game.came_back.connect(_came_back)
+	Game.ended.connect(show_waiting)
+	_wide = ScreenFit.landscape(size)
+	var home: String = Game.g.towns.keys()[0]
+	_pages.town.show_town(home)
+	show_tab("town" if _wide else "map")
+	_fit()
+	map.look(Vector2(Vraki.town(home).x, Vraki.town(home).y), 0.55)
+	map.go_to(home, 0.55)
+	refresh()
+	if House.waiting(Game.g):
+		show_waiting()
+
+
+func _make_pages() -> void:
+	var town := TownSheet.new()
+	town.go_to.connect(show_town)
+	var house := HouseSheet.new()
+	house.open_medals.connect(func() -> void: Menus.medals(self))
+	for p: Array in [["town", town], ["house", house], ["forway", ForwaySheet.new()], ["book", BookSheet.new()]]:
+		_pages[p[0]] = p[1]
+		var s := Ui.scroll(p[1])
+		s.name = p[0]
+		s.visible = false
+		_panel.add_child(s)
+
+
+func _make_top() -> void:
+	add_child(_top)
+	_top.add_theme_stylebox_override("panel", Ui.box(Ui.NIGHT, 0, Ui.EDGE, 0, 7))
+	var dot := Ui.ball(20)
+	var money := Ui.label("", 20, Ui.INK_LIGHT, "bold")
+	var month := Ui.label("", 13, Ui.GOOD)
+	for l: Label in [money, month]:
+		l.clip_text = true
+		l.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
+		l.size_flags_horizontal = SIZE_EXPAND_FILL
+	var date := Ui.label("", 14, Ui.PAPER)
+	var council := Ui.label("", 13, Ui.DIM)
+	date.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+	council.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+	_live.append(func() -> void:
+		var g := Game.g
+		dot.pearls = float(g.money)
+		money.text = Balls.words(float(g.money))
+		var free := Lending.free_money(g)
+		var monthly := Sim.monthly(g)
+		month.text = "+%s a month" % Balls.words(monthly) if monthly >= 1.0 else ("%s lent out" % Balls.words(Lending.lent_out(g)) if Lending.lent_out(g) >= 1.0 else "Lend to somebody")
+		if g.forway.called_in:
+			month.text = "Forway takes nine tenths"
+		month.add_theme_color_override("font_color", Ui.BAD if g.forway.called_in or (free <= 0.0 and Forway.due(g) > 0.0) else Ui.GOOD)
+		date.text = VrakiDate.words(int(g.day)).trim_suffix(" " + VrakiDate.config().era)
+		var left := VrakiDate.next_council(int(g.day)) - int(g.day)
+		council.text = "Paused" if Game.paused else "Council in %s" % VrakiDate.real_time(left))
+	var left_side := Ui.column([Ui.row([dot, money], 6), month], 0)
+	var right := Ui.column([date, council], 2)
+	right.size_flags_horizontal = SIZE_SHRINK_END
+	var pause := _square("pause", func() -> void: Game.set_paused(not Game.paused))
+	_live.append(func() -> void: pause.get_child(0).queue_redraw())
+	_top.add_child(Ui.row([left_side, right, pause, _square("menu", func() -> void: Menus.menu(self))], 6))
+
+
+## A small square button with a drawn sign.
+func _square(sign_: String, press: Callable) -> Button:
+	var b := Ui.button("", press)
+	b.size_flags_horizontal = SIZE_SHRINK_END
+	b.custom_minimum_size = Vector2(38, Ui.TAP)
+	b.tooltip_text = "Pause" if sign_ == "pause" else "Menu"
+	var art := Control.new()
+	art.mouse_filter = MOUSE_FILTER_IGNORE
+	art.set_anchors_and_offsets_preset(PRESET_FULL_RECT)
+	art.draw.connect(func() -> void:
+		var c := art.size / 2.0
+		if sign_ == "menu":
+			for y in [-6, 0, 6]:
+				art.draw_line(c + Vector2(-8, y), c + Vector2(8, y), Ui.INK_LIGHT, 2.5, true)
+		elif Game.paused:
+			art.draw_colored_polygon(PackedVector2Array([c + Vector2(-6, -8), c + Vector2(9, 0), c + Vector2(-6, 8)]), Ui.GOLD)
+		else:
+			art.draw_rect(Rect2(c + Vector2(-7, -8), Vector2(5, 16)), Ui.INK_LIGHT)
+			art.draw_rect(Rect2(c + Vector2(2, -8), Vector2(5, 16)), Ui.INK_LIGHT))
+	b.add_child(art)
+	return b
+
+
+func _make_tabs() -> void:
+	add_child(_tabs)
+	_tabs.add_theme_constant_override("separation", 2)
+	for id: String in TABS:
+		var b := Ui.button(NAMES[id], show_tab.bind(id), Ui.NIGHT)
+		b.autowrap_mode = TextServer.AUTOWRAP_OFF
+		b.size_flags_vertical = SIZE_EXPAND_FILL
+		_tabs.add_child(b)
+		_buttons[id] = b
+		var dot := Control.new()
+		dot.mouse_filter = MOUSE_FILTER_IGNORE
+		dot.set_anchors_and_offsets_preset(PRESET_FULL_RECT)
+		dot.draw.connect(func() -> void:
+			if _wants(id):
+				dot.draw_circle(Vector2(dot.size.x - 12, 12), 5.0, Ui.BAD if id == "forway" else Ui.GOLD, true, -1.0, true))
+		b.add_child(dot)
+		_live.append(func() -> void: dot.queue_redraw())
+
+
+## Is there something new behind a tab?
+func _wants(id: String) -> bool:
+	match id:
+		"book":
+			return Game.g.yearly != ""
+		"forway":
+			return Game.g.forway.called_in or int(Game.g.forway.signatures) > 1 or Forway.most_ire(Game.g) >= float(Forway.rules().ire.worries_at)
+	return false
+
+
+func _make_over_map() -> void:
+	add_child(_over_map)
+	_over_map.add_theme_constant_override("separation", 6)
+	for o: Array in [["ire", "Ire"], ["factions", "Factions"]]:
+		var b := Ui.button(o[1], func() -> void:
+			map.show_overlay("none" if map.overlay == o[0] else o[0])
+			refresh(), Color(Ui.NIGHT, 0.85))
+		b.autowrap_mode = TextServer.AUTOWRAP_OFF
+		b.size_flags_horizontal = SIZE_SHRINK_BEGIN
+		_over_map.add_child(b)
+		_live.append(func() -> void: Ui.paint(b, Ui.GOLD if map.overlay == o[0] else Color(Ui.NIGHT, 0.85), Ui.INK if map.overlay == o[0] else Ui.INK_LIGHT))
+	_over_map.add_child(Ui.gap())
+	_collect = Ui.main_button("", _collect_everywhere)
+	_collect.autowrap_mode = TextServer.AUTOWRAP_OFF
+	_collect.size_flags_horizontal = SIZE_SHRINK_END
+	_over_map.add_child(_collect)
+	_live.append(func() -> void:
+		var n := 0
+		for t: Dictionary in Game.g.towns.values():
+			for s: Dictionary in t.shops:
+				if s.s == "ready":
+					n += 1
+		_collect.visible = n > 0
+		_collect.text = "Collect %d" % n)
+	_ticker = Ui.label("", 13, Ui.PAPER)
+	_ticker.clip_text = true
+	_ticker.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
+	_ticker.add_theme_stylebox_override("normal", Ui.box(Color(Ui.NIGHT, 0.85), 0, Ui.EDGE, 0, 5))
+	_ticker.mouse_filter = MOUSE_FILTER_STOP
+	_ticker.gui_input.connect(func(e: InputEvent) -> void:
+		if e is InputEventMouseButton and not e.pressed and e.button_index == MOUSE_BUTTON_LEFT:
+			show_tab("book"))
+	add_child(_ticker)
+	_live.append(func() -> void:
+		var news: Array = Game.g.news
+		if not news.is_empty():
+			_ticker.text = news[-1].t)
+
+
+func _collect_everywhere() -> void:
+	var before := float(Game.g.money)
+	Game.act(func() -> void:
+		for id: String in Game.g.towns:
+			Lending.collect_all(Game.g, id))
+	var more := float(Game.g.money) - before
+	if more > 0.0:
+		Toasts.say("+%s, and lent again" % Balls.words(more), Ui.GOLD)
+
+
+# ---------------------------------------------------------------- where things go
+
+func _fit() -> void:
+	var wide := ScreenFit.landscape(size)
+	if wide != _wide:
+		_wide = wide
+		show_tab(tab)
+	var side := clampf(size.x * 0.36, SIDE, 460.0) if wide else 0.0
+	_buttons.map.visible = not wide
+	_top.position = Vector2.ZERO
+	_top.size = Vector2(size.x, TOP)
+	var h := size.y - TOP - BOTTOM
+	if wide:
+		map.position = Vector2(0, TOP)
+		map.size = Vector2(size.x - side, size.y - TOP)
+		_panel.position = Vector2(size.x - side, TOP)
+		_panel.size = Vector2(side, h)
+		_tabs.position = Vector2(size.x - side, size.y - BOTTOM)
+		_tabs.size = Vector2(side, BOTTOM)
+	else:
+		map.position = Vector2(0, TOP)
+		map.size = Vector2(size.x, h)
+		_panel.position = Vector2(0, TOP)
+		_panel.size = Vector2(size.x, h)
+		_tabs.position = Vector2(0, size.y - BOTTOM)
+		_tabs.size = Vector2(size.x, BOTTOM)
+	_ticker.position = Vector2(map.position.x, map.position.y + map.size.y - 26)
+	_ticker.size = Vector2(map.size.x, 26)
+	_over_map.position = Vector2(map.position.x + 8, _ticker.position.y - Ui.TAP - 8)
+	_over_map.size = Vector2(map.size.x - 16, Ui.TAP)
+
+
+func show_tab(id: String) -> void:
+	# Beside a panel, the map is always there.
+	if _wide and id == "map":
+		id = tab if tab != "map" else "town"
+	tab = id
+	_panel.visible = _wide or id != "map"
+	_over_map.visible = _wide or id == "map"
+	_ticker.visible = _over_map.visible
+	for p: String in _pages:
+		var page: Control = _panel.get_node(p)
+		page.visible = p == id
+		if p == id:
+			_pages[p].tick()
+	for b: String in _buttons:
+		Ui.paint(_buttons[b], Ui.RAISED if b == id else Ui.NIGHT, Ui.GOLD if b == id else Ui.INK_LIGHT)
+	map.chosen = _pages.town.town if id == "town" else ""
+
+
+func show_town(id: String) -> void:
+	_pages.town.show_town(id)
+	(_panel.get_node("town") as ScrollContainer).scroll_vertical = 0
+	show_tab("town")
+	map.go_to(id)
+
+
+func refresh() -> void:
+	if not Game.playing():
+		return
+	if not Game.g.towns.has(_pages.town.town) and not Game.g.towns.is_empty() and Vraki.town(_pages.town.town).is_empty():
+		_pages.town.show_town(Game.g.towns.keys()[0])
+	for c in _live:
+		c.call()
+	# The steward held the council, or it's over.
+	if _council != null and (Game.g.council as Dictionary).is_empty():
+		_council.queue_free()
+		_council = null
+
+
+# ---------------------------------------------------------------- when the clock stops
+
+func show_waiting() -> void:
+	var g := Game.g
+	if g.over != "" or g.ending != "":
+		if _council != null:
+			_council.queue_free()
+			_council = null
+		var end := EndingScreen.new()
+		end.done.connect(func() -> void: Game.close())
+		add_child(end)
+	elif not (g.notices as Array).is_empty():
+		if _notice == null or not is_instance_valid(_notice):
+			_notice = Modal.tell(self, g.notices[0].title, g.notices[0].text, "I understand", func() -> void:
+				_notice = null
+				Game.dismiss_notice())
+	elif not (g.council as Dictionary).is_empty() and _council == null:
+		_council = CouncilScreen.new()
+		add_child(_council)
+
+
+func _came_back(r: Dictionary) -> void:
+	Modal.tell(self, "While you were away", "%s went by, and the house earned %s.%s" % [VrakiDate.span(int(r.days)).capitalize() if int(r.days) < 60 else VrakiDate.span(int(r.days)), Balls.words(float(r.earned)), " Then it was time for a council, so the clock stopped and waited for you." if r.stopped else ""])

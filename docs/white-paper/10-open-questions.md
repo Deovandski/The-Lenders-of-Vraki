@@ -4,16 +4,19 @@ Everything that waits for Deovandski, in one list. When he answers, the answer g
 
 ## The game's design
 
-1. **Do the four endings and the four ways to lose feel right?** ([06](06-clock-endings-game-over.md))
-2. **Is a council every five years, and a small choice every year, the right rhythm?** ([06](06-clock-endings-game-over.md))
-3. **Should the game warn clearly before a game over?** ([06](06-clock-endings-game-over.md))
-4. **Should a game started on the phone continue in the browser or on Steam?** ([02](02-design-direction.md))
-5. **Is it built in Godot, like Sinoi?** ([02](02-design-direction.md))
+1. **Do the four endings and the four ways to lose feel right?** ([06](06-clock-endings-game-over.md)) All of them are in the playable version, with a fifth ending for when none fits.
+2. **Is a council every five years, and a small choice every year, the right rhythm?** ([06](06-clock-endings-game-over.md)) That's how it plays now.
+3. **Should the game warn clearly before a game over?** ([06](06-clock-endings-game-over.md)) It does now, and stops the clock to do it.
+4. **Should a game started on the phone continue in the browser or on Steam?** ([02](02-design-direction.md)) For now a save can be copied as text.
+5. **Is it built in Godot, like Sinoi?** ([02](02-design-direction.md)) The playable version is, from his "See Sinoi for structure" ([15](15-technical-architecture.md)).
+6. **Do the numbers feel right?** Loan sizes, costs, ire and how fast it grows are first guesses that hold together for 690 years. ([12](12-economy.md))
+7. **Do the game's own words stay?** The questions, news, traditions, achievements and endings are Claude's drafts. ([13](13-events.md))
+8. **What does a town look like?** The buildings are stand-ins drawn in code. ([14](14-screens-and-art.md))
 
 ## Before a store page
 
-6. **A trademark check on the name.** Only web searches were made. ([01](01-research-analysis.md))
+9. **A trademark check on the name.** Only web searches were made. ([01](01-research-analysis.md))
 
 ## For vraki-atlas
 
-7. **Names and spots he'll set in vraki-atlas:** the 24 split zones' real names, and where The Deep is. ([08](08-world-map.md))
+10. **Names and spots he'll set in vraki-atlas:** the 24 split zones' real names, and where The Deep is. ([08](08-world-map.md))

@@ -1,0 +1,20 @@
+{
+	"_about": [
+		"Forway: its bill, the ire, the signatures and its own loans. Built on the World Lore's rules; the numbers are Game and proposed (white paper 02 and 06).",
+		"'ire' runs from 0 to 100 in each region. 'gain' turns shark profit into ire, spread over your borrowers there, so opening more offices isn't punished. 'fades' a day, as a share of what is there.",
+		"The bill is the treaty's tax on what you earned, times 1 + ire x 'ire_bill' / 100, and is due at every council.",
+		"'raid': over 'from', every month each region may be raided.",
+		"'signature': the Forway Law exiles the gravest criminals to Hifuna when at least four authorities approve. At each gathering a region at 'at' or more signs; when all are under 'clears', one signature is taken back.",
+		"'bribe' costs this share of what you earned since the last council, times 'grows' for every bribe this generation, and takes 'calms' off every region.",
+		"'loan' (Lore): 3% a day and 70% of what you earn until it's paid. Its size is Game: a share of what a month brings in.",
+		"'called_in' (Lore): Forway takes 90% of everything earned until the debt is paid. In the game it has to be paid by the next council."
+	],
+	"ire": {"gain": 2.0, "free": 1.5, "fair": -0.5, "fades": 0.0008, "worries_at": 50, "extension": 1.0},
+	"ire_bill": 1.0,
+	"raid": {"from": 60, "chance": 0.004, "takes": 0.5, "calms": 8},
+	"signature": {"at": 80, "clears": 50, "exile": 4},
+	"bribe": {"share": 0.15, "grows": 1.35, "calms": 45, "least": 200},
+	"loan": {"rate": 0.03, "takes": 0.7, "months": 3, "least": 300, "bad_at": 3.0},
+	"called_in": {"takes": 0.9},
+	"lend": {"from_generation": 8, "share": 0.25, "calms": 15}
+}

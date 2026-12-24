@@ -21,3 +21,10 @@ Desktop.ini
 *.cer
 *.pem
 *.key
+
+# The game: Godot's cache and exports, and the world that tools/world.ts gathers (never a second copy in git)
+.godot/
+game/world/
+game/build/
+/build/
+*.tmp

@@ -1,0 +1,19 @@
+# "Start building the blocks" (December 24, 2026)
+
+Deovandski's message that started the game's code, word for word. The time is UTC.
+
+## 13:31
+
+> https://github.com/Deovandski/The-Lenders-of-Vraki
+>
+> Read the white paper and start building the blocks necessary. See Sinoi for structure.
+>
+> Take as as far as possible.
+>
+> There will be more stuff to settle as well, specifically on the world map points and city/kingdom layouts but you can certainly start a solid start
+
+## How Claude read it
+
+- **"See Sinoi for structure"** was read as: build it in Godot, laid out like Sinoi the Fisherman. He didn't name the engine, so [question 5](../10-open-questions.md) stays open until he does.
+- **The map points and the layouts aren't settled,** so the game keeps no copy of them and reads the newest at every build ([15](../15-technical-architecture.md)).
+- **What the paper only proposes had to become something** for the game to run. Every such pick is in [its ideas file](../ideas/2026-12-24-first-playable.md) as proposed, and is easy to change.
