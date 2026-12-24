@@ -1,6 +1,6 @@
 // The web app manifest: what Android, desktop Chrome and Edge need to offer "Install app" for the site.
 // Built here (not in public/) so every address starts with the base path from site.config.json.
-// The same as the Deovandski site's (Deovandski/Deovandski#160). Swap the icons in public/icons/ for the repo's own.
+// The same as the Deovandski site's (Deovandski/Deovandski#160). The icons in public/icons/ are the game's (game/icon.svg).
 import type { APIRoute } from 'astro';
 import { SITE_DESCRIPTION, SITE_NAME, THEME_COLOR, url } from '../lib/site';
 
@@ -9,7 +9,7 @@ export const GET: APIRoute = () => {
   const manifest = {
     id: base,
     name: SITE_NAME,
-    short_name: SITE_NAME,
+    short_name: 'Lenders',
     description: SITE_DESCRIPTION,
     lang: 'en',
     start_url: base,
@@ -22,9 +22,8 @@ export const GET: APIRoute = () => {
       { src: url('icons/icon-512.png'), sizes: '512x512', type: 'image/png', purpose: 'any' },
       { src: url('icons/icon-maskable-512.png'), sizes: '512x512', type: 'image/png', purpose: 'maskable' },
     ],
-    // Long-press the installed app's icon to see these. Example:
-    // { name: 'Notes', short_name: 'Notes', url: url('notes/'), icons: [{ src: url('icons/icon-192.png'), sizes: '192x192', type: 'image/png' }] },
-    shortcuts: [],
+    // Long-press the installed app's icon to see these.
+    shortcuts: [{ name: 'Play', short_name: 'Play', url: url('play/'), icons: [{ src: url('icons/icon-192.png'), sizes: '192x192', type: 'image/png' }] }],
   };
   return new Response(JSON.stringify(manifest, null, 2), { headers: { 'Content-Type': 'application/manifest+json' } });
 };

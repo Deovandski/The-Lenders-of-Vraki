@@ -19,10 +19,6 @@
   "en": "Pressed. This sentence came from the page, so it is translated too.",
   "t": "Apertado. Esta frase veio da página, então ela também é traduzida."
  },
- "26e57c67a024": {
-  "en": "Made by <a href=\"https://github.com/Deovandski\">Deovandski</a>. © 2026 Deovandski Skibinski Junior. Code under the <a href=\"https://github.com/Deovandski/REPO-NAME/blob/main/LICENSE\">MIT license</a>.",
-  "t": "Feito por <a href=\"https://github.com/Deovandski\">Deovandski</a>. © 2026 Deovandski Skibinski Junior. Código sob a <a href=\"https://github.com/Deovandski/REPO-NAME/blob/main/LICENSE\">licença MIT</a>."
- },
  "3cc6e124a8e4": {
   "en": "Text size",
   "t": "Tamanho do texto"
@@ -34,6 +30,10 @@
  "57f5f5efbc59": {
   "en": "Menu",
   "t": "Menu"
+ },
+ "600b40f2fc30": {
+  "en": "Made by <a href=\"https://github.com/Deovandski\">Deovandski</a>. © 2026 Deovandski Skibinski Junior. Code under the <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/LICENSE\">MIT license</a>.",
+  "t": "Feito por <a href=\"https://github.com/Deovandski\">Deovandski</a>. © 2026 Deovandski Skibinski Junior. Código sob a <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/LICENSE\">licença MIT</a>."
  },
  "62bce9422ff2": {
   "en": "Main",
@@ -59,9 +59,9 @@
   "en": "No install button? Open this page in Chrome (⋮ → Open in Chrome), then ⋮ → Install app.",
   "t": "Sem botão de instalar? Abra esta página no Chrome (⋮ → Abrir no Chrome), depois ⋮ → Instalar app."
  },
- "a2c46c859bf4": {
-  "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/REPO-NAME/blob/main/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/REPO-NAME/#privacy\">Privacy</a>.",
-  "t": "Feito com ajuda de IA a partir dos originais do autor: <a href=\"https://github.com/Deovandski/REPO-NAME/blob/main/AI-DISCLOSURE.md\">divulgação de IA</a>. <a href=\"/REPO-NAME/#privacy\">Privacidade</a>."
+ "ab3c4032ce1b": {
+  "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/The-Lenders-of-Vraki/#privacy\">Privacy</a>.",
+  "t": "Feito com ajuda de IA a partir dos originais do autor: <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/AI-DISCLOSURE.md\">divulgação de IA</a>. <a href=\"/The-Lenders-of-Vraki/#privacy\">Privacidade</a>."
  },
  "ab9773fcf6b2": {
   "en": "Project name",
@@ -74,10 +74,6 @@
  "b7ac1c49db50": {
   "en": "Enlarge",
   "t": "Ampliar"
- },
- "b9cb8c5b1ef0": {
-  "en": "Please wait a sec<span class=\"pixel-loader__dots\" aria-hidden=\"true\" data-astro-cid-hhoghhnw=\"\"><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i></span>",
-  "t": "Só um segundinho<span class=\"pixel-loader__dots\" aria-hidden=\"true\" data-astro-cid-hhoghhnw=\"\"><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i></span>"
  },
  "bbfa773e5a63": {
   "en": "Close",
@@ -106,6 +102,10 @@
  "d01d900383e4": {
   "en": "Photo",
   "t": "Foto"
+ },
+ "d29f9d420fd0": {
+  "en": "Please wait a sec<span class=\"pixel-loader__dots\" aria-hidden=\"true\" data-astro-cid-hhoghhnw=\"\"><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i></span>",
+  "t": "Só um segundinho<span class=\"pixel-loader__dots\" aria-hidden=\"true\" data-astro-cid-hhoghhnw=\"\"><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i></span>"
  },
  "d36880a182c5": {
   "en": "Want a language added?",

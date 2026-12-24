@@ -28,7 +28,7 @@
 //   node tools/i18n.ts apply work.json               save the "t" fields of a work file into the store
 //   node tools/i18n.ts prune                         drop translations whose English no longer exists
 //   node tools/i18n.ts rehash                        re-key stored translations from their "en" (after a find/replace
-//                                                    that touched the English, e.g. renaming REPO-NAME)
+//                                                    that touched the English, e.g. renaming The-Lenders-of-Vraki)
 //   node tools/i18n.ts serve [--port 4322]           serve _site/ at the base path, the way GitHub Pages does
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
@@ -53,8 +53,8 @@ const CONFIG: SiteConfig = JSON.parse(fs.readFileSync(path.join(ROOT, 'site.conf
 const DIST = path.join(ROOT, 'dist');
 const OUT = path.join(ROOT, '_site');
 const STORE = path.join(ROOT, 'content', 'i18n');
-const BASE = (CONFIG.base || '').replace(/\/$/, '');            // "/REPO-NAME" or ""
-const SITE_URL = CONFIG.site.replace(/\/$/, '') + BASE;           // "https://deovandski.github.io/REPO-NAME"
+const BASE = (CONFIG.base || '').replace(/\/$/, '');            // "/The-Lenders-of-Vraki" or ""
+const SITE_URL = CONFIG.site.replace(/\/$/, '') + BASE;           // "https://deovandski.github.io/The-Lenders-of-Vraki"
 
 const SKIP_TAGS = new Set(['SCRIPT', 'STYLE', 'SVG', 'NOSCRIPT', 'TEMPLATE', 'CODE', 'PRE', 'TEXTAREA']);
 // data-alt and data-date-label: a gallery button's caption in the photo viewer (Deovandski/Deovandski#577).
@@ -214,6 +214,9 @@ const esc = (s: string): string => s.replace(/&/g, '&amp;').replace(/</g, '&lt;'
 const pagePath = (page: string): string => '/' + page.replace(/index\.html$/, '');
 const pageUrl = (page: string, code?: string): string => `${SITE_URL}${code && code !== 'en' ? '/' + code : ''}${pagePath(page)}`;
 
+/** Folders with one copy for every language: the game (tools/web-game.ts), which has its own Language setting. */
+const ONE_COPY = new Set(['play']);
+
 /** A link to another page stays inside the language; links to files (CSS, images, /_astro/...) don't change. */
 function langLink(href: string, code: string): string {
   if (!href.startsWith(BASE + '/') || href.startsWith('//')) return href;
@@ -221,7 +224,7 @@ function langLink(href: string, code: string): string {
   const bare = rest.split(/[?#]/)[0];
   const first = bare.split('/')[1] ?? '';
   const file = /\.[a-z0-9]+$/i.test(bare) && !bare.endsWith('.html');
-  if (file || first.startsWith('_') || languages().includes(first)) return href;
+  if (file || first.startsWith('_') || ONE_COPY.has(first) || languages().includes(first)) return href;
   return `${BASE}/${code}${rest}`;
 }
 
@@ -455,7 +458,7 @@ const TYPES: Record<string, string> = {
   '.webmanifest': 'application/manifest+json',
 };
 
-/** _site/ at the base path, like GitHub Pages: /REPO-NAME/ja/notes/ -> _site/ja/notes/index.html. */
+/** _site/ at the base path, like GitHub Pages: /The-Lenders-of-Vraki/ja/notes/ -> _site/ja/notes/index.html. */
 function cmdServe(args: Args): void {
   if (!fs.existsSync(OUT)) die('No _site/ yet: run `npm run build` first.');
   const port = Number(args.port) || 4322;
