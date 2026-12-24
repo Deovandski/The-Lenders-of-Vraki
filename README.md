@@ -2,7 +2,30 @@
 
 An idle game about lending money across seven centuries of the [#HusbandOutWorld](https://www.husbandoutworld.com/) world. You run a guild of lenders from 700 to 1390 A.G.: lend fairly and grow slowly, or pile on the debt and draw ire, while factions rise and fall around you and Forway wants its share. It has an ending, and you can lose.
 
-**There is no game here yet.** This repository holds its foundation, the **[white paper](docs/white-paper/README.md)**:
+<p>
+  <img src="docs/images/game-map.jpg" width="240" alt="The world map on a phone: lending offices as pins, with how many loans are ready and how many are late">
+  <img src="docs/images/game-town.jpg" width="240" alt="Freeish, drawn from its real layout, with one shop per borrower and a late loan to deal with">
+  <img src="docs/images/game-council.jpg" width="240" alt="A council, every five years: Forway's bill and one bigger question">
+</p>
+
+## The game
+
+An early version is in [game/](game/), built in Godot. You can play all of it, from the first loan in 700 to the ending in 1390. The numbers, the town pictures and many of the words are first drafts that Deovandski hasn't ruled on ([what's proposed](docs/white-paper/10-open-questions.md)).
+
+To run it on your computer (Node 22 or newer):
+
+```
+npm ci
+node tools/godot.ts        # Godot, checked against its checksum
+node tools/world.ts        # the map, zones, factions and city layouts, from the series' repositories
+~/godot/godot --path game
+```
+
+`npm run game:test` runs its tests, and `npm run game:web` exports it for the browser. How it's put together is in [chapter 15](docs/white-paper/15-technical-architecture.md).
+
+## The white paper
+
+The foundation is the **[white paper](docs/white-paper/README.md)**:
 
 - [What's decided and what's proposed](docs/white-paper/README.md)
 - [The design direction](docs/white-paper/02-design-direction.md)
@@ -21,4 +44,4 @@ The concept and the world are Deovandski's. The white paper was researched and w
 
 ## License
 
-[MIT](LICENSE) © 2026 Deovandski Skibinski Junior, for the code. The #HusbandOutWorld series, its world and its lore are not covered; see the end of [LICENSE](LICENSE).
+[MIT](LICENSE) © 2026 Deovandski Skibinski Junior, for the code. The game's letters are [Alegreya and Alegreya Sans](game/assets/fonts/OFL.txt) by Juan Pablo del Peral, under the SIL Open Font License. The #HusbandOutWorld series, its world and its lore are not covered; see the end of [LICENSE](LICENSE).

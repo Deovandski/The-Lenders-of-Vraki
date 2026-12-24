@@ -1,0 +1,118 @@
+extends Node
+## Takes a picture of every screen, to look at after a change. It never
+## touches a real save.
+##   xvfb-run -s "-screen 0 1600x1600x24" godot --path game res://tests/shots.tscn --resolution 720x1280 -- /tmp/shots phone
+
+var _dir := "/tmp/shots"
+var _tag := "phone"
+var _main: Control
+
+
+func _ready() -> void:
+	var args := OS.get_cmdline_user_args()
+	if args.size() > 0 and _dir != "":
+		_dir = args[0]
+	if args.size() > 1:
+		_tag = args[1]
+	Saves.folder = "user://shots"
+	Saves.now_path = "user://shots_now.json"
+	Saves.medals_path = "user://shots_medals.json"
+	Saves.settings_path = "user://shots_settings.json"
+	Saves.clear_now()
+	_main = load("res://scenes/main.tscn").instantiate()
+	add_child(_main)
+	await _shot("title")
+	_main.screen._start()
+	await _shot("new")
+	Game.start("The Lenders", "flatland-bandit-families")
+	Game.set_paused(true)
+	Lending.lend(Game.g, "flatland", 0)
+	Game.changed.emit()
+	await _shot("first-map")
+	_main.screen.show_town("flatland")
+	Lending.lend_all(Game.g, "flatland")
+	await _shot("first-town")
+	# Forty years on, with a steward.
+	Game.g.steward.on = true
+	Game.g.steward.leaning = "neutral"
+	Check.play(Game.g, VrakiDate.start_of(741) + 170, func(g: Dictionary) -> void:
+		if int(g.day) % 30 == 0:
+			Steward.work(g))
+	Game.g.steward.on = false
+	for id: String in Game.g.towns:
+		Game.g.towns[id].clerk = false
+		Lending.set_terms(Game.g, id, "shark" if "shark" in Lending.terms_allowed(Game.g) else "neutral")
+	Lending.set_terms(Game.g, "flatland", "neutral")
+	Sim.run(Game.g, 47)
+	for r: Dictionary in Vraki.regions():
+		Game.g.ire[r.id] = float(str(r.id).length() * 9 % 70 + 12)
+	Game.changed.emit()
+	var big: Array = Game.g.towns.keys()
+	big.sort_custom(func(a: String, b: String) -> bool: return Vraki.town(a).borrowers > Vraki.town(b).borrowers)
+	_main.screen.show_tab("map")
+	await _shot("map")
+	_main.screen.map.show_overlay("ire")
+	await _shot("map-ire")
+	_main.screen.map.show_overlay("factions")
+	_main.screen.map.look(Vector2(1700, 900), 0.4)
+	await _shot("map-factions")
+	_main.screen.map.show_overlay("none")
+	for id: String in big.slice(0, 3) + [big[-1]]:
+		_main.screen.show_town(id)
+		await _shot("town-" + id)
+	var late := -1
+	for id: String in big:
+		late = (Game.g.towns[id].shops as Array).find_custom(func(s: Dictionary) -> bool: return s.s == "late")
+		if late >= 0:
+			_main.screen.show_town(id)
+			_main.screen._pages.town._tap(late)
+			await _shot("town-late")
+			break
+	for t: Dictionary in Vraki.lending_towns():
+		if Lending.can_open(Game.g, t.id) == "":
+			_main.screen.show_town(t.id)
+			await _shot("town-closed")
+			break
+	for p in ["house", "forway", "book"]:
+		_main.screen.show_tab(p)
+		await _shot(p)
+	Check.play(Game.g, VrakiDate.start_of(745) - 1)
+	Sim.step(Game.g)
+	Game.council_began.emit()
+	await _shot("council")
+	House.settle(Game.g, true)
+	Game.changed.emit()
+	await _shot("council-question")
+	House.answer(Game.g, 0)
+	Game.g.council.heir = true
+	Game.g.council.offers = House.tradition_offers(Game.g)
+	Game.changed.emit()
+	await _shot("council-heir")
+	Game.g.council = {}
+	Game.changed.emit()
+	Menus.menu(_main.screen)
+	await _shot("menu")
+	for m: Modal in [Menus.saves(_main.screen), Menus.settings(_main.screen), Menus.medals(_main.screen)]:
+		await _shot("modal")
+		m.close()
+	Game.g.over = "exile"
+	Game.ended.emit()
+	await _shot("game-over")
+	await _after()
+	Saves.clear_now()
+	get_tree().quit()
+
+
+## smoke.gd's own checks.
+func _after() -> void:
+	pass
+
+
+func _shot(name_: String) -> void:
+	for i in 8:
+		await get_tree().process_frame
+	if _dir == "":
+		return
+	await RenderingServer.frame_post_draw
+	get_viewport().get_texture().get_image().save_png("%s/%s-%s.png" % [_dir, _tag, name_])
+	print("shot ", name_)

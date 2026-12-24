@@ -1,0 +1,14 @@
+{
+	"_about": [
+		"The four economic regions (World Lore, Economy > Economical Regions) as the game uses them. Which town lies in which comes from the zones in game/world/world.json.",
+		"'shark_rate' is the lore's daily rate there (Embassies & Guilds > Banking Services).",
+		"'home' settles the towns that lie in two or more, or in none: whose ire, and whose rate, counts there. The same picks as Sinoi the Fisherman's data/markets.json; Old Fuhrair is in the Gandew region (Lore Consistency, #300).",
+		"'kingdoms' pay Forway a tenth, other cities a fifth and villages 15% (the Prosperity Treaty, Section #5).",
+		"'no_lending' (Game): Hifuna is where Forway exiles people, and Bahyum and Endlessboil have no population on the map."
+	],
+	"shark_rate": {"sanbi": 0.04, "tolerideme": 0.045, "freeish": 0.05, "gandew": 0.055},
+	"home": {"forway": "sanbi", "waterfall": "tolerideme", "triangle": "sanbi", "sundeath": "gandew", "old-fuhrair": "gandew"},
+	"kingdoms": ["sanbi", "tolerideme", "freeish", "gandew"],
+	"tax": {"kingdom": 0.1, "city": 0.2, "village": 0.15},
+	"no_lending": ["hifuna", "bahyum", "endlessboil"]
+}

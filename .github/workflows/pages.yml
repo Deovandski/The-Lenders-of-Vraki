@@ -59,6 +59,24 @@ jobs:
           fi
           npm run build
 
+      # The game, at /play/. After the site's build, not before: everything in public/ is copied once per language, and
+      # the game is about 40 MB (tools/web-game.ts).
+      - name: Cache Godot and its web templates (a new checksum file is a new cache)
+        id: godot-cache
+        uses: actions/cache@v6
+        with:
+          path: |
+            ~/godot
+            ~/.local/share/godot/export_templates
+          key: godot-web-${{ runner.os }}-${{ hashFiles('tools/godot.sha512') }}-v1
+      - name: Download Godot, checked against tools/godot.sha512
+        if: steps.godot-cache.outputs.cache-hit != 'true'
+        run: node tools/godot.ts --templates web
+      - name: Gather the world and export the game
+        run: |
+          node tools/world.ts
+          node tools/web-game.ts
+
       # What each page costs a visitor (perf-budget.json; CLAUDE.md › Performance). It only reports: over budget warns.
       - name: Performance budget
         run: node tools/perf-budget.ts --markdown >> "$GITHUB_STEP_SUMMARY" || echo "::warning::A page is over its performance budget. See the run summary and perf-budget.json."

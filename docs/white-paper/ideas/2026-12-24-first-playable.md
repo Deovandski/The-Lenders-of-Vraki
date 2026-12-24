@@ -1,0 +1,22 @@
+# The first playable version
+
+| Date | Idea | From | Status | Why | Where |
+| --- | --- | --- | --- | --- | --- |
+| 2026-12-24 | Start building the game now, with Sinoi's structure | Deo | Decided | Deo: "Read the white paper and start building the blocks necessary. See Sinoi for structure. Take as as far as possible." | [15](../15-technical-architecture.md) |
+| 2026-12-24 | Map points and city layouts stay replaceable | Deo | Decided | Deo: "There will be more stuff to settle as well, specifically on the world map points and city/kingdom layouts" | [15](../15-technical-architecture.md) |
+| 2026-12-24 | Build it in Godot, in this repository | Claude | Proposed | Claude's reading of "See Sinoi for structure" *(inferred)*. The foundation said the game gets a project of its own | [15](../15-technical-architecture.md) |
+| 2026-12-24 | A town has a set number of borrowers and a loan size, both from its population | Claude | Proposed | Without a limit, one town would be enough for the whole game. Population is the one number the map already has *(inferred)* | [12](../12-economy.md) |
+| 2026-12-24 | Fair borrowers bring the money themselves; neutral and shark loans need collecting, by hand or by a clerk | Claude | Proposed | Fair is best left running, shark is best when you're clicking (chapter 02) *(inferred)* | [12](../12-economy.md) |
+| 2026-12-24 | A late loan: sell another month, knock, take the shop, or forgive it | Claude | Proposed | The lore's extensions and seizures, plus a way to be kind *(inferred)* | [12](../12-economy.md) |
+| 2026-12-24 | Debt per town: at half of what it earns, Forway sends a battalion and the office is gone for ten years | Claude | Proposed | The treaty's Section #5, used as the limit on a shark *(inferred)* | [12](../12-economy.md) |
+| 2026-12-24 | The name drifts toward the terms you lend on, over about ten years | Claude | Proposed | A family's name shouldn't flip in a week, and it decides who backs the next heir *(inferred)* | [12](../12-economy.md) |
+| 2026-12-24 | The family name makes every later loan bigger, by the square root of everything earned | Claude | Proposed | Realm Grinder's pace: twice the bonus takes four times the earnings *(inferred)* | [12](../12-economy.md) |
+| 2026-12-24 | An heir gets half the money and offices a little smaller, and picks one of three traditions to keep for good | Claude | Proposed | A reset you can feel that isn't a new game *(inferred)* | [12](../12-economy.md) |
+| 2026-12-24 | Four signatures end the house, at most one from a gathering, and one is taken back after a calm year | Claude | Proposed | The Forway Law asks for four authorities. Bad luck alone never brings the last one *(inferred)* | [13](../13-events.md) |
+| 2026-12-24 | A warning stops the clock before a game over | Claude | Proposed | Question 3 of chapter 10. A final loss shouldn't be a surprise *(inferred)* | [13](../13-events.md) |
+| 2026-12-24 | A question of the year that waits in the book and never stops the clock | Claude | Proposed | A small choice every year at a second a day would stop the game every six minutes *(inferred)* | [13](../13-events.md) |
+| 2026-12-24 | The steward keeps a fifth of what it earns, pulls back to fair terms when people get angry, and holds councils itself unless one could end the house | Claude | Proposed | It "plays safer than you" (decided); this is how *(inferred)* | [13](../13-events.md) |
+| 2026-12-24 | The game's words: 16 yearly questions, 12 council questions, 12 traditions, 21 achievements, 5 endings with "Still here" for when none fits | Claude | Proposed | The game needs something to ask. None of it is canon *(inferred)* | [13](../13-events.md) |
+| 2026-12-24 | A phone gets the map and one page at a time; a computer gets both side by side | Claude | Proposed | Browser and mobile first *(inferred)* | [14](../14-screens-and-art.md) |
+| 2026-12-24 | Towns drawn in code from their real layout, with one shop per borrower that grows, gets boarded up or changes hands | Claude | Proposed | "You can see the effects in the world". Stand-in art until Deovandski picks a look *(inferred)* | [14](../14-screens-and-art.md) |
+| 2026-12-24 | The world is gathered at every build from HusbandOutWorld and Vraki Atlas | Claude | Proposed | No second copy, and a moved point is in the game without touching it *(inferred)* | [15](../15-technical-architecture.md) |

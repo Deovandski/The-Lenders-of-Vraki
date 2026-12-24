@@ -1,0 +1,21 @@
+{
+	"_about": [
+		"The Vraki calendar (World Lore, 'World Map, Name, Vraki Calendar & UOM'; the same as Sinoi the Fisherman's data/calendar.json).",
+		"A year is 365 days in 4 months, and 73 weeks of 5 days.",
+		"'start_year' and 'end_year' are the game's own (Deovandski, 2026-12-24): 700 to 1390 A.G., one real second a day.",
+		"'council_years' (5) is proposed; 'generation_years' (30) is decided."
+	],
+	"months": [
+		{"name": "Asa", "season": "Spring", "days": 85},
+		{"name": "Paulin", "season": "Summer", "days": 110},
+		{"name": "Moacir", "season": "Fall", "days": 85},
+		{"name": "Adrian", "season": "Winter", "days": 85}
+	],
+	"weekdays": ["Freeday", "Tollday", "Sannday", "Gannday", "Forrday"],
+	"era": "A.G.",
+	"start_year": 700,
+	"end_year": 1390,
+	"council_years": 5,
+	"generation_years": 30,
+	"gathering": {"month": "Paulin", "day": 14}
+}

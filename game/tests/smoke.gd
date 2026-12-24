@@ -1,0 +1,54 @@
+extends "res://tests/shots.gd"
+## Opens every screen without taking pictures, with the autoloads running, and
+## checks the clock. A script error in any screen shows up in the output.
+##   godot --headless --path game res://tests/smoke.tscn
+
+
+func _ready() -> void:
+	_dir = ""
+	await super()
+
+
+func _after() -> void:
+	var bad := 0
+	var check := func(good: bool, what: String) -> void:
+		print("  ok  " if good else "  FAIL  ", what)
+		bad += 0 if good else 1
+	Game.close()
+	check.call(_main.screen is TitleScreen, "closing a game goes back to the title")
+	# Two days' real time away: only as far as the first council.
+	var g := House.new_game("Away", "tolerideme-farm-villages", 4)
+	Lending.lend_all(g, "tolerideme")
+	g.saved_at = Time.get_unix_time_from_system() - 200000.0
+	Game.paused = false
+	Game.open_save(g, true)
+	await get_tree().process_frame
+	check.call(int(Game.g.day) == 1825 and not Game.g.council.is_empty(), "coming back after two days stops at the first council")
+	check.call(float(Game.g.lifetime) > 100.0, "and the fair loans earned meanwhile")
+	Game.act(func() -> void: House.settle(Game.g, true))
+	Game.act(func() -> void: House.answer(Game.g, 0))
+	Game.close_council()
+	Game.speed = 100.0
+	for i in 60:
+		await get_tree().process_frame
+	OS.delay_msec(120)
+	await get_tree().process_frame
+	await get_tree().process_frame
+	check.call(int(Game.g.day) > 1825, "the clock goes on after it")
+	Game.speed = 1.0
+	Game.g.saved_at = Time.get_unix_time_from_system() + 5000.0
+	var day := int(Game.g.day)
+	Game.open_save(Game.g, true)
+	check.call(int(Game.g.day) == day, "a device clock that went back does no harm")
+	Saves.save_as_new(Game.g)
+	for i in 5:
+		OS.delay_msec(3)
+		Saves.save_as_new(Game.g, true)
+	var list := Saves.list()
+	check.call(list.filter(func(s: Dictionary) -> bool: return s.auto).size() == 3 and list.any(func(s: Dictionary) -> bool: return not s.auto), "three saves by itself are kept, and all of yours")
+	for s: Dictionary in list:
+		Saves.remove(s.file)
+	for b: Vector2 in [Vector2(390, 844), Vector2(1179, 2556), Vector2(844, 390), Vector2(1280, 800), Vector2(1920, 1080), Vector2(320, 480)]:
+		var c := ScreenFit.content_size(b)
+		check.call(c.x >= (719 if b.x > b.y else 359) and c.y >= 399, "%s shows %s" % [b, c])
+	print("SMOKE OK" if bad == 0 else "SMOKE FAILED (%d)" % bad)

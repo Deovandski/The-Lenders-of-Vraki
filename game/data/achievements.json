@@ -1,0 +1,26 @@
+{
+	"_about": "Achievements, kept on the device across every game (user://achievements.json), and for Steam later. All Game. 'when' is checked by scripts/sim/achievements.gd.",
+	"achievements": [
+		{"id": "first-loan", "name": "Signed in blood", "about": "Get your first loan paid back.", "when": {"stat": "loans_paid", "at": 1}},
+		{"id": "sapphire", "name": "Five thousand pearls", "about": "Hold a Sapphire.", "when": {"money": 5000}},
+		{"id": "hundred-sapphires", "name": "The chest won't close", "about": "Hold a hundred Sapphires.", "when": {"money": 500000}},
+		{"id": "ten-thousand-sapphires", "name": "More than the kingdom", "about": "Hold ten thousand Sapphires.", "when": {"money": 50000000}},
+		{"id": "five-offices", "name": "Down the road", "about": "Have five offices.", "when": {"towns": 5}},
+		{"id": "twenty-offices", "name": "Household name", "about": "Have twenty offices.", "when": {"towns": 20}},
+		{"id": "every-region", "name": "Four corners", "about": "Have an office in every region.", "when": {"regions": 4}},
+		{"id": "every-town", "name": "Everyone owes you", "about": "Have an office in every town that borrows.", "when": {"every_town": true}},
+		{"id": "extension", "name": "Another month", "about": "Sell an extension.", "when": {"stat": "extensions", "at": 1}},
+		{"id": "fourth-month", "name": "Things snowball", "about": "Sell the same borrower four extensions.", "when": {"stat": "longest_extension", "at": 4}},
+		{"id": "knocks", "name": "Knock knock", "about": "Knock on a hundred doors.", "when": {"stat": "knocks", "at": 100}},
+		{"id": "forgive", "name": "Forget about it", "about": "Forgive twenty loans.", "when": {"stat": "forgiven", "at": 20}},
+		{"id": "heir", "name": "Pass the book", "about": "Hand the house to an heir.", "when": {"generation": 2}},
+		{"id": "ten-heirs", "name": "Ten portraits on the stairs", "about": "Reach the tenth generation.", "when": {"generation": 10}},
+		{"id": "novels", "name": "The present day", "about": "Reach 1039 A.G.", "when": {"year": 1039}},
+		{"id": "three-signatures", "name": "One pen away", "about": "Have three signatures for your exile, and get one taken back.", "when": {"stat": "saved_from_exile", "at": 1}},
+		{"id": "battalion", "name": "They sent a battalion", "about": "Lose a town to its debts.", "when": {"stat": "bled", "at": 1}},
+		{"id": "ending-trusted-house", "name": "The trusted house", "about": "Reach 1390 with towns that are glad of you.", "when": {"ending": "trusted-house"}},
+		{"id": "ending-never-noticed", "name": "Never noticed", "about": "Reach 1390 everywhere, and with a clean record.", "when": {"ending": "never-noticed"}},
+		{"id": "ending-forway-owes-you", "name": "Forway owes you", "about": "Reach 1390 with Forway in your book.", "when": {"ending": "forway-owes-you"}},
+		{"id": "ending-one-nation", "name": "One nation", "about": "A hidden ending.", "hidden": true, "when": {"ending": "one-nation"}}
+	]
+}

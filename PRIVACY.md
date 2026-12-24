@@ -12,7 +12,9 @@ The Settings menu (the gear, top right) saves your Language and Text size choice
 
 The website is also offered in other languages. Those versions were translated ahead of time by AI (Claude) from the English original and say so in a banner at the top.
 
-<!-- If the project also ships an app, add a section for it: what it stores, where, and what it sends (if anything). -->
+## The game
+
+The game keeps your saves, your achievements and your settings (text size, Dev Mode) on your device: in the browser's storage (IndexedDB) when you play in a browser, or in the game's own folder when you run it on a computer. It has no account, no ads and no analytics, and it sends nothing anywhere. "Move a save to another device" gives you your save as text to copy yourself. Clearing the site's data removes the saves.
 
 Questions: open an [issue](https://github.com/Deovandski/REPO-NAME/issues).
 
