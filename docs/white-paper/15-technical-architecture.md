@@ -8,7 +8,7 @@ Drafted December 24, 2026, with the first playable version. **All proposed,** th
 | --- | --- |
 | `data/` | The game's own numbers and words, as JSON |
 | `i18n/` | The translations, one file per language ([tools/game-i18n.ts](../../tools/game-i18n.ts) keeps them) |
-| `assets/` | The letters ([tools/game_fonts.py](../../tools/game_fonts.py) cuts the ones for other scripts), and the sound effects ([tools/sounds.ts](../../tools/sounds.ts) makes them) |
+| `assets/` | The letters, and the sound effects ([tools/sounds.ts](../../tools/sounds.ts) makes them) |
 | `world/` | Gathered by [tools/world.ts](../../tools/world.ts), never committed: the map, zones, towns and roads from HusbandOutWorld; the city layouts and the faction history from Vraki Atlas; the backers from [data/backers.json](../../data/backers.json) |
 | `scripts/sim/` | The rules: functions over one Dictionary, which is also the save. They need no screen, so a test can play 690 years in about three minutes |
 | `scripts/autoload/` | The clock, saves, the screen's size, short messages, sound |
@@ -33,7 +33,7 @@ The game is ready for the website's 14 languages, and none is translated yet.
 - **Whole sentences,** with the number and the names filled in, because other languages put them in another order and have other plurals.
 - **The book is saved as facts, not as sentences** ([SAVE_FORMAT.md](../SAVE_FORMAT.md)), so an old house reads in a language picked later.
 - **Names** come spelled from HusbandOutWorld's glossaries. A name they don't have yet is translated here until they do.
-- **Letters:** the browser downloads the letters of Chinese, Japanese, Korean, Arabic, Thai or Hindi only when somebody picks that language (up to 1.3 MB). In Arabic the screens are mirrored, and the map isn't.
+- **Letters:** [tools/game_fonts.py](../../tools/game_fonts.py) cuts each script's font to what the game needs. The browser downloads the letters of Chinese, Japanese, Korean, Arabic, Thai or Hindi only when somebody picks that language (up to 1.3 MB). In Arabic the screens are mirrored, and the map isn't.
 - **Which languages show:** a language is in Settings once some of it is translated, and is picked by itself on a device in that language from 90%. Dev Mode lists them all.
 
 ## Where it runs
