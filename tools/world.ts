@@ -3,7 +3,7 @@
 //
 //   node tools/world.ts                             the newest commits on GitHub
 //   node tools/world.ts --lore ../HusbandOutWorld   a clone on this computer, as it is right now
-//   node tools/world.ts --atlas ../vraki-atlas      the same for the drafts (city layouts, faction history)
+//   node tools/world.ts --atlas ../vraki-atlas      the same for the faction history
 //
 // This repository never keeps a second copy of the map, the zones or the city layouts (CLAUDE.md, "The white paper"),
 // so a border, a town or a layout that Deovandski changes is in the game at its next build:
@@ -11,7 +11,7 @@
 //   zones.png      which zone each spot is in: the grey of a pixel is the zone's place in world.json's list, plus one
 //   world.json     the zones, the towns (cities and villages) and the roads, cut down to what the game reads
 //   factions.json  who holds which ground and when, and what happened, from vraki-atlas's drafts/factions.json
-//   layouts.json   the city and village layouts, from vraki-atlas's drafts/layouts/
+//   layouts.json   the city and village layouts, from HusbandOutWorld's content/city-views/layouts/ (Vraki Atlas makes them)
 //   backers.json   data/backers.json of this repository, unchanged
 //   index.json     which commits all of it came from
 import { execFileSync } from 'node:child_process';
@@ -43,13 +43,19 @@ const git = (...words: string[]): string => execFileSync('git', words, { encodin
 const round = (n: number): number => Math.round(n * 10) / 10;
 
 /** A repository's files: a clone on this computer, or the newest commit on GitHub. */
-async function source(repo: string, local: string | undefined): Promise<{ commit: string; read: (file: string) => Promise<Buffer> }> {
-  if (local) return { commit: git('-C', local, 'rev-parse', 'HEAD'), read: async (file) => fs.readFileSync(path.join(local, file)) };
+async function source(repo: string, local: string | undefined): Promise<{ commit: string; read: (file: string) => Promise<Buffer>; has: (file: string) => Promise<boolean> }> {
+  if (local) return { commit: git('-C', local, 'rev-parse', 'HEAD'), read: async (file) => fs.readFileSync(path.join(local, file)), has: async (file) => fs.existsSync(path.join(local, file)) };
   const commit = git('ls-remote', `https://github.com/${repo}`, 'refs/heads/main').split(/\s/)[0];
+  const address = (file: string): string => `https://raw.githubusercontent.com/${repo}/${commit}/${file.split('/').map(encodeURIComponent).join('/')}`;
   return {
     commit,
+    has: async (file) => {
+      const res = await fetch(address(file), { method: 'HEAD' });
+      if (!res.ok && res.status !== 404) throw new Error(`${repo} ${file}: ${res.status} ${res.statusText}`);
+      return res.ok;
+    },
     read: async (file) => {
-      const res = await fetch(`https://raw.githubusercontent.com/${repo}/${commit}/${file.split('/').map(encodeURIComponent).join('/')}`);
+      const res = await fetch(address(file));
       if (!res.ok) throw new Error(`${repo} ${file}: ${res.status} ${res.statusText}`);
       return Buffer.from(await res.arrayBuffer());
     },
@@ -151,7 +157,7 @@ await sharp(await lore.read(map.pictures.plain)).flatten({ background: '#3f62a0'
 // Smaller copies of the picture, so the map doesn't shimmer when it's zoomed out. Godot fills in the rest of the file.
 fs.writeFileSync(path.join(OUT, 'map.webp.import'), '[remap]\n\nimporter="texture"\ntype="CompressedTexture2D"\n\n[deps]\n\nsource_file="res://world/map.webp"\n\n[params]\n\ncompress/mode=1\ncompress/lossy_quality=0.85\nmipmaps/generate=true\n');
 
-// The faction history and the layouts.
+// The faction history, then the layouts.
 const atlas = atlasDrafts();
 /** The history's notes to us ("The heist is written; the year is approved.") aren't news anyone in Vraki would tell. */
 const spoken = (text: string): string => text.replace(/ [^.]*; the years? (?:is|are) approved\./g, '').replace(/ \(The notes [^)]*\)/g, '');
@@ -165,10 +171,14 @@ fs.writeFileSync(path.join(OUT, 'factions.json'), JSON.stringify({
   world: factions.world.map(({ year, text }) => ({ year, text })),
 }));
 const layouts: Record<string, object> = {};
-for (const town of towns) {
-  const file = path.join(atlas.dir, 'layouts', `${town.id}.json`);
-  if (!fs.existsSync(file)) { console.warn(`::warning::${town.id} has no layout yet: the game draws a plain street.`); continue; }
-  const l = JSON.parse(fs.readFileSync(file, 'utf8')) as Layout;
+const drawn = await Promise.all(towns.map(async (town) => {
+  const file = `content/city-views/layouts/${town.id}.json`;
+  return await lore.has(file) ? JSON.parse((await lore.read(file)).toString('utf8')) as Layout : null;
+}));
+if (!drawn.some(Boolean)) throw new Error('HusbandOutWorld has no content/city-views/layouts/, so no town would have its layout.');
+for (const [i, town] of towns.entries()) {
+  const l = drawn[i];
+  if (!l) { console.warn(`::warning::${town.id} has no layout yet: the game draws a plain street.`); continue; }
   layouts[town.id] = { bounds: l.frame.bounds, ground: l.ground.map(shape), ways: l.ways.map(shape), walls: l.walls.map(shape), buildings: l.buildings.map(shape) };
 }
 fs.writeFileSync(path.join(OUT, 'layouts.json'), JSON.stringify(layouts));

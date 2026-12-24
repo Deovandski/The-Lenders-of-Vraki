@@ -1,6 +1,6 @@
 # 09 — Cities and villages
 
-Recorded December 24, 2026. The layouts are for the whole series, not only this game, so they'll live in [HusbandOutWorld](https://github.com/Deovandski/HusbandOutWorld). This chapter says what the game needs from them.
+Recorded December 24, 2026. The layouts are for the whole series, not only this game, so they live in [HusbandOutWorld](https://github.com/Deovandski/HusbandOutWorld) (`content/city-views/layouts/`), copied there from Vraki Atlas. This chapter says what the game needs from them.
 
 ## Decided
 
