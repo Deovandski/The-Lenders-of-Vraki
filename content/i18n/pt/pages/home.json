@@ -11,6 +11,10 @@
   "en": "Your Language and Text size choices are saved in this browser only, so the site remembers them next time. They never leave your device.",
   "t": "Suas escolhas de Idioma e Tamanho do texto ficam salvas só neste navegador, para o site lembrar delas na próxima vez. Elas nunca saem do seu dispositivo."
  },
+ "416fa3674d03": {
+  "en": "This website has no cookies, no analytics and no ads. The game keeps your saves, achievements and settings in your browser and sends them nowhere. It's hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/REPO-NAME/issues\">GitHub issues</a>.",
+  "t": "Este site não tem cookies, análises nem anúncios. O jogo guarda seus saves, conquistas e configurações no seu navegador e não os envia para lugar nenhum. O site é hospedado no GitHub Pages, então o <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> vê o seu endereço IP quando envia a página. Dúvidas vão para as <a href=\"https://github.com/Deovandski/REPO-NAME/issues\">issues do GitHub</a>."
+ },
  "4d03360029d3": {
   "en": "What it is, in one line",
   "t": "O que é, em uma linha"
@@ -22,10 +26,6 @@
  "58b243733010": {
   "en": "Press me",
   "t": "Aperte aqui"
- },
- "5dca5fe0e6cc": {
-  "en": "This website has no cookies, no analytics and no ads. It's hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/REPO-NAME/issues\">GitHub issues</a>.",
-  "t": "Este site não tem cookies, análises nem anúncios. Ele é hospedado no GitHub Pages, então o <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> vê o seu endereço IP quando envia a página. Dúvidas vão para as <a href=\"https://github.com/Deovandski/REPO-NAME/issues\">issues do GitHub</a>."
  },
  "68b07e6ec186": {
   "en": "A short label",

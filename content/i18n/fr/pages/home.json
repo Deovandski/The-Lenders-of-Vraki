@@ -11,6 +11,10 @@
   "en": "Your Language and Text size choices are saved in this browser only, so the site remembers them next time. They never leave your device.",
   "t": "Vos choix de Langue et de Taille du texte sont enregistrés uniquement dans ce navigateur, pour que le site s'en souvienne la prochaine fois. Ils ne quittent jamais votre appareil."
  },
+ "416fa3674d03": {
+  "en": "This website has no cookies, no analytics and no ads. The game keeps your saves, achievements and settings in your browser and sends them nowhere. It's hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/REPO-NAME/issues\">GitHub issues</a>.",
+  "t": "Ce site n'a ni cookies, ni statistiques, ni publicités. Le jeu garde vos sauvegardes, vos succès et vos réglages dans votre navigateur et ne les envoie nulle part. Le site est hébergé sur GitHub Pages, donc <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> voit votre adresse IP quand il vous envoie la page. Les questions vont dans les <a href=\"https://github.com/Deovandski/REPO-NAME/issues\">issues GitHub</a>."
+ },
  "4d03360029d3": {
   "en": "What it is, in one line",
   "t": "Ce que c’est, en une ligne"
@@ -22,10 +26,6 @@
  "58b243733010": {
   "en": "Press me",
   "t": "Appuyez ici"
- },
- "5dca5fe0e6cc": {
-  "en": "This website has no cookies, no analytics and no ads. It's hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/REPO-NAME/issues\">GitHub issues</a>.",
-  "t": "Ce site n'a ni cookies, ni statistiques, ni publicités. Il est hébergé sur GitHub Pages, donc <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> voit votre adresse IP quand il vous envoie la page. Les questions vont dans les <a href=\"https://github.com/Deovandski/REPO-NAME/issues\">issues GitHub</a>."
  },
  "68b07e6ec186": {
   "en": "A short label",

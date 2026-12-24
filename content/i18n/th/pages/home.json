@@ -11,6 +11,10 @@
   "en": "Your Language and Text size choices are saved in this browser only, so the site remembers them next time. They never leave your device.",
   "t": "ตัวเลือกภาษาและขนาดตัวอักษรของคุณจะบันทึกไว้ในเบราว์เซอร์นี้เท่านั้น เพื่อให้เว็บไซต์จำไว้ในครั้งหน้า และจะไม่ออกไปจากอุปกรณ์ของคุณ"
  },
+ "416fa3674d03": {
+  "en": "This website has no cookies, no analytics and no ads. The game keeps your saves, achievements and settings in your browser and sends them nowhere. It's hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/REPO-NAME/issues\">GitHub issues</a>.",
+  "t": "เว็บไซต์นี้ไม่มีคุกกี้ ไม่มีการวิเคราะห์ และไม่มีโฆษณา เกมเก็บเซฟ ความสำเร็จ และการตั้งค่าของคุณไว้ในเบราว์เซอร์ของคุณ และไม่ส่งไปที่ไหน เว็บไซต์โฮสต์บน GitHub Pages ดังนั้น <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> จะเห็นที่อยู่ IP ของคุณเมื่อส่งหน้าเว็บให้คุณ มีคำถามส่งได้ที่ <a href=\"https://github.com/Deovandski/REPO-NAME/issues\">GitHub issues</a>"
+ },
  "4d03360029d3": {
   "en": "What it is, in one line",
   "t": "บอกว่ามันคืออะไรในบรรทัดเดียว"
@@ -22,10 +26,6 @@
  "58b243733010": {
   "en": "Press me",
   "t": "กดเลย"
- },
- "5dca5fe0e6cc": {
-  "en": "This website has no cookies, no analytics and no ads. It's hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/REPO-NAME/issues\">GitHub issues</a>.",
-  "t": "เว็บไซต์นี้ไม่มีคุกกี้ ไม่มีการวิเคราะห์ และไม่มีโฆษณา เว็บไซต์โฮสต์บน GitHub Pages ดังนั้น <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> จะเห็นที่อยู่ IP ของคุณเมื่อส่งหน้าเว็บให้คุณ มีคำถามส่งได้ที่ <a href=\"https://github.com/Deovandski/REPO-NAME/issues\">GitHub issues</a>"
  },
  "68b07e6ec186": {
   "en": "A short label",

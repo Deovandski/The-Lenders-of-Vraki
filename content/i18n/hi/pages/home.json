@@ -11,6 +11,10 @@
   "en": "Your Language and Text size choices are saved in this browser only, so the site remembers them next time. They never leave your device.",
   "t": "आपकी भाषा और टेक्स्ट के आकार की पसंद सिर्फ़ इसी ब्राउज़र में सेव होती है, ताकि साइट अगली बार उसे याद रखे। यह कभी आपके डिवाइस से बाहर नहीं जाती।"
  },
+ "416fa3674d03": {
+  "en": "This website has no cookies, no analytics and no ads. The game keeps your saves, achievements and settings in your browser and sends them nowhere. It's hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/REPO-NAME/issues\">GitHub issues</a>.",
+  "t": "इस वेबसाइट पर न कुकीज़ हैं, न एनालिटिक्स, न विज्ञापन। गेम आपके सेव, उपलब्धियाँ और सेटिंग्स आपके ब्राउज़र में ही रखता है और उन्हें कहीं नहीं भेजता। यह वेबसाइट GitHub Pages पर होस्ट है, इसलिए पेज भेजते समय <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> आपका IP पता देखता है। सवाल <a href=\"https://github.com/Deovandski/REPO-NAME/issues\">GitHub इश्यू</a> में पूछें।"
+ },
  "4d03360029d3": {
   "en": "What it is, in one line",
   "t": "यह क्या है, एक पंक्ति में"
@@ -22,10 +26,6 @@
  "58b243733010": {
   "en": "Press me",
   "t": "मुझे दबाएँ"
- },
- "5dca5fe0e6cc": {
-  "en": "This website has no cookies, no analytics and no ads. It's hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/REPO-NAME/issues\">GitHub issues</a>.",
-  "t": "इस वेबसाइट पर न कुकीज़ हैं, न एनालिटिक्स, न विज्ञापन। यह GitHub Pages पर होस्ट है, इसलिए पेज भेजते समय <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> आपका IP पता देखता है। सवाल <a href=\"https://github.com/Deovandski/REPO-NAME/issues\">GitHub इश्यू</a> में पूछें।"
  },
  "68b07e6ec186": {
   "en": "A short label",
