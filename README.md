@@ -44,4 +44,4 @@ The concept and the world are Deovandski's. The white paper was researched and w
 
 ## License
 
-[MIT](LICENSE) © 2026 Deovandski Skibinski Junior, for the code. The game's letters are [Alegreya and Alegreya Sans](game/assets/fonts/OFL.txt) by Juan Pablo del Peral, under the SIL Open Font License. The #HusbandOutWorld series, its world and its lore are not covered; see the end of [LICENSE](LICENSE).
+[MIT](LICENSE) © 2026 Deovandski Skibinski Junior, for the code. The game's letters are [Alegreya and Alegreya Sans](game/assets/fonts/OFL.txt) by Juan Pablo del Peral, and Noto Sans for Chinese, Japanese, Korean, Arabic, Thai and Hindi, all under the SIL Open Font License. The #HusbandOutWorld series, its world and its lore are not covered; see the end of [LICENSE](LICENSE).

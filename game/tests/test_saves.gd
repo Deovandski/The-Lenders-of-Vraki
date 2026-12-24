@@ -29,8 +29,22 @@ func _init() -> void:
 	back.towns["a-town-that-was-removed"] = (back.towns.values()[0] as Dictionary).duplicate(true)
 	ok(not SaveFile.checked(back).towns.has("a-town-that-was-removed"), "a town the map lost is closed, and the save still opens")
 	DirAccess.remove_absolute(path)
+	_version_1()
 	_numbers()
 	done("SAVES")
+
+
+## save_v1.txt was made by the game as it was before version 2, with a steward
+## and a warning waiting.
+func _version_1() -> void:
+	var g := SaveFile.from_text(FileAccess.get_file_as_string("res://tests/save_v1.txt"))
+	ok(not g.is_empty() and int(g.version) == SaveFile.VERSION, "a save of version 1 opens")
+	var old: Dictionary = g.news[0]
+	ok(old.has("t") and News.words(old) == old.t and not g.steward.report.is_empty() and News.steward_words(g.steward.report[-1]) != "", "its book still reads as it was written: %s" % News.words(old))
+	ok(News.warning(g.notices[0])[0] == "One signature left", "and so does its warning")
+	g.notices.clear()
+	Check.play(g, int(g.day) + 800)
+	ok((g.news as Array).any(func(n: Dictionary) -> bool: return n.has("id")) and g.news.all(func(n: Dictionary) -> bool: return News.words(n) != ""), "and it goes on, with new lines after the old ones")
 
 
 func _numbers() -> void:

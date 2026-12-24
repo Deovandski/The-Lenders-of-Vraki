@@ -14,7 +14,7 @@ The website is also offered in other languages. Those versions were translated a
 
 ## The game
 
-The game keeps your saves, your achievements and your settings (text size, sound volume, Dev Mode) on your device: in the browser's storage (IndexedDB) when you play in a browser, or in the game's own folder when you run it on a computer. It has no account, no ads and no analytics, and it sends nothing anywhere. "Move a save to another device" gives you your save as text to copy yourself. Clearing the site's data removes the saves.
+The game keeps your saves, your achievements and your settings (language, text size, sound volume, Dev Mode) on your device: in the browser's storage (IndexedDB) when you play in a browser, or in the game's own folder when you run it on a computer. It has no account, no ads and no analytics, and it sends nothing anywhere. In a browser, picking Chinese, Japanese, Korean, Arabic, Thai or Hindi downloads that language's letters from this same website. "Move a save to another device" gives you your save as text to copy yourself. Clearing the site's data removes the saves.
 
 Questions: open an [issue](https://github.com/Deovandski/REPO-NAME/issues).
 

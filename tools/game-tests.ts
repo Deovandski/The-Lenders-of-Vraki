@@ -21,7 +21,7 @@ const years = (leaning: string, until?: number): Test => ({
   name: `${leaning} until ${until ?? 1390}`, run: ['-s', 'res://tests/full_run.gd', '--', leaning, ...(until ? [`until=${until}`] : [])], says: 'FULL RUN OK', minutes: until ? 4 : 20,
 });
 const all: Test[] = [
-  ...['world', 'lending', 'house', 'saves', 'sounds'].map(unit),
+  ...['world', 'lending', 'house', 'saves', 'sounds', 'words'].map(unit),
   { name: 'smoke', run: ['res://tests/smoke.tscn'], says: 'SMOKE OK', minutes: 3 },
   ...['fair', 'neutral', 'shark'].map((l) => years(l, args.includes('--full') ? undefined : 760)),
 ];

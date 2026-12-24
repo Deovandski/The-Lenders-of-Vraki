@@ -42,7 +42,7 @@ func list() -> Array:
 	for f in DirAccess.get_files_at(folder):
 		if f.ends_with(".json"):
 			var g := SaveFile.read(folder + "/" + f)
-			if int(g.get("version", 0)) == SaveFile.VERSION:
+			if SaveFile.opens(g):
 				out.append({"file": f, "name": g.name, "day": int(g.day), "money": float(g.money), "generation": int(g.generation), "auto": f.begins_with("auto-"), "at": float(g.get("saved_at", 0))})
 	out.sort_custom(func(a: Dictionary, b: Dictionary) -> bool: return a.at > b.at if a.at != b.at else a.file > b.file)
 	return out

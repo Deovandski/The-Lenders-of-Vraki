@@ -37,6 +37,8 @@ static func month(day: int) -> Array:
 	return ["", 1, ""]
 
 
+## English only: "14th". Texts with {nth} also get the plain number, for the
+## other languages.
 static func ordinal(n: int) -> String:
 	if n % 100 in [11, 12, 13]:
 		return "%dth" % n
@@ -45,8 +47,19 @@ static func ordinal(n: int) -> String:
 
 ## "Paulin 14th, 1039 A.G."
 static func words(day: int) -> String:
+	# i18n: A date. {day} is the plain number, for languages that don't say "14th".
+	return Words.say("{month} {nth}, {year} {era}", _parts(day))
+
+
+## The same without the era, where there's little room.
+static func short_words(day: int) -> String:
+	# i18n: A date. {day} is the plain number, for languages that don't say "14th".
+	return Words.say("{month} {nth}, {year}", _parts(day))
+
+
+static func _parts(day: int) -> Dictionary:
 	var m := month(day)
-	return "%s %s, %d %s" % [m[0], ordinal(m[1]), year(day), config().era]
+	return {"month": Words.named(m[0]), "nth": ordinal(m[1]), "day": m[1], "year": year(day), "era": config().era}
 
 
 ## The day of the year the gathering in Paulin falls on.
@@ -74,19 +87,37 @@ static func is_succession(day: int) -> bool:
 	return day > 0 and day % (int(config().generation_years) * YEAR) == 0 and day < last_day()
 
 
-## "2 years", "40 days": how long until something, in the game's own time.
+## "2 years", "40 days": how long something takes, in the game's own time.
 static func span(days: int) -> String:
 	if days >= YEAR * 2:
-		return "%d years" % (days / YEAR)
+		# i18n: How long, as the {time} in "Forway's battalion is here for another {time}"
+		return Words.count("{n} year", "{n} years", days / YEAR)
 	if days >= 60:
-		return "%d months" % (days / 30)
-	return "1 day" if days == 1 else "%d days" % days
+		# i18n: How long
+		return Words.count("{n} month", "{n} months", days / 30)
+	# i18n: How long
+	return Words.count("{n} day", "{n} days", days)
+
+
+## "in 2 years", "in 40 days": when something happens. Its own words, because
+## in many languages "in" changes the word after it.
+static func ahead(days: int) -> String:
+	if days >= YEAR * 2:
+		# i18n: When, as the {when} in "Next loan due {when}"
+		return Words.count("in {n} year", "in {n} years", days / YEAR)
+	if days >= 60:
+		# i18n: When
+		return Words.count("in {n} month", "in {n} months", days / 30)
+	# i18n: When
+	return Words.count("in {n} day", "in {n} days", days)
 
 
 ## Real time for a number of days: one second each.
 static func real_time(days: int) -> String:
 	if days >= 3600:
-		return "%d h %d min" % [days / 3600, days % 3600 / 60]
+		# i18n: Hours and minutes, short
+		return Words.say("{h} h {min} min", {"h": days / 3600, "min": days % 3600 / 60})
 	if days >= 60:
-		return "%d min" % (days / 60)
-	return "%d s" % days
+		return Words.say("{min} min", {"min": days / 60})
+	# i18n: Seconds, short
+	return Words.say("{s} s", {"s": days})

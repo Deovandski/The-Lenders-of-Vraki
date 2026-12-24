@@ -140,16 +140,17 @@ static func wake(g: Dictionary, day: int) -> void:
 	g.next = mini(int(g.next), day)
 
 
+## "" when an office can open there, or else why not, in words.
 static func can_open(g: Dictionary, id: String) -> String:
 	var t := Vraki.town(id)
 	if g.towns.has(id):
-		return "You have an office here."
+		return Words.say("You have an office here.")
 	if not t.lends:
-		return "Nobody borrows here."
+		return Words.say("Nobody borrows here.")
 	if id in Mods.rules(g).get("closed", []):
-		return "They'd never borrow from anyone your backer knows."
+		return Words.say("They'd never borrow from anyone your backer knows.")
 	if int(g.closed.get(id, 0)) > int(g.day):
-		return "Forway's battalion is here for another %s." % VrakiDate.span(int(g.closed[id]) - int(g.day))
+		return Words.say("Forway's battalion is here for another {time}.", {"time": VrakiDate.span(int(g.closed[id]) - int(g.day))})
 	return ""
 
 
@@ -186,7 +187,7 @@ static func open_office(g: Dictionary, id: String) -> bool:
 	if can_open(g, id) != "" or not _spend(g, open_cost(g, id)):
 		return false
 	new_office(g, id)
-	News.add(g, "office", "An office opened in %s." % Vraki.town(id).name)
+	News.add(g, "office", "office-opened", {"town": id})
 	return true
 
 
@@ -421,7 +422,7 @@ static func _threatened(g: Dictionary) -> void:
 	if Mods.rules(g).get("angry_after", "") == "threat" and not g.get("angry", false):
 		g.angry = true
 		Mods.dirty()
-		News.add(g, "bad", "You threatened a family, and your backers heard. They've turned on you.")
+		News.add(g, "bad", "threatened")
 
 
 static func shut(g: Dictionary, id: String, i: int, days: int, state := "shut") -> void:
@@ -511,13 +512,11 @@ static func month(g: Dictionary) -> void:
 			if s.s == "late" and not rival.is_empty() and int(g.day) - int(s.l) > int(eco().late.rival_after) and roll(g) < float(eco().late.rival_chance):
 				g.money = float(g.money) + float(s.p) * float(eco().late.rival_pays)
 				shut(g, id, i, int(eco().late.rival_days), "rival")
-				bought.append(Vraki.town(id).name)
+				bought.append(id)
 		if float(t.strain) >= float(st.most):
 			_battalion(g, id)
-	if bought.size() == 1:
-		News.add(g, "rival", "%s bought a late loan of yours in %s. That shop is theirs for a year." % [rival.name, bought[0]])
-	elif bought.size() > 1:
-		News.add(g, "rival", "%s bought %d late loans of yours, one of them in %s. Those shops are theirs for a year." % [rival.name, bought.size(), bought[-1]])
+	if not bought.is_empty():
+		News.add(g, "rival", "rival-bought", {"rival": rival.id, "n": bought.size(), "town": bought[-1]})
 
 
 ## The treaty, Section #5: at half of what a town earns, Forway takes it back.
@@ -526,6 +525,6 @@ static func _battalion(g: Dictionary, id: String) -> void:
 	g.closed[id] = int(g.day) + int(eco().strain.closed_years) * VrakiDate.YEAR
 	g.stats.bled = int(g.stats.get("bled", 0)) + 1
 	g.stats.unclean_day = g.day
-	News.add(g, "bad", "%s owed half of what it earns. Forway sent a battalion, and your office there is gone." % Vraki.town(id).name)
+	News.add(g, "bad", "battalion", {"town": id})
 	if g.towns.is_empty():
 		House.lose(g, "bled-dry")

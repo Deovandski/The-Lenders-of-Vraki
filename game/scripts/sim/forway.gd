@@ -24,14 +24,14 @@ static func earn(g: Dictionary, profit: float, region: String, tax: float) -> vo
 		if float(f.arrears) < 1.0:
 			f.called_in = false
 			f.arrears = 0.0
-			News.add(g, "good", "Forway's debt is paid. The embassies open their doors again.")
+			News.add(g, "good", "debt-paid")
 	elif float(f.loan) > 0.0:
 		var taken := minf(float(f.loan), profit * float(rules().loan.takes))
 		f.loan = float(f.loan) - taken
 		kept -= taken
 		if float(f.loan) < 1.0:
 			f.loan = 0.0
-			News.add(g, "good", "Forway's loan is paid back.")
+			News.add(g, "good", "loan-paid")
 	g.money = float(g.money) + kept
 	f.base[region] = float(f.base.get(region, 0.0)) + profit * tax
 	g.lifetime = float(g.lifetime) + profit
@@ -91,7 +91,7 @@ static func month(g: Dictionary) -> void:
 	if float(f.loan) > 0.0:
 		f.loan = float(f.loan) * pow(1.0 + float(rules().loan.rate), 30)
 		if float(f.loan) >= float(f.borrowed) * float(rules().loan.bad_at) * 4.0 and not f.called_in:
-			call_in(g, float(f.loan), "The loan from Forway has grown past anything it was.")
+			call_in(g, float(f.loan), "called-in-loan")
 			f.loan = 0.0
 	var raid: Dictionary = rules().raid
 	for region: String in g.ire:
@@ -118,7 +118,7 @@ static func _raid(g: Dictionary, region: String) -> void:
 	add_ire(g, region, -float(rules().raid.calms))
 	g.stats.raids = int(g.stats.get("raids", 0)) + 1
 	g.stats.unclean_day = g.day
-	News.add(g, "bad", "Forway raided the office in %s, because people in the %s are angry with you. Contracts over %s are gone." % [Vraki.town(id).name, Vraki.region_name(region), Balls.words(lost)])
+	News.add(g, "bad", "raid", {"town": id, "region": region, "money": lost})
 
 
 ## The yearly gathering: angry regions sign for exile, one signature a year,
@@ -132,7 +132,7 @@ static func gathering(g: Dictionary) -> void:
 		if int(f.signatures) >= 3:
 			g.stats.saved_from_exile = 1
 		f.signatures = int(f.signatures) - 1
-		News.add(g, "good", "An authority took its signature back. %d left on the paper for your exile." % f.signatures)
+		News.add(g, "good", "signature-back", {"n": f.signatures})
 
 
 static func sign_exile(g: Dictionary, n: int) -> void:
@@ -144,9 +144,9 @@ static func sign_exile(g: Dictionary, n: int) -> void:
 	if int(f.signatures) >= need:
 		House.lose(g, "exile")
 		return
-	News.add(g, "bad", "An authority signed for your exile to Hifuna. That makes %d of %d." % [f.signatures, need])
+	News.add(g, "bad", "signature", {"n": f.signatures, "need": need})
 	if int(f.signatures) == need - 1:
-		House.warn(g, "One signature left", "Three of the four authorities have signed for your exile to Hifuna. The next signature ends the house, and it's a final end. Bring the ire under %d in every region before the next gathering: lend fairly, forgive, or pay a bribe at the council." % int(rules().signature.at))
+		House.warn(g, "signatures", {"n": int(rules().signature.at)})
 
 
 # ---------------------------------------------------------------- the bill
@@ -175,20 +175,21 @@ static func _settle(g: Dictionary, missing: float) -> void:
 	f.called_in = false
 	f.arrears = 0.0
 	if missing < 1.0:
-		News.add(g, "forway", "Forway's bill is paid.")
+		News.add(g, "forway", "bill-paid")
 	elif was:
 		House.lose(g, "debt")
 	else:
-		call_in(g, missing, "The bill wasn't paid.")
+		call_in(g, missing, "called-in-bill")
 
 
+## `why`: "called-in-bill" or "called-in-loan" (data/news.json).
 static func call_in(g: Dictionary, amount: float, why: String) -> void:
 	var f: Dictionary = g.forway
 	f.called_in = true
 	f.arrears = float(f.arrears) + amount
 	g.stats.unclean_day = g.day
-	News.add(g, "bad", "%s Forway called the debt in: %s." % [why, Balls.words(amount)])
-	House.warn(g, "Forway calls in the debt", "%s You owe %s. Until it's paid, Forway takes nine tenths of everything you earn. If any of it is still owed after the next council, the house is finished, and it's a final end." % [why, Balls.words(float(f.arrears))])
+	News.add(g, "bad", why, {"money": amount})
+	House.warn(g, why, {"money": f.arrears})
 
 
 static func bribe_cost(g: Dictionary) -> float:
@@ -203,7 +204,7 @@ static func bribe(g: Dictionary) -> bool:
 	g.money = float(g.money) - cost
 	g.forway.bribes = int(g.forway.bribes) + 1
 	add_ire_everywhere(g, -float(rules().bribe.calms))
-	News.add(g, "forway", "A small gift reached the right desk. People are less angry than they were this morning.")
+	News.add(g, "forway", "gift")
 	return true
 
 
@@ -224,7 +225,7 @@ static func borrow(g: Dictionary) -> bool:
 	g.forway.loan = amount
 	g.forway.borrowed = amount
 	g.money = float(g.money) + amount
-	News.add(g, "forway", "You signed for a loan of %s from Forway. It takes %d%% of what you earn until it's paid." % [Balls.words(amount), roundi(float(rules().loan.takes) * 100)])
+	News.add(g, "forway", "loan-signed", {"money": amount, "n": roundi(float(rules().loan.takes) * 100)})
 	return true
 
 
@@ -251,5 +252,5 @@ static func lend(g: Dictionary) -> bool:
 	g.money = float(g.money) - amount
 	g.forway.owes = float(g.forway.owes) + amount
 	add_ire_everywhere(g, -float(rules().lend.calms))
-	News.add(g, "forway", "Forway borrowed %s from you. It asked you not to mention it." % Balls.words(amount))
+	News.add(g, "forway", "lent-to-forway", {"money": amount})
 	return true

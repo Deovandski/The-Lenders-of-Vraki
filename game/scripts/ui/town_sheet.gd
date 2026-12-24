@@ -44,7 +44,7 @@ func build() -> void:
 	var g := Game.g
 	var place := Vraki.town(town)
 	var open: bool = g.towns.has(town)
-	var head := Ui.row([Ui.title(place.name, 24)])
+	var head := Ui.row([Ui.title(Vraki.town_name(town), 24)])
 	if g.towns.size() > 1 and open:
 		for step in [-1, 1]:
 			var b := Ui.button("‹" if step < 0 else "›", _tour.bind(step))
@@ -52,13 +52,24 @@ func build() -> void:
 			b.custom_minimum_size.x = Ui.TAP
 			head.add_child(b)
 	add_child(head)
-	var people := "" if float(place.pop) <= 0.0 or place.kind == "village" else ", %s people" % Balls.number(place.pop)
-	add_child(Ui.text("%s in the %s%s" % [str(place.kind).capitalize(), Vraki.region_name(place.region), people], 13, Ui.DIM))
+	add_child(Ui.text(_what(place), 13, Ui.DIM))
 	if open:
 		_office()
 	else:
 		_not_open()
 	_who()
+
+
+## "City in the Sanbi Region, 12.5K people".
+static func _what(place: Dictionary) -> String:
+	var values := {"region": Vraki.region_name(place.region), "people": Balls.number(place.pop)}
+	var counted: bool = float(place.pop) > 0.0
+	match str(place.kind):
+		"kingdom":
+			return Words.say("Kingdom in the {region}, {people} people", values) if counted else Words.say("Kingdom in the {region}", values)
+		"city":
+			return Words.say("City in the {region}, {people} people", values) if counted else Words.say("City in the {region}", values)
+	return Words.say("Village in the {region}", values)
 
 
 func _tour(step: int) -> void:
@@ -76,17 +87,17 @@ func _not_open() -> void:
 		add_child(Ui.card([Ui.text(why)]))
 		return
 	var facts := [
-		["Borrowers", "up to %d" % int(place.borrowers)],
-		["A usual loan", Balls.words(float(place.size) * float(g.renown) * Mods.mult(g, "size", town))],
-		["Shark rate here", "%s a day" % Ui.percent(Lending.rate("shark", town))],
-		["Forway's tax", "%d%% of what you earn" % roundi(float(place.tax) * 100.0)],
-		["Nearest office", "%s km away" % Balls.number(Mods.nearest_office(g, town))],
+		[Words.say("Borrowers"), Words.say("up to {n}", {"n": int(place.borrowers)})],
+		[Words.say("A usual loan"), Balls.words(float(place.size) * float(g.renown) * Mods.mult(g, "size", town))],
+		[Words.say("Shark rate here"), Words.say("{rate} a day", {"rate": Words.percent(Lending.rate("shark", town))})],
+		[Words.say("Forway's tax"), Words.say("{share} of what you earn", {"share": Words.percent(float(place.tax))})],
+		[Words.say("Nearest office"), Words.say("{n} km away", {"n": Balls.number(Mods.nearest_office(g, town))})],
 	]
 	add_child(Ui.card(facts.map(func(f: Array) -> Control: return Ui.row([Ui.text(f[0], 14, Ui.DIM), Ui.label(f[1], 14, Ui.INK_LIGHT, "bold")]))))
-	add_child(buy(func() -> String: return "Open an office", func() -> float: return Lending.open_cost(Game.g, town), func() -> void:
+	add_child(buy(func() -> String: return Words.say("Open an office"), func() -> float: return Lending.open_cost(Game.g, town), func() -> void:
 		if Lending.open_office(Game.g, town):
 			Sound.play("open")
-			Toasts.say("Open for business in %s" % Vraki.town(town).name, Ui.GOLD), Ui.RAISED))
+			Toasts.say(Words.say("Open for business in {town}", {"town": Vraki.town_name(town)}), Ui.GOLD), Ui.RAISED))
 
 
 # ---------------------------------------------------------------- your office
@@ -105,24 +116,26 @@ func _office() -> void:
 	var row := Ui.row([])
 	if int(Game.g.towns[town].level) < int(place.levels):
 		row.add_child(buy(
-			func() -> String: return "Better office (%d)" % (int(Game.g.towns[town].level) + 1),
+			func() -> String: return Words.say("Better office ({level})", {"level": int(Game.g.towns[town].level) + 1}),
 			func() -> float: return Lending.level_cost(Game.g, town),
 			func() -> void:
 				if Lending.level_up(Game.g, town):
 					Sound.play("bigger")))
 	if not Game.g.towns[town].clerk:
-		row.add_child(buy(func() -> String: return "Hire a clerk", func() -> float: return Lending.clerk_cost(Game.g, town), func() -> void:
+		row.add_child(buy(func() -> String: return Words.say("Hire a clerk"), func() -> float: return Lending.clerk_cost(Game.g, town), func() -> void:
 			if Lending.hire_clerk(Game.g, town):
 				Sound.play("clerk")
-				Toasts.say("The clerk collects and lends by itself now")))
+				Toasts.say(Words.say("The clerk collects and lends by itself now"))))
 	if row.get_child_count() > 0:
 		add_child(row)
 	add_child(_terms())
 	_meters()
 	add_child(said(func() -> String:
 		var t: Dictionary = Game.g.towns[town]
-		var words := "%d of %d borrowers. A loan here is %s." % [(t.shops as Array).size(), int(Vraki.town(town).borrowers), Balls.words(Lending.loan_size(Game.g, town))]
-		return words + (" The clerk collects, lends again and sells extensions." if t.clerk else " Every new level brings another borrower and bigger loans."), 13, Ui.DIM, "text", true))
+		return Words.join([
+			Words.say("{n} of {all} borrowers.", {"n": (t.shops as Array).size(), "all": int(Vraki.town(town).borrowers)}),
+			Words.say("A loan here is {money}.", {"money": Balls.words(Lending.loan_size(Game.g, town))}),
+			Words.say("The clerk collects, lends again and sells extensions.") if t.clerk else Words.say("Every new level brings another borrower and bigger loans.")]), 13, Ui.DIM, "text", true))
 
 
 ## Collects what's ready, or lends to whoever isn't borrowing.
@@ -144,11 +157,11 @@ func _all_button() -> Button:
 		var size_ := Lending.loan_size(Game.g, town)
 		b.disabled = ready_ == 0 and (idle == 0 or Lending.free_money(Game.g) < size_)
 		if ready_ > 0:
-			b.text = "Collect %d and lend again" % ready_
+			b.text = Words.count("Collect {n} and lend again", "Collect {n} and lend again", ready_)
 		elif idle > 0:
-			b.text = "Lend to %d: %s each" % [idle, Balls.words(size_)]
+			b.text = Words.count("Lend to {n}: {money} each", "Lend to {n}: {money} each", idle, {"money": Balls.words(size_)})
 		else:
-			b.text = "Next loan due in %s" % _next_due())
+			b.text = _next_due())
 	return b
 
 
@@ -161,7 +174,7 @@ func _next_due() -> String:
 	for s: Dictionary in Game.g.towns[town].shops:
 		if s.s == "out":
 			least = mini(least, int(s.d) - int(Game.g.day))
-	return VrakiDate.span(maxi(0, least)) if least < Lending.NEVER else "a while"
+	return Words.say("Next loan due {when}", {"when": VrakiDate.ahead(maxi(0, least))}) if least < Lending.NEVER else Words.say("Next loan due in a while")
 
 
 func _terms() -> Control:
@@ -170,26 +183,39 @@ func _terms() -> Control:
 	var row := Ui.row([], 6)
 	for terms: String in Lending.TERMS:
 		var on: bool = g.towns[town].terms == terms
-		var b := Ui.button("%s\n%s a day" % [terms.capitalize(), Ui.percent(Lending.rate(terms, town))], func() -> void:
+		var b := Ui.button(BackerCard.lane_name(terms) + "\n" + Words.say("{rate} a day", {"rate": Words.percent(Lending.rate(terms, town))}), func() -> void:
 			Game.act(func() -> void: Lending.set_terms(Game.g, town, terms)), Ui.lane_color(terms) if on else Ui.RAISED, Ui.INK if on else Ui.INK_LIGHT)
 		b.disabled = not terms in allowed
 		row.add_child(b)
 	var about: String = {
-		"fair": "People bring the money themselves, borrow more, and come to like you.",
-		"neutral": "Forway's own rate. Somebody has to collect it.",
-		"shark": "The most money, if you chase it. Four in ten don't pay on the day.",
+		"fair": Words.say("People bring the money themselves, borrow more, and come to like you."),
+		"neutral": Words.say("Forway's own rate. Somebody has to collect it."),
+		"shark": Words.say("The most money, if you chase it. Four in ten don't pay on the day."),
 	}[g.towns[town].terms]
 	if allowed.size() < 3:
-		about += " Your backer only allows %s terms." % " and ".join(allowed)
+		about = Words.join([about, _only(allowed)])
 	return Ui.column([row, Ui.text(about, 13, Ui.DIM)], 4)
+
+
+## Which terms a backer allows, when it isn't all three.
+static func _only(allowed: Array) -> String:
+	match allowed:
+		["fair"]: return Words.say("Your backer only allows fair terms.")
+		["neutral"]: return Words.say("Your backer only allows neutral terms.")
+		["shark"]: return Words.say("Your backer only allows shark terms.")
+		["fair", "neutral"]: return Words.say("Your backer only allows fair and neutral terms.")
+		["fair", "shark"]: return Words.say("Your backer only allows fair and shark terms.")
+	return Words.say("Your backer only allows neutral and shark terms.")
 
 
 func _meters() -> void:
 	var region: String = Vraki.town(town).region
 	for m: Array in [
-		["Debt", func() -> float: return float(Game.g.towns[town].strain) * 2.0, Ui.BAD, func() -> String: return "%d%% of 50%%" % roundi(Game.g.towns[town].strain)],
-		["Trust", func() -> float: return float(Game.g.towns[town].loyalty) * 100.0, Ui.GOOD, func() -> String: return "%d%%" % roundi(float(Game.g.towns[town].loyalty) * 100.0)],
-		["Ire", func() -> float: return Forway.ire(Game.g, region), Ui.GOLD, func() -> String: return "%d of 100" % roundi(Forway.ire(Game.g, region))],
+		# i18n: How deep the town is in debt. A short word: there's little room
+		[Words.say("Debt"), func() -> float: return float(Game.g.towns[town].strain) * 2.0, Ui.BAD, func() -> String: return Words.say("{n} of {all}", {"n": Words.percent(roundf(Game.g.towns[town].strain) / 100.0), "all": Words.percent(0.5)})],
+		# i18n: How much the town trusts the lender. A short word
+		[Words.say("Trust"), func() -> float: return float(Game.g.towns[town].loyalty) * 100.0, Ui.GOOD, func() -> String: return Words.percent(roundf(float(Game.g.towns[town].loyalty) * 100.0) / 100.0)],
+		[Words.say("Ire"), func() -> float: return Forway.ire(Game.g, region), Ui.GOLD, func() -> String: return Words.say("{n} of {all}", {"n": roundi(Forway.ire(Game.g, region)), "all": 100})],
 	]:
 		var name_ := Ui.label(m[0], 13, Ui.DIM)
 		name_.custom_minimum_size.x = 38
@@ -202,7 +228,7 @@ func _meters() -> void:
 			value.text = m[3].call())
 		add_child(Ui.row([name_, bar, value]))
 	if float(Game.g.towns[town].strain) >= float(Lending.eco().strain.worries_at):
-		add_child(Ui.text("At half of what the town earns, Forway sends a battalion and your office is gone. Lend on fairer terms until this falls.", 13, Ui.BAD))
+		add_child(Ui.text(Words.say("At half of what the town earns, Forway sends a battalion and your office is gone. Lend on fairer terms until this falls."), 13, Ui.BAD))
 
 
 # ---------------------------------------------------------------- one shop
@@ -212,7 +238,7 @@ func _tap(i: int) -> void:
 	if i >= (t.shops as Array).size():
 		_shop = -1
 		Sound.play("tap")
-		Toasts.say("Nobody borrows here yet. A better office brings the next one.")
+		Toasts.say(Words.say("Nobody borrows here yet. A better office brings the next one."))
 		rebuild()
 		return
 	match str(t.shops[i].s):
@@ -227,7 +253,7 @@ func _tap(i: int) -> void:
 				if Lending.lend(Game.g, town, i):
 					Sound.play("lend")
 				else:
-					Toasts.say("Not enough money for a loan of %s" % Balls.words(Lending.loan_size(Game.g, town)), Ui.BAD))
+					Toasts.say(Words.say("Not enough money for a loan of {money}", {"money": Balls.words(Lending.loan_size(Game.g, town))}), Ui.BAD))
 			rebuild()
 		_:
 			Sound.play("tap")
@@ -251,19 +277,30 @@ func _shop_card() -> void:
 	match str(s.s):
 		"out":
 			add_child(Ui.card([
-				Ui.text("%s loan" % str(s.t).capitalize(), 15, Ui.lane_color(s.t), "bold"),
+				Ui.text(_loan_name(s.t), 15, Ui.lane_color(s.t), "bold"),
 				said(func() -> String:
 					var o: Dictionary = Game.g.towns[town].shops[i]
 					if o.s != "out":
 						return ""
-					return "Owes %s now, and it grows %s a day. Due in %s.%s" % [Balls.words(Lending.owed(o, int(Game.g.day))), Ui.percent(float(o.r)), VrakiDate.span(maxi(0, int(o.d) - int(Game.g.day))), " Extended %d times." % int(o.x) if int(o.x) > 0 else ""], 14, Ui.INK_LIGHT, "text", true)]))
+					return Words.join([
+						Words.say("Owes {money} now, and it grows {rate} a day.", {"money": Balls.words(Lending.owed(o, int(Game.g.day))), "rate": Words.percent(float(o.r))}),
+						# i18n: When the loan has to be paid back: "in 12 days"
+						Words.say("Due {when}.", {"when": VrakiDate.ahead(maxi(0, int(o.d) - int(Game.g.day)))}),
+						Words.count("Extended {n} time.", "Extended {n} times.", int(o.x)) if int(o.x) > 0 else ""]), 14, Ui.INK_LIGHT, "text", true)]))
 		"late":
 			_late_card(s, i)
 		"shut":
-			add_child(Ui.card([Ui.text("Boarded up. Somebody else may open here in %s." % VrakiDate.span(maxi(1, int(s.d) - day)), 14)]))
+			add_child(Ui.card([Ui.text(Words.say("Boarded up. Somebody else may open here {when}.", {"when": VrakiDate.ahead(maxi(1, int(s.d) - day))}), 14)]))
 		"rival":
 			var who := Backers.rival(g, VrakiDate.year(day))
-			add_child(Ui.card([Ui.text("%s bought this loan. The shop is theirs for another %s." % [who.get("name", "Another lender"), VrakiDate.span(maxi(1, int(s.d) - day))], 14)]))
+			add_child(Ui.card([Ui.text(Words.say("{rival} bought this loan. The shop is theirs for another {time}.", {"rival": Backers.name_of(who.id) if not who.is_empty() else Words.say("Another lender"), "time": VrakiDate.span(maxi(1, int(s.d) - day))}), 14)]))
+
+
+static func _loan_name(terms: String) -> String:
+	match terms:
+		"fair": return Words.say("Fair loan")
+		"neutral": return Words.say("Neutral loan")
+	return Words.say("Shark loan")
 
 
 func _late_card(s: Dictionary, i: int) -> void:
@@ -274,23 +311,25 @@ func _late_card(s: Dictionary, i: int) -> void:
 		var o: Dictionary = Game.g.towns[town].shops[i]
 		if o.s != "late":
 			return ""
-		return "Late, and owes %s. They leave town in %s." % [Balls.words(Lending.owed(o, int(Game.g.day)) * (1.0 - float(o.k))), VrakiDate.span(maxi(1, int(o.l) + int(Lending.eco().late.flees_after) - int(Game.g.day)))], 14, Ui.INK_LIGHT, "text", true)
+		return Words.say("Late, and owes {money}. They leave town {when}.", {"money": Balls.words(Lending.owed(o, int(Game.g.day)) * (1.0 - float(o.k))), "when": VrakiDate.ahead(maxi(1, int(o.l) + int(Lending.eco().late.flees_after) - int(Game.g.day)))}), 14, Ui.INK_LIGHT, "text", true)
 	var pieces: Array = [words]
 	var first := Ui.row([], 6)
 	if Lending.can_extend(g, s):
 		var price := Lending.extension_price(s, day)
-		first.add_child(Ui.button("Another month\n%s" % ("free" if price <= 0.0 else "+" + Balls.words(price)), func() -> void: _deal(i, func() -> String:
+		# i18n: free: this costs nothing. +{money}: what the borrower pays for another month
+		var pays := Words.say("free") if price <= 0.0 else Words.say("+{money}", {"money": Balls.words(price)})
+		first.add_child(Ui.button(Words.say("Another month") + "\n" + pays, func() -> void: _deal(i, func() -> String:
 			var got := Lending.extension_price(Game.g.towns[town].shops[i], int(Game.g.day))
 			if Lending.extend(Game.g, town, i):
 				Sound.play("extend")
-				_view.pop(i, "+" + Ui.short(got) if got > 0.0 else "OK", Ui.GOLD)
+				_view.pop(i, "+" + Ui.short(got) if got > 0.0 else Words.say("OK"), Ui.GOLD)
 				return ""
 			Sound.play("no")
-			return "They can't pay for another month.")))
+			return Words.say("They can't pay for another month."))))
 	elif s.get("f", false):
-		pieces.append(Ui.text("They can't pay for another month.", 13, Ui.DIM))
+		pieces.append(Ui.text(Words.say("They can't pay for another month."), 13, Ui.DIM))
 	if not rules.get("no_knocking", false):
-		first.add_child(Ui.button("Knock on the door", func() -> void: _deal(i, func() -> String:
+		first.add_child(Ui.button(Words.say("Knock on the door"), func() -> void: _deal(i, func() -> String:
 			Sound.play("knock")
 			var got := Lending.knock(Game.g, town, i)
 			_view.pop(i, "+" + Ui.short(got), Ui.GOLD)
@@ -298,15 +337,15 @@ func _late_card(s: Dictionary, i: int) -> void:
 	pieces.append(first)
 	var second := Ui.row([], 6)
 	if not rules.get("no_seizing", false):
-		second.add_child(Ui.button("Take the shop", func() -> void: _deal(i, func() -> String:
+		second.add_child(Ui.button(Words.say("Take the shop"), func() -> void: _deal(i, func() -> String:
 			Sound.play("seize")
 			var got := Lending.seize(Game.g, town, i)
 			_view.pop(i, "+" + Ui.short(got), Ui.BAD)
-			return "The shop is boarded up. The whole street saw it."), Color("6b2f33")))
-	second.add_child(Ui.button("Forgive it", func() -> void: _deal(i, func() -> String:
+			return Words.say("The shop is boarded up. The whole street saw it.")), Color("6b2f33")))
+	second.add_child(Ui.button(Words.say("Forgive it"), func() -> void: _deal(i, func() -> String:
 		Sound.play("forgive")
 		Lending.forgive(Game.g, town, i)
-		return "Forgiven. People will talk about it."), Color("2f5a41")))
+		return Words.say("Forgiven. People will talk about it.")), Color("2f5a41")))
 	pieces.append(second)
 	add_child(Ui.card(pieces, Ui.RAISED, Ui.SHARK))
 
@@ -329,14 +368,16 @@ func _who() -> void:
 	var here := Vraki.factions_in(town, year)
 	if here.is_empty():
 		return
-	var pieces: Array = [Ui.text("Who's here in %d" % year, 13, Ui.DIM)]
+	var pieces: Array = [Ui.text(Words.say("Who's here in {year}", {"year": year}), 13, Ui.DIM)]
+	# i18n: How strong a faction is in a town: it's there, it's strong, or it runs the town
+	var strengths := [Words.say("present"), Words.say("strong"), Words.say("run it")]
 	for h: Array in here.slice(0, 5):
 		var f := Vraki.faction(h[0])
 		var dot := ColorRect.new()
 		dot.color = Color(str(f.color))
 		dot.custom_minimum_size = Vector2(10, 10)
 		dot.size_flags_vertical = SIZE_SHRINK_CENTER
-		pieces.append(Ui.row([dot, Ui.text(f.name, 14), Ui.label(["", "present", "strong", "run it"][clampi(roundi(h[1]), 1, 3)], 13, Ui.DIM)]))
+		pieces.append(Ui.row([dot, Ui.text(Words.named(f.name), 14), Ui.label(strengths[clampi(roundi(h[1]), 1, 3) - 1], 13, Ui.DIM)]))
 	if Mods.on_ground(Game.g, town):
-		pieces.append(Ui.text("Your backer's people live here, so loans are %d%% bigger." % roundi(float(Db.data("economy").ground_bonus) * 100.0), 13, Ui.GOOD))
+		pieces.append(Ui.text(Words.say("Your backer's people live here, so loans are {share} bigger.", {"share": Words.percent(float(Db.data("economy").ground_bonus))}), 13, Ui.GOOD))
 	add_child(Ui.card(pieces))
