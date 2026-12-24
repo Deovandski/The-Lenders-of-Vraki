@@ -11,10 +11,6 @@
   "en": "Your Language and Text size choices are saved in this browser only, so the site remembers them next time. They never leave your device.",
   "t": "تُحفظ اختياراتك للغة وحجم النص في هذا المتصفح فقط، كي يتذكرها الموقع في المرة القادمة. ولا تغادر جهازك أبدًا."
  },
- "416fa3674d03": {
-  "en": "This website has no cookies, no analytics and no ads. The game keeps your saves, achievements and settings in your browser and sends them nowhere. It's hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/REPO-NAME/issues\">GitHub issues</a>.",
-  "t": "لا يستخدم هذا الموقع ملفات تعريف الارتباط ولا أدوات تحليل ولا إعلانات. تحفظ اللعبة تقدّمك المحفوظ وإنجازاتك وإعداداتك في متصفحك ولا ترسلها إلى أي مكان. الموقع مستضاف على GitHub Pages، لذا يرى <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> عنوان IP الخاص بك عندما يرسل إليك الصفحة. الأسئلة على <a href=\"https://github.com/Deovandski/REPO-NAME/issues\">مشكلات GitHub</a>."
- },
  "4d03360029d3": {
   "en": "What it is, in one line",
   "t": "ما هو، في سطر واحد"
@@ -34,6 +30,10 @@
  "74e4031ec03f": {
   "en": "Replace this with the project's own content. Every heading, paragraph, list item, button and alt text becomes a translation segment; mark anything that must stay as it is with <code>translate=\"no\"</code>.",
   "t": "استبدل هذا بمحتوى المشروع نفسه. كل عنوان وفقرة وعنصر قائمة وزر ونص بديل يصبح مقطعًا للترجمة؛ وضع علامة <code>translate=\"no\"</code> على كل ما يجب أن يبقى كما هو."
+ },
+ "8a3f9f965c6b": {
+  "en": "This website has no cookies, no analytics and no ads. The game keeps your saves, achievements and settings in your browser and sends them nowhere. It's hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">GitHub issues</a>.",
+  "t": "لا يستخدم هذا الموقع ملفات تعريف الارتباط ولا أدوات تحليل ولا إعلانات. تحفظ اللعبة تقدّمك المحفوظ وإنجازاتك وإعداداتك في متصفحك ولا ترسلها إلى أي مكان. الموقع مستضاف على GitHub Pages، لذا يرى <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> عنوان IP الخاص بك عندما يرسل إليك الصفحة. الأسئلة على <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">مشكلات GitHub</a>."
  },
  "8cd94e77d17f": {
   "en": "A paragraph that tells a visitor what this is and why it exists.",

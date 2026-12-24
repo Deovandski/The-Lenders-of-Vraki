@@ -11,10 +11,6 @@
   "en": "Your Language and Text size choices are saved in this browser only, so the site remembers them next time. They never leave your device.",
   "t": "Tus elecciones de Idioma y Tamaño del texto se guardan solo en este navegador, para que el sitio las recuerde la próxima vez. Nunca salen de tu dispositivo."
  },
- "416fa3674d03": {
-  "en": "This website has no cookies, no analytics and no ads. The game keeps your saves, achievements and settings in your browser and sends them nowhere. It's hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/REPO-NAME/issues\">GitHub issues</a>.",
-  "t": "Este sitio no tiene cookies, ni analíticas, ni anuncios. El juego guarda tus partidas, logros y ajustes en tu navegador y no los envía a ninguna parte. El sitio está alojado en GitHub Pages, así que <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> ve tu dirección IP cuando te envía la página. Las preguntas, en las <a href=\"https://github.com/Deovandski/REPO-NAME/issues\">incidencias de GitHub</a>."
- },
  "4d03360029d3": {
   "en": "What it is, in one line",
   "t": "Qué es, en una línea"
@@ -34,6 +30,10 @@
  "74e4031ec03f": {
   "en": "Replace this with the project's own content. Every heading, paragraph, list item, button and alt text becomes a translation segment; mark anything that must stay as it is with <code>translate=\"no\"</code>.",
   "t": "Sustituye esto por el contenido propio del proyecto. Cada título, párrafo, elemento de lista, botón y texto alternativo se convierte en un segmento de traducción; marca con <code>translate=\"no\"</code> todo lo que deba quedarse como está."
+ },
+ "8a3f9f965c6b": {
+  "en": "This website has no cookies, no analytics and no ads. The game keeps your saves, achievements and settings in your browser and sends them nowhere. It's hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">GitHub issues</a>.",
+  "t": "Este sitio no tiene cookies, ni analíticas, ni anuncios. El juego guarda tus partidas, logros y ajustes en tu navegador y no los envía a ninguna parte. El sitio está alojado en GitHub Pages, así que <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> ve tu dirección IP cuando te envía la página. Las preguntas, en las <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">incidencias de GitHub</a>."
  },
  "8cd94e77d17f": {
   "en": "A paragraph that tells a visitor what this is and why it exists.",

@@ -99,7 +99,7 @@ const markdownTwin = Astro.url.pathname.endsWith('/') && !/\/404\/?$/.test(Astro
   <a class="skip" href="#main">Skip to content</a>
   <div class="wrap">
     <header class="top">
-      <a class="brand" href={url()} translate="no">{SITE_NAME}</a>
+      <a class="brand" href={url()} translate="no"><img src={url('icon.svg')} alt="" width="32" height="32"><span class="brand__name">{SITE_NAME}</span></a>
       <div class="top-end">
         {NAV.length > 0 && (
           <NavMenu class="site-nav" items={NAV.map((n) => ({ ...n, current: isCurrent(n.href, Astro.url.pathname) }))} />

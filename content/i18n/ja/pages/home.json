@@ -11,10 +11,6 @@
   "en": "Your Language and Text size choices are saved in this browser only, so the site remembers them next time. They never leave your device.",
   "t": "「言語」と「文字サイズ」の選択はこのブラウザにだけ保存され、次回も覚えておけるようにしています。あなたの端末の外に出ることはありません。"
  },
- "416fa3674d03": {
-  "en": "This website has no cookies, no analytics and no ads. The game keeps your saves, achievements and settings in your browser and sends them nowhere. It's hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/REPO-NAME/issues\">GitHub issues</a>.",
-  "t": "このサイトには Cookie も解析もなく、広告もありません。ゲームのセーブデータ、実績、設定はお使いのブラウザに保存され、どこにも送信されません。GitHub Pages でホストしているため、ページを送るときに <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> があなたの IP アドレスを知ることになります。質問は <a href=\"https://github.com/Deovandski/REPO-NAME/issues\">GitHub の issue</a> へどうぞ。"
- },
  "4d03360029d3": {
   "en": "What it is, in one line",
   "t": "それが何かを1行で"
@@ -34,6 +30,10 @@
  "74e4031ec03f": {
   "en": "Replace this with the project's own content. Every heading, paragraph, list item, button and alt text becomes a translation segment; mark anything that must stay as it is with <code>translate=\"no\"</code>.",
   "t": "ここをプロジェクト自身の内容に置き換えてください。見出し、段落、リスト項目、ボタン、代替テキストはすべて翻訳の単位になります。そのまま残すべきものには <code>translate=\"no\"</code> を付けてください。"
+ },
+ "8a3f9f965c6b": {
+  "en": "This website has no cookies, no analytics and no ads. The game keeps your saves, achievements and settings in your browser and sends them nowhere. It's hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">GitHub issues</a>.",
+  "t": "このサイトには Cookie も解析もなく、広告もありません。ゲームのセーブデータ、実績、設定はお使いのブラウザに保存され、どこにも送信されません。GitHub Pages でホストしているため、ページを送るときに <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> があなたの IP アドレスを知ることになります。質問は <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">GitHub の issue</a> へどうぞ。"
  },
  "8cd94e77d17f": {
   "en": "A paragraph that tells a visitor what this is and why it exists.",

@@ -19,10 +19,6 @@
   "en": "Pressed. This sentence came from the page, so it is translated too.",
   "t": "눌렀습니다. 이 문장은 페이지에서 온 것이라 이것도 번역됩니다."
  },
- "26e57c67a024": {
-  "en": "Made by <a href=\"https://github.com/Deovandski\">Deovandski</a>. © 2026 Deovandski Skibinski Junior. Code under the <a href=\"https://github.com/Deovandski/REPO-NAME/blob/main/LICENSE\">MIT license</a>.",
-  "t": "<a href=\"https://github.com/Deovandski\">Deovandski</a> 제작. © 2026 Deovandski Skibinski Junior. 코드는 <a href=\"https://github.com/Deovandski/REPO-NAME/blob/main/LICENSE\">MIT 라이선스</a>를 따릅니다."
- },
  "3cc6e124a8e4": {
   "en": "Text size",
   "t": "글자 크기"
@@ -34,6 +30,10 @@
  "57f5f5efbc59": {
   "en": "Menu",
   "t": "메뉴"
+ },
+ "600b40f2fc30": {
+  "en": "Made by <a href=\"https://github.com/Deovandski\">Deovandski</a>. © 2026 Deovandski Skibinski Junior. Code under the <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/LICENSE\">MIT license</a>.",
+  "t": "<a href=\"https://github.com/Deovandski\">Deovandski</a> 제작. © 2026 Deovandski Skibinski Junior. 코드는 <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/LICENSE\">MIT 라이선스</a>를 따릅니다."
  },
  "62bce9422ff2": {
   "en": "Main",
@@ -59,9 +59,9 @@
   "en": "No install button? Open this page in Chrome (⋮ → Open in Chrome), then ⋮ → Install app.",
   "t": "설치 버튼이 없나요? 이 페이지를 Chrome에서 열고(⋮ → Chrome에서 열기), ⋮ → 앱 설치."
  },
- "a2c46c859bf4": {
-  "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/REPO-NAME/blob/main/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/REPO-NAME/#privacy\">Privacy</a>.",
-  "t": "작가의 원작을 바탕으로 AI의 도움을 받아 만들었습니다: <a href=\"https://github.com/Deovandski/REPO-NAME/blob/main/AI-DISCLOSURE.md\">AI 공개</a>. <a href=\"/REPO-NAME/#privacy\">개인정보</a>."
+ "ab3c4032ce1b": {
+  "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/The-Lenders-of-Vraki/#privacy\">Privacy</a>.",
+  "t": "작가의 원작을 바탕으로 AI의 도움을 받아 만들었습니다: <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/AI-DISCLOSURE.md\">AI 공개</a>. <a href=\"/The-Lenders-of-Vraki/#privacy\">개인정보</a>."
  },
  "ab9773fcf6b2": {
   "en": "Project name",
@@ -74,10 +74,6 @@
  "b7ac1c49db50": {
   "en": "Enlarge",
   "t": "확대"
- },
- "b9cb8c5b1ef0": {
-  "en": "Please wait a sec<span class=\"pixel-loader__dots\" aria-hidden=\"true\" data-astro-cid-hhoghhnw=\"\"><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i></span>",
-  "t": "잠깐만 기다려 주세요<span class=\"pixel-loader__dots\" aria-hidden=\"true\" data-astro-cid-hhoghhnw=\"\"><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i></span>"
  },
  "bbfa773e5a63": {
   "en": "Close",
@@ -106,6 +102,10 @@
  "d01d900383e4": {
   "en": "Photo",
   "t": "사진"
+ },
+ "d29f9d420fd0": {
+  "en": "Please wait a sec<span class=\"pixel-loader__dots\" aria-hidden=\"true\" data-astro-cid-hhoghhnw=\"\"><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i></span>",
+  "t": "잠깐만 기다려 주세요<span class=\"pixel-loader__dots\" aria-hidden=\"true\" data-astro-cid-hhoghhnw=\"\"><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i></span>"
  },
  "d36880a182c5": {
   "en": "Want a language added?",

@@ -1,0 +1,17 @@
+---
+// The home page's hero, laid out like Sinoi the Fisherman's (its site/index.html and style.css): the game's own picture
+// with the title in the sky, then the words and the buttons on the night under it.
+// The picture is a sheet of frames, top to bottom, drawn by tools/hero_art.py; CSS plays it. It stands still with
+// prefers-reduced-motion. The slot is what goes under the picture.
+import town from '../assets/hero/town.png';
+import title from '../assets/hero/title.png';
+import { SITE_NAME } from '../lib/site';
+const FRAMES = 8, FRAME_MS = 150; // FRAMES in tools/hero_art.py: change both
+---
+<div class="hero">
+  <div class="hero-scene" style={`--town: url(${town.src}); --frames: ${FRAMES}; --loop: ${FRAMES * FRAME_MS}ms`}>
+    <div class="hero-art" aria-hidden="true"></div>
+    <h1><img src={title.src} width={title.width} height={title.height} alt={SITE_NAME} translate="no" data-no-zoom></h1>
+  </div>
+  <div class="hero-body"><slot /></div>
+</div>

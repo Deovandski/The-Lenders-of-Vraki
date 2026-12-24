@@ -11,10 +11,6 @@
   "en": "Your Language and Text size choices are saved in this browser only, so the site remembers them next time. They never leave your device.",
   "t": "Pilihan Bahasa dan Saiz teks anda disimpan dalam pelayar ini sahaja, supaya laman ini mengingatinya lain kali. Ia tidak pernah keluar dari peranti anda."
  },
- "416fa3674d03": {
-  "en": "This website has no cookies, no analytics and no ads. The game keeps your saves, achievements and settings in your browser and sends them nowhere. It's hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/REPO-NAME/issues\">GitHub issues</a>.",
-  "t": "Laman web ini tiada kuki, tiada analitik dan tiada iklan. Permainan ini menyimpan simpanan, pencapaian dan tetapan anda dalam pelayar anda dan tidak menghantarnya ke mana-mana. Laman ini dihoskan di GitHub Pages, jadi <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> melihat alamat IP anda apabila menghantar halaman kepada anda. Soalan boleh dihantar ke <a href=\"https://github.com/Deovandski/REPO-NAME/issues\">isu GitHub</a>."
- },
  "4d03360029d3": {
   "en": "What it is, in one line",
   "t": "Apakah ini, dalam satu baris"
@@ -34,6 +30,10 @@
  "74e4031ec03f": {
   "en": "Replace this with the project's own content. Every heading, paragraph, list item, button and alt text becomes a translation segment; mark anything that must stay as it is with <code>translate=\"no\"</code>.",
   "t": "Gantikan ini dengan kandungan projek itu sendiri. Setiap tajuk, perenggan, item senarai, butang dan teks alt menjadi satu segmen terjemahan; tandakan apa-apa yang mesti kekal seadanya dengan <code>translate=\"no\"</code>."
+ },
+ "8a3f9f965c6b": {
+  "en": "This website has no cookies, no analytics and no ads. The game keeps your saves, achievements and settings in your browser and sends them nowhere. It's hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">GitHub issues</a>.",
+  "t": "Laman web ini tiada kuki, tiada analitik dan tiada iklan. Permainan ini menyimpan simpanan, pencapaian dan tetapan anda dalam pelayar anda dan tidak menghantarnya ke mana-mana. Laman ini dihoskan di GitHub Pages, jadi <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> melihat alamat IP anda apabila menghantar halaman kepada anda. Soalan boleh dihantar ke <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">isu GitHub</a>."
  },
  "8cd94e77d17f": {
   "en": "A paragraph that tells a visitor what this is and why it exists.",

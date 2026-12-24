@@ -36,7 +36,7 @@ It contains spoilers for the series.
 
 ## The website
 
-The website code comes from [Deovandski-repo-template](https://github.com/Deovandski/Deovandski-repo-template) and isn't set up yet. Its commands and rules are in [CLAUDE.md](CLAUDE.md), and the steps to set it up are in the template's README.
+It's at **https://deovandski.github.io/The-Lenders-of-Vraki/**, with the game to play in the browser. The code comes from [Deovandski-repo-template](https://github.com/Deovandski/Deovandski-repo-template) and the look from [Sinoi the Fisherman](https://github.com/Deovandski/Sinoi-the-fisherman). `npm ci`, `npm run build`, then `npm run preview` shows it on your computer; the rules are in [CLAUDE.md](CLAUDE.md).
 
 ## Disclosure
 

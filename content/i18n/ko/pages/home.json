@@ -11,10 +11,6 @@
   "en": "Your Language and Text size choices are saved in this browser only, so the site remembers them next time. They never leave your device.",
   "t": "언어와 글자 크기 선택은 다음에도 기억할 수 있도록 이 브라우저에만 저장됩니다. 여러분의 기기 밖으로 나가지 않습니다."
  },
- "416fa3674d03": {
-  "en": "This website has no cookies, no analytics and no ads. The game keeps your saves, achievements and settings in your browser and sends them nowhere. It's hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/REPO-NAME/issues\">GitHub issues</a>.",
-  "t": "이 웹사이트에는 쿠키도, 분석도, 광고도 없습니다. 게임의 세이브, 업적, 설정은 여러분의 브라우저에만 저장되며 어디로도 전송되지 않습니다. 이 사이트는 GitHub Pages에서 호스팅하므로 페이지를 보낼 때 <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a>가 여러분의 IP 주소를 보게 됩니다. 질문은 <a href=\"https://github.com/Deovandski/REPO-NAME/issues\">GitHub 이슈</a>로 남겨 주세요."
- },
  "4d03360029d3": {
   "en": "What it is, in one line",
   "t": "무엇인지 한 줄로"
@@ -34,6 +30,10 @@
  "74e4031ec03f": {
   "en": "Replace this with the project's own content. Every heading, paragraph, list item, button and alt text becomes a translation segment; mark anything that must stay as it is with <code>translate=\"no\"</code>.",
   "t": "이 부분을 프로젝트 자체의 내용으로 바꾸세요. 모든 제목, 문단, 목록 항목, 버튼, 대체 텍스트가 번역 단위가 됩니다. 그대로 두어야 하는 것에는 <code>translate=\"no\"</code> 표시를 하세요."
+ },
+ "8a3f9f965c6b": {
+  "en": "This website has no cookies, no analytics and no ads. The game keeps your saves, achievements and settings in your browser and sends them nowhere. It's hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">GitHub issues</a>.",
+  "t": "이 웹사이트에는 쿠키도, 분석도, 광고도 없습니다. 게임의 세이브, 업적, 설정은 여러분의 브라우저에만 저장되며 어디로도 전송되지 않습니다. 이 사이트는 GitHub Pages에서 호스팅하므로 페이지를 보낼 때 <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a>가 여러분의 IP 주소를 보게 됩니다. 질문은 <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">GitHub 이슈</a>로 남겨 주세요."
  },
  "8cd94e77d17f": {
   "en": "A paragraph that tells a visitor what this is and why it exists.",

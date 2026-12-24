@@ -13,6 +13,14 @@ Drafted December 24, 2026, with the first playable version. **All proposed.**
 
 The buildings, trees, pins and the icon are simple shapes drawn in code ([shop_art.gd](../../game/scripts/town/shop_art.gd)), so there is something to look at until Deovandski decides what a town looks like.
 
+## The website, and a picture for the main menu
+
+- **The website looks like Sinoi the Fisherman's (decided),** in this game's own colours. "Can you get The Lenders of Vraki website in a similar look as the Sinoi?"
+- **The game needs a picture of its own (decided).** "Sinoi has its thing, this needs one to." Which one waits for him ([10](10-open-questions.md)).
+- **What's proposed: one street at night, with a single bright office in the middle.** Left of the door, the borrowers got fair terms: their homes are lit, and people queue. Right of it they got the shark's: windows boarded up, trees bare. Balls roll to the same door from both sides, and more of them from the right. Forway's black tower watches from the hills, and the moon is a Pearl. *(proposed)*
+- **The same town is the main menu,** upright on a phone and wide on a computer, with the title in the sky. *(proposed, not in the game yet)*
+- It's pixel art drawn in code ([tools/hero_art.py](../../tools/hero_art.py)); the title is in the series' own type.
+
 ## Sound
 
 - **The sound effects are made in code** ([tools/sounds.ts](../../tools/sounds.ts)), 34 of them. Money is glass balls, the book is paper and pen, Forway is stamps and bells, and trouble is somebody at a wooden door. *(proposed)*

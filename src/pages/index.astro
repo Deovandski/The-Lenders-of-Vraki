@@ -1,24 +1,85 @@
 ---
+import { Image, getImage } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
 import Base from '../layouts/Base.astro';
-import { REPO_URL, SITE_DESCRIPTION, SITE_NAME, url } from '../lib/site';
+import Hero from '../components/Hero.astro';
+import { LINKS, REPO_URL, SITE_DESCRIPTION, SITE_NAME, url } from '../lib/site';
+import economy from '../../game/data/economy.json';
+import regions from '../../game/data/regions.json';
+
+// The game's own screens, taken with game/tests/shots.tscn (a phone, 720 x 1560). Taken again when the screens change.
+const files = import.meta.glob<ImageMetadata>('../assets/screens/*.webp', { eager: true, import: 'default' });
+const SCREENS = [
+  { id: 'map', name: 'Your business', line: 'An office in every town that will have you.', alt: 'The world map with lending offices as pins, each with how many loans are ready and how many are late, and a button that collects 36 of them' },
+  { id: 'town', name: 'A town', line: 'One shop per borrower, on the town\'s real streets.', alt: 'Flatland from above, drawn from its real layout: the office in the middle, a shop for each borrower, and what each one owes' },
+  { id: 'late', name: 'Late', line: 'Another month, a knock on the door, or their shop.', alt: 'A late loan in Blood: another month for a price, a knock on the door, taking the shop, or forgiving it' },
+  { id: 'council', name: 'The council', line: 'Every five years: one bill, one bigger question.', alt: 'The council of 745: Forway\'s bill is settled, and a letter asks what to do with the pearls that borrowers\' children send you' },
+  { id: 'forway', name: 'Forway', line: 'It wants its share, and it counts the complaints.', alt: 'The Forway page: the bill so far, how angry each region is, and how many have signed for your exile' },
+  { id: 'factions', name: 'Factions', line: 'They rise, spread and fall while you count.', alt: 'The world map coloured by which faction holds each part of it in 741' },
+  { id: 'house', name: 'Your house', line: 'Who stands behind you, and what people call you.', alt: 'The house page: the second generation, backed by Gut Bucket, with a name between shark and fair' },
+  { id: 'over', name: 'Game over', line: 'Final. Your saves are still there.', alt: 'A game over: Exile to Hifuna, after 45 years and 26 offices' },
+];
+const screens = await Promise.all(SCREENS.map(async (s) => {
+  const src = files[`../assets/screens/${s.id}.webp`];
+  return { ...s, src, full: (await getImage({ src, width: 720 })).src };
+}));
+
+// The rates are the game's, so this always says what the game does.
+const percent = (n: number): string => `${Math.round(n * 1000) / 10}%`;
+const shark = Object.values(regions.shark_rate);
+const TERMS = [
+  { id: 'fair', name: 'Fair', rate: `${percent(economy.terms.fair.rate)} a day`, text: 'People bring the money to your door and towns grow loyal. It works best when you leave it running, and it grows slowly.' },
+  { id: 'neutral', name: 'Neutral', rate: `${percent(economy.terms.neutral.rate)} a day`, text: 'Forway\'s own rate. Nobody loves you, nobody signs anything against you, and somebody has to go and collect.' },
+  { id: 'shark', name: 'Shark', rate: `${percent(Math.min(...shark))} to ${percent(Math.max(...shark))} a day`, text: 'The most money, if you chase it. Every extra month you sell makes the debt bigger and the region angrier.' },
+];
+const DOCS = [
+  { href: LINKS.ai, name: 'AI disclosure', text: 'What\'s made with AI and what\'s human: the idea, the code, the art and the translations.' },
+  { href: LINKS.whitePaper, name: 'White paper', text: 'The research, every decision and every idea, kept or cut. It has spoilers for the series.' },
+  { href: LINKS.series, name: 'husbandoutworld.com', text: 'The series\' website: the novels, the webcomic and the World Lore.' },
+  { href: LINKS.lore, name: '#HusbandOutWorld', text: 'The full series source files.' },
+  { href: LINKS.sinoi, name: 'Sinoi the Fisherman', text: 'The other game in this world: fish, travel and sell the catch.' },
+  { href: LINKS.campaign, name: 'Vraki West March Campaign', text: 'The same world for your D&D table.' },
+];
 ---
 <Base title={SITE_NAME} description={SITE_DESCRIPTION}>
-  <div class="hero">
-    <span class="badge">A short label</span>
-    <h1><span translate="no">{SITE_NAME}</span>
-      <span class="sub">What it is, in one line</span>
-    </h1>
-    <p class="lead">A paragraph that tells a visitor what this is and why it exists.</p>
+  <Hero>
+    <span class="badge">Early version · playable now</span>
+    <p class="hero-line">Seven centuries. Everybody owes you something.</p>
+    <p class="lead">{SITE_DESCRIPTION}</p>
     <div class="actions">
-      <a class="btn" href={REPO_URL}>Source on GitHub</a>
-      <a class="btn ghost" href={url('notes/')}>Read the notes</a>
+      <a class="btn big" href={url('play/')}><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M7 4.5v15l12.5-7.5L7 4.5Z" /></svg><span>Play in your browser</span></a>
     </div>
-  </div>
+    <p class="hero-alt">On a phone or a computer, from the first loan in 700 to the ending in 1390. · <a href={REPO_URL}>Source on GitHub</a></p>
+  </Hero>
 
   <section id="about">
-    <h2>About</h2>
-    <p class="lede">Replace this with the project's own content. Every heading, paragraph, list item, button and alt text becomes a translation segment; mark anything that must stay as it is with <code>translate="no"</code>.</p>
-    <p><button class="btn small" id="demo" type="button">Press me</button> <span id="demo-out" aria-live="polite"></span></p>
+    <h2>What it is</h2>
+    <p class="lede">You run a guild that lends money. Loans last thirty days, a day is one second, and the guild outlives everyone in it. Open offices across the map of Vraki, collect, and decide what kind of name the family leaves behind. It has an ending, and you can lose.</p>
+    <div class="features">
+      {screens.map((s) => (
+        <figure>
+          <button type="button" class="shot" data-gallery="screens" data-full={s.full} data-alt={s.alt}><Image src={s.src} widths={[240, 400, 720]} sizes="(max-width: 640px) 45vw, 250px" width={400} alt={s.alt} /></button>
+          <figcaption><strong>{s.name}</strong><span>{s.line}</span></figcaption>
+        </figure>
+      ))}
+    </div>
+    <p class="screens-note">An early version. The numbers, the town pictures and many of the words are first drafts.</p>
+  </section>
+
+  <section id="terms">
+    <h2>Fair or shark</h2>
+    <p class="lede">Every office sets its own terms, as long as whoever stands behind you allows it. You can change them later. What people call you is slower to change.</p>
+    <div class="grid">
+      {TERMS.map((t) => <div class={`card term term--${t.id}`}><h3>{t.name}</h3><p class="rate">{t.rate}</p><p>{t.text}</p></div>)}
+    </div>
+  </section>
+
+  <section id="docs">
+    <h2>Docs and lore</h2>
+    <p class="lede">An open-source project, built in the open with Claude agents under the direction of the author.</p>
+    <div class="grid link-cards">
+      {DOCS.map((d) => <a class="card link-card" href={d.href}><h3>{d.name}</h3><p>{d.text}</p></a>)}
+    </div>
   </section>
 
   <section id="privacy">
@@ -28,14 +89,12 @@ import { REPO_URL, SITE_DESCRIPTION, SITE_NAME, url } from '../lib/site';
     <p class="lede">To open without a connection, the site saves copies of the pages you visit, with their styles and scripts, in your browser's storage. Images are never saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.</p>
   </section>
 
-  <Fragment slot="ui-strings">
-    <span data-k="demo-done">Pressed. This sentence came from the page, so it is translated too.</span>
-  </Fragment>
+  <!-- The same words as Sinoi the Fisherman's (game/data/credits.json there): change both. -->
+  <div class="support">
+    <p>Brought to you by Deovandski, author of the #HusbandOutWorld series and CEO/Founder of Wizard Deo Solutions. Have fun! If you want to support me, buy the eBooks on Amazon, or host a West March D&amp;D campaign using the World Lore.</p>
+    <div class="actions">
+      <a class="btn" href={LINKS.amazon}>eBooks on Amazon</a>
+      <a class="btn" href={LINKS.campaign}>Host a West March campaign</a>
+    </div>
+  </div>
 </Base>
-
-<script>
-  // Example of script text from #ui-strings. Delete it with the demo button.
-  import { t } from '../scripts/i18n.ts';
-  const out = document.querySelector('#demo-out');
-  document.querySelector('#demo')?.addEventListener('click', () => { if (out) out.textContent = t('demo-done'); });
-</script>

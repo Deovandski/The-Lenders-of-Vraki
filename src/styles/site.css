@@ -1,35 +1,49 @@
-/* Starter styles. Every font size is written as calc(Npx * var(--scale)) so Settings › Text size scales it
+/* The site's look: laid out like Sinoi the Fisherman's site, in this game's own colours (game/scripts/ui/ui.gd): night
+   ink, warm paper and gold. Every font size is written as calc(Npx * var(--scale)) so Settings › Text size scales it
    (17px = 1). Keep header chrome (nav, gear) at fixed sizes so it doesn't wrap at large text. */
 :root {
-  --paper: #f4f6f6;
-  --paper-2: #e6ebeb;
-  --rule: #cdd5d6;
-  --ink: #15191b;
-  --ink-soft: #4f5a5e;
-  --night: #07090a; /* THEME_COLOR in src/lib/site.ts: change both */
+  --paper: #fbf6ec;
+  --paper-2: #f3e9d8;
+  --rule: #dfd0b6;
+  --ink: #2b1d22;
+  --ink-soft: #6a5860;
+  --night: #16121c; /* THEME_COLOR in src/lib/site.ts, and the hero picture's last row (tools/hero_art.py): change all */
+  --room: #221b2b;
+  --cream: #f3e6cf;
+  --mist: #c3b3cc;
+  --plum: #4a3266; /* the office's roof */
+  --plum-2: #63458a;
+  --gold: #f0b94d;
+  --fair: #3f8a55;
+  --neutral: #5673b0;
+  --shark: #c8463c;
   --loader-bg: var(--night); /* the loading screen (PixelLoader) */
-  --accent: #3fd0d8;
-  --accent-2: #c9285a;
+  --loader-bubble: var(--cream);
+  --loader-ink: #2b1d22;
+  --accent: var(--plum);
+  --accent-2: var(--shark);
+  --on-accent: var(--cream);
   --focus: #2f7df6;
   --radius: 18px;
   --scale: 1;
-  --sans: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   /* The photo viewer (src/components/reusable/PhotoViewer.astro) follows the site's colours. */
   --photo-viewer-accent: var(--accent);
   --photo-viewer-bg: var(--paper);
   --photo-viewer-text: var(--ink);
   --photo-viewer-muted: var(--ink-soft);
-  /* So does the Install app button in Settings (src/components/reusable/InstallApp.astro). */
-  --install-accent: var(--accent);
-  --install-ink: var(--night);
+  /* So do the Install app and Share this page buttons in Settings (InstallApp.astro, SharePage.astro). */
+  --install-accent: var(--gold);
+  --install-ink: #2b1d22;
   --install-muted: var(--ink-soft);
-  /* And the Share this page button under it (src/components/reusable/SharePage.astro), an outline button whose text
-     is the accent: a darker teal on the light background, where --accent is too pale to read (1.7:1). */
-  --share-accent: #0b6d73;
+  --share-accent: var(--ink);
   --share-muted: var(--ink-soft);
 }
 @media (prefers-color-scheme: dark) {
-  :root { --paper: #0e1214; --paper-2: #161c1f; --rule: #2a3236; --ink: #e7eded; --ink-soft: #9fabb0; --share-accent: var(--accent); }
+  :root {
+    --paper: #16121c; --paper-2: #221b2b; --rule: #44365a; --ink: #f0e6da; --ink-soft: #b3a4ba;
+    --accent: var(--gold); --on-accent: #2b1d22; --fair: #77bd86; --neutral: #8fa3c9; --shark: #ef7361;
+  }
 }
 
 * { box-sizing: border-box; }
@@ -39,7 +53,7 @@ body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(
 a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 a:hover { text-decoration-thickness: 2px; }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 4px; }
-.wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 22px; }
 /* hidden above the page until focused; no left/right offsets, so it behaves the same right to left */
 .skip { position: absolute; top: 8px; inset-inline-start: 8px; transform: translateY(-200%); background: var(--ink); color: var(--paper); padding: 6px 12px; border-radius: 6px; z-index: 10; }
 .skip:focus { transform: none; }
@@ -47,16 +61,18 @@ a:hover { text-decoration-thickness: 2px; }
 code { font-size: .9em; background: var(--paper-2); padding: 1px 6px; border-radius: 5px; overflow-wrap: anywhere; }
 
 /* ---------- Top bar ---------- */
-.top { display: flex; align-items: center; justify-content: space-between; padding: 20px 0; gap: 16px; }
-.brand { flex: none; font-weight: 700; text-decoration: none; line-height: 1.2; white-space: nowrap; font-size: 17px; }
+.top { display: flex; align-items: center; justify-content: space-between; padding: 18px 0; gap: 16px; }
+.brand { flex: none; display: flex; align-items: center; gap: 10px; font-weight: 800; text-decoration: none; line-height: 1.2; font-size: 17px; }
+.brand img { flex: none; width: 32px; height: 32px; border-radius: 6px; }
+.brand__name { white-space: nowrap; }
 /* The menu and the gear share everything right of the logo, so the menu knows how much room it has. */
 .top-end { flex: 1 1 0; min-width: 0; display: flex; align-items: center; justify-content: flex-end; gap: 18px; }
 /* The header menu (NavMenu, CLAUDE.md "Change the header menu"): a row of pills while they fit, one drop-down button
    when they don't (it measures itself). Fixed size like the rest of the header chrome. The drop-down's background stays
    solid so the page can't show through. */
 .site-nav {
-  --nav-accent: var(--accent); --nav-on-accent: var(--night); --nav-text: var(--ink); --nav-muted: var(--ink-soft);
-  --nav-hover: color-mix(in srgb, var(--accent) 16%, transparent); --nav-surface: var(--paper); --nav-line: var(--rule);
+  --nav-accent: var(--accent); --nav-on-accent: var(--on-accent); --nav-text: var(--ink); --nav-muted: var(--ink-soft);
+  --nav-hover: var(--paper-2); --nav-surface: var(--paper); --nav-line: var(--rule);
   flex: 1 1 0; min-width: 0; font-size: 15px;
 }
 /* Here the menu sits at the end of the header, next to the gear: the links line up at that end, and so do the button
@@ -66,33 +82,75 @@ code { font-size: .9em; background: var(--paper-2); padding: 1px 6px; border-rad
 .top .site-nav .navmenu__drop { text-align: end; }
 .top .site-nav .navmenu__list { inset-inline-start: auto; inset-inline-end: 0; text-align: start; }
 
-/* ---------- Hero (a dark panel; the black layer on top keeps text legible over any background image) ---------- */
-.hero {
-  background-color: var(--night);
-  background-image:
-    linear-gradient(rgba(0, 0, 0, .5), rgba(0, 0, 0, .5)),
-    radial-gradient(circle at center, rgba(160, 230, 232, .32) 1.3px, transparent 1.6px);
-  background-size: auto, 26px 26px;
-  color: #e9f4f4; border-radius: var(--radius); padding: 48px 44px 40px;
+/* ---------- Hero (src/components/Hero.astro) ----------
+   The picture's frames are stacked top to bottom and played with steps(); --night is its bottom colour, so the words
+   under it sit on the same dark. As on Sinoi the Fisherman's site. */
+.hero { background: var(--night); color: var(--cream); border-radius: var(--radius); position: relative; overflow: hidden; }
+.hero-scene {
+  --scene-h: clamp(360px, 48vw, 540px);
+  position: relative; height: var(--scene-h); padding-top: calc(var(--scene-h) * 0.035);
+  display: flex; flex-direction: column; align-items: center; text-align: center;
 }
-.badge { display: inline-block; background: rgba(201, 40, 90, .16); color: #ffb3c9; border: 1px solid rgba(201, 40, 90, .55); border-radius: 999px; padding: 4px 12px; font-size: calc(14px * var(--scale)); font-weight: 600; }
-.hero h1 { font-size: calc(clamp(36px, 5.4vw, 62px) * var(--scale)); line-height: 1.05; letter-spacing: -0.02em; margin: 18px 0 14px; font-weight: 800; }
-.hero h1 .sub { display: block; font-size: .42em; letter-spacing: 0; font-weight: 600; color: var(--accent); margin-top: 10px; }
-.lead { max-width: 40rem; color: #b9c8c9; font-size: calc(18px * var(--scale)); margin: 0 0 26px; }
-.actions { display: flex; flex-wrap: wrap; gap: 12px 18px; }
-.btn { display: inline-flex; align-items: center; gap: 10px; background: #f2fbfb; color: #0b1012; font: 700 calc(16px * var(--scale)) var(--sans); padding: 12px 20px; border: 0; border-radius: 10px; text-decoration: none; cursor: pointer; }
-.btn.ghost { background: transparent; color: #e9f4f4; box-shadow: inset 0 0 0 1.5px rgba(233, 244, 244, .45); }
-.btn.small { padding: 8px 14px; background: var(--ink); color: var(--paper); }
+.hero-art {
+  position: absolute; inset: 0; background: var(--town) no-repeat 50% 0 / auto calc(var(--frames) * 100%);
+  image-rendering: pixelated; animation: hero-town var(--loop) steps(var(--frames), jump-none) infinite;
+}
+@keyframes hero-town { from { background-position-y: 0%; } to { background-position-y: 100%; } }
+@media (prefers-reduced-motion: reduce) { .hero-art { animation: none; } }
+.hero-scene h1 { position: relative; margin: 0; line-height: 0; }
+.hero-scene h1 img { width: min(80vw, calc(var(--scene-h) * 0.8)); height: auto; }
+.hero-line { margin: 14px 0 0; color: #ffd978; font-weight: 700; font-size: calc(21px * var(--scale)); line-height: 1.3; }
+.hero-body { padding: 10px 40px 36px; background: linear-gradient(var(--night), var(--room)); }
+.badge { display: inline-block; background: rgba(240, 185, 77, .14); color: #ffd978; border: 1px solid rgba(240, 185, 77, .55); border-radius: 999px; padding: 3px 12px; font-size: calc(14px * var(--scale)); font-weight: 700; }
+.lead { max-width: 42rem; color: #e2d5dd; font-size: calc(18px * var(--scale)); margin: 6px 0 24px; }
+.hero-alt { margin: 18px 0 0; font-size: calc(15px * var(--scale)); color: var(--mist); }
+.hero-alt a:hover { color: var(--cream); }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.btn { display: inline-flex; align-items: center; gap: 8px; background: var(--gold); color: #2b1d22; font: 800 calc(16px * var(--scale)) var(--sans); padding: 12px 20px; border: 0; border-radius: 10px; text-decoration: none; cursor: pointer; }
+.btn:hover { background: #ffd078; }
+.btn.big { font-size: calc(19px * var(--scale)); padding: 15px 28px; box-shadow: 0 3px 14px rgba(0, 0, 0, .3); }
+.btn.small { padding: 8px 14px; }
 
 /* ---------- Sections ---------- */
-section { padding: 64px 0 8px; }
-h2 { font-size: calc(32px * var(--scale)); line-height: 1.15; margin: 0 0 18px; font-weight: 800; }
-.lede { max-width: 44rem; color: var(--ink-soft); }
-footer { padding: 72px 0 48px; font-size: calc(14px * var(--scale)); color: var(--ink-soft); }
-footer p { margin: 4px 0; max-width: 52rem; }
+section { padding: 64px 0 4px; }
+h2 { font-size: calc(30px * var(--scale)); line-height: 1.15; margin: 0 0 14px; font-weight: 800; }
+h3 { font-size: calc(18px * var(--scale)); margin: 0 0 6px; }
+.lede { max-width: 44rem; color: var(--ink-soft); margin: 0 0 24px; }
+#privacy .lede { margin-bottom: 12px; }
+.grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); }
+.card { background: var(--paper-2); border: 1px solid var(--rule); border-radius: 14px; padding: 20px; }
+.card p { margin: 0; color: var(--ink-soft); font-size: calc(15.5px * var(--scale)); }
+/* The three terms, in the colours the game gives them. */
+.term { border-top: 6px solid var(--term); }
+.term .rate { color: var(--term); font-weight: 800; font-size: calc(22px * var(--scale)); line-height: 1.2; margin: 0 0 8px; }
+.term--fair { --term: var(--fair); }
+.term--neutral { --term: var(--neutral); }
+.term--shark { --term: var(--shark); }
+/* Small link cards: the whole card is the link. */
+.link-cards { gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(220px, 100%), 1fr)); }
+.link-card { display: block; padding: 14px 16px; color: inherit; text-decoration: none; transition: border-color .15s, transform .15s; }
+.link-card h3 { margin: 0 0 4px; font-size: calc(16px * var(--scale)); overflow-wrap: anywhere; }
+.link-card p { font-size: calc(14px * var(--scale)); line-height: 1.45; }
+.link-card:hover, .link-card:focus-visible { border-color: var(--accent); transform: translateY(-1px); }
+@media (prefers-reduced-motion: reduce) { .link-card { transition: none; } .link-card:hover { transform: none; } }
+/* The game's screens: a tile each, two across on phones. */
+.features { display: grid; gap: 22px 16px; grid-template-columns: repeat(4, 1fr); }
+.features figure { margin: 0; }
+.shot { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.features img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--rule); background: var(--night); }
+.features figcaption { margin-top: 8px; font-size: calc(14px * var(--scale)); line-height: 1.35; }
+.features figcaption strong { display: block; font-size: calc(15px * var(--scale)); }
+.features figcaption span { display: block; color: var(--ink-soft); }
+.screens-note { color: var(--ink-soft); margin: 16px 0 0; max-width: 44rem; }
+.support { margin: 64px 0 0; padding: 26px 28px; border-radius: 14px; background: var(--paper-2); border: 1px solid var(--rule); border-inline-start: 6px solid var(--gold); }
+.support p { margin: 0 0 14px; }
+.support .btn { background: var(--plum); color: var(--cream); }
+.support .btn:hover { background: var(--plum-2); }
+footer { margin: 56px 0 0; padding: 26px 0 40px; border-top: 1px solid var(--rule); font-size: calc(14px * var(--scale)); color: var(--ink-soft); }
+footer p { margin: 4px 0; }
 
 /* ---------- Site settings (gear, top right) ---------- */
-.gear { display: inline-grid; place-items: center; flex: none; width: 36px; height: 36px; padding: 0; border-radius: 50%; border: 1px solid var(--rule); background: var(--paper-2); color: var(--ink); cursor: pointer; }
+.gear { display: inline-grid; place-items: center; flex: none; width: 40px; height: 40px; padding: 0; border-radius: 50%; border: 1px solid var(--rule); background: var(--paper-2); color: var(--ink); cursor: pointer; }
 .gear:hover { border-color: var(--accent); }
 .site-settings { border: 1px solid var(--rule); border-radius: 14px; background: var(--paper); color: var(--ink); width: min(26rem, calc(100vw - 32px)); padding: 22px 24px; font: 16px/1.5 var(--sans); }
 .site-settings::backdrop { background: rgba(5, 8, 9, .65); backdrop-filter: blur(3px); }
@@ -129,16 +187,17 @@ html[lang^="zh"] body, html[lang="ja"] body, html[lang="ko"] body, html[lang="th
 /* html[dir="rtl"] .example { margin-left: 0; margin-right: 1rem; } */
 
 /* ---------- Small screens ---------- */
-@media (max-width: 900px) { .hero { padding: 34px 22px 30px; } }
 /* Phones: a little less space between logo, menu and gear. */
 @media (max-width: 640px) {
   .top { gap: 10px; }
   .top-end { gap: 10px; }
+  .hero-body { padding: 10px 22px 30px; }
+  .features { grid-template-columns: repeat(2, 1fr); gap: 16px 10px; }
 }
 @media (max-width: 520px) {
   .wrap { padding: 0 14px; }
   .top-end { gap: 12px; }
-  .gear { width: 32px; height: 32px; }
+  .brand { font-size: 15px; gap: 8px; }
 }
 
 /* ---------- Inner pages (notes, articles) ---------- */
@@ -147,22 +206,17 @@ html[lang^="zh"] body, html[lang="ja"] body, html[lang="ko"] body, html[lang="th
 .prose { max-width: 44rem; }
 .prose p, .prose li { color: var(--ink); }
 .crumbs { margin: 0 0 8px; font-size: calc(14px * var(--scale)); color: var(--ink-soft); }
-.cards { list-style: none; padding: 0; display: grid; gap: 12px; max-width: 44rem; }
-.cards li { display: flex; justify-content: space-between; gap: 16px; align-items: baseline; border: 1px solid var(--rule); border-radius: 12px; padding: 14px 18px; }
-.cards a { display: grid; gap: 2px; text-decoration: none; }
-.cards a span { color: var(--ink-soft); font-size: calc(15px * var(--scale)); }
-.cards time { color: var(--ink-soft); font-size: calc(14px * var(--scale)); white-space: nowrap; }
 
 /* ---------- Page not found (src/pages/404.astro) ---------- */
 .lost { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 24px 56px; min-height: 55vh; --shrug-width: clamp(9rem, 42vw, 16rem); }
 .lost > div { flex: 0 1 26rem; }
-.lost .lost-code { margin: 0; font-weight: 800; font-size: calc(clamp(56px, 12vw, 96px) * var(--scale)); line-height: 1; color: var(--share-accent); }
+.lost .lost-code { margin: 0; font-weight: 800; font-size: calc(clamp(56px, 12vw, 96px) * var(--scale)); line-height: 1; color: var(--accent); }
 .lost h1 { margin: 4px 0 10px; }
 @media (max-width: 640px) { .lost { text-align: center; } }
 
 /* ---------- Stats for nerds (/debug/, src/pages/debug.astro) ----------
    The whole page turns black; the header and footer switch to the dark colours so they stay readable. */
-.page-terminal { --paper: #000; --paper-2: #0b0f0b; --rule: #1d2a1d; --ink: #d8e6d8; --ink-soft: #8fa58f; color-scheme: dark; background: #000; color: var(--ink); }
+.page-terminal { --accent: #39ff14; --on-accent: #000; --paper: #000; --paper-2: #0b0f0b; --rule: #1d2a1d; --ink: #d8e6d8; --ink-soft: #8fa58f; color-scheme: dark; background: #000; color: var(--ink); }
 .page-terminal .debug-terminal { margin: 8px 0 32px; --term-size: calc(15px * var(--scale)); --term-size-phone: calc(13px * var(--scale)); }
 .page-terminal .debug-noscript { color: #39ff14; font-family: ui-monospace, Consolas, monospace; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
