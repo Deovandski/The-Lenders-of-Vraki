@@ -15,10 +15,6 @@
   "en": "Link copied. Paste it anywhere.",
   "t": "Link kopiert. Füg ihn ein, wo du willst."
  },
- "25fffd674442": {
-  "en": "Pressed. This sentence came from the page, so it is translated too.",
-  "t": "Gedrückt. Dieser Satz kam von der Seite, also wird er auch übersetzt."
- },
  "3cc6e124a8e4": {
   "en": "Text size",
   "t": "Textgröße"
@@ -31,6 +27,10 @@
   "en": "Menu",
   "t": "Menü"
  },
+ "5d12bd53552c": {
+  "en": "Play",
+  "t": "Spielen"
+ },
  "600b40f2fc30": {
   "en": "Made by <a href=\"https://github.com/Deovandski\">Deovandski</a>. © 2026 Deovandski Skibinski Junior. Code under the <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/LICENSE\">MIT license</a>.",
   "t": "Gemacht von <a href=\"https://github.com/Deovandski\">Deovandski</a>. © 2026 Deovandski Skibinski Junior. Code unter der <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/LICENSE\">MIT-Lizenz</a>."
@@ -39,17 +39,17 @@
   "en": "Main",
   "t": "Hauptmenü"
  },
- "6b21fb791ac0": {
-  "en": "About",
-  "t": "Über"
- },
- "70440046a3dc": {
-  "en": "Notes",
-  "t": "Notizen"
+ "68a4194227be": {
+  "en": "Docs",
+  "t": "Doku"
  },
  "89b86ab0e66f": {
   "en": "Language",
   "t": "Sprache"
+ },
+ "8e17f5eef3a1": {
+  "en": "Fair or shark",
+  "t": "Fair oder Kredithai"
  },
  "8f26c6520d61": {
   "en": "Loading",
@@ -62,10 +62,6 @@
  "ab3c4032ce1b": {
   "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/The-Lenders-of-Vraki/#privacy\">Privacy</a>.",
   "t": "Mit KI-Unterstützung aus den Originalen des Autors erstellt: <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/AI-DISCLOSURE.md\">KI-Offenlegung</a>. <a href=\"/The-Lenders-of-Vraki/#privacy\">Datenschutz</a>."
- },
- "ab9773fcf6b2": {
-  "en": "Project name",
-  "t": "Projektname"
  },
  "b5608ea73b86": {
   "en": "Stats for nerds",
@@ -118,6 +114,10 @@
  "e5f79aa13bd5": {
   "en": "Install app",
   "t": "App installieren"
+ },
+ "f8c94a3b4b1e": {
+  "en": "What it is",
+  "t": "Worum es geht"
  },
  "fc4a695f02a8": {
   "en": "App",

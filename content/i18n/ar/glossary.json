@@ -8,7 +8,9 @@
   "Deovandski Skibinski Junior",
   "A.G.",
   "GitHub",
-  "MIT"
+  "MIT",
+  "Sinoi the Fisherman",
+  "The Lenders of Vraki"
  ],
  "names": {
   "Vraki": "فراكي",
@@ -16,7 +18,12 @@
   "Ganyrami": "غانيرامي",
   "Paulin": "باولين",
   "Harry": "هاري",
-  "The Prosperity Treaty": "معاهدة الرخاء"
+  "The Prosperity Treaty": "معاهدة الرخاء",
+  "Forway": "فورواي",
+  "Hifuna": "هيفونا",
+  "Flatland": "فلاتلاند",
+  "Blood": "بلاد",
+  "Gut Bucket": "غات باكت"
  },
  "terms": {
   "Vraki typeface": "خط فراكي الطباعي",
@@ -24,6 +31,9 @@
   "converter": "المحوِّل",
   "Settings": "الإعدادات",
   "Text size": "حجم النص",
-  "Language": "اللغة"
+  "Language": "اللغة",
+  "pearls (the money)": "بيرل",
+  "guild": "نقابة",
+  "Shark (a lender, a rate)": "مرابٍ"
  }
 }

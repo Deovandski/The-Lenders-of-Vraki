@@ -8,10 +8,17 @@
   "Deovandski Skibinski Junior",
   "A.G.",
   "GitHub",
-  "MIT"
+  "MIT",
+  "Sinoi the Fisherman",
+  "The Lenders of Vraki"
  ],
  "names": {
-  "The Prosperity Treaty": "o Tratado da Prosperidade"
+  "The Prosperity Treaty": "o Tratado da Prosperidade",
+  "Forway": "Forway",
+  "Hifuna": "Hifuna",
+  "Flatland": "Flatland",
+  "Blood": "Blood",
+  "Gut Bucket": "Gut Bucket"
  },
  "terms": {
   "Vraki typeface": "fonte Vraki",
@@ -19,6 +26,9 @@
   "converter": "conversor",
   "Settings": "Configurações",
   "Text size": "Tamanho do texto",
-  "Language": "Idioma"
+  "Language": "Idioma",
+  "pearls (the money)": "Pearls",
+  "guild": "guilda",
+  "Shark (a lender, a rate)": "agiota"
  }
 }

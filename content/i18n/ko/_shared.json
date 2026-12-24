@@ -15,10 +15,6 @@
   "en": "Link copied. Paste it anywhere.",
   "t": "링크를 복사했어요. 어디에든 붙여 넣으세요."
  },
- "25fffd674442": {
-  "en": "Pressed. This sentence came from the page, so it is translated too.",
-  "t": "눌렀습니다. 이 문장은 페이지에서 온 것이라 이것도 번역됩니다."
- },
  "3cc6e124a8e4": {
   "en": "Text size",
   "t": "글자 크기"
@@ -31,6 +27,10 @@
   "en": "Menu",
   "t": "메뉴"
  },
+ "5d12bd53552c": {
+  "en": "Play",
+  "t": "플레이"
+ },
  "600b40f2fc30": {
   "en": "Made by <a href=\"https://github.com/Deovandski\">Deovandski</a>. © 2026 Deovandski Skibinski Junior. Code under the <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/LICENSE\">MIT license</a>.",
   "t": "<a href=\"https://github.com/Deovandski\">Deovandski</a> 제작. © 2026 Deovandski Skibinski Junior. 코드는 <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/LICENSE\">MIT 라이선스</a>를 따릅니다."
@@ -39,17 +39,17 @@
   "en": "Main",
   "t": "메인"
  },
- "6b21fb791ac0": {
-  "en": "About",
-  "t": "소개"
- },
- "70440046a3dc": {
-  "en": "Notes",
-  "t": "노트"
+ "68a4194227be": {
+  "en": "Docs",
+  "t": "문서"
  },
  "89b86ab0e66f": {
   "en": "Language",
   "t": "언어"
+ },
+ "8e17f5eef3a1": {
+  "en": "Fair or shark",
+  "t": "공정하게, 아니면 사채업자로"
  },
  "8f26c6520d61": {
   "en": "Loading",
@@ -62,10 +62,6 @@
  "ab3c4032ce1b": {
   "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/The-Lenders-of-Vraki/#privacy\">Privacy</a>.",
   "t": "작가의 원작을 바탕으로 AI의 도움을 받아 만들었습니다: <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/AI-DISCLOSURE.md\">AI 공개</a>. <a href=\"/The-Lenders-of-Vraki/#privacy\">개인정보</a>."
- },
- "ab9773fcf6b2": {
-  "en": "Project name",
-  "t": "프로젝트 이름"
  },
  "b5608ea73b86": {
   "en": "Stats for nerds",
@@ -118,6 +114,10 @@
  "e5f79aa13bd5": {
   "en": "Install app",
   "t": "앱 설치"
+ },
+ "f8c94a3b4b1e": {
+  "en": "What it is",
+  "t": "어떤 게임인가요"
  },
  "fc4a695f02a8": {
   "en": "App",

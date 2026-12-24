@@ -8,10 +8,17 @@
   "Deovandski Skibinski Junior",
   "A.G.",
   "GitHub",
-  "MIT"
+  "MIT",
+  "Sinoi the Fisherman",
+  "The Lenders of Vraki"
  ],
  "names": {
-  "The Prosperity Treaty": "Perjanjian Kemakmuran"
+  "The Prosperity Treaty": "Perjanjian Kemakmuran",
+  "Forway": "Forway",
+  "Hifuna": "Hifuna",
+  "Flatland": "Flatland",
+  "Blood": "Blood",
+  "Gut Bucket": "Gut Bucket"
  },
  "terms": {
   "Vraki typeface": "fon Vraki",
@@ -19,6 +26,9 @@
   "converter": "penukar",
   "Settings": "Tetapan",
   "Text size": "Saiz teks",
-  "Language": "Bahasa"
+  "Language": "Bahasa",
+  "pearls (the money)": "Pearl",
+  "guild": "persatuan",
+  "Shark (a lender, a rate)": "ah long"
  }
 }

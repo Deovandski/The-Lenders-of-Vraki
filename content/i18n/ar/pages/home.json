@@ -1,8 +1,4 @@
 {
- "0863e6ba89f1": {
-  "en": "Read the notes",
-  "t": "اقرأ الملاحظات"
- },
  "0a4470d64e9d": {
   "en": "Skip to content",
   "t": "انتقل إلى المحتوى"
@@ -11,40 +7,248 @@
   "en": "Your Language and Text size choices are saved in this browser only, so the site remembers them next time. They never leave your device.",
   "t": "تُحفظ اختياراتك للغة وحجم النص في هذا المتصفح فقط، كي يتذكرها الموقع في المرة القادمة. ولا تغادر جهازك أبدًا."
  },
- "4d03360029d3": {
-  "en": "What it is, in one line",
-  "t": "ما هو، في سطر واحد"
+ "0df7556e2e7c": {
+  "en": "White paper",
+  "t": "الورقة البيضاء"
+ },
+ "102748a8ef9b": {
+  "en": "An idle game about lending money across seven centuries of the #HusbandOutWorld world. Lend fairly and grow slowly, or pile on the debt and draw ire, while factions rise and fall around you and Forway wants its share. No ads, no timers to pay past, no purchases, and open source.",
+  "t": "لعبة خاملة عن إقراض المال عبر سبعة قرون في عالم ⁦#HusbandOutWorld⁩. أقرِض بإنصاف وانمُ ببطء، أو كدّس الديون واجلب الغضب، بينما تنهض الفصائل وتسقط من حولك وتطالب فورواي بنصيبها. بلا إعلانات، ولا انتظار يُتخطّى بالدفع، ولا مشتريات، ومفتوحة المصدر."
+ },
+ "1c6fef51bd02": {
+  "en": "Docs and lore",
+  "t": "المستندات وعالم القصة"
+ },
+ "1f87608e4ca1": {
+  "en": "The full series source files.",
+  "t": "الملفات المصدرية للسلسلة كاملة."
+ },
+ "1fa9ea0d6b68": {
+  "en": "The house page: the second generation, backed by Gut Bucket, with a name between shark and fair",
+  "t": "صفحة العائلة: الجيل الثاني، بدعم من غات باكت، وسمعة بين المرابي والمنصف"
+ },
+ "22919a7e80c0": {
+  "en": "The other game in this world: fish, travel and sell the catch.",
+  "t": "اللعبة الأخرى في هذا العالم: اصطد وسافر وبِع صيدك."
+ },
+ "27765b6f0e03": {
+  "en": "Shark",
+  "t": "مرابٍ"
+ },
+ "2aa51fcc706e": {
+  "en": "AI disclosure",
+  "t": "الإفصاح عن الذكاء الاصطناعي"
+ },
+ "34f153b29f77": {
+  "en": "Seven centuries. Everybody owes you something.",
+  "t": "سبعة قرون. الجميع مدينون لك بشيء."
+ },
+ "352be34823df": {
+  "en": "The series' website: the novels, the webcomic and the World Lore.",
+  "t": "موقع السلسلة: الروايات، والقصة المصوّرة على الويب، وعالم القصة."
+ },
+ "38c93b95662d": {
+  "en": "An early version. The numbers, the town pictures and many of the words are first drafts.",
+  "t": "نسخة مبكرة. الأرقام وصور البلدات وكثير من الكلمات مسودات أولى."
+ },
+ "3cf11df930b2": {
+  "en": "Play in your browser",
+  "t": "العب في متصفحك"
+ },
+ "3e15b04b14f9": {
+  "en": "A game over: Exile to Hifuna, after 45 years and 26 offices",
+  "t": "نهاية لعبة: النفي إلى هيفونا، بعد 45 سنة و26 مكتبًا"
+ },
+ "430c2ac429db": {
+  "en": "Every five years: one bill, one bigger question.",
+  "t": "كل خمس سنوات: فاتورة واحدة، وسؤال أكبر واحد."
+ },
+ "4310ed540c1c": {
+  "en": "Late",
+  "t": "متأخر"
+ },
+ "4aa4e40ec700": {
+  "en": "eBooks on Amazon",
+  "t": "الكتب الإلكترونية على Amazon"
+ },
+ "4b6661cd8513": {
+  "en": "Early version · playable now",
+  "t": "نسخة مبكرة · يمكن لعبها الآن"
+ },
+ "4bb2a8b15aa4": {
+  "en": "They rise, spread and fall while you count.",
+  "t": "تنهض وتنتشر وتسقط بينما أنت تعدّ المال."
+ },
+ "4bd291394543": {
+  "en": "Neutral",
+  "t": "محايد"
  },
  "4df02cc740c3": {
   "en": "To open without a connection, the site saves copies of the pages you visit, with their styles and scripts, in your browser's storage. Images are never saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.",
   "t": "ليفتح الموقع دون اتصال، يحفظ نسخًا من الصفحات التي تزورها، مع أنماطها ونصوصها البرمجية، في مساحة تخزين متصفحك. لا تُحفظ الصور أبدًا. تبقى النسخ على جهازك ولا تُرسل إلى أي مكان، ومسح بيانات الموقع يحذفها."
  },
- "58b243733010": {
-  "en": "Press me",
-  "t": "اضغطني"
+ "4e2adada5919": {
+  "en": "You run a guild that lends money. Loans last thirty days, a day is one second, and the guild outlives everyone in it. Open offices across the map of Vraki, collect, and decide what kind of name the family leaves behind. It has an ending, and you can lose.",
+  "t": "تدير نقابة تُقرض المال. تدوم القروض ثلاثين يومًا، واليوم ثانية واحدة، والنقابة تعيش أطول من كل من فيها. افتح مكاتب في أنحاء خريطة فراكي، وحصّل الديون، وقرّر أي اسم ستتركه العائلة وراءها. للعبة نهاية، ويمكن أن تخسر."
  },
- "68b07e6ec186": {
-  "en": "A short label",
-  "t": "تسمية قصيرة"
+ "52da6ae8ffdc": {
+  "en": "Flatland from above, drawn from its real layout: the office in the middle, a shop for each borrower, and what each one owes",
+  "t": "فلاتلاند من الأعلى، مرسومة وفق مخططها الحقيقي: المكتب في الوسط، ومتجر لكل مقترض، وما يدين به كل واحد"
  },
- "74e4031ec03f": {
-  "en": "Replace this with the project's own content. Every heading, paragraph, list item, button and alt text becomes a translation segment; mark anything that must stay as it is with <code>translate=\"no\"</code>.",
-  "t": "استبدل هذا بمحتوى المشروع نفسه. كل عنوان وفقرة وعنصر قائمة وزر ونص بديل يصبح مقطعًا للترجمة؛ وضع علامة <code>translate=\"no\"</code> على كل ما يجب أن يبقى كما هو."
+ "573ea286ba55": {
+  "en": "1% a day",
+  "t": "1% في اليوم"
+ },
+ "5bea7836e6df": {
+  "en": "The same world for your D&amp;D table.",
+  "t": "العالم نفسه لطاولة D&amp;D الخاصة بك."
+ },
+ "5c6c3697daa8": {
+  "en": "The Lenders of Vraki",
+  "t": "The Lenders of Vraki"
+ },
+ "5e96b6571cb1": {
+  "en": "The most money, if you chase it. Every extra month you sell makes the debt bigger and the region angrier.",
+  "t": "أكثر المال، إن لاحقته. كل شهر إضافي تبيعه يكبّر الدين ويزيد غضب المنطقة."
+ },
+ "616b3a6fd860": {
+  "en": "Sinoi the Fisherman",
+  "t": "Sinoi the Fisherman"
+ },
+ "64b985898db9": {
+  "en": "Fair",
+  "t": "منصف"
+ },
+ "7105be944df4": {
+  "en": "Host a West March campaign",
+  "t": "أدِر حملة ويست مارش"
+ },
+ "774ff662223d": {
+  "en": "The Forway page: the bill so far, how angry each region is, and how many have signed for your exile",
+  "t": "صفحة فورواي: الفاتورة حتى الآن، ومدى غضب كل منطقة، وعدد من وقّعوا على نفيك"
+ },
+ "7e1804c6a253": {
+  "en": "A late loan in Blood: another month for a price, a knock on the door, taking the shop, or forgiving it",
+  "t": "قرض متأخر في بلاد: شهر آخر مقابل ثمن، أو طرق على الباب، أو أخذ المتجر، أو العفو عنه"
+ },
+ "7f7d1843a584": {
+  "en": "It wants its share, and it counts the complaints.",
+  "t": "تريد نصيبها، وتعدّ الشكاوى."
+ },
+ "823bb04a84c4": {
+  "en": "husbandoutworld.com",
+  "t": "husbandoutworld.com"
+ },
+ "85c1fab7f3ca": {
+  "en": "People bring the money to your door and towns grow loyal. It works best when you leave it running, and it grows slowly.",
+  "t": "يأتيك الناس بالمال إلى بابك وتزداد البلدات ولاءً. يعمل على أفضل وجه حين تتركه يمضي وحده، وينمو ببطء."
+ },
+ "8991b34090fd": {
+  "en": "Vraki West March Campaign",
+  "t": "حملة ويست مارش في فراكي"
  },
  "8a3f9f965c6b": {
   "en": "This website has no cookies, no analytics and no ads. The game keeps your saves, achievements and settings in your browser and sends them nowhere. It's hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">GitHub issues</a>.",
   "t": "لا يستخدم هذا الموقع ملفات تعريف الارتباط ولا أدوات تحليل ولا إعلانات. تحفظ اللعبة تقدّمك المحفوظ وإنجازاتك وإعداداتك في متصفحك ولا ترسلها إلى أي مكان. الموقع مستضاف على GitHub Pages، لذا يرى <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> عنوان IP الخاص بك عندما يرسل إليك الصفحة. الأسئلة على <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">مشكلات GitHub</a>."
  },
- "8cd94e77d17f": {
-  "en": "A paragraph that tells a visitor what this is and why it exists.",
-  "t": "فقرة تخبر الزائر ما هذا ولماذا وُجد."
+ "8c74260ca0ac": {
+  "en": "Final. Your saves are still there.",
+  "t": "نهائية. ألعابك المحفوظة ما زالت موجودة."
  },
- "c60f2f817f12": {
-  "en": "Source on GitHub",
-  "t": "الشيفرة المصدرية على GitHub"
+ "92633bb09fdc": {
+  "en": "What's made with AI and what's human: the idea, the code, the art and the translations.",
+  "t": "ما صُنع بالذكاء الاصطناعي وما صنعه الإنسان: الفكرة والشيفرة والرسم والترجمات."
  },
- "d06c88b3ac0c": {
-  "en": "One or two sentences about the project, for search engines and link previews.",
-  "t": "جملة أو جملتان عن المشروع، لمحركات البحث ومعاينات الروابط."
+ "93ceeabda199": {
+  "en": "Every office sets its own terms, as long as whoever stands behind you allows it. You can change them later. What people call you is slower to change.",
+  "t": "يحدد كل مكتب شروطه بنفسه، ما دام من يقف خلفك يسمح بذلك. يمكنك تغييرها لاحقًا. أما ما يصفك به الناس فتغييره أبطأ."
+ },
+ "94f8b3c408cf": {
+  "en": "Forway",
+  "t": "فورواي"
+ },
+ "9b658048306c": {
+  "en": "Brought to you by Deovandski, author of the #HusbandOutWorld series and CEO/Founder of Wizard Deo Solutions. Have fun! If you want to support me, buy the eBooks on Amazon, or host a West March D&amp;D campaign using the World Lore.",
+  "t": "يقدّمها لكم Deovandski، مؤلف سلسلة ⁦#HusbandOutWorld⁩ والرئيس التنفيذي ومؤسس Wizard Deo Solutions. استمتعوا! وإن أردتم دعمي، فاشتروا الكتب الإلكترونية على Amazon، أو أديروا حملة D&amp;D بأسلوب ويست مارش باستخدام عالم القصة."
+ },
+ "9cf63cfcaf7b": {
+  "en": "On a phone or a computer, from the first loan in 700 to the ending in 1390. · <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki\">Source on GitHub</a>",
+  "t": "على الهاتف أو الحاسوب، من أول قرض سنة 700 إلى النهاية سنة 1390. · <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki\">الشيفرة على GitHub</a>"
+ },
+ "a6297db1a68c": {
+  "en": "3% a day",
+  "t": "3% في اليوم"
+ },
+ "ac5a1094c357": {
+  "en": "The council",
+  "t": "المجلس"
+ },
+ "ad9487802b04": {
+  "en": "An open-source project, built in the open with Claude agents under the direction of the author.",
+  "t": "مشروع مفتوح المصدر، يُبنى علنًا مع وكلاء Claude بتوجيه من المؤلف."
+ },
+ "b2be6cbd6cb3": {
+  "en": "The world map with lending offices as pins, each with how many loans are ready and how many are late, and a button that collects 36 of them",
+  "t": "خريطة العالم وعليها مكاتب الإقراض كدبابيس، يظهر على كل منها عدد القروض الجاهزة وعدد المتأخرة، مع زر يحصّل 36 منها"
+ },
+ "b45b21f3a79a": {
+  "en": "Game over",
+  "t": "انتهت اللعبة"
+ },
+ "c37036249be4": {
+  "en": "One shop per borrower, on the town's real streets.",
+  "t": "متجر لكل مقترض، في شوارع البلدة الحقيقية."
+ },
+ "c4023b12ee9a": {
+  "en": "Forway's own rate. Nobody loves you, nobody signs anything against you, and somebody has to go and collect.",
+  "t": "نسبة فورواي نفسها. لا أحد يحبك، ولا أحد يوقّع شيئًا ضدك، ولا بد أن يذهب أحد للتحصيل."
+ },
+ "c404b24f54f7": {
+  "en": "Who stands behind you, and what people call you.",
+  "t": "من يقف خلفك، وبماذا يصفك الناس."
+ },
+ "c992aad4b16f": {
+  "en": "Factions",
+  "t": "الفصائل"
+ },
+ "d0cde77f1bbc": {
+  "en": "Your house",
+  "t": "عائلتك"
+ },
+ "d3e5214e7928": {
+  "en": "#HusbandOutWorld",
+  "t": "⁦#HusbandOutWorld⁩"
+ },
+ "d3eaa582490d": {
+  "en": "The world map coloured by which faction holds each part of it in 741",
+  "t": "خريطة العالم ملوّنة بحسب الفصيل الذي يسيطر على كل جزء منها سنة 741"
+ },
+ "d8f3e8b68246": {
+  "en": "Your business",
+  "t": "تجارتك"
+ },
+ "e087a7b169b0": {
+  "en": "The research, every decision and every idea, kept or cut. It has spoilers for the series.",
+  "t": "البحث، وكل قرار وكل فكرة، سواء بقيت أم حُذفت. فيها حرق لأحداث السلسلة."
+ },
+ "e3a32594a201": {
+  "en": "A town",
+  "t": "بلدة"
+ },
+ "e76294a2c505": {
+  "en": "An office in every town that will have you.",
+  "t": "مكتب في كل بلدة تقبل بك."
+ },
+ "ead5592b6fc3": {
+  "en": "The council of 745: Forway's bill is settled, and a letter asks what to do with the pearls that borrowers' children send you",
+  "t": "مجلس سنة 745: سُدّدت فاتورة فورواي، ورسالة تسأل ماذا تفعل بالبيرل الذي يرسله إليك أبناء المقترضين"
+ },
+ "eed2c6b8b78b": {
+  "en": "Another month, a knock on the door, or their shop.",
+  "t": "شهر آخر، أو طرق على الباب، أو متجرهم."
+ },
+ "f9b7f17a3173": {
+  "en": "4% to 5.5% a day",
+  "t": "من 4% إلى 5.5% في اليوم"
  }
 }

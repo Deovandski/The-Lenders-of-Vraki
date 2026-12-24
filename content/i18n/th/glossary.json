@@ -8,7 +8,9 @@
   "Deovandski Skibinski Junior",
   "A.G.",
   "GitHub",
-  "MIT"
+  "MIT",
+  "Sinoi the Fisherman",
+  "The Lenders of Vraki"
  ],
  "names": {
   "Vraki": "วรากี",
@@ -16,7 +18,12 @@
   "Ganyrami": "กานิรามิ",
   "Paulin": "เปาลิน",
   "Harry": "แฮร์รี",
-  "The Prosperity Treaty": "สนธิสัญญาแห่งความรุ่งเรือง"
+  "The Prosperity Treaty": "สนธิสัญญาแห่งความรุ่งเรือง",
+  "Forway": "ฟอร์เวย์",
+  "Hifuna": "ฮิฟูนา",
+  "Flatland": "แฟลตแลนด์",
+  "Blood": "บลัด",
+  "Gut Bucket": "กัตบักเก็ต"
  },
  "terms": {
   "Vraki typeface": "ฟอนต์วรากี",
@@ -24,6 +31,9 @@
   "converter": "ตัวแปลง",
   "Settings": "การตั้งค่า",
   "Text size": "ขนาดตัวอักษร",
-  "Language": "ภาษา"
+  "Language": "ภาษา",
+  "pearls (the money)": "เพิร์ล",
+  "guild": "กิลด์",
+  "Shark (a lender, a rate)": "หน้าเลือด"
  }
 }
