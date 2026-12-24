@@ -43,34 +43,24 @@ const value = (name: string): string | undefined => (args.includes(name) ? args[
 const git = (...words: string[]): string => execFileSync('git', words, { encoding: 'utf8' }).trim();
 const round = (n: number): number => Math.round(n * 10) / 10;
 
-/** A repository's files: a clone on this computer, or the newest commit on GitHub. */
-async function source(repo: string, local: string | undefined): Promise<{ commit: string; read: (file: string) => Promise<Buffer>; has: (file: string) => Promise<boolean> }> {
-  if (local) return { commit: git('-C', local, 'rev-parse', 'HEAD'), read: async (file) => fs.readFileSync(path.join(local, file)), has: async (file) => fs.existsSync(path.join(local, file)) };
-  const commit = git('ls-remote', `https://github.com/${repo}`, 'refs/heads/main').split(/\s/)[0];
-  const address = (file: string): string => `https://raw.githubusercontent.com/${repo}/${commit}/${file.split('/').map(encodeURIComponent).join('/')}`;
-  return {
-    commit,
-    has: async (file) => {
-      const res = await fetch(address(file), { method: 'HEAD' });
-      if (!res.ok && res.status !== 404) throw new Error(`${repo} ${file}: ${res.status} ${res.statusText}`);
-      return res.ok;
-    },
-    read: async (file) => {
-      const res = await fetch(address(file));
-      if (!res.ok) throw new Error(`${repo} ${file}: ${res.status} ${res.statusText}`);
-      return Buffer.from(await res.arrayBuffer());
-    },
-  };
-}
+interface Source { commit: string; read: (file: string) => Buffer; has: (file: string) => boolean; done: () => void }
 
-/** vraki-atlas's drafts/ folder: from a clone, or a small clone of only that folder. */
-function atlasDrafts(): { commit: string; dir: string; done: () => void } {
-  const local = value('--atlas');
-  if (local) return { commit: git('-C', local, 'rev-parse', 'HEAD'), dir: path.join(local, 'drafts'), done: () => {} };
-  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'vraki-atlas-'));
-  git('clone', '-q', '--depth', '1', '--filter=blob:none', '--sparse', `https://github.com/${ATLAS}`, tmp);
-  git('-C', tmp, 'sparse-checkout', 'set', 'drafts');
-  return { commit: git('-C', tmp, 'rev-parse', 'HEAD'), dir: path.join(tmp, 'drafts'), done: () => fs.rmSync(tmp, { recursive: true, force: true }) };
+/** A repository's files: a clone on this computer, or a small clone of the newest commit with only the wanted files. One
+ *  clone and not a download per file: a hundred downloads in a row made GitHub answer "429 Too Many Requests". */
+function source(repo: string, local: string | undefined, wanted: string[]): Source {
+  const dir = local ?? fs.mkdtempSync(path.join(os.tmpdir(), `${path.basename(repo)}-`));
+  if (!local) {
+    git('clone', '-q', '--depth', '1', '--filter=blob:none', '--sparse', `https://github.com/${repo}`, dir);
+    git('-C', dir, 'sparse-checkout', 'set', '--no-cone', ...wanted);
+  }
+  const has = (file: string): boolean => fs.existsSync(path.join(dir, file));
+  return {
+    commit: git('-C', dir, 'rev-parse', 'HEAD'),
+    has,
+    // A file that isn't in the small clone is fetched by itself.
+    read: (file) => (has(file) || local ? fs.readFileSync(path.join(dir, file)) : execFileSync('git', ['-C', dir, 'show', `HEAD:${file}`], { maxBuffer: 1 << 28 })),
+    done: () => { if (!local) fs.rmSync(dir, { recursive: true, force: true }); },
+  };
 }
 
 /** Is the point inside the rings (the outline, then its holes and other pieces)? */
@@ -109,8 +99,8 @@ function paintZones(zones: Zone[], width: number, height: number): Buffer {
 
 const shape = (s: Shape): object => ({ kind: s.kind, points: s.points.map(([x, y]) => [round(x), round(y)]), closed: s.closed, from: s.from, to: s.to, ...(s.width ? { width: s.width } : {}) });
 
-const lore = await source(LORE, value('--lore'));
-const [mapFile, zonesFile] = await Promise.all([lore.read('content/world-map.json'), lore.read('content/zones.json')]);
+const lore = source(LORE, value('--lore'), ['/content/world-map.json', '/content/zones.json', '/content/city-views/layouts/', '/content/i18n/*/glossary.json']);
+const mapFile = lore.read('content/world-map.json'), zonesFile = lore.read('content/zones.json');
 const map = JSON.parse(mapFile.toString('utf8')) as { size: Point; scale: { km_per_px: number }; pictures: { plain: string }; places: Place[]; circles: { id: number; x: number; y: number }[]; routes: { from: string; to: string; ids: number[] }[]; economy: { id: string; name: string; color: string }[] };
 const zones = (JSON.parse(zonesFile.toString('utf8')) as { zones: Zone[] }).zones;
 if (zones.length > 60) throw new Error(`${zones.length} zones: the map's shader (game/shaders/zones.gdshader) has room for 60`);
@@ -154,15 +144,15 @@ const world = {
 };
 fs.writeFileSync(path.join(OUT, 'world.json'), JSON.stringify(world));
 await sharp(grid, { raw: { width: gridW, height: gridH, channels: 1 } }).png().toFile(path.join(OUT, 'zones.png'));
-await sharp(await lore.read(map.pictures.plain)).flatten({ background: '#3f62a0' }).webp({ quality: 80 }).toFile(path.join(OUT, 'map.webp'));
+await sharp(lore.read(map.pictures.plain)).flatten({ background: '#3f62a0' }).webp({ quality: 80 }).toFile(path.join(OUT, 'map.webp'));
 // Smaller copies of the picture, so the map doesn't shimmer when it's zoomed out. Godot fills in the rest of the file.
 fs.writeFileSync(path.join(OUT, 'map.webp.import'), '[remap]\n\nimporter="texture"\ntype="CompressedTexture2D"\n\n[deps]\n\nsource_file="res://world/map.webp"\n\n[params]\n\ncompress/mode=1\ncompress/lossy_quality=0.85\nmipmaps/generate=true\n');
 
 // The faction history, then the layouts.
-const atlas = atlasDrafts();
+const atlas = source(ATLAS, value('--atlas'), ['/drafts/factions.json']);
 /** The history's notes to us ("The heist is written; the year is approved.") aren't news anyone in Vraki would tell. */
 const spoken = (text: string): string => text.replace(/ [^.]*; the years? (?:is|are) approved\./g, '').replace(/ \(The notes [^)]*\)/g, '');
-const factions = JSON.parse(fs.readFileSync(path.join(atlas.dir, 'factions.json'), 'utf8')) as { factions: { id: string; name: string; color: string; ruling: string; about: string }[]; holds: Hold[]; events: FactionEvent[]; world: { year: number; text: string }[] };
+const factions = JSON.parse(atlas.read('drafts/factions.json').toString('utf8')) as { factions: { id: string; name: string; color: string; ruling: string; about: string }[]; holds: Hold[]; events: FactionEvent[]; world: { year: number; text: string }[] };
 const kept = new Set(factions.factions.filter((f) => f.ruling === 'approved').map((f) => f.id));
 fs.writeFileSync(path.join(OUT, 'factions.json'), JSON.stringify({
   factions: factions.factions.filter((f) => kept.has(f.id)).map(({ id, name, color, about }) => ({ id, name, color, about })),
@@ -172,10 +162,10 @@ fs.writeFileSync(path.join(OUT, 'factions.json'), JSON.stringify({
   world: factions.world.map(({ year, text }) => ({ year, text })),
 }));
 const layouts: Record<string, object> = {};
-const drawn = await Promise.all(towns.map(async (town) => {
+const drawn = towns.map((town) => {
   const file = `content/city-views/layouts/${town.id}.json`;
-  return await lore.has(file) ? JSON.parse((await lore.read(file)).toString('utf8')) as Layout : null;
-}));
+  return lore.has(file) ? JSON.parse(lore.read(file).toString('utf8')) as Layout : null;
+});
 if (!drawn.some(Boolean)) throw new Error('HusbandOutWorld has no content/city-views/layouts/, so no town would have its layout.');
 for (const [i, town] of towns.entries()) {
   const l = drawn[i];
@@ -195,13 +185,14 @@ const shown = [...new Set([
   ...factions.factions.filter((f) => kept.has(f.id)).map((f) => f.name), ...backers.filter((b) => b.ruling === 'approved').map((b) => b.name),
 ])].sort();
 const names: Record<string, Record<string, string>> = {};
-await Promise.all(languages.filter((l) => l.id !== 'en').map(async ({ id }) => {
-  const g = JSON.parse((await lore.read(`content/i18n/${id}/glossary.json`)).toString('utf8')) as Record<'names' | 'landmarks' | 'terms', Record<string, string> | undefined>;
+for (const { id } of languages.filter((l) => l.id !== 'en')) {
+  const g = JSON.parse(lore.read(`content/i18n/${id}/glossary.json`).toString('utf8')) as Record<'names' | 'landmarks' | 'terms', Record<string, string> | undefined>;
   const all = { ...g.terms, ...g.landmarks, ...g.names };
   // Some have a note behind them: "PPs (Latin letters in every language, …)".
   names[id] = Object.fromEntries(shown.filter((n) => all[n]).map((n) => [n, n.includes('(') ? all[n] : all[n].replace(/ \(.*\)$/, '')]));
-}));
-fs.writeFileSync(path.join(OUT, 'names.json'), JSON.stringify({ all: shown, ...Object.fromEntries(Object.entries(names).sort(([a], [b]) => a.localeCompare(b))) }));
+}
+fs.writeFileSync(path.join(OUT, 'names.json'), JSON.stringify({ all: shown, ...names }));
 fs.writeFileSync(path.join(OUT, 'index.json'), `${JSON.stringify({ lore: lore.commit, atlas: atlas.commit }, null, 1)}\n`);
+lore.done();
 atlas.done();
 console.log(`game/world/: HusbandOutWorld ${lore.commit.slice(0, 7)} and vraki-atlas ${atlas.commit.slice(0, 7)}: ${zones.length} zones, ${towns.length} towns, ${roads.length} roads, ${Object.keys(layouts).length} layouts, ${kept.size} factions, ${shown.length} names in ${Object.keys(names).length} other languages.`);

@@ -90,13 +90,15 @@ func _book() -> void:
 	Words.use("en")
 
 
-## Every letter a language needs is in Alegreya or in the language's own font.
+## Every letter a translation uses is in Alegreya or in the language's own font.
+## The names from HusbandOutWorld aren't looked at here: a new one there must
+## not stop a build here. tools/game-i18n.ts --check warns about those.
 func _letters() -> void:
 	for l: Dictionary in Words.languages():
 		var fonts: Array = [load("res://assets/fonts/AlegreyaSans-Medium.ttf")]
 		if l.font != "":
 			fonts.append(load("res://assets/fonts/" + str(l.font)))
-		var text := str(l.name) + "".join(Db.world("names").get(l.id, {}).values())
+		var text := str(l.name)
 		if ResourceLoader.exists(Words.FILE % l.id):
 			var t: Translation = load(Words.FILE % l.id)
 			text += "".join(t.get_translated_message_list())
