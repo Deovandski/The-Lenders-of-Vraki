@@ -6,6 +6,9 @@
 | 2026-12-24 | The game has an ending | Deo | Decided | Deo: "Unlike other [grinders]/clickers where there's no ending, I do want to establish an ending to this one" | [06](../06-clock-endings-game-over.md) |
 | 2026-12-24 | Game over states | Deo | Decided | Deo: "usually this type of game doesn't do, But I want to take that step towards it too" | [06](../06-clock-endings-game-over.md) |
 | 2026-12-24 | Four endings: The trusted house, Never noticed, Forway owes you, One nation | Claude | Proposed | One per lane, plus a hidden one | [06](../06-clock-endings-game-over.md) |
-| 2026-12-24 | Every ending leaves the world in the same state | Claude | Proposed | 1390 is official lore, and four endings can't all be true | [06](../06-clock-endings-game-over.md) |
+| 2026-12-24 | Every ending leaves the world in the same state | Claude | Decided | 1390 is official lore, and four endings can't all be true. Deo agreed | [06](../06-clock-endings-game-over.md) |
 | 2026-12-24 | Four ways to lose: exile, Forway's debt, towns bled dry, no Sapphire for the next generation | Claude | Proposed | Each one is built on a rule already in the lore | [06](../06-clock-endings-game-over.md) |
-| 2026-12-24 | What a game over costs: back ten years, or back to the last heir | Claude | Open | The two drafts differ, about one hour against three | [06](../06-clock-endings-game-over.md) |
+| 2026-12-24 | A game over sends you back ten years, or back to the last heir | Claude | Replaced | Deo chose a real game over with free saving | [06](../06-clock-endings-game-over.md) |
+| 2026-12-24 | A game over is final, and players save as often as they want | Deo | Decided | Deo: "actual gameover. We will let them save as many times as they want. Like Skyrim." | [06](../06-clock-endings-game-over.md) |
+| 2026-12-24 | The game also saves by itself at each council | Claude | Proposed | A player who never saves would lose up to 70 hours | [06](../06-clock-endings-game-over.md) |
+| 2026-12-24 | A clear warning before a game over | Claude | Proposed | A loss can come 60 hours in, so it should never be a surprise | [06](../06-clock-endings-game-over.md) |

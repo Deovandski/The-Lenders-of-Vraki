@@ -4,7 +4,7 @@ Drafted by Claude, December 24, 2026. The idea of one shared zoning is Deovandsk
 
 ## Decided
 
-- **The game reuses the series' world map** for its whole timeline, with overlays on top. The map itself doesn't change between the 700s and 1390 A.G.
+- **The game reuses the series' world map** for its whole timeline, with overlays on top. The map itself doesn't change between 700 and 1390 A.G.
 - **One universal zoning** sits under fauna, beasts, factions, Hash and everything else. Once it's updated in [HusbandOutWorld](https://github.com/Deovandski/HusbandOutWorld), Sinoi the Fisherman and this game take it from there.
 - **The 53 zones are the official zoning.** They're being built into HusbandOutWorld first, then Sinoi and the campaign.
 - **His rulings on the zones:**

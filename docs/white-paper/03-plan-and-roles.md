@@ -13,8 +13,8 @@ Recorded December 24, 2026 from Deovandski.
 Each step rests on the one before it.
 
 1. **The zones** ([chapter 08](08-world-map.md)). *Settled December 24, 2026.* Faction history and the game's spread both sit on them.
-2. **The faction history** ([chapter 07](07-faction-history.md)). It sets which backers exist in which century.
-3. **The backers and endings** ([04](04-faction-backers.md), [06](06-clock-endings-game-over.md)).
+2. **The faction history** ([chapter 07](07-faction-history.md)). *Approved December 24, 2026, with four dates left.* It sets which backers exist in which century.
+3. **The backers and endings** ([04](04-faction-backers.md), [06](06-clock-endings-game-over.md)). *The opening six and the game over rule are settled; bonuses, catches and the four endings are not.*
 4. **City and village layouts** ([chapter 09](09-cities-and-villages.md)). These can go on in parallel, with the map editor.
 5. **The economy and a small prototype.** Three backers that play the most differently are enough to test the loop: Tolerideme, Ganyrami and Flatland.
 

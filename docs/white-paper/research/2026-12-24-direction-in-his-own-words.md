@@ -80,3 +80,53 @@ He was answering Claude: "One thing to design around is that a night away would 
 > 5. Are the Nari Mountains nature 1 or 2? 2
 > 6. Where is The Deep? Leave it on the "To place" like the umaned villages and other stuff without x/y for me to decide on the atlas.
 > 7. Who owns the strip by Bahyum? Tolerideme but that's basically the village by it
+
+## 12:52 and 12:53, The faction history
+
+First, his notes inside the history document:
+
+| On | His ruling |
+| --- | --- |
+| Triangle Lovers, Flatland's bandit guilds | Yes |
+| Loose Chokers | Yes. "Rename to “New Winga” basically a splinter group that got sick of the bs of Red Winga." |
+| Thirty Days | Yes |
+| Paid Tusks | Yes. "Love it." |
+| Pearl Tax | Yes. "Factions mixed with it. Great for lore." |
+| Sand Toll | Change it. "Add lore of them trying to uprise, hold the gandew region hostage and force a separation from Forway.... But ultimately failing" |
+| Quest Makers | No |
+| Second Signature | Yes |
+| The alcohol tax: an old debt, or another war? | "Let’s have that be a war against Bahyum during one of its biggest “Furious mood”" |
+| The PPs' dog tags | "Okay" |
+| Perderhora's age | "Okay. Make a proposal that fits, the character can be much older than the normal as it is a strange humanoid. Also make a ticket on Sinoi the game to incorporate Perderhora as a road event" |
+
+Then, in the thread, on the other three tables:
+
+> Also it's an yes for the "Proposed history of today’s factions" table. All looks good there
+
+> Same for "Proposed new factions" as I will make further tweaks on the vrake atlas as needed
+
+> Same for  after the novels grid.
+
+## 12:57, The game design answers
+
+Claude had asked twelve questions, each with a pick (question 7 just asked if the list feels right, and 8 if the idea is okay):
+
+| | Question | Claude's pick |
+| --- | --- | --- |
+| 1 | Are the twelve small green buildings on the Forway sketch the Lishin Ruins? | Drawn that way |
+| 2 | Do the years after 1039 stay in Behind The Scenes on the website? | Yes, they could spoil future novels |
+| 3 | One ending as official lore, or all of them leaving the world in the same state? | The same state |
+| 4 | Game over: back ten years, or to the last heir? | Ten years |
+| 5 | Generations of 30 years or 50? | 30 |
+| 6 | Start in 700 exactly? | Yes |
+| 7 | Do the six opening backers feel right? | Tolerideme's farm villages, Freeish's village leaders, Sundeath's pharaoh, the Ganyrami ruins, Flatland's bandit families, the Triangle Lovers |
+| 8 | Is a steward who plays safer than you, and only while the game is open, okay for autoplay? | The steward |
+| 9 | Does income while closed stop at the next council? | Yes |
+| 10 | Sharks hold a late borrower's family: show it, hint at it, or leave it to rival sharks? | Leave it to rivals |
+| 11 | No ads, timers or purchases, like Sinoi? | Keep that rule |
+| 12 | Computer, browser or phone first? | Browser |
+
+> 4) actual gameover. We will let them save as many times as they want. Like Skyrim.
+> 12) Browser and mobile. Steamdeck nice to have, but mostly would be nice to push on steam as I want to play it there and get the achivements too.
+>
+> Everything else I agree wit hthe answer

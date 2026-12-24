@@ -16,10 +16,10 @@ This folder is the foundation **The Lenders of Vraki** will be built on: an idle
 | [01 — Research analysis](01-research-analysis.md): the gap in the market, what similar games teach, the money math, the name | Research by Deovandski and Claude, Dec 24, 2026 |
 | [02 — Design direction](02-design-direction.md): the pillar, fair or shark, ire, paying off Forway, the world that shows it | Direction decided, details proposed, Dec 24, 2026 |
 | [03 — Plan and roles](03-plan-and-roles.md): foundation here, the game in its own project, who does what | Decisions, Dec 24, 2026 |
-| [04 — Faction backers](04-faction-backers.md): six to start, the ones that join later, each with a bonus and a catch | Proposal, Dec 24, 2026 |
+| [04 — Faction backers](04-faction-backers.md): six to start, the ones that join later, each with a bonus and a catch | Opening six decided, bonuses proposed, Dec 24, 2026 |
 | [05 — Ideas log](05-ideas-log.md) and [ideas/](ideas/): every idea so far, kept or cut, and why | Kept up to date |
-| [06 — Clock, endings and game over](06-clock-endings-game-over.md): 1 second a day, 700s to 1390 A.G., away time, how it ends and how you lose | Clock decided, endings proposed, Dec 24, 2026 |
-| [07 — Faction history](07-faction-history.md): who holds ground from 680 to 1390 A.G. | Proposal, Dec 24, 2026 |
+| [06 — Clock, endings and game over](06-clock-endings-game-over.md): 1 second a day, 700 to 1390 A.G., away time, how it ends and how you lose | Clock and game over decided, endings proposed, Dec 24, 2026 |
+| [07 — Faction history](07-faction-history.md): who holds ground from 680 to 1390 A.G. | Approved, four dates proposed, Dec 24, 2026 |
 | [08 — The world map](08-world-map.md): one shared zoning under everything, and how the factions move on it | Zones decided, Dec 24, 2026 |
 | [09 — Cities and villages](09-cities-and-villages.md): one layout per city, the villages along the roads, the map editor | Some rulings, format proposed, Dec 24, 2026 |
 | [10 — Open questions](10-open-questions.md): what still needs Deovandski | Kept up to date |
@@ -35,15 +35,19 @@ All from Deovandski, December 24, 2026.
 - **A mostly idle clicker with a view of buildings:** money builds up over time, and the effects show in the world.
 - **You are a lender.** Neutral to good means slow growth. Cranking out the debt is fast, and draws ire. Forway has to be paid off.
 - **Halfway between a grinder and Civilization 5:** strategy, a real ending, and game over states.
-- **From the 700s to 1390 A.G.,** on the world map as it stands. Factions rise and fall. Cities and kingdoms don't change.
+- **From 700 to 1390 A.G.,** on the world map as it stands. Factions rise and fall. Cities and kingdoms don't change.
 - **One second per day,** so actual days pass. The whole run is about 70 hours.
-- **While the player is away, the game pauses at the next big decision.** A "decide for me" option covers players who want autoplay.
+- **While the player is away, the game pauses at the next big decision.** A "decide for me" option, a steward who plays safe while the game is open, covers players who want autoplay.
+- **A generation is 30 years,** about three hours.
+- **A game over is final, and players can save as often as they want.** Every ending leaves the world in the same state.
+- **Browser and mobile first, and Steam with achievements.** Steam Deck is nice to have.
+- **No ads, timers or purchases.**
 - **The years after 1039 A.G. are official lore,** so anything set there needs his ruling first.
 
 ## Chapters still to write
 
 - Economy: loan sizes, costs, growth curves, how much a town can borrow.
 - Events: what the big decisions are, and how often they come.
-- Screens and art: the building view, the world map, phone or computer first.
+- Screens and art: the building view, the world map, on phones and in a browser window.
 - Technical architecture: engine, data files, saves.
 - Prototype and playtest plan.
