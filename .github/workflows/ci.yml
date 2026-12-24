@@ -120,7 +120,7 @@ jobs:
         run: ~/godot/godot --headless --path "$PROJECT_DIR" --import
 
   white-paper:
-    name: White paper (ideas log and links)
+    name: White paper (ideas log, links and backers)
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -129,6 +129,8 @@ jobs:
           node-version: "22"
       - name: The ideas log's tables and the paper's links
         run: node tools/ideas-log.ts --check
+      - name: Chapter 04's tables match data/backers.json
+        run: node tools/backers.ts --check
 
   # Phones save where a photo was taken inside the picture, and git keeps it even after the file is fixed (#48).
   photos:

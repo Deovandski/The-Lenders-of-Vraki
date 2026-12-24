@@ -23,6 +23,7 @@ Deovandski, 2026-12-24: "so that we are not missing anything, you can do like th
 - **Keep the chapters in step.** A decision goes in its chapter and leaves [10-open-questions.md](docs/white-paper/10-open-questions.md). A new conversation about the game goes, word for word, in a dated note in `docs/white-paper/research/`.
 - **This repository is public.** Leave out anything of his that isn't about the game.
 - **The lore wins.** Facts come from [HusbandOutWorld](https://github.com/Deovandski/HusbandOutWorld), the source of truth. Mark what's **Lore** and what's **Game** (invented here). New lore, such as a faction's history, is ruled on by him and written there first; the game's own inventions (bonuses, catches, endings) never go into the World Lore unless he says so.
+- **The backers live in [data/backers.json](data/backers.json)** (one per line; its `_about` explains the fields), and `node tools/backers.ts` writes chapter 04's four tables from it. Change the file, never the tables; CI runs `--check`. Deovandski reviews and edits them in [Vraki Atlas](https://github.com/Deovandski/vraki-atlas), whose `tools/apply.ts` writes a saved file's edits here (`--game <clone>`).
 - **Never a second copy** of the map, the zones or the city layouts: the game reads HusbandOutWorld's published files.
 - **Inspired by:** an idea that comes from another game gets a row in [11-inspired-by.md](docs/white-paper/11-inspired-by.md). Research is credited "Research by Deovandski and Claude".
 
