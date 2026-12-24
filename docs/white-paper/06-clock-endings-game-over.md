@@ -1,12 +1,12 @@
 # 06 — Clock, endings and game over
 
-Recorded December 24, 2026. The clock is decided. The endings and the ways to lose are proposals.
+Recorded December 24, 2026. The clock, how endings treat the lore, and what a game over means are decided. The four endings and the ways to lose are proposals.
 
 ## The clock (decided)
 
 | | |
 | --- | --- |
-| Starts | The 700s A.G. The exact year is open; the numbers here count from 700. |
+| Starts | **700 A.G.** Forway takes over the trade in essential goods in 705, which makes a good first big event. |
 | Ends | 1390 A.G. |
 | Speed | **1 second per day** |
 | A year | 365 days, about 6 minutes |
@@ -20,8 +20,7 @@ What that pace means:
 | --- | --- |
 | A 30-day loan | 30 seconds |
 | Five years | 30 minutes |
-| A generation of 30 years | 3 hours |
-| A generation of 50 years | 5 hours |
+| A generation, 30 years | 3 hours |
 
 ## While you're away (decided)
 
@@ -29,22 +28,24 @@ At full speed, eight hours away would pass about 79 years. So:
 
 - **The game pauses at the next big decision** and waits there, so nobody wakes up to a game over.
 - **"Decide for me" is an option** for a player who wants autoplay. Deovandski: "we can also set up a decide for me type of thing if the person really just wants to do autoplay."
+- **A hired steward plays for you** when it's on. The steward plays safer than you would, and only while the game is open. Otherwise about nine nights away would play the whole game without you.
+- **Income stops at the next big decision too.** Closing the game is worth at most the half hour up to the next council.
 
-*Proposed,* how autoplay works:
+*Proposed,* the rest of how the steward works:
 
-- **A hired steward sits at the council for you.** You set the leaning once, from fair to shark, and can take the seat back at any time.
-- **The steward plays safer and earns less than you would,** so your own decisions stay worth making.
+- **You set the leaning once,** from fair to shark, and can take the seat back at any time.
+- **The steward earns less than you would,** so your own decisions stay worth making.
 - **The steward never gambles the house.** If a choice could end the game, the clock stops and waits for you.
-- **The steward works only while the game is open.** Otherwise about nine nights away would play the whole game without you.
 - **A short report** says what was decided and why.
 
-*Also proposed:* offices keep earning at a lower rate while the calendar is stopped, which is where the fair lane is strongest. The research draft has no such income: closing the game is worth at most the half hour up to the next council. The two still have to be fitted together.
+## Generations (decided)
+
+**Each generation lasts 30 years,** about 3 hours, so a whole run has 23 heirs. *Proposed:* the heir takes over, picks a backer and may add one house tradition for good.
 
 ## Stops for strategy (proposed)
 
 - **A council every five years.** The clock stops and you choose where to expand, whom to back and what to pay. The lore already renews trade grants every five years, and the faction map moves in five-year steps. That is about 138 councils, one every 30 minutes.
 - **A smaller choice every year.** The gathering in Paulin comes round every 6 minutes. One quick decision there fills the half hour between councils.
-- **A generation of 30 to 50 years.** The heir takes over, picks a backer and may add one house tradition for good. 30 years gives 23 heirs, 50 years gives about 14. The two drafts differ, so this is open.
 - **Shorter games.** A single century is about 10 hours. Starting in a chosen century would suit players who won't play 70, which is long for the genre.
 
 ## The ending (decided that there is one)
@@ -55,16 +56,16 @@ Deovandski: "Unlike other [grinders]/clickers where there's no ending, I do want
 | --- | --- | --- |
 | **The trusted house** (fair) | Most towns you lend in are thriving | You got rich slowly, and people are glad you did |
 | **Never noticed** (neutral) | An office in every region and a clean record | Everyone owes you, and nobody has noticed |
-| **Forway owes you** (shark) | Forway's debt to you is bigger than its bill | Nothing looks different, but too few people now hold the money |
+| **Forway owes you** (shark) | Forway's debt to you is bigger than its bill | By 1390 a handful of people own most of Forway in every ending. In this one, you're one of them |
 | **One nation** (hidden) | Backed by the Black Sapphires to the end | The kingdoms still stand, but the plan is better funded than ever |
 
 Reach 1390 without any of these and the guild simply survives.
 
-**The ending can point at the corrosion.** Deovandski has an idea for the lore close to the 2000s A.G., long after this game: Forway corrodes, very few people hold too much money, and the Prosperity Treaty is re-established. A fair house delays that, and a shark house plants it.
+**The ending can point at the corrosion.** Deovandski has an idea for the lore close to the 2000s A.G., long after this game: Forway corrodes, very few people hold too much money, and the Prosperity Treaty is re-established. The endings can hint at it: by 1390 too few people already own too much, whichever ending you get.
 
-**One catch:** the years after 1039 are official lore, and four different endings can't all be true. Either one is the real one, or all of them leave the world in the same state. Claude recommends the second.
+**Every ending leaves the world in the same state (decided).** The years after 1039 are official lore, and four different endings can't all be true. So an ending changes what became of your house, never the world.
 
-## Game over (decided that it exists)
+## Game over (decided that it exists, and that it's final)
 
 Deovandski: "And I do also want to establish game over states. which usually this type of game doesn't do, But I want to take that step towards it too."
 
@@ -77,9 +78,8 @@ Deovandski: "And I do also want to establish game over states. which usually thi
 
 Losing a backer, or skipping town with too much ire, is only a setback. The next generation starts with less.
 
-**What a game over costs is open.** Starting over could cost up to 70 hours, which nobody wants to lose. Two proposals:
+**A game over is final (decided).** Deovandski: "actual gameover. We will let them save as many times as they want. Like Skyrim."
 
-- Go back ten years, about an hour of play.
-- Go back to the day the last heir took over, about 3 hours at most.
-
-A brand new game keeps something small, such as an heirloom or a new backer.
+- **Players save whenever they like, as often as they like,** and load an older save after a loss. Nothing is taken back for them.
+- *Proposed:* the game also saves by itself at each council, so someone who never saves loses half an hour and not 70 hours.
+- *Proposed:* a brand new game keeps something small, such as an heirloom or a new backer.

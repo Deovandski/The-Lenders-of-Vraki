@@ -20,10 +20,10 @@ The proposal: the loan terms set the lane, and the lane sets which backers will 
 | Daily interest | 1% (Game) | 3%, the same as Forway (Lore) | 4% to 5.5%, by region (Lore) |
 | 100 Pearls after 30 days unpaid | 135 | 243 | 324 to 498 |
 | Extensions (Game) | Free, once | One, at a flat fee | Unlimited |
-| Best when (Game) | You're away | Mixed | You're clicking |
+| Best when (Game) | Left running | Mixed | You're clicking |
 | Ire (Game) | Falls slowly | Holds steady | Climbs with every extension |
 
-- **Fair must not be only the slow option.** It earns best while you're away and brings loyalty and steady repayments. Realm Grinder does the opposite: there, the good side rewards active play.
+- **Fair must not be only the slow option.** It earns best when the game is left running, has the fewest surprises, and brings loyalty and steady repayments. Realm Grinder does the opposite: there, the good side rewards active play.
 - **The snowball, in the lore's own numbers:** a borrower takes 100 Pearls at 4% and buys another month three times, for a fifth, two fifths and three fifths of the debt. After 90 days they have paid 1,384 Pearls and still owe 655.
 - That matches Deovandski's ruling on loan sharks for the World Lore: some give the impression that the loan isn't bad, "but things snowball with extensions."
 
@@ -50,7 +50,7 @@ Deovandski: "But also having to pay off [Forway] and deal with all the stuff and
 - **The yearly gathering in Paulin** (Lore) is when Forway can change the rules, such as capping rates or banning extensions.
 - **The player can borrow too.** Forway's personal loan costs 3% a day and takes 70% of what you sell (Lore). A short boost with a painful tail shows the player how their own borrowers feel.
 
-## You play a guild, not a person (proposed)
+## You play a guild, not a person (decided)
 
 In the lore, a guild is a registered household, and an embassy recognizes one for a Sapphire. The guild outlives everyone in it, so one player can cross seven centuries. When a generation ends, the heir picks a new backer on the same map, with different factions on it.
 
@@ -60,6 +60,16 @@ In the lore, a guild is a registered household, and an embassy recognizes one fo
 - Rumors in the markets do the job of Cookie Clicker's news ticker.
 - **Every choice is explained in the game:** what a backer does, what it costs, and why a raid came.
 - Managers take over old towns, so each century brings a new problem and not more clicking.
+
+## How dark it gets (decided)
+
+In the lore, loan sharks hold a late borrower's family. **The game leaves that to rival sharks.** The player's own house doesn't do it.
+
+## Where it's played, and how it's paid for (decided)
+
+- **Browser and mobile first.** It works best left open beside you.
+- **Steam is wanted too.** Deovandski: "mostly would be nice to push on steam as I want to play it there and get the achivements too." So achievements are part of the plan. Working well on a Steam Deck is nice to have.
+- **No ads, no timers to pay past, no purchases,** the same rule as Sinoi the Fisherman.
 
 ## Rivals (proposed)
 

@@ -11,6 +11,7 @@
 | **Realm Grinder** | Pick a side, then a faction that changes how you play. Deovandski: "a very similar game to kind of what I was thinking" | [02](02-design-direction.md), [04](04-faction-backers.md) |
 | **Civilization 5** | Halfway to it: strategy, a final year, several endings | [06](06-clock-endings-game-over.md) |
 | **Sinoi the Fisherman** (Deovandski's other game in this world) | The loan shark rules, the name's pattern, and the form of this paper | [02](02-design-direction.md), [03](03-plan-and-roles.md) |
+| **The Elder Scrolls V: Skyrim** | Save as often as you want, and a game over that is really over | [06](06-clock-endings-game-over.md) |
 
 ## From the research *(proposed, not ruled on)*
 

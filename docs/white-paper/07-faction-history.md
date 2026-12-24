@@ -9,6 +9,7 @@ Deovandski asked for it: the factions the lore describes today are as of 1039 A.
 ## Decided
 
 - **The years after 1039 A.G. are official lore,** and the game runs into them. The game's timeline ends in 1390; the lore's never does.
+- **On the website, the years after 1039 stay in Behind The Scenes,** since they could spoil future novels.
 - **Only factions change** in the game's years. Cities, kingdoms and the map stay as they are.
 - **Things change slowly** after the Prosperity Treaty, and the lore's timeline has no end.
 - **Today's factions have a history** from 680 to 1390, as in the two tables below.
