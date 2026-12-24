@@ -63,4 +63,4 @@ In the lore, a guild is a registered household, and an embassy recognizes one fo
 
 ## Rivals (proposed)
 
-Two proposed factions do the player's job worse: **Fine Print** in the early centuries, and **Thirty Days** after the novels ([chapter 07](07-faction-history.md)). Neither is lore yet. Biny, who funds adventurers for 30% of every quest, was also suggested as a rival for the years of the novels.
+Two of the new factions do the player's job worse: **Fine Print** in the early centuries, and **Thirty Days** after the novels ([chapter 07](07-faction-history.md)). Both are approved as factions. Biny, who funds adventurers for 30% of every quest, was also suggested as a rival for the years of the novels.

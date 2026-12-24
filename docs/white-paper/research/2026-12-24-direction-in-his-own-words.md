@@ -80,3 +80,29 @@ He was answering Claude: "One thing to design around is that a night away would 
 > 5. Are the Nari Mountains nature 1 or 2? 2
 > 6. Where is The Deep? Leave it on the "To place" like the umaned villages and other stuff without x/y for me to decide on the atlas.
 > 7. Who owns the strip by Bahyum? Tolerideme but that's basically the village by it
+
+## 12:52 and 12:53, The faction history
+
+First, his notes inside the history document:
+
+| On | His ruling |
+| --- | --- |
+| Triangle Lovers, Flatland's bandit guilds | Yes |
+| Loose Chokers | Yes. "Rename to “New Winga” basically a splinter group that got sick of the bs of Red Winga." |
+| Thirty Days | Yes |
+| Paid Tusks | Yes. "Love it." |
+| Pearl Tax | Yes. "Factions mixed with it. Great for lore." |
+| Sand Toll | Change it. "Add lore of them trying to uprise, hold the gandew region hostage and force a separation from Forway.... But ultimately failing" |
+| Quest Makers | No |
+| Second Signature | Yes |
+| The alcohol tax: an old debt, or another war? | "Let’s have that be a war against Bahyum during one of its biggest “Furious mood”" |
+| The PPs' dog tags | "Okay" |
+| Perderhora's age | "Okay. Make a proposal that fits, the character can be much older than the normal as it is a strange humanoid. Also make a ticket on Sinoi the game to incorporate Perderhora as a road event" |
+
+Then, in the thread, on the other three tables:
+
+> Also it's an yes for the "Proposed history of today’s factions" table. All looks good there
+
+> Same for "Proposed new factions" as I will make further tweaks on the vrake atlas as needed
+
+> Same for  after the novels grid.

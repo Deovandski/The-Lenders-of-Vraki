@@ -1,14 +1,14 @@
 # 10 — Open questions
 
-Everything that waits for Deovandski, in one list, most blocking first. When he answers, the answer goes into its chapter and the [ideas log](05-ideas-log.md), and the question leaves this page.
+Everything that waits for Deovandski, in one list. When he answers, the answer goes into its chapter and the [ideas log](05-ideas-log.md), and the question leaves this page.
 
-## This holds up other work
+## Small ones, one word each
 
-1. **Which factions, old and new, rise and fall when?** ([07](07-faction-history.md)) Yes, Change it or No for each one. The ones that matter most:
-   - Who ran Red Winga before Laura, and how does it end? Proposed: Forway courtesans from about 900, and taken down around 1045.
-   - How long does Kozaku last? Proposed: until about 1288.
-   - Can loan sharks become a faction? The lore says they aren't one, and Thirty Days would change that around 1070.
-   - Which of the fifteen new factions stay, and what are they called?
+1. **Do these four dates fit the faction history?** ([07](07-faction-history.md#still-proposed))
+   - The war against Bahyum starts in 815.
+   - The Sand Toll's uprising runs from 1325 to 1335, and the last of them are guides again by 1360.
+   - Perderhora is 270 in 1039, not 70.
+   - The PPs' raid on the circus is in 1005.
 
 ## The game's design
 
@@ -29,7 +29,5 @@ Everything that waits for Deovandski, in one list, most blocking first. When he 
 
 ## Lore to settle in the World Lore
 
-13. **The alcohol tax:** was the war money an old debt, or another war? ([07](07-faction-history.md))
-14. **Perderhora's birth year:** 769, or 969? ([07](07-faction-history.md))
-15. **Do the years after 1039 stay in Behind The Scenes on the website?** They could give away future novels. ([07](07-faction-history.md))
-16. **Names and spots he'll set in vraki-atlas:** the 24 split zones' real names, and where The Deep is. ([08](08-world-map.md))
+13. **Do the years after 1039 stay in Behind The Scenes on the website?** They could give away future novels. ([07](07-faction-history.md))
+14. **Names and spots he'll set in vraki-atlas:** the 24 split zones' real names, and where The Deep is. ([08](08-world-map.md))

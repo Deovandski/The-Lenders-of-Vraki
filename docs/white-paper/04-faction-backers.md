@@ -1,9 +1,9 @@
 # 04 — Faction backers
 
-Drafted by Claude, December 24, 2026, at Deovandski's yes to a draft. **All of this is a proposal.** He hasn't ruled on the backers yet.
+Drafted by Claude, December 24, 2026, at Deovandski's yes to a draft. **The bonuses, catches and choice of backers are proposals.** He hasn't ruled on them yet. The factions themselves are approved ([chapter 07](07-faction-history.md)).
 
 - **Lore** columns come from the World Lore. **Bonus and catch are Game:** invented here, they change no canon and never go into the World Lore.
-- **Every year** comes from the proposed [faction history](07-faction-history.md), so the order they unlock in can still change.
+- **Every year** comes from the [faction history](07-faction-history.md), which he approved on December 24, 2026.
 - **How it works:** you play a guild, and each generation picks one backer. It sets where you start, what you're good at and what can go wrong. When a backer's years run out, that generation is their last.
 
 ## The six opening backers
@@ -27,7 +27,7 @@ Two per lane, spread across the map. The Sanbi Kingdom is left as the first big 
 
 Today's factions, plus Broken Tip, which is gone by the time of the novels. Flatland's families answer to Hidden Soreno from about 965 to 1235, so they can't back you in between.
 
-| Backer | Proposed years | Lore | Game bonus | Game catch |
+| Backer | Years | Lore | Game bonus | Game catch |
 | --- | --- | --- | --- | --- |
 | **Broken Tip** (shark) | 705 to 780 | A small bandit group on the roads between Flatland, Sundeath and Forway, flattened by adventurers. | **Fast start:** the quickest money of any backer. | It always ends. Adventurers wipe them out, and that generation ends with them. |
 | **Black Sapphires** (hidden) | 745 to the end | Officials and Sapphire adventurers who want one nation under Forway, and who research eternal life. | **Long memory:** pass far more on to the next generation. Unlocked only after several generations. | Your best people sometimes disappear without a trace, and a proven link to them counts as plotting. |
@@ -41,11 +41,11 @@ Today's factions, plus Broken Tip, which is gone by the time of the novels. Flat
 | **Fallen Tree** (fair) | 975 to 1058, again 1145 to 1215 | Ex-adventurers angry at Forway's revival fees. After a revival, Forway takes 50% of quest profits until the debt is paid. | **Refinance:** buy adventurers' revival debts and charge them less than Forway does. | They're on Forway's kill-on-sight list, so helping them raises your Forway bill. |
 | **Bagarisa Brothers** (neutral) | 1005 to 1185 | Vigilantes across the whole south. Guilty until proven innocent. | **Guilty when late:** they clear rival bandits and collect at once, across the widest area of any faction. | They punish innocent people too, and that ire is yours. |
 
-## Proposed new factions before the novels
+## New factions before the novels
 
-None are lore yet and all the names are placeholders. A row only counts if Deovandski keeps that faction.
+He approved all eight as factions.
 
-| Backer | Proposed years | What it is | Game bonus | Game catch |
+| Backer | Years | What it is | Game bonus | Game catch |
 | --- | --- | --- | --- | --- |
 | **Spanked Crown** (shark) | 680 to 735 | Sanbi loyalists who want their king back. | **War chest:** start with a pile of the old kingdom's money. | Forway treats you as a plotter, so your bill starts high and exile starts closer. They only last one generation. |
 | **Gut Bucket** (neutral) | 682 to 800 | Blood's hunters, who answer Forway with animal guts. | **No embassy here:** Forway can't collect from you in Blood. | Their grandchildren join the embassy, so the protection fades each generation. |
@@ -58,22 +58,21 @@ None are lore yet and all the names are placeholders. A row only counts if Deova
 
 **Keep these two first:** Fine Print gives the player a rival who does the same job worse, and Empty Shells gives Sanbi a backer of its own.
 
-## Proposed new factions after the novels
+## New factions after the novels
 
-The same rule applies.
+He approved these six as factions, and turned down a seventh, Quest Makers.
 
-| Backer | Proposed years | What it is | Game bonus | Game catch |
+| Backer | Years | What it is | Game bonus | Game catch |
 | --- | --- | --- | --- | --- |
-| **Loose Chokers** (fair) | 1045 to 1185 | Red Winga's entertainers, running the houses themselves. | **A share for everyone:** each house pays you steadily and never defaults. | Everyone gets a share, so no house ever pays big. Raise a rate and they all leave. |
+| **New Winga** (fair) | 1042 to 1185 | A splinter group that got sick of Red Winga and runs the houses itself. | **A share for everyone:** each house pays you steadily and never defaults. | Everyone gets a share, so no house ever pays big. Raise a rate and they all leave. |
 | **Thirty Days** (rival, or shark) | 1070 to the end | Loan sharks who stopped competing and share one book. | **One book:** see what every borrower owes anyone, and buy any of those debts. | They set the rate, and they can read your book too. |
 | **Paid Tusks** (shark) | 1080 to 1255 | The Bagarisa Brothers' successors, who sell verdicts. | **Guilty for a price:** pay once and a late borrower's shop is yours. | Rivals can buy a verdict against you. |
 | **Pearl Tax** (neutral) | 1115 to 1330 | Cruros who charge to cross their swamp. | **Two pearls, please:** a cut of every crossing, with no loan needed. | Your Sanbi borrowers pay the toll too, so more of them fall behind. |
-| **Sand Toll** (neutral) | 1140 to the end | Desert guides who hold the Sunpathing Towers. | **Pay or get lost:** you cross the desert for free, and rivals pay or stay out. | Gandew's king puts a guard post on the road in 1345, and the bonus shrinks. |
-| **Quest Makers** (shark) | 1190 to the end | Adventurers with no quests left, who cause their own. | **Trouble on order:** pick a town, let something loose in it, then lend for the repairs. | If a job is traced back to you, Forway counts it as plotting. |
+| **Sand Toll** (neutral) | 1140 to 1360 | Desert guides who hold the Sunpathing Towers, then rise up against Forway and fail. | **Pay or get lost:** you cross the desert for free, and rivals pay or stay out. | To be redone around the failed uprising. The first idea, a guard post in 1345, no longer fits. |
 | **Second Signature** (fair) | 1315 to the end | People who want the treaty signed again. | **Read it out loud:** towns that hear them trust you, and your ire drops fast. | They're ignored and have no money. Everything has to come from your own pocket. |
 
 **Keep these two first:** Thirty Days takes over as the main rival, and a shark can choose to join it. Second Signature gives a fair guild something to build toward at the end.
 
-- **Thirty Days needs a ruling most.** The World Lore says loan sharks are private lenders and not a faction of their own. This would be the moment that changes.
+- **Thirty Days is approved.** Until about 1070 loan sharks are private lenders and not a faction of their own, as the World Lore says. This is the moment that changes.
 - **No main rival from 970 to 1070.** Fine Print is gone and Thirty Days hasn't formed. The lore's unnamed loan sharks can fill that century, as many small rivals who undercut each other.
 - **Backers that lead to an ending** ([chapter 06](06-clock-endings-game-over.md)): Second Signature for The trusted house, Ganyrami for Never noticed, Thirty Days or Hidden Soreno for Forway owes you, and the Black Sapphires for One nation.
