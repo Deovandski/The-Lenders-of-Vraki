@@ -36,7 +36,7 @@ One real second is one day. The time since the last frame is measured, so days t
 
 ## In other languages
 
-The game is ready for the website's 14 languages, and none is translated yet.
+The game is in the website's 14 languages, translated by the AI while its English was still a draft. A text that is reworded shows in English until it's translated again.
 - **The English is the key,** so there is no second copy of it. A text that isn't translated shows in English.
 - **Whole sentences,** with the number and the names filled in, because other languages put them in another order and have other plurals.
 - **The book is saved as facts, not as sentences** ([SAVE_FORMAT.md](../SAVE_FORMAT.md)), so an old house reads in a language picked later.

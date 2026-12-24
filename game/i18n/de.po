@@ -1,0 +1,2813 @@
+# The Lenders of Vraki in Deutsch. Written by tools/game-i18n.ts: translate with its todo and apply.
+msgid ""
+msgstr ""
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "50+ members in subgroups, wherever Black Magina, the Blue Wozens, Hidden Soreno, the Triangle Lovers and the Wood People are."
+msgstr "Über 50 Mitglieder in Untergruppen, überall, wo Black Magina, die Blue Wozens, Hidden Soreno, die Triangle Lovers und die Wood People sind."
+
+msgid "A bad year for gyut"
+msgstr "Ein schlechtes Jahr für Gyut"
+
+msgid "A bandit leader built Flatland into the biggest village of the oasis. His gang's descendants run it through guilds, and punish anyone who talks badly about them."
+msgstr "Ein Banditenanführer machte Flatland zum größten Dorf der Oase. Die Nachkommen seiner Bande regieren es über Gilden und bestrafen alle, die schlecht über sie reden."
+
+msgid "A battalion closes an office for good"
+msgstr "Ein Bataillon schließt ein Büro für immer"
+
+msgid "A better office"
+msgstr "Ein besseres Büro"
+
+msgid "A borrower's wedding"
+msgstr "Die Hochzeit eines Schuldners"
+
+msgid "A city representative wants to limit what a lender may ask. The vote is close, and the hallway is full of lenders."
+msgstr "Ein Stadtvertreter will begrenzen, was Geldverleiher verlangen dürfen. Es wird knapp, und der Flur ist voller Geldverleiher."
+
+msgid "A collector with a borrowed heart went berserk. There's no office there any more."
+msgstr "Ein Eintreiber mit geliehenem Herz ist durchgedreht. Dort gibt es kein Büro mehr."
+
+msgid "A contract only holds if it has near equal value for both sides. A borrower has read that sentence out loud, in court, twice."
+msgstr "Ein Vertrag gilt nur, wenn er für beide Seiten annähernd gleichen Wert hat. Ein Schuldner hat diesen Satz laut vorgelesen, vor Gericht, zweimal."
+
+msgid "A council begins"
+msgstr "Ein Rat beginnt"
+
+msgid "A cut of every crossing, with no loan needed."
+msgstr "Ein Anteil an jeder Durchquerung, ganz ohne Kredit."
+
+msgid "A deal is a deal"
+msgstr "Abgemacht ist abgemacht"
+
+msgid "A favour was called in, in the open this time."
+msgstr "Ein Gefallen wurde eingefordert, diesmal ganz offen."
+
+msgid "A favour was called in. You didn't ask what for."
+msgstr "Ein Gefallen wurde eingefordert. Du hast nicht gefragt, wofür."
+
+msgid "A few loyal houses keep the name until nobody remembers what it was for."
+msgstr "Ein paar treue Häuser behalten den Namen, bis niemand mehr weiß, wofür er stand."
+
+msgid "A Forway quest shut one of the village offices down."
+msgstr "Ein Auftrag von Forway hat eines der Dorfbüros geschlossen."
+
+msgid "A friend at the embassy"
+msgstr "Ein Freund in der Botschaft"
+
+msgid "A gift for the right desk"
+msgstr "Ein Geschenk für den richtigen Schreibtisch"
+
+msgid "A gift for the right desk, or money to or from Forway"
+msgstr "Ein Geschenk für den richtigen Schreibtisch oder Geld an oder von Forway"
+
+msgid "A handful of people own most of Forway. Everything is stable, and nothing moves. This is the seed of the corrosion that comes near the 2000s."
+msgstr "Einer Handvoll Leute gehört der größte Teil von Forway. Alles ist stabil, und nichts bewegt sich. Das ist die Saat der Korrosion, die um die 2000er kommt."
+
+msgid "A hidden ending."
+msgstr "Ein verstecktes Ende."
+
+msgid "A house in Flatland. They start buying babies out of the desert before the Flatland guilds can catch them."
+msgstr "Ein Haus in Flatland. Sie kaufen nun Babys aus der Wüste frei, bevor die Gilden von Flatland sie fangen können."
+
+msgid "A ledger in the river"
+msgstr "Ein Kassenbuch im Fluss"
+
+msgid "A lender in every market. The interest is the same everywhere, which people take for fairness."
+msgstr "Ein Verleiher auf jedem Markt. Der Zins ist überall gleich, und die Leute halten das für Fairness."
+
+msgid "A letter opens"
+msgstr "Ein Brief geht auf"
+
+msgid "A loan here is {money}."
+msgstr "Ein Kredit hier beträgt {money}."
+
+msgid "A loan is late"
+msgstr "Ein Kredit ist überfällig"
+
+msgid "A loan is ready to collect"
+msgstr "Ein Kredit kann kassiert werden"
+
+msgid "A new franchise opened its door without asking you."
+msgstr "Ein neues Franchise hat seine Tür geöffnet, ohne dich zu fragen."
+
+msgid "A new house"
+msgstr "Ein neues Haus"
+
+msgid "A new office opens"
+msgstr "Ein neues Büro eröffnet"
+
+msgid "A ninth section was added to the treaty: Forway now manages the goods nobody can live without. The small traders who sold them all need money, and they need it today."
+msgstr "Der Vertrag hat einen neunten Abschnitt bekommen: Forway verwaltet jetzt die Waren, ohne die niemand leben kann. Die kleinen Händler, die sie verkauft haben, brauchen alle Geld, und zwar heute."
+
+msgid "A Pharaoh of Sundeath tries them under their own law. They can't prove they are innocent."
+msgstr "Ein Pharao von Sundeath stellt sie nach ihrem eigenen Gesetz vor Gericht. Sie können ihre Unschuld nicht beweisen."
+
+msgid "A quarter fewer borrowers miss the day for five years."
+msgstr "Fünf Jahre lang verpasst ein Viertel weniger Schuldner den Tag."
+
+msgid "A quarter fewer borrowers miss the day."
+msgstr "Ein Viertel weniger Schuldner verpasst den Tag."
+
+msgid "A quiet network of village markets where a fish still buys boots."
+msgstr "Ein stilles Netz aus Dorfmärkten, auf denen ein Fisch noch Stiefel kauft."
+
+msgid "A raid goes wrong in Cruro, and Sanbi stops buying the drinks."
+msgstr "Ein Überfall in Cruro geht schief, und Sanbi gibt keinen mehr aus."
+
+msgid "A rival bought a verdict against you. Two shops are theirs now, and they've closed them."
+msgstr "Ein Rivale hat ein Urteil gegen dich gekauft. Zwei Läden gehören jetzt ihm, und er hat sie geschlossen."
+
+msgid "A rumour about the money"
+msgstr "Ein Gerücht über das Geld"
+
+msgid "A Sapphire for every Pearl you have"
+msgstr "Ein Sapphire für jeden Pearl, den du hast"
+
+msgid "A school without a roof"
+msgstr "Eine Schule ohne Dach"
+
+msgid "A seat at the back"
+msgstr "Ein Platz ganz hinten"
+
+msgid "A second peak, larger than 273 by their own count."
+msgstr "Ein zweiter Höhepunkt, nach eigener Zählung größer als 273."
+
+msgid "A share for everyone"
+msgstr "Ein Anteil für alle"
+
+msgid "A small bandit group on the roads between Flatland, Sundeath and Forway, flattened by adventurers."
+msgstr "Eine kleine Banditengruppe auf den Straßen zwischen Flatland, Sundeath und Forway, von Abenteurern plattgemacht."
+
+msgid "A small gift reached the right desk. People are less angry than they were this morning."
+msgstr "Ein kleines Geschenk hat den richtigen Schreibtisch erreicht. Die Leute sind weniger wütend als heute Morgen."
+
+msgid "A small presence in Old Fuhrair, Fuhrair, Flatland and Forway. An urban legend to most people."
+msgstr "Eine kleine Präsenz in Old Fuhrair, Fuhrair, Flatland und Forway. Für die meisten Leute eine Großstadtlegende."
+
+msgid "A small profit now, and some muttering."
+msgstr "Ein kleiner Gewinn jetzt und etwas Gemurmel."
+
+msgid "A splinter group that got sick of Red Winga's BS and runs the houses itself."
+msgstr "Eine Splittergruppe, die den Scheiß von Red Winga satthatte und die Häuser jetzt selbst führt."
+
+msgid "A super guild of women adventurers who look out for other women and children. 273 members at their peak, 50+ now."
+msgstr "Eine Supergilde von Abenteurerinnen, die auf andere Frauen und auf Kinder aufpassen. 273 Mitglieder auf dem Höhepunkt, heute über 50."
+
+msgid "A teacher in Freeish reads the treaty out loud in a market. Few people there have heard it before."
+msgstr "In Freeish liest eine Lehrkraft den Vertrag laut auf einem Markt vor. Kaum jemand dort hat ihn je gehört."
+
+msgid "A Tolerideme brewery buys the name. Robbing people as a Beer Ball is now a trademark problem, and Forway takes those seriously."
+msgstr "Eine Brauerei in Tolerideme kauft den Namen. Leute als Beer Ball auszurauben ist jetzt ein Markenrechtsproblem, und die nimmt Forway ernst."
+
+msgid "A traveller asks what happened to the towns you lend in. The office is very nice, the traveller says. It's the rest."
+msgstr "Jemand auf der Durchreise fragt, was mit den Städten passiert ist, in denen du verleihst. Das Büro ist sehr hübsch, heißt es. Es ist der Rest."
+
+msgid "A usual loan"
+msgstr "Ein üblicher Kredit"
+
+msgid "A warning, or Forway calls the debt in"
+msgstr "Eine Warnung, oder Forway fordert die Schuld ein"
+
+msgid "A widow brings a paper your grandfather signed. The debt was paid twice, by mistake."
+msgstr "Eine Witwe bringt ein Papier, das dein Großvater unterschrieben hat. Die Schuld wurde aus Versehen zweimal bezahlt."
+
+msgid "Achievement: {name}"
+msgstr "Erfolg: {name}"
+
+msgid "Achievements"
+msgstr "Erfolge"
+
+msgid "Achievements: {n} of {all}"
+msgstr "Erfolge: {n} von {all}"
+
+msgid "Active in the year Sinoi the Fisherman is set in."
+msgstr "Aktiv in dem Jahr, in dem Sinoi the Fisherman spielt."
+
+msgid "Adventurers at the door"
+msgstr "Abenteurer an der Tür"
+
+msgid "Adventurers broken by revival fees walk out and set up in Totame."
+msgstr "Von Wiederbelebungsgebühren ruinierte Abenteurer steigen aus und lassen sich in Totame nieder."
+
+msgid "Adventurers flatten the village, the first big win of their trade, which would explain why they still gloat about it."
+msgstr "Abenteurer machen das Dorf platt, der erste große Sieg ihrer Zunft, was erklären würde, warum sie immer noch damit angeben."
+
+msgid "Aldemeri"
+msgstr "Aldemeri"
+
+msgid "All right"
+msgstr "In Ordnung"
+
+msgid "Almost every loan is repaid on time, so income while you're away is the best in the game. It jumps when the sisters arrive."
+msgstr "Fast jeder Kredit wird pünktlich zurückgezahlt, deshalb ist das Einkommen während deiner Abwesenheit das beste im Spiel. Es macht einen Sprung, wenn die Schwestern kommen."
+
+msgid "An achievement"
+msgstr "Ein Erfolg"
+
+msgid "An auditor with a small notebook"
+msgstr "Ein Prüfer mit einem kleinen Notizbuch"
+
+msgid "An authority signed for your exile to Hifuna. That makes {n} of {need}."
+msgstr "Eine Autorität hat für deine Verbannung nach Hifuna unterschrieben. Das macht {n} von {need}."
+
+msgid "An authority took its signature back. {n} left on the paper for your exile."
+msgstr "Eine Autorität hat ihre Unterschrift zurückgenommen. Noch {n} auf dem Papier für deine Verbannung."
+
+msgid "An office in {town}"
+msgstr "Ein Büro in {town}"
+
+msgid "An office opened in {town}."
+msgstr "In {town} hat ein Büro eröffnet."
+
+msgid "An old contract"
+msgstr "Ein alter Vertrag"
+
+msgid "An old name"
+msgstr "Ein alter Name"
+
+msgid "Another lender"
+msgstr "Ein anderer Verleiher"
+
+msgid "Another lender's book washed up. It lists everybody who can't say no."
+msgstr "Das Buch eines anderen Verleihers wurde angespült. Darin stehen alle, die nicht Nein sagen können."
+
+msgid "Another month"
+msgstr "Noch ein Monat"
+
+msgid "Another page, or a card opens"
+msgstr "Eine andere Seite oder eine Karte geht auf"
+
+msgid "Any button that has no sound of its own"
+msgstr "Jeder Knopf ohne eigenen Ton"
+
+msgid "Arukia is working inside Sanbi Castle for them."
+msgstr "Arukia arbeitet für sie in der Burg Sanbi."
+
+msgid "Asa"
+msgstr "Asa"
+
+msgid "At every gathering, in Paulin, there's a small question for the house. It waits here until the next one."
+msgstr "Bei jeder Versammlung, im Paulin, gibt es eine kleine Frage an das Haus. Sie wartet hier bis zur nächsten."
+
+msgid "At half of what the town earns, Forway sends a battalion and your office is gone. Lend on fairer terms until this falls."
+msgstr "Bei der Hälfte dessen, was die Stadt verdient, schickt Forway ein Bataillon, und dein Büro ist weg. Verleih zu faireren Bedingungen, bis der Wert sinkt."
+
+msgid "At its widest. Forway fines them, and they pay the fine in fish."
+msgstr "So weit verbreitet wie nie. Forway verhängt Strafen, und sie zahlen sie in Fisch."
+
+msgid "At its worst, with adventurers after its head."
+msgstr "Auf ihrem Tiefpunkt, mit Abenteurern, die ihren Kopf wollen."
+
+msgid "At their peak, with one runner in three coming back."
+msgstr "Auf ihrem Höhepunkt, und einer von drei Läufern kommt zurück."
+
+msgid "At their widest, and starting to hang the wrong people faster than the right ones."
+msgstr "So weit verbreitet wie nie, und sie hängen allmählich die Falschen schneller als die Richtigen."
+
+msgid "Back"
+msgstr "Zurück"
+
+msgid "Back the clerks"
+msgstr "Zu den Schreibern halten"
+
+msgid "Back the collectors"
+msgstr "Zu den Eintreibern halten"
+
+msgid "Back to the title"
+msgstr "Zurück zum Titel"
+
+msgid "Back to work"
+msgstr "Zurück an die Arbeit"
+
+msgid "Badge check"
+msgstr "Ausweiskontrolle"
+
+msgid "Badges are rarely shown, and most contracts are made outside the official system, so you enforce them yourself. Bandits and locals live side by side."
+msgstr "Ausweise werden selten gezeigt, und die meisten Verträge laufen am offiziellen System vorbei, also setzt du sie selbst durch. Banditen und Einheimische leben Seite an Seite."
+
+msgid "Bahyum"
+msgstr "Bahyum"
+
+msgid "Bahyum Castle hits one of its biggest Furious moods, and Tolerideme goes to war with it. The oligarchy taxes alcohol to pay for the war."
+msgstr "Die Burg Bahyum bekommt eine ihrer größten Wutlaunen, und Tolerideme zieht gegen sie in den Krieg. Die Oligarchie besteuert Alkohol, um ihn zu bezahlen."
+
+msgid "Banhia"
+msgstr "Banhia"
+
+msgid "Barter is banned. Forway fines you when it finds out."
+msgstr "Tauschhandel ist verboten. Forway verpasst dir eine Strafe, wenn es das herausfindet."
+
+msgid "Be counted first"
+msgstr "Als Erstes zählen lassen"
+
+msgid "Behind the house"
+msgstr "Hinter dem Haus"
+
+msgid "Better office ({level})"
+msgstr "Besseres Büro ({level})"
+
+msgid "Blood"
+msgstr "Blood"
+
+msgid "Blood's hunters, who answer Forway with animal guts."
+msgstr "Bloods Jäger, die Forway mit Tiergedärm antworten."
+
+msgid "Boarded up. Somebody else may open here {when}."
+msgstr "Vernagelt. Jemand anderes kann hier {when} eröffnen."
+
+msgid "Boarded windows"
+msgstr "Vernagelte Fenster"
+
+msgid "Book"
+msgstr "Buch"
+
+msgid "Borrow {money} from Forway"
+msgstr "{money} von Forway leihen"
+
+msgid "Borrow {money} from Forway to pay Forway"
+msgstr "{money} von Forway leihen, um Forway zu bezahlen"
+
+msgid "Borrowers"
+msgstr "Schuldner"
+
+msgid "Borrowers under their watch never flee, and their shops grow faster."
+msgstr "Schuldner unter ihrem Schutz fliehen nie, und ihre Läden wachsen schneller."
+
+msgid "Borrowers with no balls can repay in goods, so few ever default."
+msgstr "Schuldner ohne Kugeln können in Waren zurückzahlen, also fällt kaum jemand aus."
+
+msgid "Brewers begin hiding barrels from the tax."
+msgstr "Brauer verstecken nun Fässer vor der Steuer."
+
+msgid "Brick it up and hire a guard"
+msgstr "Zumauern und eine Wache einstellen"
+
+msgid "Bring a gift"
+msgstr "Ein Geschenk mitbringen"
+
+msgid "Bring the contract"
+msgstr "Den Vertrag mitbringen"
+
+msgid "Broken Redtree"
+msgstr "Broken Redtree"
+
+msgid "Buy a round and sing along"
+msgstr "Eine Runde ausgeben und mitsingen"
+
+msgid "Buy adventurers' revival debts and charge them less than Forway does."
+msgstr "Kauf die Wiederbelebungsschulden von Abenteurern und verlang weniger als Forway."
+
+msgid "Buy lunch for the hallway"
+msgstr "Dem Flur ein Mittagessen ausgeben"
+
+msgid "Buy the seat"
+msgstr "Den Platz kaufen"
+
+msgid "Buy their empty shops"
+msgstr "Ihre leeren Läden kaufen"
+
+msgid "by itself"
+msgstr "von selbst"
+
+msgid "By now a handful of people own most of Forway, and you are one of them. Its bill still comes every five years. You take it off what it owes you, and send back the change."
+msgstr "Inzwischen gehört einer Handvoll Leute der größte Teil von Forway, und du bist einer davon. Die Rechnung kommt immer noch alle fünf Jahre. Du ziehst sie von dem ab, was Forway dir schuldet, und schickst das Wechselgeld zurück."
+
+msgid "By now at the latest, someone has known one of their crew for about twenty years in 1039."
+msgstr "Spätestens ab jetzt: Im Jahr 1039 kennt jemand einen aus ihrer Truppe schon seit etwa zwanzig Jahren."
+
+msgid "By sea"
+msgstr "Übers Meer"
+
+msgid "by you"
+msgstr "von dir"
+
+msgid "Centuries of nothing changing make one nation under Forway sound reasonable for the first time."
+msgstr "Nach Jahrhunderten, in denen sich nichts ändert, klingt eine einzige Nation unter Forway zum ersten Mal vernünftig."
+
+msgid "Cheap rent"
+msgstr "Billige Miete"
+
+msgid "Choose"
+msgstr "Wählen"
+
+msgid "Chosen"
+msgstr "Gewählt"
+
+msgid "City in the {region}"
+msgstr "Stadt, {region}"
+
+msgid "City in the {region}, {people} people"
+msgstr "Stadt, {region}, {people} Einwohner"
+
+msgid "Clear roads"
+msgstr "Freie Straßen"
+
+msgid "Clerks cost a third less, and keep less for themselves."
+msgstr "Schreiber kosten ein Drittel weniger und behalten weniger für sich."
+
+msgid "Cliffbay"
+msgstr "Cliffbay"
+
+msgid "Close"
+msgstr "Schließen"
+
+msgid "Cocona Island"
+msgstr "Cocona Island"
+
+msgid "Collect {n}"
+msgid_plural "Collect {n}"
+msgstr[0] "{n} kassieren"
+msgstr[1] "{n} kassieren"
+
+msgid "Collect {n} and lend again"
+msgid_plural "Collect {n} and lend again"
+msgstr[0] "{n} kassieren und wieder verleihen"
+msgstr[1] "{n} kassieren und wieder verleihen"
+
+msgid "Collecting by hand brings in far more, and rumors about you spread slowly."
+msgstr "Eintreiben von Hand bringt viel mehr ein, und Gerüchte über dich verbreiten sich langsam."
+
+msgid "Collectors with a stone never fail."
+msgstr "Eintreiber mit einem Stein scheitern nie."
+
+msgid "Congratulate the friend properly"
+msgstr "Dem Freund anständig gratulieren"
+
+msgid "Copied"
+msgstr "Kopiert"
+
+msgid "Copy"
+msgstr "Kopieren"
+
+msgid "Copy this text to the other device and open it there. Nothing is sent anywhere by the game."
+msgstr "Kopier diesen Text auf das andere Gerät und öffne ihn dort. Das Spiel schickt nichts irgendwohin."
+
+msgid "Copycats also collect from your borrowers."
+msgstr "Die Nachahmer treiben auch bei deinen Schuldnern ein."
+
+msgid "Costs a fifth of last year's earnings. Loans are 15% bigger for five years."
+msgstr "Kostet ein Fünftel der Einnahmen vom letzten Jahr. Kredite sind fünf Jahre lang 15 % größer."
+
+msgid "Costs a fifth of your money. Offices open at half the price for five years."
+msgstr "Kostet ein Fünftel deines Geldes. Büros eröffnen fünf Jahre lang zum halben Preis."
+
+msgid "Costs a little. Towns grow more loyal."
+msgstr "Kostet ein wenig. Städte werden treuer."
+
+msgid "Costs a tenth of last year's earnings. Every town grows more loyal."
+msgstr "Kostet ein Zehntel der Einnahmen vom letzten Jahr. Jede Stadt wird treuer."
+
+msgid "Costs a tenth of last year's earnings. Forway's bill is a fifth smaller for five years."
+msgstr "Kostet ein Zehntel der Einnahmen vom letzten Jahr. Forways Rechnung ist fünf Jahre lang um ein Fünftel kleiner."
+
+msgid "Costs a tenth of last year's earnings. Loans are a fifth bigger for two years."
+msgstr "Kostet ein Zehntel der Einnahmen vom letzten Jahr. Kredite sind zwei Jahre lang um ein Fünftel größer."
+
+msgid "Costs a tenth of last year's earnings. Offices are 30% cheaper to open for three years."
+msgstr "Kostet ein Zehntel der Einnahmen vom letzten Jahr. Büros zu eröffnen ist drei Jahre lang 30 % billiger."
+
+msgid "Costs a tenth of last year's earnings. Offices open 25% cheaper for two years."
+msgstr "Kostet ein Zehntel der Einnahmen vom letzten Jahr. Büros eröffnen zwei Jahre lang 25 % billiger."
+
+msgid "Costs a tenth of last year's earnings. The vote fails."
+msgstr "Kostet ein Zehntel der Einnahmen vom letzten Jahr. Der Antrag scheitert."
+
+msgid "Costs a tenth of your money. Ire falls everywhere."
+msgstr "Kostet ein Zehntel deines Geldes. Der Zorn sinkt überall."
+
+msgid "Costs a tenth of your money. Towns climb far out of debt."
+msgstr "Kostet ein Zehntel deines Geldes. Städte kommen weit aus den Schulden heraus."
+
+msgid "Costs a tenth of your money. Two in five come back rich, with three times that."
+msgstr "Kostet ein Zehntel deines Geldes. Zwei von fünf kommen reich zurück, mit dem Dreifachen davon."
+
+msgid "Costs a twentieth of last year's earnings."
+msgstr "Kostet ein Zwanzigstel der Einnahmen vom letzten Jahr."
+
+msgid "Costs a twentieth of last year's earnings. Fewer borrowers miss the day for two years."
+msgstr "Kostet ein Zwanzigstel der Einnahmen vom letzten Jahr. Zwei Jahre lang verpassen weniger Schuldner den Tag."
+
+msgid "Costs a twentieth of last year's earnings. Forway's next bill is a tenth smaller."
+msgstr "Kostet ein Zwanzigstel der Einnahmen vom letzten Jahr. Forways nächste Rechnung ist um ein Zehntel kleiner."
+
+msgid "Costs a twentieth of last year's earnings. Ire falls."
+msgstr "Kostet ein Zwanzigstel der Einnahmen vom letzten Jahr. Der Zorn sinkt."
+
+msgid "Costs a twentieth of last year's earnings. Word gets around, the good kind."
+msgstr "Kostet ein Zwanzigstel der Einnahmen vom letzten Jahr. Es spricht sich herum, und zwar gut."
+
+msgid "Council in {time}"
+msgstr "Rat in {time}"
+
+msgid "Courtesans in Forway pool their money and their clients' secrets to stop being robbed by the houses they work for."
+msgstr "Kurtisanen in Forway legen ihr Geld und die Geheimnisse ihrer Kunden zusammen, um sich nicht länger von den Häusern ausnehmen zu lassen, in denen sie arbeiten."
+
+msgid "Courts begin to void contracts without near equal value. Business shrinks to one rich family."
+msgstr "Gerichte erklären nun Verträge ohne annähernd gleichen Wert für nichtig. Das Geschäft schrumpft auf eine einzige reiche Familie."
+
+msgid "Cruros came up from the swamp and shut two shops that owed you."
+msgstr "Cruros sind aus dem Sumpf gekommen und haben zwei Läden dichtgemacht, die dir Geld schuldeten."
+
+msgid "Cruros never borrow from you, and raid your Sanbi offices."
+msgstr "Cruros leihen sich nie etwas von dir und überfallen deine Büros in Sanbi."
+
+msgid "Cruros who charge to cross their swamp."
+msgstr "Cruros, die für den Weg durch ihren Sumpf Geld verlangen."
+
+msgid "{date}. {nth} generation, {money}."
+msgstr "{date}. {n}. Generation, {money}."
+
+msgid "Days a second. A normal game always runs at 1."
+msgstr "Tage pro Sekunde. Ein normales Spiel läuft immer mit 1."
+
+msgid "Debt"
+msgstr "Schulden"
+
+msgid "Deep pockets"
+msgstr "Tiefe Taschen"
+
+msgid "Deeper in the towns we have"
+msgstr "Tiefer in die Städte, die wir haben"
+
+msgid "Delete"
+msgstr "Löschen"
+
+msgid "Delete this save?"
+msgstr "Diesen Spielstand löschen?"
+
+msgid "Deltacross"
+msgstr "Deltacross"
+
+msgid "Deltacross trails, the Ganyrami ruins, Aldemeri down to the upper part of Triangle's island, the sea to Endlessfog, and Tastyleaf."
+msgstr "Die Pfade von Deltacross, die Ruinen von Ganyrami, Aldemeri hinunter bis zum oberen Teil von Triangles Insel, das Meer bis Endlessfog, und Tastyleaf."
+
+msgid "Desert guides who hold the Sunpathing Towers, then try to force the Gandew region to separate from Forway."
+msgstr "Wüstenführer, die die Sunpathing-Türme halten und dann versuchen, die Region Gandew von Forway abzuspalten."
+
+msgid "Dev Mode: off"
+msgstr "Dev-Modus: aus"
+
+msgid "Dev Mode: on"
+msgstr "Dev-Modus: an"
+
+msgid "Don't pay"
+msgstr "Nicht zahlen"
+
+msgid "Don't pay Forway?"
+msgstr "Forway nicht bezahlen?"
+
+msgid "Down the road"
+msgstr "Die Straße runter"
+
+msgid "Dry it and read it"
+msgstr "Trocknen und lesen"
+
+msgid "Due at the council {when} ({real}). It's a tenth of what you earn in a kingdom, a fifth in a city and 15% in a village, and more where people are angry."
+msgstr "Fällig beim Rat {when} ({real}). Es ist ein Zehntel deiner Einnahmen in einem Königreich, ein Fünftel in einer Stadt und 15 % in einem Dorf, und mehr, wo die Leute wütend sind."
+
+msgid "Due {when}."
+msgstr "Fällig {when}."
+
+msgid "Each house pays you steadily and never defaults."
+msgstr "Jedes Haus zahlt dir regelmäßig und fällt nie aus."
+
+msgid "Each one goes berserk sooner or later, and costs you the office."
+msgstr "Jeder von ihnen dreht früher oder später durch und kostet dich das Büro."
+
+msgid "Each village you lend in adds a small bonus to all the others. Many small loans beat a few big ones."
+msgstr "Jedes Dorf, in dem du verleihst, gibt allen anderen einen kleinen Bonus. Viele kleine Kredite schlagen ein paar große."
+
+msgid "Earned"
+msgstr "Verdient"
+
+msgid "Earned since the first book"
+msgstr "Verdient seit dem ersten Buch"
+
+msgid "Endlessboil"
+msgstr "Endlessboil"
+
+msgid "Endlessfog smugglers in leaky boats."
+msgstr "Schmuggler aus Endlessfog in lecken Booten."
+
+msgid "Endlessfog's boats start selling the same goods without the tax."
+msgstr "Boote aus Endlessfog verkaufen nun dieselben Waren ohne die Steuer."
+
+msgid "Even with every loan called back, there isn't enough for that. The name ends here."
+msgstr "Selbst wenn du jeden Kredit zurückrufst, reicht es dafür nicht. Hier endet der Name."
+
+msgid "Every five years Forway hands out who may sell what. A signature in the right place would help your borrowers."
+msgstr "Alle fünf Jahre verteilt Forway, wer was verkaufen darf. Eine Unterschrift an der richtigen Stelle würde deinen Schuldnern helfen."
+
+msgid "Every loan is 15% bigger."
+msgstr "Jeder Kredit ist 15 % größer."
+
+msgid "Every new level brings another borrower and bigger loans."
+msgstr "Jede neue Stufe bringt einen weiteren Schuldner und größere Kredite."
+
+msgid "Every time you say a number, the auditor writes down two."
+msgstr "Jedes Mal, wenn du eine Zahl sagst, schreibt der Prüfer zwei auf."
+
+msgid "Every village counts"
+msgstr "Jedes Dorf zählt"
+
+msgid "Every village has balls by now. The last market is in the Ganyrami ruins."
+msgstr "Inzwischen hat jedes Dorf Kugeln. Der letzte Markt ist in den Ruinen von Ganyrami."
+
+msgid "Everyone at the gathering agrees that nothing happened. They discuss it for four days."
+msgstr "Auf der Versammlung sind sich alle einig, dass nichts passiert ist. Sie besprechen es vier Tage lang."
+
+msgid "Everyone gets a share, so no house ever pays big. Raise a rate and they all leave."
+msgstr "Alle bekommen einen Anteil, also zahlt kein Haus je viel. Erhöh einen Zins, und alle sind weg."
+
+msgid "Everyone owes you"
+msgstr "Jeder schuldet dir was"
+
+msgid "Everything costs one pearl more than last year, and everyone has decided it's the lenders."
+msgstr "Alles kostet einen Pearl mehr als letztes Jahr, und alle haben beschlossen, dass es an den Geldverleihern liegt."
+
+msgid "Ex-adventurers angry at Forway's revival fees. After a revival, Forway takes 50% of quest profits until the debt is paid."
+msgstr "Ex-Abenteurer, wütend über Forways Wiederbelebungsgebühren. Nach einer Wiederbelebung nimmt Forway 50 % der Auftragsgewinne, bis die Schuld bezahlt ist."
+
+msgid "Exile to Hifuna"
+msgstr "Verbannung nach Hifuna"
+
+msgid "Extended {n} time."
+msgid_plural "Extended {n} times."
+msgstr[0] "{n}-mal verlängert."
+msgstr[1] "{n}-mal verlängert."
+
+msgid "Factions"
+msgstr "Fraktionen"
+
+msgid "Fair"
+msgstr "Fair"
+
+msgid "Fair loan"
+msgstr "Fairer Kredit"
+
+msgid "\"Fair-work and fair-pay\". The price stated is the price, and a promise is kept to the day. The three sisters transform farming around 750 to 810 A.G."
+msgstr "„Faire Arbeit und fairer Lohn“. Der genannte Preis ist der Preis, und ein Versprechen wird auf den Tag gehalten. Die drei Schwestern verändern die Landwirtschaft um 750 bis 810 A.G. von Grund auf."
+
+msgid "Families with no pearls left to dive for start sinking Cruro baskets."
+msgstr "Familien, denen die Pearls zum Tauchen ausgegangen sind, versenken nun die Körbe der Cruros."
+
+msgid "Famous across the four kingdoms, and honest. A fair faction for the middle centuries."
+msgstr "Berühmt in den vier Königreichen, und ehrlich. Eine faire Fraktion für die mittleren Jahrhunderte."
+
+msgid "Fast start"
+msgstr "Schnellstart"
+
+msgid "Fastwater"
+msgstr "Fastwater"
+
+msgid "Fiera's Hut"
+msgstr "Fiera's Hut"
+
+msgid "Fight it"
+msgstr "Dagegen kämpfen"
+
+msgid "File it"
+msgstr "Abheften"
+
+msgid "Find the singer"
+msgstr "Herausfinden, wer da singt"
+
+msgid "Five thousand pearls"
+msgstr "Fünftausend Pearls"
+
+msgid "Five years in the book, and {money} earned. The clock waits for you."
+msgstr "Fünf Jahre im Buch und {money} verdient. Die Uhr wartet auf dich."
+
+msgid "Flatland"
+msgstr "Flatland"
+
+msgid "Flatland bandit families"
+msgstr "Flatlands Banditenfamilien"
+
+msgid "Flatland's bandit guilds"
+msgstr "Flatlands Banditengilden"
+
+msgid "Foggy Point"
+msgstr "Foggy Point"
+
+msgid "Folded under Hidden Soreno."
+msgstr "In Hidden Soreno aufgegangen."
+
+msgid "Forget about it"
+msgstr "Vergiss es einfach"
+
+msgid "Forgive it"
+msgstr "Erlassen"
+
+msgid "Forgive twenty loans."
+msgstr "Erlass zwanzig Kredite."
+
+msgid "Forgiven. People will talk about it."
+msgstr "Erlassen. Die Leute werden darüber reden."
+
+msgid "Fork Point"
+msgstr "Fork Point"
+
+msgid "Forway agrees to pay Cruro directly, and the tribes argue about the money until the toll falls apart."
+msgstr "Forway erklärt sich bereit, Cruro direkt zu bezahlen, und die Stämme streiten sich um das Geld, bis der Zoll zerfällt."
+
+msgid "Forway asks Blood for a governor and gets a bucket over the embassy."
+msgstr "Forway verlangt von Blood einen Gouverneur und bekommt einen Eimer über die Botschaft."
+
+msgid "Forway borrowed {money} from you. It asked you not to mention it."
+msgstr "Forway hat sich {money} von dir geliehen. Du sollst bitte nicht darüber reden."
+
+msgid "Forway builds lighthouses along the coast and the boats lose the dark."
+msgstr "Forway baut Leuchttürme an der Küste, und die Boote verlieren die Dunkelheit."
+
+msgid "Forway burns out the first den. A new one is up before the year ends."
+msgstr "Forway brennt das erste Versteck aus. Noch vor Jahresende steht ein neues."
+
+msgid "Forway burns the den again, properly this time. Kozaku digs a new one in twenty years, because Kozaku has time."
+msgstr "Forway brennt das Versteck wieder nieder, diesmal richtig. Kozaku gräbt in zwanzig Jahren ein neues, denn Kozaku hat Zeit."
+
+msgid "Forway called the debt in"
+msgstr "Forway hat die Schuld eingefordert"
+
+msgid "Forway calls in the debt"
+msgstr "Forway treibt die Schuld ein"
+
+msgid "Forway calls it in"
+msgstr "Forway fordert alles ein"
+
+msgid "Forway can't collect from you in Blood."
+msgstr "In Blood kann Forway nichts von dir einziehen."
+
+msgid "Forway counts badges this month. Somebody at the embassy asks if you'd like to be counted last."
+msgstr "Forway zählt diesen Monat die Ausweise. Jemand in der Botschaft fragt, ob du gern als Letztes gezählt werden möchtest."
+
+msgid "Forway found your cellar full of boots, fish and one goat. Barter is banned, and the fine is in balls."
+msgstr "Forway hat deinen Keller voller Stiefel, Fische und einer Ziege gefunden. Tauschhandel ist verboten, und die Strafe ist in Kugeln."
+
+msgid "Forway gives up on precise killings and signs the special deal: a weaker embassy, with a room for the Lovers."
+msgstr "Forway gibt die gezielten Tötungen auf und unterschreibt die Sondervereinbarung: eine schwächere Botschaft mit einem Zimmer für die Lovers."
+
+msgid "Forway is paid"
+msgstr "Forway wird bezahlt"
+
+msgid "Forway needs money, and it would rather ask you than its citizens."
+msgstr "Forway braucht Geld und fragt lieber dich als die eigenen Bürger."
+
+msgid "Forway never sees these loans, so they draw no ire and add nothing to its bill."
+msgstr "Forway sieht diese Kredite nie, also ziehen sie keinen Zorn auf sich und erhöhen die Rechnung nicht."
+
+msgid "Forway offers them their old badges back with the debt erased. Most say yes."
+msgstr "Forway bietet ihnen ihre alten Ausweise wieder an, die Schuld gestrichen. Die meisten sagen Ja."
+
+msgid "Forway owes you"
+msgstr "Forway schuldet dir was"
+
+msgid "Forway raided the office in {town}, because people in the {region} are angry with you. Contracts over {money} are gone."
+msgstr "Forway hat das Büro in {town} durchsucht, weil die Leute dort wütend auf dich sind ({region}). Verträge über {money} sind weg."
+
+msgid "Forway raids an office"
+msgstr "Forway durchsucht ein Büro"
+
+msgid "Forway raises revival fees, and another tree sprouts, this time by Tastyleaf."
+msgstr "Forway erhöht die Wiederbelebungsgebühren, und ein neuer Baum sprießt, diesmal bei Tastyleaf."
+
+msgid "Forway saves money on guards, the roads get worse, and women's guilds band together again. They argue about the name for ten years."
+msgstr "Forway spart an den Wachen, die Straßen werden schlimmer, und die Frauengilden schließen sich wieder zusammen. Über den Namen streiten sie zehn Jahre lang."
+
+msgid "Forway starts growing Magina itself, as medicine. The price drops and the franchises go broke."
+msgstr "Forway baut Magina jetzt selbst an, als Medizin. Der Preis fällt, und die Franchises gehen pleite."
+
+msgid "Forway stops pushing and pays hunters to be adventurers instead."
+msgstr "Forway hört auf zu drängen und bezahlt Jäger lieber dafür, Abenteurer zu werden."
+
+msgid "Forway takes nine tenths"
+msgstr "Forway nimmt neun Zehntel"
+
+msgid "Forway takes over bread"
+msgstr "Forway übernimmt das Brot"
+
+msgid "Forway takes Totame. The rest scatter."
+msgstr "Forway nimmt Totame ein. Der Rest zerstreut sich."
+
+msgid "Forway treats you as a plotter, so your bill starts high and exile starts closer. They're gone by 735, barely more than one generation."
+msgstr "Forway zählt dich zu den Verschwörern, also ist deine Rechnung von Anfang an hoch und die Verbannung näher. Bis 735 sind sie verschwunden, kaum mehr als eine Generation."
+
+msgid "Forway turns the world over looking for them, finds nothing, and spends so much that people blame the taxes on it."
+msgstr "Forway stellt auf der Suche nach ihnen die Welt auf den Kopf, findet nichts und gibt dabei so viel aus, dass die Leute die Steuern darauf schieben."
+
+msgid "Forway's battalion is here for another {time}."
+msgstr "Forways Bataillon ist noch da. Verbleibende Zeit: {time}."
+
+msgid "Forway's bill"
+msgstr "Forways Rechnung"
+
+msgid "Forway's bill is 10% smaller."
+msgstr "Forways Rechnung ist 10 % kleiner."
+
+msgid "Forway's bill is paid."
+msgstr "Forways Rechnung ist bezahlt."
+
+msgid "Forway's debt is paid. The embassies open their doors again."
+msgstr "Die Schuld bei Forway ist bezahlt. Die Botschaften öffnen wieder ihre Türen."
+
+msgid "Forway's loan is paid back."
+msgstr "Der Kredit von Forway ist zurückgezahlt."
+
+msgid "Forway's next bill is a tenth bigger. Ire falls."
+msgstr "Forways nächste Rechnung ist um ein Zehntel größer. Der Zorn sinkt."
+
+msgid "Forway's officials arrive to set up the embassy. The city resists and tries to become a kingdom."
+msgstr "Forways Beamte kommen, um die Botschaft einzurichten. Die Stadt wehrt sich und versucht, ein Königreich zu werden."
+
+msgid "Forway's own rate. Somebody has to collect it."
+msgstr "Forways eigener Zins. Jemand muss ihn eintreiben."
+
+msgid "Forway's tax"
+msgstr "Forways Steuer"
+
+msgid "Fostwater"
+msgstr "Fostwater"
+
+msgid "Four authorities signed. You walk north with what you can carry, and the badge is taken off you at the last lamp. The house has no name now, so nobody owes it anything."
+msgstr "Vier Autoritäten haben unterschrieben. Du gehst nach Norden mit dem, was du tragen kannst, und an der letzten Laterne nehmen sie dir den Ausweis ab. Das Haus hat jetzt keinen Namen mehr, also schuldet ihm niemand etwas."
+
+msgid "Four corners"
+msgstr "In allen vier Ecken"
+
+msgid "Four of Forway's richest families stop suing each other and start sharing agents."
+msgstr "Vier der reichsten Familien Forways hören auf, einander zu verklagen, und teilen sich fortan ihre Agenten."
+
+msgid "Four sharks at the Deltacross market find out they all own the same fisherman."
+msgstr "Vier Kredithaie auf dem Markt von Deltacross finden heraus, dass ihnen allen derselbe Fischer gehört."
+
+msgid "Four, and the house is exiled to Hifuna. A calm gathering takes one back."
+msgstr "Bei vier wird das Haus nach Hifuna verbannt. Eine ruhige Versammlung nimmt eine zurück."
+
+msgid "Franchise"
+msgstr "Franchise"
+
+msgid "free"
+msgstr "gratis"
+
+msgid "Freeish outskirts and a band of woods from Freeish to Forway, half-way towards Sanbi."
+msgstr "Das Umland von Freeish und ein Waldstreifen von Freeish bis Forway, auf halbem Weg nach Sanbi."
+
+msgid "Freeish Region"
+msgstr "Region Freeish"
+
+msgid "Freeish village leaders"
+msgstr "Dorfvorsteher von Freeish"
+
+msgid "Friends at the embassy"
+msgstr "Freunde in der Botschaft"
+
+msgid "From Deovandski's #HusbandOutWorld world. An early version: the numbers, the town pictures and the words are still being settled."
+msgstr "Aus Deovandskis Welt #HusbandOutWorld. Eine frühe Version: Die Zahlen, die Stadtbilder und die Texte stehen noch nicht fest."
+
+msgid "From Tolerideme into Forway, and Bahyum Castle. 5 Masters and 15+ Apprentices."
+msgstr "Von Tolerideme bis nach Forway hinein, und die Burg Bahyum. 5 Meister und über 15 Lehrlinge."
+
+msgid "Fuhrair"
+msgstr "Fuhrair"
+
+msgid "Fund the uprising"
+msgstr "Finanzier den Aufstand"
+
+msgid "Game over"
+msgstr "Spiel vorbei"
+
+msgid "Gandew Region"
+msgstr "Region Gandew"
+
+msgid "Ganyrami Bay"
+msgstr "Ganyrami Bay"
+
+msgid "Ganyrami ruins"
+msgstr "Ruinen von Ganyrami"
+
+msgid "Get your first loan paid back."
+msgstr "Lass dir deinen ersten Kredit zurückzahlen."
+
+msgid "Give it back"
+msgstr "Zurückgeben"
+
+msgid "Go on"
+msgstr "Weiter"
+
+msgid "Gone as a faction. The grudge stays."
+msgstr "Als Fraktion verschwunden. Der Groll bleibt."
+
+msgid "Gone. The last of them become fishermen."
+msgstr "Verschwunden. Die Letzten von ihnen werden Fischer."
+
+msgid "Good paper"
+msgstr "Gutes Papier"
+
+msgid "Growing, peaceful, and ignored. It fails for now."
+msgstr "Wachsend, friedlich und ignoriert. Vorerst scheitert es."
+
+msgid "Guards on the desert road end the open hunting of Wozefaries. It carries on quietly through the Sand Sea guild."
+msgstr "Wachen auf der Wüstenstraße beenden die offene Jagd auf Wozefaries. Über die Sandmeer-Gilde geht sie im Stillen weiter."
+
+msgid "Guilty for a price"
+msgstr "Schuldig gegen Bezahlung"
+
+msgid "Guilty when late"
+msgstr "Überfällig heißt schuldig"
+
+msgid "Half the bandits alive say they are Beer Balls. Forway is still counting."
+msgstr "Die Hälfte aller lebenden Banditen sagt, sie seien Beer Balls. Forway zählt noch."
+
+msgid "Hand over the book"
+msgstr "Das Buch übergeben"
+
+msgid "Hand the house to an heir."
+msgstr "Übergib das Haus an einen Erben."
+
+msgid "Harry is summoned. This is the present of the novels."
+msgstr "Harry wird beschworen. Das ist die Gegenwart der Romane."
+
+msgid "Have an office in every region."
+msgstr "Hab in jeder Region ein Büro."
+
+msgid "Have an office in every town that borrows."
+msgstr "Hab ein Büro in jeder Stadt, die sich Geld leiht."
+
+msgid "Have five offices."
+msgstr "Hab fünf Büros."
+
+msgid "Have three signatures for your exile, and get one taken back."
+msgstr "Hab drei Unterschriften für deine Verbannung und lass eine zurücknehmen."
+
+msgid "Have twenty offices."
+msgstr "Hab zwanzig Büros."
+
+msgid "Heads of the house"
+msgstr "Oberhäupter des Hauses"
+
+msgid "Hear every sound"
+msgstr "Alle Töne anhören"
+
+msgid "Heavy in Forway and Flatland, medium in Freeish and Deltacross, some in most other cities, none in Gandew, Fuhrair, Cruro or Ganyrami."
+msgstr "Stark in Forway und Flatland, mittel in Freeish und Deltacross, etwas in den meisten anderen Städten, gar nicht in Gandew, Fuhrair, Cruro oder Ganyrami."
+
+msgid "Help them apply"
+msgstr "Ihnen beim Antrag helfen"
+
+msgid "Hidden"
+msgstr "Verborgen"
+
+msgid "Hidden Soreno has gone too respectable to keep bandits on the books. The old guilds take Flatland back."
+msgstr "Hidden Soreno ist zu vornehm geworden, um noch Banditen in den Büchern zu führen. Die alten Gilden holen sich Flatland zurück."
+
+msgid "Hifuna"
+msgstr "Hifuna"
+
+msgid "Hire a clerk"
+msgstr "Einen Schreiber einstellen"
+
+msgid "Hold a hundred Sapphires."
+msgstr "Besitz hundert Sapphires."
+
+msgid "Hold a Sapphire."
+msgstr "Besitz einen Sapphire."
+
+msgid "Hold ten thousand Sapphires."
+msgstr "Besitz zehntausend Sapphires."
+
+msgid "House"
+msgstr "Haus"
+
+msgid "Household name"
+msgstr "In aller Munde"
+
+msgid "{house} opened its first book in {town}."
+msgstr "{house} hat das erste Buch in {town} aufgeschlagen."
+
+msgid "{house}, {date}"
+msgstr "{house}, {date}"
+
+msgid "{house}, {date}. It can't be brought back."
+msgstr "{house}, {date}. Er lässt sich nicht zurückholen."
+
+msgid "How angry people are"
+msgstr "Wie wütend die Leute sind"
+
+msgid "{h} h {min} min"
+msgstr "{h} Std. {min} Min."
+
+msgid "I understand"
+msgstr "Verstanden"
+
+msgid "I'll do it"
+msgstr "Ich mach das"
+
+msgid "Improving an office is a third cheaper for five years."
+msgstr "Ein Büro zu verbessern ist fünf Jahre lang um ein Drittel billiger."
+
+msgid "In 1325 they hold the whole region hostage, and by 1335 they fail. Leave before then, or Forway counts you as a plotter."
+msgstr "1325 nehmen sie die ganze Region als Geisel, und bis 1335 sind sie gescheitert. Geh vorher, sonst zählt Forway dich zu den Verschwörern."
+
+msgid "In the house"
+msgstr "Im Haus"
+
+msgid "in {n} day"
+msgid_plural "in {n} days"
+msgstr[0] "in {n} Tag"
+msgstr[1] "in {n} Tagen"
+
+msgid "in {n} month"
+msgid_plural "in {n} months"
+msgstr[0] "in {n} Monat"
+msgstr[1] "in {n} Monaten"
+
+msgid "in {n} year"
+msgid_plural "in {n} years"
+msgstr[0] "in {n} Jahr"
+msgstr[1] "in {n} Jahren"
+
+msgid "Infighting, politics and drama. Again."
+msgstr "Interne Kämpfe, Politik und Drama. Schon wieder."
+
+msgid "Infighting, then politics and drama, then the new name."
+msgstr "Interne Kämpfe, dann Politik und Drama, dann der neue Name."
+
+msgid "Information brokers with blackmail on a lot of people, present in almost every city."
+msgstr "Informationshändlerinnen, die gegen viele Leute etwas in der Hand haben und in fast jeder Stadt vertreten sind."
+
+msgid "Inside the city almost nobody defaults, and Forway can't raid or seize your offices there."
+msgstr "In der Stadt fällt fast niemand aus, und Forway kann deine Büros dort weder durchsuchen noch beschlagnahmen."
+
+msgid "Ire"
+msgstr "Zorn"
+
+msgid "Ire falls a little."
+msgstr "Der Zorn sinkt ein wenig."
+
+msgid "Ire falls, and nobody thanks you."
+msgstr "Der Zorn sinkt, und niemand bedankt sich."
+
+msgid "Ire falls, and towns breathe."
+msgstr "Der Zorn sinkt, und die Städte atmen auf."
+
+msgid "Ire goes up."
+msgstr "Der Zorn steigt."
+
+msgid "Iron chest"
+msgstr "Eisentruhe"
+
+msgid "It always ends. Adventurers wipe them out, and that generation ends with them."
+msgstr "Es endet immer. Abenteurer löschen sie aus, und die Generation endet mit ihnen."
+
+msgid "It calls the debt in at once and takes nine tenths of everything you earn. If any of it is left after the next council, the house is finished for good."
+msgstr "Forway fordert die Schuld sofort ein und nimmt neun Zehntel von allem, was du verdienst. Ist nach dem nächsten Rat noch etwas übrig, ist das Haus für immer am Ende."
+
+msgid "It ends under the money. They'd got the wrong wall by one hand's width."
+msgstr "Er endet unter dem Geld. Sie hatten die falsche Wand erwischt, um eine Handbreit."
+
+msgid "It grows {rate} a day and takes {takes} of what you earn."
+msgstr "Wächst um {rate} pro Tag und nimmt {takes} von dem, was du verdienst."
+
+msgid "It owes you {money} already."
+msgstr "Forway schuldet dir schon {money}."
+
+msgid "It plays safer than you would and keeps a fifth of what it earns. It only works while the game is open."
+msgstr "Er spielt vorsichtiger als du und behält ein Fünftel von dem, was er verdient. Er arbeitet nur, solange das Spiel offen ist."
+
+msgid "It rhymes your name with something you'd rather not repeat. Every tavern on the road knows it."
+msgstr "Es reimt deinen Namen auf etwas, das du lieber nicht wiederholst. Jede Taverne an der Straße kennt es."
+
+msgid "It seems to be disbanded. Some say otherwise."
+msgstr "Sie scheint aufgelöst zu sein. Manche behaupten etwas anderes."
+
+msgid "It's free."
+msgstr "Kostet nichts."
+
+msgid "Jack Wood"
+msgstr "Jack Wood"
+
+msgid "Julina Forway Sucks-My-Balls dies (born 855), leaving the line that they are only called factions because they aren’t big enough to do as they please. So the word was common by now."
+msgstr "Julina Forway Sucks-My-Balls (geboren 855) stirbt und hinterlässt den Satz, man nenne sie nur Fraktionen, weil sie nicht groß genug sind, um zu tun, was sie wollen. Das Wort war also schon geläufig."
+
+msgid "Katsuki and Katsumi are born. Red Winga rescues them from the desert as babies, when Laura (born 1009) is about 8."
+msgstr "Katsuki und Katsumi werden geboren. Red Winga rettet sie als Babys aus der Wüste, als Laura (geboren 1009) etwa 8 ist."
+
+msgid "Keep every one of them safe"
+msgstr "Jeden einzelnen sicher aufbewahren"
+
+msgid "Kingdom in the {region}"
+msgstr "Königreich, {region}"
+
+msgid "Kingdom in the {region}, {people} people"
+msgstr "Königreich, {region}, {people} Einwohner"
+
+msgid "Knock knock"
+msgstr "Klopf, klopf"
+
+msgid "Knock on a hundred doors."
+msgstr "Klopf an hundert Türen."
+
+msgid "Knock on the door"
+msgstr "An die Tür klopfen"
+
+msgid "Knocking brings in 30% more for two years. Ire goes up."
+msgstr "Klopfen bringt zwei Jahre lang 30 % mehr ein. Der Zorn steigt."
+
+msgid "Knocking brings in 40% more for ten years."
+msgstr "Klopfen bringt zehn Jahre lang 40 % mehr ein."
+
+msgid "Knocking brings in half as much again for a year. Ire goes up."
+msgstr "Klopfen bringt ein Jahr lang anderthalbmal so viel. Der Zorn steigt."
+
+msgid "Knocking brings in half as much again for five years. Ire goes up."
+msgstr "Klopfen bringt fünf Jahre lang anderthalbmal so viel. Der Zorn steigt."
+
+msgid "Knocking on doors brings in 30% more."
+msgstr "An Türen klopfen bringt 30 % mehr ein."
+
+msgid "Known as a shark"
+msgstr "Als Kredithai bekannt"
+
+msgid "Known as fair"
+msgstr "Als fair bekannt"
+
+msgid "Kozaku Forway is born in Forway City, so nothing here can start before about 950."
+msgstr "Kozaku Forway wird in Forway City geboren, also kann hier nichts vor etwa 950 beginnen."
+
+msgid "Kozaku hates fine print. Stack too many extensions and he ends that generation himself."
+msgstr "Kozaku hasst Kleingedrucktes. Häuf zu viele Verlängerungen an, und er beendet diese Generation höchstpersönlich."
+
+msgid "Kozaku turned to crime after a rich man's contract caught him in its fine print. They hold the wilds between Forway and Sanbi."
+msgstr "Kozaku wurde kriminell, nachdem der Vertrag eines Reichen ihn im Kleingedruckten erwischt hatte. Die Bande hält die Wildnis zwischen Forway und Sanbi."
+
+msgid "Kozaku's lifespan is set at 350 years, which ends here if the Walking Heart stone changes nothing."
+msgstr "Kozakus Lebensspanne liegt bei 350 Jahren und endet hier, falls der Walking-Heart-Stein nichts ändert."
+
+msgid "Lakeeye"
+msgstr "Lakeeye"
+
+msgid "Language"
+msgstr "Sprache"
+
+msgid "Large"
+msgstr "Groß"
+
+msgid "Larger"
+msgstr "Größer"
+
+msgid "Late loans are forgiven, and towns remember it."
+msgstr "Überfällige Kredite werden erlassen, und die Städte vergessen es nicht."
+
+msgid "Late loans are forgiven. Towns climb out of debt."
+msgstr "Überfällige Kredite werden erlassen. Städte kommen aus den Schulden heraus."
+
+msgid "Late, and owes {money}. They leave town {when}."
+msgstr "Überfällig und schuldet {money}. Verlässt die Stadt {when}."
+
+msgid "Laura takes over and opens house after house through proxies. The biggest jump of any faction in ten years."
+msgstr "Laura übernimmt und eröffnet über Strohleute ein Haus nach dem anderen. Der größte Sprung aller Fraktionen in zehn Jahren."
+
+msgid "Leaky boats. Some of the money sinks on the way."
+msgstr "Lecke Boote. Ein Teil des Geldes versinkt unterwegs."
+
+msgid "Leave a loan late for too long, and they buy it. The shop is theirs for a year."
+msgstr "Lass einen Kredit zu lange überfällig, und sie kaufen ihn auf. Der Laden gehört ihnen für ein Jahr."
+
+msgid "Lend for buckets"
+msgstr "Für Eimer leihen"
+
+msgid "Lend Forway {money}"
+msgstr "Forway {money} leihen"
+
+msgid "Lend the pearls out"
+msgstr "Die Pearls verleihen"
+
+msgid "Lend them the pearl"
+msgstr "Ihnen den Pearl leihen"
+
+msgid "Lend to somebody"
+msgstr "Verleih an jemanden"
+
+msgid "Lend to the traders kindly"
+msgstr "Den Händlern freundlich leihen"
+
+msgid "Lend to them while they panic"
+msgstr "Ihnen in ihrer Panik leihen"
+
+msgid "Lend to {n}: {money} each"
+msgid_plural "Lend to {n}: {money} each"
+msgstr[0] "An {n} verleihen: {money}"
+msgstr[1] "An {n} verleihen: je {money}"
+
+msgid "Let a steward decide for you"
+msgstr "Einen Verwalter entscheiden lassen"
+
+msgid "Let it pass"
+msgstr "Durchgehen lassen"
+
+msgid "Let them off"
+msgstr "Nachsicht zeigen"
+
+msgid "Light hand"
+msgstr "Leichte Hand"
+
+msgid "Likenia"
+msgstr "Likenia"
+
+msgid "Listen from the street"
+msgstr "Von der Straße aus zuhören"
+
+msgid "Loan sharks who stopped competing and share one book."
+msgstr "Kredithaie, die aufgehört haben zu konkurrieren und sich ein Buch teilen."
+
+msgid "Loans are 15% bigger for five years."
+msgstr "Kredite sind fünf Jahre lang 15 % größer."
+
+msgid "Loans are 15% bigger this year. Ire goes up."
+msgstr "Kredite sind dieses Jahr 15 % größer. Der Zorn steigt."
+
+msgid "Loans are a fifth bigger for five years. Towns sink deeper."
+msgstr "Kredite sind fünf Jahre lang um ein Fünftel größer. Städte sinken tiefer."
+
+msgid "Loans are a fifth bigger this year. Ire goes up."
+msgstr "Kredite sind dieses Jahr um ein Fünftel größer. Der Zorn steigt."
+
+msgid "Loans are a quarter bigger for five years. Ire goes up everywhere."
+msgstr "Kredite sind fünf Jahre lang um ein Viertel größer. Der Zorn steigt überall."
+
+msgid "Loans are a tenth bigger this year. Towns sink a little deeper."
+msgstr "Kredite sind dieses Jahr um ein Zehntel größer. Städte sinken ein wenig tiefer."
+
+msgid "Loans are a tenth smaller for five years."
+msgstr "Kredite sind fünf Jahre lang um ein Zehntel kleiner."
+
+msgid "Loans are a tenth smaller for two years. Ire falls."
+msgstr "Kredite sind zwei Jahre lang um ein Zehntel kleiner. Der Zorn sinkt."
+
+msgid "Loans earn a little less this year. Ire falls."
+msgstr "Kredite bringen dieses Jahr etwas weniger ein. Der Zorn sinkt."
+
+msgid "Loans forgiven"
+msgstr "Erlassene Kredite"
+
+msgid "Loans paid back"
+msgstr "Zurückgezahlte Kredite"
+
+msgid "Lock the door"
+msgstr "Die Tür abschließen"
+
+msgid "Long memory"
+msgstr "Langes Gedächtnis"
+
+msgid "Looked after"
+msgstr "Gut aufgehoben"
+
+msgid "Lose a town to its debts."
+msgstr "Verlier eine Stadt an ihre Schulden."
+
+msgid "Lose the key"
+msgstr "Den Schlüssel verlieren"
+
+msgid "Loud"
+msgstr "Laut"
+
+msgid "Lower your fees for a season"
+msgstr "Die Gebühren für eine Saison senken"
+
+msgid "Loyal clerks"
+msgstr "Treue Schreiber"
+
+msgid "Many groups use the same name, and officials can't tell them apart."
+msgstr "Viele Gruppen benutzen denselben Namen, und die Beamten können sie nicht auseinanderhalten."
+
+msgid "Map"
+msgstr "Karte"
+
+msgid "Menu"
+msgstr "Menü"
+
+msgid "Midridge"
+msgstr "Midridge"
+
+msgid "Minala"
+msgstr "Minala"
+
+msgid "Miners from Old Fuhrair find out what a black stone sells for in Forway."
+msgstr "Bergleute aus Old Fuhrair finden heraus, was ein schwarzer Stein in Forway einbringt."
+
+msgid "{min} min"
+msgstr "{min} Min."
+
+msgid "Money for the bill is put aside"
+msgstr "Geld für die Rechnung ist zurückgelegt"
+
+msgid "+{money}"
+msgstr "+{money}"
+
+msgid "+{money} a month"
+msgstr "+{money} pro Monat"
+
+msgid "{money} lent out"
+msgstr "{money} verliehen"
+
+msgid "+{money}, and lent again"
+msgstr "+{money}, und wieder verliehen"
+
+msgid "{month} {nth}, {year}"
+msgstr "{day}. {month} {year}"
+
+msgid "{month} {nth}, {year} {era}"
+msgstr "{day}. {month} {year} {era}"
+
+msgid "More borrowers miss the day this year."
+msgstr "Dieses Jahr verpassen mehr Schuldner den Tag."
+
+msgid "More than the kingdom"
+msgstr "Mehr als das Königreich"
+
+msgid "Move a save"
+msgstr "Einen Spielstand umziehen"
+
+msgid "Move a save to another device"
+msgstr "Einen Spielstand auf ein anderes Gerät bringen"
+
+msgid "Near equal value"
+msgstr "Annähernd gleicher Wert"
+
+msgid "Nearest office"
+msgstr "Nächstes Büro"
+
+msgid "Neutral"
+msgstr "Neutral"
+
+msgid "Neutral loan"
+msgstr "Neutraler Kredit"
+
+msgid "Never noticed"
+msgstr "Nie aufgefallen"
+
+msgid "New franchises every year, down to the shores by the river and half-way to Sanbi."
+msgstr "Jedes Jahr neue Franchises, bis hinunter zu den Ufern des Flusses und auf halbem Weg nach Sanbi."
+
+msgid "New Freeish"
+msgstr "New Freeish"
+
+msgid "New towns"
+msgstr "Neue Städte"
+
+msgid "Next loan due in a while"
+msgstr "Der nächste Kredit wird erst später fällig"
+
+msgid "Next loan due {when}"
+msgstr "Nächster Kredit fällig {when}"
+
+msgid "Night candles"
+msgstr "Nachtkerzen"
+
+msgid "No court backs you. Whatever goes unpaid has to be collected by hand, and it's lost when the generation ends."
+msgstr "Kein Gericht steht hinter dir. Was offen bleibt, musst du von Hand eintreiben, und am Ende der Generation ist es verloren."
+
+msgid "No embassy here"
+msgstr "Keine Botschaft hier"
+
+msgid "No fear"
+msgstr "Keine Angst"
+
+msgid "No haggling: you can't raise a rate or sell an extension."
+msgstr "Kein Feilschen: Du kannst weder einen Zins erhöhen noch eine Verlängerung verkaufen."
+
+msgid "No traditions yet. Every heir adds one, for good."
+msgstr "Noch keine Traditionen. Jeder Erbe fügt eine hinzu, für immer."
+
+msgid "No violent collecting. Every year a Forway quest shuts some offices down."
+msgstr "Kein gewaltsames Eintreiben. Jedes Jahr schließt ein Auftrag von Forway ein paar Büros."
+
+msgid "Nobody borrows here yet. A better office brings the next one."
+msgstr "Noch leiht sich hier niemand Geld. Ein besseres Büro bringt den Nächsten."
+
+msgid "Nobody borrows here."
+msgstr "Hier leiht sich niemand Geld."
+
+msgid "Nobody disbands it. The grandchildren just work for the embassy now."
+msgstr "Niemand löst sie auf. Die Enkel arbeiten jetzt einfach für die Botschaft."
+
+msgid "Nobody left to carry the name"
+msgstr "Niemand mehr, der den Namen trägt"
+
+msgid "Nobody talks"
+msgstr "Keiner redet"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Northpoint"
+msgstr "Northpoint"
+
+msgid "Not enough money for a loan of {money}"
+msgstr "Nicht genug Geld für einen Kredit über {money}"
+
+msgid "Not now"
+msgstr "Nicht jetzt"
+
+msgid "Nothing changes."
+msgstr "Nichts ändert sich."
+
+msgid "Nothing comes back until they win, and Tolerideme's old rulers hate you until then."
+msgstr "Bis sie gewinnen, kommt nichts zurück, und so lange hassen dich Toleridemes alte Herrscher."
+
+msgid "Nothing else changes."
+msgstr "Sonst ändert sich nichts."
+
+msgid "Nothing happened"
+msgstr "Nichts ist passiert"
+
+msgid "Nothing left to fight. The brewers go back to work under the new Alcohol Leader."
+msgstr "Es gibt nichts mehr zu bekämpfen. Die Brauer gehen unter dem neuen Alcohol Leader wieder an die Arbeit."
+
+msgid "Nothing saved yet. The game saves itself at every council, and you can save as often as you like."
+msgstr "Noch nichts gespeichert. Das Spiel speichert bei jedem Rat von selbst, und du kannst speichern, so oft du willst."
+
+msgid "Nothing to pay"
+msgstr "Nichts zu zahlen"
+
+msgid "Nothing to pay. Ire goes up."
+msgstr "Nichts zu zahlen. Der Zorn steigt."
+
+msgid "Nowhere. Fix the roof"
+msgstr "Nirgendwo. Wir reparieren das Dach"
+
+msgid "{nth} generation. The end of the story {when} ({real})."
+msgstr "{n}. Generation. Das Ende der Geschichte {when} ({real})."
+
+msgid "{nth} generation. The heir takes over {when} ({real})."
+msgstr "{n}. Generation. Der Erbe übernimmt {when} ({real})."
+
+msgid "{n} Amethyst"
+msgid_plural "{n} Amethysts"
+msgstr[0] "{n} Amethyst"
+msgstr[1] "{n} Amethysts"
+
+msgid "{n} Aquamarine"
+msgid_plural "{n} Aquamarines"
+msgstr[0] "{n} Aquamarine"
+msgstr[1] "{n} Aquamarines"
+
+msgid "{n} day"
+msgid_plural "{n} days"
+msgstr[0] "{n} Tag"
+msgstr[1] "{n} Tage"
+
+msgid "{n} km away"
+msgstr "{n} km entfernt"
+
+msgid "{n} month"
+msgid_plural "{n} months"
+msgstr[0] "{n} Monat"
+msgstr[1] "{n} Monate"
+
+msgid "{n} of {all}"
+msgstr "{n} von {all}"
+
+msgid "{n} of {all} borrowers."
+msgstr "{n} von {all} Schuldnern."
+
+msgid "{n} of {all}, across every game on this device."
+msgstr "{n} von {all}, über alle Spiele auf diesem Gerät."
+
+msgid "{n} Pearl"
+msgid_plural "{n} Pearls"
+msgstr[0] "{n} Pearl"
+msgstr[1] "{n} Pearls"
+
+msgid "{n} Sapphire"
+msgid_plural "{n} Sapphires"
+msgstr[0] "{n} Sapphire"
+msgstr[1] "{n} Sapphires"
+
+msgid "{n} year"
+msgid_plural "{n} years"
+msgstr[0] "{n} Jahr"
+msgstr[1] "{n} Jahre"
+
+msgid "{n}B"
+msgstr "{n}B"
+
+msgid "{n}K"
+msgstr "{n}K"
+
+msgid "{n}M"
+msgstr "{n}M"
+
+msgid "{n}Oc"
+msgstr "{n}Oc"
+
+msgid "{n}Qa"
+msgstr "{n}Qa"
+
+msgid "{n}Qi"
+msgstr "{n}Qi"
+
+msgid "{n}Sp"
+msgstr "{n}Sp"
+
+msgid "{n}Sx"
+msgstr "{n}Sx"
+
+msgid "{n}T"
+msgstr "{n}T"
+
+msgid "Off"
+msgstr "Aus"
+
+msgid "Off the books"
+msgstr "An den Büchern vorbei"
+
+msgid "Offer a loan for it"
+msgstr "Einen Kredit dafür anbieten"
+
+msgid "Offer them work"
+msgstr "Ihnen Arbeit anbieten"
+
+msgid "Offices"
+msgstr "Büros"
+
+msgid "Offices are a third cheaper to open for five years."
+msgstr "Büros zu eröffnen ist fünf Jahre lang um ein Drittel billiger."
+
+msgid "Offices at the end"
+msgstr "Büros am Ende"
+
+msgid "Offices in Forway, workers sent to the mines of Old Fuhrair and the baths of Flatland."
+msgstr "Büros in Forway, Arbeiter für die Minen von Old Fuhrair und die Bäder von Flatland."
+
+msgid "Offices open by themselves and pay you a cut while you're away."
+msgstr "Büros eröffnen von selbst und zahlen dir einen Anteil, während du weg bist."
+
+msgid "Officials and Sapphire adventurers who want one nation under Forway, and who research eternal life."
+msgstr "Beamte und Sapphire-Abenteurer, die eine einzige Nation unter Forway wollen und am ewigen Leben forschen."
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Old Fuhrair"
+msgstr "Old Fuhrair"
+
+msgid "Old money"
+msgstr "Altes Geld"
+
+msgid "Old slavers with lawyers, who lend and then collect the person."
+msgstr "Alte Sklavenhändler mit Anwälten, die verleihen und dann den Menschen eintreiben."
+
+msgid "Old soldiers with no war left settle by Flatland and rob travelers with the broken weapons the wars left behind."
+msgstr "Alte Soldaten, denen der Krieg ausgegangen ist, lassen sich bei Flatland nieder und rauben Reisende mit den zerbrochenen Waffen aus, die von den Kriegen übrig sind."
+
+msgid "Old Village"
+msgstr "Old Village"
+
+msgid "On the run in the Tolerideme region and Tastyleaf. 14+ members."
+msgstr "Auf der Flucht in der Region Tolerideme und in Tastyleaf. Über 14 Mitglieder."
+
+msgid "On the run in the year Sinoi the Fisherman is set in."
+msgstr "Auf der Flucht in dem Jahr, in dem Sinoi the Fisherman spielt."
+
+msgid "Once a famous guild of Wood People killers. Later they take protection money from villages, and use Wood People to block the roads."
+msgstr "Einst eine berühmte Gilde, die Wood People tötete. Später nimmt sie Schutzgeld von Dörfern und blockiert mit Wood People die Straßen."
+
+msgid "Once they turn: shut rivals out of the road to Forway."
+msgstr "Sobald sie kippt: Sperr Rivalen die Straße nach Forway."
+
+msgid "One awkward evening, one good week of payments."
+msgstr "Ein peinlicher Abend, eine gute Woche mit Zahlungen."
+
+msgid "One book"
+msgstr "Ein Buch"
+
+msgid "One farm outside Freeish outsells every other gang by never killing anyone, so nobody hunts them hard."
+msgstr "Eine Farm vor Freeish verkauft mehr als jede andere Bande, weil sie nie jemanden tötet, also jagt sie auch keiner ernsthaft."
+
+msgid "One nation"
+msgstr "Eine Nation"
+
+msgid "One of your best clerks is gone. The desk is clean, the tea still warm."
+msgstr "Einer deiner besten Schreiber ist weg. Der Schreibtisch ist sauber, der Tee noch warm."
+
+msgid "One of your towns asks if the lender with the nicest office could help with the roof."
+msgstr "Eine deiner Städte fragt, ob das Haus mit dem schönsten Büro beim Dach helfen könnte."
+
+msgid "One pen away"
+msgstr "Nur noch eine Feder"
+
+msgid "One signature left"
+msgstr "Noch eine Unterschrift"
+
+msgid "One tribe charges one pearl to cross. Nobody complains, so it charges two."
+msgstr "Ein Stamm verlangt einen Pearl für die Durchquerung. Niemand beschwert sich, also verlangt er zwei."
+
+msgid "Open"
+msgstr "Öffnen"
+
+msgid "Open a save"
+msgstr "Einen Spielstand öffnen"
+
+msgid "Open an office"
+msgstr "Ein Büro eröffnen"
+
+msgid "Open every drawer"
+msgstr "Jede Schublade öffnen"
+
+msgid "Open for business in {town}"
+msgstr "In {town} eröffnet"
+
+msgid "Open in any city they work in, and pay Forway less."
+msgstr "Eröffne in jeder Stadt, in der sie arbeiten, und zahl Forway weniger."
+
+msgid "Open offices in both regions from the start. A late borrower is guilty by default, so seizures are quick."
+msgstr "Eröffne von Anfang an Büros in beiden Regionen. Wer überfällig ist, gilt automatisch als schuldig, also geht das Pfänden schnell."
+
+msgid "Open the book"
+msgstr "Das Buch öffnen"
+
+msgid "Open the cellar and let them look"
+msgstr "Den Keller öffnen und sie schauen lassen"
+
+msgid "Open the text above"
+msgstr "Den Text oben öffnen"
+
+msgid "Opened an office in {town}, because it pays itself back first."
+msgstr "Ein Büro in {town} eröffnet, weil es sich am schnellsten bezahlt macht."
+
+msgid "Opening and improving offices costs 15% less."
+msgstr "Büros zu eröffnen und zu verbessern kostet 15 % weniger."
+
+msgid "Otherside"
+msgstr "Otherside"
+
+msgid "Over {raids}, raids may come. At {exile}, the region signs for your exile at the yearly gathering. Fair loans and forgiven ones bring it down."
+msgstr "Über {raids} kann es Razzien geben. Bei {exile} unterschreibt die Region auf der Jahresversammlung für deine Verbannung. Faire und erlassene Kredite senken den Wert."
+
+msgid "Owes {money} now, and it grows {rate} a day."
+msgstr "Schuldet jetzt {money}, und das wächst um {rate} pro Tag."
+
+msgid "Paid a bribe, because people were angry enough to raid us."
+msgstr "Bestechungsgeld gezahlt, weil die Leute wütend genug für eine Razzia bei uns waren."
+
+msgid "Paid Forway {money}, on the day."
+msgstr "Forway {money} gezahlt, auf den Tag genau."
+
+msgid "Paid in kind"
+msgstr "In Naturalien bezahlt"
+
+msgid "Paint the office"
+msgstr "Das Büro streichen"
+
+msgid "Part of your ire lands on the copycats."
+msgstr "Ein Teil deines Zorns landet bei den Nachahmern."
+
+msgid "Pass far more on to the next generation. Unlocked only after several generations."
+msgstr "Gib viel mehr an die nächste Generation weiter. Wird erst nach mehreren Generationen freigeschaltet."
+
+msgid "Pass the book"
+msgstr "Reich das Buch weiter"
+
+msgid "Paste a save here"
+msgstr "Spielstand hier einfügen"
+
+msgid "Pause"
+msgstr "Pause"
+
+msgid "Paused"
+msgstr "Angehalten"
+
+msgid "Pay back {money}"
+msgstr "{money} zurückzahlen"
+
+msgid "Pay for stones"
+msgstr "Steine bezahlen"
+
+msgid "Pay for the roller"
+msgstr "Die Walze bezahlen"
+
+msgid "Pay for the roof"
+msgstr "Das Dach bezahlen"
+
+msgid "Pay for the rope"
+msgstr "Das Seil bezahlen"
+
+msgid "Pay it back"
+msgstr "Das Geld zurückgeben"
+
+msgid "Pay once and a late borrower's shop is yours."
+msgstr "Zahl einmal, und der Laden eines überfälligen Schuldners gehört dir."
+
+msgid "Pay or get lost"
+msgstr "Zahl oder verlauf dich"
+
+msgid "Pay to be last"
+msgstr "Für den letzten Platz zahlen"
+
+msgid "Pay {money}"
+msgstr "{money} zahlen"
+
+msgid "Pay, or find your own way. Most people pay."
+msgstr "Zahl, oder finde selbst den Weg. Die meisten zahlen."
+
+msgid "Pearls trickle in from Sanbi Bay without any loans."
+msgstr "Aus der Sanbi-Bucht tröpfeln Pearls herein, ganz ohne Kredite."
+
+msgid "People bring the money themselves, borrow more, and come to like you."
+msgstr "Die Leute bringen das Geld selbst, leihen mehr und mögen dich mit der Zeit."
+
+msgid "People say please"
+msgstr "Die Leute sagen bitte"
+
+msgid "People say your cellar is empty. People are standing outside the office, waiting to see if people are right."
+msgstr "Die Leute sagen, dein Keller ist leer. Vor dem Büro stehen Leute und warten, ob die Leute recht haben."
+
+msgid "People who want the treaty signed again."
+msgstr "Leute, die wollen, dass der Vertrag noch einmal unterschrieben wird."
+
+msgid "Pick what they learned and a backer"
+msgstr "Wähl, was sie gelernt haben, und einen Unterstützer"
+
+msgid "Pick who stands behind it"
+msgstr "Wähl, wer dahintersteht"
+
+msgid "PPs (once Pussy Power)"
+msgstr "PPs (einst Pussy Power)"
+
+msgid "present"
+msgstr "da"
+
+msgid "Press one to hear it, as loud as it is in the game."
+msgstr "Drück einen, um ihn so laut wie im Spiel zu hören."
+
+msgid "Put money for the bill aside"
+msgstr "Geld für die Rechnung zurücklegen"
+
+msgid "Putting a guild back in the book costs one Sapphire. The heir turned out every pocket in the house, and then the pockets of the coats of the dead. It wasn't enough."
+msgstr "Eine Gilde wieder ins Buch zu bringen kostet einen Sapphire. Der Erbe hat jede Tasche im Haus umgedreht und dann die Manteltaschen der Toten. Es hat nicht gereicht."
+
+msgid "Putting the guild back in the book costs {money}. The heir gets {share} of the money, every office a little smaller, and the family name, worth {times} times the first one's now."
+msgstr "Die Gilde wieder ins Buch zu bringen kostet {money}. Der Erbe bekommt {share} des Geldes, jedes Büro etwas kleiner, und den Familiennamen, der jetzt {times}-mal so viel wert ist wie der erste."
+
+msgid "{question}: \"{answer}\". It was the careful answer."
+msgstr "{question}: „{answer}“. Das war die vorsichtige Antwort."
+
+msgid "Quiet"
+msgstr "Leise"
+
+msgid "Quiet shoes"
+msgstr "Leise Schuhe"
+
+msgid "Raids into the swamps. Half of Sanbi buys them drinks and the other half pretends not to know."
+msgstr "Überfälle in den Sümpfen. Halb Sanbi gibt ihnen einen aus, und die andere Hälfte tut, als wüsste sie nichts."
+
+msgid "{rate} a day"
+msgstr "{rate} pro Tag"
+
+msgid "{rate} a day, and {takes} of what you earn until it's paid. You know how this works."
+msgstr "{rate} pro Tag und {takes} von dem, was du verdienst, bis es bezahlt ist. Du weißt ja, wie das läuft."
+
+msgid "Reach 1039 A.G."
+msgstr "Erreich 1039 A.G."
+
+msgid "Reach 1390 everywhere, and with a clean record."
+msgstr "Erreich 1390 überall vertreten und mit weißer Weste."
+
+msgid "Reach 1390 with Forway in your book."
+msgstr "Erreich 1390 mit Forway in deinem Buch."
+
+msgid "Reach 1390 with towns that are glad of you."
+msgstr "Erreich 1390 mit Städten, die froh über dich sind."
+
+msgid "Reach any coastal town early, with no road to pay for."
+msgstr "Erreich früh jede Küstenstadt, ohne für eine Straße zu zahlen."
+
+msgid "Reach the tenth generation."
+msgstr "Erreich die zehnte Generation."
+
+msgid "Read how it ended"
+msgstr "Lies, wie es ausging"
+
+msgid "Read it out loud"
+msgstr "Lies ihn laut vor"
+
+msgid "Read page two"
+msgstr "Seite zwei lesen"
+
+msgid "Rebula"
+msgstr "Rebula"
+
+msgid "Red Winga is taken down."
+msgstr "Red Winga wird zerschlagen."
+
+msgid "Refinance"
+msgstr "Umschulden"
+
+msgid "Remembered birthdays"
+msgstr "Gemerkte Geburtstage"
+
+msgid "Rich families marry each other. The four leaders are now one very large dinner table."
+msgstr "Reiche Familien heiraten untereinander. Die vier Anführer sind jetzt eine sehr große Tischgesellschaft."
+
+msgid "Rich Island"
+msgstr "Rich Island"
+
+msgid "Rich people order verdicts like they order wine."
+msgstr "Reiche Leute bestellen Urteile, wie sie Wein bestellen."
+
+msgid "Rival"
+msgstr "Rivale"
+
+msgid "Rivals can buy a verdict against you."
+msgstr "Rivalen können ein Urteil gegen dich kaufen."
+
+msgid "{rival} bought a late loan of yours in {town}. That shop is theirs for a year."
+msgid_plural "{rival} bought {n} late loans of yours, one of them in {town}. Those shops are theirs for a year."
+msgstr[0] "{rival}: ein überfälliger Kredit von dir in {town} wurde aufgekauft. Der Laden gehört ihnen für ein Jahr."
+msgstr[1] "{rival}: {n} überfällige Kredite von dir wurden aufgekauft, einer davon in {town}. Die Läden gehören ihnen für ein Jahr."
+
+msgid "{rival} bought this loan. The shop is theirs for another {time}."
+msgstr "{rival}: Dieser Kredit wurde aufgekauft. So lange gehört ihnen der Laden noch: {time}."
+
+msgid "River Court"
+msgstr "River Court"
+
+msgid "Roadblock"
+msgstr "Straßensperre"
+
+msgid "run it"
+msgstr "am Ruder"
+
+msgid "Runners who bring Walking Heart stones down from Hifuna."
+msgstr "Läufer, die Walking-Heart-Steine von Hifuna herunterbringen."
+
+msgid "Runs a franchise model in the countryside and never kills."
+msgstr "Betreibt ein Franchise-Modell auf dem Land und tötet nie."
+
+msgid "Saltwater"
+msgstr "Saltwater"
+
+msgid "Sanbi loyalists who want their king back."
+msgstr "Sanbi-Treue, die ihren König zurückwollen."
+
+msgid "Sanbi pays them for its own Pearls."
+msgstr "Sanbi bezahlt sie für die eigenen Pearls."
+
+msgid "Sanbi Region"
+msgstr "Region Sanbi"
+
+msgid "Sanbi's pearl collectors, at war with the Cruros."
+msgstr "Sanbis Pearl-Sammler, im Krieg mit den Cruros."
+
+msgid "Sanbi's villages vote for their own leaders again, and the cause runs out of angry people."
+msgstr "Sanbis Dörfer wählen wieder ihre eigenen Vorsteher, und der Sache gehen die wütenden Leute aus."
+
+msgid "Sandwich"
+msgstr "Sandwich"
+
+msgid "Save here"
+msgstr "Hier speichern"
+
+msgid "Save now"
+msgstr "Jetzt speichern"
+
+msgid "Saved"
+msgstr "Gespeichert"
+
+msgid "Saved. The game also saves itself at every council."
+msgstr "Gespeichert. Das Spiel speichert auch bei jedem Rat von selbst."
+
+msgid "Saved: the book closes"
+msgstr "Gespeichert: Das Buch klappt zu"
+
+msgid "Saves"
+msgstr "Spielstände"
+
+msgid "Say the ink has faded"
+msgstr "Sagen, die Tinte ist verblasst"
+
+msgid "Section #9 is added to the treaty: Forway manages essential goods and pays subsidies."
+msgstr "Abschnitt #9 kommt in den Vertrag: Forway verwaltet lebenswichtige Waren und zahlt Zuschüsse."
+
+msgid "Section #9 is added: Forway manages essential goods."
+msgstr "Abschnitt #9 kommt dazu: Forway verwaltet lebenswichtige Waren."
+
+msgid "See what every borrower owes anyone, and buy any of those debts."
+msgstr "Sieh, was jeder Schuldner wem auch immer schuldet, und kauf jede dieser Schulden."
+
+msgid "Sell an extension."
+msgstr "Verkauf eine Verlängerung."
+
+msgid "Sell the same borrower four extensions."
+msgstr "Verkauf demselben Schuldner vier Verlängerungen."
+
+msgid "Send flowers"
+msgstr "Blumen schicken"
+
+msgid "Send the heir out to collect"
+msgstr "Den Erben zum Eintreiben schicken"
+
+msgid "Send your regards"
+msgstr "Grüße schicken"
+
+msgid "Settings"
+msgstr "Einstellungen"
+
+msgid "Settle"
+msgstr "Sich einigen"
+
+msgid "Seven centuries. Everybody owes you something."
+msgstr "Sieben Jahrhunderte. Jeder schuldet dir etwas."
+
+msgid "{share} of what you earn"
+msgstr "{share} von dem, was du verdienst"
+
+msgid "Shark"
+msgstr "Kredithai"
+
+msgid "Shark loan"
+msgstr "Kredithai-Kredit"
+
+msgid "Shark rate here"
+msgstr "Kredithai-Zins hier"
+
+msgid "Shops taken"
+msgstr "Genommene Läden"
+
+msgid "Sick of the BS, they cut the chokers, walk out and keep the keys."
+msgstr "Sie haben den Scheiß satt, schneiden die Halsbänder durch, gehen und behalten die Schlüssel."
+
+msgid "Signed for your exile"
+msgstr "Unterschriften für deine Verbannung"
+
+msgid "Signed in blood"
+msgstr "Mit Blut unterschrieben"
+
+msgid "Slavery ends on paper, so the slavers move to paper."
+msgstr "Die Sklaverei endet auf dem Papier, also wechseln die Sklavenhändler zum Papier."
+
+msgid "Slower, but free."
+msgstr "Langsamer, aber gratis."
+
+msgid "Small groups on the Deltacross trails start using the name because nobody takes it seriously."
+msgstr "Kleine Gruppen auf den Pfaden von Deltacross benutzen nun den Namen, weil ihn keiner ernst nimmt."
+
+msgid "Small guilds led by women start covering for each other on the Forway to Sanbi road, where the Blue Wozens have just turned up."
+msgstr "Kleine, von Frauen geführte Gilden geben einander Deckung auf der Straße von Forway nach Sanbi, wo gerade die Blue Wozens aufgetaucht sind."
+
+msgid "Somebody dug a tunnel"
+msgstr "Jemand hat einen Tunnel gegraben"
+
+msgid "Somebody proved you know the wrong people. An authority signed for your exile."
+msgstr "Jemand hat bewiesen, dass du die falschen Leute kennst. Eine Autorität hat für deine Verbannung unterschrieben."
+
+msgid "Somebody says the word cap"
+msgstr "Jemand sagt das Wort Obergrenze"
+
+msgid "Somebody signs for your exile"
+msgstr "Jemand unterschreibt für deine Verbannung"
+
+msgid "Sounds"
+msgstr "Töne"
+
+msgid "Start a house"
+msgstr "Ein Haus gründen"
+
+msgid "Start a new house"
+msgstr "Ein neues Haus gründen"
+
+msgid "Start with a pile of the old kingdom's money."
+msgstr "Fang mit einem Haufen Geld aus dem alten Königreich an."
+
+msgid "Stay out of it"
+msgstr "Sich raushalten"
+
+msgid "Still here"
+msgstr "Immer noch da"
+
+msgid "Still owed from last time"
+msgstr "Noch offen vom letzten Mal"
+
+msgid "Still there, still the same size, still the same deal. The one faction that never changed."
+msgstr "Immer noch da, immer noch gleich groß, immer noch dieselbe Vereinbarung. Die einzige Fraktion, die sich nie verändert hat."
+
+msgid "Stop the clock on their debts"
+msgstr "Die Uhr für ihre Schulden anhalten"
+
+msgid "Straight from the shell"
+msgstr "Frisch aus der Muschel"
+
+msgid "strong"
+msgstr "stark"
+
+msgid "Strong knuckles"
+msgstr "Starke Knöchel"
+
+msgid "Sundeath keeps their banners the longest, since it never needed convincing."
+msgstr "Sundeath behält ihre Banner am längsten, denn überzeugen musste man es nie."
+
+msgid "Sundeath's pharaoh"
+msgstr "Sundeaths Pharao"
+
+msgid "{s} s"
+msgstr "{s} s"
+
+msgid "Take the shop"
+msgstr "Den Laden nehmen"
+
+msgid "Tastyleaf"
+msgstr "Tastyleaf"
+
+msgid "Teach the heir the book"
+msgstr "Dem Erben das Buch beibringen"
+
+msgid "Tear up the worst contracts"
+msgstr "Die schlimmsten Verträge zerreißen"
+
+msgid "Ten portraits on the stairs"
+msgstr "Zehn Porträts im Treppenhaus"
+
+msgid "Text size"
+msgstr "Textgröße"
+
+msgid "That can't be done"
+msgstr "Das geht nicht"
+
+msgid "That family is the baron's, and Kozaku has not forgiven them. The Blue Wozens finish it."
+msgstr "Diese Familie ist die des Barons, und Kozaku hat ihr nicht verziehen. Die Blue Wozens bringen es zu Ende."
+
+msgid "That isn't a save"
+msgstr "Das ist kein Spielstand"
+
+msgid "The adventurers came back, one short, with a chest. Your part was as good as they said."
+msgstr "Die Abenteurer sind zurück, einer weniger, dafür mit einer Truhe. Dein Teil war so gut, wie sie gesagt haben."
+
+msgid "The adventurers' rope came back. That's all that did."
+msgstr "Das Seil der Abenteurer ist zurück. Sonst nichts."
+
+msgid "The angriest region is at {ire} of 100. A gift takes {n} off everywhere, and the next one costs more."
+msgstr "Die wütendste Region steht bei {ire} von 100. Ein Geschenk nimmt überall {n} weg, und das nächste kostet mehr."
+
+msgid "The bad Wood Yabuca get in. The guild starts selling protection from the Wood People it sets loose itself."
+msgstr "Die bösen Wood Yabuca kommen herein. Die Gilde verkauft nun Schutz vor den Wood People, die sie selbst loslässt."
+
+msgid "The Bagarisa Brothers' successors, who sell verdicts."
+msgstr "Die Nachfolger der Bagarisa Brothers, die Urteile verkaufen."
+
+msgid "The bandits of the Ganyrami ruins and Aldemeri call themselves Beer Balls too."
+msgstr "Auch die Banditen in den Ruinen von Ganyrami und in Aldemeri nennen sich Beer Balls."
+
+msgid "The berries were small and the days were long. Half your borrowers ask to be let off a little."
+msgstr "Die Beeren waren klein und die Tage lang. Die Hälfte deiner Schuldner bittet um ein bisschen Nachsicht."
+
+msgid "The best run houses in the four kingdoms, with a share for everyone and no secrets for sale. Mostly."
+msgstr "Die am besten geführten Häuser der vier Königreiche, mit einem Anteil für alle und ohne Geheimnisse zu verkaufen. Meistens."
+
+msgid "The biggest hand collections in the game, all along that road."
+msgstr "Die größten Beträge im Spiel, die du von Hand eintreibst, entlang dieser ganzen Straße."
+
+msgid "The bill so far"
+msgstr "Die Rechnung bis jetzt"
+
+msgid "The bill wasn't paid, and then it wasn't paid again. They took the balls, the desks and the sign over the door. Someone from the embassy is already measuring the windows."
+msgstr "Die Rechnung wurde nicht bezahlt, und dann wurde sie wieder nicht bezahlt. Sie haben die Kugeln mitgenommen, die Schreibtische und das Schild über der Tür. Jemand von der Botschaft misst schon die Fenster aus."
+
+msgid "The bill wasn't paid. Forway called the debt in: {money}."
+msgstr "Die Rechnung wurde nicht bezahlt. Forway hat die Schuld eingefordert: {money}."
+
+msgid "The bill wasn't paid. You owe {money}. Until it's paid, Forway takes nine tenths of everything you earn. If any of it is still owed after the next council, the house is finished, and it's a final end."
+msgstr "Die Rechnung wurde nicht bezahlt. Du schuldest {money}. Bis das bezahlt ist, nimmt Forway neun Zehntel von allem, was du verdienst. Ist nach dem nächsten Rat noch etwas offen, ist das Haus am Ende, und zwar endgültig."
+
+msgid "The bill: called in. You owe {money}."
+msgstr "Die Rechnung: eingefordert. Du schuldest {money}."
+
+msgid "The bill: settled"
+msgstr "Die Rechnung: beglichen"
+
+msgid "The Blood and Soil groups are rivals. Lend too much to one and the other stops paying."
+msgstr "Die Blood- und Soil-Gruppen sind Rivalen. Verleih zu viel an die eine, und die andere zahlt nicht mehr."
+
+msgid "The book"
+msgstr "Das Buch"
+
+msgid "The book or the door"
+msgstr "Das Buch oder die Tür"
+
+msgid "The boss's road"
+msgstr "Die Straße vom Boss"
+
+msgid "The Bright-Reds who stayed start charging."
+msgstr "Die Bright-Reds, die geblieben sind, verlangen nun Geld."
+
+msgid "The brothers die of old age within a year of each other. Nobody agrees on who judges next."
+msgstr "Die Brüder sterben im selben Jahr an Altersschwäche. Niemand ist sich einig, wer als Nächstes richtet."
+
+msgid "The carts are stuck between two of your offices. Forway will fix it in five years, it says, as it said five years ago."
+msgstr "Die Karren stecken zwischen zwei deiner Büros fest. Forway repariert sie in fünf Jahren, heißt es, so wie es vor fünf Jahren hieß."
+
+msgid "The catch: {text}"
+msgstr "Der Haken: {text}"
+
+msgid "The chest won't close"
+msgstr "Die Truhe geht nicht mehr zu"
+
+msgid "The clerk collects and lends by itself now"
+msgstr "Der Schreiber kassiert und verleiht jetzt allein"
+
+msgid "The clerk collects, lends again and sells extensions."
+msgstr "Der Schreiber kassiert, verleiht wieder und verkauft Verlängerungen."
+
+msgid "The clerks want a raise"
+msgstr "Die Schreiber wollen mehr Lohn"
+
+msgid "The clock runs again"
+msgstr "Die Uhr läuft wieder"
+
+msgid "The clock stops"
+msgstr "Die Uhr bleibt stehen"
+
+msgid "The collectors say the money is at the door. The clerks say it's in the book. They've stopped having lunch together."
+msgstr "Die Eintreiber sagen, das Geld ist an der Tür. Die Schreiber sagen, es ist im Buch. Sie essen nicht mehr zusammen zu Mittag."
+
+msgid "The contract with the baron goes bad. Kozaku and two others start robbing the baron's family."
+msgstr "Der Vertrag mit dem Baron geht schief. Kozaku und zwei andere rauben von nun an die Familie des Barons aus."
+
+msgid "The council of {year}"
+msgstr "Der Rat von {year}"
+
+msgid "The desert is closed, and Forway counts you among the people who closed it. An authority signed for your exile."
+msgstr "Die Wüste ist dicht, und Forway zählt dich zu denen, die sie dichtgemacht haben. Eine Autorität hat für deine Verbannung unterschrieben."
+
+msgid "The end, in 1390"
+msgstr "Das Ende, im Jahr 1390"
+
+msgid "The family disappears on the road. The two brothers start with the bandits nearest home."
+msgstr "Die Familie verschwindet auf der Straße. Die zwei Brüder fangen mit den Banditen an, die am nächsten wohnen."
+
+msgid "The family name is worth 20% more."
+msgstr "Der Familienname ist 20 % mehr wert."
+
+msgid "The family sits down with the map. There are more towns on it than chairs in the room."
+msgstr "Die Familie setzt sich vor die Karte. Darauf sind mehr Städte als Stühle im Zimmer."
+
+msgid "The farm south of Forway is destroyed when a Hifuna beast explodes in it. The other franchises carry on."
+msgstr "Die Farm südlich von Forway wird zerstört, als eine Hifuna-Bestie darin explodiert. Die anderen Franchises machen weiter."
+
+msgid "The few who are left move toward Fuhrair and turn to living long enough to see it happen."
+msgstr "Die wenigen Übrigen ziehen Richtung Fuhrair und verlegen sich darauf, lange genug zu leben, um es zu erleben."
+
+msgid "The franchise model: one chef, one herbalist and ten cultivators for each farm."
+msgstr "Das Franchise-Modell: ein Koch, ein Kräuterkundler und zehn Züchter pro Farm."
+
+msgid "The gang is now three generations of people working for one boss who no longer says why."
+msgstr "Die Bande besteht inzwischen aus drei Generationen, die für einen Boss arbeiten, der nicht mehr sagt, warum."
+
+msgid "The guilds take Hidden Soreno's money and protection and answer to them from here on."
+msgstr "Die Gilden nehmen Geld und Schutz von Hidden Soreno und gehorchen ihnen von da an."
+
+msgid "The heir takes the chair"
+msgstr "Der Erbe nimmt auf dem Stuhl Platz"
+
+msgid "The heir took the chair, with {backer} behind the house."
+msgstr "Der Erbe hat auf dem Stuhl Platz genommen. Hinter dem Haus: {backer}."
+
+msgid "The house is lost"
+msgstr "Das Haus ist verloren"
+
+msgid "The house stands, the book is open, and there is a chair ready for the next one. Twenty-three heirs, and nobody closed the door behind them."
+msgstr "Das Haus steht, das Buch ist offen, und ein Stuhl wartet auf die nächste Generation. Dreiundzwanzig Erben, und keiner hat die Tür hinter sich zugemacht."
+
+msgid "The house stood for"
+msgstr "So lange stand das Haus"
+
+msgid "The king's guards refuse to hand in their bows and hold the woods around Sanbi."
+msgstr "Die Wachen des Königs weigern sich, ihre Bögen abzugeben, und halten die Wälder um Sanbi."
+
+msgid "The kingdoms still stand. So does the plan, and it has never been this well paid for. Nobody will write down where the money came from. You taught them that."
+msgstr "Die Königreiche stehen noch. Der Plan auch, und er war noch nie so gut bezahlt. Niemand wird aufschreiben, woher das Geld kam. Das haben sie von dir gelernt."
+
+msgid "The largest loans in the game, and one big strike that ruins a rival."
+msgstr "Die größten Kredite im Spiel und ein großer Schlag, der einen Rivalen ruiniert."
+
+msgid "The last boat sinks by itself."
+msgstr "Das letzte Boot sinkt von allein."
+
+msgid "The last chef takes a job with Forway."
+msgstr "Der letzte Koch nimmt eine Stelle bei Forway an."
+
+msgid "The last crew goes up and doesn't come down. Their hidden stones are still out there, and one is waiting for Kozaku."
+msgstr "Der letzte Trupp geht hinauf und kommt nicht mehr herunter. Ihre versteckten Steine sind noch da draußen, und einer wartet auf Kozaku."
+
+msgid "The last guides go back to showing people the way, for tips."
+msgstr "Die letzten Führer zeigen den Leuten wieder den Weg, gegen Trinkgeld."
+
+msgid "The last of the first Fallen Tree are caught or revived into debt."
+msgstr "Die Letzten des ersten Fallen Tree werden gefasst oder in Schulden wiederbelebt."
+
+msgid "The last of them walk into Bahyum Castle on a bad mood day."
+msgstr "Die Letzten von ihnen gehen an einem Tag mit schlechter Laune in die Burg Bahyum."
+
+msgid "The last subgroup stops pretending to be a group."
+msgstr "Die letzte Untergruppe hört auf, so zu tun, als wäre sie eine Gruppe."
+
+msgid "The last town you lent in has a battalion in its square and a new leader in its hall. There's nobody left who can borrow, and nobody left who would."
+msgstr "Die letzte Stadt, in der du verliehen hast, hat ein Bataillon auf dem Platz und einen neuen Vorsteher im Rathaus. Es ist niemand mehr da, der leihen kann, und niemand, der es wollte."
+
+msgid "The Lenders"
+msgstr "The Lenders"
+
+msgid "The letters for this language couldn't be downloaded"
+msgstr "Die Buchstaben für diese Sprache konnten nicht geladen werden"
+
+msgid "The loan from Forway has grown past anything it was. Forway called the debt in: {money}."
+msgstr "Der Kredit von Forway ist über alles hinausgewachsen, was er je war. Forway hat die Schuld eingefordert: {money}."
+
+msgid "The loan from Forway has grown past anything it was. You owe {money}. Until it's paid, Forway takes nine tenths of everything you earn. If any of it is still owed after the next council, the house is finished, and it's a final end."
+msgstr "Der Kredit von Forway ist über alles hinausgewachsen, was er je war. Du schuldest {money}. Bis das bezahlt ist, nimmt Forway neun Zehntel von allem, was du verdienst. Ist nach dem nächsten Rat noch etwas offen, ist das Haus am Ende, und zwar endgültig."
+
+msgid "The most money, if you chase it. Four in ten don't pay on the day."
+msgstr "Das meiste Geld, wenn du ihm nachjagst. Vier von zehn zahlen nicht am Tag."
+
+msgid "The name moves toward the terms you lend on, and it decides who will back the next heir. It's worth {times} times the first one's: every loan is that much bigger. The next heir gets {next}."
+msgstr "Der Name nähert sich den Bedingungen an, zu denen du verleihst, und er entscheidet, wer den nächsten Erben unterstützt. Er ist {times}-mal so viel wert wie der erste: Um so viel größer ist jeder Kredit. Der nächste Erbe bekommt {next}."
+
+msgid "The new game ends here."
+msgstr "Das neue Spiel endet hier."
+
+msgid "The next heir inherits a tenth more of everything."
+msgstr "Der nächste Erbe erbt von allem ein Zehntel mehr."
+
+msgid "The next heir inherits a tenth more."
+msgstr "Der nächste Erbe erbt ein Zehntel mehr."
+
+msgid "The old bandit gang is long gone after a war with its own children. The guilds that descend from it run Flatland and pick who sits in the embassy."
+msgstr "Die alte Banditenbande ist nach einem Krieg mit ihren eigenen Kindern längst verschwunden. Die Gilden, die von ihr abstammen, regieren Flatland und bestimmen, wer in der Botschaft sitzt."
+
+msgid "The one who comes after you has opinions, and has started to say them at dinner."
+msgstr "Wer nach dir kommt, hat eine Meinung und sagt sie neuerdings beim Abendessen."
+
+msgid "The only heist by the original Beer Balls: fat men in Tolerideme after beer money, caught on the spot."
+msgstr "Der einzige Raubzug der ursprünglichen Beer Balls: fette Kerle in Tolerideme, die Geld für Bier wollten, auf der Stelle erwischt."
+
+msgid "The other lender"
+msgstr "Der andere Verleiher"
+
+msgid "The other lender buys a late loan"
+msgstr "Der andere Verleiher kauft einen überfälligen Kredit"
+
+msgid "The palace still has a bench free. Merchants on it hear things a year early."
+msgstr "Im Palast ist noch eine Bank frei. Händler, die dort sitzen, erfahren alles ein Jahr früher."
+
+msgid "The peak as Pussy Power, with dog tags and an insignia on the right arm."
+msgstr "Der Höhepunkt als Pussy Power, mit Erkennungsmarken und einem Abzeichen am rechten Arm."
+
+msgid "The pharaoh's word is absolute. A decree can cancel a batch of your loans."
+msgstr "Das Wort des Pharaos ist absolut. Ein Erlass kann einen ganzen Schwung deiner Kredite streichen."
+
+msgid "The pharaoh's word: some of your loans never existed."
+msgstr "Das Wort des Pharaos: Einige deiner Kredite hat es nie gegeben."
+
+msgid "The present day"
+msgstr "Die Gegenwart"
+
+msgid "The press is stuck again"
+msgstr "Die Presse klemmt schon wieder"
+
+msgid "The price of everything"
+msgstr "Der Preis von allem"
+
+msgid "The printers can't make contracts until somebody pays for a new roller."
+msgstr "Die Drucker können keine Verträge machen, bis jemand eine neue Walze bezahlt."
+
+msgid "The Prosperity Treaty. Forway is founded, with embassies, adventurers and one currency."
+msgstr "Der Wohlstandsvertrag. Forway wird gegründet, mit Botschaften, Abenteurern und einer einzigen Währung."
+
+msgid "The question of the year lands in the book"
+msgstr "Die Frage des Jahres landet im Buch"
+
+msgid "The quickest money of any backer."
+msgstr "Das schnellste Geld aller Unterstützer."
+
+msgid "The research pays off. Some of their members are far older than they should be."
+msgstr "Die Forschung zahlt sich aus. Einige ihrer Mitglieder sind viel älter, als sie sein dürften."
+
+msgid "The richest people in Forway, slow to act and extremely precise. Flatland's bandit guilds fold into them."
+msgstr "Die reichsten Leute in Forway, langsam im Handeln und äußerst präzise. Flatlands Banditengilden gehen in ihnen auf."
+
+msgid "The road is mud"
+msgstr "Die Straße ist Schlamm"
+
+msgid "The shop is boarded up. The whole street saw it."
+msgstr "Der Laden ist vernagelt. Die ganze Straße hat es gesehen."
+
+msgid "The steward decides for you"
+msgstr "Der Verwalter entscheidet für dich"
+
+msgid "The steward holds this council in {n} s."
+msgstr "Der Verwalter hält diesen Rat in {n} s ab."
+
+msgid "The three sisters come to Tolerideme and turn it into farmland over the next sixty years."
+msgstr "Die drei Schwestern kommen nach Tolerideme und machen es in den nächsten sechzig Jahren zu Ackerland."
+
+msgid "The towns bled dry"
+msgstr "Die Städte sind ausgeblutet"
+
+msgid "The trade grants are renewed"
+msgstr "Die Handelsrechte werden erneuert"
+
+msgid "The trees walked over two of your borrowers. The guild says it wasn't on purpose."
+msgstr "Die Bäume sind über zwei deiner Schuldner gelaufen. Die Gilde sagt, es war keine Absicht."
+
+msgid "The triangle way"
+msgstr "Auf Triangle-Art"
+
+msgid "The trusted house"
+msgstr "Das Haus des Vertrauens"
+
+msgid "The uprising fails. A desert nobody can cross starves the people holding it first, and Gandew and Forway take the towers back one by one."
+msgstr "Der Aufstand scheitert. Eine Wüste, die niemand durchqueren kann, hungert zuerst die aus, die sie halten, und Gandew und Forway holen sich die Türme einen nach dem anderen zurück."
+
+msgid "The uprising won, and it pays its debts: many times over."
+msgstr "Der Aufstand hat gewonnen und bezahlt seine Schulden: um ein Vielfaches."
+
+msgid "The uprising. They put out the tower fires and hold the whole Gandew region hostage: nobody crosses the desert until it separates from Forway."
+msgstr "Der Aufstand. Sie löschen die Turmfeuer und nehmen die ganze Region Gandew als Geisel: Niemand durchquert die Wüste, bis sie sich von Forway abspaltet."
+
+msgid "The uprising. Tolerideme gets its Farm Leader and its Alcohol Leader."
+msgstr "Der Aufstand. Tolerideme bekommt seinen Farm Leader und seinen Alcohol Leader."
+
+msgid "The villages became a kingdom through the treaty, as an exchange of favors. Leaders and governor keep each other in check, and Deltacross votes by the back door."
+msgstr "Die Dörfer wurden durch den Vertrag zu einem Königreich, als Austausch von Gefälligkeiten. Dorfvorsteher und Gouverneur halten sich gegenseitig in Schach, und Deltacross stimmt durch die Hintertür mit ab."
+
+msgid "The Walking Heart stone, then every road between Forway and Sanbi."
+msgstr "Der Walking-Heart-Stein, dann jede Straße zwischen Forway und Sanbi."
+
+msgid "The wells are low"
+msgstr "Die Brunnen stehen tief"
+
+msgid "The whole south of the map, Sundeath included, and into Forway. 2 Dark-Red and 17+ Bright-Red."
+msgstr "Der ganze Süden der Karte, Sundeath eingeschlossen, und bis nach Forway. 2 Dark-Red und über 17 Bright-Red."
+
+msgid "The wilds between Forway and Sanbi and the Lishin Ruins. The present den is not the first."
+msgstr "Die Wildnis zwischen Forway und Sanbi und die Lishin-Ruinen. Das heutige Versteck ist nicht das erste."
+
+msgid "The world is as it was. Only the book is different."
+msgstr "Die Welt ist, wie sie war. Nur das Buch ist anders."
+
+msgid "The {nth} head of {house} took the chair, with {backer} behind the house."
+msgstr "Oberhaupt Nr. {n} von {house} hat auf dem Stuhl Platz genommen. Hinter dem Haus: {backer}."
+
+msgid "Their best years. Every farm that burns is replaced by two."
+msgstr "Ihre besten Jahre. Jede Farm, die brennt, wird durch zwei ersetzt."
+
+msgid "Their best years: Flatland, Sundeath and the roads into Forway."
+msgstr "Ihre besten Jahre: Flatland, Sundeath und die Straßen nach Forway."
+
+msgid "Their grandchildren join the embassy, so the protection fades each generation."
+msgstr "Ihre Enkel gehen zur Botschaft, also schwindet der Schutz mit jeder Generation."
+
+msgid "Their insignia goes up on TOP WANTED and never comes down."
+msgstr "Ihr Abzeichen kommt auf MEISTGESUCHT und verschwindet dort nie wieder."
+
+msgid "Their peak: friends in every embassy, and officials in Forway's own ranks."
+msgstr "Ihr Höhepunkt: Freunde in jeder Botschaft und Beamte in Forways eigenen Reihen."
+
+msgid "Then it was time for a council, so the clock stopped and waited for you."
+msgstr "Dann war es Zeit für einen Rat, also blieb die Uhr stehen und wartete auf dich."
+
+msgid "There is an office of yours in every region, and a clean page with your name on it in every embassy. Everyone owes you something. Nobody has noticed that it's everyone."
+msgstr "In jeder Region gibt es ein Büro von dir, und in jeder Botschaft eine saubere Seite mit deinem Namen. Jeder schuldet dir etwas. Niemandem ist aufgefallen, dass es wirklich jeder ist."
+
+msgid "There isn't enough. Forway will call in the rest, and take nine tenths of what you earn until it's paid."
+msgstr "Es reicht nicht. Forway fordert den Rest ein und nimmt neun Zehntel von dem, was du verdienst, bis er bezahlt ist."
+
+msgid "There isn't enough. You already owe from last time, so this ends the house."
+msgstr "Es reicht nicht. Du schuldest noch vom letzten Mal, also ist das Haus damit am Ende."
+
+msgid "These would have you, going by your name in {year}."
+msgstr "Diese würden dich nehmen, nach deinem Ruf im Jahr {year}."
+
+msgid "They act out of Forway, with Flatland's bandit guilds folded under them. 4 leaders and 15+ Sorenos."
+msgstr "Sie agieren von Forway aus, mit Flatlands Banditengilden unter sich. 4 Anführer und über 15 Sorenos."
+
+msgid "They buy Flatland's bandit guilds instead of fighting them."
+msgstr "Sie kaufen Flatlands Banditengilden, statt sie zu bekämpfen."
+
+msgid "They buy up your late borrowers unless you get there first."
+msgstr "Sie kaufen deine überfälligen Schuldner auf, wenn du nicht schneller bist."
+
+msgid "They call in favors you can't refuse. From about 1220 they work in the open, so everyone knows whose money you use."
+msgstr "Sie fordern Gefallen ein, die du nicht ablehnen kannst. Ab etwa 1220 arbeiten sie ganz offen, also weiß jeder, wessen Geld du benutzt."
+
+msgid "They can't pay for another month."
+msgstr "Einen weiteren Monat können sie nicht bezahlen."
+
+msgid "They clear rival bandits and collect at once, across the widest area of any faction."
+msgstr "Sie räumen rivalisierende Banditen weg und treiben sofort ein, im größten Gebiet aller Fraktionen."
+
+msgid "They distrust outsiders. Every office you open off the island costs much more."
+msgstr "Sie misstrauen Außenstehenden. Jedes Büro, das du abseits der Insel eröffnest, kostet viel mehr."
+
+msgid "They have a quest, a map, and no money for rope. They offer you a part of whatever is at the end of it."
+msgstr "Sie haben einen Auftrag, eine Karte und kein Geld für ein Seil. Sie bieten dir einen Teil von dem, was am Ende wartet."
+
+msgid "They have your secrets too, and their price keeps rising. Stop paying and they hand Forway the proof."
+msgstr "Sie haben auch deine Geheimnisse, und ihr Preis steigt immer weiter. Hör auf zu zahlen, und sie geben Forway die Beweise."
+
+msgid "They hit Manhia's circus caravan near Deltacross and free everyone in it, Perderhora included."
+msgstr "Sie überfallen Manhias Zirkuskarawane bei Deltacross und befreien alle darin, Perderhora eingeschlossen."
+
+msgid "They hold every crossing between Endlessfog, Tastyleaf and Triangle."
+msgstr "Sie halten jede Überfahrt zwischen Endlessfog, Tastyleaf und Triangle."
+
+msgid "They leave Forway for good, or so everyone thinks."
+msgstr "Sie verlassen Forway für immer, jedenfalls glauben das alle."
+
+msgid "They punish innocent people too, and that ire is yours."
+msgstr "Sie bestrafen auch Unschuldige, und dieser Zorn trifft dich."
+
+msgid "They reach Sundeath, where guilty until proven innocent is already the law, and find half a city that agrees with them."
+msgstr "Sie erreichen Sundeath, wo „schuldig bis zum Beweis der Unschuld“ schon Gesetz ist, und finden eine halbe Stadt, die ihnen zustimmt."
+
+msgid "They register as an ordinary guild and stop being a faction."
+msgstr "Sie melden sich als gewöhnliche Gilde an und sind keine Fraktion mehr."
+
+msgid "They sent a battalion"
+msgstr "Sie haben ein Bataillon geschickt"
+
+msgid "They set the rate, and they can read your book too."
+msgstr "Sie legen den Zins fest, und sie können auch in deinem Buch lesen."
+
+msgid "They stop hiding. What they did in the dark they now do through contracts, and TOP WANTED quietly loses their insignia."
+msgstr "Sie hören auf, sich zu verstecken. Was sie im Dunkeln taten, tun sie jetzt per Vertrag, und von MEISTGESUCHT verschwindet still ihr Abzeichen."
+
+msgid "They take a cut of every collection, and it grows with your success."
+msgstr "Sie nehmen sich einen Anteil von allem Eingetriebenen, und er wächst mit deinem Erfolg."
+
+msgid "They take over the villages on the island too, mostly by being the only ones who answer the door."
+msgstr "Sie übernehmen auch die Dörfer auf der Insel, vor allem, weil sie die Einzigen sind, die die Tür aufmachen."
+
+msgid "They wrote a song about you"
+msgstr "Sie haben ein Lied über dich geschrieben"
+
+msgid "They'd never borrow from anyone your backer knows."
+msgstr "Von den Bekannten deines Unterstützers würden sie nie etwas leihen."
+
+msgid "They're ignored and have no money. Everything has to come from your own pocket."
+msgstr "Sie werden ignoriert und haben kein Geld. Alles muss aus deiner eigenen Tasche kommen."
+
+msgid "They're on Forway's kill-on-sight list, so helping them raises your Forway bill."
+msgstr "Sie stehen auf Forways Liste der Leute, die bei Sichtkontakt getötet werden, also macht jede Hilfe deine Forway-Rechnung höher."
+
+msgid "They've turned on you. The bonus is gone."
+msgstr "Sie haben sich gegen dich gewandt. Der Bonus ist weg."
+
+msgid "They've written it down, in three copies, with a very good argument on page two."
+msgstr "Sie haben es aufgeschrieben, in drei Ausfertigungen, mit einem sehr guten Argument auf Seite zwei."
+
+msgid "Things snowball"
+msgstr "Wie ein Schneeball"
+
+msgid "This is final, but every save you made is still there."
+msgstr "Das ist endgültig, aber alle deine Spielstände sind noch da."
+
+msgid "This save can't be opened"
+msgstr "Dieser Spielstand lässt sich nicht öffnen"
+
+msgid "Threaten a family once and they turn on you for the rest of that generation."
+msgstr "Bedroh eine Familie ein einziges Mal, und sie wenden sich für den Rest dieser Generation gegen dich."
+
+msgid "Three guilds have controlled Triangle City since the Greed Period. Forway gave up some of its power there to avoid a massacre."
+msgstr "Drei Gilden kontrollieren Triangle City seit der Gier-Periode. Forway gab dort einen Teil seiner Macht auf, um ein Massaker zu vermeiden."
+
+msgid "Three nari stone caches robbed, worth tens of Sapphires. One thief bleeds on the floor and is identified."
+msgstr "Drei Lager mit Nari-Steinen ausgeraubt, Dutzende Sapphires wert. Ein Dieb blutet auf den Boden und wird identifiziert."
+
+msgid "Three of the four authorities have signed for your exile to Hifuna. The next signature ends the house, and it's a final end. Bring the ire under {n} in every region before the next gathering: lend fairly, forgive, or pay a bribe at the council."
+msgstr "Drei der vier Autoritäten haben für deine Verbannung nach Hifuna unterschrieben. Die nächste Unterschrift beendet das Haus, und zwar endgültig. Bring den Zorn vor der nächsten Versammlung in jeder Region unter {n}: Verleih fair, erlass Schulden oder zahl beim Rat Bestechungsgeld."
+
+msgid "Three regions report the same thing in three different handwritings. People will borrow for water."
+msgstr "Drei Regionen melden dasselbe in drei verschiedenen Handschriften. Die Leute werden sich Geld für Wasser leihen."
+
+msgid "Three Sapphire adventurers swear to finish what the courtroom scientists started."
+msgstr "Drei Sapphire-Abenteurer schwören, zu beenden, was die Hofwissenschaftler angefangen haben."
+
+msgid "{time} went by, and the house earned {money}."
+msgstr "Vergangene Zeit: {time}. Das Haus hat {money} verdient."
+
+msgid "{title}: {text}"
+msgstr "{title}: {text}"
+
+msgid "Tobame"
+msgstr "Tobame"
+
+msgid "Tocame"
+msgstr "Tocame"
+
+msgid "Todame"
+msgstr "Todame"
+
+msgid "Tofame"
+msgstr "Tofame"
+
+msgid "Togame"
+msgstr "Togame"
+
+msgid "Tohame"
+msgstr "Tohame"
+
+msgid "Tojame"
+msgstr "Tojame"
+
+msgid "Tolame"
+msgstr "Tolame"
+
+msgid "Tolerideme farm villages"
+msgstr "Bauerndörfer von Tolerideme"
+
+msgid "Tolerideme Region"
+msgstr "Region Tolerideme"
+
+msgid "Tolerideme's brewers against the alcohol tax, which pays for a war against Bahyum."
+msgstr "Toleridemes Brauer gegen die Alkoholsteuer, die einen Krieg gegen Bahyum bezahlt."
+
+msgid "Tolerideme's new farms push into the trees. A guild forms to kill the Wood People that fight back, and it is good at it."
+msgstr "Toleridemes neue Höfe rücken in die Wälder vor. Eine Gilde entsteht, um die Wood People zu töten, die sich wehren, und sie ist gut darin."
+
+msgid "Tomame"
+msgstr "Tomame"
+
+msgid "Toname"
+msgstr "Toname"
+
+msgid "Topame"
+msgstr "Topame"
+
+msgid "Torame"
+msgstr "Torame"
+
+msgid "Tosame"
+msgstr "Tosame"
+
+msgid "Totame"
+msgstr "Totame"
+
+msgid "Town"
+msgstr "Stadt"
+
+msgid "Towns are 10% quicker to borrow this year."
+msgstr "Städte leihen dieses Jahr 10 % schneller."
+
+msgid "Towns doing well"
+msgstr "Städte, denen es gut geht"
+
+msgid "Towns grow loyal a third faster."
+msgstr "Städte werden um ein Drittel schneller treu."
+
+msgid "Towns grow loyal. A little ire goes away."
+msgstr "Städte werden treuer. Ein wenig Zorn verschwindet."
+
+msgid "Towns grow loyal. Thieves look too: a twentieth of your money goes missing."
+msgstr "Städte werden treuer. Diebe schauen auch: Ein Zwanzigstel deines Geldes verschwindet."
+
+msgid "Towns grow very loyal."
+msgstr "Städte werden sehr treu."
+
+msgid "Towns sink into debt 15% slower."
+msgstr "Städte verschulden sich 15 % langsamer."
+
+msgid "Towns that hear them trust you, and your ire drops fast."
+msgstr "Städte, die sie hören, vertrauen dir, und dein Zorn sinkt schnell."
+
+msgid "{town} owed half of what it earns. Forway sent a battalion, and your office there is gone."
+msgstr "{town} schuldete die Hälfte dessen, was es verdient. Forway hat ein Bataillon geschickt, und dein Büro dort ist weg."
+
+msgid "Traditions"
+msgstr "Traditionen"
+
+msgid "Translated by AI from Deovandski's original English."
+msgstr "Von KI aus Deovandskis englischem Original übersetzt."
+
+msgid "Triangle"
+msgstr "Triangle"
+
+msgid "Triangle City's underbelly. 3 Trianglers and 30+ Lovers."
+msgstr "Die Unterwelt von Triangle City. 3 Trianglers und über 30 Lovers."
+
+msgid "Tried to stay out of the treaty, and kept its own ruler and its presumption of guilt. Trades at home price in both the Freeish and Gandew regions."
+msgstr "Wollte sich aus dem Vertrag heraushalten und behielt den eigenen Herrscher und die Schuldvermutung. Handelt in den Regionen Freeish und Gandew zum Heimatpreis."
+
+msgid "Trust"
+msgstr "Vertrauen"
+
+msgid "Two gates"
+msgstr "Zwei Tore"
+
+msgid "Two pearls, please"
+msgstr "Zwei Pearls, bitte"
+
+msgid "up to {n}"
+msgstr "bis zu {n}"
+
+msgid "Use the quiet"
+msgstr "Die Ruhe nutzen"
+
+msgid "Version {version}. The world comes from HusbandOutWorld and Vraki Atlas."
+msgstr "Version {version}. Die Welt kommt aus HusbandOutWorld und Vraki Atlas."
+
+msgid "Vigilantes across the whole south. Guilty until proven innocent."
+msgstr "Selbstjustiz im ganzen Süden. Schuldig bis zum Beweis der Unschuld."
+
+msgid "Village in the {region}"
+msgstr "Dorf, {region}"
+
+msgid "Villagers who keep bartering."
+msgstr "Dorfleute, die weiter tauschen."
+
+msgid "Walk around it"
+msgstr "Drumherum gehen"
+
+msgid "War chest"
+msgstr "Kriegskasse"
+
+msgid "Wasn't us"
+msgstr "Das waren wir nicht"
+
+msgid "Waterfall"
+msgstr "Waterfall"
+
+msgid "We know things"
+msgstr "Wir wissen Dinge"
+
+msgid "What did the family learn?"
+msgstr "Was hat die Familie gelernt?"
+
+msgid "What the heir wants"
+msgstr "Was der Erbe will"
+
+msgid "What's it called?"
+msgstr "Wie heißt es?"
+
+msgid "When they win, every loan to them pays back many times over."
+msgstr "Wenn sie gewinnen, zahlt sich jeder Kredit an sie um ein Vielfaches aus."
+
+msgid "Where the house grows next"
+msgstr "Wo das Haus als Nächstes wächst"
+
+msgid "While honest: villages near Tolerideme repay faster."
+msgstr "Solange sie ehrlich ist: Dörfer nahe Tolerideme zahlen schneller zurück."
+
+msgid "While you were away"
+msgstr "Während du weg warst"
+
+msgid "Who stands behind it, for the first thirty years?"
+msgstr "Wer steht dahinter, die ersten dreißig Jahre lang?"
+
+msgid "Who stands behind the house?"
+msgstr "Wer steht hinter dem Haus?"
+
+msgid "Who's here in {year}"
+msgstr "Wer {year} hier ist"
+
+msgid "Whole villages are born owing them. Hidden Soreno prefers to dine with them than to fight them."
+msgstr "Ganze Dörfer werden mit Schulden bei ihnen geboren. Hidden Soreno isst lieber mit ihnen zu Abend, als sie zu bekämpfen."
+
+msgid "Winga Beak"
+msgstr "Winga Beak"
+
+msgid "Wingarest"
+msgstr "Wingarest"
+
+msgid "Wish them luck"
+msgstr "Ihnen Glück wünschen"
+
+msgid "With the deal signed they pull back from the rest of the island and keep to the city."
+msgstr "Nach der Vereinbarung ziehen sie sich vom Rest der Insel zurück und bleiben in der Stadt."
+
+msgid "Without Kozaku there are no Blue Wozens."
+msgstr "Ohne Kozaku gibt es keine Blue Wozens."
+
+msgid "Wood People"
+msgstr "Wood People"
+
+msgid "Wood People (the guild)"
+msgstr "Wood People (die Gilde)"
+
+msgid "Word is bond"
+msgstr "Ein Wort, ein Wort"
+
+msgid "Wozefaries and Sorefaries whose families were hunted here learn the towers better than anyone."
+msgstr "Wozefaries und Sorefaries, deren Familien hier gejagt wurden, lernen die Türme besser kennen als jeder andere."
+
+msgid "Write by hand"
+msgstr "Von Hand schreiben"
+
+msgid "You answer a letter"
+msgstr "Du beantwortest einen Brief"
+
+msgid "You collect one loan"
+msgstr "Du kassierst einen Kredit"
+
+msgid "You collect several at once"
+msgstr "Du kassierst mehrere auf einmal"
+
+msgid "You come back to a house that worked without you"
+msgstr "Du kommst zu einem Haus zurück, das ohne dich gearbeitet hat"
+
+msgid "You cross the desert for free, and rivals pay or stay out."
+msgstr "Du durchquerst die Wüste gratis, und Rivalen zahlen oder bleiben draußen."
+
+msgid "You don't choose when they turn. After that, the trees sometimes flatten your own borrowers."
+msgstr "Du bestimmst nicht, wann sie kippt. Danach walzen die Bäume manchmal deine eigenen Schuldner platt."
+
+msgid "You draw 15% less ire."
+msgstr "Du ziehst 15 % weniger Zorn auf dich."
+
+msgid "You earn 20% more while you're away."
+msgstr "Du verdienst 20 % mehr, während du weg bist."
+
+msgid "You forgive a loan"
+msgstr "Du erlässt einen Kredit"
+
+msgid "You got rich slowly, and people are glad you did. In most towns where you have an office, the shops are taller than it is."
+msgstr "Du bist langsam reich geworden, und die Leute freuen sich darüber. In den meisten Städten, in denen du ein Büro hast, sind die Läden höher als das Büro."
+
+msgid "You have an office here."
+msgstr "Du hast hier ein Büro."
+
+msgid "You hire a clerk"
+msgstr "Du stellst einen Schreiber ein"
+
+msgid "You knock on the door"
+msgstr "Du klopfst an die Tür"
+
+msgid "You lend"
+msgstr "Du verleihst"
+
+msgid "You owe Forway"
+msgstr "Du schuldest Forway"
+
+msgid "You owe {money}. It takes nine tenths of everything you earn until it's paid. If any is left after the next council, the house is finished."
+msgstr "Du schuldest {money}. Forway nimmt neun Zehntel von allem, was du verdienst, bis das bezahlt ist. Ist nach dem nächsten Rat noch etwas übrig, ist das Haus am Ende."
+
+msgid "You run a guild that lends money. It's the year {year}. Loans run for thirty days, and a day is a second."
+msgstr "Du führst eine Gilde, die Geld verleiht. Es ist das Jahr {year}. Kredite laufen dreißig Tage, und ein Tag ist eine Sekunde."
+
+msgid "You sell another month"
+msgstr "Du verkaufst noch einen Monat"
+
+msgid "You signed for a loan of {money} from Forway. It takes {n}% of what you earn until it's paid."
+msgstr "Du hast einen Kredit über {money} von Forway unterschrieben. Forway nimmt {n} % von dem, was du verdienst, bis er bezahlt ist."
+
+msgid "You take the shop, and it's boarded up"
+msgstr "Du nimmst den Laden, und er wird vernagelt"
+
+msgid "You threatened a family, and your backers heard. They've turned on you."
+msgstr "Du hast eine Familie bedroht, und deine Unterstützer haben davon gehört. Sie haben sich gegen dich gewandt."
+
+msgid "You win the case and lose the room. Ire goes up."
+msgstr "Du gewinnst den Fall und verlierst den Saal. Der Zorn steigt."
+
+msgid "You're invited. It's not clear if that's because they like you or because they owe you."
+msgstr "Du hast eine Einladung. Es ist nicht klar, ob sie dich mögen oder dir nur Geld schulden."
+
+msgid "Your backer only allows fair and neutral terms."
+msgstr "Dein Unterstützer erlaubt nur faire und neutrale Bedingungen."
+
+msgid "Your backer only allows fair and shark terms."
+msgstr "Dein Unterstützer erlaubt nur faire und Kredithai-Bedingungen."
+
+msgid "Your backer only allows fair terms."
+msgstr "Dein Unterstützer erlaubt nur faire Bedingungen."
+
+msgid "Your backer only allows neutral and shark terms."
+msgstr "Dein Unterstützer erlaubt nur neutrale und Kredithai-Bedingungen."
+
+msgid "Your backer only allows neutral terms."
+msgstr "Dein Unterstützer erlaubt nur neutrale Bedingungen."
+
+msgid "Your backer only allows shark terms."
+msgstr "Dein Unterstützer erlaubt nur Kredithai-Bedingungen."
+
+msgid "Your backer's people live here, so loans are {share} bigger."
+msgstr "Hier leben die Leute deines Unterstützers, also sind die Kredite {share} größer."
+
+msgid "Your backers are gone, and so is your place at the table."
+msgstr "Deine Unterstützer sind weg, und dein Platz am Tisch auch."
+
+msgid "Your best people sometimes disappear without a trace, and a proven link to them counts as plotting."
+msgstr "Deine besten Leute verschwinden manchmal spurlos, und eine nachgewiesene Verbindung zu ihnen gilt als Verschwörung."
+
+msgid "Your borrowers have begun to send their children to you with their first pearl, to keep it safe."
+msgstr "Deine Schuldner schicken jetzt ihre Kinder mit ihrem ersten Pearl zu dir, damit du ihn sicher aufbewahrst."
+
+msgid "Your friend at the embassy has a new desk, closer to the window, and to the bills."
+msgstr "Dein Freund in der Botschaft hat einen neuen Schreibtisch, näher am Fenster und an den Rechnungen."
+
+msgid "Your Sanbi borrowers pay the toll too, so more of them fall behind."
+msgstr "Auch deine Schuldner in Sanbi zahlen den Zoll, also geraten mehr von ihnen in Rückstand."

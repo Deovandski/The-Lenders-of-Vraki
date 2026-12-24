@@ -9,19 +9,19 @@
 	"offer_at": 90,
 	"languages": [
 		{"id": "en", "locale": "en", "name": "English", "font": "", "plural": "nplurals=2; plural=(n != 1);", "decimal": ".", "thousands": ",", "gap": " ", "done": 100},
-		{"id": "zh", "locale": "zh_CN", "name": "中文（简体）", "font": "noto_sans_sc.ttf", "plural": "nplurals=1; plural=0;", "decimal": ".", "thousands": ",", "gap": "", "done": 0},
-		{"id": "ja", "locale": "ja", "name": "日本語", "font": "noto_sans_jp.ttf", "plural": "nplurals=1; plural=0;", "decimal": ".", "thousands": ",", "gap": "", "done": 0},
-		{"id": "pt", "locale": "pt_BR", "name": "Português (Brasil)", "font": "", "plural": "nplurals=2; plural=(n > 1);", "decimal": ",", "thousands": ".", "gap": " ", "done": 0},
-		{"id": "es", "locale": "es_ES", "name": "Español (España)", "font": "", "plural": "nplurals=2; plural=(n != 1);", "decimal": ",", "thousands": ".", "gap": " ", "done": 0},
-		{"id": "ar", "locale": "ar", "name": "العربية", "font": "noto_sans_arabic.ttf", "plural": "nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);", "decimal": ".", "thousands": ",", "gap": " ", "done": 0},
-		{"id": "ko", "locale": "ko", "name": "한국어", "font": "noto_sans_kr.ttf", "plural": "nplurals=1; plural=0;", "decimal": ".", "thousands": ",", "gap": " ", "done": 0},
-		{"id": "ms", "locale": "ms", "name": "Bahasa Melayu", "font": "", "plural": "nplurals=1; plural=0;", "decimal": ".", "thousands": ",", "gap": " ", "done": 0},
-		{"id": "th", "locale": "th", "name": "ไทย", "font": "noto_sans_thai.ttf", "plural": "nplurals=1; plural=0;", "decimal": ".", "thousands": ",", "gap": " ", "done": 0},
-		{"id": "de", "locale": "de", "name": "Deutsch", "font": "", "plural": "nplurals=2; plural=(n != 1);", "decimal": ",", "thousands": ".", "gap": " ", "done": 0},
-		{"id": "vi", "locale": "vi", "name": "Tiếng Việt", "font": "", "plural": "nplurals=1; plural=0;", "decimal": ",", "thousands": ".", "gap": " ", "done": 0},
-		{"id": "it", "locale": "it", "name": "Italiano", "font": "", "plural": "nplurals=2; plural=(n != 1);", "decimal": ",", "thousands": ".", "gap": " ", "done": 0},
-		{"id": "fr", "locale": "fr", "name": "Français", "font": "", "plural": "nplurals=2; plural=(n > 1);", "decimal": ",", "thousands": "\u00a0", "gap": " ", "done": 0},
-		{"id": "hi", "locale": "hi", "name": "हिन्दी", "font": "noto_sans_devanagari.ttf", "plural": "nplurals=2; plural=(n != 1);", "decimal": ".", "thousands": ",", "gap": " ", "done": 0},
-		{"id": "id", "locale": "id", "name": "Bahasa Indonesia", "font": "", "plural": "nplurals=1; plural=0;", "decimal": ",", "thousands": ".", "gap": " ", "done": 0}
+		{"id": "zh", "locale": "zh_CN", "name": "中文（简体）", "font": "noto_sans_sc.ttf", "plural": "nplurals=1; plural=0;", "decimal": ".", "thousands": ",", "gap": "", "done": 100},
+		{"id": "ja", "locale": "ja", "name": "日本語", "font": "noto_sans_jp.ttf", "plural": "nplurals=1; plural=0;", "decimal": ".", "thousands": ",", "gap": "", "done": 100},
+		{"id": "pt", "locale": "pt_BR", "name": "Português (Brasil)", "font": "", "plural": "nplurals=2; plural=(n > 1);", "decimal": ",", "thousands": ".", "gap": " ", "done": 100},
+		{"id": "es", "locale": "es_ES", "name": "Español (España)", "font": "", "plural": "nplurals=2; plural=(n != 1);", "decimal": ",", "thousands": ".", "gap": " ", "done": 100},
+		{"id": "ar", "locale": "ar", "name": "العربية", "font": "noto_sans_arabic.ttf", "plural": "nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);", "decimal": ".", "thousands": ",", "gap": " ", "done": 100},
+		{"id": "ko", "locale": "ko", "name": "한국어", "font": "noto_sans_kr.ttf", "plural": "nplurals=1; plural=0;", "decimal": ".", "thousands": ",", "gap": " ", "done": 100},
+		{"id": "ms", "locale": "ms", "name": "Bahasa Melayu", "font": "", "plural": "nplurals=1; plural=0;", "decimal": ".", "thousands": ",", "gap": " ", "done": 100},
+		{"id": "th", "locale": "th", "name": "ไทย", "font": "noto_sans_thai.ttf", "plural": "nplurals=1; plural=0;", "decimal": ".", "thousands": ",", "gap": " ", "done": 100},
+		{"id": "de", "locale": "de", "name": "Deutsch", "font": "", "plural": "nplurals=2; plural=(n != 1);", "decimal": ",", "thousands": ".", "gap": " ", "done": 100},
+		{"id": "vi", "locale": "vi", "name": "Tiếng Việt", "font": "", "plural": "nplurals=1; plural=0;", "decimal": ",", "thousands": ".", "gap": " ", "done": 100},
+		{"id": "it", "locale": "it", "name": "Italiano", "font": "", "plural": "nplurals=2; plural=(n != 1);", "decimal": ",", "thousands": ".", "gap": " ", "done": 100},
+		{"id": "fr", "locale": "fr", "name": "Français", "font": "", "plural": "nplurals=2; plural=(n > 1);", "decimal": ",", "thousands": "\u00a0", "gap": " ", "done": 100},
+		{"id": "hi", "locale": "hi", "name": "हिन्दी", "font": "noto_sans_devanagari.ttf", "plural": "nplurals=2; plural=(n != 1);", "decimal": ".", "thousands": ",", "gap": " ", "done": 100},
+		{"id": "id", "locale": "id", "name": "Bahasa Indonesia", "font": "", "plural": "nplurals=1; plural=0;", "decimal": ",", "thousands": ".", "gap": " ", "done": 100}
 	]
 }

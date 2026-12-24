@@ -1,0 +1,2645 @@
+# The Lenders of Vraki in 中文（简体）. Written by tools/game-i18n.ts: translate with its todo and apply.
+msgid ""
+msgstr ""
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "50+ members in subgroups, wherever Black Magina, the Blue Wozens, Hidden Soreno, the Triangle Lovers and the Wood People are."
+msgstr "50 多名成员分成小组，布莱克玛吉纳、布卢沃增斯、希登索雷诺、特赖安格尔洛弗斯和伍德皮普尔在哪儿，她们就在哪儿。"
+
+msgid "A bad year for gyut"
+msgstr "久特的坏年头"
+
+msgid "A bandit leader built Flatland into the biggest village of the oasis. His gang's descendants run it through guilds, and punish anyone who talks badly about them."
+msgstr "一个强盗头子把弗拉特兰建成了绿洲最大的村庄。他那帮人的后代通过公会管着这里，谁说他们坏话就惩罚谁。"
+
+msgid "A battalion closes an office for good"
+msgstr "一个营永久关闭了一间放贷所"
+
+msgid "A better office"
+msgstr "更好的放贷所"
+
+msgid "A borrower's wedding"
+msgstr "借款人的婚礼"
+
+msgid "A city representative wants to limit what a lender may ask. The vote is close, and the hallway is full of lenders."
+msgstr "一位城市代表想限制放贷人能要多少。票数很接近，走廊里挤满了放贷人。"
+
+msgid "A collector with a borrowed heart went berserk. There's no office there any more."
+msgstr "一个带着借来的心的收账人发狂了。那里再也没有放贷所了。"
+
+msgid "A contract only holds if it has near equal value for both sides. A borrower has read that sentence out loud, in court, twice."
+msgstr "契约只有在对双方价值近乎同等时才成立。有个借款人已经在法庭上把这句话大声念了两遍。"
+
+msgid "A council begins"
+msgstr "议会开始"
+
+msgid "A cut of every crossing, with no loan needed."
+msgstr "每次过路都抽成，不用放贷。"
+
+msgid "A deal is a deal"
+msgstr "说定的就是说定的"
+
+msgid "A favour was called in, in the open this time."
+msgstr "有人来讨了个人情，这次是光明正大的。"
+
+msgid "A favour was called in. You didn't ask what for."
+msgstr "有人来讨了个人情。你没问是为了什么。"
+
+msgid "A few loyal houses keep the name until nobody remembers what it was for."
+msgstr "几间忠心的馆子留着这个名字，直到没人记得它是干什么的。"
+
+msgid "A Forway quest shut one of the village offices down."
+msgstr "福威的一个任务关掉了一间村里的放贷所。"
+
+msgid "A friend at the embassy"
+msgstr "大使馆里的朋友"
+
+msgid "A gift for the right desk"
+msgstr "给对的桌子送礼"
+
+msgid "A gift for the right desk, or money to or from Forway"
+msgstr "给对的桌子送礼，或与福威之间的钱款往来"
+
+msgid "A handful of people own most of Forway. Everything is stable, and nothing moves. This is the seed of the corrosion that comes near the 2000s."
+msgstr "少数几个人拥有福威的大半。一切都很稳定，什么也不动。这就是临近 2000 年代时那场腐蚀的种子。"
+
+msgid "A hidden ending."
+msgstr "一个隐藏结局。"
+
+msgid "A house in Flatland. They start buying babies out of the desert before the Flatland guilds can catch them."
+msgstr "弗拉特兰的一间馆子。她们开始从沙漠里买下婴儿，赶在弗拉特兰的公会抓到他们之前。"
+
+msgid "A ledger in the river"
+msgstr "河里的账本"
+
+msgid "A lender in every market. The interest is the same everywhere, which people take for fairness."
+msgstr "每个市场都有一个放贷人。利息到处都一样，人们把这当成公道。"
+
+msgid "A letter opens"
+msgstr "打开一封信"
+
+msgid "A loan here is {money}."
+msgstr "这里一笔贷款是 {money}。"
+
+msgid "A loan is late"
+msgstr "一笔贷款逾期了"
+
+msgid "A loan is ready to collect"
+msgstr "一笔贷款可以收了"
+
+msgid "A new franchise opened its door without asking you."
+msgstr "一家新的加盟店开了门，没问过你。"
+
+msgid "A new house"
+msgstr "新的家族"
+
+msgid "A new office opens"
+msgstr "新的放贷所开张"
+
+msgid "A ninth section was added to the treaty: Forway now manages the goods nobody can live without. The small traders who sold them all need money, and they need it today."
+msgstr "条约加了第九条：如今福威掌管那些谁都离不开的货物。原先卖这些货的小商贩全都需要钱，而且今天就要。"
+
+msgid "A Pharaoh of Sundeath tries them under their own law. They can't prove they are innocent."
+msgstr "桑德斯的一位法老用他们自己的法律审判他们。他们证明不了自己清白。"
+
+msgid "A quarter fewer borrowers miss the day for five years."
+msgstr "五年内误期的借款人减少四分之一。"
+
+msgid "A quarter fewer borrowers miss the day."
+msgstr "误期的借款人减少四分之一。"
+
+msgid "A quiet network of village markets where a fish still buys boots."
+msgstr "一张安静的村庄集市网络，在那里一条鱼仍能换来靴子。"
+
+msgid "A raid goes wrong in Cruro, and Sanbi stops buying the drinks."
+msgstr "在克鲁罗的一次突袭出了岔子，桑比不再请喝酒了。"
+
+msgid "A rival bought a verdict against you. Two shops are theirs now, and they've closed them."
+msgstr "一个对手买了一份对你不利的判决。两家店现在归他们，而且已经被关掉了。"
+
+msgid "A rumour about the money"
+msgstr "关于钱的流言"
+
+msgid "A Sapphire for every Pearl you have"
+msgstr "你有的每个珀尔变成一个萨菲尔"
+
+msgid "A school without a roof"
+msgstr "没有屋顶的学校"
+
+msgid "A seat at the back"
+msgstr "后排的座位"
+
+msgid "A second peak, larger than 273 by their own count."
+msgstr "第二次巅峰，按她们自己的数法，超过 273 人。"
+
+msgid "A share for everyone"
+msgstr "人人有份"
+
+msgid "A small bandit group on the roads between Flatland, Sundeath and Forway, flattened by adventurers."
+msgstr "弗拉特兰、桑德斯和福威之间路上的一小伙强盗，被冒险者踏平了。"
+
+msgid "A small gift reached the right desk. People are less angry than they were this morning."
+msgstr "一份小礼物送到了对的桌上。人们不像今天早上那么生气了。"
+
+msgid "A small presence in Old Fuhrair, Fuhrair, Flatland and Forway. An urban legend to most people."
+msgstr "在旧弗莱尔、弗莱尔、弗拉特兰和福威有少量人手。对大多数人来说只是都市传说。"
+
+msgid "A small profit now, and some muttering."
+msgstr "现在小赚一笔，外加几句嘀咕。"
+
+msgid "A splinter group that got sick of Red Winga's BS and runs the houses itself."
+msgstr "受够了雷德温加那套狗屁的分裂团体，自己经营那些馆子。"
+
+msgid "A super guild of women adventurers who look out for other women and children. 273 members at their peak, 50+ now."
+msgstr "由女冒险者组成的超级公会，照看其他女人和孩子。巅峰时 273 名成员，如今 50 多名。"
+
+msgid "A teacher in Freeish reads the treaty out loud in a market. Few people there have heard it before."
+msgstr "弗里伊什的一位教师在集市上大声念出条约。那里没几个人听过。"
+
+msgid "A Tolerideme brewery buys the name. Robbing people as a Beer Ball is now a trademark problem, and Forway takes those seriously."
+msgstr "托勒里德梅的一家酿酒厂买下了这个名字。以比尔博尔斯的名义抢劫，如今成了商标问题，而福威对这种事很认真。"
+
+msgid "A traveller asks what happened to the towns you lend in. The office is very nice, the traveller says. It's the rest."
+msgstr "一个旅人问，你放贷的那些城镇出了什么事。放贷所很漂亮，旅人说。是别的地方。"
+
+msgid "A usual loan"
+msgstr "一般的贷款"
+
+msgid "A warning, or Forway calls the debt in"
+msgstr "一个警告，或福威催收债务"
+
+msgid "A widow brings a paper your grandfather signed. The debt was paid twice, by mistake."
+msgstr "一位寡妇带来一张你祖父签的纸。那笔债被误还了两次。"
+
+msgid "Achievement: {name}"
+msgstr "成就：{name}"
+
+msgid "Achievements"
+msgstr "成就"
+
+msgid "Achievements: {n} of {all}"
+msgstr "成就：{n} / {all}"
+
+msgid "Active in the year Sinoi the Fisherman is set in."
+msgstr "在 Sinoi the Fisherman 所处的年份仍在活动。"
+
+msgid "Adventurers at the door"
+msgstr "门口的冒险者"
+
+msgid "Adventurers broken by revival fees walk out and set up in Totame."
+msgstr "被复活费压垮的冒险者一走了之，在托塔梅安了家。"
+
+msgid "Adventurers flatten the village, the first big win of their trade, which would explain why they still gloat about it."
+msgstr "冒险者踏平了那个村庄，这是他们这一行的第一场大胜，大概也是他们至今还在吹嘘的原因。"
+
+msgid "All right"
+msgstr "好的"
+
+msgid "Almost every loan is repaid on time, so income while you're away is the best in the game. It jumps when the sisters arrive."
+msgstr "几乎每笔贷款都按时还清，所以你不在时的收入是全游戏最好的。三姐妹到来时，收入会猛涨。"
+
+msgid "An achievement"
+msgstr "一项成就"
+
+msgid "An auditor with a small notebook"
+msgstr "拿着小本子的审计员"
+
+msgid "An authority signed for your exile to Hifuna. That makes {n} of {need}."
+msgstr "一个权威机构签了把你流放到希富纳的命令。现在是 {need} 个里的 {n} 个。"
+
+msgid "An authority took its signature back. {n} left on the paper for your exile."
+msgstr "一个权威机构收回了签名。你的流放令上还剩 {n} 个。"
+
+msgid "An office in {town}"
+msgstr "在{town}的一间放贷所"
+
+msgid "An office opened in {town}."
+msgstr "一间放贷所在{town}开张了。"
+
+msgid "An old contract"
+msgstr "一份旧契约"
+
+msgid "An old name"
+msgstr "老字号"
+
+msgid "Another lender"
+msgstr "另一个放贷人"
+
+msgid "Another lender's book washed up. It lists everybody who can't say no."
+msgstr "另一个放贷人的账本被冲上了岸。上面列着所有不会说不的人。"
+
+msgid "Another month"
+msgstr "再宽限一个月"
+
+msgid "Another page, or a card opens"
+msgstr "打开另一页或一张卡片"
+
+msgid "Any button that has no sound of its own"
+msgstr "没有专属声音的任何按钮"
+
+msgid "Arukia is working inside Sanbi Castle for them."
+msgstr "阿露琪娅正在桑比城堡里为他们工作。"
+
+msgid "At every gathering, in Paulin, there's a small question for the house. It waits here until the next one."
+msgstr "每次聚会，在保林月，都有一个小问题要家族回答。它会在这里等到下一次。"
+
+msgid "At half of what the town earns, Forway sends a battalion and your office is gone. Lend on fairer terms until this falls."
+msgstr "达到城镇收入的一半时，福威就会派来一个营，你的放贷所也没了。用更公道的条件放贷，直到它降下来。"
+
+msgid "At its widest. Forway fines them, and they pay the fine in fish."
+msgstr "最广的时候。福威罚他们的款，他们用鱼交罚款。"
+
+msgid "At its worst, with adventurers after its head."
+msgstr "最糟的时候，冒险者正追着要它的脑袋。"
+
+msgid "At their peak, with one runner in three coming back."
+msgstr "巅峰时期，三个跑腿人里有一个能回来。"
+
+msgid "At their widest, and starting to hang the wrong people faster than the right ones."
+msgstr "地盘最广的时候，也开始吊死错的人，比吊死对的人还快。"
+
+msgid "Back"
+msgstr "返回"
+
+msgid "Back the clerks"
+msgstr "支持职员"
+
+msgid "Back the collectors"
+msgstr "支持收账人"
+
+msgid "Back to the title"
+msgstr "回到标题画面"
+
+msgid "Back to work"
+msgstr "回去干活"
+
+msgid "Badge check"
+msgstr "查身份牌"
+
+msgid "Badges are rarely shown, and most contracts are made outside the official system, so you enforce them yourself. Bandits and locals live side by side."
+msgstr "身份牌很少有人出示，大多数契约都在官方体系之外，所以得你自己去执行。强盗和本地人比邻而居。"
+
+msgid "Bagarisa Brothers"
+msgstr "巴加里萨兄弟"
+
+msgid "Bahyum Castle hits one of its biggest Furious moods, and Tolerideme goes to war with it. The oligarchy taxes alcohol to pay for the war."
+msgstr "巴休姆城堡陷入它最严重的几次暴怒之一，托勒里德梅与它开战。寡头们对酒征税来支付战争。"
+
+msgid "Barter is banned. Forway fines you when it finds out."
+msgstr "以物易物是被禁止的。福威发现了就罚你。"
+
+msgid "Be counted first"
+msgstr "第一个被清点"
+
+msgid "Behind the house"
+msgstr "家族背后"
+
+msgid "Better office ({level})"
+msgstr "更好的放贷所（{level}）"
+
+msgid "Blood"
+msgstr "布拉德"
+
+msgid "Blood's hunters, who answer Forway with animal guts."
+msgstr "布拉德的猎人，用动物内脏回应福威。"
+
+msgid "Boarded up. Somebody else may open here {when}."
+msgstr "钉上了木板。{when}可能会有别人在这里开店。"
+
+msgid "Boarded windows"
+msgstr "钉上木板的窗户"
+
+msgid "Book"
+msgstr "账本"
+
+msgid "Borrow {money} from Forway"
+msgstr "向福威借 {money}"
+
+msgid "Borrow {money} from Forway to pay Forway"
+msgstr "向福威借 {money} 来付给福威"
+
+msgid "Borrowers"
+msgstr "借款人"
+
+msgid "Borrowers under their watch never flee, and their shops grow faster."
+msgstr "受她们照看的借款人从不逃跑，店铺也长得更快。"
+
+msgid "Borrowers with no balls can repay in goods, so few ever default."
+msgstr "没有球的借款人可以用货物还，所以很少有人赖账。"
+
+msgid "Brewers begin hiding barrels from the tax."
+msgstr "酿酒人开始把酒桶藏起来躲税。"
+
+msgid "Brick it up and hire a guard"
+msgstr "用砖封上，再雇个守卫"
+
+msgid "Bring a gift"
+msgstr "带份礼物"
+
+msgid "Bring the contract"
+msgstr "带上契约"
+
+msgid "Buy a round and sing along"
+msgstr "请大家喝一轮，跟着唱"
+
+msgid "Buy adventurers' revival debts and charge them less than Forway does."
+msgstr "买下冒险者的复活债，收得比福威少。"
+
+msgid "Buy lunch for the hallway"
+msgstr "请走廊里的人吃午饭"
+
+msgid "Buy the seat"
+msgstr "买下座位"
+
+msgid "Buy their empty shops"
+msgstr "买下他们的空店铺"
+
+msgid "by itself"
+msgstr "自动保存"
+
+msgid "By now a handful of people own most of Forway, and you are one of them. Its bill still comes every five years. You take it off what it owes you, and send back the change."
+msgstr "如今少数几个人拥有福威的大半，你就是其中之一。它的账单仍然每五年来一次。你从它欠你的钱里扣掉，再把零头寄回去。"
+
+msgid "By now at the latest, someone has known one of their crew for about twenty years in 1039."
+msgstr "最晚到这时：在 1039 年，有人已经认识他们的一个人手大约二十年了。"
+
+msgid "By sea"
+msgstr "走海路"
+
+msgid "by you"
+msgstr "由你保存"
+
+msgid "Centuries of nothing changing make one nation under Forway sound reasonable for the first time."
+msgstr "几个世纪什么都没变，让福威之下的一个国家第一次听起来合情合理。"
+
+msgid "Cheap rent"
+msgstr "便宜的租金"
+
+msgid "Choose"
+msgstr "选择"
+
+msgid "Chosen"
+msgstr "已选"
+
+msgid "City in the {region}"
+msgstr "{region}的城市"
+
+msgid "City in the {region}, {people} people"
+msgstr "{region}的城市，{people} 人"
+
+msgid "Clear roads"
+msgstr "道路畅通"
+
+msgid "Clerks cost a third less, and keep less for themselves."
+msgstr "职员便宜三分之一，自己留下的也更少。"
+
+msgid "Close"
+msgstr "关闭"
+
+msgid "Collect {n}"
+msgid_plural "Collect {n}"
+msgstr[0] "收回 {n} 笔"
+
+msgid "Collect {n} and lend again"
+msgid_plural "Collect {n} and lend again"
+msgstr[0] "收回 {n} 笔并再次放贷"
+
+msgid "Collecting by hand brings in far more, and rumors about you spread slowly."
+msgstr "亲手收账能收到多得多的钱，关于你的流言也传得慢。"
+
+msgid "Collectors with a stone never fail."
+msgstr "带着石头的收账人从不失手。"
+
+msgid "Congratulate the friend properly"
+msgstr "好好祝贺这位朋友"
+
+msgid "Copied"
+msgstr "已复制"
+
+msgid "Copy"
+msgstr "复制"
+
+msgid "Copy this text to the other device and open it there. Nothing is sent anywhere by the game."
+msgstr "把这段文字复制到另一台设备上，在那里打开。游戏不会把任何东西发送到任何地方。"
+
+msgid "Copycats also collect from your borrowers."
+msgstr "冒牌货也会找你的借款人收钱。"
+
+msgid "Costs a fifth of last year's earnings. Loans are 15% bigger for five years."
+msgstr "花掉去年收入的五分之一。五年内贷款增大 15%。"
+
+msgid "Costs a fifth of your money. Offices open at half the price for five years."
+msgstr "花掉你五分之一的钱。五年内开放贷所半价。"
+
+msgid "Costs a little. Towns grow more loyal."
+msgstr "花一点钱。城镇更忠心。"
+
+msgid "Costs a tenth of last year's earnings. Every town grows more loyal."
+msgstr "花掉去年收入的十分之一。每座城镇都更忠心。"
+
+msgid "Costs a tenth of last year's earnings. Forway's bill is a fifth smaller for five years."
+msgstr "花掉去年收入的十分之一。五年内福威的账单减少五分之一。"
+
+msgid "Costs a tenth of last year's earnings. Loans are a fifth bigger for two years."
+msgstr "花掉去年收入的十分之一。两年内贷款增大五分之一。"
+
+msgid "Costs a tenth of last year's earnings. Offices are 30% cheaper to open for three years."
+msgstr "花掉去年收入的十分之一。三年内开放贷所便宜 30%。"
+
+msgid "Costs a tenth of last year's earnings. Offices open 25% cheaper for two years."
+msgstr "花掉去年收入的十分之一。两年内开放贷所便宜 25%。"
+
+msgid "Costs a tenth of last year's earnings. The vote fails."
+msgstr "花掉去年收入的十分之一。提案没通过。"
+
+msgid "Costs a tenth of your money. Ire falls everywhere."
+msgstr "花掉你十分之一的钱。各地民怨下降。"
+
+msgid "Costs a tenth of your money. Towns climb far out of debt."
+msgstr "花掉你十分之一的钱。城镇从债里爬出来一大截。"
+
+msgid "Costs a tenth of your money. Two in five come back rich, with three times that."
+msgstr "花掉你十分之一的钱。五次里有两次会满载而归，带回三倍的钱。"
+
+msgid "Costs a twentieth of last year's earnings."
+msgstr "花掉去年收入的二十分之一。"
+
+msgid "Costs a twentieth of last year's earnings. Fewer borrowers miss the day for two years."
+msgstr "花掉去年收入的二十分之一。两年内误期的借款人减少。"
+
+msgid "Costs a twentieth of last year's earnings. Forway's next bill is a tenth smaller."
+msgstr "花掉去年收入的二十分之一。福威的下一张账单减少十分之一。"
+
+msgid "Costs a twentieth of last year's earnings. Ire falls."
+msgstr "花掉去年收入的二十分之一。民怨下降。"
+
+msgid "Costs a twentieth of last year's earnings. Word gets around, the good kind."
+msgstr "花掉去年收入的二十分之一。名声传开了，好的那种。"
+
+msgid "Council in {time}"
+msgstr "{time}后召开议会"
+
+msgid "Courtesans in Forway pool their money and their clients' secrets to stop being robbed by the houses they work for."
+msgstr "福威的交际花们把自己的钱和客人的秘密凑到一起，不再让她们干活的馆子抢她们。"
+
+msgid "Courts begin to void contracts without near equal value. Business shrinks to one rich family."
+msgstr "法庭开始废除价值并非近乎同等的契约。生意缩到只剩一户有钱人家。"
+
+msgid "Cruros came up from the swamp and shut two shops that owed you."
+msgstr "克鲁罗人从沼泽里上来，关掉了两家欠你钱的店。"
+
+msgid "Cruros never borrow from you, and raid your Sanbi offices."
+msgstr "克鲁罗人从不向你借钱，还会突袭你在桑比的放贷所。"
+
+msgid "Cruros who charge to cross their swamp."
+msgstr "收费才让人穿过自家沼泽的克鲁罗人。"
+
+msgid "{date}. {nth} generation, {money}."
+msgstr "{date}。第 {n} 代，{money}。"
+
+msgid "Days a second. A normal game always runs at 1."
+msgstr "每秒的天数。普通游戏始终是 1。"
+
+msgid "Debt"
+msgstr "债务"
+
+msgid "Deep pockets"
+msgstr "口袋很深"
+
+msgid "Deeper in the towns we have"
+msgstr "在已有的城镇扎得更深"
+
+msgid "Delete"
+msgstr "删除"
+
+msgid "Delete this save?"
+msgstr "删除这个存档？"
+
+msgid "Deltacross trails, the Ganyrami ruins, Aldemeri down to the upper part of Triangle's island, the sea to Endlessfog, and Tastyleaf."
+msgstr "德尔塔克罗斯的小径、加尼拉米遗迹、阿尔德梅里直到特赖安格尔岛的上半部、到恩德莱斯福格的海，还有泰斯蒂利夫。"
+
+msgid "Desert guides who hold the Sunpathing Towers, then try to force the Gandew region to separate from Forway."
+msgstr "占着桑帕辛塔的沙漠向导，后来想逼甘杜地区脱离福威。"
+
+msgid "Dev Mode: off"
+msgstr "开发者模式：关"
+
+msgid "Dev Mode: on"
+msgstr "开发者模式：开"
+
+msgid "Don't pay"
+msgstr "不付"
+
+msgid "Don't pay Forway?"
+msgstr "不付钱给福威？"
+
+msgid "Down the road"
+msgstr "沿路开下去"
+
+msgid "Dry it and read it"
+msgstr "晒干了读"
+
+msgid "Due at the council {when} ({real}). It's a tenth of what you earn in a kingdom, a fifth in a city and 15% in a village, and more where people are angry."
+msgstr "{when}的议会上到期（{real}）。王国里是你收入的十分之一，城市里是五分之一，村庄里是 15%，人们愤怒的地方更多。"
+
+msgid "Due {when}."
+msgstr "{when}到期。"
+
+msgid "Each house pays you steadily and never defaults."
+msgstr "每间馆子都稳定地付你钱，从不赖账。"
+
+msgid "Each one goes berserk sooner or later, and costs you the office."
+msgstr "每个人迟早都会发狂，让你赔上那间放贷所。"
+
+msgid "Each village you lend in adds a small bonus to all the others. Many small loans beat a few big ones."
+msgstr "你放贷的每个村庄都会给其他所有村庄一点加成。许多小额贷款胜过几笔大的。"
+
+msgid "Earned"
+msgstr "赚得"
+
+msgid "Earned since the first book"
+msgstr "从第一本账起赚得"
+
+msgid "Endlessfog smugglers in leaky boats."
+msgstr "开着漏水船的恩德莱斯福格走私者。"
+
+msgid "Endlessfog's boats start selling the same goods without the tax."
+msgstr "恩德莱斯福格的船开始卖同样的货，不带税。"
+
+msgid "Even with every loan called back, there isn't enough for that. The name ends here."
+msgstr "就算收回每一笔贷款，也不够做这件事。这个名字到此为止。"
+
+msgid "Every five years Forway hands out who may sell what. A signature in the right place would help your borrowers."
+msgstr "每隔五年，福威都会发放谁可以卖什么的许可。在对的地方有个签名，会帮到你的借款人。"
+
+msgid "Every loan is 15% bigger."
+msgstr "每笔贷款增大 15%。"
+
+msgid "Every new level brings another borrower and bigger loans."
+msgstr "每升一级都会带来一位借款人和更大的贷款。"
+
+msgid "Every time you say a number, the auditor writes down two."
+msgstr "你每说一个数字，审计员就写下两个。"
+
+msgid "Every village counts"
+msgstr "每个村都算数"
+
+msgid "Every village has balls by now. The last market is in the Ganyrami ruins."
+msgstr "如今每个村庄都有球了。最后一个集市在加尼拉米遗迹。"
+
+msgid "Everyone at the gathering agrees that nothing happened. They discuss it for four days."
+msgstr "聚会上人人都同意什么也没发生。他们为此讨论了四天。"
+
+msgid "Everyone gets a share, so no house ever pays big. Raise a rate and they all leave."
+msgstr "人人有份，所以没有哪间馆子会付大钱。利率提高一次，她们就全走了。"
+
+msgid "Everyone owes you"
+msgstr "人人都欠你"
+
+msgid "Everything costs one pearl more than last year, and everyone has decided it's the lenders."
+msgstr "样样东西都比去年贵一个珀尔，大家一致认定是放贷人的错。"
+
+msgid "Ex-adventurers angry at Forway's revival fees. After a revival, Forway takes 50% of quest profits until the debt is paid."
+msgstr "对福威复活费心怀愤怒的前冒险者。复活之后，福威会抽走任务收益的 50%，直到债还清。"
+
+msgid "Exile to Hifuna"
+msgstr "流放希富纳"
+
+msgid "Extended {n} time."
+msgid_plural "Extended {n} times."
+msgstr[0] "已展期 {n} 次。"
+
+msgid "Factions"
+msgstr "派系"
+
+msgid "Fair"
+msgstr "公道"
+
+msgid "Fair loan"
+msgstr "公道贷款"
+
+msgid "\"Fair-work and fair-pay\". The price stated is the price, and a promise is kept to the day. The three sisters transform farming around 750 to 810 A.G."
+msgstr "“公道的活，公道的钱”。说好的价就是价，答应的日子一天不差。大约 750 到 810 A.G. 间，三姐妹改变了农业。"
+
+msgid "Families with no pearls left to dive for start sinking Cruro baskets."
+msgstr "再也没有珀尔可潜捞的人家，开始弄沉克鲁罗人的篮子。"
+
+msgid "Famous across the four kingdoms, and honest. A fair faction for the middle centuries."
+msgstr "名扬四王国，而且正派。中间几个世纪里一个公道的派系。"
+
+msgid "Fast start"
+msgstr "快速起步"
+
+msgid "Fight it"
+msgstr "打官司"
+
+msgid "File it"
+msgstr "归档"
+
+msgid "Find the singer"
+msgstr "找出那个唱歌的"
+
+msgid "Five thousand pearls"
+msgstr "五千珀尔"
+
+msgid "Five years in the book, and {money} earned. The clock waits for you."
+msgstr "账本里的五年，赚了 {money}。时钟在等你。"
+
+msgid "Flatland bandit families"
+msgstr "弗拉特兰的强盗家族"
+
+msgid "Flatland's bandit guilds"
+msgstr "弗拉特兰的强盗公会"
+
+msgid "Folded under Hidden Soreno."
+msgstr "并入希登索雷诺麾下。"
+
+msgid "Forget about it"
+msgstr "算了吧"
+
+msgid "Forgive it"
+msgstr "免除"
+
+msgid "Forgive twenty loans."
+msgstr "免除二十笔贷款。"
+
+msgid "Forgiven. People will talk about it."
+msgstr "已免除。人们会谈论这件事的。"
+
+msgid "Forway agrees to pay Cruro directly, and the tribes argue about the money until the toll falls apart."
+msgstr "福威同意直接付钱给克鲁罗，各部落为钱争吵，直到过路费散了架。"
+
+msgid "Forway asks Blood for a governor and gets a bucket over the embassy."
+msgstr "福威要布拉德出一位总督，结果大使馆被扣了一桶内脏。"
+
+msgid "Forway borrowed {money} from you. It asked you not to mention it."
+msgstr "福威向你借了 {money}。它请你别提这件事。"
+
+msgid "Forway builds lighthouses along the coast and the boats lose the dark."
+msgstr "福威沿海岸建起灯塔，那些船失去了黑暗。"
+
+msgid "Forway burns out the first den. A new one is up before the year ends."
+msgstr "福威烧掉了第一个巢穴。年底之前新的就建好了。"
+
+msgid "Forway burns the den again, properly this time. Kozaku digs a new one in twenty years, because Kozaku has time."
+msgstr "福威又烧了巢穴，这次烧得彻底。小作用二十年挖了一座新的，因为小作有的是时间。"
+
+msgid "Forway called the debt in"
+msgstr "福威催收了债务"
+
+msgid "Forway calls in the debt"
+msgstr "福威催收债务"
+
+msgid "Forway calls it in"
+msgstr "福威来讨债了"
+
+msgid "Forway can't collect from you in Blood."
+msgstr "福威在布拉德收不到你的钱。"
+
+msgid "Forway counts badges this month. Somebody at the embassy asks if you'd like to be counted last."
+msgstr "福威这个月清点身份牌。大使馆有人问你想不想排在最后。"
+
+msgid "Forway found your cellar full of boots, fish and one goat. Barter is banned, and the fine is in balls."
+msgstr "福威发现你的地窖里堆满靴子、鱼和一只山羊。以物易物是被禁止的，而罚款要用球付。"
+
+msgid "Forway gives up on precise killings and signs the special deal: a weaker embassy, with a room for the Lovers."
+msgstr "福威放弃了精准暗杀，签下特别协议：一座权力较弱的大使馆，里面给洛弗斯留了一个房间。"
+
+msgid "Forway is paid"
+msgstr "付钱给福威"
+
+msgid "Forway needs money, and it would rather ask you than its citizens."
+msgstr "福威需要钱，而且宁愿找你要，也不找它的公民。"
+
+msgid "Forway never sees these loans, so they draw no ire and add nothing to its bill."
+msgstr "福威从来看不到这些贷款，所以它们不招民怨，也不增加它的账单。"
+
+msgid "Forway offers them their old badges back with the debt erased. Most say yes."
+msgstr "福威提出归还他们的旧身份牌，并一笔勾销债务。大多数人答应了。"
+
+msgid "Forway owes you"
+msgstr "福威欠你的"
+
+msgid "Forway raided the office in {town}, because people in the {region} are angry with you. Contracts over {money} are gone."
+msgstr "福威突袭了{town}的放贷所，因为{region}的人对你很愤怒。价值 {money} 的契约没了。"
+
+msgid "Forway raids an office"
+msgstr "福威突袭一间放贷所"
+
+msgid "Forway raises revival fees, and another tree sprouts, this time by Tastyleaf."
+msgstr "福威提高了复活费，另一棵树冒了芽，这次在泰斯蒂利夫旁边。"
+
+msgid "Forway saves money on guards, the roads get worse, and women's guilds band together again. They argue about the name for ten years."
+msgstr "福威省下守卫的钱，路变得更糟，女人的公会又联合起来。她们为名字争了十年。"
+
+msgid "Forway starts growing Magina itself, as medicine. The price drops and the franchises go broke."
+msgstr "福威开始自己种玛吉纳，当作药。价格大跌，加盟店纷纷破产。"
+
+msgid "Forway stops pushing and pays hunters to be adventurers instead."
+msgstr "福威不再硬推，改为付钱请猎人当冒险者。"
+
+msgid "Forway takes nine tenths"
+msgstr "福威拿走十分之九"
+
+msgid "Forway takes over bread"
+msgstr "福威接管了面包"
+
+msgid "Forway takes Totame. The rest scatter."
+msgstr "福威拿下了托塔梅。其余的人四散逃开。"
+
+msgid "Forway treats you as a plotter, so your bill starts high and exile starts closer. They're gone by 735, barely more than one generation."
+msgstr "福威把你当成密谋者，所以你的账单起点高，离流放也更近。他们到 735 年就没了，只比一代人多一点。"
+
+msgid "Forway turns the world over looking for them, finds nothing, and spends so much that people blame the taxes on it."
+msgstr "福威翻遍全世界找他们，什么也没找到，花的钱多到人们把税都怪在它头上。"
+
+msgid "Forway's battalion is here for another {time}."
+msgstr "福威的营还会在这里驻扎{time}。"
+
+msgid "Forway's bill"
+msgstr "福威的账单"
+
+msgid "Forway's bill is 10% smaller."
+msgstr "福威的账单减少 10%。"
+
+msgid "Forway's bill is paid."
+msgstr "福威的账单付清了。"
+
+msgid "Forway's debt is paid. The embassies open their doors again."
+msgstr "福威的债还清了。大使馆重新开门。"
+
+msgid "Forway's loan is paid back."
+msgstr "福威的贷款还清了。"
+
+msgid "Forway's next bill is a tenth bigger. Ire falls."
+msgstr "福威的下一张账单增加十分之一。民怨下降。"
+
+msgid "Forway's officials arrive to set up the embassy. The city resists and tries to become a kingdom."
+msgstr "福威的官员前来设立大使馆。这座城市反抗，并试图成为一个王国。"
+
+msgid "Forway's own rate. Somebody has to collect it."
+msgstr "福威自己的利率。得有人去收。"
+
+msgid "Forway's tax"
+msgstr "福威的税"
+
+msgid "Four authorities signed. You walk north with what you can carry, and the badge is taken off you at the last lamp. The house has no name now, so nobody owes it anything."
+msgstr "四个权威机构都签了字。你带着拿得动的东西往北走，在最后一盏灯下，身份牌被摘走了。家族如今没有名字了，所以没人欠它任何东西。"
+
+msgid "Four corners"
+msgstr "四面八方"
+
+msgid "Four of Forway's richest families stop suing each other and start sharing agents."
+msgstr "福威最有钱的四个家族不再互相打官司，开始共用眼线。"
+
+msgid "Four sharks at the Deltacross market find out they all own the same fisherman."
+msgstr "德尔塔克罗斯市场上的四个高利贷者发现，他们都拥有同一个渔夫。"
+
+msgid "Four, and the house is exiled to Hifuna. A calm gathering takes one back."
+msgstr "满四个，家族就被流放到希富纳。一次平静的聚会能收回一个。"
+
+msgid "Franchise"
+msgstr "连锁"
+
+msgid "free"
+msgstr "免费"
+
+msgid "Freeish outskirts and a band of woods from Freeish to Forway, half-way towards Sanbi."
+msgstr "弗里伊什郊外，以及从弗里伊什到福威的一带树林，直到去桑比的半路。"
+
+msgid "Freeish Region"
+msgstr "弗里伊什地区"
+
+msgid "Freeish village leaders"
+msgstr "弗里伊什的村长们"
+
+msgid "Friends at the embassy"
+msgstr "大使馆里的朋友们"
+
+msgid "From Deovandski's #HusbandOutWorld world. An early version: the numbers, the town pictures and the words are still being settled."
+msgstr "出自 Deovandski 的 #HusbandOutWorld 世界。早期版本：数值、城镇图片和文字都还没定稿。"
+
+msgid "From Tolerideme into Forway, and Bahyum Castle. 5 Masters and 15+ Apprentices."
+msgstr "从托勒里德梅到福威，还有巴休姆城堡。5 名大师，15 名以上的学徒。"
+
+msgid "Fund the uprising"
+msgstr "资助起义"
+
+msgid "Game over"
+msgstr "游戏结束"
+
+msgid "Gandew Region"
+msgstr "甘杜地区"
+
+msgid "Ganyrami ruins"
+msgstr "加尼拉米遗迹"
+
+msgid "Get your first loan paid back."
+msgstr "收回你的第一笔贷款。"
+
+msgid "Give it back"
+msgstr "还回去"
+
+msgid "Go on"
+msgstr "继续"
+
+msgid "Gone as a faction. The grudge stays."
+msgstr "作为派系，没了。仇还在。"
+
+msgid "Gone. The last of them become fishermen."
+msgstr "没了。他们中的最后几个当了渔夫。"
+
+msgid "Good paper"
+msgstr "好纸"
+
+msgid "Growing, peaceful, and ignored. It fails for now."
+msgstr "在成长，很和平，没人理会。暂时失败了。"
+
+msgid "Guards on the desert road end the open hunting of Wozefaries. It carries on quietly through the Sand Sea guild."
+msgstr "沙漠路上的守卫终结了对沃泽法里斯的公开捕猎。它通过沙海公会悄悄继续。"
+
+msgid "Guilty for a price"
+msgstr "花钱定罪"
+
+msgid "Guilty when late"
+msgstr "逾期即有罪"
+
+msgid "Half the bandits alive say they are Beer Balls. Forway is still counting."
+msgstr "活着的强盗有一半说自己是比尔博尔斯。福威还在数。"
+
+msgid "Hand over the book"
+msgstr "交出账本"
+
+msgid "Hand the house to an heir."
+msgstr "把家族交给继承人。"
+
+msgid "Harry is summoned. This is the present of the novels."
+msgstr "哈利被召唤而来。这就是小说里的当下。"
+
+msgid "Have an office in every region."
+msgstr "在每个地区都有一间放贷所。"
+
+msgid "Have an office in every town that borrows."
+msgstr "在每个会借钱的城镇都有一间放贷所。"
+
+msgid "Have five offices."
+msgstr "拥有五间放贷所。"
+
+msgid "Have three signatures for your exile, and get one taken back."
+msgstr "流放令上有过三个签名，然后有一个被收回。"
+
+msgid "Have twenty offices."
+msgstr "拥有二十间放贷所。"
+
+msgid "Heads of the house"
+msgstr "历任当家"
+
+msgid "Hear every sound"
+msgstr "听每个声音"
+
+msgid "Heavy in Forway and Flatland, medium in Freeish and Deltacross, some in most other cities, none in Gandew, Fuhrair, Cruro or Ganyrami."
+msgstr "福威和弗拉特兰很多，弗里伊什和德尔塔克罗斯中等，其他大多数城市有一些，甘杜、弗莱尔、克鲁罗和加尼拉米没有。"
+
+msgid "Help them apply"
+msgstr "帮他们申请"
+
+msgid "Hidden"
+msgstr "隐藏"
+
+msgid "Hidden Soreno has gone too respectable to keep bandits on the books. The old guilds take Flatland back."
+msgstr "希登索雷诺变得太体面，账上容不下强盗了。老公会夺回了弗拉特兰。"
+
+msgid "Hire a clerk"
+msgstr "雇一名职员"
+
+msgid "Hold a hundred Sapphires."
+msgstr "持有一百个萨菲尔。"
+
+msgid "Hold a Sapphire."
+msgstr "持有一个萨菲尔。"
+
+msgid "Hold ten thousand Sapphires."
+msgstr "持有一万个萨菲尔。"
+
+msgid "House"
+msgstr "家族"
+
+msgid "Household name"
+msgstr "家喻户晓"
+
+msgid "{house} opened its first book in {town}."
+msgstr "{house}在{town}翻开了第一本账。"
+
+msgid "{house}, {date}"
+msgstr "{house}, {date}"
+
+msgid "{house}, {date}. It can't be brought back."
+msgstr "{house}，{date}。无法恢复。"
+
+msgid "How angry people are"
+msgstr "人们有多愤怒"
+
+msgid "{h} h {min} min"
+msgstr "{h} 小时 {min} 分"
+
+msgid "I understand"
+msgstr "我明白了"
+
+msgid "I'll do it"
+msgstr "我来"
+
+msgid "Improving an office is a third cheaper for five years."
+msgstr "五年内升级放贷所便宜三分之一。"
+
+msgid "In 1325 they hold the whole region hostage, and by 1335 they fail. Leave before then, or Forway counts you as a plotter."
+msgstr "1325 年他们劫持了整个地区，到 1335 年失败。在那之前离开，否则福威会把你算作密谋者。"
+
+msgid "In the house"
+msgstr "家里的钱"
+
+msgid "in {n} day"
+msgid_plural "in {n} days"
+msgstr[0] "{n} 天后"
+
+msgid "in {n} month"
+msgid_plural "in {n} months"
+msgstr[0] "{n} 个月后"
+
+msgid "in {n} year"
+msgid_plural "in {n} years"
+msgstr[0] "{n} 年后"
+
+msgid "Infighting, politics and drama. Again."
+msgstr "内讧、政治和闹剧。又来了。"
+
+msgid "Infighting, then politics and drama, then the new name."
+msgstr "内讧，然后是政治和闹剧，然后是新名字。"
+
+msgid "Information brokers with blackmail on a lot of people, present in almost every city."
+msgstr "握着许多人把柄的情报贩子，几乎每座城市都有他们。"
+
+msgid "Inside the city almost nobody defaults, and Forway can't raid or seize your offices there."
+msgstr "城里几乎没人赖账，福威也不能在那里突袭或查封你的放贷所。"
+
+msgid "Ire"
+msgstr "民怨"
+
+msgid "Ire falls a little."
+msgstr "民怨略微下降。"
+
+msgid "Ire falls, and nobody thanks you."
+msgstr "民怨下降，没有人谢你。"
+
+msgid "Ire falls, and towns breathe."
+msgstr "民怨下降，城镇松了口气。"
+
+msgid "Ire goes up."
+msgstr "民怨上升。"
+
+msgid "Iron chest"
+msgstr "铁箱"
+
+msgid "It always ends. Adventurers wipe them out, and that generation ends with them."
+msgstr "它总会结束。冒险者会消灭他们，那一代也随他们一起结束。"
+
+msgid "It calls the debt in at once and takes nine tenths of everything you earn. If any of it is left after the next council, the house is finished for good."
+msgstr "它会立刻催收债务，并拿走你全部收入的十分之九。如果下次议会之后还有剩余，家族就彻底完了。"
+
+msgid "It ends under the money. They'd got the wrong wall by one hand's width."
+msgstr "它通到钱的正下方。他们挖错了墙，只差一掌宽。"
+
+msgid "It grows {rate} a day and takes {takes} of what you earn."
+msgstr "它每天涨 {rate}，并拿走你收入的 {takes}。"
+
+msgid "It owes you {money} already."
+msgstr "它已经欠你 {money}。"
+
+msgid "It plays safer than you would and keeps a fifth of what it earns. It only works while the game is open."
+msgstr "管家比你更求稳，并留下所赚的五分之一。只在游戏打开时工作。"
+
+msgid "It rhymes your name with something you'd rather not repeat. Every tavern on the road knows it."
+msgstr "它拿你的名字跟某个你不想重复的词押韵。沿路每家酒馆都会唱。"
+
+msgid "It seems to be disbanded. Some say otherwise."
+msgstr "它似乎解散了。有人不这么说。"
+
+msgid "It's free."
+msgstr "反正免费。"
+
+msgid "Julina Forway Sucks-My-Balls dies (born 855), leaving the line that they are only called factions because they aren’t big enough to do as they please. So the word was common by now."
+msgstr "朱莉娜·福威·萨克斯·迈·博尔斯去世（生于 855 年），留下一句话：他们被叫作派系，只是因为还没大到可以为所欲为。可见这个词那时已经通用了。"
+
+msgid "Katsuki and Katsumi are born. Red Winga rescues them from the desert as babies, when Laura (born 1009) is about 8."
+msgstr "胜希和胜美出生。雷德温加把还是婴儿的他们从沙漠里救出来，那时劳拉（生于 1009 年）大约 8 岁。"
+
+msgid "Keep every one of them safe"
+msgstr "每一个都好好保管"
+
+msgid "Kingdom in the {region}"
+msgstr "{region}的王国"
+
+msgid "Kingdom in the {region}, {people} people"
+msgstr "{region}的王国，{people} 人"
+
+msgid "Knock knock"
+msgstr "咚咚咚"
+
+msgid "Knock on a hundred doors."
+msgstr "敲一百扇门。"
+
+msgid "Knock on the door"
+msgstr "敲门"
+
+msgid "Knocking brings in 30% more for two years. Ire goes up."
+msgstr "两年内敲门收账多收 30%。民怨上升。"
+
+msgid "Knocking brings in 40% more for ten years."
+msgstr "十年内敲门收账多收 40%。"
+
+msgid "Knocking brings in half as much again for a year. Ire goes up."
+msgstr "一年内敲门收账多收一半。民怨上升。"
+
+msgid "Knocking brings in half as much again for five years. Ire goes up."
+msgstr "五年内敲门收账多收一半。民怨上升。"
+
+msgid "Knocking on doors brings in 30% more."
+msgstr "敲门收账多收 30%。"
+
+msgid "Known as a shark"
+msgstr "人称高利贷"
+
+msgid "Known as fair"
+msgstr "人称公道"
+
+msgid "Kozaku Forway is born in Forway City, so nothing here can start before about 950."
+msgstr "小作·福威生于福威城，所以这里的一切都不可能早于大约 950 年开始。"
+
+msgid "Kozaku hates fine print. Stack too many extensions and he ends that generation himself."
+msgstr "小作痛恨小字条款。展期叠得太多，他会亲自结束那一代。"
+
+msgid "Kozaku turned to crime after a rich man's contract caught him in its fine print. They hold the wilds between Forway and Sanbi."
+msgstr "一个有钱人的契约用小字坑了小作，他从此走上犯罪之路。他们占着福威和桑比之间的荒野。"
+
+msgid "Kozaku's lifespan is set at 350 years, which ends here if the Walking Heart stone changes nothing."
+msgstr "小作的寿命定为 350 年，如果沃金哈特石什么也没改变，就到这里为止。"
+
+msgid "Language"
+msgstr "语言"
+
+msgid "Large"
+msgstr "大"
+
+msgid "Larger"
+msgstr "更大"
+
+msgid "Late loans are forgiven, and towns remember it."
+msgstr "逾期贷款被免除，城镇会记在心里。"
+
+msgid "Late loans are forgiven. Towns climb out of debt."
+msgstr "逾期贷款被免除。城镇从债里爬出来。"
+
+msgid "Late, and owes {money}. They leave town {when}."
+msgstr "逾期，欠 {money}。他们将在{when}离开城镇。"
+
+msgid "Laura takes over and opens house after house through proxies. The biggest jump of any faction in ten years."
+msgstr "劳拉接手，通过代理人一间接一间地开馆子。所有派系中十年内最大的一次飞跃。"
+
+msgid "Leaky boats. Some of the money sinks on the way."
+msgstr "船会漏水。有些钱会在半路沉掉。"
+
+msgid "Leave a loan late for too long, and they buy it. The shop is theirs for a year."
+msgstr "贷款逾期太久，他们就会买走。店铺一年内归他们。"
+
+msgid "Lend for buckets"
+msgstr "借钱给他们买水桶"
+
+msgid "Lend Forway {money}"
+msgstr "借给福威 {money}"
+
+msgid "Lend the pearls out"
+msgstr "把那些珀尔贷出去"
+
+msgid "Lend them the pearl"
+msgstr "把那个珀尔借给他们"
+
+msgid "Lend to somebody"
+msgstr "借钱给某人"
+
+msgid "Lend to the traders kindly"
+msgstr "好心借钱给商贩"
+
+msgid "Lend to them while they panic"
+msgstr "趁他们慌的时候放贷"
+
+msgid "Lend to {n}: {money} each"
+msgid_plural "Lend to {n}: {money} each"
+msgstr[0] "借给 {n} 人：每人 {money}"
+
+msgid "Let a steward decide for you"
+msgstr "让管家替你决定"
+
+msgid "Let it pass"
+msgstr "让它通过"
+
+msgid "Let them off"
+msgstr "放他们一马"
+
+msgid "Light hand"
+msgstr "手下留情"
+
+msgid "Listen from the street"
+msgstr "在街上听"
+
+msgid "Loan sharks who stopped competing and share one book."
+msgstr "不再竞争、共用一本账的高利贷者。"
+
+msgid "Loans are 15% bigger for five years."
+msgstr "五年内贷款增大 15%。"
+
+msgid "Loans are 15% bigger this year. Ire goes up."
+msgstr "今年贷款增大 15%。民怨上升。"
+
+msgid "Loans are a fifth bigger for five years. Towns sink deeper."
+msgstr "五年内贷款增大五分之一。城镇陷得更深。"
+
+msgid "Loans are a fifth bigger this year. Ire goes up."
+msgstr "今年贷款增大五分之一。民怨上升。"
+
+msgid "Loans are a quarter bigger for five years. Ire goes up everywhere."
+msgstr "五年内贷款增大四分之一。各地民怨上升。"
+
+msgid "Loans are a tenth bigger this year. Towns sink a little deeper."
+msgstr "今年贷款增大十分之一。城镇陷得更深一点。"
+
+msgid "Loans are a tenth smaller for five years."
+msgstr "五年内贷款减少十分之一。"
+
+msgid "Loans are a tenth smaller for two years. Ire falls."
+msgstr "两年内贷款减少十分之一。民怨下降。"
+
+msgid "Loans earn a little less this year. Ire falls."
+msgstr "今年贷款赚得少一点。民怨下降。"
+
+msgid "Loans forgiven"
+msgstr "免除的贷款"
+
+msgid "Loans paid back"
+msgstr "已还清的贷款"
+
+msgid "Lock the door"
+msgstr "把门锁上"
+
+msgid "Long memory"
+msgstr "记性很长"
+
+msgid "Looked after"
+msgstr "有人照看"
+
+msgid "Lose a town to its debts."
+msgstr "有一座城镇因债务而失去。"
+
+msgid "Lose the key"
+msgstr "弄丢钥匙"
+
+msgid "Loud"
+msgstr "大声"
+
+msgid "Lower your fees for a season"
+msgstr "降一季的费用"
+
+msgid "Loyal clerks"
+msgstr "忠心的职员"
+
+msgid "Many groups use the same name, and officials can't tell them apart."
+msgstr "许多团伙用同一个名字，官员分不清谁是谁。"
+
+msgid "Map"
+msgstr "地图"
+
+msgid "Menu"
+msgstr "菜单"
+
+msgid "Miners from Old Fuhrair find out what a black stone sells for in Forway."
+msgstr "旧弗莱尔的矿工发现了一块黑石头在福威能卖多少钱。"
+
+msgid "{min} min"
+msgstr "{min} 分钟"
+
+msgid "Money for the bill is put aside"
+msgstr "付账单的钱已留出"
+
+msgid "+{money}"
+msgstr "+{money}"
+
+msgid "+{money} a month"
+msgstr "每月 +{money}"
+
+msgid "{money} lent out"
+msgstr "已放贷 {money}"
+
+msgid "+{money}, and lent again"
+msgstr "+{money}，并再次放贷"
+
+msgid "{month} {nth}, {year}"
+msgstr "{year} 年 {month} {day}日"
+
+msgid "{month} {nth}, {year} {era}"
+msgstr "{year} {era} {month} {day}日"
+
+msgid "More borrowers miss the day this year."
+msgstr "今年误期的借款人增多。"
+
+msgid "More than the kingdom"
+msgstr "比王国还多"
+
+msgid "Move a save"
+msgstr "移动存档"
+
+msgid "Move a save to another device"
+msgstr "把存档移到另一台设备"
+
+msgid "Near equal value"
+msgstr "近乎同等的价值"
+
+msgid "Nearest office"
+msgstr "最近的放贷所"
+
+msgid "Neutral"
+msgstr "中立"
+
+msgid "Neutral loan"
+msgstr "中立贷款"
+
+msgid "Never noticed"
+msgstr "从未被察觉"
+
+msgid "New franchises every year, down to the shores by the river and half-way to Sanbi."
+msgstr "每年都有新的加盟店，一直开到河边的岸上，和去桑比的半路上。"
+
+msgid "New towns"
+msgstr "新的城镇"
+
+msgid "Next loan due in a while"
+msgstr "下一笔贷款还要过一阵才到期"
+
+msgid "Next loan due {when}"
+msgstr "下一笔贷款{when}到期"
+
+msgid "Night candles"
+msgstr "夜烛"
+
+msgid "No court backs you. Whatever goes unpaid has to be collected by hand, and it's lost when the generation ends."
+msgstr "没有法庭给你撑腰。没还的钱都得亲手去收，这一代结束时收不回的就没了。"
+
+msgid "No embassy here"
+msgstr "这里没有大使馆"
+
+msgid "No fear"
+msgstr "无所畏惧"
+
+msgid "No haggling: you can't raise a rate or sell an extension."
+msgstr "不讲价：你不能提高利率，也不能卖展期。"
+
+msgid "No traditions yet. Every heir adds one, for good."
+msgstr "还没有传统。每位继承人都会永久加上一个。"
+
+msgid "No violent collecting. Every year a Forway quest shuts some offices down."
+msgstr "不许暴力收账。每年福威的任务都会关掉几间放贷所。"
+
+msgid "Nobody borrows here yet. A better office brings the next one."
+msgstr "这里还没有人借钱。更好的放贷所会带来下一位。"
+
+msgid "Nobody borrows here."
+msgstr "这里没有人借钱。"
+
+msgid "Nobody disbands it. The grandchildren just work for the embassy now."
+msgstr "没人解散它。孙辈们如今只是在大使馆上班。"
+
+msgid "Nobody left to carry the name"
+msgstr "再没有人继承这个名字"
+
+msgid "Nobody talks"
+msgstr "没人开口"
+
+msgid "Normal"
+msgstr "普通"
+
+msgid "Not enough money for a loan of {money}"
+msgstr "钱不够放一笔 {money} 的贷款"
+
+msgid "Not now"
+msgstr "现在不了"
+
+msgid "Nothing changes."
+msgstr "什么也不变。"
+
+msgid "Nothing comes back until they win, and Tolerideme's old rulers hate you until then."
+msgstr "他们赢之前一分钱也收不回来，在那之前托勒里德梅的旧统治者都恨你。"
+
+msgid "Nothing else changes."
+msgstr "别的什么也不变。"
+
+msgid "Nothing happened"
+msgstr "什么也没发生"
+
+msgid "Nothing left to fight. The brewers go back to work under the new Alcohol Leader."
+msgstr "没什么可斗的了。酿酒人在新的酒领袖手下重新干活。"
+
+msgid "Nothing saved yet. The game saves itself at every council, and you can save as often as you like."
+msgstr "还没有存档。游戏会在每次议会时自动保存，你也可以随时保存。"
+
+msgid "Nothing to pay"
+msgstr "不用付钱"
+
+msgid "Nothing to pay. Ire goes up."
+msgstr "不用付钱。民怨上升。"
+
+msgid "Nowhere. Fix the roof"
+msgstr "哪儿也不去。修修屋顶"
+
+msgid "{nth} generation. The end of the story {when} ({real})."
+msgstr "第 {n} 代。故事将在{when}结束（{real}）。"
+
+msgid "{nth} generation. The heir takes over {when} ({real})."
+msgstr "第 {n} 代。继承人将在{when}接手（{real}）。"
+
+msgid "{n} Amethyst"
+msgid_plural "{n} Amethysts"
+msgstr[0] "{n} 阿米西斯特"
+
+msgid "{n} Aquamarine"
+msgid_plural "{n} Aquamarines"
+msgstr[0] "{n} 阿夸马林"
+
+msgid "{n} day"
+msgid_plural "{n} days"
+msgstr[0] "{n} 天"
+
+msgid "{n} km away"
+msgstr "距离 {n} 公里"
+
+msgid "{n} month"
+msgid_plural "{n} months"
+msgstr[0] "{n} 个月"
+
+msgid "{n} of {all}"
+msgstr "{n} / {all}"
+
+msgid "{n} of {all} borrowers."
+msgstr "借款人 {n} / {all}。"
+
+msgid "{n} of {all}, across every game on this device."
+msgstr "{n} / {all}，包括这台设备上的每一局。"
+
+msgid "{n} Pearl"
+msgid_plural "{n} Pearls"
+msgstr[0] "{n} 珀尔"
+
+msgid "{n} Sapphire"
+msgid_plural "{n} Sapphires"
+msgstr[0] "{n} 萨菲尔"
+
+msgid "{n} year"
+msgid_plural "{n} years"
+msgstr[0] "{n} 年"
+
+msgid "{n}B"
+msgstr "{n}B"
+
+msgid "{n}K"
+msgstr "{n}K"
+
+msgid "{n}M"
+msgstr "{n}M"
+
+msgid "{n}Oc"
+msgstr "{n}Oc"
+
+msgid "{n}Qa"
+msgstr "{n}Qa"
+
+msgid "{n}Qi"
+msgstr "{n}Qi"
+
+msgid "{n}Sp"
+msgstr "{n}Sp"
+
+msgid "{n}Sx"
+msgstr "{n}Sx"
+
+msgid "{n}T"
+msgstr "{n}T"
+
+msgid "Off"
+msgstr "关"
+
+msgid "Off the books"
+msgstr "不入账"
+
+msgid "Offer a loan for it"
+msgstr "提供一笔贷款"
+
+msgid "Offer them work"
+msgstr "给他们一份工作"
+
+msgid "Offices"
+msgstr "放贷所"
+
+msgid "Offices are a third cheaper to open for five years."
+msgstr "五年内开放贷所便宜三分之一。"
+
+msgid "Offices at the end"
+msgstr "最终的放贷所"
+
+msgid "Offices in Forway, workers sent to the mines of Old Fuhrair and the baths of Flatland."
+msgstr "在福威有办事处，工人被送到旧弗莱尔的矿山和弗拉特兰的澡堂。"
+
+msgid "Offices open by themselves and pay you a cut while you're away."
+msgstr "放贷所会自己开张，你不在时也分你一份。"
+
+msgid "Officials and Sapphire adventurers who want one nation under Forway, and who research eternal life."
+msgstr "想在福威之下建成一个国家的官员和萨菲尔冒险者，他们还研究永生。"
+
+msgid "OK"
+msgstr "好"
+
+msgid "Old money"
+msgstr "老钱"
+
+msgid "Old slavers with lawyers, who lend and then collect the person."
+msgstr "带着律师的老奴隶贩子，先放贷，再把人收走。"
+
+msgid "Old soldiers with no war left settle by Flatland and rob travelers with the broken weapons the wars left behind."
+msgstr "没仗可打的老兵在弗拉特兰边上安顿下来，用战争留下的破武器抢劫旅人。"
+
+msgid "Old Village"
+msgstr "老村"
+
+msgid "On the run in the Tolerideme region and Tastyleaf. 14+ members."
+msgstr "在托勒里德梅地区和泰斯蒂利夫逃亡。14 名以上的成员。"
+
+msgid "On the run in the year Sinoi the Fisherman is set in."
+msgstr "在 Sinoi the Fisherman 所处的年份正在逃亡。"
+
+msgid "Once a famous guild of Wood People killers. Later they take protection money from villages, and use Wood People to block the roads."
+msgstr "曾是以猎杀伍德皮普尔闻名的公会。后来他们向村庄收保护费，还用伍德皮普尔堵路。"
+
+msgid "Once they turn: shut rivals out of the road to Forway."
+msgstr "他们变坏以后：把对手挡在通往福威的路外。"
+
+msgid "One awkward evening, one good week of payments."
+msgstr "一个尴尬的晚上，一周不错的还款。"
+
+msgid "One book"
+msgstr "一本账"
+
+msgid "One farm outside Freeish outsells every other gang by never killing anyone, so nobody hunts them hard."
+msgstr "弗里伊什城外的一座农场靠从不杀人，卖得比其他所有帮派都多，所以没人认真追捕他们。"
+
+msgid "One nation"
+msgstr "一个国家"
+
+msgid "One of your best clerks is gone. The desk is clean, the tea still warm."
+msgstr "你最好的职员之一不见了。桌子干干净净，茶还是温的。"
+
+msgid "One of your towns asks if the lender with the nicest office could help with the roof."
+msgstr "你的一座城镇问，那位放贷所最漂亮的放贷人能不能帮忙修屋顶。"
+
+msgid "One pen away"
+msgstr "只差一笔"
+
+msgid "One signature left"
+msgstr "还差一个签名"
+
+msgid "One tribe charges one pearl to cross. Nobody complains, so it charges two."
+msgstr "一个部落收一个珀尔的过路费。没人抱怨，于是它收两个。"
+
+msgid "Open"
+msgstr "打开"
+
+msgid "Open a save"
+msgstr "打开存档"
+
+msgid "Open an office"
+msgstr "开一间放贷所"
+
+msgid "Open every drawer"
+msgstr "打开每个抽屉"
+
+msgid "Open for business in {town}"
+msgstr "在{town}开张"
+
+msgid "Open in any city they work in, and pay Forway less."
+msgstr "在他们活动的任何城市都能开张，而且给福威交得更少。"
+
+msgid "Open offices in both regions from the start. A late borrower is guilty by default, so seizures are quick."
+msgstr "一开始就能在两个地区开放贷所。逾期的借款人默认有罪，所以查封很快。"
+
+msgid "Open the book"
+msgstr "翻开账本"
+
+msgid "Open the cellar and let them look"
+msgstr "打开地窖让他们看"
+
+msgid "Open the text above"
+msgstr "打开上面的文字"
+
+msgid "Opened an office in {town}, because it pays itself back first."
+msgstr "在{town}开了一间放贷所，因为那里回本最快。"
+
+msgid "Opening and improving offices costs 15% less."
+msgstr "开设和升级放贷所便宜 15%。"
+
+msgid "Over {raids}, raids may come. At {exile}, the region signs for your exile at the yearly gathering. Fair loans and forgiven ones bring it down."
+msgstr "超过 {raids}，可能会有突袭。到了 {exile}，该地区会在年度聚会上签你的流放令。公道的贷款和免除的贷款会让它下降。"
+
+msgid "Owes {money} now, and it grows {rate} a day."
+msgstr "现在欠 {money}，每天涨 {rate}。"
+
+msgid "Paid a bribe, because people were angry enough to raid us."
+msgstr "行了贿，因为人们气得快要来突袭我们了。"
+
+msgid "Paid Forway {money}, on the day."
+msgstr "按时付给福威 {money}。"
+
+msgid "Paid in kind"
+msgstr "以物抵债"
+
+msgid "Paint the office"
+msgstr "给放贷所刷漆"
+
+msgid "Part of your ire lands on the copycats."
+msgstr "你的一部分民怨会落到冒牌货头上。"
+
+msgid "Pass far more on to the next generation. Unlocked only after several generations."
+msgstr "留给下一代的多得多。要过好几代才会解锁。"
+
+msgid "Pass the book"
+msgstr "把账本传下去"
+
+msgid "Paste a save here"
+msgstr "在这里粘贴存档"
+
+msgid "Pause"
+msgstr "暂停"
+
+msgid "Paused"
+msgstr "已暂停"
+
+msgid "Pay back {money}"
+msgstr "还 {money}"
+
+msgid "Pay for stones"
+msgstr "出钱铺石头"
+
+msgid "Pay for the roller"
+msgstr "出钱买滚筒"
+
+msgid "Pay for the roof"
+msgstr "出钱修屋顶"
+
+msgid "Pay for the rope"
+msgstr "出钱买绳子"
+
+msgid "Pay it back"
+msgstr "还给她"
+
+msgid "Pay once and a late borrower's shop is yours."
+msgstr "付一次钱，逾期借款人的店铺就归你了。"
+
+msgid "Pay or get lost"
+msgstr "付钱，或者迷路"
+
+msgid "Pay to be last"
+msgstr "付钱排最后"
+
+msgid "Pay {money}"
+msgstr "付 {money}"
+
+msgid "Pay, or find your own way. Most people pay."
+msgstr "付钱，或者自己找路。大多数人付钱。"
+
+msgid "Pearls trickle in from Sanbi Bay without any loans."
+msgstr "珀尔从桑比湾细水长流地进账，不用放任何贷款。"
+
+msgid "People bring the money themselves, borrow more, and come to like you."
+msgstr "人们会自己把钱送来，借得更多，也渐渐喜欢你。"
+
+msgid "People say please"
+msgstr "人们会说请了"
+
+msgid "People say your cellar is empty. People are standing outside the office, waiting to see if people are right."
+msgstr "人们说你的地窖是空的。人们正站在放贷所外面，等着看人们说得对不对。"
+
+msgid "People who want the treaty signed again."
+msgstr "希望条约重新签一次的人。"
+
+msgid "Pick what they learned and a backer"
+msgstr "选他们学到的东西和一个靠山"
+
+msgid "Pick who stands behind it"
+msgstr "选谁站在它背后"
+
+msgid "PPs (once Pussy Power)"
+msgstr "PPs（曾经的普西帕瓦）"
+
+msgid "present"
+msgstr "有人手"
+
+msgid "Press one to hear it, as loud as it is in the game."
+msgstr "点一个听听，音量和游戏里一样。"
+
+msgid "Put money for the bill aside"
+msgstr "留出付账单的钱"
+
+msgid "Putting a guild back in the book costs one Sapphire. The heir turned out every pocket in the house, and then the pockets of the coats of the dead. It wasn't enough."
+msgstr "把公会重新写进账本要一个萨菲尔。继承人翻遍了家里的每个口袋，又翻了死者外套的口袋。还是不够。"
+
+msgid "Putting the guild back in the book costs {money}. The heir gets {share} of the money, every office a little smaller, and the family name, worth {times} times the first one's now."
+msgstr "把公会重新写进账本要花 {money}。继承人得到 {share} 的钱，每间放贷所都小一点，还有家族的名声，如今是第一代的 {times} 倍。"
+
+msgid "{question}: \"{answer}\". It was the careful answer."
+msgstr "{question}：“{answer}”。这是谨慎的回答。"
+
+msgid "Quiet"
+msgstr "小声"
+
+msgid "Quiet shoes"
+msgstr "轻声的鞋"
+
+msgid "Raids into the swamps. Half of Sanbi buys them drinks and the other half pretends not to know."
+msgstr "突袭沼泽。桑比一半的人请他们喝酒，另一半假装不知道。"
+
+msgid "{rate} a day"
+msgstr "每天 {rate}"
+
+msgid "{rate} a day, and {takes} of what you earn until it's paid. You know how this works."
+msgstr "每天 {rate}，还清之前拿走你收入的 {takes}。你懂这一套的。"
+
+msgid "Reach 1039 A.G."
+msgstr "到达 1039 A.G."
+
+msgid "Reach 1390 everywhere, and with a clean record."
+msgstr "到达 1390 年时遍布各地，而且记录清白。"
+
+msgid "Reach 1390 with Forway in your book."
+msgstr "到达 1390 年时，福威在你的账本上。"
+
+msgid "Reach 1390 with towns that are glad of you."
+msgstr "到达 1390 年，各城镇都庆幸有你。"
+
+msgid "Reach any coastal town early, with no road to pay for."
+msgstr "早早就能到任何海边城镇，不用付路费。"
+
+msgid "Reach the tenth generation."
+msgstr "到达第十代。"
+
+msgid "Read how it ended"
+msgstr "看看结局如何"
+
+msgid "Read it out loud"
+msgstr "大声念出来"
+
+msgid "Read page two"
+msgstr "读第二页"
+
+msgid "Red Winga is taken down."
+msgstr "雷德温加被端掉了。"
+
+msgid "Refinance"
+msgstr "转贷"
+
+msgid "Remembered birthdays"
+msgstr "记得生日"
+
+msgid "Rich families marry each other. The four leaders are now one very large dinner table."
+msgstr "有钱人家互相通婚。四位首领如今成了一张非常大的餐桌。"
+
+msgid "Rich people order verdicts like they order wine."
+msgstr "有钱人点判决就像点酒一样。"
+
+msgid "Rival"
+msgstr "对手"
+
+msgid "Rivals can buy a verdict against you."
+msgstr "对手也能买一份对你不利的判决。"
+
+msgid "{rival} bought a late loan of yours in {town}. That shop is theirs for a year."
+msgid_plural "{rival} bought {n} late loans of yours, one of them in {town}. Those shops are theirs for a year."
+msgstr[0] "{rival}买走了你 {n} 笔逾期贷款，其中有{town}的。那里的店铺一年内归他们。"
+
+msgid "{rival} bought this loan. The shop is theirs for another {time}."
+msgstr "{rival}买走了这笔贷款。店铺还会归他们{time}。"
+
+msgid "Roadblock"
+msgstr "路障"
+
+msgid "run it"
+msgstr "掌权"
+
+msgid "Runners who bring Walking Heart stones down from Hifuna."
+msgstr "把沃金哈特石从希富纳带下来的跑腿人。"
+
+msgid "Runs a franchise model in the countryside and never kills."
+msgstr "在乡下经营连锁模式，从不杀人。"
+
+msgid "Sanbi loyalists who want their king back."
+msgstr "想让国王回来的桑比保王派。"
+
+msgid "Sanbi pays them for its own Pearls."
+msgstr "桑比为自己的珀尔付钱给他们。"
+
+msgid "Sanbi Region"
+msgstr "桑比地区"
+
+msgid "Sanbi's pearl collectors, at war with the Cruros."
+msgstr "桑比的采珠人，正和克鲁罗人开战。"
+
+msgid "Sanbi's villages vote for their own leaders again, and the cause runs out of angry people."
+msgstr "桑比的村庄又开始投票选自己的领袖，这份事业的愤怒之人用完了。"
+
+msgid "Save here"
+msgstr "保存在这里"
+
+msgid "Save now"
+msgstr "现在保存"
+
+msgid "Saved"
+msgstr "已保存"
+
+msgid "Saved. The game also saves itself at every council."
+msgstr "已保存。游戏也会在每次议会时自动保存。"
+
+msgid "Saved: the book closes"
+msgstr "已保存：账本合上"
+
+msgid "Saves"
+msgstr "存档"
+
+msgid "Say the ink has faded"
+msgstr "说墨水已经褪了"
+
+msgid "Section #9 is added to the treaty: Forway manages essential goods and pays subsidies."
+msgstr "条约加了第 9 条：福威掌管生活必需品，并发放补贴。"
+
+msgid "Section #9 is added: Forway manages essential goods."
+msgstr "加了第 9 条：福威掌管生活必需品。"
+
+msgid "See what every borrower owes anyone, and buy any of those debts."
+msgstr "能看到每个借款人欠任何人的钱，并买下其中任何一笔债。"
+
+msgid "Sell an extension."
+msgstr "卖出一次展期。"
+
+msgid "Sell the same borrower four extensions."
+msgstr "向同一个借款人卖四次展期。"
+
+msgid "Send flowers"
+msgstr "送花"
+
+msgid "Send the heir out to collect"
+msgstr "派继承人出去收账"
+
+msgid "Send your regards"
+msgstr "代为问好"
+
+msgid "Settings"
+msgstr "设置"
+
+msgid "Settle"
+msgstr "和解"
+
+msgid "Seven centuries. Everybody owes you something."
+msgstr "七个世纪。人人都欠你点什么。"
+
+msgid "{share} of what you earn"
+msgstr "你收入的 {share}"
+
+msgid "Shark"
+msgstr "高利贷"
+
+msgid "Shark loan"
+msgstr "高利贷款"
+
+msgid "Shark rate here"
+msgstr "这里的高利贷利率"
+
+msgid "Shops taken"
+msgstr "收走的店铺"
+
+msgid "Sick of the BS, they cut the chokers, walk out and keep the keys."
+msgstr "受够了那套狗屁，她们剪掉项圈，一走了之，还留下了钥匙。"
+
+msgid "Signed for your exile"
+msgstr "已签你的流放令"
+
+msgid "Signed in blood"
+msgstr "以血签字"
+
+msgid "Slavery ends on paper, so the slavers move to paper."
+msgstr "奴隶制在纸面上结束了，于是奴隶贩子转移到纸面上。"
+
+msgid "Slower, but free."
+msgstr "慢一点，但免费。"
+
+msgid "Small groups on the Deltacross trails start using the name because nobody takes it seriously."
+msgstr "德尔塔克罗斯小径上的小团伙开始用这个名字，因为没人把它当回事。"
+
+msgid "Small guilds led by women start covering for each other on the Forway to Sanbi road, where the Blue Wozens have just turned up."
+msgstr "由女人带领的小公会开始在福威到桑比的路上互相照应，布卢沃增斯刚刚在那里出现。"
+
+msgid "Somebody dug a tunnel"
+msgstr "有人挖了条地道"
+
+msgid "Somebody proved you know the wrong people. An authority signed for your exile."
+msgstr "有人证明了你认识不该认识的人。一个权威机构签了你的流放令。"
+
+msgid "Somebody says the word cap"
+msgstr "有人说出了“上限”二字"
+
+msgid "Somebody signs for your exile"
+msgstr "有人签了你的流放令"
+
+msgid "Sounds"
+msgstr "声音"
+
+msgid "Start a house"
+msgstr "创立家族"
+
+msgid "Start a new house"
+msgstr "创立新家族"
+
+msgid "Start with a pile of the old kingdom's money."
+msgstr "开局就有一大堆旧王国的钱。"
+
+msgid "Stay out of it"
+msgstr "别掺和"
+
+msgid "Still here"
+msgstr "还在这里"
+
+msgid "Still owed from last time"
+msgstr "上次欠下的"
+
+msgid "Still there, still the same size, still the same deal. The one faction that never changed."
+msgstr "还在那里，还是那么大，还是那份协议。唯一从未改变的派系。"
+
+msgid "Stop the clock on their debts"
+msgstr "让他们的债停表"
+
+msgid "Straight from the shell"
+msgstr "刚出壳的"
+
+msgid "strong"
+msgstr "强大"
+
+msgid "Strong knuckles"
+msgstr "硬指节"
+
+msgid "Sundeath keeps their banners the longest, since it never needed convincing."
+msgstr "桑德斯保留他们的旗帜最久，因为它从来不需要说服。"
+
+msgid "Sundeath's pharaoh"
+msgstr "桑德斯的法老"
+
+msgid "{s} s"
+msgstr "{s} 秒"
+
+msgid "Take the shop"
+msgstr "收走店铺"
+
+msgid "Teach the heir the book"
+msgstr "教继承人看账本"
+
+msgid "Tear up the worst contracts"
+msgstr "撕掉最糟的契约"
+
+msgid "Ten portraits on the stairs"
+msgstr "楼梯上的十幅肖像"
+
+msgid "Text size"
+msgstr "文字大小"
+
+msgid "That can't be done"
+msgstr "这件事做不到"
+
+msgid "That family is the baron's, and Kozaku has not forgiven them. The Blue Wozens finish it."
+msgstr "那是男爵的家族，而小作还没原谅他们。布卢沃增斯给了它了结。"
+
+msgid "That isn't a save"
+msgstr "那不是存档"
+
+msgid "The adventurers came back, one short, with a chest. Your part was as good as they said."
+msgstr "冒险者们回来了，少了一个，带着一只箱子。你那份跟他们说的一样好。"
+
+msgid "The adventurers' rope came back. That's all that did."
+msgstr "冒险者的绳子回来了。回来的也就只有绳子。"
+
+msgid "The angriest region is at {ire} of 100. A gift takes {n} off everywhere, and the next one costs more."
+msgstr "最愤怒的地区是 100 分里的 {ire} 分。一份礼物让各地都减 {n}，下一份会更贵。"
+
+msgid "The bad Wood Yabuca get in. The guild starts selling protection from the Wood People it sets loose itself."
+msgstr "坏的伍德亚布卡混了进来。公会自己放出伍德皮普尔，再出售对付它们的保护。"
+
+msgid "The Bagarisa Brothers' successors, who sell verdicts."
+msgstr "巴加里萨兄弟的后继者，出售判决。"
+
+msgid "The bandits of the Ganyrami ruins and Aldemeri call themselves Beer Balls too."
+msgstr "加尼拉米遗迹和阿尔德梅里的强盗也自称比尔博尔斯。"
+
+msgid "The berries were small and the days were long. Half your borrowers ask to be let off a little."
+msgstr "莓果很小，日子很长。你一半的借款人都请求通融一下。"
+
+msgid "The best run houses in the four kingdoms, with a share for everyone and no secrets for sale. Mostly."
+msgstr "四王国里经营得最好的馆子，人人有份，也没有秘密出售。基本上吧。"
+
+msgid "The biggest hand collections in the game, all along that road."
+msgstr "全游戏最大的上门收账，全在那条路沿线。"
+
+msgid "The bill so far"
+msgstr "目前的账单"
+
+msgid "The bill wasn't paid, and then it wasn't paid again. They took the balls, the desks and the sign over the door. Someone from the embassy is already measuring the windows."
+msgstr "账单没付，然后又没付。他们拿走了球、桌子和门上的招牌。大使馆的人已经在量窗户了。"
+
+msgid "The bill wasn't paid. Forway called the debt in: {money}."
+msgstr "账单没付。福威催收债务：{money}。"
+
+msgid "The bill wasn't paid. You owe {money}. Until it's paid, Forway takes nine tenths of everything you earn. If any of it is still owed after the next council, the house is finished, and it's a final end."
+msgstr "账单没付。你欠 {money}。在还清之前，福威拿走你全部收入的十分之九。如果下次议会之后还有欠款，家族就完了，而且是最终结局。"
+
+msgid "The bill: called in. You owe {money}."
+msgstr "账单：被催收。你欠 {money}。"
+
+msgid "The bill: settled"
+msgstr "账单：已付清"
+
+msgid "The Blood and Soil groups are rivals. Lend too much to one and the other stops paying."
+msgstr "血派和土派是对头。给一边放贷太多，另一边就不还钱了。"
+
+msgid "The book"
+msgstr "账本"
+
+msgid "The book or the door"
+msgstr "账本还是门"
+
+msgid "The boss's road"
+msgstr "老大的路"
+
+msgid "The Bright-Reds who stayed start charging."
+msgstr "留下来的鲜红开始收费。"
+
+msgid "The brothers die of old age within a year of each other. Nobody agrees on who judges next."
+msgstr "兄弟俩在一年之内相继老死。下一个由谁来审判，没人能达成一致。"
+
+msgid "The carts are stuck between two of your offices. Forway will fix it in five years, it says, as it said five years ago."
+msgstr "大车卡在你两间放贷所之间。福威说五年后会修，五年前它也是这么说的。"
+
+msgid "The catch: {text}"
+msgstr "代价：{text}"
+
+msgid "The chest won't close"
+msgstr "箱子关不上了"
+
+msgid "The clerk collects and lends by itself now"
+msgstr "职员现在会自己收款和放贷"
+
+msgid "The clerk collects, lends again and sells extensions."
+msgstr "职员会收款、再次放贷并卖展期。"
+
+msgid "The clerks want a raise"
+msgstr "职员想涨工资"
+
+msgid "The clock runs again"
+msgstr "时钟重新走动"
+
+msgid "The clock stops"
+msgstr "时钟停下"
+
+msgid "The collectors say the money is at the door. The clerks say it's in the book. They've stopped having lunch together."
+msgstr "收账人说钱在门口。职员说钱在账本里。他们已经不一起吃午饭了。"
+
+msgid "The contract with the baron goes bad. Kozaku and two others start robbing the baron's family."
+msgstr "和男爵的契约出了岔子。小作和另外两人开始抢劫男爵一家。"
+
+msgid "The council of {year}"
+msgstr "{year} 年的议会"
+
+msgid "The desert is closed, and Forway counts you among the people who closed it. An authority signed for your exile."
+msgstr "沙漠封了，福威把你也算在封它的人里。一个权威机构签了你的流放令。"
+
+msgid "The end, in 1390"
+msgstr "结局，1390 年"
+
+msgid "The family disappears on the road. The two brothers start with the bandits nearest home."
+msgstr "一家人在路上失踪。兄弟俩先从离家最近的强盗下手。"
+
+msgid "The family name is worth 20% more."
+msgstr "家族的名声值钱 20%。"
+
+msgid "The family sits down with the map. There are more towns on it than chairs in the room."
+msgstr "一家人围着地图坐下。上面的城镇比屋里的椅子还多。"
+
+msgid "The farm south of Forway is destroyed when a Hifuna beast explodes in it. The other franchises carry on."
+msgstr "福威南边的农场毁了，一头希富纳魔兽在里面爆炸。其他加盟店照常经营。"
+
+msgid "The few who are left move toward Fuhrair and turn to living long enough to see it happen."
+msgstr "剩下的少数人往弗莱尔去，转而设法活得够久，好亲眼看到那一天。"
+
+msgid "The franchise model: one chef, one herbalist and ten cultivators for each farm."
+msgstr "连锁模式：每座农场一名厨师、一名草药师和十名种植者。"
+
+msgid "The gang is now three generations of people working for one boss who no longer says why."
+msgstr "这帮人如今是三代人，为同一个老大干活，而他已不再说为什么。"
+
+msgid "The guilds take Hidden Soreno's money and protection and answer to them from here on."
+msgstr "各公会接受希登索雷诺的钱和保护，从此听命于他们。"
+
+msgid "The heir takes the chair"
+msgstr "继承人坐上椅子"
+
+msgid "The heir took the chair, with {backer} behind the house."
+msgstr "继承人坐上了椅子，家族背后是{backer}。"
+
+msgid "The house is lost"
+msgstr "家族覆灭"
+
+msgid "The house stands, the book is open, and there is a chair ready for the next one. Twenty-three heirs, and nobody closed the door behind them."
+msgstr "家族还在，账本还开着，还有一把椅子等着下一位。二十三位继承人，没有一个随手关门。"
+
+msgid "The house stood for"
+msgstr "家族延续了"
+
+msgid "The king's guards refuse to hand in their bows and hold the woods around Sanbi."
+msgstr "国王的卫兵拒绝交出弓，守住了桑比周围的树林。"
+
+msgid "The kingdoms still stand. So does the plan, and it has never been this well paid for. Nobody will write down where the money came from. You taught them that."
+msgstr "王国依然屹立。那个计划也是，而且从没有过这么充足的资金。没人会记下钱是从哪儿来的。这是你教他们的。"
+
+msgid "The largest loans in the game, and one big strike that ruins a rival."
+msgstr "全游戏最大的贷款，外加一次能毁掉一个对手的重击。"
+
+msgid "The last boat sinks by itself."
+msgstr "最后一条船自己沉了。"
+
+msgid "The last chef takes a job with Forway."
+msgstr "最后一名厨师去福威上班了。"
+
+msgid "The last crew goes up and doesn't come down. Their hidden stones are still out there, and one is waiting for Kozaku."
+msgstr "最后一队人上去了，再没下来。他们藏起来的石头还在外面，其中一块正等着小作。"
+
+msgid "The last guides go back to showing people the way, for tips."
+msgstr "最后的向导们回去给人指路，赚点小费。"
+
+msgid "The last of the first Fallen Tree are caught or revived into debt."
+msgstr "第一代福伦特里的最后几人被抓住，或者被复活后背上了债。"
+
+msgid "The last of them walk into Bahyum Castle on a bad mood day."
+msgstr "他们中的最后一批人在坏心情日走进了巴休姆城堡。"
+
+msgid "The last subgroup stops pretending to be a group."
+msgstr "最后一个小组不再假装自己是个团体。"
+
+msgid "The last town you lent in has a battalion in its square and a new leader in its hall. There's nobody left who can borrow, and nobody left who would."
+msgstr "你放贷的最后一座城镇，广场上驻着一个营，厅堂里坐着新领袖。再没有借得起的人，也没有愿意借的人了。"
+
+msgid "The Lenders"
+msgstr "The Lenders"
+
+msgid "The letters for this language couldn't be downloaded"
+msgstr "无法下载这种语言的字体"
+
+msgid "The loan from Forway has grown past anything it was. Forway called the debt in: {money}."
+msgstr "向福威借的钱涨得比以往任何时候都多。福威催收债务：{money}。"
+
+msgid "The loan from Forway has grown past anything it was. You owe {money}. Until it's paid, Forway takes nine tenths of everything you earn. If any of it is still owed after the next council, the house is finished, and it's a final end."
+msgstr "向福威借的钱涨得比以往任何时候都多。你欠 {money}。在还清之前，福威拿走你全部收入的十分之九。如果下次议会之后还有欠款，家族就完了，而且是最终结局。"
+
+msgid "The most money, if you chase it. Four in ten don't pay on the day."
+msgstr "钱最多，只要你肯追。十个人里有四个不按时还。"
+
+msgid "The name moves toward the terms you lend on, and it decides who will back the next heir. It's worth {times} times the first one's: every loan is that much bigger. The next heir gets {next}."
+msgstr "名声会朝你放贷的条件靠拢，并决定谁会支持下一位继承人。它如今是第一代的 {times} 倍：每笔贷款都大这么多。下一位继承人得到 {next}。"
+
+msgid "The new game ends here."
+msgstr "新的游戏到此结束。"
+
+msgid "The next heir inherits a tenth more of everything."
+msgstr "下一位继承人的一切都多继承十分之一。"
+
+msgid "The next heir inherits a tenth more."
+msgstr "下一位继承人多继承十分之一。"
+
+msgid "The old bandit gang is long gone after a war with its own children. The guilds that descend from it run Flatland and pick who sits in the embassy."
+msgstr "老强盗团伙和自己的孩子打了一仗，早已不在。由它衍生的公会管着弗拉特兰，并决定谁坐进大使馆。"
+
+msgid "The one who comes after you has opinions, and has started to say them at dinner."
+msgstr "你的接班人很有主见，而且已经开始在饭桌上说出来了。"
+
+msgid "The only heist by the original Beer Balls: fat men in Tolerideme after beer money, caught on the spot."
+msgstr "初代比尔博尔斯唯一的一次抢劫：托勒里德梅几个想弄酒钱的胖子，当场被抓。"
+
+msgid "The other lender"
+msgstr "另一个放贷人"
+
+msgid "The other lender buys a late loan"
+msgstr "另一个放贷人买走一笔逾期贷款"
+
+msgid "The palace still has a bench free. Merchants on it hear things a year early."
+msgstr "宫里还空着一条长凳。坐在上面的商人能提前一年听到消息。"
+
+msgid "The peak as Pussy Power, with dog tags and an insignia on the right arm."
+msgstr "作为普西帕瓦的巅峰，挂着狗牌，右臂上有徽章。"
+
+msgid "The pharaoh's word is absolute. A decree can cancel a batch of your loans."
+msgstr "法老的话就是绝对。一道法令就能取消你一批贷款。"
+
+msgid "The pharaoh's word: some of your loans never existed."
+msgstr "法老发话了：你的一些贷款从来不存在。"
+
+msgid "The present day"
+msgstr "当下"
+
+msgid "The press is stuck again"
+msgstr "印刷机又卡住了"
+
+msgid "The price of everything"
+msgstr "样样都涨价"
+
+msgid "The printers can't make contracts until somebody pays for a new roller."
+msgstr "在有人出钱买新滚筒之前，印刷工做不了契约。"
+
+msgid "The Prosperity Treaty. Forway is founded, with embassies, adventurers and one currency."
+msgstr "《繁荣条约》。福威成立，有了大使馆、冒险者和统一的货币。"
+
+msgid "The question of the year lands in the book"
+msgstr "年度问题写进了账本"
+
+msgid "The quickest money of any backer."
+msgstr "所有靠山里来钱最快的。"
+
+msgid "The research pays off. Some of their members are far older than they should be."
+msgstr "研究有了回报。他们的一些成员比该有的岁数老得多。"
+
+msgid "The richest people in Forway, slow to act and extremely precise. Flatland's bandit guilds fold into them."
+msgstr "福威最有钱的人，行动缓慢，极其精准。弗拉特兰的强盗公会并入了他们麾下。"
+
+msgid "The road is mud"
+msgstr "路成了泥"
+
+msgid "The shop is boarded up. The whole street saw it."
+msgstr "店铺被钉上了木板。整条街都看见了。"
+
+msgid "The steward decides for you"
+msgstr "管家替你决定"
+
+msgid "The steward holds this council in {n} s."
+msgstr "管家将在 {n} 秒后主持这次议会。"
+
+msgid "The three sisters come to Tolerideme and turn it into farmland over the next sixty years."
+msgstr "三姐妹来到托勒里德梅，在接下来的六十年里把它变成了农田。"
+
+msgid "The towns bled dry"
+msgstr "被榨干的城镇"
+
+msgid "The trade grants are renewed"
+msgstr "贸易许可换发"
+
+msgid "The trees walked over two of your borrowers. The guild says it wasn't on purpose."
+msgstr "那些树从你两个借款人身上踩了过去。公会说不是故意的。"
+
+msgid "The triangle way"
+msgstr "特赖安格尔的规矩"
+
+msgid "The trusted house"
+msgstr "受信赖的家族"
+
+msgid "The uprising fails. A desert nobody can cross starves the people holding it first, and Gandew and Forway take the towers back one by one."
+msgstr "起义失败。谁也过不去的沙漠，先饿垮的是占着它的人，甘杜和福威把塔一座一座夺了回来。"
+
+msgid "The uprising won, and it pays its debts: many times over."
+msgstr "起义赢了，而且它会还债：好多好多倍。"
+
+msgid "The uprising. They put out the tower fires and hold the whole Gandew region hostage: nobody crosses the desert until it separates from Forway."
+msgstr "起义。他们熄灭塔火，劫持了整个甘杜地区：在它脱离福威之前，谁也别想穿越沙漠。"
+
+msgid "The uprising. Tolerideme gets its Farm Leader and its Alcohol Leader."
+msgstr "起义。托勒里德梅有了农场领袖和酒领袖。"
+
+msgid "The villages became a kingdom through the treaty, as an exchange of favors. Leaders and governor keep each other in check, and Deltacross votes by the back door."
+msgstr "这些村庄靠条约成了一个王国，那是一场利益交换。村长们和总督互相牵制，德尔塔克罗斯则走后门投票。"
+
+msgid "The Walking Heart stone, then every road between Forway and Sanbi."
+msgstr "先是沃金哈特石，然后是福威和桑比之间的每条路。"
+
+msgid "The wells are low"
+msgstr "井水浅了"
+
+msgid "The whole south of the map, Sundeath included, and into Forway. 2 Dark-Red and 17+ Bright-Red."
+msgstr "地图的整个南方，包括桑德斯，一直到福威。2 只深红，17 只以上的鲜红。"
+
+msgid "The wilds between Forway and Sanbi and the Lishin Ruins. The present den is not the first."
+msgstr "福威和桑比之间的荒野，以及利欣遗迹。现在的巢穴不是第一个。"
+
+msgid "The world is as it was. Only the book is different."
+msgstr "世界还是原来的样子。只有账本不同了。"
+
+msgid "The {nth} head of {house} took the chair, with {backer} behind the house."
+msgstr "{house}第 {n} 代当家坐上了椅子，家族背后是{backer}。"
+
+msgid "Their best years. Every farm that burns is replaced by two."
+msgstr "他们最好的年头。每烧掉一座农场，就补上两座。"
+
+msgid "Their best years: Flatland, Sundeath and the roads into Forway."
+msgstr "他们最好的年头：弗拉特兰、桑德斯，以及通往福威的路。"
+
+msgid "Their grandchildren join the embassy, so the protection fades each generation."
+msgstr "他们的孙辈加入了大使馆，所以这份保护一代比一代弱。"
+
+msgid "Their insignia goes up on TOP WANTED and never comes down."
+msgstr "他们的徽章上了“头号通缉”，再也没下来过。"
+
+msgid "Their peak: friends in every embassy, and officials in Forway's own ranks."
+msgstr "他们的巅峰：每座大使馆都有朋友，福威自己的队伍里也有官员。"
+
+msgid "Then it was time for a council, so the clock stopped and waited for you."
+msgstr "然后到了开议会的时候，所以时钟停下来等你。"
+
+msgid "There is an office of yours in every region, and a clean page with your name on it in every embassy. Everyone owes you something. Nobody has noticed that it's everyone."
+msgstr "每个地区都有你的放贷所，每座大使馆里都有一页写着你名字的干净记录。人人都欠你点什么。没人注意到，那是所有人。"
+
+msgid "There isn't enough. Forway will call in the rest, and take nine tenths of what you earn until it's paid."
+msgstr "钱不够。福威会催收剩下的部分，并在还清之前拿走你收入的十分之九。"
+
+msgid "There isn't enough. You already owe from last time, so this ends the house."
+msgstr "钱不够。上次的还没还清，所以家族到此为止。"
+
+msgid "These would have you, going by your name in {year}."
+msgstr "看你 {year} 年的名声，这些人愿意要你。"
+
+msgid "They act out of Forway, with Flatland's bandit guilds folded under them. 4 leaders and 15+ Sorenos."
+msgstr "他们以福威为据点，弗拉特兰的强盗公会并入麾下。4 名首领，15 名以上的索雷诺。"
+
+msgid "They buy Flatland's bandit guilds instead of fighting them."
+msgstr "他们买下弗拉特兰的强盗公会，而不是跟它们打。"
+
+msgid "They buy up your late borrowers unless you get there first."
+msgstr "除非你先到一步，否则他们会买走你逾期的借款人。"
+
+msgid "They call in favors you can't refuse. From about 1220 they work in the open, so everyone knows whose money you use."
+msgstr "他们会来讨你无法拒绝的人情。大约从 1220 年起，他们公开行事，所以人人都知道你用的是谁的钱。"
+
+msgid "They can't pay for another month."
+msgstr "他们付不起再宽限一个月的钱。"
+
+msgid "They clear rival bandits and collect at once, across the widest area of any faction."
+msgstr "他们清除对手强盗，并立刻收账，地盘是所有派系里最广的。"
+
+msgid "They distrust outsiders. Every office you open off the island costs much more."
+msgstr "他们不信任外人。你在岛外开的每间放贷所都贵得多。"
+
+msgid "They have a quest, a map, and no money for rope. They offer you a part of whatever is at the end of it."
+msgstr "他们有任务，有地图，就是没钱买绳子。不管尽头有什么，他们都愿意分你一份。"
+
+msgid "They have your secrets too, and their price keeps rising. Stop paying and they hand Forway the proof."
+msgstr "他们也握着你的秘密，而且价钱一直涨。停止付钱，他们就把证据交给福威。"
+
+msgid "They hit Manhia's circus caravan near Deltacross and free everyone in it, Perderhora included."
+msgstr "她们在德尔塔克罗斯附近袭击了曼希娅的马戏团车队，放走了里面所有人，包括佩尔德奥拉。"
+
+msgid "They hold every crossing between Endlessfog, Tastyleaf and Triangle."
+msgstr "他们占着恩德莱斯福格、泰斯蒂利夫和特赖安格尔之间的每条航线。"
+
+msgid "They leave Forway for good, or so everyone thinks."
+msgstr "他们永远离开了福威，至少人人都这么以为。"
+
+msgid "They punish innocent people too, and that ire is yours."
+msgstr "他们也惩罚无辜的人，那份民怨算在你头上。"
+
+msgid "They reach Sundeath, where guilty until proven innocent is already the law, and find half a city that agrees with them."
+msgstr "他们到了桑德斯，那里“证明清白之前都有罪”本来就是法律，半座城的人都赞同他们。"
+
+msgid "They register as an ordinary guild and stop being a faction."
+msgstr "她们注册成普通公会，不再是派系。"
+
+msgid "They sent a battalion"
+msgstr "他们派来了一个营"
+
+msgid "They set the rate, and they can read your book too."
+msgstr "利率由他们定，他们也能看你的账本。"
+
+msgid "They stop hiding. What they did in the dark they now do through contracts, and TOP WANTED quietly loses their insignia."
+msgstr "他们不再躲藏。从前在暗处做的事，如今通过契约来做，“头号通缉”也悄悄撤下了他们的徽章。"
+
+msgid "They take a cut of every collection, and it grows with your success."
+msgstr "每次收账他们都要抽成，你越成功，抽得越多。"
+
+msgid "They take over the villages on the island too, mostly by being the only ones who answer the door."
+msgstr "他们也接管了岛上的村庄，主要是因为只有他们会应门。"
+
+msgid "They wrote a song about you"
+msgstr "他们写了首关于你的歌"
+
+msgid "They'd never borrow from anyone your backer knows."
+msgstr "他们绝不会向你靠山认识的任何人借钱。"
+
+msgid "They're ignored and have no money. Everything has to come from your own pocket."
+msgstr "没人理他们，他们也没钱。一切都得你自己掏腰包。"
+
+msgid "They're on Forway's kill-on-sight list, so helping them raises your Forway bill."
+msgstr "他们在福威的格杀名单上，所以帮他们会让你的福威账单变高。"
+
+msgid "They've turned on you. The bonus is gone."
+msgstr "他们已与你为敌。加成没了。"
+
+msgid "They've written it down, in three copies, with a very good argument on page two."
+msgstr "他们写了下来，一式三份，第二页上的理由非常好。"
+
+msgid "Things snowball"
+msgstr "越滚越大"
+
+msgid "This is final, but every save you made is still there."
+msgstr "这是最终结局，但你的每个存档都还在。"
+
+msgid "This save can't be opened"
+msgstr "无法打开这个存档"
+
+msgid "Threaten a family once and they turn on you for the rest of that generation."
+msgstr "只要威胁一次某个家庭，她们就会在那一代剩下的时间里与你为敌。"
+
+msgid "Three guilds have controlled Triangle City since the Greed Period. Forway gave up some of its power there to avoid a massacre."
+msgstr "从贪婪时期起，三个公会就控制着特赖安格尔城。福威为了避免一场屠杀，放弃了在那里的一部分权力。"
+
+msgid "Three nari stone caches robbed, worth tens of Sapphires. One thief bleeds on the floor and is identified."
+msgstr "三处纳里石储藏被劫，价值数十个萨菲尔。一个小偷把血滴在地上，被认了出来。"
+
+msgid "Three of the four authorities have signed for your exile to Hifuna. The next signature ends the house, and it's a final end. Bring the ire under {n} in every region before the next gathering: lend fairly, forgive, or pay a bribe at the council."
+msgstr "四个权威机构中已有三个签了把你流放到希富纳的命令。再有一个签名，家族就到此为止，而且是最终结局。在下次聚会之前，把每个地区的民怨降到 {n} 以下：公道放贷、免除贷款，或在议会上行贿。"
+
+msgid "Three regions report the same thing in three different handwritings. People will borrow for water."
+msgstr "三个地区用三种不同的字迹报告了同一件事。人们会为了水借钱。"
+
+msgid "Three Sapphire adventurers swear to finish what the courtroom scientists started."
+msgstr "三名萨菲尔冒险者发誓要完成宫廷科学家开了头的事。"
+
+msgid "{time} went by, and the house earned {money}."
+msgstr "{time}过去了，家族赚了 {money}。"
+
+msgid "{title}: {text}"
+msgstr "{title}: {text}"
+
+msgid "Tolerideme farm villages"
+msgstr "托勒里德梅的农庄"
+
+msgid "Tolerideme Region"
+msgstr "托勒里德梅地区"
+
+msgid "Tolerideme's brewers against the alcohol tax, which pays for a war against Bahyum."
+msgstr "托勒里德梅的酿酒人，反对用来支付对巴休姆战争的酒税。"
+
+msgid "Tolerideme's new farms push into the trees. A guild forms to kill the Wood People that fight back, and it is good at it."
+msgstr "托勒里德梅的新农场挤进了树林。一个公会成立了，专杀反抗的伍德皮普尔，而且很擅长。"
+
+msgid "Town"
+msgstr "城镇"
+
+msgid "Towns are 10% quicker to borrow this year."
+msgstr "今年城镇借钱快 10%。"
+
+msgid "Towns doing well"
+msgstr "过得不错的城镇"
+
+msgid "Towns grow loyal a third faster."
+msgstr "城镇变忠心的速度快三分之一。"
+
+msgid "Towns grow loyal. A little ire goes away."
+msgstr "城镇更忠心了。民怨消了一点。"
+
+msgid "Towns grow loyal. Thieves look too: a twentieth of your money goes missing."
+msgstr "城镇更忠心了。小偷也看了：你二十分之一的钱不见了。"
+
+msgid "Towns grow very loyal."
+msgstr "城镇变得非常忠心。"
+
+msgid "Towns sink into debt 15% slower."
+msgstr "城镇陷入债务的速度慢 15%。"
+
+msgid "Towns that hear them trust you, and your ire drops fast."
+msgstr "听过他们的城镇会信任你，民怨也降得快。"
+
+msgid "{town} owed half of what it earns. Forway sent a battalion, and your office there is gone."
+msgstr "{town}欠的债达到了收入的一半。福威派来一个营，你在那里的放贷所没了。"
+
+msgid "Traditions"
+msgstr "传统"
+
+msgid "Translated by AI from Deovandski's original English."
+msgstr "由 AI 译自 Deovandski 的英文原作。"
+
+msgid "Triangle City's underbelly. 3 Trianglers and 30+ Lovers."
+msgstr "特赖安格尔城的黑暗面。3 名特赖安格勒斯，30 名以上的洛弗斯。"
+
+msgid "Tried to stay out of the treaty, and kept its own ruler and its presumption of guilt. Trades at home price in both the Freeish and Gandew regions."
+msgstr "曾想置身条约之外，保住了自己的统治者和有罪推定。在弗里伊什和甘杜两个地区都按本地价做买卖。"
+
+msgid "Trust"
+msgstr "信任"
+
+msgid "Two gates"
+msgstr "两道大门"
+
+msgid "Two pearls, please"
+msgstr "两个珀尔，谢谢"
+
+msgid "up to {n}"
+msgstr "最多 {n}"
+
+msgid "Use the quiet"
+msgstr "利用这份清静"
+
+msgid "Version {version}. The world comes from HusbandOutWorld and Vraki Atlas."
+msgstr "版本 {version}。世界来自 HusbandOutWorld 和 Vraki Atlas。"
+
+msgid "Vigilantes across the whole south. Guilty until proven innocent."
+msgstr "横行整个南方的私刑者。在证明清白之前都有罪。"
+
+msgid "Village in the {region}"
+msgstr "{region}的村庄"
+
+msgid "Villagers who keep bartering."
+msgstr "坚持以物易物的村民。"
+
+msgid "Walk around it"
+msgstr "绕着走"
+
+msgid "War chest"
+msgstr "军费"
+
+msgid "Wasn't us"
+msgstr "不是我们干的"
+
+msgid "We know things"
+msgstr "我们知道些事"
+
+msgid "What did the family learn?"
+msgstr "家族学到了什么？"
+
+msgid "What the heir wants"
+msgstr "继承人想要什么"
+
+msgid "What's it called?"
+msgstr "叫什么名字？"
+
+msgid "When they win, every loan to them pays back many times over."
+msgstr "等他们赢了，借给他们的每笔贷款都会成倍成倍地还回来。"
+
+msgid "Where the house grows next"
+msgstr "家族接下来往哪儿发展"
+
+msgid "While honest: villages near Tolerideme repay faster."
+msgstr "还正派的时候：托勒里德梅附近的村庄还钱更快。"
+
+msgid "While you were away"
+msgstr "你不在的时候"
+
+msgid "Who stands behind it, for the first thirty years?"
+msgstr "头三十年，谁站在它背后？"
+
+msgid "Who stands behind the house?"
+msgstr "谁站在家族背后？"
+
+msgid "Who's here in {year}"
+msgstr "{year} 年谁在这里"
+
+msgid "Whole villages are born owing them. Hidden Soreno prefers to dine with them than to fight them."
+msgstr "整个整个的村庄生来就欠他们的钱。希登索雷诺宁愿跟他们吃饭，也不愿跟他们打。"
+
+msgid "Wish them luck"
+msgstr "祝他们好运"
+
+msgid "With the deal signed they pull back from the rest of the island and keep to the city."
+msgstr "协议签订后，他们从岛上其他地方撤回，只守着城市。"
+
+msgid "Without Kozaku there are no Blue Wozens."
+msgstr "没有小作，就没有布卢沃增斯。"
+
+msgid "Wood People (the guild)"
+msgstr "伍德皮普尔（公会）"
+
+msgid "Word is bond"
+msgstr "说话算话"
+
+msgid "Wozefaries and Sorefaries whose families were hunted here learn the towers better than anyone."
+msgstr "家人曾在这里被捕猎的沃泽法里斯和索雷法里斯，比谁都熟悉这些塔。"
+
+msgid "Write by hand"
+msgstr "手写"
+
+msgid "You answer a letter"
+msgstr "你回了一封信"
+
+msgid "You collect one loan"
+msgstr "你收回一笔贷款"
+
+msgid "You collect several at once"
+msgstr "你一次收回好几笔"
+
+msgid "You come back to a house that worked without you"
+msgstr "你回来时，家族没有你也一直在运转"
+
+msgid "You cross the desert for free, and rivals pay or stay out."
+msgstr "你穿越沙漠免费，对手要么付钱，要么别进来。"
+
+msgid "You don't choose when they turn. After that, the trees sometimes flatten your own borrowers."
+msgstr "他们什么时候变坏不由你选。在那之后，那些树有时会踩扁你自己的借款人。"
+
+msgid "You draw 15% less ire."
+msgstr "你招来的民怨减少 15%。"
+
+msgid "You earn 20% more while you're away."
+msgstr "你不在时多赚 20%。"
+
+msgid "You forgive a loan"
+msgstr "你免除一笔贷款"
+
+msgid "You got rich slowly, and people are glad you did. In most towns where you have an office, the shops are taller than it is."
+msgstr "你慢慢变富，人们也为此高兴。在大多数有你放贷所的城镇里，店铺都比它高。"
+
+msgid "You have an office here."
+msgstr "你在这里有一间放贷所。"
+
+msgid "You hire a clerk"
+msgstr "你雇了一名职员"
+
+msgid "You knock on the door"
+msgstr "你敲门"
+
+msgid "You lend"
+msgstr "你放出贷款"
+
+msgid "You owe Forway"
+msgstr "你欠福威的"
+
+msgid "You owe {money}. It takes nine tenths of everything you earn until it's paid. If any is left after the next council, the house is finished."
+msgstr "你欠 {money}。在还清之前，它拿走你全部收入的十分之九。如果下次议会之后还有剩余，家族就完了。"
+
+msgid "You run a guild that lends money. It's the year {year}. Loans run for thirty days, and a day is a second."
+msgstr "你经营一个放贷的公会。现在是 {year} 年。贷款为期三十天，一天就是一秒。"
+
+msgid "You sell another month"
+msgstr "你又卖出一个月"
+
+msgid "You signed for a loan of {money} from Forway. It takes {n}% of what you earn until it's paid."
+msgstr "你签下了一笔向福威借的 {money} 的贷款。在还清之前，它拿走你收入的 {n}%。"
+
+msgid "You take the shop, and it's boarded up"
+msgstr "你收走店铺，店铺被钉上木板"
+
+msgid "You threatened a family, and your backers heard. They've turned on you."
+msgstr "你威胁了一个家庭，你的靠山听说了。他们已与你为敌。"
+
+msgid "You win the case and lose the room. Ire goes up."
+msgstr "你赢了案子，输了人心。民怨上升。"
+
+msgid "You're invited. It's not clear if that's because they like you or because they owe you."
+msgstr "你被邀请了。不清楚是因为他们喜欢你，还是因为他们欠你钱。"
+
+msgid "Your backer only allows fair and neutral terms."
+msgstr "你的靠山只允许公道和中立条件。"
+
+msgid "Your backer only allows fair and shark terms."
+msgstr "你的靠山只允许公道和高利贷条件。"
+
+msgid "Your backer only allows fair terms."
+msgstr "你的靠山只允许公道条件。"
+
+msgid "Your backer only allows neutral and shark terms."
+msgstr "你的靠山只允许中立和高利贷条件。"
+
+msgid "Your backer only allows neutral terms."
+msgstr "你的靠山只允许中立条件。"
+
+msgid "Your backer only allows shark terms."
+msgstr "你的靠山只允许高利贷条件。"
+
+msgid "Your backer's people live here, so loans are {share} bigger."
+msgstr "你靠山的人住在这里，所以贷款增大 {share}。"
+
+msgid "Your backers are gone, and so is your place at the table."
+msgstr "你的靠山没了，你在桌边的位置也没了。"
+
+msgid "Your best people sometimes disappear without a trace, and a proven link to them counts as plotting."
+msgstr "你最好的手下有时会消失得无影无踪，而与他们的关系一旦被证实，就算密谋。"
+
+msgid "Your borrowers have begun to send their children to you with their first pearl, to keep it safe."
+msgstr "你的借款人开始让孩子带着自己的第一个珀尔来找你，请你好好保管。"
+
+msgid "Your friend at the embassy has a new desk, closer to the window, and to the bills."
+msgstr "你在大使馆的朋友有了张新桌子，离窗户更近，离账单也更近。"
+
+msgid "Your Sanbi borrowers pay the toll too, so more of them fall behind."
+msgstr "你在桑比的借款人也要付过路费，所以落后的人更多。"

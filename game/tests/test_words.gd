@@ -105,7 +105,7 @@ func _letters() -> void:
 		var missing := {}
 		for i in text.length():
 			var c := text.unicode_at(i)
-			if c > 32 and not c in [0x200B, 0x200C, 0x200D, 0x200E, 0x200F] and not fonts.any(func(f: Font) -> bool: return f.has_char(c)):
+			if c > 32 and not c in [0x200B, 0x200C, 0x200D, 0x200E, 0x200F, 0x2066, 0x2067, 0x2068, 0x2069] and not fonts.any(func(f: Font) -> bool: return f.has_char(c)):
 				missing[text[i]] = true
 		ok(missing.is_empty(), "%s: every letter has a font%s" % [l.id, "" if missing.is_empty() else ", except %s (python3 tools/game_fonts.py)" % "".join(missing.keys())])
 	var names: Font = load("res://assets/fonts/names.ttf")
