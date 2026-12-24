@@ -2,11 +2,9 @@
 
 Everything that waits for Deovandski, in one list. When he answers, the answer goes into its chapter and the [ideas log](05-ideas-log.md), and the question leaves this page.
 
-## Small ones, one word each
+## A small one
 
-1. **Do these two fit the faction history?** ([07](07-faction-history.md#still-proposed))
-   - Perderhora is 270 in 1039, not 70. He thinks it's fine, and is waiting for a check of the oldest Wozefaries in the lore.
-   - The last of the Sand Toll are guides again by 1360, after their uprising fails in 1335.
+1. **Are the last of the Sand Toll guides again by 1360,** after their uprising fails in 1335? ([07](07-faction-history.md#still-proposed))
 
 ## The game's design
 

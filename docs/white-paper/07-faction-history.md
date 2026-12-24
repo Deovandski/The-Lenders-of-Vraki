@@ -20,14 +20,14 @@ Deovandski asked for it: the factions the lore describes today are as of 1039 A.
 - **The alcohol tax paid for a new war,** "a war against Bahyum during one of its biggest 'Furious mood'". It starts in 815, just after the three sisters and when the Dry Throats begin, and the uprising comes around 855.
 - **The Sand Toll's uprising runs from 1325 to 1335.** They put out the tower fires and close the desert, starve themselves first, and lose the towers one by one.
 - **The PPs raid the circus that holds Perderhora in 1005,** near Deltacross, when they are near their 273 members. Perderhora is then free by 1015, when Sinoi takes place.
+- **Perderhora is 270 in 1039, and looks 70.** The birth year stays 769. Deovandski ruled it on November 22, 2026, for the lore site: "He looks 70, but he is 270 instead." He asked again how old the oldest Wozefaries are: they live 50 to 150 years, but Perderhora is a Buhraies, who live 400 to 500, so nothing conflicts.
 
 **An idea of his, not settled yet:** Forway corrodes, with very few people holding too much money, and then the treaty is re-established. "That would probably maybe happen close to the 2000s A.G.", long after this game. So the draft shows stability and stagnation by 1390, and no corrosion yet.
 
 ## Still proposed
 
-Claude's answers to what his rulings left open. He thinks Perderhora's age is fine, "as he is a weird humanoid", but first asked for a check of the oldest Wozefaries on record. That check is under way.
+Claude's answer to what his rulings left open.
 
-- **Perderhora is 270 in 1039, not 70.** The birth year stays 769. The lore's soul energy sheet gives Perderhora a lifespan of 450 years, and Deovandski says "the character can be much older than the normal as it is a strange humanoid."
 - **The last of the Sand Toll are guides again by 1360.** He approved the uprising's years; this end wasn't part of that question.
 
 ## The timeline at a glance
@@ -130,8 +130,8 @@ Each one grows out of something the lore already says.
 
 ## Contradictions found in the lore
 
-All three now have an answer from him, or a proposal he asked for.
+All three now have an answer from him.
 
 - **The alcohol tax.** Kingdoms says Tolerideme's oligarchy taxed alcohol to fund the war. The World Timeline puts the uprising after the three sisters (750 to 810), when the wars had been over for more than a century. **Ruled:** another war, against Bahyum in one of its biggest Furious moods.
 - **The PPs' dog tags.** The lore gives the dog tags to the Pussy Power days, but Sinoi shows PPs with dog tags in 1015. That fits if the rebranding was still fresh, which is why the history puts it around 1010. **Ruled:** okay.
-- **Perderhora's age.** Characters gives a birth year of 769 and an age of 70 in 1039, which would mean 969. The PPs freed Perderhora near Deltacross, so the raid needed a year too. **Ruled:** the raid is in 1005. For the age he asked for a proposal that fits: see [Still proposed](#still-proposed).
+- **Perderhora's age.** Characters gives a birth year of 769 and an age of 70 in 1039, which would mean 969. The PPs freed Perderhora near Deltacross, so the raid needed a year too. **Ruled:** Perderhora is 270 and looks 70, and the raid is in 1005.
