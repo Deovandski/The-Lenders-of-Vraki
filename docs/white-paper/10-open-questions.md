@@ -4,8 +4,8 @@ Everything that waits for Deovandski, in one list. When he answers, the answer g
 
 ## Small ones, one word each
 
-1. **Do these dates fit the faction history?** ([07](07-faction-history.md#still-proposed))
-   - Perderhora is 270 in 1039, not 70, and the PPs' raid on the circus is in 1005. He thinks it's fine, and is waiting for a check of the oldest Wozefaries in the lore.
+1. **Do these two fit the faction history?** ([07](07-faction-history.md#still-proposed))
+   - Perderhora is 270 in 1039, not 70. He thinks it's fine, and is waiting for a check of the oldest Wozefaries in the lore.
    - The last of the Sand Toll are guides again by 1360, after their uprising fails in 1335.
 
 ## The game's design
