@@ -24,39 +24,57 @@ Research by Deovandski and Claude, for [chapter 17](../17-people-of-vraki.md). H
 >
 > Also blackmail as well. We need to give the option for blackmail
 
+## 22:21
+
+> Instead of per town, can we do 10,000 people per region and they will have a property of where they live?
+
 ## How Claude read it
 
-- **"Around 5 thousand names for each city/kingdom"** was read as 5,000 people alive at any time. As 5,000 in all, over 710 years, a town would have about 470 alive.
+- **"Around 5 thousand names for each city/kingdom"** was read as 5,000 people alive at any time. As 5,000 in all, over 710 years, a town would have about 470 alive. The 10,000 per region were read the same way.
+- **"Region"** was read as the four economic regions, because the games' prices, loan sharks and ire go by them.
 - **"Research"** means no population yet. The samples below were made to measure sizes, and aren't kept in this repository.
 - **"Relative traits"** was read as traits that go with a profession.
 - **Secrets are Claude's addition,** because blackmail needs something to know about a person.
 
-## What was measured
+## What was measured, by region
 
-A test program made towns year by year from 680 to 1390 A.G.: births, deaths, couples, trades, moves, guilds, traits, vices and secrets. It started two lifetimes earlier, so the people of 680 have families too.
+A test program made each region year by year from 680 to 1390 A.G.: births, deaths, couples, trades, homes, guilds, traits, vices and secrets. It started 460 years earlier, so the people of 680 have families too.
+
+| Sample, 10,000 alive | People over 710 years | Full lists, compressed | One line each, compressed | Columns, compressed |
+| --- | --- | --- | --- | --- |
+| Sanbi Region | 105,830 | 38 MB | 3.2 MB | 1.6 MB |
+| Tolerideme Region | 102,275 | 37 MB | 3.1 MB | 1.5 MB |
+| Freeish Region | 105,965 | 38 MB | 3.2 MB | 1.6 MB |
+| Gandew Region | 87,210 | 38 MB | 2.8 MB | 1.3 MB |
+
+- **Full lists** were estimated from every twelfth list. The other sizes are of the whole file.
+- **Speed:** a region takes about 4 seconds to make. Godot 4.7.2 on a computer opened the Sanbi Region in 27 ms and worked out who lives where in 1015 A.G. in 17 ms. A phone will be slower, and wasn't tried.
+- **Checked in all four:** every town and village kept its number of people within 4%, and the mix of races stayed the same from 680 to 1390. Nobody was born before their mother was grown or after she died, nobody worked before 18, and nobody lived where their race may not.
+- **Darfaries need a rule.** They live three times as long, and without one they slowly took over every mixed town. Births now keep each place's mix.
+
+What the samples leave out: people from another region have no family there yet, couples are always of one race, the shares of each race are guesses from the lore's words ("mostly", "a few"), the names and guilds are stand-ins, and royals and courtesans have no people yet.
+
+## What was measured first, by town
+
+Before he asked for regions, the same was tried with 5,000 alive in one town.
 
 | Sample | People over 710 years | Full lists, compressed | One line each, compressed | Columns, compressed |
 | --- | --- | --- | --- | --- |
 | Sanbi, 5,000 alive | 53,085 | 17.2 MB | 1.5 MB | 756 KB |
 | Tolerideme, 5,000 alive | 53,017 | 14.9 MB | 1.3 MB | 654 KB |
 | Gandew, 5,000 alive | 26,630 | 16.9 MB | 0.8 MB | 410 KB |
-| Sanbi, 1,000 alive | 10,614 | | | 152 KB |
-| Sanbi, 200 alive | 2,024 | | | 31 KB |
 
-- **Full lists, compressed** were estimated from every twelfth list. The other sizes are of the whole file.
-- **The whole map** is worked out from these: 16 places with 5,000 alive, Tastyleaf 3,000, Wingarest 4,400, Fuhrair 2,500 and 49 villages with 200 make 99,700 people alive, about a million over the years, and about 14 MB.
-- **Speed:** a town takes about a second to make. Godot 4.7.2 on a computer opened Sanbi in 12 ms, listed 1015 A.G. in 4 ms, and needed 385 ms to read the same people as lines of text. A phone will be slower, and wasn't tried.
-- **Checked:** the same rules gave the same file twice. In all three towns nobody was born before their mother was grown or after she died, and nobody worked before they were grown.
+- **The whole map** would have been about a million people and 14 MB (worked out, not measured).
+- **Reading the same people as lines of text** took Godot 385 ms instead of 12 ms for Sanbi.
+- **The same rules gave the same file twice.**
 - **Character has dice of its own.** Adding traits, vices and secrets later changed nobody's birth, parents or trade, so new lists can be added without making new people.
-
-What the sample leaves out: people from other towns have no family there yet, everyone is one race per town, the names, guilds and numbers are stand-ins, and royals and courtesans have no people yet.
 
 ## What others do
 
-- **Dwarf Fortress** keeps the full history of only a small part of its population, its "historical figures", with their family and deeds. The rest is a number and is forgotten when you leave. It can also drop the unimportant ones to save memory and load faster. ([historical figures](https://dwarffortresswiki.org/index.php/Historical_figure), [world settings](https://dwarffortresswiki.org/index.php/DF2014:Advanced_world_generation)) Forway's 5,000 out of 100,000 is the same idea.
+- **Dwarf Fortress** keeps the full history of only a small part of its population, its "historical figures", with their family and deeds. The rest is a number and is forgotten when you leave. It can also drop the unimportant ones to save memory and load faster. ([historical figures](https://dwarffortresswiki.org/index.php/Historical_figure), [world settings](https://dwarffortresswiki.org/index.php/DF2014:Advanced_world_generation)) Forway's 6,000 out of 100,000 is the same idea.
 - **Browsers** can open compressed files by themselves since Safari 16.4 and Firefox 113, so the website needs no extra library. ([web.dev](https://web.dev/blog/compressionstreams))
-- **GitHub** refuses files over 100 MB and suggests keeping a repository under 1 GB. ([GitHub](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github)) One file per town is far below that, but every new version of all of them adds about 14 MB for good. That's one more reason to fix a town once it's approved.
+- **GitHub** refuses files over 100 MB and suggests keeping a repository under 1 GB. ([GitHub](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github)) One file per region is far below that, but every new version of all of them adds about 6 MB for good. That's one more reason to fix a region once it's approved.
 
 ## Where the rules come from
 
-HusbandOutWorld, read on December 25, 2026: Cities and Kingdoms (names, marriage, who lives there), World Map, Name (the badge), Embassies & Guilds, Professions, Education, Races, Characters (strengths and flaws, for the traits), the Soul Energy spreadsheet (how long each race lives and when it's grown), and `content/world-map.json` (populations). Itanema's story is from Characters and Sinoi the Fisherman's chapter 10.
+HusbandOutWorld, read on December 25, 2026: Cities and Kingdoms (names, marriage, who lives there), World Map, Name (the badge), Embassies & Guilds, Professions, Education, Races (who counts as a child, too), Characters (strengths and flaws, for the traits), the Soul Energy spreadsheet (how long each race lives and when it's grown), and `content/world-map.json` (populations). Itanema's story is from Characters and Sinoi the Fisherman's chapter 10.
