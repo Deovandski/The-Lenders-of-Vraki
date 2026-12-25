@@ -40,6 +40,12 @@ He chose to make the Sanbi people again, so as many leave the region as arrive, 
 
 > Gandew people move far less. Freeish people leave more. Others are in between. Look up medieval history to help with calculations to make it livable and more grounded
 
+## 23:30
+
+He chose to make the people of the other three regions all at once, and wrote about the moves:
+
+> Approved on vraki people moved . Feels natural.
+
 ## How Claude read it
 
 - **"Around 5 thousand names for each city/kingdom"** was read as 5,000 people alive at any time. As 5,000 in all, over 710 years, a town would have about 470 alive. The 10,000 per region were read the same way.
