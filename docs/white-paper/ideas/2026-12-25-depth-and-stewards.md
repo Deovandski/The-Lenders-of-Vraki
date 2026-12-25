@@ -4,8 +4,10 @@
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-25 | As interactive and deep as Capitalism 2: micromanage if you want, or automate with stewards | Deo | Decided | Deo: "a very close game to what I want to make in terms of interactive, and depth" | [16](../16-depth-and-stewards.md) |
 | 2026-12-25 | Dwarf Fortress as an inspiration | Deo | Decided | Which part, and why: ask Deo | [16](../16-depth-and-stewards.md) |
-| 2026-12-25 | A steward for one town, between the clerk and the house steward | Claude | Proposed | Capitalism 2 hands over firm by firm; today's steward is all or nothing *(inferred)* | [16](../16-depth-and-stewards.md) |
+| 2026-12-25 | A steward for one town, between the clerk and the house steward | Claude | Proposed | Capitalism 2 hands over one firm or all of them; today's steward is all or nothing *(inferred)* | [16](../16-depth-and-stewards.md) |
 | 2026-12-25 | What the player sets by hand stays set, and the steward only reports what it would have changed | Claude | Proposed | Officers who undo the player's work are a complaint among Capitalism Lab's players *(inferred)* | [16](../16-depth-and-stewards.md) |
+| 2026-12-25 | A steward opens and closes nothing without you, unless a standing order says so | Claude | Proposed | Capitalism 2's officers run what's there and build nothing *(inferred)* | [16](../16-depth-and-stewards.md) |
+| 2026-12-25 | A steward is a person: a name, a character, something they're good at, and one treated badly can leave and become a small rival | Claude | Proposed | Capitalism 2's officers ask for raises and quit to start their own company *(inferred)* | [16](../16-depth-and-stewards.md) |
 | 2026-12-25 | Standing orders: a few plain rules with a number to change | Claude | Proposed | Dwarf Fortress's orders with conditions, made small enough for a phone *(inferred)* | [16](../16-depth-and-stewards.md) |
 | 2026-12-25 | Borrowers with a name, a trade and a family that remembers | Claude | Proposed | The world shows what you did, one door at a time *(inferred)* | [16](../16-depth-and-stewards.md) |
 | 2026-12-25 | An office with a few desks to fill | Claude | Proposed | Capitalism 2's shop floor made small, for players who want detail *(inferred)* | [16](../16-depth-and-stewards.md) |

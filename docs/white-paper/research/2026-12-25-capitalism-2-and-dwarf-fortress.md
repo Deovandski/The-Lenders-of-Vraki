@@ -32,20 +32,37 @@ Both scores are from store pages saved in November and December 2026.
 ## Capitalism 2, up close
 
 - **It is as deep as you want it to be.** You can [run shops, factories, farms, mines and research yourself](https://enlight.com/capitalism2/Features.html), with over 60 kinds of product. Each shop or factory is laid out inside, from units such as purchasing, stock, sales and advertising.
-- **Hired officers take over the daily work.** You hire a Chief Operating Officer (COO), and [the manual](https://store.steampowered.com/manual/638200) has a section on "Delegating Firms to your Chief Operating Officer". The other two officers look after marketing and technology.
+- **Hired officers take over the daily work.** You hire a Chief Operating Officer (COO), and two more for marketing and technology. How that works is below.
 - **That is what makes the depth bearable.** [GameSpot](https://www.gamespot.com/reviews/capitalism-ii-review/1900-2833883/) says "There's a lot of micromanagement to Capitalism II", and that parts of it "are repetitive unless you hire a COO to do your dirty work."
-- **Time runs by itself.** A dial sets the speed, and turning it all the way down pauses the game (manual, page 18).
+- **Time runs by itself.** A dial sets the speed, and turning it all the way down pauses the game ([manual](https://store.steampowered.com/manual/638200), page 18).
 - **You can lose.** The company goes bankrupt, or somebody else takes it over (manual, page 15).
 - **Its weak side:** GameSpot says "The game has a steep learning curve" and misses keyboard shortcuts.
 
+### How its officers work
+
+From the [manual](https://store.steampowered.com/manual/638200), pages 121 to 127.
+
+- **Firm by firm, or all at once.** Every shop and factory shows its manager's portrait. Press it and choose "Let him manage this firm", or "Let him manage all of my firms". To take one back, press it again: "I will manage this firm myself".
+- **They run what's there and build nothing.** The COO sets prices, finds suppliers, advertises and trains. He "does not have the authority to set up or close down functional units."
+- **You set a few policies:** how hard to compete on price, and whether he may change suppliers or the products on sale.
+- **They're people.** Each has a character, from conservative to very aggressive, and is good at something. A COO who knows factories makes every factory he runs better.
+- **They can leave.** They name their own salary, ask for raises, and may quit when you say no. Some quit to start a company of their own. Laying one off can cause resentment.
+
+### How its loans work
+
+From the manual, page 109. You're the borrower there, not the lender.
+
+- **The interest rate moves,** and your loan's cost with it. How much you can borrow depends on what the company is worth and earns.
+- **Out of cash isn't the end yet.** A window makes you choose: borrow, issue shares, sell shares, close firms, or declare bankruptcy. Only the last one ends the game.
+
 ### What players say about the officers
 
-These come from its successor, **Capitalism Lab**, and its Subsidiary add-on. How much is also true of Capitalism 2 isn't known here.
+These come from its successor, **Capitalism Lab**, and its Subsidiary add-on. They may not all be true of Capitalism 2.
 
-- **You hand over firm by firm.** One player hired a COO and [didn't know that](https://capitalism2.com/forum/viewtopic.php?t=995), so the COO "basically sat around for about 2-years in game-time doing nothing."
+- **Hiring isn't handing over.** One player hired a COO and [didn't know that](https://capitalism2.com/forum/viewtopic.php?t=995), so the COO "basically sat around for about 2-years in game-time doing nothing."
 - **The officer undoes what you did.** The same thread complains that the COO keeps switching a factory setting back. In the [official FAQ](https://www.capitalismlab.com/subsidiary-dlc/tips-and-faq/) a player says "I changed a price in my subsidiary's firm and it changed back."
 - **They cost too much, too early.** That first COO asked for 58 million a year out of a profit of about 80 million.
-- **You still do it better:** "you'll always be more effective than the COO because you're much smarter than the AI."
+- **Many still do it better themselves:** "you'll always be more effective than the COO because you're much smarter than the AI."
 - **You give them a policy, not orders.** A [slider](https://www.capitalismlab.com/improvements/management-policies/) goes from "Maximize Profit Margin" to "Maximize Market Share", with rules beside it such as "Never sell products below costs".
 
 ## Dwarf Fortress, up close
@@ -69,5 +86,4 @@ These come from its successor, **Capitalism Lab**, and its Subsidiary add-on. Ho
 
 ## What couldn't be read
 
-- **The manual's pages on officers (121 to 127) and on borrowing (109).** Only the first part of it could be opened. So what a COO costs in Capitalism 2, how you take a firm back, and how its loans work are not known here.
-- Two older forum threads about the COO and a fan guide didn't open.
+Two older forum threads about the COO and a fan guide didn't open. Everything about Capitalism 2's officers comes from its manual and one review.

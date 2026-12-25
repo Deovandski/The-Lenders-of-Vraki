@@ -10,7 +10,7 @@ So the game serves both kinds of player: one who wants to touch every loan, and 
 
 ## Handing over, one step at a time (proposed)
 
-Today a clerk collects in one town, and the steward is all or nothing: switch it on and it runs every town, sets its own terms in each, and holds the councils. Capitalism 2 hands over firm by firm. Here that would be:
+Today a clerk collects in one town, and the steward is all or nothing: switch it on and it runs every town, sets its own terms in each, and holds the councils. In Capitalism 2 you press the manager's portrait on a firm and hand over that one, or all of them. Here that would be:
 
 | Step | Who does the work | Today |
 | --- | --- | --- |
@@ -22,7 +22,18 @@ Today a clerk collects in one town, and the steward is all or nothing: switch it
 - **What you set by hand stays set.** The steward leaves it alone, and says in its report what it would have done. Players of Capitalism Lab complain about officers who undo their work.
 - **It starts working the moment you hand over,** and says what it's doing. A steward who waits for an order nobody told you about is worse than none.
 - **Affordable from the first town.** A share of what the town earns, as now, never a big wage up front.
+- **Handing over and taking back is one press,** on the steward's portrait in the town.
+- **It runs a town, and opens or closes nothing without you,** unless a standing order says so. Capitalism 2's officers can't build or close anything either.
 - **You still do better.** A town in your own hands earns more, as already proposed for the house steward ([06](06-clock-endings-game-over.md)).
+
+## A steward is somebody (proposed)
+
+In Capitalism 2 the officers are people, which makes hiring one a decision. Here a steward could have:
+
+- **A name and a character,** from careful to greedy, that shows in what they do when no order fits.
+- **Something they're good at:** collecting, calming angry towns, or finding new borrowers.
+- **A working life.** They grow old like the head of the house, and the next heir may keep them or not.
+- **A way out.** One you treat badly can leave and open a lending house of their own, as a small rival in a town you know.
 
 ## Standing orders (proposed)
 
