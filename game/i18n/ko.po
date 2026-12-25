@@ -1686,6 +1686,9 @@ msgstr "있음"
 msgid "Press one to hear it, as loud as it is in the game."
 msgstr "누르면 게임에서와 같은 크기로 들린다."
 
+msgid "Privacy policy"
+msgstr "개인정보 처리방침"
+
 msgid "Put money for the bill aside"
 msgstr "청구서 낼 돈 떼어 두기"
 
@@ -1962,6 +1965,9 @@ msgstr "가장 지독한 계약서 찢기"
 
 msgid "Ten portraits on the stairs"
 msgstr "계단에 걸린 초상화 열 점"
+
+msgid "Terms of service"
+msgstr "서비스 약관"
 
 msgid "Text size"
 msgstr "글자 크기"

@@ -1,0 +1,90 @@
+{
+ "01051d8b0c60": {
+  "en": "Privacy policy · The Lenders of Vraki",
+  "t": "นโยบายความเป็นส่วนตัว · The Lenders of Vraki"
+ },
+ "065869c7d25c": {
+  "en": "The <a href=\"https://deovandski.github.io/The-Lenders-of-Vraki/\">website</a> has no cookies, no analytics and no ads. Everything on it runs in your browser; nothing you type is sent anywhere. The site is hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page.",
+  "t": "<a href=\"https://deovandski.github.io/The-Lenders-of-Vraki/\">เว็บไซต์</a>นี้ไม่มีคุกกี้ ไม่มีการวิเคราะห์ และไม่มีโฆษณา ทุกอย่างทำงานในเบราว์เซอร์ของคุณ สิ่งที่คุณพิมพ์จะไม่ถูกส่งไปที่ไหน เว็บไซต์โฮสต์บน GitHub Pages ดังนั้น <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> จะเห็นที่อยู่ IP ของคุณเมื่อส่งหน้าเว็บให้คุณ"
+ },
+ "24d634781853": {
+  "en": "<strong>One save:</strong> press Delete next to it under Saves.",
+  "t": "<strong>เซฟเดียว:</strong> กด “ลบ” ข้างเซฟนั้นใน “เซฟเกม”"
+ },
+ "2c79773d01e6": {
+  "en": "Everything stays on your device until you delete it. Deovandski has no copy, so there is nothing to ask him for or to have him delete.",
+  "t": "ทุกอย่างอยู่บนอุปกรณ์ของคุณจนกว่าคุณจะลบ Deovandski ไม่มีสำเนา จึงไม่มีสิ่งใดที่จะขอจากเขาหรือให้เขาลบ"
+ },
+ "2ebc4bba757b": {
+  "en": "<strong>Stats for nerds.</strong> The debug page (Settings › DEBUG, <code>/debug/</code>) shows what your browser tells the page about itself: browser and device, screen, storage use, connection, page timings. It reads this only to show it to you on that page. Nothing is saved and nothing is sent anywhere; the page only asks this website for its build file (<code>stats.json</code>) and times three small requests to it.",
+  "t": "<strong>สถิติสำหรับคนชอบเจาะลึก</strong> หน้าดีบัก (การตั้งค่า › DEBUG, <code>/debug/</code>) แสดงสิ่งที่เบราว์เซอร์บอกหน้าเว็บเกี่ยวกับตัวมันเอง: เบราว์เซอร์และอุปกรณ์ หน้าจอ พื้นที่เก็บข้อมูลที่ใช้ การเชื่อมต่อ เวลาโหลดหน้า หน้านี้อ่านข้อมูลเหล่านี้เพียงเพื่อแสดงให้คุณดูบนหน้านั้น ไม่มีอะไรถูกบันทึกและไม่มีอะไรถูกส่งไปไหน หน้านี้แค่ขอไฟล์บิลด์ (<code>stats.json</code>) จากเว็บนี้และจับเวลาคำขอเล็ก ๆ สามครั้ง"
+ },
+ "47f7c5e212cb": {
+  "en": "<strong>Everything, in a browser:</strong> clear this website’s data in your browser’s settings.",
+  "t": "<strong>ทั้งหมด ในเบราว์เซอร์:</strong> ล้างข้อมูลของเว็บไซต์นี้ในการตั้งค่าของเบราว์เซอร์"
+ },
+ "5886ae7db5f4": {
+  "en": "Copyright (c) 2026, Deovandski Skibinski Junior.",
+  "t": "ลิขสิทธิ์ (c) 2026, Deovandski Skibinski Junior"
+ },
+ "592fabd4e972": {
+  "en": "The Settings menu (the gear, top right) saves your Language and Text size choices in your browser’s local storage, under the key <code>The-Lenders-of-Vraki-site</code>, so they are remembered next time. They never leave your device; clearing the site’s data removes them.",
+  "t": "เมนูการตั้งค่า (รูปเฟือง มุมขวาบน) จะบันทึกตัวเลือกภาษาและขนาดตัวอักษรของคุณไว้ในพื้นที่จัดเก็บในเครื่องของเบราว์เซอร์ ภายใต้คีย์ <code>The-Lenders-of-Vraki-site</code> เพื่อให้จำไว้ในครั้งหน้า ตัวเลือกเหล่านี้จะไม่ออกไปจากอุปกรณ์ของคุณ การล้างข้อมูลของเว็บไซต์จะลบตัวเลือกเหล่านี้"
+ },
+ "5bb8d1089879": {
+  "en": "The website is also offered in other languages. Those versions were translated ahead of time by AI (Claude) from the English original and say so in a banner at the top.",
+  "t": "เว็บไซต์นี้มีให้อ่านในภาษาอื่นด้วย ฉบับเหล่านั้นแปลไว้ล่วงหน้าโดย AI (Claude) จากต้นฉบับภาษาอังกฤษ และมีแถบด้านบนของหน้าบอกไว้"
+ },
+ "61448600e57c": {
+  "en": "<strong>Everything, in an installed game:</strong> clear the app’s data, or delete the game’s folder on a computer.",
+  "t": "<strong>ทั้งหมด ในเกมที่ติดตั้งไว้:</strong> ล้างข้อมูลของแอป หรือลบโฟลเดอร์ของเกมบนคอมพิวเตอร์"
+ },
+ "66964266c55b": {
+  "en": "The website",
+  "t": "เว็บไซต์"
+ },
+ "7ceacdcaab4c": {
+  "en": "Privacy policy",
+  "t": "นโยบายความเป็นส่วนตัว"
+ },
+ "8aa57de6dce6": {
+  "en": "Changes",
+  "t": "การเปลี่ยนแปลง"
+ },
+ "94cb534736ad": {
+  "en": "The game",
+  "t": "เกม"
+ },
+ "98c0eee29ed5": {
+  "en": "This is the privacy policy of The Lenders of Vraki, the game and its website. Both are made by Deovandski Skibinski Junior (“Deovandski”). <strong>Neither one collects anything about you.</strong> Last changed on December 25, 2026.",
+  "t": "นี่คือนโยบายความเป็นส่วนตัวของ The Lenders of Vraki ทั้งเกมและเว็บไซต์ของเกม ทั้งสองอย่างสร้างโดย Deovandski Skibinski Junior (“Deovandski”) <strong>ทั้งสองอย่างไม่เก็บรวบรวมข้อมูลใด ๆ เกี่ยวกับคุณ</strong> เปลี่ยนแปลงล่าสุดเมื่อ 25 ธันวาคม 2026"
+ },
+ "9a1fc1731f62": {
+  "en": "Questions",
+  "t": "คำถาม"
+ },
+ "a527d3617917": {
+  "en": "Write to <a href=\"mailto:Deovandski@outlook.com\">Deovandski@outlook.com</a>, or open an <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">issue</a> on GitHub, where everybody can read it. If you write an email, Deovandski sees your address and what you wrote. He uses them only to answer you, and deletes them if you ask.",
+  "t": "เขียนถึง <a href=\"mailto:Deovandski@outlook.com\">Deovandski@outlook.com</a> หรือเปิด <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">issue</a> บน GitHub ซึ่งทุกคนอ่านได้ หากคุณเขียนอีเมล Deovandski จะเห็นที่อยู่อีเมลของคุณและสิ่งที่คุณเขียน เขาใช้ข้อมูลเหล่านี้เพื่อตอบคุณเท่านั้น และจะลบหากคุณขอ"
+ },
+ "cce14c43696f": {
+  "en": "The game keeps your saves, your achievements and your settings (language, text size, sound volume, Dev Mode) on your device: in the browser’s storage (IndexedDB) when you play in a browser, or in the game’s own folder when it’s installed on a computer or a phone. It has no account, no ads and no analytics, and it sends nothing anywhere. In a browser, picking Chinese, Japanese, Korean, Arabic, Thai or Hindi downloads that language’s letters from this same website. “Move a save to another device” gives you your save as text to copy yourself. The Privacy policy and Terms of service buttons in the game’s Settings open this website in your browser.",
+  "t": "เกมเก็บเซฟ ความสำเร็จ และการตั้งค่าของคุณ (ภาษา ขนาดตัวอักษร ระดับเสียง โหมดนักพัฒนา) ไว้บนอุปกรณ์ของคุณ: ในพื้นที่จัดเก็บของเบราว์เซอร์ (IndexedDB) เมื่อคุณเล่นในเบราว์เซอร์ หรือในโฟลเดอร์ของเกมเองเมื่อติดตั้งไว้บนคอมพิวเตอร์หรือโทรศัพท์ เกมไม่มีบัญชี ไม่มีโฆษณา ไม่มีการวิเคราะห์ และไม่ส่งอะไรไปที่ไหน ในเบราว์เซอร์ การเลือกภาษาจีน ญี่ปุ่น เกาหลี อาหรับ ไทย หรือฮินดี จะดาวน์โหลดตัวอักษรของภาษานั้นจากเว็บไซต์นี้เอง “ย้ายเซฟไปเครื่องอื่น” จะให้เซฟของคุณเป็นข้อความเพื่อให้คุณคัดลอกเอง ปุ่มนโยบายความเป็นส่วนตัวและปุ่มข้อกำหนดในการให้บริการในการตั้งค่าของเกมจะเปิดเว็บไซต์นี้ในเบราว์เซอร์ของคุณ"
+ },
+ "d79f3c256bf6": {
+  "en": "What The Lenders of Vraki keeps on your device, how to delete it, and who to ask. The game and its website collect nothing about you.",
+  "t": "สิ่งที่ The Lenders of Vraki เก็บไว้บนอุปกรณ์ของคุณ วิธีลบ และติดต่อใครเมื่อมีคำถาม เกมและเว็บไซต์ของเกมไม่เก็บรวบรวมข้อมูลใด ๆ เกี่ยวกับคุณ"
+ },
+ "d93b0c7975f0": {
+  "en": "When this policy changes, the date at the top changes too. <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/commits/main/PRIVACY.md\">Every older version</a> stays on GitHub.",
+  "t": "เมื่อนโยบายนี้เปลี่ยนแปลง วันที่ด้านบนจะเปลี่ยนด้วย <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/commits/main/PRIVACY.md\">ฉบับเก่าทุกฉบับ</a>ยังอยู่บน GitHub"
+ },
+ "f8473f103076": {
+  "en": "How long it’s kept, and how to delete it",
+  "t": "เก็บไว้นานเท่าใด และวิธีลบ"
+ },
+ "fe47d7837aac": {
+  "en": "<strong>Offline copies.</strong> So the site (and the app, if you install it) opens without a connection, a service worker saves copies of the home page and of every page you open, with their styles, scripts and fonts, in your browser’s Cache Storage. Images and anything from other websites are never saved. The copies stay on your device and are never sent anywhere; clearing the site’s data removes them.",
+  "t": "<strong>สำเนาออฟไลน์</strong> เพื่อให้เว็บไซต์ (และแอป หากคุณติดตั้ง) เปิดได้แม้ไม่มีอินเทอร์เน็ต service worker จะบันทึกสำเนาของหน้าแรกและทุกหน้าที่คุณเปิด พร้อมสไตล์ สคริปต์ และฟอนต์ ไว้ใน Cache Storage ของเบราว์เซอร์ จะไม่บันทึกรูปภาพและสิ่งใดก็ตามจากเว็บไซต์อื่น สำเนาอยู่ในอุปกรณ์ของคุณและไม่ถูกส่งไปที่ไหน การล้างข้อมูลของเว็บไซต์จะลบสำเนาเหล่านี้"
+ }
+}

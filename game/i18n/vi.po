@@ -1779,6 +1779,9 @@ msgstr "có mặt"
 msgid "Press one to hear it, as loud as it is in the game."
 msgstr "Bấm vào một mục để nghe, to đúng như trong trò chơi."
 
+msgid "Privacy policy"
+msgstr "Chính sách quyền riêng tư"
+
 msgid "Put money for the bill aside"
 msgstr "Để riêng tiền trả hóa đơn"
 
@@ -2073,6 +2076,9 @@ msgstr "Xé những hợp đồng tệ nhất"
 
 msgid "Ten portraits on the stairs"
 msgstr "Mười bức chân dung trên cầu thang"
+
+msgid "Terms of service"
+msgstr "Điều khoản dịch vụ"
 
 msgid "Text size"
 msgstr "Cỡ chữ"

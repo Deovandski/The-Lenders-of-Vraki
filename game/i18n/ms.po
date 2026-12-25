@@ -1782,6 +1782,9 @@ msgstr "ada"
 msgid "Press one to hear it, as loud as it is in the game."
 msgstr "Tekan satu untuk mendengarnya, sekuat dalam permainan."
 
+msgid "Privacy policy"
+msgstr "Dasar privasi"
+
 msgid "Put money for the bill aside"
 msgstr "Ketepikan wang untuk bil"
 
@@ -2079,6 +2082,9 @@ msgstr "Koyakkan kontrak yang paling teruk"
 
 msgid "Ten portraits on the stairs"
 msgstr "Sepuluh potret di tangga"
+
+msgid "Terms of service"
+msgstr "Terma perkhidmatan"
 
 msgid "Text size"
 msgstr "Saiz teks"

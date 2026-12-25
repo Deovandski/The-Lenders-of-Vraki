@@ -1717,6 +1717,9 @@ msgstr "حاضرون"
 msgid "Press one to hear it, as loud as it is in the game."
 msgstr "اضغط على أحدها لتسمعه، بمستوى صوته في اللعبة."
 
+msgid "Privacy policy"
+msgstr "سياسة الخصوصية"
+
 msgid "Put money for the bill aside"
 msgstr "ضع مال الفاتورة جانبًا"
 
@@ -1989,6 +1992,9 @@ msgstr "مزّق أسوأ العقود"
 
 msgid "Ten portraits on the stairs"
 msgstr "عشر صور على الدرج"
+
+msgid "Terms of service"
+msgstr "شروط الخدمة"
 
 msgid "Text size"
 msgstr "حجم النص"
