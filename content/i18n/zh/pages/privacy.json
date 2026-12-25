@@ -1,0 +1,90 @@
+{
+ "01051d8b0c60": {
+  "en": "Privacy policy · The Lenders of Vraki",
+  "t": "隐私政策 · The Lenders of Vraki"
+ },
+ "065869c7d25c": {
+  "en": "The <a href=\"https://deovandski.github.io/The-Lenders-of-Vraki/\">website</a> has no cookies, no analytics and no ads. Everything on it runs in your browser; nothing you type is sent anywhere. The site is hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page.",
+  "t": "<a href=\"https://deovandski.github.io/The-Lenders-of-Vraki/\">网站</a>没有 Cookie、没有统计分析，也没有广告。上面的一切都在你的浏览器里运行；你输入的任何内容都不会发送到任何地方。网站托管在 GitHub Pages 上，因此 <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> 在向你发送页面时会看到你的 IP 地址。"
+ },
+ "24d634781853": {
+  "en": "<strong>One save:</strong> press Delete next to it under Saves.",
+  "t": "<strong>单个存档：</strong>在“存档”里按它旁边的“删除”。"
+ },
+ "2c79773d01e6": {
+  "en": "Everything stays on your device until you delete it. Deovandski has no copy, so there is nothing to ask him for or to have him delete.",
+  "t": "一切都留在你的设备上，直到你删除为止。Deovandski 没有任何副本，因此没有什么可以向他索取，也没有什么需要请他删除。"
+ },
+ "2ebc4bba757b": {
+  "en": "<strong>Stats for nerds.</strong> The debug page (Settings › DEBUG, <code>/debug/</code>) shows what your browser tells the page about itself: browser and device, screen, storage use, connection, page timings. It reads this only to show it to you on that page. Nothing is saved and nothing is sent anywhere; the page only asks this website for its build file (<code>stats.json</code>) and times three small requests to it.",
+  "t": "<strong>详细统计信息。</strong>调试页面（设置 › DEBUG，<code>/debug/</code>）会显示你的浏览器向页面透露的关于它自己的信息：浏览器和设备、屏幕、存储用量、网络连接、页面加载耗时。它读取这些信息只是为了在该页面上展示给你看。不会保存任何内容，也不会发送到任何地方；该页面只会向本网站请求它的构建文件（<code>stats.json</code>），并对它发出三个小请求来计时。"
+ },
+ "47f7c5e212cb": {
+  "en": "<strong>Everything, in a browser:</strong> clear this website’s data in your browser’s settings.",
+  "t": "<strong>全部内容（浏览器）：</strong>在浏览器的设置里清除本网站的数据。"
+ },
+ "5886ae7db5f4": {
+  "en": "Copyright (c) 2026, Deovandski Skibinski Junior.",
+  "t": "版权所有 (c) 2026，Deovandski Skibinski Junior。"
+ },
+ "592fabd4e972": {
+  "en": "The Settings menu (the gear, top right) saves your Language and Text size choices in your browser’s local storage, under the key <code>The-Lenders-of-Vraki-site</code>, so they are remembered next time. They never leave your device; clearing the site’s data removes them.",
+  "t": "设置菜单（右上角的齿轮）会把你在“语言”和“文字大小”中的选择保存在浏览器的本地存储里，键名为 <code>The-Lenders-of-Vraki-site</code>，以便下次记住。它们不会离开你的设备；清除网站数据就会删除它们。"
+ },
+ "5bb8d1089879": {
+  "en": "The website is also offered in other languages. Those versions were translated ahead of time by AI (Claude) from the English original and say so in a banner at the top.",
+  "t": "本网站也提供其他语言的版本。这些版本由 AI（Claude）根据英文原文提前翻译，并在页面顶部的横幅中注明。"
+ },
+ "61448600e57c": {
+  "en": "<strong>Everything, in an installed game:</strong> clear the app’s data, or delete the game’s folder on a computer.",
+  "t": "<strong>全部内容（已安装的游戏）：</strong>清除应用的数据，或在电脑上删除游戏的文件夹。"
+ },
+ "66964266c55b": {
+  "en": "The website",
+  "t": "网站"
+ },
+ "7ceacdcaab4c": {
+  "en": "Privacy policy",
+  "t": "隐私政策"
+ },
+ "8aa57de6dce6": {
+  "en": "Changes",
+  "t": "变更"
+ },
+ "94cb534736ad": {
+  "en": "The game",
+  "t": "游戏"
+ },
+ "98c0eee29ed5": {
+  "en": "This is the privacy policy of The Lenders of Vraki, the game and its website. Both are made by Deovandski Skibinski Junior (“Deovandski”). <strong>Neither one collects anything about you.</strong> Last changed on December 25, 2026.",
+  "t": "这是 The Lenders of Vraki（游戏及其网站）的隐私政策。两者都由 Deovandski Skibinski Junior（“Deovandski”）制作。<strong>两者都不收集任何关于你的信息。</strong>最后更改于 2026 年 12 月 25 日。"
+ },
+ "9a1fc1731f62": {
+  "en": "Questions",
+  "t": "问题"
+ },
+ "a527d3617917": {
+  "en": "Write to <a href=\"mailto:Deovandski@outlook.com\">Deovandski@outlook.com</a>, or open an <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">issue</a> on GitHub, where everybody can read it. If you write an email, Deovandski sees your address and what you wrote. He uses them only to answer you, and deletes them if you ask.",
+  "t": "请写信至 <a href=\"mailto:Deovandski@outlook.com\">Deovandski@outlook.com</a>，或在 GitHub 上提交 <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">issue</a>，那里的内容所有人都能看到。如果你写电子邮件，Deovandski 会看到你的地址和你写的内容。他只会用它们来回复你，并会在你要求时删除。"
+ },
+ "cce14c43696f": {
+  "en": "The game keeps your saves, your achievements and your settings (language, text size, sound volume, Dev Mode) on your device: in the browser’s storage (IndexedDB) when you play in a browser, or in the game’s own folder when it’s installed on a computer or a phone. It has no account, no ads and no analytics, and it sends nothing anywhere. In a browser, picking Chinese, Japanese, Korean, Arabic, Thai or Hindi downloads that language’s letters from this same website. “Move a save to another device” gives you your save as text to copy yourself. The Privacy policy and Terms of service buttons in the game’s Settings open this website in your browser.",
+  "t": "游戏把你的存档、成就和设置（语言、文字大小、音量、开发者模式）保存在你的设备上：在浏览器里玩时，存放在浏览器的存储空间（IndexedDB）里；安装在电脑或手机上时，存放在游戏自己的文件夹里。游戏没有账号、没有广告、没有统计分析，也不会向任何地方发送任何内容。在浏览器里选择中文、日语、韩语、阿拉伯语、泰语或印地语时，会从本网站下载该语言的字体。“把存档移到另一台设备”会把你的存档以文字形式给你，由你自己复制。游戏设置里的“隐私政策”和“服务条款”按钮会在你的浏览器中打开本网站。"
+ },
+ "d79f3c256bf6": {
+  "en": "What The Lenders of Vraki keeps on your device, how to delete it, and who to ask. The game and its website collect nothing about you.",
+  "t": "The Lenders of Vraki 在你的设备上保存什么、如何删除，以及有问题该问谁。游戏及其网站不收集任何关于你的信息。"
+ },
+ "d93b0c7975f0": {
+  "en": "When this policy changes, the date at the top changes too. <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/commits/main/PRIVACY.md\">Every older version</a> stays on GitHub.",
+  "t": "本政策更改时，顶部的日期也会随之更改。<a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/commits/main/PRIVACY.md\">每个旧版本</a>都保留在 GitHub 上。"
+ },
+ "f8473f103076": {
+  "en": "How long it’s kept, and how to delete it",
+  "t": "保存多久，以及如何删除"
+ },
+ "fe47d7837aac": {
+  "en": "<strong>Offline copies.</strong> So the site (and the app, if you install it) opens without a connection, a service worker saves copies of the home page and of every page you open, with their styles, scripts and fonts, in your browser’s Cache Storage. Images and anything from other websites are never saved. The copies stay on your device and are never sent anywhere; clearing the site’s data removes them.",
+  "t": "<strong>离线副本。</strong>为了让网站（以及你安装的应用）在没有网络时也能打开，一个 Service Worker 会把主页和你打开过的每个页面，连同它们的样式、脚本和字体，保存在浏览器的缓存存储（Cache Storage）里。图片以及来自其他网站的任何内容从不保存。这些副本留在你的设备上，不会发送到任何地方；清除网站数据就会删除它们。"
+ }
+}

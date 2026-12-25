@@ -8,6 +8,7 @@ Recorded December 24, 2026 from Deovandski. Items marked **decided** are settled
 - **Mostly idle, but visible.** "You are a mostly idle game, but you can see the effects in the world, and you are gathering money over time and expanding business across the world Of the story."
 - **An isometric kind of view of building stuff,** on top of the series' own world map, with overlays.
 - **Halfway between a grinder and Civilization 5.** "Because I do want to have some strategy taking place."
+- **As hands-on as you want.** Like Capitalism 2: "You can get very micromanaging if you want, but you can automate yourself with stewardness." You can queue actions, or give a direction, "and walk away for a bit while 'it cooks'". How is in [chapter 16](16-depth-and-stewards.md).
 
 ## Fair or shark (decided), and how it works (proposed)
 
@@ -63,7 +64,7 @@ In the lore, a guild is a registered household, and an embassy recognizes one fo
 
 ## How dark it gets (decided)
 
-In the lore, loan sharks hold a late borrower's family. **The game leaves that to rival sharks.** The player's own house doesn't do it.
+In the lore, loan sharks hold a late borrower's family. **The game leaves that to rival sharks.** The player's own house doesn't do it. Vices and blackmail, added on December 25, are in [chapter 18](18-stories-vices-blackmail.md).
 
 ## Where it's played, and how it's paid for (decided)
 

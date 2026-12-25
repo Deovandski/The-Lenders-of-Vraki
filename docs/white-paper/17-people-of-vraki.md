@@ -6,9 +6,9 @@ Drafted December 25, 2026, from three of Deovandski's messages, which are in the
 
 - **People with a name, an age, a profession, a gender and a family tree,** by each kingdom's own rules, with people from other places mixed in.
 - **10,000 for each region, and each person says where they live.** This replaced 5,000 for each city or kingdom, the same evening.
-- **Four generations,** so a debt can be followed through a family, and a loan shark can act against the family, like what happens to Itanema in Sinoi the Fisherman. In this game that has been left to rival sharks since December 24 ([02](02-design-direction.md)). Whether the player's house may do it too is a question of its own, asked with the stories and blackmail.
+- **Four generations,** so a debt can be followed through a family, and a loan shark can act against the family, like what happens to Itanema in Sinoi the Fisherman. In this game that has been left to rival sharks since December 24 ([02](02-design-direction.md)). Whether the player's house may do it too is a question of its own ([18](18-stories-vices-blackmail.md), and [open question](10-open-questions.md) 14).
 - **They live in Vraki Atlas,** every game reads the same people, and the Atlas website shows them.
-- **Personality traits and vices** in lists beside the professions. "It produces stories", and lenders can use a vice, or blackmail. How this game uses them is researched separately.
+- **Personality traits and vices** in lists beside the professions. "It produces stories", and lenders can use a vice, or blackmail. How this game uses them is [chapter 18](18-stories-vices-blackmail.md). Borrowers whose families remember you are in [chapter 16](16-depth-and-stewards.md).
 
 His first thought for storing them was a snapshot every five years, like the factions.
 

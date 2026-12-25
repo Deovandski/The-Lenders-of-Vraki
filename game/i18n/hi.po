@@ -1658,6 +1658,9 @@ msgstr "मौजूद"
 msgid "Press one to hear it, as loud as it is in the game."
 msgstr "सुनने के लिए किसी एक को दबाएँ, उतनी ही तेज़ जितनी खेल में है।"
 
+msgid "Privacy policy"
+msgstr "निजता नीति"
+
 msgid "Put money for the bill aside"
 msgstr "बिल का पैसा अलग रखें"
 
@@ -1926,6 +1929,9 @@ msgstr "सबसे बुरे अनुबंध फाड़ दें"
 
 msgid "Ten portraits on the stairs"
 msgstr "सीढ़ियों पर दस तस्वीरें"
+
+msgid "Terms of service"
+msgstr "सेवा की शर्तें"
 
 msgid "Text size"
 msgstr "अक्षरों का आकार"

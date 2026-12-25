@@ -1,0 +1,90 @@
+{
+ "01051d8b0c60": {
+  "en": "Privacy policy · The Lenders of Vraki",
+  "t": "Chính sách quyền riêng tư · The Lenders of Vraki"
+ },
+ "065869c7d25c": {
+  "en": "The <a href=\"https://deovandski.github.io/The-Lenders-of-Vraki/\">website</a> has no cookies, no analytics and no ads. Everything on it runs in your browser; nothing you type is sent anywhere. The site is hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page.",
+  "t": "<a href=\"https://deovandski.github.io/The-Lenders-of-Vraki/\">Trang web</a> không có cookie, không có phân tích và không có quảng cáo. Mọi thứ trên đó chạy trong trình duyệt của bạn; không có gì bạn gõ bị gửi đi đâu cả. Trang được lưu trữ trên GitHub Pages, nên <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> thấy địa chỉ IP của bạn khi gửi trang cho bạn."
+ },
+ "24d634781853": {
+  "en": "<strong>One save:</strong> press Delete next to it under Saves.",
+  "t": "<strong>Một bản lưu:</strong> nhấn Xóa bên cạnh nó trong mục Bản lưu."
+ },
+ "2c79773d01e6": {
+  "en": "Everything stays on your device until you delete it. Deovandski has no copy, so there is nothing to ask him for or to have him delete.",
+  "t": "Mọi thứ nằm trên thiết bị của bạn cho đến khi bạn xóa. Deovandski không có bản sao nào, nên không có gì để yêu cầu anh ấy cung cấp hay xóa."
+ },
+ "2ebc4bba757b": {
+  "en": "<strong>Stats for nerds.</strong> The debug page (Settings › DEBUG, <code>/debug/</code>) shows what your browser tells the page about itself: browser and device, screen, storage use, connection, page timings. It reads this only to show it to you on that page. Nothing is saved and nothing is sent anywhere; the page only asks this website for its build file (<code>stats.json</code>) and times three small requests to it.",
+  "t": "<strong>Thống kê cho dân mê kỹ thuật.</strong> Trang gỡ lỗi (Cài đặt › DEBUG, <code>/debug/</code>) cho thấy những gì trình duyệt cho trang biết về chính nó: trình duyệt và thiết bị, màn hình, dung lượng lưu trữ, kết nối, thời gian tải trang. Trang chỉ đọc chúng để hiện cho bạn xem ở đó. Không có gì được lưu và không có gì được gửi đi; trang chỉ hỏi trang web này tệp bản dựng của nó (<code>stats.json</code>) và đo thời gian ba yêu cầu nhỏ tới đó."
+ },
+ "47f7c5e212cb": {
+  "en": "<strong>Everything, in a browser:</strong> clear this website’s data in your browser’s settings.",
+  "t": "<strong>Mọi thứ, trong trình duyệt:</strong> xóa dữ liệu của trang web này trong cài đặt trình duyệt."
+ },
+ "5886ae7db5f4": {
+  "en": "Copyright (c) 2026, Deovandski Skibinski Junior.",
+  "t": "Bản quyền (c) 2026, Deovandski Skibinski Junior."
+ },
+ "592fabd4e972": {
+  "en": "The Settings menu (the gear, top right) saves your Language and Text size choices in your browser’s local storage, under the key <code>The-Lenders-of-Vraki-site</code>, so they are remembered next time. They never leave your device; clearing the site’s data removes them.",
+  "t": "Menu Cài đặt (hình bánh răng, góc trên bên phải) lưu lựa chọn Ngôn ngữ và Cỡ chữ của bạn trong bộ nhớ cục bộ của trình duyệt, dưới khóa <code>The-Lenders-of-Vraki-site</code>, để nhớ cho lần sau. Chúng không bao giờ rời khỏi thiết bị của bạn; xóa dữ liệu trang web sẽ xóa chúng."
+ },
+ "5bb8d1089879": {
+  "en": "The website is also offered in other languages. Those versions were translated ahead of time by AI (Claude) from the English original and say so in a banner at the top.",
+  "t": "Trang web cũng có các ngôn ngữ khác. Những phiên bản đó được AI (Claude) dịch sẵn từ bản gốc tiếng Anh và có ghi rõ điều này trong biểu ngữ ở đầu trang."
+ },
+ "61448600e57c": {
+  "en": "<strong>Everything, in an installed game:</strong> clear the app’s data, or delete the game’s folder on a computer.",
+  "t": "<strong>Mọi thứ, trong trò chơi đã cài đặt:</strong> xóa dữ liệu của ứng dụng, hoặc xóa thư mục của trò chơi trên máy tính."
+ },
+ "66964266c55b": {
+  "en": "The website",
+  "t": "Trang web"
+ },
+ "7ceacdcaab4c": {
+  "en": "Privacy policy",
+  "t": "Chính sách quyền riêng tư"
+ },
+ "8aa57de6dce6": {
+  "en": "Changes",
+  "t": "Thay đổi"
+ },
+ "94cb534736ad": {
+  "en": "The game",
+  "t": "Trò chơi"
+ },
+ "98c0eee29ed5": {
+  "en": "This is the privacy policy of The Lenders of Vraki, the game and its website. Both are made by Deovandski Skibinski Junior (“Deovandski”). <strong>Neither one collects anything about you.</strong> Last changed on December 25, 2026.",
+  "t": "Đây là chính sách quyền riêng tư của The Lenders of Vraki, gồm trò chơi và trang web của nó. Cả hai đều do Deovandski Skibinski Junior (“Deovandski”) làm ra. <strong>Cả hai đều không thu thập bất cứ điều gì về bạn.</strong> Thay đổi lần cuối ngày 25 tháng 12 năm 2026."
+ },
+ "9a1fc1731f62": {
+  "en": "Questions",
+  "t": "Câu hỏi"
+ },
+ "a527d3617917": {
+  "en": "Write to <a href=\"mailto:Deovandski@outlook.com\">Deovandski@outlook.com</a>, or open an <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">issue</a> on GitHub, where everybody can read it. If you write an email, Deovandski sees your address and what you wrote. He uses them only to answer you, and deletes them if you ask.",
+  "t": "Hãy viết thư đến <a href=\"mailto:Deovandski@outlook.com\">Deovandski@outlook.com</a>, hoặc mở một <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">issue</a> trên GitHub, nơi mọi người đều có thể đọc. Nếu bạn viết email, Deovandski thấy địa chỉ của bạn và những gì bạn viết. Anh ấy chỉ dùng chúng để trả lời bạn, và xóa chúng nếu bạn yêu cầu."
+ },
+ "cce14c43696f": {
+  "en": "The game keeps your saves, your achievements and your settings (language, text size, sound volume, Dev Mode) on your device: in the browser’s storage (IndexedDB) when you play in a browser, or in the game’s own folder when it’s installed on a computer or a phone. It has no account, no ads and no analytics, and it sends nothing anywhere. In a browser, picking Chinese, Japanese, Korean, Arabic, Thai or Hindi downloads that language’s letters from this same website. “Move a save to another device” gives you your save as text to copy yourself. The Privacy policy and Terms of service buttons in the game’s Settings open this website in your browser.",
+  "t": "Trò chơi giữ các bản lưu, thành tựu và cài đặt của bạn (ngôn ngữ, cỡ chữ, âm lượng, Chế độ Dev) trên thiết bị của bạn: trong bộ nhớ của trình duyệt (IndexedDB) khi bạn chơi trong trình duyệt, hoặc trong thư mục riêng của trò chơi khi nó được cài trên máy tính hoặc điện thoại. Trò chơi không có tài khoản, không có quảng cáo, không có phân tích, và không gửi gì đi đâu cả. Trong trình duyệt, khi chọn tiếng Trung, tiếng Nhật, tiếng Hàn, tiếng Ả Rập, tiếng Thái hoặc tiếng Hindi, chữ của ngôn ngữ đó sẽ được tải về từ chính trang web này. “Chuyển bản lưu sang thiết bị khác” đưa cho bạn bản lưu dưới dạng văn bản để bạn tự sao chép. Các nút Chính sách quyền riêng tư và Điều khoản dịch vụ trong Cài đặt của trò chơi mở trang web này trong trình duyệt của bạn."
+ },
+ "d79f3c256bf6": {
+  "en": "What The Lenders of Vraki keeps on your device, how to delete it, and who to ask. The game and its website collect nothing about you.",
+  "t": "Những gì The Lenders of Vraki lưu trên thiết bị của bạn, cách xóa chúng và hỏi ai khi cần. Trò chơi và trang web của nó không thu thập bất cứ điều gì về bạn."
+ },
+ "d93b0c7975f0": {
+  "en": "When this policy changes, the date at the top changes too. <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/commits/main/PRIVACY.md\">Every older version</a> stays on GitHub.",
+  "t": "Khi chính sách này thay đổi, ngày ở đầu trang cũng thay đổi. <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/commits/main/PRIVACY.md\">Mọi phiên bản cũ</a> vẫn còn trên GitHub."
+ },
+ "f8473f103076": {
+  "en": "How long it’s kept, and how to delete it",
+  "t": "Được giữ bao lâu và cách xóa"
+ },
+ "fe47d7837aac": {
+  "en": "<strong>Offline copies.</strong> So the site (and the app, if you install it) opens without a connection, a service worker saves copies of the home page and of every page you open, with their styles, scripts and fonts, in your browser’s Cache Storage. Images and anything from other websites are never saved. The copies stay on your device and are never sent anywhere; clearing the site’s data removes them.",
+  "t": "<strong>Bản sao ngoại tuyến.</strong> Để trang web (và ứng dụng, nếu bạn cài đặt) mở được khi không có mạng, một service worker lưu bản sao của trang chủ và mọi trang bạn mở, cùng kiểu dáng, mã lệnh và phông chữ, trong Cache Storage của trình duyệt. Hình ảnh và mọi thứ từ các trang web khác không bao giờ được lưu. Các bản sao nằm trên thiết bị của bạn và không bao giờ bị gửi đi đâu; xóa dữ liệu trang web sẽ xóa chúng."
+ }
+}

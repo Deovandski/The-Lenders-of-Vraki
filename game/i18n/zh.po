@@ -1653,6 +1653,9 @@ msgstr "有人手"
 msgid "Press one to hear it, as loud as it is in the game."
 msgstr "点一个听听，音量和游戏里一样。"
 
+msgid "Privacy policy"
+msgstr "隐私政策"
+
 msgid "Put money for the bill aside"
 msgstr "留出付账单的钱"
 
@@ -1920,6 +1923,9 @@ msgstr "撕掉最糟的契约"
 
 msgid "Ten portraits on the stairs"
 msgstr "楼梯上的十幅肖像"
+
+msgid "Terms of service"
+msgstr "服务条款"
 
 msgid "Text size"
 msgstr "文字大小"

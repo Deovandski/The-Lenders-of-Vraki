@@ -59,10 +59,6 @@
   "en": "No install button? Open this page in Chrome (⋮ → Open in Chrome), then ⋮ → Install app.",
   "t": "没有安装按钮？用 Chrome 打开此页面（⋮ → 在 Chrome 中打开），然后 ⋮ → 安装应用。"
  },
- "ab3c4032ce1b": {
-  "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/The-Lenders-of-Vraki/#privacy\">Privacy</a>.",
-  "t": "本站在 AI 协助下根据作者的原作制作：<a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/AI-DISCLOSURE.md\">AI 说明</a>。<a href=\"/The-Lenders-of-Vraki/#privacy\">隐私</a>。"
- },
  "b5608ea73b86": {
   "en": "Stats for nerds",
   "t": "详细统计信息"
@@ -114,6 +110,10 @@
  "e5f79aa13bd5": {
   "en": "Install app",
   "t": "安装应用"
+ },
+ "e61fca88d4aa": {
+  "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/The-Lenders-of-Vraki/privacy/\">Privacy policy</a>. <a href=\"/The-Lenders-of-Vraki/terms/\">Terms of service</a>.",
+  "t": "本站在 AI 协助下根据作者的原作制作：<a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/AI-DISCLOSURE.md\">AI 说明</a>。<a href=\"/The-Lenders-of-Vraki/privacy/\">隐私政策</a>。<a href=\"/The-Lenders-of-Vraki/terms/\">服务条款</a>。"
  },
  "f8c94a3b4b1e": {
   "en": "What it is",

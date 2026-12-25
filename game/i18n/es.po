@@ -1790,6 +1790,9 @@ msgstr "presente"
 msgid "Press one to hear it, as loud as it is in the game."
 msgstr "Pulsa uno para oírlo, al volumen que tiene en el juego."
 
+msgid "Privacy policy"
+msgstr "Política de privacidad"
+
 msgid "Put money for the bill aside"
 msgstr "Apartar dinero para la cuenta"
 
@@ -2088,6 +2091,9 @@ msgstr "Romper los peores contratos"
 
 msgid "Ten portraits on the stairs"
 msgstr "Diez retratos en la escalera"
+
+msgid "Terms of service"
+msgstr "Términos del servicio"
 
 msgid "Text size"
 msgstr "Tamaño del texto"

@@ -31,6 +31,7 @@ In a browser, `user://` is the browser's own storage (IndexedDB). Files are writ
 | `mods`, `asked`, `yearly`, `council`, `notices` | Choices still at work, questions asked lately, the question of the year, the council that's on, and warnings waiting to be read (see "Words" below) |
 | `news`, `stats`, `steward` | The book, the counts achievements use, and the steward with its report |
 | `over`, `ending` | How the game was lost, or how it ended |
+| `test` | Only in a house made by Dev Mode: true. It's never written to `now.json`, isn't saved at a council and earns no achievements. One the player saves by hand stays a test house |
 
 Towns, regions and backers are saved by id. A town that is taken off the world map closes when the save is opened. Everything else about it (where it is, its people, its layout) is read fresh, so a changed map shows in old saves too.
 

@@ -4,11 +4,14 @@ extends Control
 
 signal done
 
+## A finished house to look at instead of the running one: Dev Mode's.
+var shown := {}
+
 
 func _ready() -> void:
 	theme = Ui.theme()
 	set_anchors_and_offsets_preset(PRESET_FULL_RECT)
-	var g := Game.g
+	var g: Dictionary = Game.g if shown.is_empty() else shown
 	var lost: bool = g.over != ""
 	var how: Dictionary = Db.data("endings").game_overs.get(g.over, {}) if lost else House.ending(g.ending)
 	var dark := ColorRect.new()
@@ -30,6 +33,6 @@ func _ready() -> void:
 		Ui.text(Words.of(how.get("name", "")), 26, Ui.INK, "title"), Ui.text(Words.of(how.get("text", "")), 16, Ui.INK)]
 		+ facts.map(func(f: Array) -> Control: return Ui.row([Ui.text(f[0], 14, Color("6b5147")), Ui.label(f[1], 14, Ui.INK, "bold")]))
 		+ [Ui.text(Words.say("This is final, but every save you made is still there.") if lost else Words.say("The world is as it was. Only the book is different."), 13, Color("6b5147")),
-		Ui.main_button(Words.say("Back to the title"), func() -> void: done.emit())])
+		Ui.main_button(Words.say("Back to the title") if shown.is_empty() else Words.say("Close"), func() -> void: done.emit())])
 	box.custom_minimum_size.x = minf(420.0, get_viewport_rect().size.x - 28.0)
 	card.add_child(box)

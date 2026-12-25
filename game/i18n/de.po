@@ -1745,6 +1745,9 @@ msgstr "da"
 msgid "Press one to hear it, as loud as it is in the game."
 msgstr "Drück einen, um ihn so laut wie im Spiel zu hören."
 
+msgid "Privacy policy"
+msgstr "Datenschutz­erklärung"
+
 msgid "Put money for the bill aside"
 msgstr "Geld für die Rechnung zurücklegen"
 
@@ -2031,6 +2034,9 @@ msgstr "Die schlimmsten Verträge zerreißen"
 
 msgid "Ten portraits on the stairs"
 msgstr "Zehn Porträts im Treppenhaus"
+
+msgid "Terms of service"
+msgstr "Nutzungs­bedingungen"
 
 msgid "Text size"
 msgstr "Textgröße"

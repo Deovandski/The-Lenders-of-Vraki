@@ -104,9 +104,18 @@ func _ready() -> void:
 	await _shot("settings")
 	(settings.body.get_parent().get_parent() as ScrollContainer).scroll_vertical = 9999
 	await _shot("settings-end")
-	Menus.sounds(settings)
-	await _shot("sounds")
 	settings.close()
+	var dev := DevMenu.open(_main.screen)
+	await _shot("dev")
+	for page: Array in [["dev-endings", DevMenu.endings], ["dev-houses", DevMenu.houses], ["dev-questions", DevMenu.questions], ["sounds", DevMenu.sounds]]:
+		var m: Modal = page[1].call(dev)
+		await _shot(page[0])
+		m.close()
+	for e: String in Db.data("endings").endings.map(func(x: Dictionary) -> String: return x.id) + Db.data("endings").game_overs.keys():
+		var end := DevMenu.preview(dev, e)
+		await _shot("end-" + e)
+		end.done.emit()
+	dev.close()
 	Saves.set_setting("dev", false)
 	for m: Modal in [Menus.saves(_main.screen), Menus.settings(_main.screen), Menus.medals(_main.screen)]:
 		await _shot("modal")

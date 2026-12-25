@@ -1,0 +1,90 @@
+{
+ "01051d8b0c60": {
+  "en": "Privacy policy · The Lenders of Vraki",
+  "t": "개인정보 처리방침 · The Lenders of Vraki"
+ },
+ "065869c7d25c": {
+  "en": "The <a href=\"https://deovandski.github.io/The-Lenders-of-Vraki/\">website</a> has no cookies, no analytics and no ads. Everything on it runs in your browser; nothing you type is sent anywhere. The site is hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page.",
+  "t": "이 <a href=\"https://deovandski.github.io/The-Lenders-of-Vraki/\">웹사이트</a>에는 쿠키도, 분석도, 광고도 없습니다. 모든 것이 여러분의 브라우저에서 실행되며, 입력한 내용은 어디로도 전송되지 않습니다. 이 사이트는 GitHub Pages에서 호스팅하므로 페이지를 보낼 때 <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a>가 여러분의 IP 주소를 보게 됩니다."
+ },
+ "24d634781853": {
+  "en": "<strong>One save:</strong> press Delete next to it under Saves.",
+  "t": "<strong>저장 하나:</strong> 저장 목록에서 그 옆의 삭제를 누르세요."
+ },
+ "2c79773d01e6": {
+  "en": "Everything stays on your device until you delete it. Deovandski has no copy, so there is nothing to ask him for or to have him delete.",
+  "t": "모든 것은 여러분이 삭제할 때까지 여러분의 기기에 남습니다. Deovandski에게는 사본이 없으므로, 요청하거나 삭제해 달라고 할 것이 없습니다."
+ },
+ "2ebc4bba757b": {
+  "en": "<strong>Stats for nerds.</strong> The debug page (Settings › DEBUG, <code>/debug/</code>) shows what your browser tells the page about itself: browser and device, screen, storage use, connection, page timings. It reads this only to show it to you on that page. Nothing is saved and nothing is sent anywhere; the page only asks this website for its build file (<code>stats.json</code>) and times three small requests to it.",
+  "t": "<strong>전문가용 통계.</strong> 디버그 페이지(설정 › DEBUG, <code>/debug/</code>)는 브라우저가 페이지에 알려 주는 자기 정보를 보여 줍니다: 브라우저와 기기, 화면, 저장 공간 사용량, 연결, 페이지 로딩 시간. 이 정보는 그 페이지에서 보여 주기 위해서만 읽습니다. 아무것도 저장하거나 보내지 않으며, 페이지는 이 웹사이트에 빌드 파일(<code>stats.json</code>)만 요청하고 그 파일에 작은 요청을 세 번 보내 시간을 잽니다."
+ },
+ "47f7c5e212cb": {
+  "en": "<strong>Everything, in a browser:</strong> clear this website’s data in your browser’s settings.",
+  "t": "<strong>전부, 브라우저에서:</strong> 브라우저 설정에서 이 웹사이트의 데이터를 지우세요."
+ },
+ "5886ae7db5f4": {
+  "en": "Copyright (c) 2026, Deovandski Skibinski Junior.",
+  "t": "Copyright (c) 2026, Deovandski Skibinski Junior."
+ },
+ "592fabd4e972": {
+  "en": "The Settings menu (the gear, top right) saves your Language and Text size choices in your browser’s local storage, under the key <code>The-Lenders-of-Vraki-site</code>, so they are remembered next time. They never leave your device; clearing the site’s data removes them.",
+  "t": "설정 메뉴(오른쪽 위의 톱니바퀴)는 언어와 글자 크기 선택을 다음에도 기억하도록 브라우저의 로컬 저장소에 <code>The-Lenders-of-Vraki-site</code>라는 키로 저장합니다. 이 선택은 여러분의 기기 밖으로 나가지 않으며, 사이트 데이터를 지우면 삭제됩니다."
+ },
+ "5bb8d1089879": {
+  "en": "The website is also offered in other languages. Those versions were translated ahead of time by AI (Claude) from the English original and say so in a banner at the top.",
+  "t": "이 웹사이트는 다른 언어로도 제공됩니다. 그 버전들은 AI(Claude)가 영어 원문을 미리 번역한 것이며, 페이지 위쪽의 배너에 그렇게 표시되어 있습니다."
+ },
+ "61448600e57c": {
+  "en": "<strong>Everything, in an installed game:</strong> clear the app’s data, or delete the game’s folder on a computer.",
+  "t": "<strong>전부, 설치한 게임에서:</strong> 앱의 데이터를 지우거나, 컴퓨터에서는 게임 폴더를 삭제하세요."
+ },
+ "66964266c55b": {
+  "en": "The website",
+  "t": "웹사이트"
+ },
+ "7ceacdcaab4c": {
+  "en": "Privacy policy",
+  "t": "개인정보 처리방침"
+ },
+ "8aa57de6dce6": {
+  "en": "Changes",
+  "t": "변경"
+ },
+ "94cb534736ad": {
+  "en": "The game",
+  "t": "게임"
+ },
+ "98c0eee29ed5": {
+  "en": "This is the privacy policy of The Lenders of Vraki, the game and its website. Both are made by Deovandski Skibinski Junior (“Deovandski”). <strong>Neither one collects anything about you.</strong> Last changed on December 25, 2026.",
+  "t": "이 문서는 The Lenders of Vraki의 게임과 웹사이트에 대한 개인정보 처리방침입니다. 둘 다 Deovandski Skibinski Junior(“Deovandski”)가 만듭니다. <strong>둘 다 여러분에 관한 어떤 정보도 수집하지 않습니다.</strong> 마지막 변경: 2026년 12월 25일."
+ },
+ "9a1fc1731f62": {
+  "en": "Questions",
+  "t": "문의"
+ },
+ "a527d3617917": {
+  "en": "Write to <a href=\"mailto:Deovandski@outlook.com\">Deovandski@outlook.com</a>, or open an <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">issue</a> on GitHub, where everybody can read it. If you write an email, Deovandski sees your address and what you wrote. He uses them only to answer you, and deletes them if you ask.",
+  "t": "<a href=\"mailto:Deovandski@outlook.com\">Deovandski@outlook.com</a>으로 메일을 보내거나 GitHub에 <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">이슈</a>를 열어 주세요. 이슈는 누구나 읽을 수 있습니다. 이메일을 보내면 Deovandski가 여러분의 주소와 쓴 내용을 보게 됩니다. 그는 이를 답장하는 데에만 사용하며, 요청하면 삭제합니다."
+ },
+ "cce14c43696f": {
+  "en": "The game keeps your saves, your achievements and your settings (language, text size, sound volume, Dev Mode) on your device: in the browser’s storage (IndexedDB) when you play in a browser, or in the game’s own folder when it’s installed on a computer or a phone. It has no account, no ads and no analytics, and it sends nothing anywhere. In a browser, picking Chinese, Japanese, Korean, Arabic, Thai or Hindi downloads that language’s letters from this same website. “Move a save to another device” gives you your save as text to copy yourself. The Privacy policy and Terms of service buttons in the game’s Settings open this website in your browser.",
+  "t": "게임은 여러분의 저장, 업적, 설정(언어, 글자 크기, 소리 크기, 개발자 모드)을 여러분의 기기에 보관합니다. 브라우저에서 플레이하면 브라우저의 저장소(IndexedDB)에, 컴퓨터나 휴대전화에 설치하면 게임 자체 폴더에 보관합니다. 계정도, 광고도, 분석도 없으며 어디로도 아무것도 보내지 않습니다. 브라우저에서 중국어, 일본어, 한국어, 아랍어, 태국어, 힌디어를 고르면 그 언어의 글자를 바로 이 웹사이트에서 내려받습니다. “저장을 다른 기기로 옮기기”는 저장을 직접 복사할 수 있는 텍스트로 보여 줍니다. 게임 설정의 개인정보 처리방침 버튼과 서비스 약관 버튼은 여러분의 브라우저에서 이 웹사이트를 엽니다."
+ },
+ "d79f3c256bf6": {
+  "en": "What The Lenders of Vraki keeps on your device, how to delete it, and who to ask. The game and its website collect nothing about you.",
+  "t": "The Lenders of Vraki가 여러분의 기기에 보관하는 것, 삭제하는 방법, 문의할 곳을 안내합니다. 게임과 웹사이트는 여러분에 관한 어떤 정보도 수집하지 않습니다."
+ },
+ "d93b0c7975f0": {
+  "en": "When this policy changes, the date at the top changes too. <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/commits/main/PRIVACY.md\">Every older version</a> stays on GitHub.",
+  "t": "이 방침이 바뀌면 위쪽의 날짜도 바뀝니다. <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/commits/main/PRIVACY.md\">이전 버전은 모두</a> GitHub에 남아 있습니다."
+ },
+ "f8473f103076": {
+  "en": "How long it’s kept, and how to delete it",
+  "t": "보관 기간과 삭제 방법"
+ },
+ "fe47d7837aac": {
+  "en": "<strong>Offline copies.</strong> So the site (and the app, if you install it) opens without a connection, a service worker saves copies of the home page and of every page you open, with their styles, scripts and fonts, in your browser’s Cache Storage. Images and anything from other websites are never saved. The copies stay on your device and are never sent anywhere; clearing the site’s data removes them.",
+  "t": "<strong>오프라인 사본.</strong> 사이트(그리고 설치한 경우 앱)를 인터넷 연결 없이도 열 수 있도록, 서비스 워커가 홈페이지와 여러분이 연 모든 페이지의 사본을 스타일, 스크립트, 글꼴과 함께 브라우저의 캐시 저장소(Cache Storage)에 저장합니다. 이미지와 다른 웹사이트의 내용은 절대 저장하지 않습니다. 사본은 여러분의 기기에 남고 어디에도 전송되지 않으며, 사이트 데이터를 지우면 삭제됩니다."
+ }
+}

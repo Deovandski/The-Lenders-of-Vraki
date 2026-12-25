@@ -1647,6 +1647,9 @@ msgstr "มีอยู่"
 msgid "Press one to hear it, as loud as it is in the game."
 msgstr "กดเพื่อฟัง ดังเท่ากับในเกม"
 
+msgid "Privacy policy"
+msgstr "นโยบายความเป็นส่วนตัว"
+
 msgid "Put money for the bill aside"
 msgstr "กันเงินไว้จ่ายบิล"
 
@@ -1914,6 +1917,9 @@ msgstr "ฉีกสัญญาที่แย่ที่สุดทิ้ง
 
 msgid "Ten portraits on the stairs"
 msgstr "สิบภาพเหมือนบนบันได"
+
+msgid "Terms of service"
+msgstr "ข้อกำหนดในการให้บริการ"
 
 msgid "Text size"
 msgstr "ขนาดตัวอักษร"

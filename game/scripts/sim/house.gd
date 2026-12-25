@@ -195,22 +195,39 @@ static func which_ending(g: Dictionary) -> String:
 
 
 static func _reached(g: Dictionary, e: Dictionary) -> bool:
+	return needs(g, e).all(func(n: Dictionary) -> bool: return n.met)
+
+
+## What an ending asks for and what the house has today: [{id, have, want,
+## met}], by the names data/endings.json uses. Dev Mode shows them.
+static func needs(g: Dictionary, e: Dictionary) -> Array:
+	var out: Array = []
+	var ask := func(id: String, have: Variant, want: Variant, met: bool) -> void:
+		out.append({"id": id, "have": have, "want": want, "met": met})
 	var towns := (g.towns as Dictionary).size()
-	if e.has("backer") and g.backer != e.backer:
-		return false
-	if e.has("owes_over_bill") and float(g.forway.owes) <= float(g.forway.last_bill) * float(e.owes_over_bill):
-		return false
-	if e.has("standing_under") and float(g.standing) >= float(e.standing_under):
-		return false
-	if e.has("standing_over") and float(g.standing) < float(e.standing_over):
-		return false
-	if towns < int(e.get("min_towns", 0)) or (e.has("thriving_share") and thriving(g) < towns * float(e.thriving_share)):
-		return false
-	if e.get("every_region", false) and Vraki.regions().any(func(r: Dictionary) -> bool: return Forway.offices_in(g, r.id) == 0):
-		return false
-	if e.has("ire_under") and Forway.most_ire(g) >= float(e.ire_under):
-		return false
-	return int(g.day) - int(g.stats.get("unclean_day", 0)) >= int(e.get("clean_years", 0)) * VrakiDate.YEAR
+	if e.has("backer"):
+		ask.call("backer", str(g.backer), str(e.backer), g.backer == e.backer)
+	if e.has("owes_over_bill"):
+		var over := float(g.forway.last_bill) * float(e.owes_over_bill)
+		ask.call("owes_over_bill", float(g.forway.owes), over, float(g.forway.owes) > over)
+	if e.has("standing_under"):
+		ask.call("standing_under", float(g.standing), float(e.standing_under), float(g.standing) < float(e.standing_under))
+	if e.has("standing_over"):
+		ask.call("standing_over", float(g.standing), float(e.standing_over), float(g.standing) >= float(e.standing_over))
+	if e.has("min_towns"):
+		ask.call("min_towns", towns, int(e.min_towns), towns >= int(e.min_towns))
+	if e.has("thriving_share"):
+		var most := ceili(towns * float(e.thriving_share))
+		ask.call("thriving_share", thriving(g), most, thriving(g) >= most)
+	if e.get("every_region", false):
+		var reached := Vraki.regions().filter(func(r: Dictionary) -> bool: return Forway.offices_in(g, r.id) > 0).size()
+		ask.call("every_region", reached, Vraki.regions().size(), reached >= Vraki.regions().size())
+	if e.has("ire_under"):
+		ask.call("ire_under", Forway.most_ire(g), float(e.ire_under), Forway.most_ire(g) < float(e.ire_under))
+	if e.has("clean_years"):
+		var clean := int(g.day) - int(g.stats.get("unclean_day", 0))
+		ask.call("clean_years", clean / VrakiDate.YEAR, int(e.clean_years), clean >= int(e.clean_years) * VrakiDate.YEAR)
+	return out
 
 
 static func ending(id: String) -> Dictionary:
