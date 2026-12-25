@@ -1,6 +1,6 @@
 # 17 — The people of Vraki
 
-Drafted December 25, 2026, from three of Deovandski's messages, which are in the [research note](research/2026-12-25-people-of-vraki.md) with the measurements. **He asked for research, so no population has been made.** What he decided is marked. The rest is proposed.
+Drafted December 25, 2026, from three of Deovandski's messages, which are in the [research note](research/2026-12-25-people-of-vraki.md) with the measurements. The same evening he chose to start with the Sanbi Region, so **its first 10,000 people are made and wait for him to read them.** The other three regions aren't. What he decided is marked. The rest is proposed.
 
 ## What he asked for (decided)
 
@@ -34,7 +34,7 @@ Measured on samples of all four regions, about 400,000 people over the centuries
 - **Villages get real people** without needing thousands each.
 - **It's less than half the data:** 6 MB for the map, where 5,000 for each city came to about 14 MB.
 - **It fits this game,** where ire, interest and the loan sharks go by region already.
-- **What it costs:** a city has fewer people you can meet. Sanbi has about 2,900 of the 10,000 instead of 5,000.
+- **What it costs:** a city has fewer people you can meet. Sanbi has about 3,000 of the 10,000 instead of 5,000.
 
 ## How many people, and where they live (proposed)
 
@@ -46,7 +46,7 @@ Measured on samples of all four regions, about 400,000 people over the centuries
 
 | Region | Towns | Villages | Forway |
 | --- | --- | --- | --- |
-| Sanbi | Sanbi 2,934, Triangle 2,351, Endlessfog 1,110, Aldemeri 405, Tastyleaf 200 | 15 with 100 each | 1,500 |
+| Sanbi | Sanbi 3,032, Triangle 2,351, Endlessfog 1,110, Aldemeri 405, Tastyleaf 200 | 14 with 100 each, and Rich Island with the 2 the lore gives it | 1,500 |
 | Tolerideme | Tolerideme 4,583, Waterfall 2,029, Wingarest 288 | 16 with 100 each | 1,500 |
 | Freeish | Freeish 3,195, Blood 1,506, Deltacross 1,141, Sweetlake 502, Ganyrami 456 | 17 with 100 each | 1,500 |
 | Gandew | Gandew 3,483, Flatland 2,835, Sundeath 1,215, Old Fuhrair 664, Fuhrair 203 | 1 with 100 | 1,500 |
@@ -60,7 +60,7 @@ People have no last names. A badge says NAME PLACE GUILD, and a family shares a 
 
 | Place | Names sound | What else changes |
 | --- | --- | --- |
-| Sanbi | Brazilian Indigenous or Indian, the most unique of all | People change their name as often as they like |
+| Sanbi | Brazilian Indigenous or Indian, the most unique of all | People change their name as often as they like. About one grown person in five has *(proposed)* |
 | Tolerideme | English, always an even number of letters, often 4 or 6 | No marriage. Both parents raise the child, by law |
 | Gandew | Chinese and Japanese | Only Darfaries live there. The place is High-, Medium- (or Mid-) or Low-Gandew |
 | Freeish | Brazilian | The place is their village, rarely Freeish |
@@ -161,7 +161,7 @@ Vraki Atlas: the rules, the name lists, the known people, his edits  ->  the peo
 - **Once he approves a region, its people are fixed.** A changed rule would otherwise swap everybody, and a player's borrower would turn into a stranger. After that, changes are edits to single people.
 - **Known characters go in by hand,** from the lore: Sinoi, Itanema, the royal families. The program never gives them relatives or uses their full names.
 - **The games read them straight from the Atlas,** as they read the faction history today. Made-up people aren't World Lore, so they don't go through HusbandOutWorld, unless Deovandski makes one of them official.
-- **Names come from fixed lists,** a few hundred for each place. The series writes names by sound in Chinese, Japanese, Korean, Arabic, Thai and Hindi, and a list can be spelled out once. Endless made-up names could not.
+- **Names come from fixed lists,** 1,237 first names for the Sanbi Region. Of those, 782 are built from two Tupi words, the way Itanema means "stinking stone". The series writes names by sound in Chinese, Japanese, Korean, Arabic, Thai and Hindi, and a list can be spelled out once. Endless made-up names could not.
 
 ## On the Atlas website
 
@@ -169,11 +169,11 @@ A **People** panel beside Factions, with the same year slider: pick a region and
 
 ![The People panel sketched in the Atlas's dark colours: a list of people in the Sanbi Region in 1015 A.G. on the left, each with a trade and a home, and on the right Arabu Triangle Wet-Chimney with two traits, a vice and a family tree from grandparents to children.](img/2026-12-25-people-panel.png)
 
-A [working sketch](https://claude.ai/artifact/6SmU2gXfB6zqhvUdxeJw9M) with sample people from all four regions, a tenth of the real number, is private to Deovandski. The region's file is fetched when the panel opens, so the map loads as fast as today.
+The [People page](https://claude.ai/artifact/6SmU2gXfB6zqhvUdxeJw9M) with the 10,000 people of the Sanbi Region is private to Deovandski, and so are its [rules and names](https://claude.ai/artifact/2hurX9KVx38RodNwyG8Zay), which he can change. The region's file is fetched when the panel opens, so the map loads as fast as today.
 
 ## In what order
 
-1. **Rules and name lists for the Sanbi Region,** for him to read. Sinoi and Itanema live there, so both games can use it first.
-2. **Its 10,000 people, with the People panel** to look at them.
+1. **Rules and name lists for the Sanbi Region (decided),** for him to read. Sinoi and Itanema live there, so both games can use it first.
+2. **Its 10,000 people, with the People page (decided)** to look at them. A first set is made, and it's a draft until he approves it.
 3. **The other three regions,** once Sanbi feels right.
 4. **The games:** a borrower here gets a name, an age, a trade, a home and a family.
