@@ -1,0 +1,12 @@
+---
+// The words are PRIVACY.md, at the top of the repository: one source for this page and for GitHub. The game's Settings
+// (game/data/links.json) and store pages link here, so this address must not change.
+import Base from '../layouts/Base.astro';
+import { Content } from '../../PRIVACY.md';
+import { SITE_NAME } from '../lib/site';
+---
+<Base title="Privacy policy" section={SITE_NAME} description="What The Lenders of Vraki keeps on your device, how to delete it, and who to ask. The game and its website collect nothing about you.">
+  <article class="page prose">
+    <Content />
+  </article>
+</Base>

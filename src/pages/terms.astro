@@ -1,0 +1,12 @@
+---
+// The words are TERMS.md, at the top of the repository: one source for this page and for GitHub. The game's Settings
+// (game/data/links.json) and store pages link here, so this address must not change.
+import Base from '../layouts/Base.astro';
+import { Content } from '../../TERMS.md';
+import { SITE_NAME } from '../lib/site';
+---
+<Base title="Terms of service" section={SITE_NAME} description="The terms for playing The Lenders of Vraki: it is free, its money is pretend, and your saves stay on your device.">
+  <article class="page prose">
+    <Content />
+  </article>
+</Base>

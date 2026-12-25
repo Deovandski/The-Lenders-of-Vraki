@@ -50,7 +50,7 @@ In [game/](game/), laid out like Sinoi the Fisherman. [Chapter 15](docs/white-pa
 - **No secrets in git:** no `.env`, keys, certificates or store identities (`.gitignore` and CI cover the usual ones).
 - **The Vraki typeface** (if this repo includes it) is not MIT and must not be altered. Copy it unaltered from HusbandOutWorld's `Logo and Font` into `public/fonts/` with its `LICENSE.md`. Text shown in it is English letters: mark it `translate="no"`.
 - **Keep the disclosure honest.** When AI does a new kind of work, add a row to AI-DISCLOSURE.md. Commits Claude contributes to carry `Co-Authored-By: Claude`.
-- **Privacy:** anything the site stores or sends must be listed in PRIVACY.md and in the site's Privacy section.
+- **Privacy:** anything the site stores or sends must be listed in PRIVACY.md, which is also the page `/privacy/`, and in the home page's Privacy section. TERMS.md is the page `/terms/`. Change the date at the top of either when its words change. The game and the stores link to both pages, so their addresses stay.
 - **Plain English** in docs, commits and PRs: short sentences, no jargon the author didn't use first.
 
 ## Build reusable components
