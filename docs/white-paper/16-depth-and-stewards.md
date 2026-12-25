@@ -1,0 +1,123 @@
+# 16 — Depth, stewards and a clock that won't stop
+
+Recorded December 25, 2026, from two of Deovandski's messages. They and the sources are in the research notes on [Capitalism 2 and Dwarf Fortress](research/2026-12-25-capitalism-2-and-dwarf-fortress.md) and on [queuing things up and walking away](research/2026-12-25-queue-and-walk-away.md). Nothing here is built yet, except where it says so.
+
+## As deep as you want (decided)
+
+Deovandski: "Capitalism 2 is a very close game to what I want to make in terms of interactive, and depth. You can get very micromanaging if you want, but you can automate yourself with stewardness."
+
+So the game serves both kinds of player: one who wants to touch every loan, and one who hands the work over. Dwarf Fortress is an inspiration too (decided), for the borrowers whose families remember you, the book of your house, and what both games share: "It's having that tangible effect on the world, like capitalism 2. The world is dynamic too."
+
+He added the same evening: "The idea here is to allow tons of micro and macro customizations for the player."
+
+## Queue it up and let it cook
+
+**Decided: you can queue actions or give a direction, and walk away.** Deovandski: "To have the ability to queue actions, or "direction" and walk away for a bit while "it cooks". That way we have the interesting idle mechanics while also making use of stewardness."
+
+*Proposed,* how it works:
+
+**A direction is the big picture.** One word for the house or for a region, and the stewards there work toward it:
+
+| Direction | What the stewards do |
+| --- | --- |
+| Grow | Open offices, make them bigger, keep little money back |
+| Save | Buy nothing until the chest holds what you asked for |
+| Calm down | Fair terms, no extensions, a gift to Forway when it helps |
+| Squeeze | The highest terms the region can take, up to the ire you allow |
+| Hold | Keep everything as it is |
+
+**The queue is the exact list.** "Open an office in Gandew, then hire a clerk there, then save 10 Sapphires for the heir." Ten steps at most to begin with, however long each takes.
+
+- **Things take time, so there is something to cook.** Today an office opens the moment you pay. Opening one could take a month (30 seconds), making it bigger a season, and winning back an angry region a year or more (6 minutes and up). A few can run side by side, one for each steward.
+- **A step waits, it never fails quietly.** Not enough money, or a closed town: the queue says what it's waiting for. You can let later steps go ahead.
+- **A list can be saved and used again,** such as "how I start in a new town".
+- **When you come back, one page:** what got done, what is cooking, and what is waiting for you.
+
+**The closest setting wins.** That is how micro and macro live together:
+
+| Set it for | For example |
+| --- | --- |
+| The whole house | Direction: Grow |
+| A region | Direction: Calm down |
+| A town | Neutral terms, never take a shop |
+| One borrower | Fair terms, whatever the town does |
+
+The borrower's setting beats the town's, the town's beats the region's, and the region's beats the house's. Each screen shows where a setting comes from, and one press goes back to following the one above.
+
+**How long you can walk away:**
+
+- **With the game open,** the queue and the stewards go on for hours, because the house steward can hold the councils.
+- **With the game closed,** the queue goes on up to the next council, half an hour at most, and waits there. That keeps two decided rules: the game pauses at the next big decision, and a steward only decides while the game is open. The queue isn't a steward deciding. You already did.
+
+## Handing over, one step at a time (proposed)
+
+Today a clerk collects in one town, and the steward is all or nothing: switch it on and it runs every town, sets its own terms in each, and holds the councils. In Capitalism 2 you press the manager's portrait on a firm and hand over that one, or all of them. Here that would be:
+
+| Step | Who does the work | Today |
+| --- | --- | --- |
+| 1. You | Every loan, late borrower and price is yours | Playable |
+| 2. A clerk | Collects in one town for a small wage | Playable |
+| 3. A town's steward | Runs one town by your rules and keeps a fifth of what that town earns | New |
+| 4. The house steward | Runs everything and holds the councils | Playable |
+
+- **What you set by hand stays set.** The steward leaves it alone, and says in its report what it would have done. Players of Capitalism Lab complain about officers who undo their work.
+- **It starts working the moment you hand over,** and says what it's doing. A steward who waits for an order nobody told you about is worse than none.
+- **Affordable from the first town.** A share of what the town earns, as now, never a big wage up front.
+- **Handing over and taking back is one press,** on the steward's portrait in the town.
+- **A town's steward runs that town, and opens or closes nothing without you,** unless a standing order says so. Capitalism 2's officers can't build or close anything either.
+- **You still do better.** A town in your own hands earns more, as already proposed for the house steward ([06](06-clock-endings-game-over.md)).
+
+## A steward is somebody (proposed)
+
+In Capitalism 2 the officers are people, which makes hiring one a decision. Here a steward could have:
+
+- **A name and a character,** from careful to greedy, that shows in what they do when no order fits.
+- **Something they're good at:** collecting, calming angry towns, or finding new borrowers.
+- **A working life.** They grow old like the head of the house, and the next heir may keep them or not.
+- **A way out.** One you treat badly can leave and open a lending house of their own, as a small rival in a town you know.
+
+## Standing orders (proposed)
+
+A steward follows a few rules you pick from a list, each one a plain sentence with a number to change. The idea is Dwarf Fortress's orders with conditions.
+
+- "Go back to fair terms when ire passes **30**."
+- "Never sell a borrower more than **one** extension."
+- "Never take a shop."
+- "Keep **5 Sapphires** in the chest."
+- "Open the next office when it pays for itself within **a year**."
+
+Without any of them, a town's steward keeps the terms you left there and the house steward works as it does today, so nobody has to open this page. An order is a limit: a direction or a queue never goes past it.
+
+## A world that answers back (decided)
+
+What you do leaves a mark you can point at, and the world moves without you too. Two parts of it are decided:
+
+- **Borrowers have families who remember you.** *For example (proposed):* the baker you forgave has a granddaughter who asks you first. The one whose shop you took has a grandson who signs for your exile. Who these people are, with names, ages, traits and family trees, is chapter 17's.
+- **The book of the house.** You can read back your house's history over 690 years. *Proposed:* it holds every office, heir, big answer and lost town, it's still there after a game over, and the heirs' portraits on the stairs show what each one is remembered for. This is Dwarf Fortress's Legends, for one family. How it makes stories worth sharing is in [chapter 18](18-stories-vices-blackmail.md).
+
+Already in the game: shops that grow, get boarded up or change hands, and factions that rise and fall by themselves. What stays fixed is decided too: the cities and kingdoms, and the state of the world at the end ([06](06-clock-endings-game-over.md)).
+
+## More to look into, for who wants it (proposed)
+
+- **Who lives there.** Shops are already one borrower each, so tapping one could show their name, their trade, what the loan is for and what their family thinks of you.
+- **An office with a few desks.** You choose who sits there: somebody who collects, somebody who knocks, somebody who listens to rumors. It's Capitalism 2's shop floor made small. A new office comes filled in sensibly.
+
+**The guard rail:** both games are known for being hard to learn. Every deeper page is optional, comes filled in, and is one tap below the simple one. A phone never has to show all of it.
+
+## The clock that won't stop
+
+**Decided: there will be an achievement for it.** Deovandski: "There will be an achievement tied to not being able to stop the time... Which normally big decisions would stop."
+
+*Proposed,* how it works:
+
+- **It's a vow an heir takes.** When an heir takes over, or the first head of the house starts, you can swear that this one never stops the clock. Keep it for that heir's 30 years, about three hours, and the achievement is yours. A whole run would be 70 hours, which tests patience more than skill.
+- **The pause button is gone,** and Settings, the menu and warnings don't stop the days either. In Dungeon of the Endless the menu is the way around the same achievement.
+- **A council doesn't stop the clock.** It stays open for 30 days, which is 30 seconds, while loans come due behind it. The next heir's choices work the same way, and they belong to the vow.
+- **You have to answer them all yourself.** A council that runs out of time gets the careful answer, as the yearly question does now, and the vow is broken. The game goes on as normal. So leaving it running overnight doesn't earn it.
+- **Clerks, town stewards and the queue may help. The house steward may not,** because it holds councils for you.
+- **Closing the game is allowed.** What's decided for being away stays: the days pass up to the next council and wait there. The 30 seconds start when you're back.
+- **A game over during the vow is a real one,** and the game says so before you swear.
+
+### Choosing what stops the clock (proposed)
+
+For everybody else, Settings could list what may stop the clock, as Dwarf Fortress does: a loan that's late, a raid, a region that turns angry, news of a faction. Each is "stop", "show" or "only the book". Councils always stop it, except under the vow.
