@@ -15,10 +15,6 @@
   "en": "Link copied. Paste it anywhere.",
   "t": "Pautan disalin. Tampal di mana-mana."
  },
- "25fffd674442": {
-  "en": "Pressed. This sentence came from the page, so it is translated too.",
-  "t": "Sudah ditekan. Ayat ini datang daripada halaman, jadi ia turut diterjemah."
- },
  "3cc6e124a8e4": {
   "en": "Text size",
   "t": "Saiz teks"
@@ -31,6 +27,10 @@
   "en": "Menu",
   "t": "Menu"
  },
+ "5d12bd53552c": {
+  "en": "Play",
+  "t": "Main"
+ },
  "600b40f2fc30": {
   "en": "Made by <a href=\"https://github.com/Deovandski\">Deovandski</a>. © 2026 Deovandski Skibinski Junior. Code under the <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/LICENSE\">MIT license</a>.",
   "t": "Dibuat oleh <a href=\"https://github.com/Deovandski\">Deovandski</a>. © 2026 Deovandski Skibinski Junior. Kod di bawah <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/LICENSE\">lesen MIT</a>."
@@ -39,17 +39,17 @@
   "en": "Main",
   "t": "Utama"
  },
- "6b21fb791ac0": {
-  "en": "About",
-  "t": "Perihal"
- },
- "70440046a3dc": {
-  "en": "Notes",
-  "t": "Nota"
+ "68a4194227be": {
+  "en": "Docs",
+  "t": "Dokumen"
  },
  "89b86ab0e66f": {
   "en": "Language",
   "t": "Bahasa"
+ },
+ "8e17f5eef3a1": {
+  "en": "Fair or shark",
+  "t": "Adil atau ah long"
  },
  "8f26c6520d61": {
   "en": "Loading",
@@ -62,10 +62,6 @@
  "ab3c4032ce1b": {
   "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/The-Lenders-of-Vraki/#privacy\">Privacy</a>.",
   "t": "Dibina dengan bantuan AI daripada karya asal pengarang: <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/AI-DISCLOSURE.md\">pendedahan AI</a>. <a href=\"/The-Lenders-of-Vraki/#privacy\">Privasi</a>."
- },
- "ab9773fcf6b2": {
-  "en": "Project name",
-  "t": "Nama projek"
  },
  "b5608ea73b86": {
   "en": "Stats for nerds",
@@ -118,6 +114,10 @@
  "e5f79aa13bd5": {
   "en": "Install app",
   "t": "Pasang apl"
+ },
+ "f8c94a3b4b1e": {
+  "en": "What it is",
+  "t": "Apakah ia"
  },
  "fc4a695f02a8": {
   "en": "App",

@@ -1,8 +1,4 @@
 {
- "0863e6ba89f1": {
-  "en": "Read the notes",
-  "t": "Đọc ghi chú"
- },
  "0a4470d64e9d": {
   "en": "Skip to content",
   "t": "Chuyển đến nội dung"
@@ -11,40 +7,248 @@
   "en": "Your Language and Text size choices are saved in this browser only, so the site remembers them next time. They never leave your device.",
   "t": "Lựa chọn Ngôn ngữ và Cỡ chữ của bạn chỉ được lưu trong trình duyệt này, để trang web nhớ cho lần sau. Chúng không bao giờ rời khỏi thiết bị của bạn."
  },
- "4d03360029d3": {
-  "en": "What it is, in one line",
-  "t": "Đây là gì, trong một dòng"
+ "0df7556e2e7c": {
+  "en": "White paper",
+  "t": "Sách trắng"
+ },
+ "102748a8ef9b": {
+  "en": "An idle game about lending money across seven centuries of the #HusbandOutWorld world. Lend fairly and grow slowly, or pile on the debt and draw ire, while factions rise and fall around you and Forway wants its share. No ads, no timers to pay past, no purchases, and open source.",
+  "t": "Một trò chơi nhàn rỗi về việc cho vay tiền suốt bảy thế kỷ trong thế giới #HusbandOutWorld. Cho vay công bằng và lớn lên từ từ, hoặc chất chồng nợ nần và chuốc lấy cơn giận, trong khi các phe phái trỗi dậy rồi sụp đổ quanh bạn và Forway thì đòi phần của mình. Không quảng cáo, không phải trả tiền để bỏ qua thời gian chờ, không mua bán, và là mã nguồn mở."
+ },
+ "1c6fef51bd02": {
+  "en": "Docs and lore",
+  "t": "Tài liệu và bối cảnh"
+ },
+ "1f87608e4ca1": {
+  "en": "The full series source files.",
+  "t": "Toàn bộ tệp nguồn của bộ truyện."
+ },
+ "1fa9ea0d6b68": {
+  "en": "The house page: the second generation, backed by Gut Bucket, with a name between shark and fair",
+  "t": "Trang gia tộc: thế hệ thứ hai, được Gut Bucket chống lưng, với tiếng tăm nằm giữa cắt cổ và công bằng"
+ },
+ "22919a7e80c0": {
+  "en": "The other game in this world: fish, travel and sell the catch.",
+  "t": "Trò chơi còn lại trong thế giới này: câu cá, du hành và bán mẻ cá."
+ },
+ "27765b6f0e03": {
+  "en": "Shark",
+  "t": "Cắt cổ"
+ },
+ "2aa51fcc706e": {
+  "en": "AI disclosure",
+  "t": "Công bố về AI"
+ },
+ "34f153b29f77": {
+  "en": "Seven centuries. Everybody owes you something.",
+  "t": "Bảy thế kỷ. Ai cũng nợ bạn điều gì đó."
+ },
+ "352be34823df": {
+  "en": "The series' website: the novels, the webcomic and the World Lore.",
+  "t": "Trang web của bộ truyện: tiểu thuyết, truyện tranh mạng và Thế giới quan."
+ },
+ "38c93b95662d": {
+  "en": "An early version. The numbers, the town pictures and many of the words are first drafts.",
+  "t": "Một phiên bản sớm. Các con số, hình ảnh thị trấn và nhiều câu chữ vẫn là bản nháp đầu."
+ },
+ "3cf11df930b2": {
+  "en": "Play in your browser",
+  "t": "Chơi trên trình duyệt"
+ },
+ "3e15b04b14f9": {
+  "en": "A game over: Exile to Hifuna, after 45 years and 26 offices",
+  "t": "Một lần hết trò chơi: bị lưu đày đến Hifuna, sau 45 năm và 26 văn phòng"
+ },
+ "430c2ac429db": {
+  "en": "Every five years: one bill, one bigger question.",
+  "t": "Năm năm một lần: một hóa đơn, một câu hỏi lớn hơn."
+ },
+ "4310ed540c1c": {
+  "en": "Late",
+  "t": "Quá hạn"
+ },
+ "4aa4e40ec700": {
+  "en": "eBooks on Amazon",
+  "t": "Sách điện tử trên Amazon"
+ },
+ "4b6661cd8513": {
+  "en": "Early version · playable now",
+  "t": "Phiên bản sớm · chơi được ngay"
+ },
+ "4bb2a8b15aa4": {
+  "en": "They rise, spread and fall while you count.",
+  "t": "Họ trỗi dậy, lan rộng rồi sụp đổ trong lúc bạn đếm tiền."
+ },
+ "4bd291394543": {
+  "en": "Neutral",
+  "t": "Trung lập"
  },
  "4df02cc740c3": {
   "en": "To open without a connection, the site saves copies of the pages you visit, with their styles and scripts, in your browser's storage. Images are never saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.",
   "t": "Để mở được khi không có mạng, trang web lưu bản sao các trang bạn truy cập, cùng kiểu dáng và mã lệnh, trong bộ nhớ của trình duyệt. Hình ảnh không bao giờ được lưu. Các bản sao nằm trên thiết bị của bạn và không bao giờ bị gửi đi; xóa dữ liệu trang web sẽ xóa chúng."
  },
- "58b243733010": {
-  "en": "Press me",
-  "t": "Nhấn tôi đi"
+ "4e2adada5919": {
+  "en": "You run a guild that lends money. Loans last thirty days, a day is one second, and the guild outlives everyone in it. Open offices across the map of Vraki, collect, and decide what kind of name the family leaves behind. It has an ending, and you can lose.",
+  "t": "Bạn điều hành một hội cho vay tiền. Mỗi khoản vay kéo dài ba mươi ngày, một ngày là một giây, và hội sống lâu hơn tất cả những người trong đó. Hãy mở văn phòng khắp bản đồ Vraki, thu nợ, và quyết định gia tộc sẽ để lại tiếng tăm thế nào. Trò chơi có hồi kết, và bạn có thể thua."
  },
- "68b07e6ec186": {
-  "en": "A short label",
-  "t": "Một nhãn ngắn"
+ "52da6ae8ffdc": {
+  "en": "Flatland from above, drawn from its real layout: the office in the middle, a shop for each borrower, and what each one owes",
+  "t": "Flatland nhìn từ trên cao, vẽ theo bố cục thật: văn phòng ở giữa, mỗi người vay một cửa tiệm, và số tiền từng người nợ"
  },
- "74e4031ec03f": {
-  "en": "Replace this with the project's own content. Every heading, paragraph, list item, button and alt text becomes a translation segment; mark anything that must stay as it is with <code>translate=\"no\"</code>.",
-  "t": "Hãy thay phần này bằng nội dung của chính dự án. Mỗi tiêu đề, đoạn văn, mục danh sách, nút và văn bản thay thế đều trở thành một đoạn cần dịch; đánh dấu bất cứ thứ gì phải giữ nguyên bằng <code>translate=\"no\"</code>."
+ "573ea286ba55": {
+  "en": "1% a day",
+  "t": "1% mỗi ngày"
+ },
+ "5bea7836e6df": {
+  "en": "The same world for your D&amp;D table.",
+  "t": "Cùng thế giới ấy cho bàn D&amp;D của bạn."
+ },
+ "5c6c3697daa8": {
+  "en": "The Lenders of Vraki",
+  "t": "The Lenders of Vraki"
+ },
+ "5e96b6571cb1": {
+  "en": "The most money, if you chase it. Every extra month you sell makes the debt bigger and the region angrier.",
+  "t": "Nhiều tiền nhất, nếu bạn chịu đuổi theo. Mỗi tháng gia hạn bạn bán ra làm món nợ lớn thêm và cả vùng giận dữ hơn."
+ },
+ "616b3a6fd860": {
+  "en": "Sinoi the Fisherman",
+  "t": "Sinoi the Fisherman"
+ },
+ "64b985898db9": {
+  "en": "Fair",
+  "t": "Công bằng"
+ },
+ "7105be944df4": {
+  "en": "Host a West March campaign",
+  "t": "Tổ chức một chiến dịch West March"
+ },
+ "774ff662223d": {
+  "en": "The Forway page: the bill so far, how angry each region is, and how many have signed for your exile",
+  "t": "Trang Forway: hóa đơn tính đến nay, mỗi vùng giận dữ đến đâu, và bao nhiêu người đã ký để lưu đày bạn"
+ },
+ "7e1804c6a253": {
+  "en": "A late loan in Blood: another month for a price, a knock on the door, taking the shop, or forgiving it",
+  "t": "Một khoản vay quá hạn ở Blood: thêm một tháng với một cái giá, một tiếng gõ cửa, lấy cửa tiệm, hoặc xóa nợ"
+ },
+ "7f7d1843a584": {
+  "en": "It wants its share, and it counts the complaints.",
+  "t": "Forway muốn phần của mình, và đếm từng lời than phiền."
+ },
+ "823bb04a84c4": {
+  "en": "husbandoutworld.com",
+  "t": "husbandoutworld.com"
+ },
+ "85c1fab7f3ca": {
+  "en": "People bring the money to your door and towns grow loyal. It works best when you leave it running, and it grows slowly.",
+  "t": "Người ta mang tiền đến tận cửa và các thị trấn ngày càng trung thành. Hợp nhất khi bạn cứ để nó tự chạy, và nó lớn chậm."
+ },
+ "8991b34090fd": {
+  "en": "Vraki West March Campaign",
+  "t": "Vraki West March Campaign"
  },
  "8a3f9f965c6b": {
   "en": "This website has no cookies, no analytics and no ads. The game keeps your saves, achievements and settings in your browser and sends them nowhere. It's hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">GitHub issues</a>.",
   "t": "Trang web này không có cookie, không có phân tích và không có quảng cáo. Trò chơi giữ các bản lưu, thành tựu và cài đặt của bạn trong trình duyệt của bạn và không gửi chúng đi đâu cả. Trang được lưu trữ trên GitHub Pages, nên <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> thấy địa chỉ IP của bạn khi gửi trang cho bạn. Có câu hỏi xin gửi vào <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">GitHub issues</a>."
  },
- "8cd94e77d17f": {
-  "en": "A paragraph that tells a visitor what this is and why it exists.",
-  "t": "Một đoạn cho khách ghé thăm biết đây là gì và vì sao nó tồn tại."
+ "8c74260ca0ac": {
+  "en": "Final. Your saves are still there.",
+  "t": "Kết thúc hẳn. Các bản lưu của bạn vẫn còn đó."
  },
- "c60f2f817f12": {
-  "en": "Source on GitHub",
-  "t": "Mã nguồn trên GitHub"
+ "92633bb09fdc": {
+  "en": "What's made with AI and what's human: the idea, the code, the art and the translations.",
+  "t": "Cái gì làm bằng AI và cái gì do con người: ý tưởng, mã, mỹ thuật và bản dịch."
  },
- "d06c88b3ac0c": {
-  "en": "One or two sentences about the project, for search engines and link previews.",
-  "t": "Một hoặc hai câu về dự án, dành cho công cụ tìm kiếm và bản xem trước liên kết."
+ "93ceeabda199": {
+  "en": "Every office sets its own terms, as long as whoever stands behind you allows it. You can change them later. What people call you is slower to change.",
+  "t": "Mỗi văn phòng tự đặt điều kiện riêng, miễn là người đứng sau bạn cho phép. Bạn có thể thay đổi sau. Còn cái tên người ta gọi bạn thì thay đổi chậm hơn."
+ },
+ "94f8b3c408cf": {
+  "en": "Forway",
+  "t": "Forway"
+ },
+ "9b658048306c": {
+  "en": "Brought to you by Deovandski, author of the #HusbandOutWorld series and CEO/Founder of Wizard Deo Solutions. Have fun! If you want to support me, buy the eBooks on Amazon, or host a West March D&amp;D campaign using the World Lore.",
+  "t": "Mang đến cho bạn bởi Deovandski, tác giả bộ truyện #HusbandOutWorld và CEO/Nhà sáng lập Wizard Deo Solutions. Chơi vui nhé! Nếu bạn muốn ủng hộ tôi, hãy mua eBook trên Amazon, hoặc tổ chức một chiến dịch D&amp;D kiểu West March dùng Thế giới quan."
+ },
+ "9cf63cfcaf7b": {
+  "en": "On a phone or a computer, from the first loan in 700 to the ending in 1390. · <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki\">Source on GitHub</a>",
+  "t": "Trên điện thoại hay máy tính, từ khoản vay đầu tiên năm 700 đến hồi kết năm 1390. · <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki\">Mã nguồn trên GitHub</a>"
+ },
+ "a6297db1a68c": {
+  "en": "3% a day",
+  "t": "3% mỗi ngày"
+ },
+ "ac5a1094c357": {
+  "en": "The council",
+  "t": "Hội đồng"
+ },
+ "ad9487802b04": {
+  "en": "An open-source project, built in the open with Claude agents under the direction of the author.",
+  "t": "Một dự án mã nguồn mở, được xây dựng công khai với các tác tử Claude dưới sự chỉ đạo của tác giả."
+ },
+ "b2be6cbd6cb3": {
+  "en": "The world map with lending offices as pins, each with how many loans are ready and how many are late, and a button that collects 36 of them",
+  "t": "Bản đồ thế giới với các văn phòng cho vay là những chiếc ghim, mỗi ghim cho biết bao nhiêu khoản vay đã đến lúc thu và bao nhiêu khoản quá hạn, cùng một nút thu 36 khoản trong số đó"
+ },
+ "b45b21f3a79a": {
+  "en": "Game over",
+  "t": "Hết trò chơi"
+ },
+ "c37036249be4": {
+  "en": "One shop per borrower, on the town's real streets.",
+  "t": "Mỗi người vay một cửa tiệm, trên những con phố thật của thị trấn."
+ },
+ "c4023b12ee9a": {
+  "en": "Forway's own rate. Nobody loves you, nobody signs anything against you, and somebody has to go and collect.",
+  "t": "Mức lãi của chính Forway. Không ai yêu mến bạn, không ai ký gì chống lại bạn, và phải có người đi thu nợ."
+ },
+ "c404b24f54f7": {
+  "en": "Who stands behind you, and what people call you.",
+  "t": "Ai đứng sau bạn, và người ta gọi bạn là gì."
+ },
+ "c992aad4b16f": {
+  "en": "Factions",
+  "t": "Phe phái"
+ },
+ "d0cde77f1bbc": {
+  "en": "Your house",
+  "t": "Gia tộc của bạn"
+ },
+ "d3e5214e7928": {
+  "en": "#HusbandOutWorld",
+  "t": "#HusbandOutWorld"
+ },
+ "d3eaa582490d": {
+  "en": "The world map coloured by which faction holds each part of it in 741",
+  "t": "Bản đồ thế giới tô màu theo phe phái nắm giữ từng phần vào năm 741"
+ },
+ "d8f3e8b68246": {
+  "en": "Your business",
+  "t": "Việc làm ăn của bạn"
+ },
+ "e087a7b169b0": {
+  "en": "The research, every decision and every idea, kept or cut. It has spoilers for the series.",
+  "t": "Phần nghiên cứu, mọi quyết định và mọi ý tưởng, giữ lại hay cắt bỏ. Có tiết lộ nội dung bộ truyện."
+ },
+ "e3a32594a201": {
+  "en": "A town",
+  "t": "Một thị trấn"
+ },
+ "e76294a2c505": {
+  "en": "An office in every town that will have you.",
+  "t": "Một văn phòng ở mỗi thị trấn chịu đón bạn."
+ },
+ "ead5592b6fc3": {
+  "en": "The council of 745: Forway's bill is settled, and a letter asks what to do with the pearls that borrowers' children send you",
+  "t": "Hội đồng năm 745: hóa đơn của Forway đã thanh toán, và một lá thư hỏi nên làm gì với những bi Pearl mà con cái người vay gửi cho bạn"
+ },
+ "eed2c6b8b78b": {
+  "en": "Another month, a knock on the door, or their shop.",
+  "t": "Thêm một tháng, một tiếng gõ cửa, hoặc cửa tiệm của họ."
+ },
+ "f9b7f17a3173": {
+  "en": "4% to 5.5% a day",
+  "t": "4% đến 5,5% mỗi ngày"
  }
 }

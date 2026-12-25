@@ -15,10 +15,6 @@
   "en": "Link copied. Paste it anywhere.",
   "t": "链接已复制，可以粘贴到任何地方。"
  },
- "25fffd674442": {
-  "en": "Pressed. This sentence came from the page, so it is translated too.",
-  "t": "已按下。这句话来自页面，所以它也会被翻译。"
- },
  "3cc6e124a8e4": {
   "en": "Text size",
   "t": "文字大小"
@@ -31,6 +27,10 @@
   "en": "Menu",
   "t": "菜单"
  },
+ "5d12bd53552c": {
+  "en": "Play",
+  "t": "开始游戏"
+ },
  "600b40f2fc30": {
   "en": "Made by <a href=\"https://github.com/Deovandski\">Deovandski</a>. © 2026 Deovandski Skibinski Junior. Code under the <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/LICENSE\">MIT license</a>.",
   "t": "由 <a href=\"https://github.com/Deovandski\">Deovandski</a> 制作。© 2026 Deovandski Skibinski Junior。代码采用 <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/LICENSE\">MIT 许可</a>。"
@@ -39,17 +39,17 @@
   "en": "Main",
   "t": "主菜单"
  },
- "6b21fb791ac0": {
-  "en": "About",
-  "t": "关于"
- },
- "70440046a3dc": {
-  "en": "Notes",
-  "t": "笔记"
+ "68a4194227be": {
+  "en": "Docs",
+  "t": "文档"
  },
  "89b86ab0e66f": {
   "en": "Language",
   "t": "语言"
+ },
+ "8e17f5eef3a1": {
+  "en": "Fair or shark",
+  "t": "公道还是高利贷"
  },
  "8f26c6520d61": {
   "en": "Loading",
@@ -62,10 +62,6 @@
  "ab3c4032ce1b": {
   "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/The-Lenders-of-Vraki/#privacy\">Privacy</a>.",
   "t": "本站在 AI 协助下根据作者的原作制作：<a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/AI-DISCLOSURE.md\">AI 说明</a>。<a href=\"/The-Lenders-of-Vraki/#privacy\">隐私</a>。"
- },
- "ab9773fcf6b2": {
-  "en": "Project name",
-  "t": "项目名称"
  },
  "b5608ea73b86": {
   "en": "Stats for nerds",
@@ -118,6 +114,10 @@
  "e5f79aa13bd5": {
   "en": "Install app",
   "t": "安装应用"
+ },
+ "f8c94a3b4b1e": {
+  "en": "What it is",
+  "t": "这是什么游戏"
  },
  "fc4a695f02a8": {
   "en": "App",

@@ -1,8 +1,4 @@
 {
- "0863e6ba89f1": {
-  "en": "Read the notes",
-  "t": "ノートを読む"
- },
  "0a4470d64e9d": {
   "en": "Skip to content",
   "t": "本文へスキップ"
@@ -11,40 +7,248 @@
   "en": "Your Language and Text size choices are saved in this browser only, so the site remembers them next time. They never leave your device.",
   "t": "「言語」と「文字サイズ」の選択はこのブラウザにだけ保存され、次回も覚えておけるようにしています。あなたの端末の外に出ることはありません。"
  },
- "4d03360029d3": {
-  "en": "What it is, in one line",
-  "t": "それが何かを1行で"
+ "0df7556e2e7c": {
+  "en": "White paper",
+  "t": "ホワイトペーパー"
+ },
+ "102748a8ef9b": {
+  "en": "An idle game about lending money across seven centuries of the #HusbandOutWorld world. Lend fairly and grow slowly, or pile on the debt and draw ire, while factions rise and fall around you and Forway wants its share. No ads, no timers to pay past, no purchases, and open source.",
+  "t": "#HusbandOutWorld の世界で、七世紀にわたって金を貸す放置ゲーム。良心的に貸してゆっくり育つか、借金を積み上げて怒りを買うか。そのあいだにも派閥はまわりで興っては滅び、フォーウェイは分け前を求めてくる。広告なし、課金で飛ばす待ち時間なし、アプリ内購入なし、しかもオープンソース。"
+ },
+ "1c6fef51bd02": {
+  "en": "Docs and lore",
+  "t": "ドキュメントと世界観"
+ },
+ "1f87608e4ca1": {
+  "en": "The full series source files.",
+  "t": "シリーズ全体のソースファイル。"
+ },
+ "1fa9ea0d6b68": {
+  "en": "The house page: the second generation, backed by Gut Bucket, with a name between shark and fair",
+  "t": "家のページ。二代目、後ろ盾はガットバケット、評判は高利貸しと良心的のあいだ"
+ },
+ "22919a7e80c0": {
+  "en": "The other game in this world: fish, travel and sell the catch.",
+  "t": "この世界のもうひとつのゲーム：釣って、旅して、獲物を売る。"
+ },
+ "27765b6f0e03": {
+  "en": "Shark",
+  "t": "高利貸し"
+ },
+ "2aa51fcc706e": {
+  "en": "AI disclosure",
+  "t": "AI の開示"
+ },
+ "34f153b29f77": {
+  "en": "Seven centuries. Everybody owes you something.",
+  "t": "七つの世紀。だれもがあなたに借りがある。"
+ },
+ "352be34823df": {
+  "en": "The series' website: the novels, the webcomic and the World Lore.",
+  "t": "シリーズのウェブサイト：小説、ウェブコミック、世界観。"
+ },
+ "38c93b95662d": {
+  "en": "An early version. The numbers, the town pictures and many of the words are first drafts.",
+  "t": "初期バージョンです。数値、町の絵、そして多くの文章はまだ最初の下書きです。"
+ },
+ "3cf11df930b2": {
+  "en": "Play in your browser",
+  "t": "ブラウザでプレイ"
+ },
+ "3e15b04b14f9": {
+  "en": "A game over: Exile to Hifuna, after 45 years and 26 offices",
+  "t": "ゲームオーバーの画面。ヒフナへ追放、45年と26か所の貸付所のあとで"
+ },
+ "430c2ac429db": {
+  "en": "Every five years: one bill, one bigger question.",
+  "t": "五年ごとに、請求書がひとつ、大きな問いがひとつ。"
+ },
+ "4310ed540c1c": {
+  "en": "Late",
+  "t": "延滞"
+ },
+ "4aa4e40ec700": {
+  "en": "eBooks on Amazon",
+  "t": "Amazon の電子書籍"
+ },
+ "4b6661cd8513": {
+  "en": "Early version · playable now",
+  "t": "初期バージョン · いますぐ遊べます"
+ },
+ "4bb2a8b15aa4": {
+  "en": "They rise, spread and fall while you count.",
+  "t": "あなたが金を数えるあいだに、興り、広がり、滅びていく。"
+ },
+ "4bd291394543": {
+  "en": "Neutral",
+  "t": "中立"
  },
  "4df02cc740c3": {
   "en": "To open without a connection, the site saves copies of the pages you visit, with their styles and scripts, in your browser's storage. Images are never saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.",
   "t": "オフラインでも開けるように、このサイトは訪れたページのコピーを、そのスタイルやスクリプトとともにブラウザのストレージに保存します。画像は保存しません。コピーはあなたの端末に残り、どこにも送られません。サイトのデータを消去すれば削除されます。"
  },
- "58b243733010": {
-  "en": "Press me",
-  "t": "押してみて"
+ "4e2adada5919": {
+  "en": "You run a guild that lends money. Loans last thirty days, a day is one second, and the guild outlives everyone in it. Open offices across the map of Vraki, collect, and decide what kind of name the family leaves behind. It has an ending, and you can lose.",
+  "t": "あなたは金を貸すギルドの主。貸付の期間は30日、1日は1秒、そしてギルドはそこにいるだれよりも長く生きる。ヴラキの地図のあちこちに貸付所を開き、取り立て、一族がどんな名を残すかを決めよう。結末はあるし、負けることもある。"
  },
- "68b07e6ec186": {
-  "en": "A short label",
-  "t": "短いラベル"
+ "52da6ae8ffdc": {
+  "en": "Flatland from above, drawn from its real layout: the office in the middle, a shop for each borrower, and what each one owes",
+  "t": "上から見たフラットランド。実際の町割りどおりに描かれ、中央に貸付所、借り手ごとに店が一軒、それぞれの借金の額が見える"
  },
- "74e4031ec03f": {
-  "en": "Replace this with the project's own content. Every heading, paragraph, list item, button and alt text becomes a translation segment; mark anything that must stay as it is with <code>translate=\"no\"</code>.",
-  "t": "ここをプロジェクト自身の内容に置き換えてください。見出し、段落、リスト項目、ボタン、代替テキストはすべて翻訳の単位になります。そのまま残すべきものには <code>translate=\"no\"</code> を付けてください。"
+ "573ea286ba55": {
+  "en": "1% a day",
+  "t": "1日 1%"
+ },
+ "5bea7836e6df": {
+  "en": "The same world for your D&amp;D table.",
+  "t": "同じ世界を、あなたの D&amp;D の卓に。"
+ },
+ "5c6c3697daa8": {
+  "en": "The Lenders of Vraki",
+  "t": "The Lenders of Vraki"
+ },
+ "5e96b6571cb1": {
+  "en": "The most money, if you chase it. Every extra month you sell makes the debt bigger and the region angrier.",
+  "t": "追いかける気があるなら、いちばんもうかる。延長を一か月売るたびに借金はふくらみ、地域の怒りも増す。"
+ },
+ "616b3a6fd860": {
+  "en": "Sinoi the Fisherman",
+  "t": "Sinoi the Fisherman"
+ },
+ "64b985898db9": {
+  "en": "Fair",
+  "t": "良心的"
+ },
+ "7105be944df4": {
+  "en": "Host a West March campaign",
+  "t": "ウエストマーチ・キャンペーンを主催"
+ },
+ "774ff662223d": {
+  "en": "The Forway page: the bill so far, how angry each region is, and how many have signed for your exile",
+  "t": "フォーウェイのページ。これまでの請求額、各地域の怒りの度合い、あなたの追放に署名した人の数"
+ },
+ "7e1804c6a253": {
+  "en": "A late loan in Blood: another month for a price, a knock on the door, taking the shop, or forgiving it",
+  "t": "ブラッドの延滞した貸付。代金を取ってもう一か月待つ、扉をたたく、店を取り上げる、帳消しにする、のどれか"
+ },
+ "7f7d1843a584": {
+  "en": "It wants its share, and it counts the complaints.",
+  "t": "分け前を求め、苦情の数もかぞえている。"
+ },
+ "823bb04a84c4": {
+  "en": "husbandoutworld.com",
+  "t": "husbandoutworld.com"
+ },
+ "85c1fab7f3ca": {
+  "en": "People bring the money to your door and towns grow loyal. It works best when you leave it running, and it grows slowly.",
+  "t": "人々が自分から金を持ってきて、町の信頼も育つ。放っておくのにいちばん向いていて、成長はゆっくり。"
+ },
+ "8991b34090fd": {
+  "en": "Vraki West March Campaign",
+  "t": "ヴラキ・ウエストマーチ・キャンペーン"
  },
  "8a3f9f965c6b": {
   "en": "This website has no cookies, no analytics and no ads. The game keeps your saves, achievements and settings in your browser and sends them nowhere. It's hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">GitHub issues</a>.",
   "t": "このサイトには Cookie も解析もなく、広告もありません。ゲームのセーブデータ、実績、設定はお使いのブラウザに保存され、どこにも送信されません。GitHub Pages でホストしているため、ページを送るときに <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> があなたの IP アドレスを知ることになります。質問は <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">GitHub の issue</a> へどうぞ。"
  },
- "8cd94e77d17f": {
-  "en": "A paragraph that tells a visitor what this is and why it exists.",
-  "t": "これが何で、なぜあるのかを訪問者に伝える段落。"
+ "8c74260ca0ac": {
+  "en": "Final. Your saves are still there.",
+  "t": "これで終わり。セーブデータは残っています。"
  },
- "c60f2f817f12": {
-  "en": "Source on GitHub",
-  "t": "GitHub のソース"
+ "92633bb09fdc": {
+  "en": "What's made with AI and what's human: the idea, the code, the art and the translations.",
+  "t": "何が AI によるもので、何が人の手によるものか：アイデア、コード、アート、翻訳。"
  },
- "d06c88b3ac0c": {
-  "en": "One or two sentences about the project, for search engines and link previews.",
-  "t": "検索エンジンとリンクのプレビューのための、プロジェクトを紹介する1〜2文。"
+ "93ceeabda199": {
+  "en": "Every office sets its own terms, as long as whoever stands behind you allows it. You can change them later. What people call you is slower to change.",
+  "t": "条件は貸付所ごとに決められます。後ろ盾が許すかぎりは。あとから変えることもできます。人々があなたを何と呼ぶかは、そう早くは変わりません。"
+ },
+ "94f8b3c408cf": {
+  "en": "Forway",
+  "t": "フォーウェイ"
+ },
+ "9b658048306c": {
+  "en": "Brought to you by Deovandski, author of the #HusbandOutWorld series and CEO/Founder of Wizard Deo Solutions. Have fun! If you want to support me, buy the eBooks on Amazon, or host a West March D&amp;D campaign using the World Lore.",
+  "t": "提供：Deovandski（#HusbandOutWorld シリーズの作者、Wizard Deo Solutions の CEO／創業者）。楽しんでください！応援してくださる方は、Amazon で電子書籍を購入するか、世界観を使ってウエストマーチ形式の D&amp;D キャンペーンを主催してください。"
+ },
+ "9cf63cfcaf7b": {
+  "en": "On a phone or a computer, from the first loan in 700 to the ending in 1390. · <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki\">Source on GitHub</a>",
+  "t": "スマホでもパソコンでも、700年の最初の貸付から1390年の結末まで。 · <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki\">GitHub でソースを見る</a>"
+ },
+ "a6297db1a68c": {
+  "en": "3% a day",
+  "t": "1日 3%"
+ },
+ "ac5a1094c357": {
+  "en": "The council",
+  "t": "評議会"
+ },
+ "ad9487802b04": {
+  "en": "An open-source project, built in the open with Claude agents under the direction of the author.",
+  "t": "作者の指揮のもと、Claude エージェントとともに公開の場で開発しているオープンソースプロジェクトです。"
+ },
+ "b2be6cbd6cb3": {
+  "en": "The world map with lending offices as pins, each with how many loans are ready and how many are late, and a button that collects 36 of them",
+  "t": "世界地図。貸付所がピンで示され、それぞれに回収できる貸付と延滞中の貸付の数が出ていて、そのうち36件をまとめて回収するボタンがある"
+ },
+ "b45b21f3a79a": {
+  "en": "Game over",
+  "t": "ゲームオーバー"
+ },
+ "c37036249be4": {
+  "en": "One shop per borrower, on the town's real streets.",
+  "t": "借り手ごとに店が一軒、町の本物の通りに並ぶ。"
+ },
+ "c4023b12ee9a": {
+  "en": "Forway's own rate. Nobody loves you, nobody signs anything against you, and somebody has to go and collect.",
+  "t": "フォーウェイと同じ利率。だれにも愛されず、だれもあなたに不利な署名をしない。そして、だれかが取り立てに行かなければならない。"
+ },
+ "c404b24f54f7": {
+  "en": "Who stands behind you, and what people call you.",
+  "t": "だれが後ろ盾で、人々があなたを何と呼ぶか。"
+ },
+ "c992aad4b16f": {
+  "en": "Factions",
+  "t": "派閥"
+ },
+ "d0cde77f1bbc": {
+  "en": "Your house",
+  "t": "あなたの家"
+ },
+ "d3e5214e7928": {
+  "en": "#HusbandOutWorld",
+  "t": "#HusbandOutWorld"
+ },
+ "d3eaa582490d": {
+  "en": "The world map coloured by which faction holds each part of it in 741",
+  "t": "741年にどの派閥がどこを治めているかで色分けした世界地図"
+ },
+ "d8f3e8b68246": {
+  "en": "Your business",
+  "t": "あなたの商売"
+ },
+ "e087a7b169b0": {
+  "en": "The research, every decision and every idea, kept or cut. It has spoilers for the series.",
+  "t": "調査の記録と、すべての決定、すべてのアイデア（採用も不採用も）。シリーズのネタバレを含みます。"
+ },
+ "e3a32594a201": {
+  "en": "A town",
+  "t": "町"
+ },
+ "e76294a2c505": {
+  "en": "An office in every town that will have you.",
+  "t": "受け入れてくれるすべての町に、貸付所を。"
+ },
+ "ead5592b6fc3": {
+  "en": "The council of 745: Forway's bill is settled, and a letter asks what to do with the pearls that borrowers' children send you",
+  "t": "745年の評議会。フォーウェイの請求は清算済みで、借り手の子どもたちが送ってくるパールをどうするか、一通の手紙がたずねている"
+ },
+ "eed2c6b8b78b": {
+  "en": "Another month, a knock on the door, or their shop.",
+  "t": "もう一か月待つか、扉をたたくか、店をもらうか。"
+ },
+ "f9b7f17a3173": {
+  "en": "4% to 5.5% a day",
+  "t": "1日 4%～5.5%"
  }
 }

@@ -1,7 +1,7 @@
 {
- "429d5845c2aa": {
-  "en": "Page not found · Project name",
-  "t": "ページが見つかりません · プロジェクト名"
+ "39c09df9f641": {
+  "en": "Page not found · The Lenders of Vraki",
+  "t": "ページが見つかりません · The Lenders of Vraki"
  },
  "5e0172288a77": {
   "en": "There's no page at this address.",
@@ -18,5 +18,9 @@
  "ec68b97e76c6": {
   "en": "Even Deo doesn't know where this page went. It moved, or it never existed.",
   "t": "このページがどこへ行ったのか、Deo にもわかりません。移動したか、もともと存在しなかったようです。"
+ },
+ "f6cf6bc5dbd0": {
+  "en": "The Lenders of Vraki: a town at night around one bright lending office, lit homes on its left and boarded-up ones on its right",
+  "t": "The Lenders of Vraki：夜の町。まんなかに明るく光る貸付所があり、左の家々には明かりがともり、右の家々は板でふさがれている"
  }
 }

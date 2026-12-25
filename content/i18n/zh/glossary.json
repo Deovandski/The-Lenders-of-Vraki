@@ -8,7 +8,9 @@
   "Deovandski Skibinski Junior",
   "A.G.",
   "GitHub",
-  "MIT"
+  "MIT",
+  "Sinoi the Fisherman",
+  "The Lenders of Vraki"
  ],
  "names": {
   "Vraki": "弗拉基",
@@ -16,7 +18,12 @@
   "Ganyrami": "加尼拉米",
   "Paulin": "保林",
   "Harry": "哈利",
-  "The Prosperity Treaty": "《繁荣条约》"
+  "The Prosperity Treaty": "《繁荣条约》",
+  "Forway": "福威",
+  "Hifuna": "希富纳",
+  "Flatland": "弗拉特兰",
+  "Blood": "布拉德",
+  "Gut Bucket": "加特巴克特"
  },
  "terms": {
   "Vraki typeface": "弗拉基字体",
@@ -24,6 +31,9 @@
   "converter": "转换器",
   "Settings": "设置",
   "Text size": "文字大小",
-  "Language": "语言"
+  "Language": "语言",
+  "pearls (the money)": "珀尔",
+  "guild": "公会",
+  "Shark (a lender, a rate)": "高利贷"
  }
 }

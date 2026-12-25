@@ -1,7 +1,7 @@
 {
- "429d5845c2aa": {
-  "en": "Page not found · Project name",
-  "t": "页面未找到 · 项目名称"
+ "39c09df9f641": {
+  "en": "Page not found · The Lenders of Vraki",
+  "t": "页面未找到 · The Lenders of Vraki"
  },
  "5e0172288a77": {
   "en": "There's no page at this address.",
@@ -18,5 +18,9 @@
  "ec68b97e76c6": {
   "en": "Even Deo doesn't know where this page went. It moved, or it never existed.",
   "t": "连 Deo 也不知道这个页面去哪儿了。它可能搬走了，也可能从未存在过。"
+ },
+ "f6cf6bc5dbd0": {
+  "en": "The Lenders of Vraki: a town at night around one bright lending office, lit homes on its left and boarded-up ones on its right",
+  "t": "The Lenders of Vraki：夜色中的小镇，中间是一间灯火通明的放贷所，左边的人家亮着灯，右边的房子钉上了木板"
  }
 }

@@ -1,8 +1,4 @@
 {
- "0863e6ba89f1": {
-  "en": "Read the notes",
-  "t": "Notizen lesen"
- },
  "0a4470d64e9d": {
   "en": "Skip to content",
   "t": "Zum Inhalt springen"
@@ -11,40 +7,248 @@
   "en": "Your Language and Text size choices are saved in this browser only, so the site remembers them next time. They never leave your device.",
   "t": "Deine Auswahl für Sprache und Textgröße wird nur in diesem Browser gespeichert, damit die Seite sie beim nächsten Mal noch weiß. Sie verlässt dein Gerät nie."
  },
- "4d03360029d3": {
-  "en": "What it is, in one line",
-  "t": "Was es ist, in einer Zeile"
+ "0df7556e2e7c": {
+  "en": "White paper",
+  "t": "White Paper"
+ },
+ "102748a8ef9b": {
+  "en": "An idle game about lending money across seven centuries of the #HusbandOutWorld world. Lend fairly and grow slowly, or pile on the debt and draw ire, while factions rise and fall around you and Forway wants its share. No ads, no timers to pay past, no purchases, and open source.",
+  "t": "Ein Idle-Spiel über das Geldverleihen in sieben Jahrhunderten der Welt von #HusbandOutWorld. Verleih fair und wachse langsam, oder häuf Schulden an und zieh Zorn auf dich, während rund um dich Fraktionen aufsteigen und fallen und Forway seinen Anteil will. Keine Werbung, keine Wartezeiten zum Freikaufen, keine Käufe, und Open Source."
+ },
+ "1c6fef51bd02": {
+  "en": "Docs and lore",
+  "t": "Doku und Lore"
+ },
+ "1f87608e4ca1": {
+  "en": "The full series source files.",
+  "t": "Die kompletten Quelldateien der Reihe."
+ },
+ "1fa9ea0d6b68": {
+  "en": "The house page: the second generation, backed by Gut Bucket, with a name between shark and fair",
+  "t": "Die Seite des Hauses: die zweite Generation, mit Gut Bucket im Rücken und einem Ruf zwischen Kredithai und fair"
+ },
+ "22919a7e80c0": {
+  "en": "The other game in this world: fish, travel and sell the catch.",
+  "t": "Das andere Spiel in dieser Welt: angeln, reisen und den Fang verkaufen."
+ },
+ "27765b6f0e03": {
+  "en": "Shark",
+  "t": "Kredithai"
+ },
+ "2aa51fcc706e": {
+  "en": "AI disclosure",
+  "t": "KI-Offenlegung"
+ },
+ "34f153b29f77": {
+  "en": "Seven centuries. Everybody owes you something.",
+  "t": "Sieben Jahrhunderte. Jeder schuldet dir etwas."
+ },
+ "352be34823df": {
+  "en": "The series' website: the novels, the webcomic and the World Lore.",
+  "t": "Die Website der Reihe: die Romane, der Webcomic und die Weltlore."
+ },
+ "38c93b95662d": {
+  "en": "An early version. The numbers, the town pictures and many of the words are first drafts.",
+  "t": "Eine frühe Version. Die Zahlen, die Stadtbilder und viele der Texte sind erste Entwürfe."
+ },
+ "3cf11df930b2": {
+  "en": "Play in your browser",
+  "t": "Im Browser spielen"
+ },
+ "3e15b04b14f9": {
+  "en": "A game over: Exile to Hifuna, after 45 years and 26 offices",
+  "t": "Ein verlorenes Spiel: Verbannung nach Hifuna, nach 45 Jahren und 26 Büros"
+ },
+ "430c2ac429db": {
+  "en": "Every five years: one bill, one bigger question.",
+  "t": "Alle fünf Jahre: eine Rechnung und eine größere Frage."
+ },
+ "4310ed540c1c": {
+  "en": "Late",
+  "t": "Überfällig"
+ },
+ "4aa4e40ec700": {
+  "en": "eBooks on Amazon",
+  "t": "E-Books bei Amazon"
+ },
+ "4b6661cd8513": {
+  "en": "Early version · playable now",
+  "t": "Frühe Version · jetzt spielbar"
+ },
+ "4bb2a8b15aa4": {
+  "en": "They rise, spread and fall while you count.",
+  "t": "Sie steigen auf, breiten sich aus und fallen, während du zählst."
+ },
+ "4bd291394543": {
+  "en": "Neutral",
+  "t": "Neutral"
  },
  "4df02cc740c3": {
   "en": "To open without a connection, the site saves copies of the pages you visit, with their styles and scripts, in your browser's storage. Images are never saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.",
   "t": "Damit die Seite auch ohne Verbindung aufgeht, speichert sie Kopien der Seiten, die du besuchst, samt Styles und Skripten im Speicher deines Browsers. Bilder werden nie gespeichert. Die Kopien bleiben auf deinem Gerät und werden nie verschickt; wenn du die Daten der Seite löschst, sind sie weg."
  },
- "58b243733010": {
-  "en": "Press me",
-  "t": "Drück mich"
+ "4e2adada5919": {
+  "en": "You run a guild that lends money. Loans last thirty days, a day is one second, and the guild outlives everyone in it. Open offices across the map of Vraki, collect, and decide what kind of name the family leaves behind. It has an ending, and you can lose.",
+  "t": "Du führst eine Gilde, die Geld verleiht. Kredite laufen dreißig Tage, ein Tag ist eine Sekunde, und die Gilde überlebt alle, die in ihr sind. Eröffne Büros auf der ganzen Karte von Vraki, treib das Geld ein und entscheide, was für einen Namen die Familie hinterlässt. Das Spiel hat ein Ende, und du kannst verlieren."
  },
- "68b07e6ec186": {
-  "en": "A short label",
-  "t": "Ein kurzes Label"
+ "52da6ae8ffdc": {
+  "en": "Flatland from above, drawn from its real layout: the office in the middle, a shop for each borrower, and what each one owes",
+  "t": "Flatland von oben, gezeichnet nach seinem echten Grundriss: das Büro in der Mitte, ein Laden für jeden Schuldner und was jeder schuldet"
  },
- "74e4031ec03f": {
-  "en": "Replace this with the project's own content. Every heading, paragraph, list item, button and alt text becomes a translation segment; mark anything that must stay as it is with <code>translate=\"no\"</code>.",
-  "t": "Ersetze das hier durch den eigenen Inhalt des Projekts. Jede Überschrift, jeder Absatz, Listenpunkt, Button und Alternativtext wird zu einem Übersetzungssegment; markiere alles, was so bleiben muss, wie es ist, mit <code>translate=\"no\"</code>."
+ "573ea286ba55": {
+  "en": "1% a day",
+  "t": "1 % pro Tag"
+ },
+ "5bea7836e6df": {
+  "en": "The same world for your D&amp;D table.",
+  "t": "Dieselbe Welt für deine D&amp;D-Runde."
+ },
+ "5c6c3697daa8": {
+  "en": "The Lenders of Vraki",
+  "t": "The Lenders of Vraki"
+ },
+ "5e96b6571cb1": {
+  "en": "The most money, if you chase it. Every extra month you sell makes the debt bigger and the region angrier.",
+  "t": "Das meiste Geld, wenn du ihm nachjagst. Jeder Extramonat, den du verkaufst, macht die Schulden größer und die Region wütender."
+ },
+ "616b3a6fd860": {
+  "en": "Sinoi the Fisherman",
+  "t": "Sinoi the Fisherman"
+ },
+ "64b985898db9": {
+  "en": "Fair",
+  "t": "Fair"
+ },
+ "7105be944df4": {
+  "en": "Host a West March campaign",
+  "t": "Leite eine West-March-Kampagne"
+ },
+ "774ff662223d": {
+  "en": "The Forway page: the bill so far, how angry each region is, and how many have signed for your exile",
+  "t": "Die Forway-Seite: die Rechnung bis jetzt, wie wütend jede Region ist und wie viele deine Verbannung unterschrieben haben"
+ },
+ "7e1804c6a253": {
+  "en": "A late loan in Blood: another month for a price, a knock on the door, taking the shop, or forgiving it",
+  "t": "Ein überfälliger Kredit in Blood: noch ein Monat gegen Aufpreis, ein Klopfen an der Tür, den Laden nehmen oder die Schuld erlassen"
+ },
+ "7f7d1843a584": {
+  "en": "It wants its share, and it counts the complaints.",
+  "t": "Es will seinen Anteil, und es zählt die Beschwerden."
+ },
+ "823bb04a84c4": {
+  "en": "husbandoutworld.com",
+  "t": "husbandoutworld.com"
+ },
+ "85c1fab7f3ca": {
+  "en": "People bring the money to your door and towns grow loyal. It works best when you leave it running, and it grows slowly.",
+  "t": "Die Leute bringen dir das Geld an die Tür, und die Städte werden treu. Das klappt am besten, wenn du es einfach laufen lässt, und es wächst langsam."
+ },
+ "8991b34090fd": {
+  "en": "Vraki West March Campaign",
+  "t": "Vraki West March Campaign"
  },
  "8a3f9f965c6b": {
   "en": "This website has no cookies, no analytics and no ads. The game keeps your saves, achievements and settings in your browser and sends them nowhere. It's hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">GitHub issues</a>.",
   "t": "Diese Website hat keine Cookies, keine Analyse und keine Werbung. Das Spiel speichert deine Spielstände, Erfolge und Einstellungen in deinem Browser und schickt sie nirgendwohin. Die Website wird auf GitHub Pages gehostet, deshalb sieht <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> deine IP-Adresse, wenn es dir die Seite schickt. Fragen gerne in den <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">GitHub-Issues</a>."
  },
- "8cd94e77d17f": {
-  "en": "A paragraph that tells a visitor what this is and why it exists.",
-  "t": "Ein Absatz, der Besuchern sagt, was das hier ist und warum es existiert."
+ "8c74260ca0ac": {
+  "en": "Final. Your saves are still there.",
+  "t": "Endgültig. Deine Spielstände sind noch da."
  },
- "c60f2f817f12": {
-  "en": "Source on GitHub",
-  "t": "Quellcode auf GitHub"
+ "92633bb09fdc": {
+  "en": "What's made with AI and what's human: the idea, the code, the art and the translations.",
+  "t": "Was mit KI gemacht ist und was vom Menschen kommt: die Idee, der Code, die Kunst und die Übersetzungen."
  },
- "d06c88b3ac0c": {
-  "en": "One or two sentences about the project, for search engines and link previews.",
-  "t": "Ein oder zwei Sätze über das Projekt, für Suchmaschinen und Linkvorschauen."
+ "93ceeabda199": {
+  "en": "Every office sets its own terms, as long as whoever stands behind you allows it. You can change them later. What people call you is slower to change.",
+  "t": "Jedes Büro legt seine eigenen Bedingungen fest, solange die, die hinter dir stehen, es erlauben. Du kannst sie später ändern. Wie die Leute dich nennen, ändert sich langsamer."
+ },
+ "94f8b3c408cf": {
+  "en": "Forway",
+  "t": "Forway"
+ },
+ "9b658048306c": {
+  "en": "Brought to you by Deovandski, author of the #HusbandOutWorld series and CEO/Founder of Wizard Deo Solutions. Have fun! If you want to support me, buy the eBooks on Amazon, or host a West March D&amp;D campaign using the World Lore.",
+  "t": "Präsentiert von Deovandski, Autor der Reihe #HusbandOutWorld und CEO/Gründer von Wizard Deo Solutions. Viel Spaß! Wenn du mich unterstützen willst, kauf die E-Books auf Amazon oder leite eine West-March-D&amp;D-Kampagne mit der Weltlore."
+ },
+ "9cf63cfcaf7b": {
+  "en": "On a phone or a computer, from the first loan in 700 to the ending in 1390. · <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki\">Source on GitHub</a>",
+  "t": "Auf dem Handy oder am Computer, vom ersten Kredit im Jahr 700 bis zum Ende im Jahr 1390. · <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki\">Quellcode auf GitHub</a>"
+ },
+ "a6297db1a68c": {
+  "en": "3% a day",
+  "t": "3 % pro Tag"
+ },
+ "ac5a1094c357": {
+  "en": "The council",
+  "t": "Der Rat"
+ },
+ "ad9487802b04": {
+  "en": "An open-source project, built in the open with Claude agents under the direction of the author.",
+  "t": "Ein Open-Source-Projekt, offen gebaut mit Claude-Agenten unter der Leitung des Autors."
+ },
+ "b2be6cbd6cb3": {
+  "en": "The world map with lending offices as pins, each with how many loans are ready and how many are late, and a button that collects 36 of them",
+  "t": "Die Weltkarte mit Leihbüros als Stecknadeln, jede mit der Zahl der fälligen und der überfälligen Kredite, und ein Knopf, der 36 davon einsammelt"
+ },
+ "b45b21f3a79a": {
+  "en": "Game over",
+  "t": "Spiel vorbei"
+ },
+ "c37036249be4": {
+  "en": "One shop per borrower, on the town's real streets.",
+  "t": "Ein Laden pro Schuldner, an den echten Straßen der Stadt."
+ },
+ "c4023b12ee9a": {
+  "en": "Forway's own rate. Nobody loves you, nobody signs anything against you, and somebody has to go and collect.",
+  "t": "Forways eigener Zinssatz. Niemand liebt dich, niemand unterschreibt etwas gegen dich, und irgendwer muss losgehen und eintreiben."
+ },
+ "c404b24f54f7": {
+  "en": "Who stands behind you, and what people call you.",
+  "t": "Wer hinter dir steht und wie die Leute dich nennen."
+ },
+ "c992aad4b16f": {
+  "en": "Factions",
+  "t": "Fraktionen"
+ },
+ "d0cde77f1bbc": {
+  "en": "Your house",
+  "t": "Dein Haus"
+ },
+ "d3e5214e7928": {
+  "en": "#HusbandOutWorld",
+  "t": "#HusbandOutWorld"
+ },
+ "d3eaa582490d": {
+  "en": "The world map coloured by which faction holds each part of it in 741",
+  "t": "Die Weltkarte, eingefärbt nach der Fraktion, die im Jahr 741 den jeweiligen Teil hält"
+ },
+ "d8f3e8b68246": {
+  "en": "Your business",
+  "t": "Dein Geschäft"
+ },
+ "e087a7b169b0": {
+  "en": "The research, every decision and every idea, kept or cut. It has spoilers for the series.",
+  "t": "Die Recherche, jede Entscheidung und jede Idee, behalten oder verworfen. Enthält Spoiler zur Reihe."
+ },
+ "e3a32594a201": {
+  "en": "A town",
+  "t": "Eine Stadt"
+ },
+ "e76294a2c505": {
+  "en": "An office in every town that will have you.",
+  "t": "Ein Büro in jeder Stadt, die dich haben will."
+ },
+ "ead5592b6fc3": {
+  "en": "The council of 745: Forway's bill is settled, and a letter asks what to do with the pearls that borrowers' children send you",
+  "t": "Der Rat von 745: Forways Rechnung ist beglichen, und ein Brief fragt, was mit den Pearls geschehen soll, die dir die Kinder deiner Schuldner schicken"
+ },
+ "eed2c6b8b78b": {
+  "en": "Another month, a knock on the door, or their shop.",
+  "t": "Noch ein Monat, ein Klopfen an der Tür oder ihr Laden."
+ },
+ "f9b7f17a3173": {
+  "en": "4% to 5.5% a day",
+  "t": "4 % bis 5,5 % pro Tag"
  }
 }

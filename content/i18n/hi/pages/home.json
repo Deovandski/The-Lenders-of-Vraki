@@ -1,8 +1,4 @@
 {
- "0863e6ba89f1": {
-  "en": "Read the notes",
-  "t": "नोट्स पढ़ें"
- },
  "0a4470d64e9d": {
   "en": "Skip to content",
   "t": "सामग्री पर जाएँ"
@@ -11,40 +7,248 @@
   "en": "Your Language and Text size choices are saved in this browser only, so the site remembers them next time. They never leave your device.",
   "t": "आपकी भाषा और टेक्स्ट के आकार की पसंद सिर्फ़ इसी ब्राउज़र में सेव होती है, ताकि साइट अगली बार उसे याद रखे। यह कभी आपके डिवाइस से बाहर नहीं जाती।"
  },
- "4d03360029d3": {
-  "en": "What it is, in one line",
-  "t": "यह क्या है, एक पंक्ति में"
+ "0df7556e2e7c": {
+  "en": "White paper",
+  "t": "व्हाइट पेपर"
+ },
+ "102748a8ef9b": {
+  "en": "An idle game about lending money across seven centuries of the #HusbandOutWorld world. Lend fairly and grow slowly, or pile on the debt and draw ire, while factions rise and fall around you and Forway wants its share. No ads, no timers to pay past, no purchases, and open source.",
+  "t": "#HusbandOutWorld की दुनिया में सात सदियों तक क़र्ज़ देने का एक आइडल गेम। ईमानदारी से क़र्ज़ दें और धीरे-धीरे बढ़ें, या क़र्ज़ का ढेर लगाएँ और ग़ुस्सा मोल लें, जबकि आपके आसपास गुट उठते और गिरते हैं और फ़ॉरवे अपना हिस्सा माँगता है। न विज्ञापन, न पैसे देकर टालने वाला इंतज़ार, न ख़रीदारी, और ओपन सोर्स।"
+ },
+ "1c6fef51bd02": {
+  "en": "Docs and lore",
+  "t": "दस्तावेज़ और कथा"
+ },
+ "1f87608e4ca1": {
+  "en": "The full series source files.",
+  "t": "सीरीज़ की सारी स्रोत फ़ाइलें।"
+ },
+ "1fa9ea0d6b68": {
+  "en": "The house page: the second generation, backed by Gut Bucket, with a name between shark and fair",
+  "t": "घराने का पेज: दूसरी पीढ़ी, गट बकेट के सहारे, और नाम सूदख़ोर और नेक के बीच"
+ },
+ "22919a7e80c0": {
+  "en": "The other game in this world: fish, travel and sell the catch.",
+  "t": "इस दुनिया का दूसरा गेम: मछली पकड़ें, सफ़र करें और पकड़ी मछलियाँ बेचें।"
+ },
+ "27765b6f0e03": {
+  "en": "Shark",
+  "t": "सूदख़ोर"
+ },
+ "2aa51fcc706e": {
+  "en": "AI disclosure",
+  "t": "AI प्रकटीकरण"
+ },
+ "34f153b29f77": {
+  "en": "Seven centuries. Everybody owes you something.",
+  "t": "सात सदियाँ। हर कोई आपका कुछ न कुछ क़र्ज़दार है।"
+ },
+ "352be34823df": {
+  "en": "The series' website: the novels, the webcomic and the World Lore.",
+  "t": "सीरीज़ की वेबसाइट: उपन्यास, वेबकॉमिक और संसार।"
+ },
+ "38c93b95662d": {
+  "en": "An early version. The numbers, the town pictures and many of the words are first drafts.",
+  "t": "एक शुरुआती संस्करण। आँकड़े, क़स्बों की तस्वीरें और बहुत-से शब्द अभी पहले मसौदे हैं।"
+ },
+ "3cf11df930b2": {
+  "en": "Play in your browser",
+  "t": "अपने ब्राउज़र में खेलें"
+ },
+ "3e15b04b14f9": {
+  "en": "A game over: Exile to Hifuna, after 45 years and 26 offices",
+  "t": "खेल ख़त्म की स्क्रीन: 45 साल और 26 दफ़्तरों के बाद हिफ़ूना को देश-निकाला"
+ },
+ "430c2ac429db": {
+  "en": "Every five years: one bill, one bigger question.",
+  "t": "हर पाँच साल में: एक बिल, एक बड़ा सवाल।"
+ },
+ "4310ed540c1c": {
+  "en": "Late",
+  "t": "बकाया"
+ },
+ "4aa4e40ec700": {
+  "en": "eBooks on Amazon",
+  "t": "Amazon पर ई-बुक"
+ },
+ "4b6661cd8513": {
+  "en": "Early version · playable now",
+  "t": "शुरुआती संस्करण · अभी खेल सकते हैं"
+ },
+ "4bb2a8b15aa4": {
+  "en": "They rise, spread and fall while you count.",
+  "t": "आप गिनते रहते हैं, और वे उठते, फैलते और गिरते हैं।"
+ },
+ "4bd291394543": {
+  "en": "Neutral",
+  "t": "तटस्थ"
  },
  "4df02cc740c3": {
   "en": "To open without a connection, the site saves copies of the pages you visit, with their styles and scripts, in your browser's storage. Images are never saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.",
   "t": "बिना इंटरनेट के खुलने के लिए, साइट आपके देखे गए पेजों की कॉपी, उनकी स्टाइल और स्क्रिप्ट के साथ, आपके ब्राउज़र के स्टोरेज में रखती है। तस्वीरें कभी नहीं सहेजी जातीं। कॉपी आपके डिवाइस पर रहती हैं और कहीं नहीं भेजी जातीं; साइट का डेटा मिटाने से वे हट जाती हैं।"
  },
- "58b243733010": {
-  "en": "Press me",
-  "t": "मुझे दबाएँ"
+ "4e2adada5919": {
+  "en": "You run a guild that lends money. Loans last thirty days, a day is one second, and the guild outlives everyone in it. Open offices across the map of Vraki, collect, and decide what kind of name the family leaves behind. It has an ending, and you can lose.",
+  "t": "आप क़र्ज़ देने वाली एक गिल्ड चलाते हैं। क़र्ज़ तीस दिन का होता है, एक दिन एक सेकंड का, और गिल्ड अपने हर सदस्य से ज़्यादा जीती है। व्राकी के पूरे नक़्शे पर दफ़्तर खोलें, वसूली करें, और तय करें कि परिवार कैसा नाम छोड़ जाएगा। इसका एक अंत है, और आप हार भी सकते हैं।"
  },
- "68b07e6ec186": {
-  "en": "A short label",
-  "t": "एक छोटा लेबल"
+ "52da6ae8ffdc": {
+  "en": "Flatland from above, drawn from its real layout: the office in the middle, a shop for each borrower, and what each one owes",
+  "t": "ऊपर से दिखता फ़्लैटलैंड, अपने असली नक़्शे के हिसाब से बना: बीच में दफ़्तर, हर क़र्ज़दार की एक दुकान, और किस पर कितना क़र्ज़ है"
  },
- "74e4031ec03f": {
-  "en": "Replace this with the project's own content. Every heading, paragraph, list item, button and alt text becomes a translation segment; mark anything that must stay as it is with <code>translate=\"no\"</code>.",
-  "t": "इसकी जगह प्रोजेक्ट की अपनी सामग्री रखें। हर शीर्षक, पैराग्राफ़, सूची की मद, बटन और वैकल्पिक टेक्स्ट अनुवाद का एक खंड बन जाता है; जिसे जैसा का तैसा रहना है उस पर <code>translate=\"no\"</code> लगाएँ।"
+ "573ea286ba55": {
+  "en": "1% a day",
+  "t": "रोज़ 1%"
+ },
+ "5bea7836e6df": {
+  "en": "The same world for your D&amp;D table.",
+  "t": "वही दुनिया, आपकी D&amp;D टेबल के लिए।"
+ },
+ "5c6c3697daa8": {
+  "en": "The Lenders of Vraki",
+  "t": "The Lenders of Vraki"
+ },
+ "5e96b6571cb1": {
+  "en": "The most money, if you chase it. Every extra month you sell makes the debt bigger and the region angrier.",
+  "t": "सबसे ज़्यादा पैसा, अगर आप उसके पीछे भागें। आप जो भी अतिरिक्त महीना बेचते हैं, वह क़र्ज़ को बड़ा और इलाक़े को और नाराज़ करता है।"
+ },
+ "616b3a6fd860": {
+  "en": "Sinoi the Fisherman",
+  "t": "Sinoi the Fisherman"
+ },
+ "64b985898db9": {
+  "en": "Fair",
+  "t": "नेक"
+ },
+ "7105be944df4": {
+  "en": "Host a West March campaign",
+  "t": "एक West March कैंपेन चलाएँ"
+ },
+ "774ff662223d": {
+  "en": "The Forway page: the bill so far, how angry each region is, and how many have signed for your exile",
+  "t": "फ़ॉरवे का पेज: अब तक का बिल, हर इलाक़ा कितना नाराज़ है, और कितनों ने आपके देश-निकाले पर दस्तख़त किए हैं"
+ },
+ "7e1804c6a253": {
+  "en": "A late loan in Blood: another month for a price, a knock on the door, taking the shop, or forgiving it",
+  "t": "ब्लड में एक बकाया क़र्ज़: क़ीमत लेकर एक और महीना, दरवाज़े पर दस्तक, दुकान ले लेना, या माफ़ कर देना"
+ },
+ "7f7d1843a584": {
+  "en": "It wants its share, and it counts the complaints.",
+  "t": "इसे अपना हिस्सा चाहिए, और यह शिकायतें गिनता है।"
+ },
+ "823bb04a84c4": {
+  "en": "husbandoutworld.com",
+  "t": "husbandoutworld.com"
+ },
+ "85c1fab7f3ca": {
+  "en": "People bring the money to your door and towns grow loyal. It works best when you leave it running, and it grows slowly.",
+  "t": "लोग पैसा आपके दरवाज़े तक लाते हैं और क़स्बे वफ़ादार होते जाते हैं। यह तब सबसे अच्छा चलता है जब आप इसे अपने आप चलने दें, और यह धीरे बढ़ता है।"
+ },
+ "8991b34090fd": {
+  "en": "Vraki West March Campaign",
+  "t": "Vraki West March Campaign"
  },
  "8a3f9f965c6b": {
   "en": "This website has no cookies, no analytics and no ads. The game keeps your saves, achievements and settings in your browser and sends them nowhere. It's hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">GitHub issues</a>.",
   "t": "इस वेबसाइट पर न कुकीज़ हैं, न एनालिटिक्स, न विज्ञापन। गेम आपके सेव, उपलब्धियाँ और सेटिंग्स आपके ब्राउज़र में ही रखता है और उन्हें कहीं नहीं भेजता। यह वेबसाइट GitHub Pages पर होस्ट है, इसलिए पेज भेजते समय <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> आपका IP पता देखता है। सवाल <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">GitHub इश्यू</a> में पूछें।"
  },
- "8cd94e77d17f": {
-  "en": "A paragraph that tells a visitor what this is and why it exists.",
-  "t": "एक पैराग्राफ़ जो आने वाले को बताए कि यह क्या है और क्यों है।"
+ "8c74260ca0ac": {
+  "en": "Final. Your saves are still there.",
+  "t": "यह आख़िरी है। आपके सेव अब भी वहीं हैं।"
  },
- "c60f2f817f12": {
-  "en": "Source on GitHub",
-  "t": "GitHub पर सोर्स"
+ "92633bb09fdc": {
+  "en": "What's made with AI and what's human: the idea, the code, the art and the translations.",
+  "t": "क्या AI से बना है और क्या इंसान का है: विचार, कोड, कला और अनुवाद।"
  },
- "d06c88b3ac0c": {
-  "en": "One or two sentences about the project, for search engines and link previews.",
-  "t": "प्रोजेक्ट के बारे में एक-दो वाक्य, खोज इंजनों और लिंक की झलक के लिए।"
+ "93ceeabda199": {
+  "en": "Every office sets its own terms, as long as whoever stands behind you allows it. You can change them later. What people call you is slower to change.",
+  "t": "हर दफ़्तर अपनी शर्तें ख़ुद तय करता है, जब तक आपके पीछे खड़ा गुट इजाज़त दे। आप उन्हें बाद में बदल सकते हैं। लोग आपको क्या कहते हैं, यह ज़्यादा धीरे बदलता है।"
+ },
+ "94f8b3c408cf": {
+  "en": "Forway",
+  "t": "फ़ॉरवे"
+ },
+ "9b658048306c": {
+  "en": "Brought to you by Deovandski, author of the #HusbandOutWorld series and CEO/Founder of Wizard Deo Solutions. Have fun! If you want to support me, buy the eBooks on Amazon, or host a West March D&amp;D campaign using the World Lore.",
+  "t": "आपके लिए लाए हैं Deovandski, #HusbandOutWorld सीरीज़ के लेखक और Wizard Deo Solutions के CEO/संस्थापक। मज़े करें! अगर आप मेरा साथ देना चाहते हैं, तो Amazon पर ई-बुक्स ख़रीदें, या संसार का इस्तेमाल करके एक West March D&amp;D कैंपेन चलाएँ।"
+ },
+ "9cf63cfcaf7b": {
+  "en": "On a phone or a computer, from the first loan in 700 to the ending in 1390. · <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki\">Source on GitHub</a>",
+  "t": "फ़ोन पर या कंप्यूटर पर, सन 700 के पहले क़र्ज़ से 1390 के अंत तक। · <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki\">GitHub पर सोर्स</a>"
+ },
+ "a6297db1a68c": {
+  "en": "3% a day",
+  "t": "रोज़ 3%"
+ },
+ "ac5a1094c357": {
+  "en": "The council",
+  "t": "परिषद"
+ },
+ "ad9487802b04": {
+  "en": "An open-source project, built in the open with Claude agents under the direction of the author.",
+  "t": "एक ओपन-सोर्स प्रोजेक्ट, जो लेखक के निर्देशन में Claude एजेंटों के साथ खुले में बनाया जा रहा है।"
+ },
+ "b2be6cbd6cb3": {
+  "en": "The world map with lending offices as pins, each with how many loans are ready and how many are late, and a button that collects 36 of them",
+  "t": "दुनिया का नक़्शा, जिस पर क़र्ज़ के दफ़्तर पिन की तरह लगे हैं, हर एक पर लिखा है कि कितने क़र्ज़ वसूली को तैयार हैं और कितने बकाया, और एक बटन जो उनमें से 36 वसूल करता है"
+ },
+ "b45b21f3a79a": {
+  "en": "Game over",
+  "t": "खेल ख़त्म"
+ },
+ "c37036249be4": {
+  "en": "One shop per borrower, on the town's real streets.",
+  "t": "हर क़र्ज़दार की एक दुकान, क़स्बे की असली सड़कों पर।"
+ },
+ "c4023b12ee9a": {
+  "en": "Forway's own rate. Nobody loves you, nobody signs anything against you, and somebody has to go and collect.",
+  "t": "ख़ुद फ़ॉरवे की दर। न कोई आपसे प्यार करता है, न कोई आपके ख़िलाफ़ किसी चीज़ पर दस्तख़त करता है, और किसी को जाकर वसूली करनी पड़ती है।"
+ },
+ "c404b24f54f7": {
+  "en": "Who stands behind you, and what people call you.",
+  "t": "आपके पीछे कौन खड़ा है, और लोग आपको क्या कहते हैं।"
+ },
+ "c992aad4b16f": {
+  "en": "Factions",
+  "t": "गुट"
+ },
+ "d0cde77f1bbc": {
+  "en": "Your house",
+  "t": "आपका घराना"
+ },
+ "d3e5214e7928": {
+  "en": "#HusbandOutWorld",
+  "t": "#HusbandOutWorld"
+ },
+ "d3eaa582490d": {
+  "en": "The world map coloured by which faction holds each part of it in 741",
+  "t": "दुनिया का नक़्शा, जिसमें रंग बताते हैं कि सन 741 में कौन-सा हिस्सा किस गुट के पास है"
+ },
+ "d8f3e8b68246": {
+  "en": "Your business",
+  "t": "आपका धंधा"
+ },
+ "e087a7b169b0": {
+  "en": "The research, every decision and every idea, kept or cut. It has spoilers for the series.",
+  "t": "पूरी खोजबीन, हर फ़ैसला और हर विचार, रखा गया हो या छोड़ा गया। इसमें सीरीज़ के स्पॉइलर हैं।"
+ },
+ "e3a32594a201": {
+  "en": "A town",
+  "t": "एक क़स्बा"
+ },
+ "e76294a2c505": {
+  "en": "An office in every town that will have you.",
+  "t": "हर उस क़स्बे में एक दफ़्तर, जो आपको आने दे।"
+ },
+ "ead5592b6fc3": {
+  "en": "The council of 745: Forway's bill is settled, and a letter asks what to do with the pearls that borrowers' children send you",
+  "t": "सन 745 की परिषद: फ़ॉरवे का बिल चुक गया है, और एक चिट्ठी पूछती है कि क़र्ज़दारों के बच्चे जो पर्ल आपको भेजते हैं उनका क्या किया जाए"
+ },
+ "eed2c6b8b78b": {
+  "en": "Another month, a knock on the door, or their shop.",
+  "t": "एक और महीना, दरवाज़े पर दस्तक, या उनकी दुकान।"
+ },
+ "f9b7f17a3173": {
+  "en": "4% to 5.5% a day",
+  "t": "रोज़ 4% से 5.5%"
  }
 }

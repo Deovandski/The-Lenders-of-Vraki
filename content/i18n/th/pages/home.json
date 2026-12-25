@@ -1,8 +1,4 @@
 {
- "0863e6ba89f1": {
-  "en": "Read the notes",
-  "t": "อ่านบันทึก"
- },
  "0a4470d64e9d": {
   "en": "Skip to content",
   "t": "ข้ามไปยังเนื้อหา"
@@ -11,40 +7,248 @@
   "en": "Your Language and Text size choices are saved in this browser only, so the site remembers them next time. They never leave your device.",
   "t": "ตัวเลือกภาษาและขนาดตัวอักษรของคุณจะบันทึกไว้ในเบราว์เซอร์นี้เท่านั้น เพื่อให้เว็บไซต์จำไว้ในครั้งหน้า และจะไม่ออกไปจากอุปกรณ์ของคุณ"
  },
- "4d03360029d3": {
-  "en": "What it is, in one line",
-  "t": "บอกว่ามันคืออะไรในบรรทัดเดียว"
+ "0df7556e2e7c": {
+  "en": "White paper",
+  "t": "ไวต์เปเปอร์"
+ },
+ "102748a8ef9b": {
+  "en": "An idle game about lending money across seven centuries of the #HusbandOutWorld world. Lend fairly and grow slowly, or pile on the debt and draw ire, while factions rise and fall around you and Forway wants its share. No ads, no timers to pay past, no purchases, and open source.",
+  "t": "เกมแนว idle เรื่องการปล่อยกู้ตลอดเจ็ดศตวรรษในโลกของ #HusbandOutWorld ปล่อยกู้อย่างเป็นธรรมแล้วค่อยๆ โต หรือพอกพูนหนี้จนผู้คนโกรธแค้น ขณะที่กลุ่มต่างๆ รุ่งเรืองและล่มสลายรอบตัวคุณ และฟอร์เวย์ก็อยากได้ส่วนแบ่ง ไม่มีโฆษณา ไม่มีเวลารอที่ต้องจ่ายเงินข้าม ไม่มีการซื้อในเกม และเป็นโอเพนซอร์ส"
+ },
+ "1c6fef51bd02": {
+  "en": "Docs and lore",
+  "t": "เอกสารและข้อมูลโลก"
+ },
+ "1f87608e4ca1": {
+  "en": "The full series source files.",
+  "t": "ไฟล์ต้นฉบับทั้งหมดของซีรีส์"
+ },
+ "1fa9ea0d6b68": {
+  "en": "The house page: the second generation, backed by Gut Bucket, with a name between shark and fair",
+  "t": "หน้าตระกูล: รุ่นที่สอง มีกัตบักเก็ตหนุนหลัง และชื่อเสียงอยู่ระหว่างหน้าเลือดกับเป็นธรรม"
+ },
+ "22919a7e80c0": {
+  "en": "The other game in this world: fish, travel and sell the catch.",
+  "t": "อีกเกมในโลกนี้: ตกปลา เดินทาง และขายปลาที่จับได้"
+ },
+ "27765b6f0e03": {
+  "en": "Shark",
+  "t": "หน้าเลือด"
+ },
+ "2aa51fcc706e": {
+  "en": "AI disclosure",
+  "t": "การเปิดเผยการใช้ AI"
+ },
+ "34f153b29f77": {
+  "en": "Seven centuries. Everybody owes you something.",
+  "t": "เจ็ดศตวรรษ ทุกคนติดหนี้อะไรคุณสักอย่าง"
+ },
+ "352be34823df": {
+  "en": "The series' website: the novels, the webcomic and the World Lore.",
+  "t": "เว็บไซต์ของซีรีส์: นิยาย เว็บคอมมิก และตำนานโลก"
+ },
+ "38c93b95662d": {
+  "en": "An early version. The numbers, the town pictures and many of the words are first drafts.",
+  "t": "เวอร์ชันแรกเริ่ม ตัวเลข ภาพเมือง และถ้อยคำหลายส่วนยังเป็นร่างแรก"
+ },
+ "3cf11df930b2": {
+  "en": "Play in your browser",
+  "t": "เล่นในเบราว์เซอร์"
+ },
+ "3e15b04b14f9": {
+  "en": "A game over: Exile to Hifuna, after 45 years and 26 offices",
+  "t": "หน้าจบเกม: ถูกเนรเทศไปฮิฟูนา หลังผ่านไป 45 ปีกับสำนักงาน 26 แห่ง"
+ },
+ "430c2ac429db": {
+  "en": "Every five years: one bill, one bigger question.",
+  "t": "ทุกห้าปี: บิลหนึ่งใบ กับคำถามที่ใหญ่กว่าหนึ่งข้อ"
+ },
+ "4310ed540c1c": {
+  "en": "Late",
+  "t": "ค้างชำระ"
+ },
+ "4aa4e40ec700": {
+  "en": "eBooks on Amazon",
+  "t": "อีบุ๊กบน Amazon"
+ },
+ "4b6661cd8513": {
+  "en": "Early version · playable now",
+  "t": "เวอร์ชันแรกเริ่ม · เล่นได้แล้ว"
+ },
+ "4bb2a8b15aa4": {
+  "en": "They rise, spread and fall while you count.",
+  "t": "พวกเขารุ่งเรือง แผ่ขยาย และล่มสลาย ระหว่างที่คุณนับเงิน"
+ },
+ "4bd291394543": {
+  "en": "Neutral",
+  "t": "เป็นกลาง"
  },
  "4df02cc740c3": {
   "en": "To open without a connection, the site saves copies of the pages you visit, with their styles and scripts, in your browser's storage. Images are never saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.",
   "t": "เพื่อให้เปิดได้แม้ไม่มีอินเทอร์เน็ต เว็บไซต์จะเก็บสำเนาของหน้าที่คุณเข้าชม พร้อมสไตล์และสคริปต์ ไว้ในพื้นที่จัดเก็บของเบราว์เซอร์ จะไม่เก็บรูปภาพ สำเนาอยู่ในอุปกรณ์ของคุณและไม่ถูกส่งไปที่ไหน การล้างข้อมูลของเว็บไซต์จะลบสำเนาเหล่านี้"
  },
- "58b243733010": {
-  "en": "Press me",
-  "t": "กดเลย"
+ "4e2adada5919": {
+  "en": "You run a guild that lends money. Loans last thirty days, a day is one second, and the guild outlives everyone in it. Open offices across the map of Vraki, collect, and decide what kind of name the family leaves behind. It has an ending, and you can lose.",
+  "t": "คุณบริหารกิลด์ที่ปล่อยเงินกู้ เงินกู้แต่ละก้อนมีอายุสามสิบวัน หนึ่งวันคือหนึ่งวินาที และกิลด์อยู่ยืนยาวกว่าทุกคนในนั้น เปิดสำนักงานทั่วแผนที่วรากี เก็บเงิน และตัดสินใจว่าตระกูลจะทิ้งชื่อแบบไหนไว้เบื้องหลัง เกมนี้มีตอนจบ และคุณแพ้ได้"
  },
- "68b07e6ec186": {
-  "en": "A short label",
-  "t": "ป้ายสั้นๆ"
+ "52da6ae8ffdc": {
+  "en": "Flatland from above, drawn from its real layout: the office in the middle, a shop for each borrower, and what each one owes",
+  "t": "แฟลตแลนด์จากมุมสูง วาดตามผังเมืองจริง: สำนักงานอยู่ตรงกลาง มีร้านหนึ่งร้านต่อผู้กู้หนึ่งคน และยอดที่แต่ละคนเป็นหนี้"
  },
- "74e4031ec03f": {
-  "en": "Replace this with the project's own content. Every heading, paragraph, list item, button and alt text becomes a translation segment; mark anything that must stay as it is with <code>translate=\"no\"</code>.",
-  "t": "แทนที่ส่วนนี้ด้วยเนื้อหาของโปรเจกต์เอง ทุกหัวข้อ ย่อหน้า รายการ ปุ่ม และข้อความแทนภาพจะกลายเป็นหนึ่งส่วนที่ต้องแปล สิ่งใดที่ต้องคงไว้ตามเดิมให้ทำเครื่องหมายด้วย <code>translate=\"no\"</code>"
+ "573ea286ba55": {
+  "en": "1% a day",
+  "t": "1% ต่อวัน"
+ },
+ "5bea7836e6df": {
+  "en": "The same world for your D&amp;D table.",
+  "t": "โลกเดียวกันสำหรับโต๊ะ D&amp;D ของคุณ"
+ },
+ "5c6c3697daa8": {
+  "en": "The Lenders of Vraki",
+  "t": "The Lenders of Vraki"
+ },
+ "5e96b6571cb1": {
+  "en": "The most money, if you chase it. Every extra month you sell makes the debt bigger and the region angrier.",
+  "t": "ได้เงินมากที่สุด ถ้าคุณตามเก็บ ทุกเดือนที่คุณขายต่อเวลาให้ทำให้หนี้ก้อนใหญ่ขึ้นและภูมิภาคนั้นโกรธขึ้น"
+ },
+ "616b3a6fd860": {
+  "en": "Sinoi the Fisherman",
+  "t": "Sinoi the Fisherman"
+ },
+ "64b985898db9": {
+  "en": "Fair",
+  "t": "เป็นธรรม"
+ },
+ "7105be944df4": {
+  "en": "Host a West March campaign",
+  "t": "จัดแคมเปญเวสต์มาร์ช"
+ },
+ "774ff662223d": {
+  "en": "The Forway page: the bill so far, how angry each region is, and how many have signed for your exile",
+  "t": "หน้าฟอร์เวย์: บิลจนถึงตอนนี้ แต่ละภูมิภาคโกรธแค่ไหน และมีกี่คนที่ลงชื่อให้เนรเทศคุณ"
+ },
+ "7e1804c6a253": {
+  "en": "A late loan in Blood: another month for a price, a knock on the door, taking the shop, or forgiving it",
+  "t": "เงินกู้ค้างชำระในบลัด: ให้อีกหนึ่งเดือนโดยคิดเงิน ไปเคาะประตู ยึดร้าน หรือยกหนี้ให้"
+ },
+ "7f7d1843a584": {
+  "en": "It wants its share, and it counts the complaints.",
+  "t": "อยากได้ส่วนแบ่ง และคอยนับคำร้องเรียน"
+ },
+ "823bb04a84c4": {
+  "en": "husbandoutworld.com",
+  "t": "husbandoutworld.com"
+ },
+ "85c1fab7f3ca": {
+  "en": "People bring the money to your door and towns grow loyal. It works best when you leave it running, and it grows slowly.",
+  "t": "ผู้คนนำเงินมาให้ถึงประตู และเมืองต่างๆ จะภักดีขึ้น เหมาะที่สุดเมื่อคุณปล่อยให้มันเดินไปเอง และโตช้า"
+ },
+ "8991b34090fd": {
+  "en": "Vraki West March Campaign",
+  "t": "Vraki West March Campaign"
  },
  "8a3f9f965c6b": {
   "en": "This website has no cookies, no analytics and no ads. The game keeps your saves, achievements and settings in your browser and sends them nowhere. It's hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">GitHub issues</a>.",
   "t": "เว็บไซต์นี้ไม่มีคุกกี้ ไม่มีการวิเคราะห์ และไม่มีโฆษณา เกมเก็บเซฟ ความสำเร็จ และการตั้งค่าของคุณไว้ในเบราว์เซอร์ของคุณ และไม่ส่งไปที่ไหน เว็บไซต์โฮสต์บน GitHub Pages ดังนั้น <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> จะเห็นที่อยู่ IP ของคุณเมื่อส่งหน้าเว็บให้คุณ มีคำถามส่งได้ที่ <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">GitHub issues</a>"
  },
- "8cd94e77d17f": {
-  "en": "A paragraph that tells a visitor what this is and why it exists.",
-  "t": "ย่อหน้าที่บอกผู้เข้าชมว่านี่คืออะไรและมีไว้ทำไม"
+ "8c74260ca0ac": {
+  "en": "Final. Your saves are still there.",
+  "t": "จบแล้วจบเลย แต่เซฟของคุณยังอยู่"
  },
- "c60f2f817f12": {
-  "en": "Source on GitHub",
-  "t": "ซอร์สโค้ดบน GitHub"
+ "92633bb09fdc": {
+  "en": "What's made with AI and what's human: the idea, the code, the art and the translations.",
+  "t": "อะไรทำด้วย AI และอะไรเป็นฝีมือมนุษย์: ไอเดีย โค้ด งานศิลป์ และคำแปล"
  },
- "d06c88b3ac0c": {
-  "en": "One or two sentences about the project, for search engines and link previews.",
-  "t": "หนึ่งหรือสองประโยคเกี่ยวกับโปรเจกต์ สำหรับเครื่องมือค้นหาและตัวอย่างลิงก์"
+ "93ceeabda199": {
+  "en": "Every office sets its own terms, as long as whoever stands behind you allows it. You can change them later. What people call you is slower to change.",
+  "t": "สำนักงานแต่ละแห่งตั้งเงื่อนไขของตัวเองได้ ตราบใดที่คนที่ยืนอยู่ข้างหลังคุณอนุญาต คุณเปลี่ยนทีหลังได้ แต่สิ่งที่ผู้คนเรียกคุณนั้นเปลี่ยนช้ากว่า"
+ },
+ "94f8b3c408cf": {
+  "en": "Forway",
+  "t": "ฟอร์เวย์"
+ },
+ "9b658048306c": {
+  "en": "Brought to you by Deovandski, author of the #HusbandOutWorld series and CEO/Founder of Wizard Deo Solutions. Have fun! If you want to support me, buy the eBooks on Amazon, or host a West March D&amp;D campaign using the World Lore.",
+  "t": "นำเสนอโดย Deovandski ผู้เขียนซีรีส์ #HusbandOutWorld และ CEO/ผู้ก่อตั้ง Wizard Deo Solutions ขอให้สนุก! ถ้าอยากสนับสนุนผม ซื้ออีบุ๊กบน Amazon หรือจัดแคมเปญ D&amp;D แบบเวสต์มาร์ชโดยใช้ตำนานโลกก็ได้"
+ },
+ "9cf63cfcaf7b": {
+  "en": "On a phone or a computer, from the first loan in 700 to the ending in 1390. · <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki\">Source on GitHub</a>",
+  "t": "บนมือถือหรือคอมพิวเตอร์ ตั้งแต่เงินกู้ก้อนแรกในปี 700 จนถึงตอนจบในปี 1390 · <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki\">ซอร์สโค้ดบน GitHub</a>"
+ },
+ "a6297db1a68c": {
+  "en": "3% a day",
+  "t": "3% ต่อวัน"
+ },
+ "ac5a1094c357": {
+  "en": "The council",
+  "t": "สภา"
+ },
+ "ad9487802b04": {
+  "en": "An open-source project, built in the open with Claude agents under the direction of the author.",
+  "t": "โปรเจกต์โอเพนซอร์ส สร้างอย่างเปิดเผยด้วยเอเจนต์ Claude ภายใต้การกำกับของผู้เขียน"
+ },
+ "b2be6cbd6cb3": {
+  "en": "The world map with lending offices as pins, each with how many loans are ready and how many are late, and a button that collects 36 of them",
+  "t": "แผนที่โลกที่มีสำนักงานปล่อยกู้เป็นหมุด แต่ละแห่งบอกว่ามีเงินกู้พร้อมเก็บกี่ก้อนและค้างชำระกี่ก้อน พร้อมปุ่มที่เก็บ 36 ก้อนในครั้งเดียว"
+ },
+ "b45b21f3a79a": {
+  "en": "Game over",
+  "t": "จบเกม"
+ },
+ "c37036249be4": {
+  "en": "One shop per borrower, on the town's real streets.",
+  "t": "ผู้กู้หนึ่งคนต่อหนึ่งร้าน บนถนนจริงของเมือง"
+ },
+ "c4023b12ee9a": {
+  "en": "Forway's own rate. Nobody loves you, nobody signs anything against you, and somebody has to go and collect.",
+  "t": "อัตราเดียวกับของฟอร์เวย์เอง ไม่มีใครรักคุณ ไม่มีใครลงชื่ออะไรต่อต้านคุณ และต้องมีใครสักคนไปเก็บเงิน"
+ },
+ "c404b24f54f7": {
+  "en": "Who stands behind you, and what people call you.",
+  "t": "ใครยืนอยู่ข้างหลังคุณ และผู้คนเรียกคุณว่าอะไร"
+ },
+ "c992aad4b16f": {
+  "en": "Factions",
+  "t": "กลุ่ม"
+ },
+ "d0cde77f1bbc": {
+  "en": "Your house",
+  "t": "ตระกูลของคุณ"
+ },
+ "d3e5214e7928": {
+  "en": "#HusbandOutWorld",
+  "t": "#HusbandOutWorld"
+ },
+ "d3eaa582490d": {
+  "en": "The world map coloured by which faction holds each part of it in 741",
+  "t": "แผนที่โลกที่ระบายสีตามกลุ่มที่ครองแต่ละส่วนในปี 741"
+ },
+ "d8f3e8b68246": {
+  "en": "Your business",
+  "t": "กิจการของคุณ"
+ },
+ "e087a7b169b0": {
+  "en": "The research, every decision and every idea, kept or cut. It has spoilers for the series.",
+  "t": "งานค้นคว้า ทุกการตัดสินใจ และทุกไอเดีย ทั้งที่เก็บไว้และตัดทิ้ง มีสปอยล์ของซีรีส์"
+ },
+ "e3a32594a201": {
+  "en": "A town",
+  "t": "เมืองหนึ่ง"
+ },
+ "e76294a2c505": {
+  "en": "An office in every town that will have you.",
+  "t": "สำนักงานหนึ่งแห่งในทุกเมืองที่ยอมรับคุณ"
+ },
+ "ead5592b6fc3": {
+  "en": "The council of 745: Forway's bill is settled, and a letter asks what to do with the pearls that borrowers' children send you",
+  "t": "สภาปี 745: บิลของฟอร์เวย์ชำระแล้ว และจดหมายฉบับหนึ่งถามว่าจะทำอย่างไรกับเพิร์ลที่ลูกๆ ของผู้กู้ส่งมาให้คุณ"
+ },
+ "eed2c6b8b78b": {
+  "en": "Another month, a knock on the door, or their shop.",
+  "t": "อีกหนึ่งเดือน เคาะประตู หรือร้านของพวกเขา"
+ },
+ "f9b7f17a3173": {
+  "en": "4% to 5.5% a day",
+  "t": "4% ถึง 5.5% ต่อวัน"
  }
 }
