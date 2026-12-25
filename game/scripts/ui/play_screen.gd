@@ -95,6 +95,9 @@ func _make_top() -> void:
 	var council := Ui.label("", 13, Ui.DIM)
 	date.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
 	council.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+	# The date beside them decides how much room they get, a moment later.
+	money.resized.connect(func() -> void: Ui.fit(money, 20, 13))
+	month.resized.connect(func() -> void: Ui.fit(month, 13, 10))
 	_live.append(func() -> void:
 		var g := Game.g
 		dot.pearls = float(g.money)
@@ -110,6 +113,8 @@ func _make_top() -> void:
 		else:
 			month.text = Words.say("Lend to somebody")
 		month.add_theme_color_override("font_color", Ui.BAD if g.forway.called_in or (free <= 0.0 and Forway.due(g) > 0.0) else Ui.GOOD)
+		Ui.fit(money, 20, 13)
+		Ui.fit(month, 13, 10)
 		date.text = VrakiDate.short_words(int(g.day))
 		var left := VrakiDate.next_council(int(g.day)) - int(g.day)
 		# i18n: {time} is real time: "12 min"

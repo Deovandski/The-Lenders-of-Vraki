@@ -132,6 +132,16 @@ static func label(text: String, size := 15, color := INK_LIGHT, face := "text") 
 	return l
 
 
+## Makes one line's letters smaller until it fits the width it has, never under
+## `least`. The names of the balls are longer in some languages.
+static func fit(l: Label, size: int, least: int) -> void:
+	var f := l.get_theme_font("font")
+	while size > least and l.size.x > 0.0 and f.get_string_size(l.text, HORIZONTAL_ALIGNMENT_LEFT, -1, size).x > l.size.x:
+		size -= 1
+	if l.get_theme_font_size("font_size") != size:
+		l.add_theme_font_size_override("font_size", size)
+
+
 ## Text that wraps to the width it gets.
 static func text(words: String, size := 15, color := INK_LIGHT, face := "text") -> Label:
 	var l := label(words, size, color, face)

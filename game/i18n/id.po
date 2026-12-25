@@ -1,0 +1,2840 @@
+# The Lenders of Vraki in Bahasa Indonesia. Written by tools/game-i18n.ts: translate with its todo and apply.
+msgid ""
+msgstr ""
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "50+ members in subgroups, wherever Black Magina, the Blue Wozens, Hidden Soreno, the Triangle Lovers and the Wood People are."
+msgstr "50+ anggota dalam subkelompok, di mana pun ada Black Magina, Blue Wozens, Hidden Soreno, Triangle Lovers, dan Wood People."
+
+msgid "A bad year for gyut"
+msgstr "Tahun yang buruk untuk gyut"
+
+msgid "A bandit leader built Flatland into the biggest village of the oasis. His gang's descendants run it through guilds, and punish anyone who talks badly about them."
+msgstr "Seorang pemimpin bandit membangun Flatland menjadi desa terbesar di oasis itu. Keturunan gengnya memerintahnya lewat gilda, dan menghukum siapa pun yang menjelekkan mereka."
+
+msgid "A battalion closes an office for good"
+msgstr "Batalion menutup kantor untuk selamanya"
+
+msgid "A better office"
+msgstr "Kantor yang lebih baik"
+
+msgid "A borrower's wedding"
+msgstr "Pernikahan seorang peminjam"
+
+msgid "A city representative wants to limit what a lender may ask. The vote is close, and the hallway is full of lenders."
+msgstr "Seorang wakil kota ingin membatasi apa yang boleh diminta pemberi pinjaman. Suaranya ketat, dan lorongnya penuh pemberi pinjaman."
+
+msgid "A collector with a borrowed heart went berserk. There's no office there any more."
+msgstr "Seorang penagih dengan jantung pinjaman mengamuk. Di sana sudah tidak ada kantor."
+
+msgid "A contract only holds if it has near equal value for both sides. A borrower has read that sentence out loud, in court, twice."
+msgstr "Kontrak hanya sah kalau nilainya hampir setara bagi kedua pihak. Seorang peminjam sudah membacakan kalimat itu keras-keras, di pengadilan, dua kali."
+
+msgid "A council begins"
+msgstr "Sidang dimulai"
+
+msgid "A cut of every crossing, with no loan needed."
+msgstr "Bagian dari setiap penyeberangan, tanpa perlu pinjaman."
+
+msgid "A deal is a deal"
+msgstr "Kesepakatan tetap kesepakatan"
+
+msgid "A favour was called in, in the open this time."
+msgstr "Sebuah budi ditagih, kali ini terang-terangan."
+
+msgid "A favour was called in. You didn't ask what for."
+msgstr "Sebuah budi ditagih. Kamu tidak bertanya untuk apa."
+
+msgid "A few loyal houses keep the name until nobody remembers what it was for."
+msgstr "Beberapa rumah yang setia mempertahankan nama itu sampai tidak ada yang ingat untuk apa."
+
+msgid "A Forway quest shut one of the village offices down."
+msgstr "Sebuah misi Forway menutup salah satu kantor desa."
+
+msgid "A friend at the embassy"
+msgstr "Teman di kedutaan"
+
+msgid "A gift for the right desk"
+msgstr "Hadiah untuk meja yang tepat"
+
+msgid "A gift for the right desk, or money to or from Forway"
+msgstr "Hadiah untuk meja yang tepat, atau uang ke atau dari Forway"
+
+msgid "A handful of people own most of Forway. Everything is stable, and nothing moves. This is the seed of the corrosion that comes near the 2000s."
+msgstr "Segelintir orang memiliki sebagian besar Forway. Semuanya stabil, dan tidak ada yang bergerak. Inilah benih korosi yang datang menjelang tahun 2000-an."
+
+msgid "A hidden ending."
+msgstr "Akhir tersembunyi."
+
+msgid "A house in Flatland. They start buying babies out of the desert before the Flatland guilds can catch them."
+msgstr "Sebuah rumah di Flatland. Mereka mulai membeli bayi-bayi dari gurun sebelum gilda-gilda Flatland sempat menangkapnya."
+
+msgid "A ledger in the river"
+msgstr "Buku besar di sungai"
+
+msgid "A lender in every market. The interest is the same everywhere, which people take for fairness."
+msgstr "Satu pemberi pinjaman di setiap pasar. Bunganya sama di mana-mana, dan orang mengiranya keadilan."
+
+msgid "A letter opens"
+msgstr "Sebuah surat terbuka"
+
+msgid "A loan here is {money}."
+msgstr "Pinjaman di sini {money}."
+
+msgid "A loan is late"
+msgstr "Sebuah pinjaman terlambat"
+
+msgid "A loan is ready to collect"
+msgstr "Sebuah pinjaman siap ditagih"
+
+msgid "A new franchise opened its door without asking you."
+msgstr "Waralaba baru membuka pintunya tanpa bertanya padamu."
+
+msgid "A new house"
+msgstr "Keluarga baru"
+
+msgid "A new office opens"
+msgstr "Kantor baru dibuka"
+
+msgid "A ninth section was added to the treaty: Forway now manages the goods nobody can live without. The small traders who sold them all need money, and they need it today."
+msgstr "Pasal kesembilan ditambahkan ke perjanjian: Forway sekarang mengelola barang-barang yang tanpanya tak seorang pun bisa hidup. Semua pedagang kecil yang dulu menjualnya butuh uang, dan mereka butuh hari ini."
+
+msgid "A Pharaoh of Sundeath tries them under their own law. They can't prove they are innocent."
+msgstr "Seorang firaun Sundeath mengadili mereka dengan hukum mereka sendiri. Mereka tidak bisa membuktikan bahwa mereka tidak bersalah."
+
+msgid "A quarter fewer borrowers miss the day for five years."
+msgstr "Seperempat lebih sedikit peminjam melewatkan harinya selama lima tahun."
+
+msgid "A quarter fewer borrowers miss the day."
+msgstr "Seperempat lebih sedikit peminjam melewatkan harinya."
+
+msgid "A quiet network of village markets where a fish still buys boots."
+msgstr "Jaringan pasar desa yang tenang, tempat seekor ikan masih bisa membeli sepatu bot."
+
+msgid "A raid goes wrong in Cruro, and Sanbi stops buying the drinks."
+msgstr "Sebuah serbuan berakhir kacau di Cruro, dan Sanbi berhenti mentraktir minum."
+
+msgid "A rival bought a verdict against you. Two shops are theirs now, and they've closed them."
+msgstr "Seorang saingan membeli putusan melawanmu. Dua toko sekarang miliknya, dan sudah ditutupnya."
+
+msgid "A rumour about the money"
+msgstr "Rumor soal uang"
+
+msgid "A Sapphire for every Pearl you have"
+msgstr "Satu Sapphire untuk setiap Pearl yang kamu punya"
+
+msgid "A school without a roof"
+msgstr "Sekolah tanpa atap"
+
+msgid "A seat at the back"
+msgstr "Kursi di belakang"
+
+msgid "A second peak, larger than 273 by their own count."
+msgstr "Puncak kedua, lebih dari 273 menurut hitungan mereka sendiri."
+
+msgid "A share for everyone"
+msgstr "Bagian untuk semua"
+
+msgid "A small bandit group on the roads between Flatland, Sundeath and Forway, flattened by adventurers."
+msgstr "Kelompok bandit kecil di jalan antara Flatland, Sundeath, dan Forway, digilas para petualang."
+
+msgid "A small gift reached the right desk. People are less angry than they were this morning."
+msgstr "Sebuah hadiah kecil sampai ke meja yang tepat. Orang-orang tidak semarah tadi pagi."
+
+msgid "A small presence in Old Fuhrair, Fuhrair, Flatland and Forway. An urban legend to most people."
+msgstr "Keberadaan kecil di Old Fuhrair, Fuhrair, Flatland, dan Forway. Legenda urban bagi kebanyakan orang."
+
+msgid "A small profit now, and some muttering."
+msgstr "Untung kecil sekarang, dan sedikit gerutuan."
+
+msgid "A splinter group that got sick of Red Winga's BS and runs the houses itself."
+msgstr "Kelompok pecahan yang muak dengan omong kosong bangsat Red Winga dan menjalankan rumah-rumah itu sendiri."
+
+msgid "A super guild of women adventurers who look out for other women and children. 273 members at their peak, 50+ now."
+msgstr "Gilda super petualang perempuan yang menjaga perempuan lain dan anak-anak. 273 anggota di masa puncaknya, sekarang 50+."
+
+msgid "A teacher in Freeish reads the treaty out loud in a market. Few people there have heard it before."
+msgstr "Seorang guru di Freeish membacakan perjanjian itu keras-keras di pasar. Tidak banyak orang di sana yang pernah mendengarnya."
+
+msgid "A Tolerideme brewery buys the name. Robbing people as a Beer Ball is now a trademark problem, and Forway takes those seriously."
+msgstr "Sebuah pabrik bir Tolerideme membeli nama itu. Merampok orang sebagai Beer Ball sekarang jadi masalah merek dagang, dan yang begitu dianggap serius oleh Forway."
+
+msgid "A traveller asks what happened to the towns you lend in. The office is very nice, the traveller says. It's the rest."
+msgstr "Seorang pengelana bertanya apa yang terjadi dengan kota-kota tempat kamu meminjamkan uang. Kantornya bagus sekali, kata si pengelana. Sisanya itu, lho."
+
+msgid "A usual loan"
+msgstr "Pinjaman biasa"
+
+msgid "A warning, or Forway calls the debt in"
+msgstr "Peringatan, atau Forway menagih utangnya"
+
+msgid "A widow brings a paper your grandfather signed. The debt was paid twice, by mistake."
+msgstr "Seorang janda membawa kertas yang ditandatangani kakekmu. Utangnya dibayar dua kali, tidak sengaja."
+
+msgid "Achievement: {name}"
+msgstr "Pencapaian: {name}"
+
+msgid "Achievements"
+msgstr "Pencapaian"
+
+msgid "Achievements: {n} of {all}"
+msgstr "Pencapaian: {n} dari {all}"
+
+msgid "Active in the year Sinoi the Fisherman is set in."
+msgstr "Aktif di tahun latar Sinoi the Fisherman."
+
+msgid "Adrian"
+msgstr "Adrian"
+
+msgid "Adventurers at the door"
+msgstr "Petualang di depan pintu"
+
+msgid "Adventurers broken by revival fees walk out and set up in Totame."
+msgstr "Para petualang yang hancur karena biaya penghidupan kembali angkat kaki dan menetap di Totame."
+
+msgid "Adventurers flatten the village, the first big win of their trade, which would explain why they still gloat about it."
+msgstr "Para petualang meratakan desanya, kemenangan besar pertama profesi mereka, yang mungkin menjelaskan kenapa mereka masih membanggakannya."
+
+msgid "Aldemeri"
+msgstr "Aldemeri"
+
+msgid "All right"
+msgstr "Baiklah"
+
+msgid "Almost every loan is repaid on time, so income while you're away is the best in the game. It jumps when the sisters arrive."
+msgstr "Hampir setiap pinjaman dilunasi tepat waktu, jadi penghasilan selama kamu pergi adalah yang terbaik di game ini. Angkanya melonjak saat ketiga saudari itu datang."
+
+msgid "An achievement"
+msgstr "Sebuah pencapaian"
+
+msgid "An auditor with a small notebook"
+msgstr "Auditor dengan buku catatan kecil"
+
+msgid "An authority signed for your exile to Hifuna. That makes {n} of {need}."
+msgstr "Satu otoritas menandatangani pengasinganmu ke Hifuna. Jadi sudah {n} dari {need}."
+
+msgid "An authority took its signature back. {n} left on the paper for your exile."
+msgstr "Satu otoritas menarik kembali tanda tangannya. Tersisa {n} di kertas pengasinganmu."
+
+msgid "An office in {town}"
+msgstr "Sebuah kantor di {town}"
+
+msgid "An office opened in {town}."
+msgstr "Sebuah kantor dibuka di {town}."
+
+msgid "An old contract"
+msgstr "Kontrak lama"
+
+msgid "An old name"
+msgstr "Nama lama"
+
+msgid "Another lender"
+msgstr "Pemberi pinjaman lain"
+
+msgid "Another lender's book washed up. It lists everybody who can't say no."
+msgstr "Buku milik pemberi pinjaman lain terdampar. Isinya daftar semua orang yang tidak bisa bilang tidak."
+
+msgid "Another month"
+msgstr "Sebulan lagi"
+
+msgid "Another page, or a card opens"
+msgstr "Halaman lain, atau sebuah kartu terbuka"
+
+msgid "Any button that has no sound of its own"
+msgstr "Tombol apa pun yang tidak punya suara sendiri"
+
+msgid "Arukia is working inside Sanbi Castle for them."
+msgstr "Arukia bekerja di dalam Kastil Sanbi untuk mereka."
+
+msgid "Asa"
+msgstr "Asa"
+
+msgid "At every gathering, in Paulin, there's a small question for the house. It waits here until the next one."
+msgstr "Di setiap pertemuan, pada bulan Paulin, ada satu pertanyaan kecil untuk keluarga. Pertanyaan itu menunggu di sini sampai yang berikutnya."
+
+msgid "At half of what the town earns, Forway sends a battalion and your office is gone. Lend on fairer terms until this falls."
+msgstr "Di separuh penghasilan kota, Forway mengirim batalion dan kantormu lenyap. Pinjamkan dengan syarat lebih adil sampai angka ini turun."
+
+msgid "At its widest. Forway fines them, and they pay the fine in fish."
+msgstr "Di titik terluasnya. Forway mendenda mereka, dan mereka membayar dendanya dengan ikan."
+
+msgid "At its worst, with adventurers after its head."
+msgstr "Di titik terburuknya, dengan para petualang memburu kepalanya."
+
+msgid "At their peak, with one runner in three coming back."
+msgstr "Di puncaknya, dengan satu dari tiga kurir kembali."
+
+msgid "At their widest, and starting to hang the wrong people faster than the right ones."
+msgstr "Di titik terluasnya, dan mulai menggantung orang yang salah lebih cepat daripada yang benar."
+
+msgid "Back"
+msgstr "Kembali"
+
+msgid "Back the clerks"
+msgstr "Dukung para juru tulis"
+
+msgid "Back the collectors"
+msgstr "Dukung para penagih"
+
+msgid "Back to the title"
+msgstr "Kembali ke layar judul"
+
+msgid "Back to work"
+msgstr "Kembali bekerja"
+
+msgid "Badge check"
+msgstr "Pemeriksaan lencana"
+
+msgid "Badges are rarely shown, and most contracts are made outside the official system, so you enforce them yourself. Bandits and locals live side by side."
+msgstr "Lencana jarang ditunjukkan, dan kebanyakan kontrak dibuat di luar sistem resmi, jadi kamu menegakkannya sendiri. Bandit dan warga setempat hidup berdampingan."
+
+msgid "Bagarisa Brothers"
+msgstr "Bagarisa Brothers"
+
+msgid "Bahyum"
+msgstr "Bahyum"
+
+msgid "Bahyum Castle hits one of its biggest Furious moods, and Tolerideme goes to war with it. The oligarchy taxes alcohol to pay for the war."
+msgstr "Kastil Bahyum mengalami salah satu suasana hati Murka terbesarnya, dan Tolerideme berperang melawannya. Oligarki memajaki alkohol untuk membiayai perang itu."
+
+msgid "Banhia"
+msgstr "Banhia"
+
+msgid "Barter is banned. Forway fines you when it finds out."
+msgstr "Barter dilarang. Forway menjatuhkan denda kalau ketahuan."
+
+msgid "Be counted first"
+msgstr "Dihitung duluan"
+
+msgid "Beer Balls"
+msgstr "Beer Balls"
+
+msgid "Behind the house"
+msgstr "Di belakang keluarga"
+
+msgid "Better office ({level})"
+msgstr "Kantor lebih baik ({level})"
+
+msgid "Black Magina"
+msgstr "Black Magina"
+
+msgid "Black Sapphires"
+msgstr "Black Sapphires"
+
+msgid "Blood"
+msgstr "Blood"
+
+msgid "Blood's hunters, who answer Forway with animal guts."
+msgstr "Para pemburu Blood, yang menjawab Forway dengan jeroan binatang."
+
+msgid "Blue Wozens"
+msgstr "Blue Wozens"
+
+msgid "Boarded up. Somebody else may open here {when}."
+msgstr "Dipalang. Orang lain mungkin buka di sini {when}."
+
+msgid "Boarded windows"
+msgstr "Jendela-jendela dipalang"
+
+msgid "Book"
+msgstr "Buku"
+
+msgid "Borrow {money} from Forway"
+msgstr "Pinjam {money} dari Forway"
+
+msgid "Borrow {money} from Forway to pay Forway"
+msgstr "Pinjam {money} dari Forway untuk membayar Forway"
+
+msgid "Borrowers"
+msgstr "Peminjam"
+
+msgid "Borrowers under their watch never flee, and their shops grow faster."
+msgstr "Peminjam di bawah penjagaan mereka tidak pernah kabur, dan toko mereka tumbuh lebih cepat."
+
+msgid "Borrowers with no balls can repay in goods, so few ever default."
+msgstr "Peminjam tanpa bola bisa melunasi dengan barang, jadi jarang ada yang gagal bayar."
+
+msgid "Brewers begin hiding barrels from the tax."
+msgstr "Para pembuat bir mulai menyembunyikan tong dari pajak."
+
+msgid "Brick it up and hire a guard"
+msgstr "Tembok lagi dan sewa penjaga"
+
+msgid "Bring a gift"
+msgstr "Bawa kado"
+
+msgid "Bring the contract"
+msgstr "Bawa kontraknya"
+
+msgid "Broken Redtree"
+msgstr "Broken Redtree"
+
+msgid "Broken Tip"
+msgstr "Broken Tip"
+
+msgid "Buy a round and sing along"
+msgstr "Traktir minum dan ikut bernyanyi"
+
+msgid "Buy adventurers' revival debts and charge them less than Forway does."
+msgstr "Beli utang penghidupan kembali para petualang dan tarik bayaran lebih murah dari Forway."
+
+msgid "Buy lunch for the hallway"
+msgstr "Traktir makan siang seisi lorong"
+
+msgid "Buy the seat"
+msgstr "Beli kursinya"
+
+msgid "Buy their empty shops"
+msgstr "Beli toko-toko kosong mereka"
+
+msgid "by itself"
+msgstr "otomatis"
+
+msgid "By now a handful of people own most of Forway, and you are one of them. Its bill still comes every five years. You take it off what it owes you, and send back the change."
+msgstr "Sekarang segelintir orang memiliki sebagian besar Forway, dan kamu salah satunya. Tagihannya masih datang tiap lima tahun. Kamu potong dari utangnya padamu, lalu kamu kirim kembaliannya."
+
+msgid "By now at the latest, someone has known one of their crew for about twenty years in 1039."
+msgstr "Paling lambat sekarang: pada 1039, ada yang sudah mengenal salah satu anak buah mereka selama kira-kira dua puluh tahun."
+
+msgid "By sea"
+msgstr "Lewat laut"
+
+msgid "by you"
+msgstr "olehmu"
+
+msgid "Centuries of nothing changing make one nation under Forway sound reasonable for the first time."
+msgstr "Setelah berabad-abad tidak ada yang berubah, satu negara di bawah Forway untuk pertama kalinya terdengar masuk akal."
+
+msgid "Cheap rent"
+msgstr "Sewa murah"
+
+msgid "Choose"
+msgstr "Pilih"
+
+msgid "Chosen"
+msgstr "Dipilih"
+
+msgid "City in the {region}"
+msgstr "Kota di {region}"
+
+msgid "City in the {region}, {people} people"
+msgstr "Kota di {region}, {people} orang"
+
+msgid "Clear roads"
+msgstr "Jalan lancar"
+
+msgid "Clerks cost a third less, and keep less for themselves."
+msgstr "Juru tulis sepertiga lebih murah, dan menyimpan lebih sedikit untuk diri sendiri."
+
+msgid "Cliffbay"
+msgstr "Cliffbay"
+
+msgid "Close"
+msgstr "Tutup"
+
+msgid "Cocona Island"
+msgstr "Cocona Island"
+
+msgid "Collect {n}"
+msgid_plural "Collect {n}"
+msgstr[0] "Tagih {n}"
+
+msgid "Collect {n} and lend again"
+msgid_plural "Collect {n} and lend again"
+msgstr[0] "Tagih {n} dan pinjamkan lagi"
+
+msgid "Collecting by hand brings in far more, and rumors about you spread slowly."
+msgstr "Menagih langsung menghasilkan jauh lebih banyak, dan rumor tentangmu menyebar pelan."
+
+msgid "Collectors with a stone never fail."
+msgstr "Penagih yang memegang batu tidak pernah gagal."
+
+msgid "Congratulate the friend properly"
+msgstr "Beri selamat dengan layak"
+
+msgid "Copied"
+msgstr "Disalin"
+
+msgid "Copy"
+msgstr "Salin"
+
+msgid "Copy this text to the other device and open it there. Nothing is sent anywhere by the game."
+msgstr "Salin teks ini ke perangkat lain dan buka di sana. Game ini tidak mengirim apa pun ke mana pun."
+
+msgid "Copycats also collect from your borrowers."
+msgstr "Para peniru juga menagih peminjammu."
+
+msgid "Costs a fifth of last year's earnings. Loans are 15% bigger for five years."
+msgstr "Menghabiskan seperlima penghasilan tahun lalu. Pinjaman 15% lebih besar selama lima tahun."
+
+msgid "Costs a fifth of your money. Offices open at half the price for five years."
+msgstr "Menghabiskan seperlima uangmu. Kantor dibuka dengan setengah harga selama lima tahun."
+
+msgid "Costs a little. Towns grow more loyal."
+msgstr "Biayanya sedikit. Kota-kota makin setia."
+
+msgid "Costs a tenth of last year's earnings. Every town grows more loyal."
+msgstr "Menghabiskan sepersepuluh penghasilan tahun lalu. Setiap kota makin setia."
+
+msgid "Costs a tenth of last year's earnings. Forway's bill is a fifth smaller for five years."
+msgstr "Menghabiskan sepersepuluh penghasilan tahun lalu. Tagihan Forway seperlima lebih kecil selama lima tahun."
+
+msgid "Costs a tenth of last year's earnings. Loans are a fifth bigger for two years."
+msgstr "Menghabiskan sepersepuluh penghasilan tahun lalu. Pinjaman seperlima lebih besar selama dua tahun."
+
+msgid "Costs a tenth of last year's earnings. Offices are 30% cheaper to open for three years."
+msgstr "Menghabiskan sepersepuluh penghasilan tahun lalu. Membuka kantor 30% lebih murah selama tiga tahun."
+
+msgid "Costs a tenth of last year's earnings. Offices open 25% cheaper for two years."
+msgstr "Menghabiskan sepersepuluh penghasilan tahun lalu. Membuka kantor 25% lebih murah selama dua tahun."
+
+msgid "Costs a tenth of last year's earnings. The vote fails."
+msgstr "Menghabiskan sepersepuluh penghasilan tahun lalu. Usulannya gagal."
+
+msgid "Costs a tenth of your money. Ire falls everywhere."
+msgstr "Menghabiskan sepersepuluh uangmu. Kemarahan turun di mana-mana."
+
+msgid "Costs a tenth of your money. Towns climb far out of debt."
+msgstr "Menghabiskan sepersepuluh uangmu. Kota-kota jauh keluar dari utang."
+
+msgid "Costs a tenth of your money. Two in five come back rich, with three times that."
+msgstr "Menghabiskan sepersepuluh uangmu. Dua dari lima pulang kaya, dengan tiga kali lipatnya."
+
+msgid "Costs a twentieth of last year's earnings."
+msgstr "Menghabiskan seperdua puluh penghasilan tahun lalu."
+
+msgid "Costs a twentieth of last year's earnings. Fewer borrowers miss the day for two years."
+msgstr "Menghabiskan seperdua puluh penghasilan tahun lalu. Lebih sedikit peminjam melewatkan harinya selama dua tahun."
+
+msgid "Costs a twentieth of last year's earnings. Forway's next bill is a tenth smaller."
+msgstr "Menghabiskan seperdua puluh penghasilan tahun lalu. Tagihan Forway berikutnya sepersepuluh lebih kecil."
+
+msgid "Costs a twentieth of last year's earnings. Ire falls."
+msgstr "Menghabiskan seperdua puluh penghasilan tahun lalu. Kemarahan turun."
+
+msgid "Costs a twentieth of last year's earnings. Word gets around, the good kind."
+msgstr "Menghabiskan seperdua puluh penghasilan tahun lalu. Kabar menyebar, yang baik."
+
+msgid "Council in {time}"
+msgstr "Sidang dalam {time}"
+
+msgid "Courtesans in Forway pool their money and their clients' secrets to stop being robbed by the houses they work for."
+msgstr "Para pelacur kelas atas di Forway mengumpulkan uang mereka dan rahasia klien mereka supaya tidak lagi dirampok rumah-rumah tempat mereka bekerja."
+
+msgid "Courts begin to void contracts without near equal value. Business shrinks to one rich family."
+msgstr "Pengadilan mulai membatalkan kontrak yang nilainya tidak hampir setara. Usahanya menyusut jadi satu keluarga kaya."
+
+msgid "Cruro"
+msgstr "Cruro"
+
+msgid "Cruros came up from the swamp and shut two shops that owed you."
+msgstr "Para Cruro naik dari rawa dan menutup dua toko yang berutang padamu."
+
+msgid "Cruros never borrow from you, and raid your Sanbi offices."
+msgstr "Para Cruro tidak pernah meminjam darimu, dan menyerbu kantormu di Sanbi."
+
+msgid "Cruros who charge to cross their swamp."
+msgstr "Para Cruro yang memungut bayaran untuk menyeberangi rawa mereka."
+
+msgid "{date}. {nth} generation, {money}."
+msgstr "{date}. Generasi ke-{n}, {money}."
+
+msgid "Days a second. A normal game always runs at 1."
+msgstr "Hari per detik. Permainan biasa selalu berjalan di 1."
+
+msgid "Debt"
+msgstr "Utang"
+
+msgid "Deep pockets"
+msgstr "Kantong tebal"
+
+msgid "Deeper in the towns we have"
+msgstr "Lebih dalam di kota yang sudah ada"
+
+msgid "Delete"
+msgstr "Hapus"
+
+msgid "Delete this save?"
+msgstr "Hapus simpanan ini?"
+
+msgid "Deltacross"
+msgstr "Deltacross"
+
+msgid "Deltacross trails, the Ganyrami ruins, Aldemeri down to the upper part of Triangle's island, the sea to Endlessfog, and Tastyleaf."
+msgstr "Jalur setapak Deltacross, reruntuhan Ganyrami, Aldemeri sampai ke bagian atas pulau Triangle, laut sampai Endlessfog, dan Tastyleaf."
+
+msgid "Desert guides who hold the Sunpathing Towers, then try to force the Gandew region to separate from Forway."
+msgstr "Pemandu gurun yang menguasai Menara Sunpathing, lalu mencoba memaksa wilayah Gandew memisahkan diri dari Forway."
+
+msgid "Dev Mode: off"
+msgstr "Mode Dev: mati"
+
+msgid "Dev Mode: on"
+msgstr "Mode Dev: nyala"
+
+msgid "Don't pay"
+msgstr "Jangan bayar"
+
+msgid "Don't pay Forway?"
+msgstr "Tidak membayar Forway?"
+
+msgid "Down the road"
+msgstr "Di ujung jalan"
+
+msgid "Dry it and read it"
+msgstr "Keringkan dan baca"
+
+msgid "Due at the council {when} ({real}). It's a tenth of what you earn in a kingdom, a fifth in a city and 15% in a village, and more where people are angry."
+msgstr "Jatuh tempo di sidang {when} ({real}). Sepersepuluh dari penghasilanmu di kerajaan, seperlima di kota, dan 15% di desa, dan lebih banyak di tempat orang marah."
+
+msgid "Due {when}."
+msgstr "Jatuh tempo {when}."
+
+msgid "Each house pays you steadily and never defaults."
+msgstr "Setiap rumah membayarmu dengan teratur dan tidak pernah gagal bayar."
+
+msgid "Each one goes berserk sooner or later, and costs you the office."
+msgstr "Cepat atau lambat masing-masing mengamuk, dan kamu kehilangan kantornya."
+
+msgid "Each village you lend in adds a small bonus to all the others. Many small loans beat a few big ones."
+msgstr "Setiap desa tempat kamu meminjamkan uang memberi bonus kecil ke semua desa lain. Banyak pinjaman kecil mengalahkan beberapa yang besar."
+
+msgid "Earned"
+msgstr "Didapat"
+
+msgid "Earned since the first book"
+msgstr "Didapat sejak buku pertama"
+
+msgid "Endlessboil"
+msgstr "Endlessboil"
+
+msgid "Endlessfog smugglers in leaky boats."
+msgstr "Penyelundup Endlessfog dengan perahu bocor."
+
+msgid "Endlessfog's boats start selling the same goods without the tax."
+msgstr "Perahu-perahu Endlessfog mulai menjual barang yang sama tanpa pajaknya."
+
+msgid "Even with every loan called back, there isn't enough for that. The name ends here."
+msgstr "Bahkan kalau semua pinjaman ditarik, itu tidak cukup. Nama ini berakhir di sini."
+
+msgid "Every five years Forway hands out who may sell what. A signature in the right place would help your borrowers."
+msgstr "Setiap lima tahun Forway membagikan siapa boleh menjual apa. Satu tanda tangan di tempat yang tepat akan membantu para peminjammu."
+
+msgid "Every loan is 15% bigger."
+msgstr "Setiap pinjaman 15% lebih besar."
+
+msgid "Every new level brings another borrower and bigger loans."
+msgstr "Setiap tingkat baru mendatangkan satu peminjam lagi dan pinjaman lebih besar."
+
+msgid "Every time you say a number, the auditor writes down two."
+msgstr "Setiap kali kamu menyebut satu angka, auditor itu menulis dua."
+
+msgid "Every village counts"
+msgstr "Setiap desa berarti"
+
+msgid "Every village has balls by now. The last market is in the Ganyrami ruins."
+msgstr "Sekarang setiap desa sudah punya bola. Pasar terakhirnya ada di reruntuhan Ganyrami."
+
+msgid "Everyone at the gathering agrees that nothing happened. They discuss it for four days."
+msgstr "Semua orang di pertemuan sepakat bahwa tidak terjadi apa-apa. Mereka membahasnya selama empat hari."
+
+msgid "Everyone gets a share, so no house ever pays big. Raise a rate and they all leave."
+msgstr "Semua orang dapat bagian, jadi tidak ada rumah yang membayar besar. Naikkan satu bunga dan mereka semua pergi."
+
+msgid "Everyone owes you"
+msgstr "Semua orang berutang padamu"
+
+msgid "Everything costs one pearl more than last year, and everyone has decided it's the lenders."
+msgstr "Semuanya satu Pearl lebih mahal dari tahun lalu, dan semua orang sudah memutuskan itu gara-gara pemberi pinjaman."
+
+msgid "Ex-adventurers angry at Forway's revival fees. After a revival, Forway takes 50% of quest profits until the debt is paid."
+msgstr "Mantan petualang yang marah atas biaya penghidupan kembali Forway. Setelah dihidupkan kembali, Forway mengambil 50% keuntungan misi sampai utangnya lunas."
+
+msgid "Exile to Hifuna"
+msgstr "Pengasingan ke Hifuna"
+
+msgid "Extended {n} time."
+msgid_plural "Extended {n} times."
+msgstr[0] "Diperpanjang {n} kali."
+
+msgid "Factions"
+msgstr "Faksi"
+
+msgid "Fair"
+msgstr "Adil"
+
+msgid "Fair loan"
+msgstr "Pinjaman adil"
+
+msgid "\"Fair-work and fair-pay\". The price stated is the price, and a promise is kept to the day. The three sisters transform farming around 750 to 810 A.G."
+msgstr "\"Kerja adil dan upah adil\". Harga yang disebut adalah harganya, dan janji ditepati tepat pada harinya. Ketiga saudari itu mengubah pertanian sekitar 750 sampai 810 A.G."
+
+msgid "Fallen Tree"
+msgstr "Fallen Tree"
+
+msgid "Families with no pearls left to dive for start sinking Cruro baskets."
+msgstr "Keluarga-keluarga yang kehabisan Pearl untuk diselami mulai menenggelamkan keranjang para Cruro."
+
+msgid "Famous across the four kingdoms, and honest. A fair faction for the middle centuries."
+msgstr "Terkenal di empat kerajaan, dan jujur. Faksi yang adil untuk abad-abad pertengahan."
+
+msgid "Fast start"
+msgstr "Awal cepat"
+
+msgid "Fastwater"
+msgstr "Fastwater"
+
+msgid "Fiera's Hut"
+msgstr "Fiera's Hut"
+
+msgid "Fight it"
+msgstr "Lawan"
+
+msgid "File it"
+msgstr "Arsipkan"
+
+msgid "Find the singer"
+msgstr "Cari penyanyinya"
+
+msgid "Fishing Tree"
+msgstr "Fishing Tree"
+
+msgid "Five thousand pearls"
+msgstr "Lima ribu Pearl"
+
+msgid "Five years in the book, and {money} earned. The clock waits for you."
+msgstr "Lima tahun di buku, dan {money} didapat. Jamnya menunggumu."
+
+msgid "Flatland"
+msgstr "Flatland"
+
+msgid "Flatland bandit families"
+msgstr "Keluarga-keluarga bandit Flatland"
+
+msgid "Flatland's bandit guilds"
+msgstr "Gilda-gilda bandit Flatland"
+
+msgid "Foggy Point"
+msgstr "Foggy Point"
+
+msgid "Folded under Hidden Soreno."
+msgstr "Melebur di bawah Hidden Soreno."
+
+msgid "Forget about it"
+msgstr "Lupakan saja"
+
+msgid "Forgive it"
+msgstr "Hapus utangnya"
+
+msgid "Forgive twenty loans."
+msgstr "Hapus dua puluh pinjaman."
+
+msgid "Forgiven. People will talk about it."
+msgstr "Dihapus. Orang-orang akan membicarakannya."
+
+msgid "Fork Point"
+msgstr "Fork Point"
+
+msgid "Forway agrees to pay Cruro directly, and the tribes argue about the money until the toll falls apart."
+msgstr "Forway setuju membayar Cruro langsung, dan suku-suku itu bertengkar soal uangnya sampai tolnya bubar."
+
+msgid "Forway asks Blood for a governor and gets a bucket over the embassy."
+msgstr "Forway meminta seorang gubernur dari Blood dan mendapat seember isi di atas kedutaannya."
+
+msgid "Forway borrowed {money} from you. It asked you not to mention it."
+msgstr "Forway meminjam {money} darimu. Kamu diminta tidak menyebut-nyebutnya."
+
+msgid "Forway builds lighthouses along the coast and the boats lose the dark."
+msgstr "Forway membangun mercusuar di sepanjang pantai dan perahu-perahu itu kehilangan kegelapan."
+
+msgid "Forway burns out the first den. A new one is up before the year ends."
+msgstr "Forway membakar habis sarang pertama. Yang baru sudah berdiri sebelum tahun berakhir."
+
+msgid "Forway burns the den again, properly this time. Kozaku digs a new one in twenty years, because Kozaku has time."
+msgstr "Forway membakar sarang itu lagi, kali ini sungguhan. Kozaku menggali yang baru dalam dua puluh tahun, karena Kozaku punya waktu."
+
+msgid "Forway called the debt in"
+msgstr "Forway menagih utangnya"
+
+msgid "Forway calls in the debt"
+msgstr "Forway menagih utang"
+
+msgid "Forway calls it in"
+msgstr "Forway menagih semuanya"
+
+msgid "Forway can't collect from you in Blood."
+msgstr "Forway tidak bisa menagihmu di Blood."
+
+msgid "Forway counts badges this month. Somebody at the embassy asks if you'd like to be counted last."
+msgstr "Forway menghitung lencana bulan ini. Seseorang di kedutaan bertanya apakah kamu mau dihitung paling akhir."
+
+msgid "Forway found your cellar full of boots, fish and one goat. Barter is banned, and the fine is in balls."
+msgstr "Forway menemukan ruang bawah tanahmu penuh sepatu bot, ikan, dan seekor kambing. Barter dilarang, dan dendanya dalam bola."
+
+msgid "Forway gives up on precise killings and signs the special deal: a weaker embassy, with a room for the Lovers."
+msgstr "Forway menyerah soal pembunuhan terarah dan menandatangani kesepakatan khusus: kedutaan yang lebih lemah, dengan satu ruangan untuk para Lover."
+
+msgid "Forway is paid"
+msgstr "Forway dibayar"
+
+msgid "Forway needs money, and it would rather ask you than its citizens."
+msgstr "Forway butuh uang, dan lebih suka memintanya darimu daripada dari warganya."
+
+msgid "Forway never sees these loans, so they draw no ire and add nothing to its bill."
+msgstr "Forway tidak pernah melihat pinjaman ini, jadi tidak memancing kemarahan dan tidak menambah tagihannya."
+
+msgid "Forway offers them their old badges back with the debt erased. Most say yes."
+msgstr "Forway menawarkan lencana lama mereka kembali dengan utang dihapus. Kebanyakan bilang ya."
+
+msgid "Forway owes you"
+msgstr "Forway berutang padamu"
+
+msgid "Forway raided the office in {town}, because people in the {region} are angry with you. Contracts over {money} are gone."
+msgstr "Forway menggerebek kantor di {town}, karena orang-orang di {region} marah padamu. Kontrak senilai {money} lenyap."
+
+msgid "Forway raids an office"
+msgstr "Forway menggerebek kantor"
+
+msgid "Forway raises revival fees, and another tree sprouts, this time by Tastyleaf."
+msgstr "Forway menaikkan biaya penghidupan kembali, dan pohon lain bertunas, kali ini di dekat Tastyleaf."
+
+msgid "Forway saves money on guards, the roads get worse, and women's guilds band together again. They argue about the name for ten years."
+msgstr "Forway menghemat biaya penjaga, jalan-jalan memburuk, dan gilda-gilda perempuan bersatu lagi. Mereka berdebat soal nama selama sepuluh tahun."
+
+msgid "Forway starts growing Magina itself, as medicine. The price drops and the franchises go broke."
+msgstr "Forway mulai menanam Magina sendiri, sebagai obat. Harganya jatuh dan waralaba-waralaba itu bangkrut."
+
+msgid "Forway stops pushing and pays hunters to be adventurers instead."
+msgstr "Forway berhenti memaksa dan malah membayar para pemburu untuk menjadi petualang."
+
+msgid "Forway takes nine tenths"
+msgstr "Forway mengambil sembilan persepuluh"
+
+msgid "Forway takes over bread"
+msgstr "Forway mengambil alih roti"
+
+msgid "Forway takes Totame. The rest scatter."
+msgstr "Forway merebut Totame. Sisanya tercerai-berai."
+
+msgid "Forway treats you as a plotter, so your bill starts high and exile starts closer. They're gone by 735, barely more than one generation."
+msgstr "Forway menganggapmu ikut bersekongkol, jadi tagihanmu mulai tinggi dan pengasingan mulai lebih dekat. Mereka lenyap menjelang 735, hanya lebih sedikit dari satu generasi."
+
+msgid "Forway turns the world over looking for them, finds nothing, and spends so much that people blame the taxes on it."
+msgstr "Forway membolak-balik seluruh dunia mencari mereka, tidak menemukan apa-apa, dan menghabiskan begitu banyak uang sampai orang menyalahkannya soal pajak."
+
+msgid "Forway's battalion is here for another {time}."
+msgstr "Batalion Forway masih di sini selama {time} lagi."
+
+msgid "Forway's bill"
+msgstr "Tagihan Forway"
+
+msgid "Forway's bill is 10% smaller."
+msgstr "Tagihan Forway 10% lebih kecil."
+
+msgid "Forway's bill is paid."
+msgstr "Tagihan Forway sudah dibayar."
+
+msgid "Forway's debt is paid. The embassies open their doors again."
+msgstr "Utang ke Forway lunas. Kedutaan-kedutaan membuka pintunya lagi."
+
+msgid "Forway's loan is paid back."
+msgstr "Pinjaman dari Forway lunas."
+
+msgid "Forway's next bill is a tenth bigger. Ire falls."
+msgstr "Tagihan Forway berikutnya sepersepuluh lebih besar. Kemarahan turun."
+
+msgid "Forway's officials arrive to set up the embassy. The city resists and tries to become a kingdom."
+msgstr "Para pejabat Forway datang untuk mendirikan kedutaan. Kota itu melawan dan mencoba menjadi kerajaan."
+
+msgid "Forway's own rate. Somebody has to collect it."
+msgstr "Bunga Forway sendiri. Harus ada yang menagihnya."
+
+msgid "Forway's tax"
+msgstr "Pajak Forway"
+
+msgid "Fostwater"
+msgstr "Fostwater"
+
+msgid "Four authorities signed. You walk north with what you can carry, and the badge is taken off you at the last lamp. The house has no name now, so nobody owes it anything."
+msgstr "Empat otoritas sudah menandatangani. Kamu berjalan ke utara dengan apa yang sanggup dibawa, dan lencanamu dilepas di lampu terakhir. Keluarga ini sudah tidak punya nama, jadi tidak ada yang berutang apa pun padanya."
+
+msgid "Four corners"
+msgstr "Empat penjuru"
+
+msgid "Four of Forway's richest families stop suing each other and start sharing agents."
+msgstr "Empat keluarga terkaya Forway berhenti saling menggugat dan mulai berbagi agen."
+
+msgid "Four sharks at the Deltacross market find out they all own the same fisherman."
+msgstr "Empat rentenir di pasar Deltacross mendapati mereka semua memiliki nelayan yang sama."
+
+msgid "Four, and the house is exiled to Hifuna. A calm gathering takes one back."
+msgstr "Kalau sudah empat, keluarga diasingkan ke Hifuna. Pertemuan yang tenang menarik satu kembali."
+
+msgid "Franchise"
+msgstr "Waralaba"
+
+msgid "free"
+msgstr "gratis"
+
+msgid "Freeish outskirts and a band of woods from Freeish to Forway, half-way towards Sanbi."
+msgstr "Pinggiran Freeish dan sejalur hutan dari Freeish ke Forway, setengah jalan ke arah Sanbi."
+
+msgid "Freeish Region"
+msgstr "Wilayah Freeish"
+
+msgid "Freeish village leaders"
+msgstr "Para pemimpin desa Freeish"
+
+msgid "Friends at the embassy"
+msgstr "Teman-teman di kedutaan"
+
+msgid "From Deovandski's #HusbandOutWorld world. An early version: the numbers, the town pictures and the words are still being settled."
+msgstr "Dari dunia #HusbandOutWorld karya Deovandski. Versi awal: angka, gambar kota, dan kata-katanya masih belum final."
+
+msgid "From Tolerideme into Forway, and Bahyum Castle. 5 Masters and 15+ Apprentices."
+msgstr "Dari Tolerideme sampai ke dalam Forway, dan Kastil Bahyum. 5 Master dan 15+ Murid."
+
+msgid "Fuhrair"
+msgstr "Fuhrair"
+
+msgid "Fund the uprising"
+msgstr "Danai pemberontakan"
+
+msgid "Game over"
+msgstr "Permainan berakhir"
+
+msgid "Gandew Region"
+msgstr "Wilayah Gandew"
+
+msgid "Ganyrami Bay"
+msgstr "Ganyrami Bay"
+
+msgid "Ganyrami ruins"
+msgstr "Reruntuhan Ganyrami"
+
+msgid "Get your first loan paid back."
+msgstr "Dapatkan pelunasan pinjaman pertamamu."
+
+msgid "Give it back"
+msgstr "Kembalikan bukunya"
+
+msgid "Go on"
+msgstr "Lanjut"
+
+msgid "Gone as a faction. The grudge stays."
+msgstr "Lenyap sebagai faksi. Dendamnya tetap ada."
+
+msgid "Gone. The last of them become fishermen."
+msgstr "Lenyap. Yang terakhir dari mereka menjadi nelayan."
+
+msgid "Good paper"
+msgstr "Kertas bagus"
+
+msgid "Growing, peaceful, and ignored. It fails for now."
+msgstr "Tumbuh, damai, dan diabaikan. Untuk saat ini gagal."
+
+msgid "Guards on the desert road end the open hunting of Wozefaries. It carries on quietly through the Sand Sea guild."
+msgstr "Penjaga di jalan gurun mengakhiri perburuan terbuka atas Wozefaries. Perburuan itu berlanjut diam-diam lewat gilda Laut Pasir."
+
+msgid "Guilty for a price"
+msgstr "Bersalah asal dibayar"
+
+msgid "Guilty when late"
+msgstr "Terlambat berarti bersalah"
+
+msgid "Half the bandits alive say they are Beer Balls. Forway is still counting."
+msgstr "Separuh bandit yang masih hidup mengaku Beer Balls. Forway masih menghitung."
+
+msgid "Hand over the book"
+msgstr "Serahkan bukunya"
+
+msgid "Hand the house to an heir."
+msgstr "Serahkan keluarga kepada seorang pewaris."
+
+msgid "Harry is summoned. This is the present of the novels."
+msgstr "Harry dipanggil. Inilah masa kini di novelnya."
+
+msgid "Have an office in every region."
+msgstr "Miliki kantor di setiap wilayah."
+
+msgid "Have an office in every town that borrows."
+msgstr "Miliki kantor di setiap kota yang meminjam."
+
+msgid "Have five offices."
+msgstr "Miliki lima kantor."
+
+msgid "Have three signatures for your exile, and get one taken back."
+msgstr "Punya tiga tanda tangan untuk pengasinganmu, lalu satu ditarik kembali."
+
+msgid "Have twenty offices."
+msgstr "Miliki dua puluh kantor."
+
+msgid "Heads of the house"
+msgstr "Kepala keluarga"
+
+msgid "Hear every sound"
+msgstr "Dengarkan semua suara"
+
+msgid "Heavy in Forway and Flatland, medium in Freeish and Deltacross, some in most other cities, none in Gandew, Fuhrair, Cruro or Ganyrami."
+msgstr "Kuat di Forway dan Flatland, sedang di Freeish dan Deltacross, sedikit di kebanyakan kota lain, tidak ada di Gandew, Fuhrair, Cruro, atau Ganyrami."
+
+msgid "Help them apply"
+msgstr "Bantu mereka mengajukan"
+
+msgid "Hidden"
+msgstr "Tersembunyi"
+
+msgid "Hidden Soreno has gone too respectable to keep bandits on the books. The old guilds take Flatland back."
+msgstr "Hidden Soreno sudah terlalu terhormat untuk memelihara bandit di pembukuan. Gilda-gilda lama merebut kembali Flatland."
+
+msgid "Hifuna"
+msgstr "Hifuna"
+
+msgid "Hire a clerk"
+msgstr "Pekerjakan juru tulis"
+
+msgid "Hold a hundred Sapphires."
+msgstr "Miliki seratus Sapphire."
+
+msgid "Hold a Sapphire."
+msgstr "Miliki satu Sapphire."
+
+msgid "Hold ten thousand Sapphires."
+msgstr "Miliki sepuluh ribu Sapphire."
+
+msgid "House"
+msgstr "Keluarga"
+
+msgid "Household name"
+msgstr "Nama yang dikenal semua orang"
+
+msgid "{house} opened its first book in {town}."
+msgstr "{house} membuka buku pertamanya di {town}."
+
+msgid "{house}, {date}"
+msgstr "{house}, {date}"
+
+msgid "{house}, {date}. It can't be brought back."
+msgstr "{house}, {date}. Tidak bisa dikembalikan."
+
+msgid "How angry people are"
+msgstr "Seberapa marah orang-orang"
+
+msgid "{h} h {min} min"
+msgstr "{h} j {min} mnt"
+
+msgid "I understand"
+msgstr "Aku mengerti"
+
+msgid "I'll do it"
+msgstr "Biar aku saja"
+
+msgid "Improving an office is a third cheaper for five years."
+msgstr "Meningkatkan kantor sepertiga lebih murah selama lima tahun."
+
+msgid "In 1325 they hold the whole region hostage, and by 1335 they fail. Leave before then, or Forway counts you as a plotter."
+msgstr "Tahun 1325 mereka menyandera seluruh wilayah, dan menjelang 1335 mereka gagal. Pergilah sebelum itu, atau Forway menganggapmu ikut bersekongkol."
+
+msgid "In the house"
+msgstr "Uang keluarga"
+
+msgid "in {n} day"
+msgid_plural "in {n} days"
+msgstr[0] "dalam {n} hari"
+
+msgid "in {n} month"
+msgid_plural "in {n} months"
+msgstr[0] "dalam {n} bulan"
+
+msgid "in {n} year"
+msgid_plural "in {n} years"
+msgstr[0] "dalam {n} tahun"
+
+msgid "Infighting, politics and drama. Again."
+msgstr "Pertikaian internal, politik, dan drama. Lagi."
+
+msgid "Infighting, then politics and drama, then the new name."
+msgstr "Pertikaian internal, lalu politik dan drama, lalu nama baru."
+
+msgid "Information brokers with blackmail on a lot of people, present in almost every city."
+msgstr "Penjual informasi yang memegang bahan pemerasan atas banyak orang, ada di hampir setiap kota."
+
+msgid "Inside the city almost nobody defaults, and Forway can't raid or seize your offices there."
+msgstr "Di dalam kota hampir tidak ada yang gagal bayar, dan Forway tidak bisa menggerebek atau menyita kantormu di sana."
+
+msgid "Ire"
+msgstr "Kemarahan"
+
+msgid "Ire falls a little."
+msgstr "Kemarahan turun sedikit."
+
+msgid "Ire falls, and nobody thanks you."
+msgstr "Kemarahan turun, dan tidak ada yang berterima kasih padamu."
+
+msgid "Ire falls, and towns breathe."
+msgstr "Kemarahan turun, dan kota-kota bernapas lega."
+
+msgid "Ire goes up."
+msgstr "Kemarahan naik."
+
+msgid "Iron chest"
+msgstr "Peti besi"
+
+msgid "It always ends. Adventurers wipe them out, and that generation ends with them."
+msgstr "Selalu berakhir. Para petualang menghabisi mereka, dan generasi itu berakhir bersama mereka."
+
+msgid "It calls the debt in at once and takes nine tenths of everything you earn. If any of it is left after the next council, the house is finished for good."
+msgstr "Forway langsung menagih utangnya dan mengambil sembilan persepuluh dari semua penghasilanmu. Kalau masih ada sisa setelah sidang berikutnya, keluarga tamat selamanya."
+
+msgid "It ends under the money. They'd got the wrong wall by one hand's width."
+msgstr "Ujungnya di bawah uangnya. Mereka salah tembok, meleset selebar satu telapak tangan."
+
+msgid "It grows {rate} a day and takes {takes} of what you earn."
+msgstr "Tumbuh {rate} per hari dan mengambil {takes} dari penghasilanmu."
+
+msgid "It owes you {money} already."
+msgstr "Forway sudah berutang {money} padamu."
+
+msgid "It plays safer than you would and keeps a fifth of what it earns. It only works while the game is open."
+msgstr "Ia bermain lebih aman darimu dan menyimpan seperlima dari hasilnya. Ia hanya bekerja selama game terbuka."
+
+msgid "It rhymes your name with something you'd rather not repeat. Every tavern on the road knows it."
+msgstr "Lagu itu merimakan namamu dengan sesuatu yang lebih baik tidak kamu ulang. Setiap kedai di sepanjang jalan hafal lagunya."
+
+msgid "It seems to be disbanded. Some say otherwise."
+msgstr "Kelihatannya sudah bubar. Ada yang bilang tidak."
+
+msgid "It's free."
+msgstr "Gratis."
+
+msgid "Jack Wood"
+msgstr "Jack Wood"
+
+msgid "Julina Forway Sucks-My-Balls dies (born 855), leaving the line that they are only called factions because they aren’t big enough to do as they please. So the word was common by now."
+msgstr "Julina Forway Sucks-My-Balls meninggal (lahir 855), meninggalkan kalimat bahwa mereka disebut faksi hanya karena tidak cukup besar untuk berbuat sesuka hati. Jadi kata itu sudah umum waktu itu."
+
+msgid "Katsuki and Katsumi are born. Red Winga rescues them from the desert as babies, when Laura (born 1009) is about 8."
+msgstr "Katsuki dan Katsumi lahir. Red Winga menyelamatkan mereka dari gurun saat bayi, ketika Laura (lahir 1009) berumur sekitar 8 tahun."
+
+msgid "Keep every one of them safe"
+msgstr "Simpan semuanya dengan aman"
+
+msgid "Kingdom in the {region}"
+msgstr "Kerajaan di {region}"
+
+msgid "Kingdom in the {region}, {people} people"
+msgstr "Kerajaan di {region}, {people} orang"
+
+msgid "Knock knock"
+msgstr "Tok tok"
+
+msgid "Knock on a hundred doors."
+msgstr "Ketuk seratus pintu."
+
+msgid "Knock on the door"
+msgstr "Ketuk pintunya"
+
+msgid "Knocking brings in 30% more for two years. Ire goes up."
+msgstr "Mengetuk pintu menghasilkan 30% lebih banyak selama dua tahun. Kemarahan naik."
+
+msgid "Knocking brings in 40% more for ten years."
+msgstr "Mengetuk pintu menghasilkan 40% lebih banyak selama sepuluh tahun."
+
+msgid "Knocking brings in half as much again for a year. Ire goes up."
+msgstr "Mengetuk pintu menghasilkan setengah kali lebih banyak selama setahun. Kemarahan naik."
+
+msgid "Knocking brings in half as much again for five years. Ire goes up."
+msgstr "Mengetuk pintu menghasilkan setengah kali lebih banyak selama lima tahun. Kemarahan naik."
+
+msgid "Knocking on doors brings in 30% more."
+msgstr "Mengetuk pintu menghasilkan 30% lebih banyak."
+
+msgid "Known as a shark"
+msgstr "Dikenal sebagai rentenir"
+
+msgid "Known as fair"
+msgstr "Dikenal adil"
+
+msgid "Kozaku Forway is born in Forway City, so nothing here can start before about 950."
+msgstr "Kozaku Forway lahir di Forway City, jadi tidak ada apa pun di sini yang bisa dimulai sebelum kira-kira 950."
+
+msgid "Kozaku hates fine print. Stack too many extensions and he ends that generation himself."
+msgstr "Kozaku benci tulisan kecil. Tumpuk terlalu banyak perpanjangan dan dia sendiri yang mengakhiri generasi itu."
+
+msgid "Kozaku turned to crime after a rich man's contract caught him in its fine print. They hold the wilds between Forway and Sanbi."
+msgstr "Kozaku beralih ke kejahatan setelah kontrak seorang kaya menjebaknya lewat tulisan kecilnya. Mereka menguasai alam liar antara Forway dan Sanbi."
+
+msgid "Kozaku's lifespan is set at 350 years, which ends here if the Walking Heart stone changes nothing."
+msgstr "Umur Kozaku ditetapkan 350 tahun, yang berakhir di sini kalau batu Walking Heart tidak mengubah apa-apa."
+
+msgid "Lakeeye"
+msgstr "Lakeeye"
+
+msgid "Language"
+msgstr "Bahasa"
+
+msgid "Large"
+msgstr "Besar"
+
+msgid "Larger"
+msgstr "Lebih besar"
+
+msgid "Late loans are forgiven, and towns remember it."
+msgstr "Pinjaman yang terlambat dihapus, dan kota-kota mengingatnya."
+
+msgid "Late loans are forgiven. Towns climb out of debt."
+msgstr "Pinjaman yang terlambat dihapus. Kota-kota keluar dari utang."
+
+msgid "Late, and owes {money}. They leave town {when}."
+msgstr "Terlambat, dan berutang {money}. Mereka meninggalkan kota {when}."
+
+msgid "Laura takes over and opens house after house through proxies. The biggest jump of any faction in ten years."
+msgstr "Laura mengambil alih dan membuka rumah demi rumah lewat perantara. Lompatan terbesar faksi mana pun dalam sepuluh tahun."
+
+msgid "Leaky boats. Some of the money sinks on the way."
+msgstr "Perahu bocor. Sebagian uangnya tenggelam di perjalanan."
+
+msgid "Leave a loan late for too long, and they buy it. The shop is theirs for a year."
+msgstr "Biarkan pinjaman terlambat terlalu lama, dan mereka membelinya. Tokonya jadi milik mereka selama setahun."
+
+msgid "Lend for buckets"
+msgstr "Pinjami untuk ember"
+
+msgid "Lend Forway {money}"
+msgstr "Pinjami Forway {money}"
+
+msgid "Lend the pearls out"
+msgstr "Pinjamkan Pearl-nya"
+
+msgid "Lend them the pearl"
+msgstr "Pinjami mereka Pearl itu"
+
+msgid "Lend to somebody"
+msgstr "Pinjami seseorang"
+
+msgid "Lend to the traders kindly"
+msgstr "Pinjami para pedagang dengan ramah"
+
+msgid "Lend to them while they panic"
+msgstr "Pinjami mereka selagi panik"
+
+msgid "Lend to {n}: {money} each"
+msgid_plural "Lend to {n}: {money} each"
+msgstr[0] "Pinjami {n}: masing-masing {money}"
+
+msgid "Let a steward decide for you"
+msgstr "Biarkan pengurus memutuskan untukmu"
+
+msgid "Let it pass"
+msgstr "Biarkan lolos"
+
+msgid "Let them off"
+msgstr "Beri keringanan"
+
+msgid "Light hand"
+msgstr "Tangan ringan"
+
+msgid "Likenia"
+msgstr "Likenia"
+
+msgid "Listen from the street"
+msgstr "Dengarkan dari jalan"
+
+msgid "Loan sharks who stopped competing and share one book."
+msgstr "Rentenir yang berhenti bersaing dan berbagi satu buku."
+
+msgid "Loans are 15% bigger for five years."
+msgstr "Pinjaman 15% lebih besar selama lima tahun."
+
+msgid "Loans are 15% bigger this year. Ire goes up."
+msgstr "Pinjaman 15% lebih besar tahun ini. Kemarahan naik."
+
+msgid "Loans are a fifth bigger for five years. Towns sink deeper."
+msgstr "Pinjaman seperlima lebih besar selama lima tahun. Kota-kota makin tenggelam."
+
+msgid "Loans are a fifth bigger this year. Ire goes up."
+msgstr "Pinjaman seperlima lebih besar tahun ini. Kemarahan naik."
+
+msgid "Loans are a quarter bigger for five years. Ire goes up everywhere."
+msgstr "Pinjaman seperempat lebih besar selama lima tahun. Kemarahan naik di mana-mana."
+
+msgid "Loans are a tenth bigger this year. Towns sink a little deeper."
+msgstr "Pinjaman sepersepuluh lebih besar tahun ini. Kota-kota makin tenggelam sedikit."
+
+msgid "Loans are a tenth smaller for five years."
+msgstr "Pinjaman sepersepuluh lebih kecil selama lima tahun."
+
+msgid "Loans are a tenth smaller for two years. Ire falls."
+msgstr "Pinjaman sepersepuluh lebih kecil selama dua tahun. Kemarahan turun."
+
+msgid "Loans earn a little less this year. Ire falls."
+msgstr "Pinjaman menghasilkan sedikit lebih kecil tahun ini. Kemarahan turun."
+
+msgid "Loans forgiven"
+msgstr "Pinjaman dihapus"
+
+msgid "Loans paid back"
+msgstr "Pinjaman dilunasi"
+
+msgid "Lock the door"
+msgstr "Kunci pintunya"
+
+msgid "Long memory"
+msgstr "Ingatan panjang"
+
+msgid "Looked after"
+msgstr "Terjaga"
+
+msgid "Lose a town to its debts."
+msgstr "Kehilangan sebuah kota karena utangnya."
+
+msgid "Lose the key"
+msgstr "Hilangkan kuncinya"
+
+msgid "Loud"
+msgstr "Keras"
+
+msgid "Lower your fees for a season"
+msgstr "Turunkan biayamu selama satu musim"
+
+msgid "Loyal clerks"
+msgstr "Juru tulis setia"
+
+msgid "Many groups use the same name, and officials can't tell them apart."
+msgstr "Banyak kelompok memakai nama yang sama, dan para pejabat tidak bisa membedakannya."
+
+msgid "Map"
+msgstr "Peta"
+
+msgid "Menu"
+msgstr "Menu"
+
+msgid "Midridge"
+msgstr "Midridge"
+
+msgid "Minala"
+msgstr "Minala"
+
+msgid "Miners from Old Fuhrair find out what a black stone sells for in Forway."
+msgstr "Para penambang dari Old Fuhrair mengetahui berapa harga sebutir batu hitam di Forway."
+
+msgid "{min} min"
+msgstr "{min} mnt"
+
+msgid "Moacir"
+msgstr "Moacir"
+
+msgid "Money for the bill is put aside"
+msgstr "Uang untuk tagihan sudah disisihkan"
+
+msgid "+{money}"
+msgstr "+{money}"
+
+msgid "+{money} a month"
+msgstr "+{money} per bulan"
+
+msgid "{money} lent out"
+msgstr "{money} dipinjamkan"
+
+msgid "+{money}, and lent again"
+msgstr "+{money}, dan dipinjamkan lagi"
+
+msgid "{month} {nth}, {year}"
+msgstr "{day} {month} {year}"
+
+msgid "{month} {nth}, {year} {era}"
+msgstr "{day} {month} {year} {era}"
+
+msgid "More borrowers miss the day this year."
+msgstr "Lebih banyak peminjam melewatkan harinya tahun ini."
+
+msgid "More than the kingdom"
+msgstr "Lebih dari kerajaan"
+
+msgid "Move a save"
+msgstr "Pindahkan simpanan"
+
+msgid "Move a save to another device"
+msgstr "Pindahkan simpanan ke perangkat lain"
+
+msgid "Near equal value"
+msgstr "Nilai yang hampir setara"
+
+msgid "Nearest office"
+msgstr "Kantor terdekat"
+
+msgid "Neutral"
+msgstr "Netral"
+
+msgid "Neutral loan"
+msgstr "Pinjaman netral"
+
+msgid "Never noticed"
+msgstr "Tidak pernah disadari"
+
+msgid "New franchises every year, down to the shores by the river and half-way to Sanbi."
+msgstr "Waralaba baru setiap tahun, sampai ke tepian sungai dan setengah jalan ke Sanbi."
+
+msgid "New Freeish"
+msgstr "New Freeish"
+
+msgid "New towns"
+msgstr "Kota-kota baru"
+
+msgid "Next loan due in a while"
+msgstr "Pinjaman berikutnya masih lama"
+
+msgid "Next loan due {when}"
+msgstr "Pinjaman berikutnya jatuh tempo {when}"
+
+msgid "Night candles"
+msgstr "Lilin malam"
+
+msgid "No court backs you. Whatever goes unpaid has to be collected by hand, and it's lost when the generation ends."
+msgstr "Tidak ada pengadilan yang mendukungmu. Apa pun yang tidak dibayar harus ditagih langsung, dan hangus saat generasi berakhir."
+
+msgid "No embassy here"
+msgstr "Tidak ada kedutaan di sini"
+
+msgid "No fear"
+msgstr "Tanpa takut"
+
+msgid "No haggling: you can't raise a rate or sell an extension."
+msgstr "Tidak ada tawar-menawar: kamu tidak bisa menaikkan bunga atau menjual perpanjangan."
+
+msgid "No traditions yet. Every heir adds one, for good."
+msgstr "Belum ada tradisi. Setiap pewaris menambah satu, untuk selamanya."
+
+msgid "No violent collecting. Every year a Forway quest shuts some offices down."
+msgstr "Tidak ada penagihan dengan kekerasan. Setiap tahun sebuah misi Forway menutup beberapa kantor."
+
+msgid "Nobody borrows here yet. A better office brings the next one."
+msgstr "Belum ada yang meminjam di sini. Kantor yang lebih baik mendatangkan yang berikutnya."
+
+msgid "Nobody borrows here."
+msgstr "Tidak ada yang meminjam di sini."
+
+msgid "Nobody disbands it. The grandchildren just work for the embassy now."
+msgstr "Tidak ada yang membubarkannya. Cucu-cucunya cuma bekerja di kedutaan sekarang."
+
+msgid "Nobody left to carry the name"
+msgstr "Tidak ada lagi yang menyandang nama itu"
+
+msgid "Nobody talks"
+msgstr "Tidak ada yang buka mulut"
+
+msgid "Normal"
+msgstr "Biasa"
+
+msgid "Northpoint"
+msgstr "Northpoint"
+
+msgid "Not enough money for a loan of {money}"
+msgstr "Uang tidak cukup untuk pinjaman {money}"
+
+msgid "Not now"
+msgstr "Nanti saja"
+
+msgid "Nothing changes."
+msgstr "Tidak ada yang berubah."
+
+msgid "Nothing comes back until they win, and Tolerideme's old rulers hate you until then."
+msgstr "Tidak ada yang kembali sampai mereka menang, dan sampai saat itu penguasa lama Tolerideme membencimu."
+
+msgid "Nothing else changes."
+msgstr "Tidak ada hal lain yang berubah."
+
+msgid "Nothing happened"
+msgstr "Tidak terjadi apa-apa"
+
+msgid "Nothing left to fight. The brewers go back to work under the new Alcohol Leader."
+msgstr "Tidak ada lagi yang harus dilawan. Para pembuat bir kembali bekerja di bawah Pemimpin Alkohol yang baru."
+
+msgid "Nothing saved yet. The game saves itself at every council, and you can save as often as you like."
+msgstr "Belum ada yang disimpan. Game ini menyimpan sendiri di setiap sidang, dan kamu bisa menyimpan sesering yang kamu mau."
+
+msgid "Nothing to pay"
+msgstr "Tidak ada yang harus dibayar"
+
+msgid "Nothing to pay. Ire goes up."
+msgstr "Tidak ada yang harus dibayar. Kemarahan naik."
+
+msgid "Nowhere. Fix the roof"
+msgstr "Tidak ke mana-mana. Perbaiki atapnya"
+
+msgid "{nth} generation. The end of the story {when} ({real})."
+msgstr "Generasi ke-{n}. Akhir cerita {when} ({real})."
+
+msgid "{nth} generation. The heir takes over {when} ({real})."
+msgstr "Generasi ke-{n}. Pewaris mengambil alih {when} ({real})."
+
+msgid "{n} Amethyst"
+msgid_plural "{n} Amethysts"
+msgstr[0] "{n} Amethyst"
+
+msgid "{n} Aquamarine"
+msgid_plural "{n} Aquamarines"
+msgstr[0] "{n} Aquamarine"
+
+msgid "{n} day"
+msgid_plural "{n} days"
+msgstr[0] "{n} hari"
+
+msgid "{n} km away"
+msgstr "{n} km dari sini"
+
+msgid "{n} month"
+msgid_plural "{n} months"
+msgstr[0] "{n} bulan"
+
+msgid "{n} of {all}"
+msgstr "{n} dari {all}"
+
+msgid "{n} of {all} borrowers."
+msgstr "{n} dari {all} peminjam."
+
+msgid "{n} of {all}, across every game on this device."
+msgstr "{n} dari {all}, di semua permainan pada perangkat ini."
+
+msgid "{n} Pearl"
+msgid_plural "{n} Pearls"
+msgstr[0] "{n} Pearl"
+
+msgid "{n} Sapphire"
+msgid_plural "{n} Sapphires"
+msgstr[0] "{n} Sapphire"
+
+msgid "{n} year"
+msgid_plural "{n} years"
+msgstr[0] "{n} tahun"
+
+msgid "{n}B"
+msgstr "{n}B"
+
+msgid "{n}K"
+msgstr "{n}K"
+
+msgid "{n}M"
+msgstr "{n}M"
+
+msgid "{n}Oc"
+msgstr "{n}Oc"
+
+msgid "{n}Qa"
+msgstr "{n}Qa"
+
+msgid "{n}Qi"
+msgstr "{n}Qi"
+
+msgid "{n}Sp"
+msgstr "{n}Sp"
+
+msgid "{n}Sx"
+msgstr "{n}Sx"
+
+msgid "{n}T"
+msgstr "{n}T"
+
+msgid "Off"
+msgstr "Mati"
+
+msgid "Off the books"
+msgstr "Di luar pembukuan"
+
+msgid "Offer a loan for it"
+msgstr "Tawarkan pinjaman untuk itu"
+
+msgid "Offer them work"
+msgstr "Tawari mereka pekerjaan"
+
+msgid "Offices"
+msgstr "Kantor"
+
+msgid "Offices are a third cheaper to open for five years."
+msgstr "Membuka kantor sepertiga lebih murah selama lima tahun."
+
+msgid "Offices at the end"
+msgstr "Kantor di akhir"
+
+msgid "Offices in Forway, workers sent to the mines of Old Fuhrair and the baths of Flatland."
+msgstr "Kantor di Forway, pekerja dikirim ke tambang Old Fuhrair dan pemandian Flatland."
+
+msgid "Offices open by themselves and pay you a cut while you're away."
+msgstr "Kantor-kantor buka sendiri dan membayarmu bagian selama kamu pergi."
+
+msgid "Officials and Sapphire adventurers who want one nation under Forway, and who research eternal life."
+msgstr "Pejabat dan petualang Sapphire yang menginginkan satu negara di bawah Forway, dan yang meneliti hidup abadi."
+
+msgid "OK"
+msgstr "Oke"
+
+msgid "Old Fuhrair"
+msgstr "Old Fuhrair"
+
+msgid "Old money"
+msgstr "Harta lama"
+
+msgid "Old slavers with lawyers, who lend and then collect the person."
+msgstr "Mantan pedagang budak dengan pengacara, yang meminjamkan lalu menagih orangnya."
+
+msgid "Old soldiers with no war left settle by Flatland and rob travelers with the broken weapons the wars left behind."
+msgstr "Tentara tua yang kehabisan perang menetap di dekat Flatland dan merampok pengelana dengan senjata rusak yang ditinggalkan perang."
+
+msgid "Old Village"
+msgstr "Old Village"
+
+msgid "On the run in the Tolerideme region and Tastyleaf. 14+ members."
+msgstr "Buron di wilayah Tolerideme dan Tastyleaf. 14+ anggota."
+
+msgid "On the run in the year Sinoi the Fisherman is set in."
+msgstr "Buron di tahun latar Sinoi the Fisherman."
+
+msgid "Once a famous guild of Wood People killers. Later they take protection money from villages, and use Wood People to block the roads."
+msgstr "Dulu gilda pembunuh Wood People yang terkenal. Belakangan mereka memungut uang keamanan dari desa-desa, dan memakai Wood People untuk memblokir jalan."
+
+msgid "Once they turn: shut rivals out of the road to Forway."
+msgstr "Setelah mereka berubah: tutup jalan ke Forway bagi para saingan."
+
+msgid "One awkward evening, one good week of payments."
+msgstr "Satu malam yang canggung, satu minggu pembayaran yang bagus."
+
+msgid "One book"
+msgstr "Satu buku"
+
+msgid "One farm outside Freeish outsells every other gang by never killing anyone, so nobody hunts them hard."
+msgstr "Satu ladang di luar Freeish menjual lebih banyak daripada semua geng lain dengan tidak pernah membunuh siapa pun, jadi tidak ada yang serius memburu mereka."
+
+msgid "One nation"
+msgstr "Satu negara"
+
+msgid "One of your best clerks is gone. The desk is clean, the tea still warm."
+msgstr "Salah satu juru tulis terbaikmu menghilang. Mejanya bersih, tehnya masih hangat."
+
+msgid "One of your towns asks if the lender with the nicest office could help with the roof."
+msgstr "Salah satu kotamu bertanya apakah pemberi pinjaman dengan kantor paling bagus bisa membantu soal atapnya."
+
+msgid "One pen away"
+msgstr "Tinggal satu pena lagi"
+
+msgid "One signature left"
+msgstr "Tinggal satu tanda tangan"
+
+msgid "One tribe charges one pearl to cross. Nobody complains, so it charges two."
+msgstr "Satu suku memungut satu Pearl untuk menyeberang. Tidak ada yang protes, jadi mereka memungut dua."
+
+msgid "Open"
+msgstr "Buka"
+
+msgid "Open a save"
+msgstr "Buka simpanan"
+
+msgid "Open an office"
+msgstr "Buka kantor"
+
+msgid "Open every drawer"
+msgstr "Buka semua laci"
+
+msgid "Open for business in {town}"
+msgstr "Buka di {town}"
+
+msgid "Open in any city they work in, and pay Forway less."
+msgstr "Buka di kota mana pun tempat mereka bekerja, dan bayar Forway lebih sedikit."
+
+msgid "Open offices in both regions from the start. A late borrower is guilty by default, so seizures are quick."
+msgstr "Buka kantor di kedua wilayah sejak awal. Peminjam yang terlambat otomatis bersalah, jadi penyitaan berlangsung cepat."
+
+msgid "Open the book"
+msgstr "Buka bukunya"
+
+msgid "Open the cellar and let them look"
+msgstr "Buka ruang bawah tanahnya dan biarkan mereka melihat"
+
+msgid "Open the text above"
+msgstr "Buka teks di atas"
+
+msgid "Opened an office in {town}, because it pays itself back first."
+msgstr "Membuka kantor di {town}, karena paling cepat balik modal."
+
+msgid "Opening and improving offices costs 15% less."
+msgstr "Membuka dan meningkatkan kantor 15% lebih murah."
+
+msgid "Otherside"
+msgstr "Otherside"
+
+msgid "Over {raids}, raids may come. At {exile}, the region signs for your exile at the yearly gathering. Fair loans and forgiven ones bring it down."
+msgstr "Di atas {raids}, penggerebekan bisa datang. Di {exile}, wilayah itu menandatangani pengasinganmu pada pertemuan tahunan. Pinjaman adil dan yang dihapus menurunkannya."
+
+msgid "Owes {money} now, and it grows {rate} a day."
+msgstr "Sekarang berutang {money}, dan tumbuh {rate} per hari."
+
+msgid "Paid a bribe, because people were angry enough to raid us."
+msgstr "Membayar suap, karena orang-orang cukup marah untuk menggerebek kita."
+
+msgid "Paid Forway {money}, on the day."
+msgstr "Membayar Forway {money}, tepat pada harinya."
+
+msgid "Paid in kind"
+msgstr "Dibayar dengan barang"
+
+msgid "Paint the office"
+msgstr "Cat kantornya"
+
+msgid "Part of your ire lands on the copycats."
+msgstr "Sebagian kemarahan terhadapmu jatuh ke para peniru."
+
+msgid "Pass far more on to the next generation. Unlocked only after several generations."
+msgstr "Wariskan jauh lebih banyak ke generasi berikutnya. Baru terbuka setelah beberapa generasi."
+
+msgid "Pass the book"
+msgstr "Oper bukunya"
+
+msgid "Paste a save here"
+msgstr "Tempel simpanan di sini"
+
+msgid "Paulin"
+msgstr "Paulin"
+
+msgid "Pause"
+msgstr "Jeda"
+
+msgid "Paused"
+msgstr "Dijeda"
+
+msgid "Pay back {money}"
+msgstr "Lunasi {money}"
+
+msgid "Pay for stones"
+msgstr "Bayar batunya"
+
+msgid "Pay for the roller"
+msgstr "Bayar rolnya"
+
+msgid "Pay for the roof"
+msgstr "Bayar atapnya"
+
+msgid "Pay for the rope"
+msgstr "Bayar talinya"
+
+msgid "Pay it back"
+msgstr "Kembalikan"
+
+msgid "Pay once and a late borrower's shop is yours."
+msgstr "Bayar sekali dan toko peminjam yang terlambat jadi milikmu."
+
+msgid "Pay or get lost"
+msgstr "Bayar atau tersesat"
+
+msgid "Pay to be last"
+msgstr "Bayar supaya jadi yang terakhir"
+
+msgid "Pay {money}"
+msgstr "Bayar {money}"
+
+msgid "Pay, or find your own way. Most people pay."
+msgstr "Bayar, atau cari jalan sendiri. Kebanyakan orang membayar."
+
+msgid "Pearls trickle in from Sanbi Bay without any loans."
+msgstr "Pearl menetes masuk dari Teluk Sanbi tanpa pinjaman apa pun."
+
+msgid "People bring the money themselves, borrow more, and come to like you."
+msgstr "Orang-orang membawa uangnya sendiri, meminjam lebih banyak, dan lama-lama menyukaimu."
+
+msgid "People say please"
+msgstr "Orang-orang bilang tolong"
+
+msgid "People say your cellar is empty. People are standing outside the office, waiting to see if people are right."
+msgstr "Orang bilang ruang bawah tanahmu kosong. Orang-orang berdiri di luar kantor, menunggu untuk melihat apakah kata orang itu benar."
+
+msgid "People who want the treaty signed again."
+msgstr "Orang-orang yang ingin perjanjian itu ditandatangani sekali lagi."
+
+msgid "Pick what they learned and a backer"
+msgstr "Pilih apa yang mereka pelajari dan seorang pendukung"
+
+msgid "Pick who stands behind it"
+msgstr "Pilih siapa yang berdiri di belakangnya"
+
+msgid "PPs (once Pussy Power)"
+msgstr "PPs (dulu Pussy Power)"
+
+msgid "present"
+msgstr "ada"
+
+msgid "Press one to hear it, as loud as it is in the game."
+msgstr "Tekan salah satu untuk mendengarnya, sekeras di dalam game."
+
+msgid "Put money for the bill aside"
+msgstr "Sisihkan uang untuk tagihan"
+
+msgid "Putting a guild back in the book costs one Sapphire. The heir turned out every pocket in the house, and then the pockets of the coats of the dead. It wasn't enough."
+msgstr "Memasukkan gilda kembali ke buku butuh satu Sapphire. Sang pewaris mengeluarkan isi setiap saku di rumah, lalu saku mantel orang-orang mati. Tidak cukup."
+
+msgid "Putting the guild back in the book costs {money}. The heir gets {share} of the money, every office a little smaller, and the family name, worth {times} times the first one's now."
+msgstr "Memasukkan gilda kembali ke buku butuh {money}. Sang pewaris mendapat {share} dari uangnya, setiap kantor sedikit lebih kecil, dan nama keluarga, yang sekarang bernilai {times} kali nama yang pertama."
+
+msgid "{question}: \"{answer}\". It was the careful answer."
+msgstr "{question}: \"{answer}\". Itu jawaban yang hati-hati."
+
+msgid "Quiet"
+msgstr "Pelan"
+
+msgid "Quiet shoes"
+msgstr "Sepatu senyap"
+
+msgid "Raids into the swamps. Half of Sanbi buys them drinks and the other half pretends not to know."
+msgstr "Serbuan ke rawa-rawa. Separuh Sanbi mentraktir mereka minum dan separuh lagi pura-pura tidak tahu."
+
+msgid "{rate} a day"
+msgstr "{rate} per hari"
+
+msgid "{rate} a day, and {takes} of what you earn until it's paid. You know how this works."
+msgstr "{rate} per hari, dan {takes} dari penghasilanmu sampai lunas. Kamu tahu cara kerjanya."
+
+msgid "Reach 1039 A.G."
+msgstr "Capai 1039 A.G."
+
+msgid "Reach 1390 everywhere, and with a clean record."
+msgstr "Capai 1390 di mana-mana, dan dengan catatan bersih."
+
+msgid "Reach 1390 with Forway in your book."
+msgstr "Capai 1390 dengan Forway di bukumu."
+
+msgid "Reach 1390 with towns that are glad of you."
+msgstr "Capai 1390 dengan kota-kota yang senang kamu ada."
+
+msgid "Reach any coastal town early, with no road to pay for."
+msgstr "Capai kota pesisir mana pun lebih awal, tanpa jalan yang harus dibayar."
+
+msgid "Reach the tenth generation."
+msgstr "Capai generasi kesepuluh."
+
+msgid "Read how it ended"
+msgstr "Baca bagaimana akhirnya"
+
+msgid "Read it out loud"
+msgstr "Bacakan keras-keras"
+
+msgid "Read page two"
+msgstr "Baca halaman dua"
+
+msgid "Rebula"
+msgstr "Rebula"
+
+msgid "Red Winga is taken down."
+msgstr "Red Winga ditumpas."
+
+msgid "Refinance"
+msgstr "Pembiayaan ulang"
+
+msgid "Remembered birthdays"
+msgstr "Ulang tahun yang diingat"
+
+msgid "Rich families marry each other. The four leaders are now one very large dinner table."
+msgstr "Keluarga-keluarga kaya saling menikah. Keempat pemimpin itu sekarang satu meja makan yang sangat besar."
+
+msgid "Rich Island"
+msgstr "Rich Island"
+
+msgid "Rich people order verdicts like they order wine."
+msgstr "Orang kaya memesan putusan seperti memesan anggur."
+
+msgid "Rival"
+msgstr "Saingan"
+
+msgid "Rivals can buy a verdict against you."
+msgstr "Saingan bisa membeli putusan melawanmu."
+
+msgid "{rival} bought a late loan of yours in {town}. That shop is theirs for a year."
+msgid_plural "{rival} bought {n} late loans of yours, one of them in {town}. Those shops are theirs for a year."
+msgstr[0] "{rival} membeli {n} pinjamanmu yang terlambat, termasuk di {town}. Toko itu jadi milik mereka selama setahun."
+
+msgid "{rival} bought this loan. The shop is theirs for another {time}."
+msgstr "{rival} membeli pinjaman ini. Tokonya milik mereka selama {time} lagi."
+
+msgid "River Court"
+msgstr "River Court"
+
+msgid "Roadblock"
+msgstr "Blokade jalan"
+
+msgid "run it"
+msgstr "berkuasa"
+
+msgid "Runners who bring Walking Heart stones down from Hifuna."
+msgstr "Kurir yang membawa batu Walking Heart turun dari Hifuna."
+
+msgid "Runs a franchise model in the countryside and never kills."
+msgstr "Menjalankan model waralaba di pedesaan dan tidak pernah membunuh."
+
+msgid "Saltwater"
+msgstr "Saltwater"
+
+msgid "Sanbi loyalists who want their king back."
+msgstr "Loyalis Sanbi yang menginginkan raja mereka kembali."
+
+msgid "Sanbi pays them for its own Pearls."
+msgstr "Sanbi membayar mereka untuk Pearl miliknya sendiri."
+
+msgid "Sanbi Region"
+msgstr "Wilayah Sanbi"
+
+msgid "Sanbi's pearl collectors, at war with the Cruros."
+msgstr "Para pengumpul Pearl dari Sanbi, berperang melawan para Cruro."
+
+msgid "Sanbi's villages vote for their own leaders again, and the cause runs out of angry people."
+msgstr "Desa-desa Sanbi kembali memilih pemimpin mereka sendiri, dan perjuangan itu kehabisan orang yang marah."
+
+msgid "Sandwich"
+msgstr "Sandwich"
+
+msgid "Save here"
+msgstr "Simpan di sini"
+
+msgid "Save now"
+msgstr "Simpan sekarang"
+
+msgid "Saved"
+msgstr "Tersimpan"
+
+msgid "Saved. The game also saves itself at every council."
+msgstr "Tersimpan. Game ini juga menyimpan sendiri di setiap sidang."
+
+msgid "Saved: the book closes"
+msgstr "Tersimpan: bukunya menutup"
+
+msgid "Saves"
+msgstr "Simpanan"
+
+msgid "Say the ink has faded"
+msgstr "Bilang tintanya sudah pudar"
+
+msgid "Section #9 is added to the treaty: Forway manages essential goods and pays subsidies."
+msgstr "Pasal #9 ditambahkan ke perjanjian: Forway mengelola barang kebutuhan pokok dan membayar subsidi."
+
+msgid "Section #9 is added: Forway manages essential goods."
+msgstr "Pasal #9 ditambahkan: Forway mengelola barang kebutuhan pokok."
+
+msgid "See what every borrower owes anyone, and buy any of those debts."
+msgstr "Lihat utang setiap peminjam kepada siapa pun, dan beli utang mana saja."
+
+msgid "Sell an extension."
+msgstr "Jual satu perpanjangan."
+
+msgid "Sell the same borrower four extensions."
+msgstr "Jual empat perpanjangan ke peminjam yang sama."
+
+msgid "Send flowers"
+msgstr "Kirim bunga"
+
+msgid "Send the heir out to collect"
+msgstr "Kirim pewaris keluar menagih"
+
+msgid "Send your regards"
+msgstr "Kirim salam"
+
+msgid "Settings"
+msgstr "Pengaturan"
+
+msgid "Settle"
+msgstr "Berdamai"
+
+msgid "Seven centuries. Everybody owes you something."
+msgstr "Tujuh abad. Semua orang berutang sesuatu padamu."
+
+msgid "{share} of what you earn"
+msgstr "{share} dari penghasilanmu"
+
+msgid "Shark"
+msgstr "Rentenir"
+
+msgid "Shark loan"
+msgstr "Pinjaman rentenir"
+
+msgid "Shark rate here"
+msgstr "Bunga rentenir di sini"
+
+msgid "Shops taken"
+msgstr "Toko diambil"
+
+msgid "Sick of the BS, they cut the chokers, walk out and keep the keys."
+msgstr "Muak dengan omong kosong bangsat itu, mereka memotong kalung lehernya, angkat kaki, dan menyimpan kunci-kuncinya."
+
+msgid "Signed for your exile"
+msgstr "Yang menandatangani pengasinganmu"
+
+msgid "Signed in blood"
+msgstr "Ditandatangani dengan darah"
+
+msgid "Slavery ends on paper, so the slavers move to paper."
+msgstr "Perbudakan berakhir di atas kertas, jadi para pedagang budak pindah ke kertas."
+
+msgid "Slower, but free."
+msgstr "Lebih lambat, tapi gratis."
+
+msgid "Small groups on the Deltacross trails start using the name because nobody takes it seriously."
+msgstr "Kelompok-kelompok kecil di jalur setapak Deltacross mulai memakai nama itu karena tidak ada yang menganggapnya serius."
+
+msgid "Small guilds led by women start covering for each other on the Forway to Sanbi road, where the Blue Wozens have just turned up."
+msgstr "Gilda-gilda kecil yang dipimpin perempuan mulai saling melindungi di jalan Forway ke Sanbi, tempat Blue Wozens baru saja muncul."
+
+msgid "Somebody dug a tunnel"
+msgstr "Seseorang menggali terowongan"
+
+msgid "Somebody proved you know the wrong people. An authority signed for your exile."
+msgstr "Seseorang membuktikan kamu kenal orang-orang yang salah. Satu otoritas menandatangani pengasinganmu."
+
+msgid "Somebody says the word cap"
+msgstr "Seseorang menyebut kata batas"
+
+msgid "Somebody signs for your exile"
+msgstr "Seseorang menandatangani pengasinganmu"
+
+msgid "Sounds"
+msgstr "Suara"
+
+msgid "Start a house"
+msgstr "Mulai keluarga"
+
+msgid "Start a new house"
+msgstr "Mulai keluarga baru"
+
+msgid "Start with a pile of the old kingdom's money."
+msgstr "Mulai dengan setumpuk uang kerajaan lama."
+
+msgid "Stay out of it"
+msgstr "Jangan ikut campur"
+
+msgid "Still here"
+msgstr "Masih di sini"
+
+msgid "Still owed from last time"
+msgstr "Sisa utang dari yang lalu"
+
+msgid "Still there, still the same size, still the same deal. The one faction that never changed."
+msgstr "Masih di sana, masih sama besarnya, masih kesepakatan yang sama. Satu-satunya faksi yang tidak pernah berubah."
+
+msgid "Stop the clock on their debts"
+msgstr "Hentikan jam utang mereka"
+
+msgid "Straight from the shell"
+msgstr "Langsung dari cangkangnya"
+
+msgid "strong"
+msgstr "kuat"
+
+msgid "Strong knuckles"
+msgstr "Buku jari kuat"
+
+msgid "Sundeath"
+msgstr "Sundeath"
+
+msgid "Sundeath keeps their banners the longest, since it never needed convincing."
+msgstr "Sundeath menyimpan panji-panji mereka paling lama, karena memang tidak pernah perlu diyakinkan."
+
+msgid "Sundeath's pharaoh"
+msgstr "Firaun Sundeath"
+
+msgid "{s} s"
+msgstr "{s} dtk"
+
+msgid "Take the shop"
+msgstr "Ambil tokonya"
+
+msgid "Tastyleaf"
+msgstr "Tastyleaf"
+
+msgid "Teach the heir the book"
+msgstr "Ajari pewaris soal buku"
+
+msgid "Tear up the worst contracts"
+msgstr "Sobek kontrak-kontrak terburuk"
+
+msgid "Ten portraits on the stairs"
+msgstr "Sepuluh potret di tangga"
+
+msgid "Text size"
+msgstr "Ukuran teks"
+
+msgid "That can't be done"
+msgstr "Itu tidak bisa dilakukan"
+
+msgid "That family is the baron's, and Kozaku has not forgiven them. The Blue Wozens finish it."
+msgstr "Keluarga itu keluarga sang baron, dan Kozaku belum memaafkan mereka. Blue Wozens yang menuntaskannya."
+
+msgid "That isn't a save"
+msgstr "Itu bukan simpanan"
+
+msgid "The adventurers came back, one short, with a chest. Your part was as good as they said."
+msgstr "Para petualang pulang, kurang satu, dengan sebuah peti. Bagianmu sebagus yang mereka bilang."
+
+msgid "The adventurers' rope came back. That's all that did."
+msgstr "Tali para petualang itu pulang. Cuma itu yang pulang."
+
+msgid "The angriest region is at {ire} of 100. A gift takes {n} off everywhere, and the next one costs more."
+msgstr "Wilayah paling marah ada di {ire} dari 100. Satu hadiah mengurangi {n} di mana-mana, dan yang berikutnya lebih mahal."
+
+msgid "The bad Wood Yabuca get in. The guild starts selling protection from the Wood People it sets loose itself."
+msgstr "Wood Yabuca yang jahat masuk. Gilda itu mulai menjual perlindungan dari Wood People yang dilepaskannya sendiri."
+
+msgid "The Bagarisa Brothers' successors, who sell verdicts."
+msgstr "Penerus Bagarisa Brothers, yang menjual putusan."
+
+msgid "The bandits of the Ganyrami ruins and Aldemeri call themselves Beer Balls too."
+msgstr "Para bandit di reruntuhan Ganyrami dan Aldemeri juga menyebut diri mereka Beer Balls."
+
+msgid "The berries were small and the days were long. Half your borrowers ask to be let off a little."
+msgstr "Berinya kecil dan harinya panjang. Separuh peminjammu minta sedikit keringanan."
+
+msgid "The best run houses in the four kingdoms, with a share for everyone and no secrets for sale. Mostly."
+msgstr "Rumah-rumah yang paling baik dikelola di empat kerajaan, dengan bagian untuk semua dan tanpa rahasia yang dijual. Kebanyakan."
+
+msgid "The biggest hand collections in the game, all along that road."
+msgstr "Tagihan langsung terbesar di game ini, sepanjang jalan itu."
+
+msgid "The bill so far"
+msgstr "Tagihan sejauh ini"
+
+msgid "The bill wasn't paid, and then it wasn't paid again. They took the balls, the desks and the sign over the door. Someone from the embassy is already measuring the windows."
+msgstr "Tagihannya tidak dibayar, lalu sekali lagi tidak dibayar. Mereka mengambil bola-bolanya, meja-mejanya, dan papan nama di atas pintu. Seseorang dari kedutaan sudah mengukur jendelanya."
+
+msgid "The bill wasn't paid. Forway called the debt in: {money}."
+msgstr "Tagihannya tidak dibayar. Forway menagih utangnya: {money}."
+
+msgid "The bill wasn't paid. You owe {money}. Until it's paid, Forway takes nine tenths of everything you earn. If any of it is still owed after the next council, the house is finished, and it's a final end."
+msgstr "Tagihannya tidak dibayar. Kamu berutang {money}. Sampai lunas, Forway mengambil sembilan persepuluh dari semua penghasilanmu. Kalau masih ada sisa setelah sidang berikutnya, keluarga tamat, dan itu akhir yang final."
+
+msgid "The bill: called in. You owe {money}."
+msgstr "Tagihan: ditagih. Kamu berutang {money}."
+
+msgid "The bill: settled"
+msgstr "Tagihan: lunas"
+
+msgid "The Blood and Soil groups are rivals. Lend too much to one and the other stops paying."
+msgstr "Kelompok Blood dan Soil saling bermusuhan. Kalau kamu meminjamkan terlalu banyak ke satu pihak, pihak lain berhenti membayar."
+
+msgid "The book"
+msgstr "Buku"
+
+msgid "The book or the door"
+msgstr "Buku atau pintu"
+
+msgid "The boss's road"
+msgstr "Jalan sang bos"
+
+msgid "The Bright-Reds who stayed start charging."
+msgstr "Para Merah Terang yang bertahan mulai menarik bayaran."
+
+msgid "The brothers die of old age within a year of each other. Nobody agrees on who judges next."
+msgstr "Kedua bersaudara itu mati karena usia tua dalam selang setahun. Tidak ada yang sepakat siapa yang menghakimi berikutnya."
+
+msgid "The carts are stuck between two of your offices. Forway will fix it in five years, it says, as it said five years ago."
+msgstr "Gerobak-gerobak terjebak di antara dua kantormu. Forway akan memperbaikinya dalam lima tahun, katanya, seperti yang dikatakannya lima tahun lalu."
+
+msgid "The catch: {text}"
+msgstr "Masalahnya: {text}"
+
+msgid "The chest won't close"
+msgstr "Petinya tidak bisa ditutup"
+
+msgid "The clerk collects and lends by itself now"
+msgstr "Juru tulis sekarang menagih dan meminjamkan sendiri"
+
+msgid "The clerk collects, lends again and sells extensions."
+msgstr "Juru tulis menagih, meminjamkan lagi, dan menjual perpanjangan."
+
+msgid "The clerks want a raise"
+msgstr "Para juru tulis minta naik gaji"
+
+msgid "The clock runs again"
+msgstr "Jam berjalan lagi"
+
+msgid "The clock stops"
+msgstr "Jam berhenti"
+
+msgid "The collectors say the money is at the door. The clerks say it's in the book. They've stopped having lunch together."
+msgstr "Para penagih bilang uangnya ada di pintu. Para juru tulis bilang ada di buku. Mereka sudah tidak makan siang bareng lagi."
+
+msgid "The contract with the baron goes bad. Kozaku and two others start robbing the baron's family."
+msgstr "Kontrak dengan sang baron berakhir buruk. Kozaku dan dua orang lain mulai merampok keluarga baron itu."
+
+msgid "The council of {year}"
+msgstr "Sidang tahun {year}"
+
+msgid "The desert is closed, and Forway counts you among the people who closed it. An authority signed for your exile."
+msgstr "Gurun ditutup, dan Forway menganggapmu termasuk orang yang menutupnya. Satu otoritas menandatangani pengasinganmu."
+
+msgid "The end, in 1390"
+msgstr "Akhirnya, tahun 1390"
+
+msgid "The family disappears on the road. The two brothers start with the bandits nearest home."
+msgstr "Keluarga itu menghilang di jalan. Kedua bersaudara itu mulai dari bandit yang paling dekat rumah."
+
+msgid "The family name is worth 20% more."
+msgstr "Nama keluarga bernilai 20% lebih tinggi."
+
+msgid "The family sits down with the map. There are more towns on it than chairs in the room."
+msgstr "Keluarga duduk di depan peta. Di atasnya ada lebih banyak kota daripada kursi di ruangan itu."
+
+msgid "The farm south of Forway is destroyed when a Hifuna beast explodes in it. The other franchises carry on."
+msgstr "Ladang di selatan Forway hancur saat seekor makhluk buas Hifuna meledak di dalamnya. Waralaba lainnya jalan terus."
+
+msgid "The few who are left move toward Fuhrair and turn to living long enough to see it happen."
+msgstr "Segelintir yang tersisa bergerak ke arah Fuhrair dan beralih ke urusan hidup cukup lama untuk melihatnya terjadi."
+
+msgid "The franchise model: one chef, one herbalist and ten cultivators for each farm."
+msgstr "Model waralabanya: satu koki, satu ahli herbal, dan sepuluh penanam untuk setiap ladang."
+
+msgid "The gang is now three generations of people working for one boss who no longer says why."
+msgstr "Geng itu sekarang tiga generasi orang yang bekerja untuk satu bos yang sudah tidak bilang alasannya."
+
+msgid "The guilds take Hidden Soreno's money and protection and answer to them from here on."
+msgstr "Gilda-gilda itu menerima uang dan perlindungan Hidden Soreno dan tunduk pada mereka sejak saat ini."
+
+msgid "The heir takes the chair"
+msgstr "Sang pewaris menduduki kursi"
+
+msgid "The heir took the chair, with {backer} behind the house."
+msgstr "Sang pewaris menduduki kursi, dengan {backer} di belakang keluarga."
+
+msgid "The house is lost"
+msgstr "Keluarga ini tamat"
+
+msgid "The house stands, the book is open, and there is a chair ready for the next one. Twenty-three heirs, and nobody closed the door behind them."
+msgstr "Keluarga masih berdiri, bukunya terbuka, dan ada kursi siap untuk yang berikutnya. Dua puluh tiga pewaris, dan tidak ada yang menutup pintu di belakangnya."
+
+msgid "The house stood for"
+msgstr "Keluarga bertahan selama"
+
+msgid "The king's guards refuse to hand in their bows and hold the woods around Sanbi."
+msgstr "Para pengawal raja menolak menyerahkan busur mereka dan menguasai hutan di sekitar Sanbi."
+
+msgid "The kingdoms still stand. So does the plan, and it has never been this well paid for. Nobody will write down where the money came from. You taught them that."
+msgstr "Kerajaan-kerajaan masih berdiri. Rencana itu juga, dan belum pernah didanai sebaik ini. Tidak akan ada yang mencatat dari mana uangnya datang. Kamu yang mengajari mereka itu."
+
+msgid "The largest loans in the game, and one big strike that ruins a rival."
+msgstr "Pinjaman terbesar di game ini, dan satu pukulan besar yang menghancurkan seorang saingan."
+
+msgid "The last boat sinks by itself."
+msgstr "Perahu terakhir tenggelam sendiri."
+
+msgid "The last chef takes a job with Forway."
+msgstr "Koki terakhir menerima pekerjaan di Forway."
+
+msgid "The last crew goes up and doesn't come down. Their hidden stones are still out there, and one is waiting for Kozaku."
+msgstr "Kru terakhir naik dan tidak turun lagi. Batu-batu yang mereka sembunyikan masih ada di luar sana, dan satu menunggu Kozaku."
+
+msgid "The last guides go back to showing people the way, for tips."
+msgstr "Para pemandu terakhir kembali menunjukkan jalan, demi tip."
+
+msgid "The last of the first Fallen Tree are caught or revived into debt."
+msgstr "Yang terakhir dari Fallen Tree pertama tertangkap, atau dihidupkan kembali ke dalam utang."
+
+msgid "The last of them walk into Bahyum Castle on a bad mood day."
+msgstr "Yang terakhir dari mereka masuk ke Kastil Bahyum pada hari suasana hatinya buruk."
+
+msgid "The last subgroup stops pretending to be a group."
+msgstr "Subkelompok terakhir berhenti berpura-pura jadi kelompok."
+
+msgid "The last town you lent in has a battalion in its square and a new leader in its hall. There's nobody left who can borrow, and nobody left who would."
+msgstr "Kota terakhir tempat kamu meminjamkan uang kini punya batalion di alun-alunnya dan pemimpin baru di balai kotanya. Tidak ada lagi yang sanggup meminjam, dan tidak ada lagi yang mau."
+
+msgid "The Lenders"
+msgstr "The Lenders"
+
+msgid "The letters for this language couldn't be downloaded"
+msgstr "Huruf untuk bahasa ini tidak bisa diunduh"
+
+msgid "The loan from Forway has grown past anything it was. Forway called the debt in: {money}."
+msgstr "Pinjaman dari Forway sudah membengkak melebihi apa pun sebelumnya. Forway menagih utangnya: {money}."
+
+msgid "The loan from Forway has grown past anything it was. You owe {money}. Until it's paid, Forway takes nine tenths of everything you earn. If any of it is still owed after the next council, the house is finished, and it's a final end."
+msgstr "Pinjaman dari Forway sudah membengkak melebihi apa pun sebelumnya. Kamu berutang {money}. Sampai lunas, Forway mengambil sembilan persepuluh dari semua penghasilanmu. Kalau masih ada sisa setelah sidang berikutnya, keluarga tamat, dan itu akhir yang final."
+
+msgid "The most money, if you chase it. Four in ten don't pay on the day."
+msgstr "Uang paling banyak, kalau kamu mau mengejarnya. Empat dari sepuluh tidak membayar pada harinya."
+
+msgid "The name moves toward the terms you lend on, and it decides who will back the next heir. It's worth {times} times the first one's: every loan is that much bigger. The next heir gets {next}."
+msgstr "Nama itu bergerak ke arah syarat pinjamanmu, dan menentukan siapa yang akan mendukung pewaris berikutnya. Nilainya {times} kali nama yang pertama: setiap pinjaman lebih besar sebanyak itu. Pewaris berikutnya mendapat {next}."
+
+msgid "The new game ends here."
+msgstr "Game baru ini berakhir di sini."
+
+msgid "The next heir inherits a tenth more of everything."
+msgstr "Pewaris berikutnya mewarisi sepersepuluh lebih banyak dari segalanya."
+
+msgid "The next heir inherits a tenth more."
+msgstr "Pewaris berikutnya mewarisi sepersepuluh lebih banyak."
+
+msgid "The old bandit gang is long gone after a war with its own children. The guilds that descend from it run Flatland and pick who sits in the embassy."
+msgstr "Geng bandit lama sudah lama lenyap setelah perang melawan anak-anak mereka sendiri. Gilda-gilda keturunannya memerintah Flatland dan memilih siapa yang duduk di kedutaan."
+
+msgid "The one who comes after you has opinions, and has started to say them at dinner."
+msgstr "Orang yang datang setelahmu punya pendapat, dan sudah mulai mengutarakannya saat makan malam."
+
+msgid "The only heist by the original Beer Balls: fat men in Tolerideme after beer money, caught on the spot."
+msgstr "Satu-satunya perampokan oleh Beer Balls asli: orang-orang gendut di Tolerideme yang mengincar uang bir, tertangkap di tempat."
+
+msgid "The other lender"
+msgstr "Pemberi pinjaman lain"
+
+msgid "The other lender buys a late loan"
+msgstr "Pemberi pinjaman lain membeli pinjaman yang terlambat"
+
+msgid "The palace still has a bench free. Merchants on it hear things a year early."
+msgstr "Istana masih punya satu bangku kosong. Pedagang yang duduk di situ mendengar kabar setahun lebih awal."
+
+msgid "The peak as Pussy Power, with dog tags and an insignia on the right arm."
+msgstr "Puncaknya sebagai Pussy Power, dengan kalung identitas dan insignia di lengan kanan."
+
+msgid "The pharaoh's word is absolute. A decree can cancel a batch of your loans."
+msgstr "Kata firaun itu mutlak. Satu titah bisa membatalkan sekumpulan pinjamanmu."
+
+msgid "The pharaoh's word: some of your loans never existed."
+msgstr "Kata firaun: beberapa pinjamanmu tidak pernah ada."
+
+msgid "The present day"
+msgstr "Masa kini"
+
+msgid "The press is stuck again"
+msgstr "Mesin cetaknya macet lagi"
+
+msgid "The price of everything"
+msgstr "Harga segala sesuatu"
+
+msgid "The printers can't make contracts until somebody pays for a new roller."
+msgstr "Para pencetak tidak bisa membuat kontrak sampai ada yang membayar rol baru."
+
+msgid "The Prosperity Treaty. Forway is founded, with embassies, adventurers and one currency."
+msgstr "Perjanjian Kemakmuran. Forway didirikan, dengan kedutaan, petualang, dan satu mata uang."
+
+msgid "The question of the year lands in the book"
+msgstr "Pertanyaan tahun ini masuk ke buku"
+
+msgid "The quickest money of any backer."
+msgstr "Uang tercepat dari semua pendukung."
+
+msgid "The research pays off. Some of their members are far older than they should be."
+msgstr "Penelitiannya membuahkan hasil. Beberapa anggota mereka jauh lebih tua dari yang seharusnya."
+
+msgid "The richest people in Forway, slow to act and extremely precise. Flatland's bandit guilds fold into them."
+msgstr "Orang-orang terkaya di Forway, lambat bertindak dan sangat teliti. Gilda-gilda bandit Flatland melebur ke dalam mereka."
+
+msgid "The road is mud"
+msgstr "Jalannya jadi lumpur"
+
+msgid "The shop is boarded up. The whole street saw it."
+msgstr "Tokonya dipalang. Seisi jalan melihatnya."
+
+msgid "The steward decides for you"
+msgstr "Pengurus memutuskan untukmu"
+
+msgid "The steward holds this council in {n} s."
+msgstr "Pengurus memimpin sidang ini dalam {n} dtk."
+
+msgid "The three sisters come to Tolerideme and turn it into farmland over the next sixty years."
+msgstr "Ketiga saudari itu datang ke Tolerideme dan mengubahnya menjadi lahan pertanian selama enam puluh tahun berikutnya."
+
+msgid "The towns bled dry"
+msgstr "Kota-kota yang diperas habis"
+
+msgid "The trade grants are renewed"
+msgstr "Izin dagang diperbarui"
+
+msgid "The trees walked over two of your borrowers. The guild says it wasn't on purpose."
+msgstr "Pohon-pohon menginjak dua peminjammu. Kata gildanya, itu tidak sengaja."
+
+msgid "The triangle way"
+msgstr "Cara Triangle"
+
+msgid "The trusted house"
+msgstr "Keluarga tepercaya"
+
+msgid "The uprising fails. A desert nobody can cross starves the people holding it first, and Gandew and Forway take the towers back one by one."
+msgstr "Pemberontakan itu gagal. Gurun yang tidak bisa diseberangi siapa pun lebih dulu membuat lapar orang-orang yang menguasainya, dan Gandew serta Forway merebut kembali menaranya satu per satu."
+
+msgid "The uprising won, and it pays its debts: many times over."
+msgstr "Pemberontakan itu menang, dan membayar utangnya: berkali-kali lipat."
+
+msgid "The uprising. They put out the tower fires and hold the whole Gandew region hostage: nobody crosses the desert until it separates from Forway."
+msgstr "Pemberontakan. Mereka memadamkan api menara dan menyandera seluruh wilayah Gandew: tidak ada yang menyeberangi gurun sampai wilayah itu memisahkan diri dari Forway."
+
+msgid "The uprising. Tolerideme gets its Farm Leader and its Alcohol Leader."
+msgstr "Pemberontakan. Tolerideme mendapatkan Pemimpin Tani dan Pemimpin Alkoholnya."
+
+msgid "The villages became a kingdom through the treaty, as an exchange of favors. Leaders and governor keep each other in check, and Deltacross votes by the back door."
+msgstr "Desa-desa itu menjadi kerajaan lewat perjanjian, sebagai pertukaran budi. Pemimpin dan gubernur saling mengawasi, dan Deltacross ikut memilih lewat pintu belakang."
+
+msgid "The Walking Heart stone, then every road between Forway and Sanbi."
+msgstr "Batu Walking Heart, lalu setiap jalan antara Forway dan Sanbi."
+
+msgid "The wells are low"
+msgstr "Sumur-sumur menyusut"
+
+msgid "The whole south of the map, Sundeath included, and into Forway. 2 Dark-Red and 17+ Bright-Red."
+msgstr "Seluruh selatan peta, termasuk Sundeath, sampai ke dalam Forway. 2 Merah Gelap dan 17+ Merah Terang."
+
+msgid "The wilds between Forway and Sanbi and the Lishin Ruins. The present den is not the first."
+msgstr "Alam liar antara Forway dan Sanbi serta Reruntuhan Lishin. Sarang yang sekarang bukan yang pertama."
+
+msgid "The world is as it was. Only the book is different."
+msgstr "Dunia masih seperti semula. Cuma bukunya yang berbeda."
+
+msgid "The {nth} head of {house} took the chair, with {backer} behind the house."
+msgstr "Kepala ke-{n} {house} menduduki kursi, dengan {backer} di belakang keluarga."
+
+msgid "Their best years. Every farm that burns is replaced by two."
+msgstr "Tahun-tahun terbaik mereka. Setiap ladang yang terbakar diganti dengan dua."
+
+msgid "Their best years: Flatland, Sundeath and the roads into Forway."
+msgstr "Tahun-tahun terbaik mereka: Flatland, Sundeath, dan jalan-jalan menuju Forway."
+
+msgid "Their grandchildren join the embassy, so the protection fades each generation."
+msgstr "Cucu-cucu mereka bergabung dengan kedutaan, jadi perlindungannya memudar tiap generasi."
+
+msgid "Their insignia goes up on TOP WANTED and never comes down."
+msgstr "Insignia mereka naik ke PALING DICARI dan tidak pernah turun lagi."
+
+msgid "Their peak: friends in every embassy, and officials in Forway's own ranks."
+msgstr "Puncak mereka: teman di setiap kedutaan, dan pejabat di jajaran Forway sendiri."
+
+msgid "Then it was time for a council, so the clock stopped and waited for you."
+msgstr "Lalu tiba waktunya sidang, jadi jamnya berhenti dan menunggumu."
+
+msgid "There is an office of yours in every region, and a clean page with your name on it in every embassy. Everyone owes you something. Nobody has noticed that it's everyone."
+msgstr "Ada kantormu di setiap wilayah, dan halaman bersih bertuliskan namamu di setiap kedutaan. Semua orang berutang sesuatu padamu. Tidak ada yang sadar bahwa itu benar-benar semua orang."
+
+msgid "There isn't enough. Forway will call in the rest, and take nine tenths of what you earn until it's paid."
+msgstr "Uangnya tidak cukup. Forway akan menagih sisanya, dan mengambil sembilan persepuluh penghasilanmu sampai lunas."
+
+msgid "There isn't enough. You already owe from last time, so this ends the house."
+msgstr "Uangnya tidak cukup. Kamu masih berutang dari yang lalu, jadi ini mengakhiri keluarga."
+
+msgid "These would have you, going by your name in {year}."
+msgstr "Mereka ini mau menerimamu, melihat namamu di tahun {year}."
+
+msgid "They act out of Forway, with Flatland's bandit guilds folded under them. 4 leaders and 15+ Sorenos."
+msgstr "Mereka bergerak dari Forway, dengan gilda-gilda bandit Flatland di bawah mereka. 4 pemimpin dan 15+ Soreno."
+
+msgid "They buy Flatland's bandit guilds instead of fighting them."
+msgstr "Mereka membeli gilda-gilda bandit Flatland alih-alih melawannya."
+
+msgid "They buy up your late borrowers unless you get there first."
+msgstr "Mereka memborong peminjammu yang terlambat kecuali kamu lebih dulu sampai."
+
+msgid "They call in favors you can't refuse. From about 1220 they work in the open, so everyone knows whose money you use."
+msgstr "Mereka menagih budi yang tidak bisa kamu tolak. Mulai sekitar 1220 mereka bekerja terang-terangan, jadi semua orang tahu uang siapa yang kamu pakai."
+
+msgid "They can't pay for another month."
+msgstr "Mereka tidak sanggup membayar sebulan lagi."
+
+msgid "They clear rival bandits and collect at once, across the widest area of any faction."
+msgstr "Mereka menyingkirkan bandit saingan dan langsung menagih, di wilayah terluas dari semua faksi."
+
+msgid "They distrust outsiders. Every office you open off the island costs much more."
+msgstr "Mereka tidak percaya orang luar. Setiap kantor yang kamu buka di luar pulau jauh lebih mahal."
+
+msgid "They have a quest, a map, and no money for rope. They offer you a part of whatever is at the end of it."
+msgstr "Mereka punya misi, peta, dan tidak punya uang untuk tali. Mereka menawarimu bagian dari apa pun yang ada di ujungnya."
+
+msgid "They have your secrets too, and their price keeps rising. Stop paying and they hand Forway the proof."
+msgstr "Mereka juga memegang rahasiamu, dan harga mereka terus naik. Berhenti membayar dan mereka menyerahkan buktinya ke Forway."
+
+msgid "They hit Manhia's circus caravan near Deltacross and free everyone in it, Perderhora included."
+msgstr "Mereka menyerang karavan sirkus Manhia di dekat Deltacross dan membebaskan semua orang di dalamnya, termasuk Perderhora."
+
+msgid "They hold every crossing between Endlessfog, Tastyleaf and Triangle."
+msgstr "Mereka menguasai setiap penyeberangan antara Endlessfog, Tastyleaf, dan Triangle."
+
+msgid "They leave Forway for good, or so everyone thinks."
+msgstr "Mereka meninggalkan Forway selamanya, atau begitulah kira semua orang."
+
+msgid "They punish innocent people too, and that ire is yours."
+msgstr "Mereka juga menghukum orang tak bersalah, dan kemarahan itu jadi milikmu."
+
+msgid "They reach Sundeath, where guilty until proven innocent is already the law, and find half a city that agrees with them."
+msgstr "Mereka sampai di Sundeath, tempat bersalah sampai terbukti tidak bersalah sudah menjadi hukum, dan menemukan separuh kota yang setuju dengan mereka."
+
+msgid "They register as an ordinary guild and stop being a faction."
+msgstr "Mereka mendaftar sebagai gilda biasa dan berhenti menjadi faksi."
+
+msgid "They sent a battalion"
+msgstr "Mereka mengirim satu batalion"
+
+msgid "They set the rate, and they can read your book too."
+msgstr "Mereka yang menentukan bunganya, dan mereka juga bisa membaca bukumu."
+
+msgid "They stop hiding. What they did in the dark they now do through contracts, and TOP WANTED quietly loses their insignia."
+msgstr "Mereka berhenti bersembunyi. Yang dulu dilakukan dalam gelap kini dilakukan lewat kontrak, dan PALING DICARI diam-diam kehilangan insignia mereka."
+
+msgid "They take a cut of every collection, and it grows with your success."
+msgstr "Mereka mengambil bagian dari setiap tagihan, dan bagian itu tumbuh seiring suksesmu."
+
+msgid "They take over the villages on the island too, mostly by being the only ones who answer the door."
+msgstr "Mereka juga mengambil alih desa-desa di pulau itu, terutama karena cuma mereka yang membukakan pintu."
+
+msgid "They wrote a song about you"
+msgstr "Mereka menulis lagu tentangmu"
+
+msgid "They'd never borrow from anyone your backer knows."
+msgstr "Mereka tidak akan pernah meminjam dari siapa pun yang dikenal pendukungmu."
+
+msgid "They're ignored and have no money. Everything has to come from your own pocket."
+msgstr "Mereka diabaikan dan tidak punya uang. Semuanya harus keluar dari kantongmu sendiri."
+
+msgid "They're on Forway's kill-on-sight list, so helping them raises your Forway bill."
+msgstr "Mereka ada di daftar bunuh di tempat milik Forway, jadi membantu mereka menaikkan tagihan Forway-mu."
+
+msgid "They've turned on you. The bonus is gone."
+msgstr "Mereka berbalik melawanmu. Bonusnya hilang."
+
+msgid "They've written it down, in three copies, with a very good argument on page two."
+msgstr "Mereka sudah menuliskannya, rangkap tiga, dengan alasan yang sangat bagus di halaman dua."
+
+msgid "Things snowball"
+msgstr "Seperti bola salju"
+
+msgid "This is final, but every save you made is still there."
+msgstr "Ini final, tapi semua simpananmu masih ada."
+
+msgid "This save can't be opened"
+msgstr "Simpanan ini tidak bisa dibuka"
+
+msgid "Threaten a family once and they turn on you for the rest of that generation."
+msgstr "Ancam satu keluarga sekali saja dan mereka berbalik melawanmu sepanjang sisa generasi itu."
+
+msgid "Three guilds have controlled Triangle City since the Greed Period. Forway gave up some of its power there to avoid a massacre."
+msgstr "Tiga gilda menguasai Triangle City sejak Periode Keserakahan. Forway melepaskan sebagian kekuasaannya di sana untuk menghindari pembantaian."
+
+msgid "Three nari stone caches robbed, worth tens of Sapphires. One thief bleeds on the floor and is identified."
+msgstr "Tiga gudang batu nari dirampok, senilai puluhan Sapphire. Seorang pencuri berdarah di lantai dan dikenali."
+
+msgid "Three of the four authorities have signed for your exile to Hifuna. The next signature ends the house, and it's a final end. Bring the ire under {n} in every region before the next gathering: lend fairly, forgive, or pay a bribe at the council."
+msgstr "Tiga dari empat otoritas sudah menandatangani pengasinganmu ke Hifuna. Tanda tangan berikutnya mengakhiri keluarga, dan itu akhir yang final. Turunkan kemarahan ke bawah {n} di setiap wilayah sebelum pertemuan berikutnya: pinjamkan dengan adil, hapus utang, atau bayar suap saat sidang."
+
+msgid "Three regions report the same thing in three different handwritings. People will borrow for water."
+msgstr "Tiga wilayah melaporkan hal yang sama dalam tiga tulisan tangan berbeda. Orang akan meminjam demi air."
+
+msgid "Three Sapphire adventurers swear to finish what the courtroom scientists started."
+msgstr "Tiga petualang Sapphire bersumpah menyelesaikan apa yang dimulai para ilmuwan istana."
+
+msgid "{time} went by, and the house earned {money}."
+msgstr "{time} berlalu, dan keluarga mendapat {money}."
+
+msgid "{title}: {text}"
+msgstr "{title}: {text}"
+
+msgid "Tobame"
+msgstr "Tobame"
+
+msgid "Tocame"
+msgstr "Tocame"
+
+msgid "Todame"
+msgstr "Todame"
+
+msgid "Tofame"
+msgstr "Tofame"
+
+msgid "Togame"
+msgstr "Togame"
+
+msgid "Tohame"
+msgstr "Tohame"
+
+msgid "Tojame"
+msgstr "Tojame"
+
+msgid "Tolame"
+msgstr "Tolame"
+
+msgid "Tolerideme farm villages"
+msgstr "Desa-desa pertanian Tolerideme"
+
+msgid "Tolerideme Region"
+msgstr "Wilayah Tolerideme"
+
+msgid "Tolerideme's brewers against the alcohol tax, which pays for a war against Bahyum."
+msgstr "Para pembuat bir Tolerideme melawan pajak alkohol, yang membiayai perang terhadap Bahyum."
+
+msgid "Tolerideme's new farms push into the trees. A guild forms to kill the Wood People that fight back, and it is good at it."
+msgstr "Ladang-ladang baru Tolerideme mendesak masuk ke hutan. Sebuah gilda dibentuk untuk membunuh Wood People yang melawan, dan mereka jago melakukannya."
+
+msgid "Tomame"
+msgstr "Tomame"
+
+msgid "Toname"
+msgstr "Toname"
+
+msgid "Topame"
+msgstr "Topame"
+
+msgid "Torame"
+msgstr "Torame"
+
+msgid "Tosame"
+msgstr "Tosame"
+
+msgid "Totame"
+msgstr "Totame"
+
+msgid "Town"
+msgstr "Kota"
+
+msgid "Towns are 10% quicker to borrow this year."
+msgstr "Kota-kota 10% lebih cepat meminjam tahun ini."
+
+msgid "Towns doing well"
+msgstr "Kota yang makmur"
+
+msgid "Towns grow loyal a third faster."
+msgstr "Kota-kota menjadi setia sepertiga lebih cepat."
+
+msgid "Towns grow loyal. A little ire goes away."
+msgstr "Kota-kota makin setia. Sedikit kemarahan hilang."
+
+msgid "Towns grow loyal. Thieves look too: a twentieth of your money goes missing."
+msgstr "Kota-kota makin setia. Pencuri juga melihat: seperdua puluh uangmu hilang."
+
+msgid "Towns grow very loyal."
+msgstr "Kota-kota jadi sangat setia."
+
+msgid "Towns sink into debt 15% slower."
+msgstr "Kota-kota tenggelam dalam utang 15% lebih lambat."
+
+msgid "Towns that hear them trust you, and your ire drops fast."
+msgstr "Kota-kota yang mendengar mereka memercayaimu, dan kemarahan terhadapmu turun cepat."
+
+msgid "{town} owed half of what it earns. Forway sent a battalion, and your office there is gone."
+msgstr "{town} berutang separuh dari penghasilannya. Forway mengirim batalion, dan kantormu di sana sudah tidak ada."
+
+msgid "Traditions"
+msgstr "Tradisi"
+
+msgid "Translated by AI from Deovandski's original English."
+msgstr "Diterjemahkan oleh AI dari karya asli Deovandski dalam bahasa Inggris."
+
+msgid "Triangle"
+msgstr "Triangle"
+
+msgid "Triangle City's underbelly. 3 Trianglers and 30+ Lovers."
+msgstr "Dunia gelap Triangle City. 3 Triangler dan 30+ Lover."
+
+msgid "Triangle Lovers"
+msgstr "Triangle Lovers"
+
+msgid "Tried to stay out of the treaty, and kept its own ruler and its presumption of guilt. Trades at home price in both the Freeish and Gandew regions."
+msgstr "Mencoba tidak ikut perjanjian, dan mempertahankan penguasanya sendiri serta praduga bersalahnya. Berdagang dengan harga lokal di wilayah Freeish maupun Gandew."
+
+msgid "Trust"
+msgstr "Percaya"
+
+msgid "Two gates"
+msgstr "Dua gerbang"
+
+msgid "Two pearls, please"
+msgstr "Dua Pearl, tolong"
+
+msgid "up to {n}"
+msgstr "sampai {n}"
+
+msgid "Use the quiet"
+msgstr "Manfaatkan ketenangannya"
+
+msgid "Version {version}. The world comes from HusbandOutWorld and Vraki Atlas."
+msgstr "Versi {version}. Dunianya berasal dari HusbandOutWorld dan Vraki Atlas."
+
+msgid "Vigilantes across the whole south. Guilty until proven innocent."
+msgstr "Main hakim sendiri di seluruh selatan. Bersalah sampai terbukti tidak bersalah."
+
+msgid "Village in the {region}"
+msgstr "Desa di {region}"
+
+msgid "Villagers who keep bartering."
+msgstr "Warga desa yang terus melakukan barter."
+
+msgid "Walk around it"
+msgstr "Jalan memutar saja"
+
+msgid "War chest"
+msgstr "Dana perang"
+
+msgid "Wasn't us"
+msgstr "Bukan kami"
+
+msgid "Waterfall"
+msgstr "Waterfall"
+
+msgid "We know things"
+msgstr "Kami tahu banyak hal"
+
+msgid "What did the family learn?"
+msgstr "Apa yang dipelajari keluarga?"
+
+msgid "What the heir wants"
+msgstr "Yang diinginkan sang pewaris"
+
+msgid "What's it called?"
+msgstr "Apa namanya?"
+
+msgid "When they win, every loan to them pays back many times over."
+msgstr "Saat mereka menang, setiap pinjaman untuk mereka kembali berkali-kali lipat."
+
+msgid "Where the house grows next"
+msgstr "Ke mana keluarga tumbuh berikutnya"
+
+msgid "While honest: villages near Tolerideme repay faster."
+msgstr "Selama jujur: desa-desa dekat Tolerideme melunasi lebih cepat."
+
+msgid "While you were away"
+msgstr "Selama kamu pergi"
+
+msgid "Who stands behind it, for the first thirty years?"
+msgstr "Siapa yang berdiri di belakangnya, untuk tiga puluh tahun pertama?"
+
+msgid "Who stands behind the house?"
+msgstr "Siapa yang berdiri di belakang keluarga?"
+
+msgid "Who's here in {year}"
+msgstr "Siapa di sini tahun {year}"
+
+msgid "Whole villages are born owing them. Hidden Soreno prefers to dine with them than to fight them."
+msgstr "Desa-desa lahir sudah berutang pada mereka. Hidden Soreno lebih suka makan malam dengan mereka daripada melawan mereka."
+
+msgid "Winga Beak"
+msgstr "Winga Beak"
+
+msgid "Wingarest"
+msgstr "Wingarest"
+
+msgid "Wish them luck"
+msgstr "Doakan mereka beruntung"
+
+msgid "With the deal signed they pull back from the rest of the island and keep to the city."
+msgstr "Setelah kesepakatan ditandatangani, mereka mundur dari sisa pulau dan bertahan di kota."
+
+msgid "Without Kozaku there are no Blue Wozens."
+msgstr "Tanpa Kozaku tidak ada Blue Wozens."
+
+msgid "Wood People"
+msgstr "Wood People"
+
+msgid "Wood People (the guild)"
+msgstr "Wood People (gildanya)"
+
+msgid "Word is bond"
+msgstr "Janji adalah janji"
+
+msgid "Wozefaries and Sorefaries whose families were hunted here learn the towers better than anyone."
+msgstr "Wozefaries dan Sorefaries yang keluarganya diburu di sini mengenal menara-menara itu lebih baik dari siapa pun."
+
+msgid "Write by hand"
+msgstr "Tulis tangan"
+
+msgid "You answer a letter"
+msgstr "Kamu membalas surat"
+
+msgid "You collect one loan"
+msgstr "Kamu menagih satu pinjaman"
+
+msgid "You collect several at once"
+msgstr "Kamu menagih beberapa sekaligus"
+
+msgid "You come back to a house that worked without you"
+msgstr "Kamu kembali ke keluarga yang bekerja tanpamu"
+
+msgid "You cross the desert for free, and rivals pay or stay out."
+msgstr "Kamu menyeberangi gurun gratis, dan saingan membayar atau tidak boleh masuk."
+
+msgid "You don't choose when they turn. After that, the trees sometimes flatten your own borrowers."
+msgstr "Bukan kamu yang memilih kapan mereka berubah. Setelah itu, pohon-pohon kadang menggilas peminjammu sendiri."
+
+msgid "You draw 15% less ire."
+msgstr "Kamu memancing kemarahan 15% lebih sedikit."
+
+msgid "You earn 20% more while you're away."
+msgstr "Kamu mendapat 20% lebih banyak selama kamu pergi."
+
+msgid "You forgive a loan"
+msgstr "Kamu menghapus pinjaman"
+
+msgid "You got rich slowly, and people are glad you did. In most towns where you have an office, the shops are taller than it is."
+msgstr "Kamu menjadi kaya perlahan, dan orang-orang senang karenanya. Di kebanyakan kota tempat kamu punya kantor, toko-tokonya lebih tinggi daripada kantormu."
+
+msgid "You have an office here."
+msgstr "Kamu punya kantor di sini."
+
+msgid "You hire a clerk"
+msgstr "Kamu mempekerjakan juru tulis"
+
+msgid "You knock on the door"
+msgstr "Kamu mengetuk pintu"
+
+msgid "You lend"
+msgstr "Kamu meminjamkan uang"
+
+msgid "You owe Forway"
+msgstr "Kamu berutang pada Forway"
+
+msgid "You owe {money}. It takes nine tenths of everything you earn until it's paid. If any is left after the next council, the house is finished."
+msgstr "Kamu berutang {money}. Forway mengambil sembilan persepuluh dari semua penghasilanmu sampai lunas. Kalau masih ada sisa setelah sidang berikutnya, keluarga tamat."
+
+msgid "You run a guild that lends money. It's the year {year}. Loans run for thirty days, and a day is a second."
+msgstr "Kamu menjalankan gilda yang meminjamkan uang. Sekarang tahun {year}. Pinjaman berlangsung tiga puluh hari, dan satu hari adalah satu detik."
+
+msgid "You sell another month"
+msgstr "Kamu menjual sebulan lagi"
+
+msgid "You signed for a loan of {money} from Forway. It takes {n}% of what you earn until it's paid."
+msgstr "Kamu menandatangani pinjaman {money} dari Forway. Forway mengambil {n}% dari penghasilanmu sampai lunas."
+
+msgid "You take the shop, and it's boarded up"
+msgstr "Kamu mengambil tokonya, lalu dipalang"
+
+msgid "You threatened a family, and your backers heard. They've turned on you."
+msgstr "Kamu mengancam sebuah keluarga, dan para pendukungmu mendengarnya. Mereka berbalik melawanmu."
+
+msgid "You win the case and lose the room. Ire goes up."
+msgstr "Kamu memenangkan kasusnya dan kehilangan seisi ruangan. Kemarahan naik."
+
+msgid "You're invited. It's not clear if that's because they like you or because they owe you."
+msgstr "Kamu diundang. Tidak jelas apakah karena mereka suka padamu atau karena mereka berutang padamu."
+
+msgid "Your backer only allows fair and neutral terms."
+msgstr "Pendukungmu hanya mengizinkan syarat adil dan netral."
+
+msgid "Your backer only allows fair and shark terms."
+msgstr "Pendukungmu hanya mengizinkan syarat adil dan rentenir."
+
+msgid "Your backer only allows fair terms."
+msgstr "Pendukungmu hanya mengizinkan syarat adil."
+
+msgid "Your backer only allows neutral and shark terms."
+msgstr "Pendukungmu hanya mengizinkan syarat netral dan rentenir."
+
+msgid "Your backer only allows neutral terms."
+msgstr "Pendukungmu hanya mengizinkan syarat netral."
+
+msgid "Your backer only allows shark terms."
+msgstr "Pendukungmu hanya mengizinkan syarat rentenir."
+
+msgid "Your backer's people live here, so loans are {share} bigger."
+msgstr "Orang-orang pendukungmu tinggal di sini, jadi pinjaman {share} lebih besar."
+
+msgid "Your backers are gone, and so is your place at the table."
+msgstr "Para pendukungmu sudah tidak ada, begitu juga tempatmu di meja."
+
+msgid "Your best people sometimes disappear without a trace, and a proven link to them counts as plotting."
+msgstr "Orang-orang terbaikmu kadang menghilang tanpa jejak, dan hubungan yang terbukti dengan mereka dihitung sebagai persekongkolan."
+
+msgid "Your borrowers have begun to send their children to you with their first pearl, to keep it safe."
+msgstr "Para peminjammu mulai mengirim anak-anak mereka kepadamu dengan Pearl pertama mereka, untuk disimpan dengan aman."
+
+msgid "Your friend at the embassy has a new desk, closer to the window, and to the bills."
+msgstr "Temanmu di kedutaan punya meja baru, lebih dekat ke jendela, dan ke tagihan-tagihan."
+
+msgid "Your Sanbi borrowers pay the toll too, so more of them fall behind."
+msgstr "Peminjammu di Sanbi juga membayar tol itu, jadi lebih banyak yang menunggak."

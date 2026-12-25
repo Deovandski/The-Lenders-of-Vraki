@@ -1,0 +1,2639 @@
+# The Lenders of Vraki in ไทย. Written by tools/game-i18n.ts: translate with its todo and apply.
+msgid ""
+msgstr ""
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "50+ members in subgroups, wherever Black Magina, the Blue Wozens, Hidden Soreno, the Triangle Lovers and the Wood People are."
+msgstr "สมาชิก 50+ คนในกลุ่มย่อย ในทุกที่ที่มีแบล็กมาจีนา บลูโวเซน ฮิดเดนโซเรโน ไทรแองเกิลเลิฟเวอร์ส และวูดพีเพิล"
+
+msgid "A bad year for gyut"
+msgstr "ปีที่แย่ของกยุต"
+
+msgid "A bandit leader built Flatland into the biggest village of the oasis. His gang's descendants run it through guilds, and punish anyone who talks badly about them."
+msgstr "หัวหน้าโจรคนหนึ่งสร้างแฟลตแลนด์จนเป็นหมู่บ้านใหญ่ที่สุดของโอเอซิส ลูกหลานของแก๊งปกครองมันผ่านกิลด์ต่างๆ และลงโทษทุกคนที่พูดถึงพวกเขาไม่ดี"
+
+msgid "A battalion closes an office for good"
+msgstr "กองพันปิดสำนักงานถาวร"
+
+msgid "A better office"
+msgstr "สำนักงานที่ดีขึ้น"
+
+msgid "A borrower's wedding"
+msgstr "งานแต่งของผู้กู้"
+
+msgid "A city representative wants to limit what a lender may ask. The vote is close, and the hallway is full of lenders."
+msgstr "ผู้แทนเมืองคนหนึ่งอยากจำกัดว่าเจ้าหนี้เรียกเก็บได้แค่ไหน คะแนนเสียงสูสี และทางเดินเต็มไปด้วยเจ้าหนี้"
+
+msgid "A collector with a borrowed heart went berserk. There's no office there any more."
+msgstr "คนเก็บเงินที่ยืมหัวใจมาเกิดคลุ้มคลั่ง ตรงนั้นไม่มีสำนักงานอีกแล้ว"
+
+msgid "A contract only holds if it has near equal value for both sides. A borrower has read that sentence out loud, in court, twice."
+msgstr "สัญญามีผลก็ต่อเมื่อมีมูลค่าใกล้เคียงกันสำหรับทั้งสองฝ่าย ผู้กู้คนหนึ่งอ่านประโยคนั้นออกเสียงในศาล สองรอบ"
+
+msgid "A council begins"
+msgstr "สภาเริ่มขึ้น"
+
+msgid "A cut of every crossing, with no loan needed."
+msgstr "ส่วนแบ่งจากทุกการข้าม โดยไม่ต้องปล่อยกู้"
+
+msgid "A deal is a deal"
+msgstr "ข้อตกลงก็คือข้อตกลง"
+
+msgid "A favour was called in, in the open this time."
+msgstr "มีคนมาทวงบุญคุณ คราวนี้อย่างเปิดเผย"
+
+msgid "A favour was called in. You didn't ask what for."
+msgstr "มีคนมาทวงบุญคุณ คุณไม่ได้ถามว่าเพื่ออะไร"
+
+msgid "A few loyal houses keep the name until nobody remembers what it was for."
+msgstr "สถานบริการที่ภักดีไม่กี่แห่งยังใช้ชื่อนี้ จนไม่มีใครจำได้ว่ามันเคยหมายถึงอะไร"
+
+msgid "A Forway quest shut one of the village offices down."
+msgstr "ภารกิจของฟอร์เวย์ปิดสำนักงานในหมู่บ้านไปแห่งหนึ่ง"
+
+msgid "A friend at the embassy"
+msgstr "เพื่อนที่สถานทูต"
+
+msgid "A gift for the right desk"
+msgstr "ของขวัญให้โต๊ะที่ถูกต้อง"
+
+msgid "A gift for the right desk, or money to or from Forway"
+msgstr "ของขวัญให้โต๊ะที่ถูกต้อง หรือเงินที่ให้หรือได้จากฟอร์เวย์"
+
+msgid "A handful of people own most of Forway. Everything is stable, and nothing moves. This is the seed of the corrosion that comes near the 2000s."
+msgstr "คนไม่กี่คนเป็นเจ้าของฟอร์เวย์เกือบทั้งหมด ทุกอย่างมั่นคงและไม่มีอะไรขยับ นี่คือเมล็ดพันธุ์ของการกัดกร่อนที่จะมาถึงใกล้ช่วงทศวรรษ 2000"
+
+msgid "A hidden ending."
+msgstr "ฉากจบลับ"
+
+msgid "A house in Flatland. They start buying babies out of the desert before the Flatland guilds can catch them."
+msgstr "สถานบริการแห่งหนึ่งในแฟลตแลนด์ พวกเธอเริ่มซื้อทารกออกมาจากทะเลทรายก่อนที่กิลด์แฟลตแลนด์จะจับได้"
+
+msgid "A ledger in the river"
+msgstr "สมุดบัญชีในแม่น้ำ"
+
+msgid "A lender in every market. The interest is the same everywhere, which people take for fairness."
+msgstr "มีเจ้าหนี้ในทุกตลาด ดอกเบี้ยเท่ากันทุกที่ ซึ่งผู้คนเข้าใจว่าคือความเป็นธรรม"
+
+msgid "A letter opens"
+msgstr "เปิดจดหมาย"
+
+msgid "A loan here is {money}."
+msgstr "เงินกู้ที่นี่ก้อนละ {money}"
+
+msgid "A loan is late"
+msgstr "เงินกู้ค้างชำระ"
+
+msgid "A loan is ready to collect"
+msgstr "เงินกู้พร้อมให้เก็บ"
+
+msgid "A new franchise opened its door without asking you."
+msgstr "แฟรนไชส์ใหม่เปิดประตูโดยไม่ได้ถามคุณ"
+
+msgid "A new house"
+msgstr "ตระกูลใหม่"
+
+msgid "A new office opens"
+msgstr "สำนักงานใหม่เปิด"
+
+msgid "A ninth section was added to the treaty: Forway now manages the goods nobody can live without. The small traders who sold them all need money, and they need it today."
+msgstr "มีการเพิ่มมาตราที่เก้าในสนธิสัญญา: ตอนนี้ฟอร์เวย์ดูแลสินค้าที่ไม่มีใครอยู่ได้ถ้าขาดมัน พ่อค้ารายย่อยที่เคยขายล้วนต้องการเงิน และต้องการวันนี้"
+
+msgid "A Pharaoh of Sundeath tries them under their own law. They can't prove they are innocent."
+msgstr "ฟาโรห์องค์หนึ่งของซันเดธไต่สวนพวกเขาด้วยกฎหมายของพวกเขาเอง พวกเขาพิสูจน์ไม่ได้ว่าตัวเองบริสุทธิ์"
+
+msgid "A quarter fewer borrowers miss the day for five years."
+msgstr "ผู้กู้ที่พลาดวันกำหนดน้อยลงหนึ่งในสี่เป็นเวลาห้าปี"
+
+msgid "A quarter fewer borrowers miss the day."
+msgstr "ผู้กู้ที่พลาดวันกำหนดน้อยลงหนึ่งในสี่"
+
+msgid "A quiet network of village markets where a fish still buys boots."
+msgstr "เครือข่ายเงียบๆ ของตลาดหมู่บ้านที่ปลาหนึ่งตัวยังแลกรองเท้าบูตได้"
+
+msgid "A raid goes wrong in Cruro, and Sanbi stops buying the drinks."
+msgstr "การบุกครั้งหนึ่งในครูโรพังไม่เป็นท่า และซันบีก็เลิกเลี้ยงเหล้า"
+
+msgid "A rival bought a verdict against you. Two shops are theirs now, and they've closed them."
+msgstr "คู่แข่งซื้อคำตัดสินเล่นงานคุณ ตอนนี้ร้านสองแห่งเป็นของพวกเขา และพวกเขาปิดมันไปแล้ว"
+
+msgid "A rumour about the money"
+msgstr "ข่าวลือเรื่องเงิน"
+
+msgid "A Sapphire for every Pearl you have"
+msgstr "หนึ่งแซฟไฟร์ต่อทุกเพิร์ลที่คุณมี"
+
+msgid "A school without a roof"
+msgstr "โรงเรียนที่ไม่มีหลังคา"
+
+msgid "A seat at the back"
+msgstr "ที่นั่งแถวหลัง"
+
+msgid "A second peak, larger than 273 by their own count."
+msgstr "จุดสูงสุดครั้งที่สอง มากกว่า 273 คนตามที่พวกเธอนับเอง"
+
+msgid "A share for everyone"
+msgstr "ส่วนแบ่งสำหรับทุกคน"
+
+msgid "A small bandit group on the roads between Flatland, Sundeath and Forway, flattened by adventurers."
+msgstr "กลุ่มโจรเล็กๆ บนถนนระหว่างแฟลตแลนด์ ซันเดธ และฟอร์เวย์ ถูกนักผจญภัยบดขยี้จนราบ"
+
+msgid "A small gift reached the right desk. People are less angry than they were this morning."
+msgstr "ของขวัญชิ้นเล็กไปถึงโต๊ะที่ถูกต้อง ผู้คนโกรธน้อยลงกว่าเมื่อเช้า"
+
+msgid "A small presence in Old Fuhrair, Fuhrair, Flatland and Forway. An urban legend to most people."
+msgstr "มีอยู่เล็กน้อยในโอลด์ฟูแรร์ ฟูแรร์ แฟลตแลนด์ และฟอร์เวย์ เป็นแค่ตำนานเมืองสำหรับคนส่วนใหญ่"
+
+msgid "A small profit now, and some muttering."
+msgstr "กำไรนิดหน่อยตอนนี้ กับเสียงบ่นพึมพำ"
+
+msgid "A splinter group that got sick of Red Winga's BS and runs the houses itself."
+msgstr "กลุ่มที่แยกตัวออกมาเพราะเบื่อเรื่องห่าเหวของเรดวิงกา และบริหารสถานบริการเอง"
+
+msgid "A super guild of women adventurers who look out for other women and children. 273 members at their peak, 50+ now."
+msgstr "ซูเปอร์กิลด์ของนักผจญภัยหญิงที่คอยดูแลผู้หญิงและเด็กคนอื่นๆ มีสมาชิก 273 คนตอนรุ่งเรืองที่สุด ตอนนี้ 50+"
+
+msgid "A teacher in Freeish reads the treaty out loud in a market. Few people there have heard it before."
+msgstr "ครูคนหนึ่งในฟรีอิชอ่านสนธิสัญญาออกเสียงกลางตลาด คนที่นั่นน้อยคนเคยได้ยินมาก่อน"
+
+msgid "A Tolerideme brewery buys the name. Robbing people as a Beer Ball is now a trademark problem, and Forway takes those seriously."
+msgstr "โรงเบียร์แห่งหนึ่งในโทเลอริดีมซื้อชื่อนี้ไป การปล้นคนในนามเบียร์บอลส์กลายเป็นปัญหาเครื่องหมายการค้า และฟอร์เวย์เอาจริงกับเรื่องแบบนั้น"
+
+msgid "A traveller asks what happened to the towns you lend in. The office is very nice, the traveller says. It's the rest."
+msgstr "นักเดินทางคนหนึ่งถามว่าเกิดอะไรขึ้นกับเมืองที่คุณปล่อยกู้ สำนักงานสวยมาก นักเดินทางว่า แต่ที่เหลือนี่สิ"
+
+msgid "A usual loan"
+msgstr "เงินกู้ทั่วไป"
+
+msgid "A warning, or Forway calls the debt in"
+msgstr "คำเตือน หรือฟอร์เวย์เรียกหนี้"
+
+msgid "A widow brings a paper your grandfather signed. The debt was paid twice, by mistake."
+msgstr "หญิงม่ายคนหนึ่งนำกระดาษที่ปู่ของคุณลงนามมา หนี้ก้อนนั้นถูกจ่ายไปสองครั้งโดยผิดพลาด"
+
+msgid "Achievement: {name}"
+msgstr "ความสำเร็จ: {name}"
+
+msgid "Achievements"
+msgstr "ความสำเร็จ"
+
+msgid "Achievements: {n} of {all}"
+msgstr "ความสำเร็จ: {n} จาก {all}"
+
+msgid "Active in the year Sinoi the Fisherman is set in."
+msgstr "เคลื่อนไหวอยู่ในปีที่เรื่อง Sinoi the Fisherman เกิดขึ้น"
+
+msgid "Adventurers at the door"
+msgstr "นักผจญภัยที่หน้าประตู"
+
+msgid "Adventurers broken by revival fees walk out and set up in Totame."
+msgstr "นักผจญภัยที่ล้มละลายเพราะค่าชุบชีวิตเดินออกมาแล้วตั้งหลักในโททาเม"
+
+msgid "Adventurers flatten the village, the first big win of their trade, which would explain why they still gloat about it."
+msgstr "นักผจญภัยบดขยี้หมู่บ้านจนราบ เป็นชัยชนะใหญ่ครั้งแรกของอาชีพนี้ ซึ่งคงอธิบายได้ว่าทำไมพวกเขายังคุยโวเรื่องนี้อยู่"
+
+msgid "All right"
+msgstr "โอเค"
+
+msgid "Almost every loan is repaid on time, so income while you're away is the best in the game. It jumps when the sisters arrive."
+msgstr "เงินกู้แทบทุกก้อนคืนตรงเวลา รายได้ตอนคุณไม่อยู่จึงดีที่สุดในเกม และจะพุ่งขึ้นเมื่อสามพี่น้องมาถึง"
+
+msgid "An achievement"
+msgstr "ความสำเร็จ"
+
+msgid "An auditor with a small notebook"
+msgstr "ผู้ตรวจบัญชีกับสมุดจดเล่มเล็ก"
+
+msgid "An authority signed for your exile to Hifuna. That makes {n} of {need}."
+msgstr "ผู้มีอำนาจคนหนึ่งลงนามเนรเทศคุณไปฮิฟูนา ตอนนี้มี {n} จาก {need} แล้ว"
+
+msgid "An authority took its signature back. {n} left on the paper for your exile."
+msgstr "ผู้มีอำนาจคนหนึ่งถอนลายเซ็นคืน บนกระดาษเนรเทศคุณเหลืออยู่ {n}"
+
+msgid "An office in {town}"
+msgstr "สำนักงานใน{town}"
+
+msgid "An office opened in {town}."
+msgstr "สำนักงานเปิดแล้วใน{town}"
+
+msgid "An old contract"
+msgstr "สัญญาเก่า"
+
+msgid "An old name"
+msgstr "ชื่อเก่าแก่"
+
+msgid "Another lender"
+msgstr "เจ้าหนี้รายอื่น"
+
+msgid "Another lender's book washed up. It lists everybody who can't say no."
+msgstr "สมุดของเจ้าหนี้อีกรายถูกน้ำพัดมา ในนั้นมีรายชื่อทุกคนที่ปฏิเสธไม่เป็น"
+
+msgid "Another month"
+msgstr "อีกหนึ่งเดือน"
+
+msgid "Another page, or a card opens"
+msgstr "เปิดหน้าอื่นหรือการ์ด"
+
+msgid "Any button that has no sound of its own"
+msgstr "ปุ่มใดๆ ที่ไม่มีเสียงของตัวเอง"
+
+msgid "Arukia is working inside Sanbi Castle for them."
+msgstr "อารุเกียทำงานให้พวกเธออยู่ในปราสาทซันบี"
+
+msgid "At every gathering, in Paulin, there's a small question for the house. It waits here until the next one."
+msgstr "ทุกการประชุมในเดือนเปาลิน จะมีคำถามเล็กๆ สำหรับตระกูล มันรออยู่ที่นี่จนถึงครั้งถัดไป"
+
+msgid "At half of what the town earns, Forway sends a battalion and your office is gone. Lend on fairer terms until this falls."
+msgstr "เมื่อถึงครึ่งหนึ่งของรายได้เมือง ฟอร์เวย์จะส่งกองพันมาและสำนักงานของคุณจะหายไป ปล่อยกู้ด้วยเงื่อนไขที่เป็นธรรมขึ้นจนกว่าจะลดลง"
+
+msgid "At its widest. Forway fines them, and they pay the fine in fish."
+msgstr "แผ่กว้างที่สุด ฟอร์เวย์ปรับพวกเขา และพวกเขาจ่ายค่าปรับเป็นปลา"
+
+msgid "At its worst, with adventurers after its head."
+msgstr "ช่วงที่เลวร้ายที่สุด มีนักผจญภัยตามล่าหัว"
+
+msgid "At their peak, with one runner in three coming back."
+msgstr "ช่วงรุ่งเรืองที่สุด โดยมีคนส่งของกลับมาหนึ่งในสาม"
+
+msgid "At their widest, and starting to hang the wrong people faster than the right ones."
+msgstr "แผ่กว้างที่สุด และเริ่มแขวนคอผิดคนเร็วกว่าแขวนคอถูกคน"
+
+msgid "Back"
+msgstr "ย้อนกลับ"
+
+msgid "Back the clerks"
+msgstr "เข้าข้างเสมียน"
+
+msgid "Back the collectors"
+msgstr "เข้าข้างคนเก็บเงิน"
+
+msgid "Back to the title"
+msgstr "กลับหน้าแรก"
+
+msgid "Back to work"
+msgstr "กลับไปทำงาน"
+
+msgid "Badge check"
+msgstr "ตรวจบัตรประจำตัว"
+
+msgid "Badges are rarely shown, and most contracts are made outside the official system, so you enforce them yourself. Bandits and locals live side by side."
+msgstr "แทบไม่มีใครแสดงบัตรประจำตัว และสัญญาส่วนใหญ่ทำกันนอกระบบทางการ คุณจึงต้องบังคับใช้เอง โจรกับชาวบ้านอยู่เคียงข้างกัน"
+
+msgid "Bahyum Castle hits one of its biggest Furious moods, and Tolerideme goes to war with it. The oligarchy taxes alcohol to pay for the war."
+msgstr "ปราสาทบาฮยุมเข้าสู่อารมณ์ “เดือดดาล” ครั้งใหญ่ที่สุดครั้งหนึ่ง และโทเลอริดีมทำสงครามกับมัน คณาธิปไตยเก็บภาษีแอลกอฮอล์มาจ่ายสงคราม"
+
+msgid "Barter is banned. Forway fines you when it finds out."
+msgstr "การแลกเปลี่ยนสิ่งของเป็นเรื่องต้องห้าม ฟอร์เวย์จะปรับคุณเมื่อรู้เข้า"
+
+msgid "Be counted first"
+msgstr "ให้นับเป็นคนแรก"
+
+msgid "Behind the house"
+msgstr "เบื้องหลังตระกูล"
+
+msgid "Better office ({level})"
+msgstr "สำนักงานที่ดีขึ้น ({level})"
+
+msgid "Blood"
+msgstr "บลัด"
+
+msgid "Blood's hunters, who answer Forway with animal guts."
+msgstr "นักล่าของบลัด ผู้ตอบฟอร์เวย์ด้วยไส้สัตว์"
+
+msgid "Boarded up. Somebody else may open here {when}."
+msgstr "ตอกไม้ปิดแล้ว อาจมีคนอื่นมาเปิดที่นี่{when}"
+
+msgid "Boarded windows"
+msgstr "หน้าต่างตอกไม้ปิด"
+
+msgid "Book"
+msgstr "สมุด"
+
+msgid "Borrow {money} from Forway"
+msgstr "กู้ {money} จากฟอร์เวย์"
+
+msgid "Borrow {money} from Forway to pay Forway"
+msgstr "กู้ {money} จากฟอร์เวย์มาจ่ายฟอร์เวย์"
+
+msgid "Borrowers"
+msgstr "ผู้กู้"
+
+msgid "Borrowers under their watch never flee, and their shops grow faster."
+msgstr "ผู้กู้ที่พวกเธอดูแลไม่เคยหนี และร้านของพวกเขาโตเร็วขึ้น"
+
+msgid "Borrowers with no balls can repay in goods, so few ever default."
+msgstr "ผู้กู้ที่ไม่มีบอลจ่ายคืนเป็นสินค้าได้ จึงแทบไม่มีใครเบี้ยว"
+
+msgid "Brewers begin hiding barrels from the tax."
+msgstr "คนต้มเหล้าเริ่มซ่อนถังจากภาษี"
+
+msgid "Brick it up and hire a guard"
+msgstr "ก่ออิฐปิดแล้วจ้างยาม"
+
+msgid "Bring a gift"
+msgstr "เอาของขวัญไป"
+
+msgid "Bring the contract"
+msgstr "เอาสัญญาไป"
+
+msgid "Buy a round and sing along"
+msgstr "เลี้ยงเหล้าหนึ่งรอบแล้วร้องตาม"
+
+msgid "Buy adventurers' revival debts and charge them less than Forway does."
+msgstr "ซื้อหนี้ค่าชุบชีวิตของนักผจญภัย แล้วคิดถูกกว่าฟอร์เวย์"
+
+msgid "Buy lunch for the hallway"
+msgstr "เลี้ยงข้าวเที่ยงคนทั้งทางเดิน"
+
+msgid "Buy the seat"
+msgstr "ซื้อที่นั่ง"
+
+msgid "Buy their empty shops"
+msgstr "ซื้อร้านร้างของพวกเขา"
+
+msgid "by itself"
+msgstr "อัตโนมัติ"
+
+msgid "By now a handful of people own most of Forway, and you are one of them. Its bill still comes every five years. You take it off what it owes you, and send back the change."
+msgstr "ถึงตอนนี้คนไม่กี่คนเป็นเจ้าของฟอร์เวย์เกือบทั้งหมด และคุณเป็นหนึ่งในนั้น บิลของมันยังมาทุกห้าปี คุณหักมันจากหนี้ที่มันติดคุณ แล้วส่งเงินทอนกลับไป"
+
+msgid "By now at the latest, someone has known one of their crew for about twenty years in 1039."
+msgstr "อย่างช้าที่สุดก็ตั้งแต่ช่วงนี้ เพราะในปี 1039 มีคนที่รู้จักหนึ่งในทีมของพวกเขามาราวยี่สิบปีแล้ว"
+
+msgid "By sea"
+msgstr "ทางทะเล"
+
+msgid "by you"
+msgstr "โดยคุณ"
+
+msgid "Centuries of nothing changing make one nation under Forway sound reasonable for the first time."
+msgstr "หลายศตวรรษที่ไม่มีอะไรเปลี่ยนทำให้ชาติเดียวใต้ฟอร์เวย์ฟังดูสมเหตุสมผลเป็นครั้งแรก"
+
+msgid "Cheap rent"
+msgstr "ค่าเช่าถูก"
+
+msgid "Choose"
+msgstr "เลือก"
+
+msgid "Chosen"
+msgstr "เลือกแล้ว"
+
+msgid "City in the {region}"
+msgstr "เมืองใน{region}"
+
+msgid "City in the {region}, {people} people"
+msgstr "เมืองใน{region} ประชากร {people} คน"
+
+msgid "Clear roads"
+msgstr "ถนนโล่ง"
+
+msgid "Clerks cost a third less, and keep less for themselves."
+msgstr "ค่าจ้างเสมียนถูกลงหนึ่งในสาม และเสมียนเก็บเข้ากระเป๋าตัวเองน้อยลง"
+
+msgid "Close"
+msgstr "ปิด"
+
+msgid "Collect {n}"
+msgid_plural "Collect {n}"
+msgstr[0] "เก็บเงิน {n}"
+
+msgid "Collect {n} and lend again"
+msgid_plural "Collect {n} and lend again"
+msgstr[0] "เก็บเงิน {n} แล้วปล่อยกู้ต่อ"
+
+msgid "Collecting by hand brings in far more, and rumors about you spread slowly."
+msgstr "การเก็บเงินด้วยมือได้มากกว่ามาก และข่าวลือเรื่องคุณแพร่ช้า"
+
+msgid "Collectors with a stone never fail."
+msgstr "คนเก็บเงินที่มีหินไม่เคยพลาด"
+
+msgid "Congratulate the friend properly"
+msgstr "แสดงความยินดีกับเพื่อนให้สมเกียรติ"
+
+msgid "Copied"
+msgstr "คัดลอกแล้ว"
+
+msgid "Copy"
+msgstr "คัดลอก"
+
+msgid "Copy this text to the other device and open it there. Nothing is sent anywhere by the game."
+msgstr "คัดลอกข้อความนี้ไปอีกเครื่องแล้วเปิดที่นั่น เกมไม่ส่งอะไรไปที่ไหนทั้งนั้น"
+
+msgid "Copycats also collect from your borrowers."
+msgstr "พวกเลียนแบบก็เก็บเงินจากผู้กู้ของคุณด้วย"
+
+msgid "Costs a fifth of last year's earnings. Loans are 15% bigger for five years."
+msgstr "เสียหนึ่งในห้าของรายได้ปีที่แล้ว เงินกู้ก้อนใหญ่ขึ้น 15% เป็นเวลาห้าปี"
+
+msgid "Costs a fifth of your money. Offices open at half the price for five years."
+msgstr "เสียเงินหนึ่งในห้าของคุณ เปิดสำนักงานได้ครึ่งราคาเป็นเวลาห้าปี"
+
+msgid "Costs a little. Towns grow more loyal."
+msgstr "เสียเงินเล็กน้อย เมืองต่างๆ ภักดีขึ้น"
+
+msgid "Costs a tenth of last year's earnings. Every town grows more loyal."
+msgstr "เสียหนึ่งในสิบของรายได้ปีที่แล้ว ทุกเมืองภักดีขึ้น"
+
+msgid "Costs a tenth of last year's earnings. Forway's bill is a fifth smaller for five years."
+msgstr "เสียหนึ่งในสิบของรายได้ปีที่แล้ว บิลของฟอร์เวย์เล็กลงหนึ่งในห้าเป็นเวลาห้าปี"
+
+msgid "Costs a tenth of last year's earnings. Loans are a fifth bigger for two years."
+msgstr "เสียหนึ่งในสิบของรายได้ปีที่แล้ว เงินกู้ก้อนใหญ่ขึ้นหนึ่งในห้าเป็นเวลาสองปี"
+
+msgid "Costs a tenth of last year's earnings. Offices are 30% cheaper to open for three years."
+msgstr "เสียหนึ่งในสิบของรายได้ปีที่แล้ว เปิดสำนักงานถูกลง 30% เป็นเวลาสามปี"
+
+msgid "Costs a tenth of last year's earnings. Offices open 25% cheaper for two years."
+msgstr "เสียหนึ่งในสิบของรายได้ปีที่แล้ว เปิดสำนักงานถูกลง 25% เป็นเวลาสองปี"
+
+msgid "Costs a tenth of last year's earnings. The vote fails."
+msgstr "เสียหนึ่งในสิบของรายได้ปีที่แล้ว ข้อเสนอโหวตไม่ผ่าน"
+
+msgid "Costs a tenth of your money. Ire falls everywhere."
+msgstr "เสียเงินหนึ่งในสิบของคุณ ความโกรธลดลงทุกที่"
+
+msgid "Costs a tenth of your money. Towns climb far out of debt."
+msgstr "เสียเงินหนึ่งในสิบของคุณ เมืองต่างๆ ไต่ขึ้นจากหนี้ได้มาก"
+
+msgid "Costs a tenth of your money. Two in five come back rich, with three times that."
+msgstr "เสียเงินหนึ่งในสิบของคุณ สองในห้าครั้งพวกเขากลับมารวย พร้อมเงินสามเท่าของที่จ่ายไป"
+
+msgid "Costs a twentieth of last year's earnings."
+msgstr "เสียหนึ่งในยี่สิบของรายได้ปีที่แล้ว"
+
+msgid "Costs a twentieth of last year's earnings. Fewer borrowers miss the day for two years."
+msgstr "เสียหนึ่งในยี่สิบของรายได้ปีที่แล้ว ผู้กู้ที่พลาดวันกำหนดน้อยลงเป็นเวลาสองปี"
+
+msgid "Costs a twentieth of last year's earnings. Forway's next bill is a tenth smaller."
+msgstr "เสียหนึ่งในยี่สิบของรายได้ปีที่แล้ว บิลถัดไปของฟอร์เวย์เล็กลงหนึ่งในสิบ"
+
+msgid "Costs a twentieth of last year's earnings. Ire falls."
+msgstr "เสียหนึ่งในยี่สิบของรายได้ปีที่แล้ว ความโกรธลดลง"
+
+msgid "Costs a twentieth of last year's earnings. Word gets around, the good kind."
+msgstr "เสียหนึ่งในยี่สิบของรายได้ปีที่แล้ว ข่าวแพร่ออกไป แบบดีๆ"
+
+msgid "Council in {time}"
+msgstr "สภาในอีก {time}"
+
+msgid "Courtesans in Forway pool their money and their clients' secrets to stop being robbed by the houses they work for."
+msgstr "หญิงคณิกาในฟอร์เวย์รวมเงินและความลับของลูกค้าเข้าด้วยกัน เพื่อหยุดไม่ให้สถานบริการที่พวกเธอทำงานอยู่ปล้นพวกเธอ"
+
+msgid "Courts begin to void contracts without near equal value. Business shrinks to one rich family."
+msgstr "ศาลเริ่มยกเลิกสัญญาที่มูลค่าไม่ใกล้เคียงกัน ธุรกิจหดเหลือตระกูลรวยตระกูลเดียว"
+
+msgid "Cruros came up from the swamp and shut two shops that owed you."
+msgstr "พวกครูโรขึ้นมาจากหนองน้ำและปิดร้านสองแห่งที่เป็นหนี้คุณ"
+
+msgid "Cruros never borrow from you, and raid your Sanbi offices."
+msgstr "พวกครูโรไม่มีวันกู้จากคุณ และบุกปล้นสำนักงานของคุณในซันบี"
+
+msgid "Cruros who charge to cross their swamp."
+msgstr "พวกครูโรที่เก็บค่าผ่านหนองน้ำของตัวเอง"
+
+msgid "{date}. {nth} generation, {money}."
+msgstr "{date} รุ่นที่ {n}, {money}"
+
+msgid "Days a second. A normal game always runs at 1."
+msgstr "จำนวนวันต่อวินาที เกมปกติเดินที่ 1 เสมอ"
+
+msgid "Debt"
+msgstr "หนี้"
+
+msgid "Deep pockets"
+msgstr "กระเป๋าหนัก"
+
+msgid "Deeper in the towns we have"
+msgstr "ลงลึกในเมืองที่เรามี"
+
+msgid "Delete"
+msgstr "ลบ"
+
+msgid "Delete this save?"
+msgstr "ลบเซฟนี้ไหม?"
+
+msgid "Deltacross trails, the Ganyrami ruins, Aldemeri down to the upper part of Triangle's island, the sea to Endlessfog, and Tastyleaf."
+msgstr "เส้นทางเดลตาครอส ซากปรักหักพังแกนีรามี อัลเดเมรีลงไปถึงส่วนบนของเกาะไทรแองเกิล ทะเลไปจนถึงเอนด์เลสฟอก และเทสตีลีฟ"
+
+msgid "Desert guides who hold the Sunpathing Towers, then try to force the Gandew region to separate from Forway."
+msgstr "คนนำทางทะเลทรายที่ครองหอคอยซันพาทธิง แล้วพยายามบีบให้ภูมิภาคแกนดิวแยกตัวจากฟอร์เวย์"
+
+msgid "Dev Mode: off"
+msgstr "โหมดนักพัฒนา: ปิด"
+
+msgid "Dev Mode: on"
+msgstr "โหมดนักพัฒนา: เปิด"
+
+msgid "Don't pay"
+msgstr "ไม่จ่าย"
+
+msgid "Don't pay Forway?"
+msgstr "ไม่จ่ายฟอร์เวย์?"
+
+msgid "Down the road"
+msgstr "ตามถนนไป"
+
+msgid "Dry it and read it"
+msgstr "ตากให้แห้งแล้วอ่าน"
+
+msgid "Due at the council {when} ({real}). It's a tenth of what you earn in a kingdom, a fifth in a city and 15% in a village, and more where people are angry."
+msgstr "ครบกำหนดที่สภา{when} ({real}) คือหนึ่งในสิบของรายได้คุณในอาณาจักร หนึ่งในห้าในเมือง และ 15% ในหมู่บ้าน และมากกว่านั้นในที่ที่ผู้คนโกรธ"
+
+msgid "Due {when}."
+msgstr "ครบกำหนด{when}"
+
+msgid "Each house pays you steadily and never defaults."
+msgstr "สถานบริการแต่ละแห่งจ่ายคุณสม่ำเสมอและไม่เคยเบี้ยว"
+
+msgid "Each one goes berserk sooner or later, and costs you the office."
+msgstr "แต่ละคนจะคลุ้มคลั่งไม่ช้าก็เร็ว และทำให้คุณเสียสำนักงานไป"
+
+msgid "Each village you lend in adds a small bonus to all the others. Many small loans beat a few big ones."
+msgstr "แต่ละหมู่บ้านที่คุณปล่อยกู้จะเพิ่มโบนัสเล็กๆ ให้หมู่บ้านอื่นทั้งหมด เงินกู้ก้อนเล็กหลายก้อนชนะก้อนใหญ่ไม่กี่ก้อน"
+
+msgid "Earned"
+msgstr "หาเงินได้"
+
+msgid "Earned since the first book"
+msgstr "หาเงินได้ตั้งแต่สมุดเล่มแรก"
+
+msgid "Endlessfog smugglers in leaky boats."
+msgstr "คนลักลอบขนของแห่งเอนด์เลสฟอกในเรือรั่วๆ"
+
+msgid "Endlessfog's boats start selling the same goods without the tax."
+msgstr "เรือของเอนด์เลสฟอกเริ่มขายสินค้าเดียวกันแบบไม่มีภาษี"
+
+msgid "Even with every loan called back, there isn't enough for that. The name ends here."
+msgstr "ต่อให้เรียกเงินกู้คืนทุกก้อน ก็ยังไม่พอ ชื่อนี้จบลงตรงนี้"
+
+msgid "Every five years Forway hands out who may sell what. A signature in the right place would help your borrowers."
+msgstr "ทุกห้าปีฟอร์เวย์จะแจกสิทธิ์ว่าใครขายอะไรได้ ลายเซ็นถูกที่ถูกทางจะช่วยผู้กู้ของคุณได้"
+
+msgid "Every loan is 15% bigger."
+msgstr "เงินกู้ทุกก้อนใหญ่ขึ้น 15%"
+
+msgid "Every new level brings another borrower and bigger loans."
+msgstr "ทุกระดับใหม่เพิ่มผู้กู้อีกหนึ่งคนและเงินกู้ก้อนใหญ่ขึ้น"
+
+msgid "Every time you say a number, the auditor writes down two."
+msgstr "ทุกครั้งที่คุณพูดตัวเลขหนึ่งตัว ผู้ตรวจบัญชีจดสองตัว"
+
+msgid "Every village counts"
+msgstr "ทุกหมู่บ้านมีค่า"
+
+msgid "Every village has balls by now. The last market is in the Ganyrami ruins."
+msgstr "ถึงตอนนี้ทุกหมู่บ้านมีบอลใช้แล้ว ตลาดสุดท้ายอยู่ในซากปรักหักพังแกนีรามี"
+
+msgid "Everyone at the gathering agrees that nothing happened. They discuss it for four days."
+msgstr "ทุกคนในการประชุมเห็นพ้องกันว่าไม่มีอะไรเกิดขึ้น พวกเขาถกเรื่องนี้กันสี่วัน"
+
+msgid "Everyone gets a share, so no house ever pays big. Raise a rate and they all leave."
+msgstr "ทุกคนได้ส่วนแบ่ง จึงไม่มีที่ไหนจ่ายก้อนโต ขึ้นอัตราเมื่อไร พวกเขาไปกันหมด"
+
+msgid "Everyone owes you"
+msgstr "ทุกคนเป็นหนี้คุณ"
+
+msgid "Everything costs one pearl more than last year, and everyone has decided it's the lenders."
+msgstr "ทุกอย่างแพงกว่าปีที่แล้วหนึ่งเพิร์ล และทุกคนสรุปแล้วว่าเป็นเพราะเจ้าหนี้"
+
+msgid "Ex-adventurers angry at Forway's revival fees. After a revival, Forway takes 50% of quest profits until the debt is paid."
+msgstr "อดีตนักผจญภัยที่โกรธค่าชุบชีวิตของฟอร์เวย์ หลังการชุบชีวิต ฟอร์เวย์หักกำไรจากภารกิจ 50% จนกว่าหนี้จะหมด"
+
+msgid "Exile to Hifuna"
+msgstr "เนรเทศไปฮิฟูนา"
+
+msgid "Extended {n} time."
+msgid_plural "Extended {n} times."
+msgstr[0] "ต่อเวลาแล้ว {n} ครั้ง"
+
+msgid "Factions"
+msgstr "กลุ่ม"
+
+msgid "Fair"
+msgstr "เป็นธรรม"
+
+msgid "Fair loan"
+msgstr "เงินกู้เป็นธรรม"
+
+msgid "\"Fair-work and fair-pay\". The price stated is the price, and a promise is kept to the day. The three sisters transform farming around 750 to 810 A.G."
+msgstr "“งานเป็นธรรม ค่าจ้างเป็นธรรม” ราคาที่บอกคือราคานั้น และคำสัญญารักษาตรงตามวัน สามพี่น้องพลิกโฉมการเกษตรในช่วงราว 750 ถึง 810 A.G."
+
+msgid "Families with no pearls left to dive for start sinking Cruro baskets."
+msgstr "ครอบครัวที่ไม่เหลือเพิร์ลให้ดำงมเริ่มจมตะกร้าของพวกครูโร"
+
+msgid "Famous across the four kingdoms, and honest. A fair faction for the middle centuries."
+msgstr "มีชื่อเสียงทั่วทั้งสี่อาณาจักร และซื่อสัตย์ กลุ่มที่เป็นธรรมของช่วงศตวรรษกลางๆ"
+
+msgid "Fast start"
+msgstr "เริ่มต้นไว"
+
+msgid "Fight it"
+msgstr "สู้คดี"
+
+msgid "File it"
+msgstr "เก็บเข้าแฟ้ม"
+
+msgid "Find the singer"
+msgstr "ตามหาคนร้อง"
+
+msgid "Five thousand pearls"
+msgstr "ห้าพันเพิร์ล"
+
+msgid "Five years in the book, and {money} earned. The clock waits for you."
+msgstr "ห้าปีในสมุด หาเงินได้ {money} นาฬิการอคุณอยู่"
+
+msgid "Flatland bandit families"
+msgstr "ตระกูลโจรแห่งแฟลตแลนด์"
+
+msgid "Flatland's bandit guilds"
+msgstr "กิลด์โจรของแฟลตแลนด์"
+
+msgid "Folded under Hidden Soreno."
+msgstr "เข้าไปอยู่ใต้ฮิดเดนโซเรโน"
+
+msgid "Forget about it"
+msgstr "ช่างมันเถอะ"
+
+msgid "Forgive it"
+msgstr "ยกหนี้ให้"
+
+msgid "Forgive twenty loans."
+msgstr "ยกหนี้ให้ยี่สิบก้อน"
+
+msgid "Forgiven. People will talk about it."
+msgstr "ยกหนี้ให้แล้ว ผู้คนจะพูดถึงเรื่องนี้"
+
+msgid "Forway agrees to pay Cruro directly, and the tribes argue about the money until the toll falls apart."
+msgstr "ฟอร์เวย์ตกลงจ่ายครูโรโดยตรง และเผ่าต่างๆ เถียงกันเรื่องเงินจนการเก็บค่าผ่านทางล่มสลาย"
+
+msgid "Forway asks Blood for a governor and gets a bucket over the embassy."
+msgstr "ฟอร์เวย์ขอให้บลัดมีผู้ว่าการ แล้วก็ได้ถังไส้สัตว์ราดสถานทูต"
+
+msgid "Forway borrowed {money} from you. It asked you not to mention it."
+msgstr "ฟอร์เวย์กู้เงิน {money} จากคุณ และขอให้คุณอย่าพูดถึงมัน"
+
+msgid "Forway builds lighthouses along the coast and the boats lose the dark."
+msgstr "ฟอร์เวย์สร้างประภาคารตลอดชายฝั่ง และเรือเหล่านั้นก็เสียความมืดไป"
+
+msgid "Forway burns out the first den. A new one is up before the year ends."
+msgstr "ฟอร์เวย์เผารังแรกจนวอด รังใหม่ตั้งขึ้นก่อนสิ้นปี"
+
+msgid "Forway burns the den again, properly this time. Kozaku digs a new one in twenty years, because Kozaku has time."
+msgstr "ฟอร์เวย์เผารังอีกครั้ง คราวนี้เผาอย่างจริงจัง โคซากุขุดรังใหม่ในยี่สิบปี เพราะโคซากุมีเวลา"
+
+msgid "Forway called the debt in"
+msgstr "ฟอร์เวย์เรียกหนี้คืนแล้ว"
+
+msgid "Forway calls in the debt"
+msgstr "ฟอร์เวย์เรียกหนี้"
+
+msgid "Forway calls it in"
+msgstr "ฟอร์เวย์เรียกคืน"
+
+msgid "Forway can't collect from you in Blood."
+msgstr "ฟอร์เวย์เก็บเงินจากคุณในบลัดไม่ได้"
+
+msgid "Forway counts badges this month. Somebody at the embassy asks if you'd like to be counted last."
+msgstr "เดือนนี้ฟอร์เวย์นับบัตรประจำตัว มีคนที่สถานทูตถามว่าคุณอยากถูกนับเป็นคนสุดท้ายไหม"
+
+msgid "Forway found your cellar full of boots, fish and one goat. Barter is banned, and the fine is in balls."
+msgstr "ฟอร์เวย์เจอห้องใต้ดินของคุณเต็มไปด้วยรองเท้าบูต ปลา และแพะหนึ่งตัว การแลกเปลี่ยนสิ่งของเป็นเรื่องต้องห้าม และค่าปรับต้องจ่ายเป็นบอล"
+
+msgid "Forway gives up on precise killings and signs the special deal: a weaker embassy, with a room for the Lovers."
+msgstr "ฟอร์เวย์เลิกลอบสังหารแบบเจาะจง แล้วลงนามในข้อตกลงพิเศษ: สถานทูตที่อ่อนอำนาจกว่า พร้อมห้องหนึ่งห้องสำหรับเลิฟเวอร์"
+
+msgid "Forway is paid"
+msgstr "จ่ายให้ฟอร์เวย์แล้ว"
+
+msgid "Forway needs money, and it would rather ask you than its citizens."
+msgstr "ฟอร์เวย์ต้องการเงิน และขอจากคุณดีกว่าขอจากพลเมืองของตัวเอง"
+
+msgid "Forway never sees these loans, so they draw no ire and add nothing to its bill."
+msgstr "ฟอร์เวย์ไม่เคยเห็นเงินกู้พวกนี้ จึงไม่ก่อความโกรธและไม่เพิ่มอะไรในบิล"
+
+msgid "Forway offers them their old badges back with the debt erased. Most say yes."
+msgstr "ฟอร์เวย์เสนอคืนบัตรประจำตัวเก่าให้พวกเขาพร้อมล้างหนี้ ส่วนใหญ่ตอบตกลง"
+
+msgid "Forway owes you"
+msgstr "ฟอร์เวย์เป็นหนี้คุณ"
+
+msgid "Forway raided the office in {town}, because people in the {region} are angry with you. Contracts over {money} are gone."
+msgstr "ฟอร์เวย์บุกสำนักงานใน{town} เพราะผู้คนใน{region}โกรธคุณ สัญญามูลค่า {money} หายไป"
+
+msgid "Forway raids an office"
+msgstr "ฟอร์เวย์บุกสำนักงาน"
+
+msgid "Forway raises revival fees, and another tree sprouts, this time by Tastyleaf."
+msgstr "ฟอร์เวย์ขึ้นค่าชุบชีวิต แล้วต้นไม้อีกต้นก็งอกขึ้นมา คราวนี้ข้างเทสตีลีฟ"
+
+msgid "Forway saves money on guards, the roads get worse, and women's guilds band together again. They argue about the name for ten years."
+msgstr "ฟอร์เวย์ประหยัดเงินค่ายาม ถนนแย่ลง และกิลด์ผู้หญิงรวมตัวกันอีกครั้ง พวกเธอเถียงกันเรื่องชื่ออยู่สิบปี"
+
+msgid "Forway starts growing Magina itself, as medicine. The price drops and the franchises go broke."
+msgstr "ฟอร์เวย์เริ่มปลูกมาจีนาเองเพื่อใช้เป็นยา ราคาตกและแฟรนไชส์ล้มละลาย"
+
+msgid "Forway stops pushing and pays hunters to be adventurers instead."
+msgstr "ฟอร์เวย์เลิกบีบ แล้วจ่ายเงินให้นักล่ามาเป็นนักผจญภัยแทน"
+
+msgid "Forway takes nine tenths"
+msgstr "ฟอร์เวย์หักเก้าในสิบ"
+
+msgid "Forway takes over bread"
+msgstr "ฟอร์เวย์ยึดกิจการขนมปัง"
+
+msgid "Forway takes Totame. The rest scatter."
+msgstr "ฟอร์เวย์ยึดโททาเม ที่เหลือกระจัดกระจายไป"
+
+msgid "Forway treats you as a plotter, so your bill starts high and exile starts closer. They're gone by 735, barely more than one generation."
+msgstr "ฟอร์เวย์มองคุณเป็นผู้สมคบคิด บิลของคุณจึงเริ่มสูงและการเนรเทศเริ่มใกล้กว่าเดิม พวกเขาหายไปภายในปี 735 เกินหนึ่งรุ่นมานิดเดียว"
+
+msgid "Forway turns the world over looking for them, finds nothing, and spends so much that people blame the taxes on it."
+msgstr "ฟอร์เวย์พลิกแผ่นดินตามหาพวกเขา ไม่เจออะไรเลย และใช้เงินมากจนผู้คนโทษว่าเป็นต้นเหตุของภาษี"
+
+msgid "Forway's battalion is here for another {time}."
+msgstr "กองพันของฟอร์เวย์จะอยู่ที่นี่อีก {time}"
+
+msgid "Forway's bill"
+msgstr "บิลของฟอร์เวย์"
+
+msgid "Forway's bill is 10% smaller."
+msgstr "บิลของฟอร์เวย์เล็กลง 10%"
+
+msgid "Forway's bill is paid."
+msgstr "จ่ายบิลของฟอร์เวย์แล้ว"
+
+msgid "Forway's debt is paid. The embassies open their doors again."
+msgstr "หนี้ของฟอร์เวย์จ่ายหมดแล้ว สถานทูตเปิดประตูอีกครั้ง"
+
+msgid "Forway's loan is paid back."
+msgstr "เงินกู้ของฟอร์เวย์คืนหมดแล้ว"
+
+msgid "Forway's next bill is a tenth bigger. Ire falls."
+msgstr "บิลถัดไปของฟอร์เวย์ใหญ่ขึ้นหนึ่งในสิบ ความโกรธลดลง"
+
+msgid "Forway's officials arrive to set up the embassy. The city resists and tries to become a kingdom."
+msgstr "เจ้าหน้าที่ของฟอร์เวย์มาตั้งสถานทูต เมืองต่อต้านและพยายามเป็นอาณาจักร"
+
+msgid "Forway's own rate. Somebody has to collect it."
+msgstr "อัตราของฟอร์เวย์เอง ต้องมีคนไปเก็บ"
+
+msgid "Forway's tax"
+msgstr "ภาษีของฟอร์เวย์"
+
+msgid "Four authorities signed. You walk north with what you can carry, and the badge is taken off you at the last lamp. The house has no name now, so nobody owes it anything."
+msgstr "ผู้มีอำนาจทั้งสี่ลงนามแล้ว คุณเดินขึ้นเหนือพร้อมของเท่าที่แบกไหว และถูกปลดบัตรประจำตัวที่ตะเกียงดวงสุดท้าย ตระกูลไม่มีชื่ออีกแล้ว จึงไม่มีใครติดหนี้อะไรมันอีก"
+
+msgid "Four corners"
+msgstr "ทั่วสี่ทิศ"
+
+msgid "Four of Forway's richest families stop suing each other and start sharing agents."
+msgstr "สี่ตระกูลที่รวยที่สุดของฟอร์เวย์เลิกฟ้องร้องกันแล้วเริ่มใช้สายลับร่วมกัน"
+
+msgid "Four sharks at the Deltacross market find out they all own the same fisherman."
+msgstr "เจ้าหนี้หน้าเลือดสี่คนที่ตลาดเดลตาครอสพบว่าทุกคนเป็นเจ้าของชาวประมงคนเดียวกัน"
+
+msgid "Four, and the house is exiled to Hifuna. A calm gathering takes one back."
+msgstr "ครบสี่ ตระกูลจะถูกเนรเทศไปฮิฟูนา การประชุมที่สงบจะถอนคืนหนึ่ง"
+
+msgid "Franchise"
+msgstr "แฟรนไชส์"
+
+msgid "free"
+msgstr "ฟรี"
+
+msgid "Freeish outskirts and a band of woods from Freeish to Forway, half-way towards Sanbi."
+msgstr "ชานเมืองฟรีอิช และแถบป่าจากฟรีอิชถึงฟอร์เวย์ ครึ่งทางไปซันบี"
+
+msgid "Freeish Region"
+msgstr "ภูมิภาคฟรีอิช"
+
+msgid "Freeish village leaders"
+msgstr "ผู้นำหมู่บ้านฟรีอิช"
+
+msgid "Friends at the embassy"
+msgstr "เพื่อนๆ ที่สถานทูต"
+
+msgid "From Deovandski's #HusbandOutWorld world. An early version: the numbers, the town pictures and the words are still being settled."
+msgstr "จากโลก #HusbandOutWorld ของ Deovandski เวอร์ชันแรกเริ่ม: ตัวเลข ภาพเมือง และถ้อยคำยังไม่ลงตัว"
+
+msgid "From Tolerideme into Forway, and Bahyum Castle. 5 Masters and 15+ Apprentices."
+msgstr "จากโทเลอริดีมถึงฟอร์เวย์ และปราสาทบาฮยุม ช่างฝีมือ 5 คน และเด็กฝึกงาน 15+ คน"
+
+msgid "Fund the uprising"
+msgstr "ออกทุนให้การลุกฮือ"
+
+msgid "Game over"
+msgstr "จบเกม"
+
+msgid "Gandew Region"
+msgstr "ภูมิภาคแกนดิว"
+
+msgid "Ganyrami ruins"
+msgstr "ซากปรักหักพังแกนีรามี"
+
+msgid "Get your first loan paid back."
+msgstr "ได้เงินกู้ก้อนแรกคืน"
+
+msgid "Give it back"
+msgstr "เอาไปคืน"
+
+msgid "Go on"
+msgstr "ไปต่อ"
+
+msgid "Gone as a faction. The grudge stays."
+msgstr "ไม่เหลือความเป็นกลุ่มแล้ว แต่ความแค้นยังอยู่"
+
+msgid "Gone. The last of them become fishermen."
+msgstr "หายไปแล้ว คนสุดท้ายของพวกเขากลายเป็นชาวประมง"
+
+msgid "Good paper"
+msgstr "กระดาษดี"
+
+msgid "Growing, peaceful, and ignored. It fails for now."
+msgstr "เติบโต สงบ และไม่มีใครสนใจ ตอนนี้ยังล้มเหลว"
+
+msgid "Guards on the desert road end the open hunting of Wozefaries. It carries on quietly through the Sand Sea guild."
+msgstr "ยามบนถนนทะเลทรายยุติการล่าโวซแฟรีส์อย่างเปิดเผย มันดำเนินต่อไปเงียบๆ ผ่านกิลด์ทะเลทราย"
+
+msgid "Guilty for a price"
+msgstr "ผิดตามราคา"
+
+msgid "Guilty when late"
+msgstr "ช้าคือผิด"
+
+msgid "Half the bandits alive say they are Beer Balls. Forway is still counting."
+msgstr "โจรที่ยังมีชีวิตครึ่งหนึ่งบอกว่าตัวเองคือเบียร์บอลส์ ฟอร์เวย์ยังนับไม่เสร็จ"
+
+msgid "Hand over the book"
+msgstr "ส่งมอบสมุด"
+
+msgid "Hand the house to an heir."
+msgstr "มอบตระกูลให้ทายาท"
+
+msgid "Harry is summoned. This is the present of the novels."
+msgstr "แฮร์รีถูกอัญเชิญ นี่คือปัจจุบันของนิยาย"
+
+msgid "Have an office in every region."
+msgstr "มีสำนักงานในทุกภูมิภาค"
+
+msgid "Have an office in every town that borrows."
+msgstr "มีสำนักงานในทุกเมืองที่กู้เงิน"
+
+msgid "Have five offices."
+msgstr "มีสำนักงานห้าแห่ง"
+
+msgid "Have three signatures for your exile, and get one taken back."
+msgstr "มีลายเซ็นเนรเทศคุณครบสาม แล้วถูกถอนคืนไปหนึ่ง"
+
+msgid "Have twenty offices."
+msgstr "มีสำนักงานยี่สิบแห่ง"
+
+msgid "Heads of the house"
+msgstr "ผู้นำตระกูล"
+
+msgid "Hear every sound"
+msgstr "ฟังทุกเสียง"
+
+msgid "Heavy in Forway and Flatland, medium in Freeish and Deltacross, some in most other cities, none in Gandew, Fuhrair, Cruro or Ganyrami."
+msgstr "หนาแน่นในฟอร์เวย์และแฟลตแลนด์ ปานกลางในฟรีอิชและเดลตาครอส มีบ้างในเมืองอื่นส่วนใหญ่ ไม่มีในแกนดิว ฟูแรร์ ครูโร หรือแกนีรามี"
+
+msgid "Help them apply"
+msgstr "ช่วยพวกเขายื่นเรื่อง"
+
+msgid "Hidden"
+msgstr "ซ่อนอยู่"
+
+msgid "Hidden Soreno has gone too respectable to keep bandits on the books. The old guilds take Flatland back."
+msgstr "ฮิดเดนโซเรโนกลายเป็นคนมีหน้ามีตาเกินกว่าจะเก็บโจรไว้ในบัญชี กิลด์เก่าๆ ยึดแฟลตแลนด์คืน"
+
+msgid "Hire a clerk"
+msgstr "จ้างเสมียน"
+
+msgid "Hold a hundred Sapphires."
+msgstr "มีเงินหนึ่งร้อยแซฟไฟร์"
+
+msgid "Hold a Sapphire."
+msgstr "มีเงินหนึ่งแซฟไฟร์"
+
+msgid "Hold ten thousand Sapphires."
+msgstr "มีเงินหนึ่งหมื่นแซฟไฟร์"
+
+msgid "House"
+msgstr "ตระกูล"
+
+msgid "Household name"
+msgstr "ชื่อที่ทุกบ้านรู้จัก"
+
+msgid "{house} opened its first book in {town}."
+msgstr "{house} เปิดสมุดเล่มแรกใน{town}"
+
+msgid "{house}, {date}"
+msgstr "{house}, {date}"
+
+msgid "{house}, {date}. It can't be brought back."
+msgstr "{house}, {date} กู้คืนไม่ได้"
+
+msgid "How angry people are"
+msgstr "ผู้คนโกรธแค่ไหน"
+
+msgid "{h} h {min} min"
+msgstr "{h} ชม. {min} นาที"
+
+msgid "I understand"
+msgstr "เข้าใจแล้ว"
+
+msgid "I'll do it"
+msgstr "ฉันจัดการเอง"
+
+msgid "Improving an office is a third cheaper for five years."
+msgstr "ปรับปรุงสำนักงานถูกลงหนึ่งในสามเป็นเวลาห้าปี"
+
+msgid "In 1325 they hold the whole region hostage, and by 1335 they fail. Leave before then, or Forway counts you as a plotter."
+msgstr "ในปี 1325 พวกเขาจับทั้งภูมิภาคเป็นตัวประกัน และภายในปี 1335 ก็ล้มเหลว ถอนตัวก่อนหน้านั้น ไม่งั้นฟอร์เวย์จะนับคุณเป็นผู้สมคบคิด"
+
+msgid "In the house"
+msgstr "เงินของตระกูล"
+
+msgid "in {n} day"
+msgid_plural "in {n} days"
+msgstr[0] "ในอีก {n} วัน"
+
+msgid "in {n} month"
+msgid_plural "in {n} months"
+msgstr[0] "ในอีก {n} เดือน"
+
+msgid "in {n} year"
+msgid_plural "in {n} years"
+msgstr[0] "ในอีก {n} ปี"
+
+msgid "Infighting, politics and drama. Again."
+msgstr "ทะเลาะกันเอง การเมือง และดราม่า อีกแล้ว"
+
+msgid "Infighting, then politics and drama, then the new name."
+msgstr "ทะเลาะกันเอง ตามด้วยการเมืองและดราม่า แล้วก็ชื่อใหม่"
+
+msgid "Information brokers with blackmail on a lot of people, present in almost every city."
+msgstr "นายหน้าข้อมูลที่มีเรื่องไว้แบล็กเมลคนจำนวนมาก มีอยู่ในแทบทุกเมือง"
+
+msgid "Inside the city almost nobody defaults, and Forway can't raid or seize your offices there."
+msgstr "ในตัวเมืองแทบไม่มีใครเบี้ยวหนี้ และฟอร์เวย์บุกหรือยึดสำนักงานของคุณที่นั่นไม่ได้"
+
+msgid "Ire"
+msgstr "ความโกรธ"
+
+msgid "Ire falls a little."
+msgstr "ความโกรธลดลงเล็กน้อย"
+
+msgid "Ire falls, and nobody thanks you."
+msgstr "ความโกรธลดลง และไม่มีใครขอบคุณคุณ"
+
+msgid "Ire falls, and towns breathe."
+msgstr "ความโกรธลดลง เมืองต่างๆ ได้หายใจ"
+
+msgid "Ire goes up."
+msgstr "ความโกรธเพิ่มขึ้น"
+
+msgid "Iron chest"
+msgstr "หีบเหล็ก"
+
+msgid "It always ends. Adventurers wipe them out, and that generation ends with them."
+msgstr "มันจบเสมอ นักผจญภัยกวาดล้างพวกเขา แล้วรุ่นนั้นก็จบไปพร้อมกัน"
+
+msgid "It calls the debt in at once and takes nine tenths of everything you earn. If any of it is left after the next council, the house is finished for good."
+msgstr "มันจะเรียกหนี้คืนทันทีและหักเก้าในสิบของทุกอย่างที่คุณหาได้ ถ้ายังเหลือหลังสภาครั้งหน้า ตระกูลนี้จบสิ้นถาวร"
+
+msgid "It ends under the money. They'd got the wrong wall by one hand's width."
+msgstr "มันสุดอยู่ใต้เงินพอดี พวกเขาพลาดกำแพงไปแค่หนึ่งฝ่ามือ"
+
+msgid "It grows {rate} a day and takes {takes} of what you earn."
+msgstr "มันโตวันละ {rate} และหัก {takes} ของรายได้คุณ"
+
+msgid "It owes you {money} already."
+msgstr "มันเป็นหนี้คุณอยู่แล้ว {money}"
+
+msgid "It plays safer than you would and keeps a fifth of what it earns. It only works while the game is open."
+msgstr "ผู้ดูแลเล่นปลอดภัยกว่าคุณและเก็บหนึ่งในห้าของที่หาได้ ทำงานเฉพาะตอนเปิดเกมอยู่"
+
+msgid "It rhymes your name with something you'd rather not repeat. Every tavern on the road knows it."
+msgstr "เพลงเอาชื่อคุณไปคล้องจองกับคำที่คุณไม่อยากพูดซ้ำ ทุกโรงเหล้าบนถนนร้องได้หมด"
+
+msgid "It seems to be disbanded. Some say otherwise."
+msgstr "ดูเหมือนจะยุบไปแล้ว บางคนบอกว่าไม่จริง"
+
+msgid "It's free."
+msgstr "ไม่เสียเงิน"
+
+msgid "Julina Forway Sucks-My-Balls dies (born 855), leaving the line that they are only called factions because they aren’t big enough to do as they please. So the word was common by now."
+msgstr "จูลินา ฟอร์เวย์ ซักส์มายบอลส์ เสียชีวิต (เกิดปี 855) ทิ้งประโยคไว้ว่าที่เรียกว่ากลุ่มก็เพราะพวกเขาไม่ใหญ่พอจะทำอะไรตามใจชอบ แปลว่าคำนี้ใช้กันทั่วไปแล้วในตอนนั้น"
+
+msgid "Katsuki and Katsumi are born. Red Winga rescues them from the desert as babies, when Laura (born 1009) is about 8."
+msgstr "คัตสึกิและคัตสึมิเกิด เรดวิงกาช่วยทั้งสองจากทะเลทรายตั้งแต่ยังเป็นทารก ตอนที่ลอรา (เกิดปี 1009) อายุราว 8 ปี"
+
+msgid "Keep every one of them safe"
+msgstr "เก็บรักษาไว้ให้ทุกเม็ด"
+
+msgid "Kingdom in the {region}"
+msgstr "อาณาจักรใน{region}"
+
+msgid "Kingdom in the {region}, {people} people"
+msgstr "อาณาจักรใน{region} ประชากร {people} คน"
+
+msgid "Knock knock"
+msgstr "ก๊อก ก๊อก"
+
+msgid "Knock on a hundred doors."
+msgstr "เคาะประตูหนึ่งร้อยบาน"
+
+msgid "Knock on the door"
+msgstr "เคาะประตู"
+
+msgid "Knocking brings in 30% more for two years. Ire goes up."
+msgstr "การเคาะประตูได้เงินเพิ่ม 30% เป็นเวลาสองปี ความโกรธเพิ่มขึ้น"
+
+msgid "Knocking brings in 40% more for ten years."
+msgstr "การเคาะประตูได้เงินเพิ่ม 40% เป็นเวลาสิบปี"
+
+msgid "Knocking brings in half as much again for a year. Ire goes up."
+msgstr "การเคาะประตูได้เงินเพิ่มอีกครึ่งหนึ่งเป็นเวลาหนึ่งปี ความโกรธเพิ่มขึ้น"
+
+msgid "Knocking brings in half as much again for five years. Ire goes up."
+msgstr "การเคาะประตูได้เงินเพิ่มอีกครึ่งหนึ่งเป็นเวลาห้าปี ความโกรธเพิ่มขึ้น"
+
+msgid "Knocking on doors brings in 30% more."
+msgstr "การเคาะประตูได้เงินเพิ่ม 30%"
+
+msgid "Known as a shark"
+msgstr "ขึ้นชื่อว่าหน้าเลือด"
+
+msgid "Known as fair"
+msgstr "ขึ้นชื่อว่าเป็นธรรม"
+
+msgid "Kozaku Forway is born in Forway City, so nothing here can start before about 950."
+msgstr "โคซากุ ฟอร์เวย์ เกิดในเมืองฟอร์เวย์ เรื่องทั้งหมดนี้จึงเริ่มก่อนราวปี 950 ไม่ได้"
+
+msgid "Kozaku hates fine print. Stack too many extensions and he ends that generation himself."
+msgstr "โคซากุเกลียดตัวหนังสือเล็กๆ ถ้าคุณต่อเวลาซ้อนกันมากเกินไป เขาจะจบรุ่นนั้นด้วยมือตัวเอง"
+
+msgid "Kozaku turned to crime after a rich man's contract caught him in its fine print. They hold the wilds between Forway and Sanbi."
+msgstr "โคซากุหันเข้าหาอาชญากรรมหลังสัญญาของเศรษฐีเล่นงานเขาด้วยตัวหนังสือเล็กๆ พวกเขาครองดินแดนป่าเถื่อนระหว่างฟอร์เวย์กับซันบี"
+
+msgid "Kozaku's lifespan is set at 350 years, which ends here if the Walking Heart stone changes nothing."
+msgstr "อายุขัยของโคซากุกำหนดไว้ที่ 350 ปี ซึ่งจบลงตรงนี้ถ้าหินวอล์กกิงฮาร์ตไม่ได้เปลี่ยนอะไร"
+
+msgid "Language"
+msgstr "ภาษา"
+
+msgid "Large"
+msgstr "ใหญ่"
+
+msgid "Larger"
+msgstr "ใหญ่ขึ้น"
+
+msgid "Late loans are forgiven, and towns remember it."
+msgstr "เงินกู้ที่ค้างชำระได้รับการยกหนี้ และเมืองต่างๆ จดจำไว้"
+
+msgid "Late loans are forgiven. Towns climb out of debt."
+msgstr "เงินกู้ที่ค้างชำระได้รับการยกหนี้ เมืองต่างๆ ไต่ขึ้นจากหนี้"
+
+msgid "Late, and owes {money}. They leave town {when}."
+msgstr "ค้างชำระ และเป็นหนี้ {money} จะหนีออกจากเมือง{when}"
+
+msgid "Laura takes over and opens house after house through proxies. The biggest jump of any faction in ten years."
+msgstr "ลอราขึ้นคุมและเปิดสถานบริการแห่งแล้วแห่งเล่าผ่านตัวแทน เป็นการก้าวกระโดดครั้งใหญ่ที่สุดของทุกกลุ่มในรอบสิบปี"
+
+msgid "Leaky boats. Some of the money sinks on the way."
+msgstr "เรือรั่ว เงินบางส่วนจมหายระหว่างทาง"
+
+msgid "Leave a loan late for too long, and they buy it. The shop is theirs for a year."
+msgstr "ปล่อยเงินกู้ค้างชำระนานเกินไป พวกเขาจะซื้อมัน ร้านนั้นจะเป็นของพวกเขาหนึ่งปี"
+
+msgid "Lend for buckets"
+msgstr "ปล่อยกู้ให้ซื้อถังน้ำ"
+
+msgid "Lend Forway {money}"
+msgstr "ให้ฟอร์เวย์กู้ {money}"
+
+msgid "Lend the pearls out"
+msgstr "เอาเพิร์ลไปปล่อยกู้"
+
+msgid "Lend them the pearl"
+msgstr "ให้พวกเขากู้เพิร์ลนั้น"
+
+msgid "Lend to somebody"
+msgstr "ปล่อยกู้ให้ใครสักคน"
+
+msgid "Lend to the traders kindly"
+msgstr "ปล่อยกู้ให้พ่อค้าด้วยความเมตตา"
+
+msgid "Lend to them while they panic"
+msgstr "ปล่อยกู้ตอนที่พวกเขากำลังตื่นตระหนก"
+
+msgid "Lend to {n}: {money} each"
+msgid_plural "Lend to {n}: {money} each"
+msgstr[0] "ปล่อยกู้ให้ {n} คน: คนละ {money}"
+
+msgid "Let a steward decide for you"
+msgstr "ให้ผู้ดูแลตัดสินใจแทนคุณ"
+
+msgid "Let it pass"
+msgstr "ปล่อยให้ผ่าน"
+
+msgid "Let them off"
+msgstr "ผ่อนผันให้"
+
+msgid "Light hand"
+msgstr "มือเบา"
+
+msgid "Listen from the street"
+msgstr "ยืนฟังจากถนน"
+
+msgid "Loan sharks who stopped competing and share one book."
+msgstr "เจ้าหนี้หน้าเลือดที่เลิกแข่งกันแล้วใช้สมุดเล่มเดียวกัน"
+
+msgid "Loans are 15% bigger for five years."
+msgstr "เงินกู้ก้อนใหญ่ขึ้น 15% เป็นเวลาห้าปี"
+
+msgid "Loans are 15% bigger this year. Ire goes up."
+msgstr "ปีนี้เงินกู้ก้อนใหญ่ขึ้น 15% ความโกรธเพิ่มขึ้น"
+
+msgid "Loans are a fifth bigger for five years. Towns sink deeper."
+msgstr "เงินกู้ก้อนใหญ่ขึ้นหนึ่งในห้าเป็นเวลาห้าปี เมืองต่างๆ จมลึกลง"
+
+msgid "Loans are a fifth bigger this year. Ire goes up."
+msgstr "ปีนี้เงินกู้ก้อนใหญ่ขึ้นหนึ่งในห้า ความโกรธเพิ่มขึ้น"
+
+msgid "Loans are a quarter bigger for five years. Ire goes up everywhere."
+msgstr "เงินกู้ก้อนใหญ่ขึ้นหนึ่งในสี่เป็นเวลาห้าปี ความโกรธเพิ่มขึ้นทุกที่"
+
+msgid "Loans are a tenth bigger this year. Towns sink a little deeper."
+msgstr "ปีนี้เงินกู้ก้อนใหญ่ขึ้นหนึ่งในสิบ เมืองต่างๆ จมลึกลงเล็กน้อย"
+
+msgid "Loans are a tenth smaller for five years."
+msgstr "เงินกู้ก้อนเล็กลงหนึ่งในสิบเป็นเวลาห้าปี"
+
+msgid "Loans are a tenth smaller for two years. Ire falls."
+msgstr "เงินกู้ก้อนเล็กลงหนึ่งในสิบเป็นเวลาสองปี ความโกรธลดลง"
+
+msgid "Loans earn a little less this year. Ire falls."
+msgstr "ปีนี้เงินกู้ได้กำไรน้อยลงหน่อย ความโกรธลดลง"
+
+msgid "Loans forgiven"
+msgstr "หนี้ที่ยกให้"
+
+msgid "Loans paid back"
+msgstr "เงินกู้ที่ได้คืน"
+
+msgid "Lock the door"
+msgstr "ล็อกประตู"
+
+msgid "Long memory"
+msgstr "ความจำยาวนาน"
+
+msgid "Looked after"
+msgstr "มีคนดูแล"
+
+msgid "Lose a town to its debts."
+msgstr "เสียเมืองหนึ่งไปเพราะหนี้ของมัน"
+
+msgid "Lose the key"
+msgstr "ทำกุญแจหาย"
+
+msgid "Loud"
+msgstr "ดัง"
+
+msgid "Lower your fees for a season"
+msgstr "ลดค่าธรรมเนียมหนึ่งฤดู"
+
+msgid "Loyal clerks"
+msgstr "เสมียนผู้ภักดี"
+
+msgid "Many groups use the same name, and officials can't tell them apart."
+msgstr "หลายกลุ่มใช้ชื่อเดียวกัน และเจ้าหน้าที่แยกไม่ออก"
+
+msgid "Map"
+msgstr "แผนที่"
+
+msgid "Menu"
+msgstr "เมนู"
+
+msgid "Miners from Old Fuhrair find out what a black stone sells for in Forway."
+msgstr "คนงานเหมืองจากโอลด์ฟูแรร์รู้ว่าหินดำหนึ่งก้อนขายได้เท่าไรในฟอร์เวย์"
+
+msgid "{min} min"
+msgstr "{min} นาที"
+
+msgid "Money for the bill is put aside"
+msgstr "กันเงินจ่ายบิลไว้แล้ว"
+
+msgid "+{money}"
+msgstr "+{money}"
+
+msgid "+{money} a month"
+msgstr "+{money} ต่อเดือน"
+
+msgid "{money} lent out"
+msgstr "ปล่อยกู้อยู่ {money}"
+
+msgid "+{money}, and lent again"
+msgstr "+{money} และปล่อยกู้ต่อแล้ว"
+
+msgid "{month} {nth}, {year}"
+msgstr "{day} {month} {year}"
+
+msgid "{month} {nth}, {year} {era}"
+msgstr "{day} {month} {year} {era}"
+
+msgid "More borrowers miss the day this year."
+msgstr "ปีนี้ผู้กู้ที่พลาดวันกำหนดมากขึ้น"
+
+msgid "More than the kingdom"
+msgstr "มากกว่าทั้งอาณาจักร"
+
+msgid "Move a save"
+msgstr "ย้ายเซฟ"
+
+msgid "Move a save to another device"
+msgstr "ย้ายเซฟไปเครื่องอื่น"
+
+msgid "Near equal value"
+msgstr "มูลค่าใกล้เคียงกัน"
+
+msgid "Nearest office"
+msgstr "สำนักงานใกล้ที่สุด"
+
+msgid "Neutral"
+msgstr "เป็นกลาง"
+
+msgid "Neutral loan"
+msgstr "เงินกู้เป็นกลาง"
+
+msgid "Never noticed"
+msgstr "ไม่มีใครสังเกต"
+
+msgid "New franchises every year, down to the shores by the river and half-way to Sanbi."
+msgstr "แฟรนไชส์ใหม่ทุกปี ลงไปถึงชายฝั่งริมแม่น้ำและครึ่งทางสู่ซันบี"
+
+msgid "New towns"
+msgstr "เมืองใหม่"
+
+msgid "Next loan due in a while"
+msgstr "อีกสักพักเงินกู้ก้อนถัดไปถึงจะครบกำหนด"
+
+msgid "Next loan due {when}"
+msgstr "เงินกู้ก้อนถัดไปครบกำหนด{when}"
+
+msgid "Night candles"
+msgstr "เทียนยามค่ำ"
+
+msgid "No court backs you. Whatever goes unpaid has to be collected by hand, and it's lost when the generation ends."
+msgstr "ไม่มีศาลไหนหนุนหลังคุณ อะไรที่ไม่จ่ายต้องไปเก็บด้วยมือ และจะหายไปเมื่อจบรุ่น"
+
+msgid "No embassy here"
+msgstr "ที่นี่ไม่มีสถานทูต"
+
+msgid "No fear"
+msgstr "ไร้ความกลัว"
+
+msgid "No haggling: you can't raise a rate or sell an extension."
+msgstr "ห้ามต่อรอง: คุณขึ้นอัตราหรือขายการต่อเวลาไม่ได้"
+
+msgid "No traditions yet. Every heir adds one, for good."
+msgstr "ยังไม่มีธรรมเนียม ทายาททุกคนจะเพิ่มหนึ่งอย่าง ถาวร"
+
+msgid "No violent collecting. Every year a Forway quest shuts some offices down."
+msgstr "ห้ามเก็บเงินด้วยความรุนแรง ทุกปีภารกิจของฟอร์เวย์จะปิดสำนักงานบางแห่ง"
+
+msgid "Nobody borrows here yet. A better office brings the next one."
+msgstr "ที่นี่ยังไม่มีใครกู้ สำนักงานที่ดีขึ้นจะพาคนถัดไปมา"
+
+msgid "Nobody borrows here."
+msgstr "ที่นี่ไม่มีใครกู้เงิน"
+
+msgid "Nobody disbands it. The grandchildren just work for the embassy now."
+msgstr "ไม่มีใครยุบมัน แค่ตอนนี้หลานๆ ทำงานให้สถานทูต"
+
+msgid "Nobody left to carry the name"
+msgstr "ไม่เหลือใครสืบทอดชื่อ"
+
+msgid "Nobody talks"
+msgstr "ไม่มีใครปริปาก"
+
+msgid "Normal"
+msgstr "ธรรมดา"
+
+msgid "Not enough money for a loan of {money}"
+msgstr "เงินไม่พอสำหรับเงินกู้ {money}"
+
+msgid "Not now"
+msgstr "ไม่ใช่ตอนนี้"
+
+msgid "Nothing changes."
+msgstr "ไม่มีอะไรเปลี่ยน"
+
+msgid "Nothing comes back until they win, and Tolerideme's old rulers hate you until then."
+msgstr "ไม่มีอะไรกลับมาจนกว่าพวกเขาจะชนะ และผู้ปกครองเก่าของโทเลอริดีมเกลียดคุณจนถึงตอนนั้น"
+
+msgid "Nothing else changes."
+msgstr "อย่างอื่นไม่เปลี่ยน"
+
+msgid "Nothing happened"
+msgstr "ไม่มีอะไรเกิดขึ้น"
+
+msgid "Nothing left to fight. The brewers go back to work under the new Alcohol Leader."
+msgstr "ไม่เหลืออะไรให้สู้ คนต้มเหล้ากลับไปทำงานใต้ผู้นำฝ่ายแอลกอฮอล์คนใหม่"
+
+msgid "Nothing saved yet. The game saves itself at every council, and you can save as often as you like."
+msgstr "ยังไม่มีอะไรบันทึกไว้ เกมบันทึกเองทุกครั้งที่มีสภา และคุณบันทึกเองบ่อยแค่ไหนก็ได้"
+
+msgid "Nothing to pay"
+msgstr "ไม่มีอะไรต้องจ่าย"
+
+msgid "Nothing to pay. Ire goes up."
+msgstr "ไม่ต้องจ่ายอะไร ความโกรธเพิ่มขึ้น"
+
+msgid "Nowhere. Fix the roof"
+msgstr "ไม่ไปไหนทั้งนั้น ซ่อมหลังคาก่อน"
+
+msgid "{nth} generation. The end of the story {when} ({real})."
+msgstr "รุ่นที่ {n} เรื่องราวจะจบ{when} ({real})"
+
+msgid "{nth} generation. The heir takes over {when} ({real})."
+msgstr "รุ่นที่ {n} ทายาทจะรับช่วงต่อ{when} ({real})"
+
+msgid "{n} Amethyst"
+msgid_plural "{n} Amethysts"
+msgstr[0] "{n} อเมทิสต์"
+
+msgid "{n} Aquamarine"
+msgid_plural "{n} Aquamarines"
+msgstr[0] "{n} อความารีน"
+
+msgid "{n} day"
+msgid_plural "{n} days"
+msgstr[0] "{n} วัน"
+
+msgid "{n} km away"
+msgstr "ห่าง {n} กม."
+
+msgid "{n} month"
+msgid_plural "{n} months"
+msgstr[0] "{n} เดือน"
+
+msgid "{n} of {all}"
+msgstr "{n} จาก {all}"
+
+msgid "{n} of {all} borrowers."
+msgstr "ผู้กู้ {n} จาก {all}"
+
+msgid "{n} of {all}, across every game on this device."
+msgstr "{n} จาก {all} รวมทุกเกมในเครื่องนี้"
+
+msgid "{n} Pearl"
+msgid_plural "{n} Pearls"
+msgstr[0] "{n} เพิร์ล"
+
+msgid "{n} Sapphire"
+msgid_plural "{n} Sapphires"
+msgstr[0] "{n} แซฟไฟร์"
+
+msgid "{n} year"
+msgid_plural "{n} years"
+msgstr[0] "{n} ปี"
+
+msgid "{n}B"
+msgstr "{n}B"
+
+msgid "{n}K"
+msgstr "{n}K"
+
+msgid "{n}M"
+msgstr "{n}M"
+
+msgid "{n}Oc"
+msgstr "{n}Oc"
+
+msgid "{n}Qa"
+msgstr "{n}Qa"
+
+msgid "{n}Qi"
+msgstr "{n}Qi"
+
+msgid "{n}Sp"
+msgstr "{n}Sp"
+
+msgid "{n}Sx"
+msgstr "{n}Sx"
+
+msgid "{n}T"
+msgstr "{n}T"
+
+msgid "Off"
+msgstr "ปิด"
+
+msgid "Off the books"
+msgstr "นอกบัญชี"
+
+msgid "Offer a loan for it"
+msgstr "เสนอเงินกู้ให้"
+
+msgid "Offer them work"
+msgstr "เสนองานให้พวกเขา"
+
+msgid "Offices"
+msgstr "สำนักงาน"
+
+msgid "Offices are a third cheaper to open for five years."
+msgstr "เปิดสำนักงานถูกลงหนึ่งในสามเป็นเวลาห้าปี"
+
+msgid "Offices at the end"
+msgstr "สำนักงานตอนจบ"
+
+msgid "Offices in Forway, workers sent to the mines of Old Fuhrair and the baths of Flatland."
+msgstr "สำนักงานในฟอร์เวย์ คนงานถูกส่งไปเหมืองของโอลด์ฟูแรร์และโรงอาบน้ำของแฟลตแลนด์"
+
+msgid "Offices open by themselves and pay you a cut while you're away."
+msgstr "สำนักงานเปิดเองและจ่ายส่วนแบ่งให้คุณตอนที่คุณไม่อยู่"
+
+msgid "Officials and Sapphire adventurers who want one nation under Forway, and who research eternal life."
+msgstr "เจ้าหน้าที่และนักผจญภัยระดับแซฟไฟร์ที่อยากให้มีชาติเดียวใต้ฟอร์เวย์ และค้นคว้าเรื่องชีวิตนิรันดร์"
+
+msgid "OK"
+msgstr "ตกลง"
+
+msgid "Old money"
+msgstr "เงินเก่า"
+
+msgid "Old slavers with lawyers, who lend and then collect the person."
+msgstr "พ่อค้าทาสเก่าที่มีทนาย ปล่อยกู้แล้วมาเก็บตัวคน"
+
+msgid "Old soldiers with no war left settle by Flatland and rob travelers with the broken weapons the wars left behind."
+msgstr "ทหารเก่าที่ไม่เหลือสงครามให้รบมาตั้งรกรากใกล้แฟลตแลนด์ และปล้นนักเดินทางด้วยอาวุธหักๆ ที่สงครามทิ้งไว้"
+
+msgid "On the run in the Tolerideme region and Tastyleaf. 14+ members."
+msgstr "กำลังหลบหนีในภูมิภาคโทเลอริดีมและเทสตีลีฟ สมาชิก 14+ คน"
+
+msgid "On the run in the year Sinoi the Fisherman is set in."
+msgstr "กำลังหลบหนีในปีที่เรื่อง Sinoi the Fisherman เกิดขึ้น"
+
+msgid "Once a famous guild of Wood People killers. Later they take protection money from villages, and use Wood People to block the roads."
+msgstr "เคยเป็นกิลด์นักฆ่าวูดพีเพิลชื่อดัง ต่อมาเรียกค่าคุ้มครองจากหมู่บ้าน และใช้วูดพีเพิลปิดถนน"
+
+msgid "Once they turn: shut rivals out of the road to Forway."
+msgstr "เมื่อพวกเขาเปลี่ยนไป: กันคู่แข่งออกจากถนนสู่ฟอร์เวย์"
+
+msgid "One awkward evening, one good week of payments."
+msgstr "หนึ่งค่ำคืนที่กระอักกระอ่วน หนึ่งสัปดาห์ที่เงินเข้าดี"
+
+msgid "One book"
+msgstr "สมุดเล่มเดียว"
+
+msgid "One farm outside Freeish outsells every other gang by never killing anyone, so nobody hunts them hard."
+msgstr "ฟาร์มเดียวนอกฟรีอิชขายได้มากกว่าแก๊งอื่นทั้งหมดเพราะไม่เคยฆ่าใคร จึงไม่มีใครตามล่าจริงจัง"
+
+msgid "One nation"
+msgstr "ชาติเดียว"
+
+msgid "One of your best clerks is gone. The desk is clean, the tea still warm."
+msgstr "เสมียนเก่งคนหนึ่งของคุณหายไป โต๊ะสะอาดเอี่ยม ชายังอุ่นอยู่"
+
+msgid "One of your towns asks if the lender with the nicest office could help with the roof."
+msgstr "เมืองหนึ่งของคุณถามว่าเจ้าหนี้ที่มีสำนักงานสวยที่สุดพอจะช่วยเรื่องหลังคาได้ไหม"
+
+msgid "One pen away"
+msgstr "ห่างแค่ปลายปากกา"
+
+msgid "One signature left"
+msgstr "เหลืออีกลายเซ็นเดียว"
+
+msgid "One tribe charges one pearl to cross. Nobody complains, so it charges two."
+msgstr "เผ่าหนึ่งเก็บค่าข้ามหนึ่งเพิร์ล ไม่มีใครบ่น ก็เลยเก็บสอง"
+
+msgid "Open"
+msgstr "เปิด"
+
+msgid "Open a save"
+msgstr "เปิดเซฟ"
+
+msgid "Open an office"
+msgstr "เปิดสำนักงาน"
+
+msgid "Open every drawer"
+msgstr "เปิดทุกลิ้นชัก"
+
+msgid "Open for business in {town}"
+msgstr "เปิดกิจการใน{town}"
+
+msgid "Open in any city they work in, and pay Forway less."
+msgstr "เปิดได้ในทุกเมืองที่พวกเขาทำงาน และจ่ายฟอร์เวย์น้อยลง"
+
+msgid "Open offices in both regions from the start. A late borrower is guilty by default, so seizures are quick."
+msgstr "เปิดสำนักงานได้ทั้งสองภูมิภาคตั้งแต่ต้น ผู้กู้ที่จ่ายช้าถือว่าผิดไว้ก่อน การยึดจึงรวดเร็ว"
+
+msgid "Open the book"
+msgstr "เปิดสมุด"
+
+msgid "Open the cellar and let them look"
+msgstr "เปิดห้องใต้ดินให้พวกเขาดู"
+
+msgid "Open the text above"
+msgstr "เปิดข้อความด้านบน"
+
+msgid "Opened an office in {town}, because it pays itself back first."
+msgstr "เปิดสำนักงานใน{town} เพราะคืนทุนได้เร็วที่สุด"
+
+msgid "Opening and improving offices costs 15% less."
+msgstr "เปิดและปรับปรุงสำนักงานถูกลง 15%"
+
+msgid "Over {raids}, raids may come. At {exile}, the region signs for your exile at the yearly gathering. Fair loans and forgiven ones bring it down."
+msgstr "เกิน {raids} อาจถูกบุก ถึง {exile} ภูมิภาคจะลงนามเนรเทศคุณในการประชุมประจำปี เงินกู้ที่เป็นธรรมและการยกหนี้ช่วยลดมันลง"
+
+msgid "Owes {money} now, and it grows {rate} a day."
+msgstr "ตอนนี้เป็นหนี้ {money} และโตวันละ {rate}"
+
+msgid "Paid a bribe, because people were angry enough to raid us."
+msgstr "จ่ายสินบน เพราะผู้คนโกรธพอที่จะทำให้เราถูกบุก"
+
+msgid "Paid Forway {money}, on the day."
+msgstr "จ่ายฟอร์เวย์ {money} ตรงวัน"
+
+msgid "Paid in kind"
+msgstr "จ่ายเป็นของ"
+
+msgid "Paint the office"
+msgstr "ทาสีสำนักงาน"
+
+msgid "Part of your ire lands on the copycats."
+msgstr "ความโกรธส่วนหนึ่งของคุณไปตกที่พวกเลียนแบบ"
+
+msgid "Pass far more on to the next generation. Unlocked only after several generations."
+msgstr "ส่งต่อให้รุ่นถัดไปได้มากกว่ามาก ปลดล็อกหลังผ่านไปหลายรุ่นเท่านั้น"
+
+msgid "Pass the book"
+msgstr "ส่งต่อสมุด"
+
+msgid "Paste a save here"
+msgstr "วางเซฟที่นี่"
+
+msgid "Pause"
+msgstr "หยุดชั่วคราว"
+
+msgid "Paused"
+msgstr "หยุดอยู่"
+
+msgid "Pay back {money}"
+msgstr "คืนเงิน {money}"
+
+msgid "Pay for stones"
+msgstr "จ่ายค่าหิน"
+
+msgid "Pay for the roller"
+msgstr "จ่ายค่าลูกกลิ้ง"
+
+msgid "Pay for the roof"
+msgstr "จ่ายค่าหลังคา"
+
+msgid "Pay for the rope"
+msgstr "จ่ายค่าเชือก"
+
+msgid "Pay it back"
+msgstr "คืนเงินให้"
+
+msgid "Pay once and a late borrower's shop is yours."
+msgstr "จ่ายครั้งเดียว ร้านของผู้กู้ที่ค้างชำระก็เป็นของคุณ"
+
+msgid "Pay or get lost"
+msgstr "จ่าย หรือหลงทาง"
+
+msgid "Pay to be last"
+msgstr "จ่ายเพื่อเป็นคนสุดท้าย"
+
+msgid "Pay {money}"
+msgstr "จ่าย {money}"
+
+msgid "Pay, or find your own way. Most people pay."
+msgstr "จ่าย หรือหาทางเอง คนส่วนใหญ่จ่าย"
+
+msgid "Pearls trickle in from Sanbi Bay without any loans."
+msgstr "เพิร์ลไหลมาเรื่อยๆ จากอ่าวซันบีโดยไม่ต้องมีเงินกู้"
+
+msgid "People bring the money themselves, borrow more, and come to like you."
+msgstr "ผู้คนเอาเงินมาให้เอง กู้มากขึ้น และเริ่มชอบคุณ"
+
+msgid "People say please"
+msgstr "ผู้คนพูดว่าได้โปรด"
+
+msgid "People say your cellar is empty. People are standing outside the office, waiting to see if people are right."
+msgstr "คนเขาว่ากันว่าห้องใต้ดินของคุณว่างเปล่า คนเขามายืนอยู่นอกสำนักงาน รอดูว่าที่คนเขาว่านั้นจริงไหม"
+
+msgid "People who want the treaty signed again."
+msgstr "คนที่อยากให้ลงนามสนธิสัญญากันใหม่"
+
+msgid "Pick what they learned and a backer"
+msgstr "เลือกสิ่งที่เรียนรู้และผู้หนุนหลัง"
+
+msgid "Pick who stands behind it"
+msgstr "เลือกว่าใครอยู่ข้างหลัง"
+
+msgid "PPs (once Pussy Power)"
+msgstr "PPs (เดิมคือพุสซีพาวเวอร์)"
+
+msgid "present"
+msgstr "มีอยู่"
+
+msgid "Press one to hear it, as loud as it is in the game."
+msgstr "กดเพื่อฟัง ดังเท่ากับในเกม"
+
+msgid "Put money for the bill aside"
+msgstr "กันเงินไว้จ่ายบิล"
+
+msgid "Putting a guild back in the book costs one Sapphire. The heir turned out every pocket in the house, and then the pockets of the coats of the dead. It wasn't enough."
+msgstr "การนำกิลด์กลับเข้าสมุดต้องใช้หนึ่งแซฟไฟร์ ทายาทล้วงกระเป๋าทุกใบในบ้าน แล้วก็ล้วงกระเป๋าเสื้อคลุมของคนตาย มันยังไม่พอ"
+
+msgid "Putting the guild back in the book costs {money}. The heir gets {share} of the money, every office a little smaller, and the family name, worth {times} times the first one's now."
+msgstr "การนำกิลด์กลับเข้าสมุดต้องใช้ {money} ทายาทได้เงิน {share} สำนักงานทุกแห่งเล็กลงหน่อย และได้ชื่อตระกูล ซึ่งตอนนี้มีค่า {times} เท่าของชื่อคนแรก"
+
+msgid "{question}: \"{answer}\". It was the careful answer."
+msgstr "{question}: “{answer}” เป็นคำตอบที่รอบคอบ"
+
+msgid "Quiet"
+msgstr "เบา"
+
+msgid "Quiet shoes"
+msgstr "รองเท้าเงียบ"
+
+msgid "Raids into the swamps. Half of Sanbi buys them drinks and the other half pretends not to know."
+msgstr "บุกปล้นเข้าไปในหนองน้ำ ครึ่งซันบีเลี้ยงเหล้าพวกเขา อีกครึ่งแกล้งทำเป็นไม่รู้"
+
+msgid "{rate} a day"
+msgstr "วันละ {rate}"
+
+msgid "{rate} a day, and {takes} of what you earn until it's paid. You know how this works."
+msgstr "วันละ {rate} และ {takes} ของรายได้คุณจนกว่าจะจ่ายหมด คุณก็รู้ว่าเรื่องแบบนี้เป็นยังไง"
+
+msgid "Reach 1039 A.G."
+msgstr "ไปถึง 1039 A.G."
+
+msgid "Reach 1390 everywhere, and with a clean record."
+msgstr "ไปถึงปี 1390 โดยมีคุณอยู่ทุกที่ และประวัติขาวสะอาด"
+
+msgid "Reach 1390 with Forway in your book."
+msgstr "ไปถึงปี 1390 โดยมีฟอร์เวย์อยู่ในสมุดของคุณ"
+
+msgid "Reach 1390 with towns that are glad of you."
+msgstr "ไปถึงปี 1390 โดยมีเมืองที่ดีใจที่มีคุณ"
+
+msgid "Reach any coastal town early, with no road to pay for."
+msgstr "ไปถึงเมืองชายฝั่งไหนก็ได้ตั้งแต่ต้น โดยไม่ต้องจ่ายค่าถนน"
+
+msgid "Reach the tenth generation."
+msgstr "ไปถึงรุ่นที่สิบ"
+
+msgid "Read how it ended"
+msgstr "อ่านว่ามันจบยังไง"
+
+msgid "Read it out loud"
+msgstr "อ่านออกเสียงดังๆ"
+
+msgid "Read page two"
+msgstr "อ่านหน้าสอง"
+
+msgid "Red Winga is taken down."
+msgstr "เรดวิงกาถูกโค่น"
+
+msgid "Refinance"
+msgstr "รีไฟแนนซ์"
+
+msgid "Remembered birthdays"
+msgstr "จำวันเกิดได้"
+
+msgid "Rich families marry each other. The four leaders are now one very large dinner table."
+msgstr "ตระกูลรวยแต่งงานกันเอง ผู้นำทั้งสี่ตอนนี้กลายเป็นโต๊ะอาหารเย็นขนาดใหญ่มากโต๊ะเดียว"
+
+msgid "Rich people order verdicts like they order wine."
+msgstr "คนรวยสั่งคำตัดสินเหมือนสั่งไวน์"
+
+msgid "Rival"
+msgstr "คู่แข่ง"
+
+msgid "Rivals can buy a verdict against you."
+msgstr "คู่แข่งซื้อคำตัดสินเล่นงานคุณได้"
+
+msgid "{rival} bought a late loan of yours in {town}. That shop is theirs for a year."
+msgid_plural "{rival} bought {n} late loans of yours, one of them in {town}. Those shops are theirs for a year."
+msgstr[0] "{rival} ซื้อเงินกู้ค้างชำระของคุณ {n} ก้อน รวมถึงใน{town} ร้านที่ซื้อไปเป็นของพวกเขาหนึ่งปี"
+
+msgid "{rival} bought this loan. The shop is theirs for another {time}."
+msgstr "{rival} ซื้อเงินกู้ก้อนนี้ไป ร้านเป็นของพวกเขาอีก {time}"
+
+msgid "Roadblock"
+msgstr "ปิดถนน"
+
+msgid "run it"
+msgstr "คุมที่นี่"
+
+msgid "Runners who bring Walking Heart stones down from Hifuna."
+msgstr "คนส่งของที่นำหินวอล์กกิงฮาร์ตลงมาจากฮิฟูนา"
+
+msgid "Runs a franchise model in the countryside and never kills."
+msgstr "ใช้ระบบแฟรนไชส์ในชนบทและไม่เคยฆ่าใคร"
+
+msgid "Sanbi loyalists who want their king back."
+msgstr "ผู้ภักดีต่อซันบีที่อยากได้ราชาของตนกลับมา"
+
+msgid "Sanbi pays them for its own Pearls."
+msgstr "ซันบีจ่ายเงินให้พวกเขาเพื่อเพิร์ลของตัวเอง"
+
+msgid "Sanbi Region"
+msgstr "ภูมิภาคซันบี"
+
+msgid "Sanbi's pearl collectors, at war with the Cruros."
+msgstr "คนงมเพิร์ลของซันบี ที่ทำสงครามกับพวกครูโร"
+
+msgid "Sanbi's villages vote for their own leaders again, and the cause runs out of angry people."
+msgstr "หมู่บ้านของซันบีได้โหวตเลือกผู้นำของตัวเองอีกครั้ง และอุดมการณ์นี้ก็ไม่เหลือคนโกรธ"
+
+msgid "Save here"
+msgstr "บันทึกที่นี่"
+
+msgid "Save now"
+msgstr "บันทึกเลย"
+
+msgid "Saved"
+msgstr "บันทึกแล้ว"
+
+msgid "Saved. The game also saves itself at every council."
+msgstr "บันทึกแล้ว เกมยังบันทึกเองทุกครั้งที่มีสภาด้วย"
+
+msgid "Saved: the book closes"
+msgstr "บันทึกแล้ว: สมุดปิดลง"
+
+msgid "Saves"
+msgstr "เซฟเกม"
+
+msgid "Say the ink has faded"
+msgstr "บอกว่าหมึกจางแล้ว"
+
+msgid "Section #9 is added to the treaty: Forway manages essential goods and pays subsidies."
+msgstr "มาตรา #9 ถูกเพิ่มในสนธิสัญญา: ฟอร์เวย์ดูแลสินค้าจำเป็นและจ่ายเงินอุดหนุน"
+
+msgid "Section #9 is added: Forway manages essential goods."
+msgstr "มาตรา #9 ถูกเพิ่มเข้ามา: ฟอร์เวย์ดูแลสินค้าจำเป็น"
+
+msgid "See what every borrower owes anyone, and buy any of those debts."
+msgstr "ดูได้ว่าผู้กู้ทุกคนเป็นหนี้ใครเท่าไร และซื้อหนี้ก้อนไหนก็ได้"
+
+msgid "Sell an extension."
+msgstr "ขายการต่อเวลา"
+
+msgid "Sell the same borrower four extensions."
+msgstr "ขายการต่อเวลาให้ผู้กู้คนเดิมสี่ครั้ง"
+
+msgid "Send flowers"
+msgstr "ส่งดอกไม้ไป"
+
+msgid "Send the heir out to collect"
+msgstr "ส่งทายาทออกไปเก็บเงิน"
+
+msgid "Send your regards"
+msgstr "ฝากความคิดถึงไป"
+
+msgid "Settings"
+msgstr "การตั้งค่า"
+
+msgid "Settle"
+msgstr "ยอมความ"
+
+msgid "Seven centuries. Everybody owes you something."
+msgstr "เจ็ดศตวรรษ ทุกคนติดหนี้อะไรคุณสักอย่าง"
+
+msgid "{share} of what you earn"
+msgstr "{share} ของรายได้คุณ"
+
+msgid "Shark"
+msgstr "หน้าเลือด"
+
+msgid "Shark loan"
+msgstr "เงินกู้หน้าเลือด"
+
+msgid "Shark rate here"
+msgstr "อัตราหน้าเลือดที่นี่"
+
+msgid "Shops taken"
+msgstr "ร้านที่ยึดมา"
+
+msgid "Sick of the BS, they cut the chokers, walk out and keep the keys."
+msgstr "เบื่อเรื่องห่าเหวเต็มที พวกเธอตัดโชกเกอร์ เดินออกมา แล้วเก็บกุญแจไว้"
+
+msgid "Signed for your exile"
+msgstr "ลงนามเนรเทศคุณ"
+
+msgid "Signed in blood"
+msgstr "ลงนามด้วยเลือด"
+
+msgid "Slavery ends on paper, so the slavers move to paper."
+msgstr "ระบบทาสจบลงบนกระดาษ พ่อค้าทาสจึงย้ายไปอยู่บนกระดาษ"
+
+msgid "Slower, but free."
+msgstr "ช้ากว่า แต่ฟรี"
+
+msgid "Small groups on the Deltacross trails start using the name because nobody takes it seriously."
+msgstr "กลุ่มเล็กๆ บนเส้นทางเดลตาครอสเริ่มใช้ชื่อนี้เพราะไม่มีใครเอาจริงกับมัน"
+
+msgid "Small guilds led by women start covering for each other on the Forway to Sanbi road, where the Blue Wozens have just turned up."
+msgstr "กิลด์เล็กๆ ที่นำโดยผู้หญิงเริ่มคุ้มกันให้กันบนถนนจากฟอร์เวย์ถึงซันบี ที่ซึ่งบลูโวเซนเพิ่งโผล่มา"
+
+msgid "Somebody dug a tunnel"
+msgstr "มีคนขุดอุโมงค์"
+
+msgid "Somebody proved you know the wrong people. An authority signed for your exile."
+msgstr "มีคนพิสูจน์ได้ว่าคุณรู้จักคนผิดกลุ่ม ผู้มีอำนาจคนหนึ่งลงนามเนรเทศคุณ"
+
+msgid "Somebody says the word cap"
+msgstr "มีคนพูดคำว่าเพดาน"
+
+msgid "Somebody signs for your exile"
+msgstr "มีคนลงนามเนรเทศคุณ"
+
+msgid "Sounds"
+msgstr "เสียง"
+
+msgid "Start a house"
+msgstr "เริ่มตระกูล"
+
+msgid "Start a new house"
+msgstr "เริ่มตระกูลใหม่"
+
+msgid "Start with a pile of the old kingdom's money."
+msgstr "เริ่มต้นด้วยเงินกองหนึ่งของอาณาจักรเก่า"
+
+msgid "Stay out of it"
+msgstr "อยู่ห่างๆ ไว้"
+
+msgid "Still here"
+msgstr "ยังอยู่ที่นี่"
+
+msgid "Still owed from last time"
+msgstr "ค้างมาจากคราวก่อน"
+
+msgid "Still there, still the same size, still the same deal. The one faction that never changed."
+msgstr "ยังอยู่ ยังขนาดเท่าเดิม ยังข้อตกลงเดิม กลุ่มเดียวที่ไม่เคยเปลี่ยน"
+
+msgid "Stop the clock on their debts"
+msgstr "หยุดนับเวลาหนี้ของพวกเขา"
+
+msgid "Straight from the shell"
+msgstr "สดจากเปลือก"
+
+msgid "strong"
+msgstr "แข็งแกร่ง"
+
+msgid "Strong knuckles"
+msgstr "กำปั้นหนัก"
+
+msgid "Sundeath keeps their banners the longest, since it never needed convincing."
+msgstr "ซันเดธเก็บธงของพวกเขาไว้นานที่สุด เพราะที่นั่นไม่เคยต้องมีใครมาโน้มน้าว"
+
+msgid "Sundeath's pharaoh"
+msgstr "ฟาโรห์แห่งซันเดธ"
+
+msgid "{s} s"
+msgstr "{s} วิ"
+
+msgid "Take the shop"
+msgstr "ยึดร้าน"
+
+msgid "Teach the heir the book"
+msgstr "สอนทายาทเรื่องสมุด"
+
+msgid "Tear up the worst contracts"
+msgstr "ฉีกสัญญาที่แย่ที่สุดทิ้ง"
+
+msgid "Ten portraits on the stairs"
+msgstr "สิบภาพเหมือนบนบันได"
+
+msgid "Text size"
+msgstr "ขนาดตัวอักษร"
+
+msgid "That can't be done"
+msgstr "ทำแบบนั้นไม่ได้"
+
+msgid "That family is the baron's, and Kozaku has not forgiven them. The Blue Wozens finish it."
+msgstr "ตระกูลนั้นคือตระกูลของบารอน และโคซากุยังไม่ให้อภัย บลูโวเซนปิดฉากมัน"
+
+msgid "That isn't a save"
+msgstr "นั่นไม่ใช่เซฟ"
+
+msgid "The adventurers came back, one short, with a chest. Your part was as good as they said."
+msgstr "นักผจญภัยกลับมาแล้ว ขาดไปหนึ่งคน พร้อมหีบหนึ่งใบ ส่วนของคุณดีอย่างที่พวกเขาพูดไว้"
+
+msgid "The adventurers' rope came back. That's all that did."
+msgstr "เชือกของนักผจญภัยกลับมาแล้ว กลับมาแค่นั้นแหละ"
+
+msgid "The angriest region is at {ire} of 100. A gift takes {n} off everywhere, and the next one costs more."
+msgstr "ภูมิภาคที่โกรธที่สุดอยู่ที่ {ire} จาก 100 ของขวัญลดทุกที่ลง {n} และครั้งถัดไปจะแพงขึ้น"
+
+msgid "The bad Wood Yabuca get in. The guild starts selling protection from the Wood People it sets loose itself."
+msgstr "พวกวูดยาบูกาเลวๆ แทรกตัวเข้ามา กิลด์เริ่มขายความคุ้มครองจากวูดพีเพิลที่ตัวเองเป็นคนปล่อย"
+
+msgid "The Bagarisa Brothers' successors, who sell verdicts."
+msgstr "ผู้สืบทอดของบาการิซาบราเธอร์สที่ขายคำตัดสิน"
+
+msgid "The bandits of the Ganyrami ruins and Aldemeri call themselves Beer Balls too."
+msgstr "โจรของซากปรักหักพังแกนีรามีและอัลเดเมรีก็เรียกตัวเองว่าเบียร์บอลส์เหมือนกัน"
+
+msgid "The berries were small and the days were long. Half your borrowers ask to be let off a little."
+msgstr "ผลเบอร์รีเล็ก วันก็ยาวนาน ผู้กู้ของคุณครึ่งหนึ่งขอให้ผ่อนผันสักนิด"
+
+msgid "The best run houses in the four kingdoms, with a share for everyone and no secrets for sale. Mostly."
+msgstr "สถานบริการที่บริหารดีที่สุดในสี่อาณาจักร มีส่วนแบ่งให้ทุกคนและไม่ขายความลับ ก็ส่วนใหญ่นะ"
+
+msgid "The biggest hand collections in the game, all along that road."
+msgstr "การเก็บเงินด้วยมือที่ได้มากที่สุดในเกม ตลอดเส้นทางนั้น"
+
+msgid "The bill so far"
+msgstr "บิลจนถึงตอนนี้"
+
+msgid "The bill wasn't paid, and then it wasn't paid again. They took the balls, the desks and the sign over the door. Someone from the embassy is already measuring the windows."
+msgstr "บิลไม่ได้จ่าย แล้วก็ไม่ได้จ่ายอีกครั้ง พวกเขาเอาบอลไป เอาโต๊ะไป เอาป้ายเหนือประตูไป มีคนจากสถานทูตมาวัดหน้าต่างอยู่แล้ว"
+
+msgid "The bill wasn't paid. Forway called the debt in: {money}."
+msgstr "ไม่ได้จ่ายบิล ฟอร์เวย์เรียกหนี้คืน: {money}"
+
+msgid "The bill wasn't paid. You owe {money}. Until it's paid, Forway takes nine tenths of everything you earn. If any of it is still owed after the next council, the house is finished, and it's a final end."
+msgstr "ไม่ได้จ่ายบิล คุณเป็นหนี้ {money} จนกว่าจะจ่ายหมด ฟอร์เวย์จะหักเก้าในสิบของทุกอย่างที่คุณหาได้ ถ้ายังเหลือหนี้หลังสภาครั้งหน้า ตระกูลนี้จบสิ้น และเป็นจุดจบถาวร"
+
+msgid "The bill: called in. You owe {money}."
+msgstr "บิล: ถูกเรียกคืน คุณเป็นหนี้ {money}"
+
+msgid "The bill: settled"
+msgstr "บิล: เรียบร้อย"
+
+msgid "The Blood and Soil groups are rivals. Lend too much to one and the other stops paying."
+msgstr "กลุ่มบลัดกับกลุ่มซอยล์เป็นคู่แข่งกัน ปล่อยกู้ให้ฝั่งหนึ่งมากไป อีกฝั่งจะหยุดจ่าย"
+
+msgid "The book"
+msgstr "สมุด"
+
+msgid "The book or the door"
+msgstr "สมุดหรือประตู"
+
+msgid "The boss's road"
+msgstr "ถนนของลูกพี่"
+
+msgid "The Bright-Reds who stayed start charging."
+msgstr "พวกแดงสดที่ยังอยู่เริ่มคิดเงิน"
+
+msgid "The brothers die of old age within a year of each other. Nobody agrees on who judges next."
+msgstr "สองพี่น้องตายด้วยวัยชราห่างกันไม่ถึงปี ไม่มีใครตกลงกันได้ว่าใครจะเป็นคนตัดสินต่อ"
+
+msgid "The carts are stuck between two of your offices. Forway will fix it in five years, it says, as it said five years ago."
+msgstr "เกวียนติดอยู่ระหว่างสำนักงานสองแห่งของคุณ ฟอร์เวย์บอกว่าจะซ่อมในอีกห้าปี เหมือนที่บอกเมื่อห้าปีก่อน"
+
+msgid "The catch: {text}"
+msgstr "ข้อเสีย: {text}"
+
+msgid "The chest won't close"
+msgstr "หีบปิดไม่ลง"
+
+msgid "The clerk collects and lends by itself now"
+msgstr "ตอนนี้เสมียนเก็บเงินและปล่อยกู้เองแล้ว"
+
+msgid "The clerk collects, lends again and sells extensions."
+msgstr "เสมียนเก็บเงิน ปล่อยกู้ต่อ และขายการต่อเวลา"
+
+msgid "The clerks want a raise"
+msgstr "เสมียนอยากขึ้นเงินเดือน"
+
+msgid "The clock runs again"
+msgstr "นาฬิกาเดินต่อ"
+
+msgid "The clock stops"
+msgstr "นาฬิกาหยุด"
+
+msgid "The collectors say the money is at the door. The clerks say it's in the book. They've stopped having lunch together."
+msgstr "คนเก็บเงินบอกว่าเงินอยู่ที่ประตู เสมียนบอกว่าอยู่ในสมุด พวกเขาเลิกกินข้าวเที่ยงด้วยกันแล้ว"
+
+msgid "The contract with the baron goes bad. Kozaku and two others start robbing the baron's family."
+msgstr "สัญญากับบารอนพังไม่เป็นท่า โคซากุกับอีกสองคนเริ่มปล้นครอบครัวของบารอน"
+
+msgid "The council of {year}"
+msgstr "สภาปี {year}"
+
+msgid "The desert is closed, and Forway counts you among the people who closed it. An authority signed for your exile."
+msgstr "ทะเลทรายถูกปิด และฟอร์เวย์นับคุณเป็นหนึ่งในคนที่ปิดมัน ผู้มีอำนาจคนหนึ่งลงนามเนรเทศคุณ"
+
+msgid "The end, in 1390"
+msgstr "ตอนจบ ในปี 1390"
+
+msgid "The family disappears on the road. The two brothers start with the bandits nearest home."
+msgstr "ครอบครัวหายไปบนถนน สองพี่น้องเริ่มจากโจรที่อยู่ใกล้บ้านที่สุด"
+
+msgid "The family name is worth 20% more."
+msgstr "ชื่อตระกูลมีค่าเพิ่ม 20%"
+
+msgid "The family sits down with the map. There are more towns on it than chairs in the room."
+msgstr "ครอบครัวนั่งลงล้อมแผนที่ เมืองบนนั้นมีมากกว่าเก้าอี้ในห้อง"
+
+msgid "The farm south of Forway is destroyed when a Hifuna beast explodes in it. The other franchises carry on."
+msgstr "ฟาร์มทางใต้ของฟอร์เวย์ถูกทำลายเมื่อสัตว์อสูรฮิฟูนาระเบิดในนั้น แฟรนไชส์อื่นๆ ดำเนินต่อไป"
+
+msgid "The few who are left move toward Fuhrair and turn to living long enough to see it happen."
+msgstr "คนไม่กี่คนที่เหลือย้ายไปทางฟูแรร์ และหันไปหาทางมีชีวิตให้ยาวพอจะได้เห็นมันเกิดขึ้น"
+
+msgid "The franchise model: one chef, one herbalist and ten cultivators for each farm."
+msgstr "ระบบแฟรนไชส์: เชฟหนึ่งคน นักสมุนไพรหนึ่งคน และผู้เพาะปลูกสิบคนต่อฟาร์ม"
+
+msgid "The gang is now three generations of people working for one boss who no longer says why."
+msgstr "ตอนนี้แก๊งคือคนสามรุ่นที่ทำงานให้ลูกพี่คนเดียวที่ไม่บอกอีกแล้วว่าทำไปทำไม"
+
+msgid "The guilds take Hidden Soreno's money and protection and answer to them from here on."
+msgstr "กิลด์ต่างๆ รับเงินและการคุ้มครองจากฮิดเดนโซเรโน และขึ้นตรงกับพวกเขานับแต่นี้"
+
+msgid "The heir takes the chair"
+msgstr "ทายาทขึ้นนั่งเก้าอี้"
+
+msgid "The heir took the chair, with {backer} behind the house."
+msgstr "ทายาทขึ้นนั่งเก้าอี้ โดยมี{backer}หนุนหลังตระกูล"
+
+msgid "The house is lost"
+msgstr "เสียตระกูลไปแล้ว"
+
+msgid "The house stands, the book is open, and there is a chair ready for the next one. Twenty-three heirs, and nobody closed the door behind them."
+msgstr "ตระกูลยังยืนอยู่ สมุดยังเปิดอยู่ และมีเก้าอี้พร้อมสำหรับคนถัดไป ทายาทยี่สิบสามคน และไม่มีใครปิดประตูตามหลังเลย"
+
+msgid "The house stood for"
+msgstr "ตระกูลยืนหยัดมา"
+
+msgid "The king's guards refuse to hand in their bows and hold the woods around Sanbi."
+msgstr "องครักษ์ของราชาไม่ยอมส่งมอบธนูและยึดป่ารอบซันบีไว้"
+
+msgid "The kingdoms still stand. So does the plan, and it has never been this well paid for. Nobody will write down where the money came from. You taught them that."
+msgstr "อาณาจักรทั้งหลายยังอยู่ แผนการก็ยังอยู่ และไม่เคยมีเงินหนุนดีเท่านี้มาก่อน จะไม่มีใครจดว่าเงินมาจากไหน คุณเป็นคนสอนพวกเขาเอง"
+
+msgid "The largest loans in the game, and one big strike that ruins a rival."
+msgstr "เงินกู้ก้อนใหญ่ที่สุดในเกม และหมัดหนักหนึ่งครั้งที่ทำให้คู่แข่งล่มจม"
+
+msgid "The last boat sinks by itself."
+msgstr "เรือลำสุดท้ายจมไปเอง"
+
+msgid "The last chef takes a job with Forway."
+msgstr "เชฟคนสุดท้ายไปรับงานกับฟอร์เวย์"
+
+msgid "The last crew goes up and doesn't come down. Their hidden stones are still out there, and one is waiting for Kozaku."
+msgstr "ทีมสุดท้ายขึ้นไปแล้วไม่กลับลงมา หินที่พวกเขาซ่อนยังอยู่ที่ไหนสักแห่ง และก้อนหนึ่งกำลังรอโคซากุ"
+
+msgid "The last guides go back to showing people the way, for tips."
+msgstr "คนนำทางกลุ่มสุดท้ายกลับไปบอกทางผู้คน แลกกับเงินทิป"
+
+msgid "The last of the first Fallen Tree are caught or revived into debt."
+msgstr "คนสุดท้ายของฟอลเลนทรีรุ่นแรกถูกจับหรือถูกชุบชีวิตกลับมาเป็นหนี้"
+
+msgid "The last of them walk into Bahyum Castle on a bad mood day."
+msgstr "คนสุดท้ายของพวกเขาเดินเข้าปราสาทบาฮยุมในวันที่มันอารมณ์เสีย"
+
+msgid "The last subgroup stops pretending to be a group."
+msgstr "กลุ่มย่อยสุดท้ายเลิกแสร้งว่าเป็นกลุ่ม"
+
+msgid "The last town you lent in has a battalion in its square and a new leader in its hall. There's nobody left who can borrow, and nobody left who would."
+msgstr "เมืองสุดท้ายที่คุณปล่อยกู้มีกองพันอยู่ในจัตุรัสและมีผู้นำคนใหม่ในศาลากลาง ไม่เหลือใครที่กู้ได้ และไม่เหลือใครที่อยากกู้"
+
+msgid "The Lenders"
+msgstr "The Lenders"
+
+msgid "The letters for this language couldn't be downloaded"
+msgstr "ดาวน์โหลดตัวอักษรของภาษานี้ไม่สำเร็จ"
+
+msgid "The loan from Forway has grown past anything it was. Forway called the debt in: {money}."
+msgstr "เงินกู้จากฟอร์เวย์พอกพูนเกินกว่าที่เคยเป็น ฟอร์เวย์เรียกหนี้คืน: {money}"
+
+msgid "The loan from Forway has grown past anything it was. You owe {money}. Until it's paid, Forway takes nine tenths of everything you earn. If any of it is still owed after the next council, the house is finished, and it's a final end."
+msgstr "เงินกู้จากฟอร์เวย์พอกพูนเกินกว่าที่เคยเป็น คุณเป็นหนี้ {money} จนกว่าจะจ่ายหมด ฟอร์เวย์จะหักเก้าในสิบของทุกอย่างที่คุณหาได้ ถ้ายังเหลือหนี้หลังสภาครั้งหน้า ตระกูลนี้จบสิ้น และเป็นจุดจบถาวร"
+
+msgid "The most money, if you chase it. Four in ten don't pay on the day."
+msgstr "ได้เงินมากที่สุด ถ้าคุณตามทวง สี่ในสิบคนไม่จ่ายตรงวัน"
+
+msgid "The name moves toward the terms you lend on, and it decides who will back the next heir. It's worth {times} times the first one's: every loan is that much bigger. The next heir gets {next}."
+msgstr "ชื่อเสียงจะเอนไปทางเงื่อนไขที่คุณปล่อยกู้ และเป็นตัวตัดสินว่าใครจะหนุนหลังทายาทคนถัดไป มันมีค่า {times} เท่าของชื่อคนแรก: เงินกู้ทุกก้อนใหญ่ขึ้นเท่านั้น ทายาทคนถัดไปได้ {next}"
+
+msgid "The new game ends here."
+msgstr "เกมใหม่จบลงตรงนี้"
+
+msgid "The next heir inherits a tenth more of everything."
+msgstr "ทายาทคนถัดไปได้มรดกทุกอย่างเพิ่มหนึ่งในสิบ"
+
+msgid "The next heir inherits a tenth more."
+msgstr "ทายาทคนถัดไปได้มรดกเพิ่มหนึ่งในสิบ"
+
+msgid "The old bandit gang is long gone after a war with its own children. The guilds that descend from it run Flatland and pick who sits in the embassy."
+msgstr "แก๊งโจรเก่าหายไปนานแล้วหลังทำสงครามกับลูกหลานของตัวเอง กิลด์ที่สืบทอดมาปกครองแฟลตแลนด์และเลือกว่าใครจะนั่งในสถานทูต"
+
+msgid "The one who comes after you has opinions, and has started to say them at dinner."
+msgstr "คนที่จะมาต่อจากคุณมีความเห็น และเริ่มพูดมันออกมาบนโต๊ะอาหารเย็น"
+
+msgid "The only heist by the original Beer Balls: fat men in Tolerideme after beer money, caught on the spot."
+msgstr "การปล้นครั้งเดียวของเบียร์บอลส์ตัวจริง: ชายอ้วนในโทเลอริดีมที่อยากได้เงินซื้อเบียร์ ถูกจับคาที่"
+
+msgid "The other lender"
+msgstr "เจ้าหนี้อีกราย"
+
+msgid "The other lender buys a late loan"
+msgstr "เจ้าหนี้อีกรายซื้อเงินกู้ค้างชำระ"
+
+msgid "The palace still has a bench free. Merchants on it hear things a year early."
+msgstr "ในพระราชวังยังมีม้านั่งว่าง พ่อค้าที่นั่งตรงนั้นรู้ข่าวก่อนใครหนึ่งปี"
+
+msgid "The peak as Pussy Power, with dog tags and an insignia on the right arm."
+msgstr "จุดสูงสุดในชื่อพุสซีพาวเวอร์ พร้อมป้ายห้อยคอและเครื่องหมายบนแขนขวา"
+
+msgid "The pharaoh's word is absolute. A decree can cancel a batch of your loans."
+msgstr "คำของฟาโรห์ถือเป็นที่สุด พระราชโองการเดียวยกเลิกเงินกู้ของคุณได้ทั้งชุด"
+
+msgid "The pharaoh's word: some of your loans never existed."
+msgstr "คำของฟาโรห์: เงินกู้บางก้อนของคุณไม่เคยมีอยู่จริง"
+
+msgid "The present day"
+msgstr "ปัจจุบัน"
+
+msgid "The press is stuck again"
+msgstr "แท่นพิมพ์ติดอีกแล้ว"
+
+msgid "The price of everything"
+msgstr "ราคาของทุกอย่าง"
+
+msgid "The printers can't make contracts until somebody pays for a new roller."
+msgstr "ช่างพิมพ์ทำสัญญาไม่ได้จนกว่าจะมีคนจ่ายค่าลูกกลิ้งใหม่"
+
+msgid "The Prosperity Treaty. Forway is founded, with embassies, adventurers and one currency."
+msgstr "สนธิสัญญาแห่งความรุ่งเรือง ฟอร์เวย์ก่อตั้งขึ้น พร้อมสถานทูต นักผจญภัย และสกุลเงินเดียว"
+
+msgid "The question of the year lands in the book"
+msgstr "คำถามประจำปีมาถึงในสมุด"
+
+msgid "The quickest money of any backer."
+msgstr "เงินมาไวที่สุดในบรรดาผู้หนุนหลังทั้งหมด"
+
+msgid "The research pays off. Some of their members are far older than they should be."
+msgstr "การค้นคว้าได้ผล สมาชิกบางคนแก่กว่าที่ควรจะเป็นมาก"
+
+msgid "The richest people in Forway, slow to act and extremely precise. Flatland's bandit guilds fold into them."
+msgstr "คนรวยที่สุดในฟอร์เวย์ ลงมือช้าแต่แม่นยำสุดขีด กิลด์โจรของแฟลตแลนด์เข้ามาอยู่ใต้พวกเขา"
+
+msgid "The road is mud"
+msgstr "ถนนเป็นโคลน"
+
+msgid "The shop is boarded up. The whole street saw it."
+msgstr "ร้านถูกตอกไม้ปิด คนทั้งถนนเห็นหมด"
+
+msgid "The steward decides for you"
+msgstr "ผู้ดูแลตัดสินใจแทนคุณ"
+
+msgid "The steward holds this council in {n} s."
+msgstr "ผู้ดูแลจะจัดสภาครั้งนี้ใน {n} วิ"
+
+msgid "The three sisters come to Tolerideme and turn it into farmland over the next sixty years."
+msgstr "สามพี่น้องมาถึงโทเลอริดีมและเปลี่ยนมันเป็นพื้นที่เกษตรตลอดหกสิบปีต่อมา"
+
+msgid "The towns bled dry"
+msgstr "เมืองที่ถูกสูบจนแห้ง"
+
+msgid "The trade grants are renewed"
+msgstr "ต่ออายุใบอนุญาตค้าขาย"
+
+msgid "The trees walked over two of your borrowers. The guild says it wasn't on purpose."
+msgstr "ต้นไม้เดินเหยียบผู้กู้ของคุณสองคน กิลด์บอกว่าไม่ได้ตั้งใจ"
+
+msgid "The triangle way"
+msgstr "แบบฉบับไทรแองเกิล"
+
+msgid "The trusted house"
+msgstr "ตระกูลที่ไว้ใจได้"
+
+msgid "The uprising fails. A desert nobody can cross starves the people holding it first, and Gandew and Forway take the towers back one by one."
+msgstr "การลุกฮือล้มเหลว ทะเลทรายที่ไม่มีใครข้ามได้ทำให้คนที่ยึดมันไว้อดอยากก่อน และแกนดิวกับฟอร์เวย์ยึดหอคอยคืนทีละแห่ง"
+
+msgid "The uprising won, and it pays its debts: many times over."
+msgstr "การลุกฮือชนะแล้ว และจ่ายหนี้คืน: หลายเท่าตัว"
+
+msgid "The uprising. They put out the tower fires and hold the whole Gandew region hostage: nobody crosses the desert until it separates from Forway."
+msgstr "การลุกฮือ พวกเขาดับไฟบนหอคอยและจับทั้งภูมิภาคแกนดิวเป็นตัวประกัน: ไม่มีใครข้ามทะเลทรายได้จนกว่าจะแยกตัวจากฟอร์เวย์"
+
+msgid "The uprising. Tolerideme gets its Farm Leader and its Alcohol Leader."
+msgstr "การลุกฮือ โทเลอริดีมได้ผู้นำฝ่ายเกษตรและผู้นำฝ่ายแอลกอฮอล์"
+
+msgid "The villages became a kingdom through the treaty, as an exchange of favors. Leaders and governor keep each other in check, and Deltacross votes by the back door."
+msgstr "หมู่บ้านต่างๆ กลายเป็นอาณาจักรผ่านสนธิสัญญา เป็นการแลกเปลี่ยนน้ำใจกัน เหล่าผู้นำกับผู้ว่าการคอยคานอำนาจกัน และเดลตาครอสโหวตทางประตูหลัง"
+
+msgid "The Walking Heart stone, then every road between Forway and Sanbi."
+msgstr "หินวอล์กกิงฮาร์ต แล้วก็ถนนทุกสายระหว่างฟอร์เวย์กับซันบี"
+
+msgid "The wells are low"
+msgstr "น้ำในบ่อเหลือน้อย"
+
+msgid "The whole south of the map, Sundeath included, and into Forway. 2 Dark-Red and 17+ Bright-Red."
+msgstr "ทั้งภาคใต้ของแผนที่รวมถึงซันเดธ และเข้าไปถึงฟอร์เวย์ แดงเข้ม 2 คน และแดงสด 17+ คน"
+
+msgid "The wilds between Forway and Sanbi and the Lishin Ruins. The present den is not the first."
+msgstr "ดินแดนป่าเถื่อนระหว่างฟอร์เวย์กับซันบี และซากปรักหักพังลิชิน รังปัจจุบันไม่ใช่รังแรก"
+
+msgid "The world is as it was. Only the book is different."
+msgstr "โลกยังเหมือนเดิม มีแค่สมุดที่เปลี่ยนไป"
+
+msgid "The {nth} head of {house} took the chair, with {backer} behind the house."
+msgstr "ผู้นำคนที่ {n} ของ {house} ขึ้นนั่งเก้าอี้ โดยมี{backer}หนุนหลังตระกูล"
+
+msgid "Their best years. Every farm that burns is replaced by two."
+msgstr "ปีทองของพวกเขา ทุกฟาร์มที่ถูกเผามีสองฟาร์มขึ้นมาแทน"
+
+msgid "Their best years: Flatland, Sundeath and the roads into Forway."
+msgstr "ปีทองของพวกเขา: แฟลตแลนด์ ซันเดธ และถนนเข้าสู่ฟอร์เวย์"
+
+msgid "Their grandchildren join the embassy, so the protection fades each generation."
+msgstr "หลานๆ ของพวกเขาเข้าทำงานกับสถานทูต การคุ้มครองจึงจางลงทุกรุ่น"
+
+msgid "Their insignia goes up on TOP WANTED and never comes down."
+msgstr "เครื่องหมายของพวกเขาขึ้นไปอยู่บน “ผู้ต้องหาอันดับหนึ่ง” และไม่เคยถูกปลดลง"
+
+msgid "Their peak: friends in every embassy, and officials in Forway's own ranks."
+msgstr "จุดสูงสุดของพวกเขา: มีเพื่อนในทุกสถานทูต และมีเจ้าหน้าที่ในหมู่ฟอร์เวย์เอง"
+
+msgid "Then it was time for a council, so the clock stopped and waited for you."
+msgstr "แล้วก็ถึงเวลาสภา นาฬิกาจึงหยุดรอคุณ"
+
+msgid "There is an office of yours in every region, and a clean page with your name on it in every embassy. Everyone owes you something. Nobody has noticed that it's everyone."
+msgstr "มีสำนักงานของคุณในทุกภูมิภาค และมีหน้ากระดาษสะอาดที่มีชื่อคุณในทุกสถานทูต ทุกคนติดหนี้อะไรคุณสักอย่าง ไม่มีใครสังเกตว่ามันคือทุกคนจริงๆ"
+
+msgid "There isn't enough. Forway will call in the rest, and take nine tenths of what you earn until it's paid."
+msgstr "เงินไม่พอ ฟอร์เวย์จะเรียกคืนส่วนที่เหลือ และหักเก้าในสิบของรายได้คุณจนกว่าจะจ่ายหมด"
+
+msgid "There isn't enough. You already owe from last time, so this ends the house."
+msgstr "เงินไม่พอ คุณค้างจากคราวก่อนอยู่แล้ว ครั้งนี้จึงจบตระกูล"
+
+msgid "These would have you, going by your name in {year}."
+msgstr "พวกนี้ยอมรับคุณ เมื่อดูจากชื่อเสียงของคุณในปี {year}"
+
+msgid "They act out of Forway, with Flatland's bandit guilds folded under them. 4 leaders and 15+ Sorenos."
+msgstr "พวกเขาทำงานจากฟอร์เวย์ โดยมีกิลด์โจรของแฟลตแลนด์อยู่ใต้สังกัด ผู้นำ 4 คน และโซเรโน 15+ คน"
+
+msgid "They buy Flatland's bandit guilds instead of fighting them."
+msgstr "พวกเขาซื้อกิลด์โจรของแฟลตแลนด์แทนที่จะสู้กับมัน"
+
+msgid "They buy up your late borrowers unless you get there first."
+msgstr "พวกเขากว้านซื้อผู้กู้ที่ค้างชำระของคุณ เว้นแต่คุณจะไปถึงก่อน"
+
+msgid "They call in favors you can't refuse. From about 1220 they work in the open, so everyone knows whose money you use."
+msgstr "พวกเขาทวงบุญคุณที่คุณปฏิเสธไม่ได้ ตั้งแต่ราวปี 1220 พวกเขาทำอย่างเปิดเผย ทุกคนจึงรู้ว่าคุณใช้เงินใคร"
+
+msgid "They can't pay for another month."
+msgstr "พวกเขาจ่ายค่าเวลาอีกหนึ่งเดือนไม่ไหว"
+
+msgid "They clear rival bandits and collect at once, across the widest area of any faction."
+msgstr "พวกเขากวาดล้างโจรคู่แข่งและเก็บเงินทันที ในพื้นที่กว้างที่สุดของทุกกลุ่ม"
+
+msgid "They distrust outsiders. Every office you open off the island costs much more."
+msgstr "พวกเขาไม่ไว้ใจคนนอก สำนักงานทุกแห่งที่คุณเปิดนอกเกาะแพงกว่ามาก"
+
+msgid "They have a quest, a map, and no money for rope. They offer you a part of whatever is at the end of it."
+msgstr "พวกเขามีภารกิจ มีแผนที่ แต่ไม่มีเงินซื้อเชือก พวกเขาเสนอส่วนแบ่งจากอะไรก็ตามที่อยู่ปลายทาง"
+
+msgid "They have your secrets too, and their price keeps rising. Stop paying and they hand Forway the proof."
+msgstr "พวกเขามีความลับของคุณด้วย และราคาก็ขึ้นเรื่อยๆ หยุดจ่ายเมื่อไร พวกเขาจะส่งหลักฐานให้ฟอร์เวย์"
+
+msgid "They hit Manhia's circus caravan near Deltacross and free everyone in it, Perderhora included."
+msgstr "พวกเธอโจมตีขบวนละครสัตว์ของมันเฮียใกล้เดลตาครอสและปลดปล่อยทุกคนในนั้น รวมถึงเปร์เดโอรา"
+
+msgid "They hold every crossing between Endlessfog, Tastyleaf and Triangle."
+msgstr "พวกเขาคุมทุกเส้นทางข้ามน้ำระหว่างเอนด์เลสฟอก เทสตีลีฟ และไทรแองเกิล"
+
+msgid "They leave Forway for good, or so everyone thinks."
+msgstr "พวกเขาออกจากฟอร์เวย์ไปตลอดกาล หรือทุกคนคิดว่าอย่างนั้น"
+
+msgid "They punish innocent people too, and that ire is yours."
+msgstr "พวกเขาลงโทษคนบริสุทธิ์ด้วย และความโกรธนั้นตกเป็นของคุณ"
+
+msgid "They reach Sundeath, where guilty until proven innocent is already the law, and find half a city that agrees with them."
+msgstr "พวกเขาไปถึงซันเดธ ที่ซึ่งการผิดไว้ก่อนจนกว่าจะพิสูจน์ได้ว่าบริสุทธิ์เป็นกฎหมายอยู่แล้ว และพบว่าครึ่งเมืองเห็นด้วยกับพวกเขา"
+
+msgid "They register as an ordinary guild and stop being a faction."
+msgstr "พวกเธอจดทะเบียนเป็นกิลด์ธรรมดาและเลิกเป็นกลุ่ม"
+
+msgid "They sent a battalion"
+msgstr "พวกเขาส่งกองพันมา"
+
+msgid "They set the rate, and they can read your book too."
+msgstr "พวกเขาเป็นคนตั้งอัตรา และอ่านสมุดของคุณได้ด้วย"
+
+msgid "They stop hiding. What they did in the dark they now do through contracts, and TOP WANTED quietly loses their insignia."
+msgstr "พวกเขาเลิกซ่อนตัว สิ่งที่เคยทำในที่มืดตอนนี้ทำผ่านสัญญา และ “ผู้ต้องหาอันดับหนึ่ง” ก็ทำเครื่องหมายของพวกเขาหายไปเงียบๆ"
+
+msgid "They take a cut of every collection, and it grows with your success."
+msgstr "พวกเขาหักส่วนแบ่งทุกครั้งที่เก็บเงิน และส่วนแบ่งโตตามความสำเร็จของคุณ"
+
+msgid "They take over the villages on the island too, mostly by being the only ones who answer the door."
+msgstr "พวกเขาครองหมู่บ้านบนเกาะด้วย ส่วนใหญ่เพราะเป็นพวกเดียวที่เปิดประตูเมื่อมีคนเคาะ"
+
+msgid "They wrote a song about you"
+msgstr "พวกเขาแต่งเพลงถึงคุณ"
+
+msgid "They'd never borrow from anyone your backer knows."
+msgstr "พวกเขาไม่มีวันกู้จากใครก็ตามที่ผู้หนุนหลังของคุณรู้จัก"
+
+msgid "They're ignored and have no money. Everything has to come from your own pocket."
+msgstr "ไม่มีใครสนใจพวกเขาและพวกเขาไม่มีเงิน ทุกอย่างต้องออกจากกระเป๋าคุณเอง"
+
+msgid "They're on Forway's kill-on-sight list, so helping them raises your Forway bill."
+msgstr "พวกเขาอยู่ในบัญชีเจอเมื่อไรฆ่าทันทีของฟอร์เวย์ การช่วยพวกเขาจึงทำให้บิลฟอร์เวย์ของคุณสูงขึ้น"
+
+msgid "They've turned on you. The bonus is gone."
+msgstr "พวกเธอหันมาเล่นงานคุณแล้ว โบนัสหายไป"
+
+msgid "They've written it down, in three copies, with a very good argument on page two."
+msgstr "พวกเขาเขียนมาเรียบร้อย สามฉบับ พร้อมเหตุผลที่ดีมากในหน้าสอง"
+
+msgid "Things snowball"
+msgstr "ก้อนหิมะกลิ้ง"
+
+msgid "This is final, but every save you made is still there."
+msgstr "นี่คือจุดจบถาวร แต่ทุกอย่างที่คุณบันทึกไว้ยังอยู่"
+
+msgid "This save can't be opened"
+msgstr "เปิดเซฟนี้ไม่ได้"
+
+msgid "Threaten a family once and they turn on you for the rest of that generation."
+msgstr "ข่มขู่ครอบครัวไหนแค่ครั้งเดียว พวกเธอจะหันมาเล่นงานคุณไปจนจบรุ่น"
+
+msgid "Three guilds have controlled Triangle City since the Greed Period. Forway gave up some of its power there to avoid a massacre."
+msgstr "สามกิลด์คุมเมืองไทรแองเกิลมาตั้งแต่ยุคแห่งความโลภ ฟอร์เวย์ยอมสละอำนาจบางส่วนที่นั่นเพื่อเลี่ยงการสังหารหมู่"
+
+msgid "Three nari stone caches robbed, worth tens of Sapphires. One thief bleeds on the floor and is identified."
+msgstr "คลังหินนาริสามแห่งถูกปล้น มูลค่าหลายสิบแซฟไฟร์ ขโมยคนหนึ่งเลือดหยดบนพื้นและถูกระบุตัวได้"
+
+msgid "Three of the four authorities have signed for your exile to Hifuna. The next signature ends the house, and it's a final end. Bring the ire under {n} in every region before the next gathering: lend fairly, forgive, or pay a bribe at the council."
+msgstr "ผู้มีอำนาจสามในสี่คนลงนามเนรเทศคุณไปฮิฟูนาแล้ว ลายเซ็นถัดไปจะจบตระกูลนี้ และเป็นจุดจบถาวร ลดความโกรธให้ต่ำกว่า {n} ในทุกภูมิภาคก่อนการประชุมครั้งหน้า: ปล่อยกู้อย่างเป็นธรรม ยกหนี้ให้ หรือจ่ายสินบนที่สภา"
+
+msgid "Three regions report the same thing in three different handwritings. People will borrow for water."
+msgstr "สามภูมิภาครายงานเรื่องเดียวกันด้วยลายมือสามแบบ ผู้คนจะกู้เงินเพื่อซื้อน้ำ"
+
+msgid "Three Sapphire adventurers swear to finish what the courtroom scientists started."
+msgstr "นักผจญภัยระดับแซฟไฟร์สามคนสาบานว่าจะทำสิ่งที่นักวิทยาศาสตร์ประจำราชสำนักเริ่มไว้ให้สำเร็จ"
+
+msgid "{time} went by, and the house earned {money}."
+msgstr "ผ่านไป {time} และตระกูลหาเงินได้ {money}"
+
+msgid "{title}: {text}"
+msgstr "{title}: {text}"
+
+msgid "Tolerideme farm villages"
+msgstr "หมู่บ้านเกษตรของโทเลอริดีม"
+
+msgid "Tolerideme Region"
+msgstr "ภูมิภาคโทเลอริดีม"
+
+msgid "Tolerideme's brewers against the alcohol tax, which pays for a war against Bahyum."
+msgstr "คนต้มเหล้าของโทเลอริดีมที่ต่อต้านภาษีแอลกอฮอล์ ซึ่งเอาไปจ่ายสงครามกับบาฮยุม"
+
+msgid "Tolerideme's new farms push into the trees. A guild forms to kill the Wood People that fight back, and it is good at it."
+msgstr "ฟาร์มใหม่ของโทเลอริดีมรุกเข้าไปในป่า มีกิลด์ก่อตั้งขึ้นเพื่อฆ่าวูดพีเพิลที่สู้กลับ และทำได้เก่ง"
+
+msgid "Town"
+msgstr "เมือง"
+
+msgid "Towns are 10% quicker to borrow this year."
+msgstr "ปีนี้เมืองต่างๆ กู้เงินไวขึ้น 10%"
+
+msgid "Towns doing well"
+msgstr "เมืองที่ไปได้ดี"
+
+msgid "Towns grow loyal a third faster."
+msgstr "เมืองต่างๆ ภักดีเร็วขึ้นหนึ่งในสาม"
+
+msgid "Towns grow loyal. A little ire goes away."
+msgstr "เมืองต่างๆ ภักดีขึ้น ความโกรธหายไปเล็กน้อย"
+
+msgid "Towns grow loyal. Thieves look too: a twentieth of your money goes missing."
+msgstr "เมืองต่างๆ ภักดีขึ้น แต่ขโมยก็ดูด้วย: เงินหนึ่งในยี่สิบของคุณหายไป"
+
+msgid "Towns grow very loyal."
+msgstr "เมืองต่างๆ ภักดีขึ้นมาก"
+
+msgid "Towns sink into debt 15% slower."
+msgstr "เมืองต่างๆ จมหนี้ช้าลง 15%"
+
+msgid "Towns that hear them trust you, and your ire drops fast."
+msgstr "เมืองที่ได้ฟังพวกเขาจะไว้ใจคุณ และความโกรธลดลงอย่างรวดเร็ว"
+
+msgid "{town} owed half of what it earns. Forway sent a battalion, and your office there is gone."
+msgstr "{town}เป็นหนี้ถึงครึ่งหนึ่งของรายได้ ฟอร์เวย์ส่งกองพันมา และสำนักงานของคุณที่นั่นก็หายไป"
+
+msgid "Traditions"
+msgstr "ธรรมเนียม"
+
+msgid "Translated by AI from Deovandski's original English."
+msgstr "แปลโดย AI จากต้นฉบับภาษาอังกฤษของ Deovandski"
+
+msgid "Triangle City's underbelly. 3 Trianglers and 30+ Lovers."
+msgstr "โลกใต้ดินของเมืองไทรแองเกิล ไทรแองเกิลเลอร์ 3 คน และเลิฟเวอร์ 30+ คน"
+
+msgid "Tried to stay out of the treaty, and kept its own ruler and its presumption of guilt. Trades at home price in both the Freeish and Gandew regions."
+msgstr "พยายามอยู่นอกสนธิสัญญา และเก็บผู้ปกครองของตัวเองกับการสันนิษฐานว่าผิดไว้ก่อนเอาไว้ ค้าขายในราคาคนในทั้งภูมิภาคฟรีอิชและแกนดิว"
+
+msgid "Trust"
+msgstr "ไว้ใจ"
+
+msgid "Two gates"
+msgstr "สองประตู"
+
+msgid "Two pearls, please"
+msgstr "สองเพิร์ลจ้ะ"
+
+msgid "up to {n}"
+msgstr "สูงสุด {n}"
+
+msgid "Use the quiet"
+msgstr "ใช้ความเงียบให้เป็นประโยชน์"
+
+msgid "Version {version}. The world comes from HusbandOutWorld and Vraki Atlas."
+msgstr "เวอร์ชัน {version} โลกนี้มาจาก HusbandOutWorld และ Vraki Atlas"
+
+msgid "Vigilantes across the whole south. Guilty until proven innocent."
+msgstr "ศาลเตี้ยทั่วทั้งภาคใต้ ผิดไว้ก่อนจนกว่าจะพิสูจน์ได้ว่าบริสุทธิ์"
+
+msgid "Village in the {region}"
+msgstr "หมู่บ้านใน{region}"
+
+msgid "Villagers who keep bartering."
+msgstr "ชาวบ้านที่ยังแลกเปลี่ยนสิ่งของกันอยู่"
+
+msgid "Walk around it"
+msgstr "เดินอ้อมไป"
+
+msgid "War chest"
+msgstr "คลังศึก"
+
+msgid "Wasn't us"
+msgstr "ไม่ใช่พวกเรานะ"
+
+msgid "We know things"
+msgstr "เรารู้อะไรมา"
+
+msgid "What did the family learn?"
+msgstr "ตระกูลได้เรียนรู้อะไร?"
+
+msgid "What the heir wants"
+msgstr "สิ่งที่ทายาทต้องการ"
+
+msgid "What's it called?"
+msgstr "ชื่ออะไร?"
+
+msgid "When they win, every loan to them pays back many times over."
+msgstr "เมื่อพวกเขาชนะ เงินกู้ทุกก้อนที่ให้พวกเขาจะคืนกลับมาหลายเท่าตัว"
+
+msgid "Where the house grows next"
+msgstr "ตระกูลจะโตไปทางไหนต่อ"
+
+msgid "While honest: villages near Tolerideme repay faster."
+msgstr "ตอนที่ยังซื่อสัตย์: หมู่บ้านใกล้โทเลอริดีมคืนเงินเร็วขึ้น"
+
+msgid "While you were away"
+msgstr "ระหว่างที่คุณไม่อยู่"
+
+msgid "Who stands behind it, for the first thirty years?"
+msgstr "ใครยืนอยู่ข้างหลังในสามสิบปีแรก?"
+
+msgid "Who stands behind the house?"
+msgstr "ใครยืนอยู่ข้างหลังตระกูล?"
+
+msgid "Who's here in {year}"
+msgstr "ใครอยู่ที่นี่ในปี {year}"
+
+msgid "Whole villages are born owing them. Hidden Soreno prefers to dine with them than to fight them."
+msgstr "หมู่บ้านทั้งหมู่บ้านเกิดมาก็เป็นหนี้พวกเขา ฮิดเดนโซเรโนเลือกกินมื้อเย็นกับพวกเขามากกว่าสู้กัน"
+
+msgid "Wish them luck"
+msgstr "อวยพรให้โชคดี"
+
+msgid "With the deal signed they pull back from the rest of the island and keep to the city."
+msgstr "เมื่อลงนามข้อตกลงแล้ว พวกเขาถอนตัวจากส่วนอื่นของเกาะและอยู่แต่ในเมือง"
+
+msgid "Without Kozaku there are no Blue Wozens."
+msgstr "ไม่มีโคซากุก็ไม่มีบลูโวเซน"
+
+msgid "Wood People (the guild)"
+msgstr "วูดพีเพิล (กิลด์)"
+
+msgid "Word is bond"
+msgstr "คำพูดคือสัญญา"
+
+msgid "Wozefaries and Sorefaries whose families were hunted here learn the towers better than anyone."
+msgstr "โวซแฟรีส์และซอร์แฟรีส์ที่ครอบครัวเคยถูกล่าที่นี่ เรียนรู้หอคอยได้ดีกว่าใคร"
+
+msgid "Write by hand"
+msgstr "เขียนด้วยมือ"
+
+msgid "You answer a letter"
+msgstr "คุณตอบจดหมาย"
+
+msgid "You collect one loan"
+msgstr "คุณเก็บเงินกู้หนึ่งก้อน"
+
+msgid "You collect several at once"
+msgstr "คุณเก็บเงินหลายก้อนพร้อมกัน"
+
+msgid "You come back to a house that worked without you"
+msgstr "คุณกลับมาหาตระกูลที่ทำงานไปโดยไม่มีคุณ"
+
+msgid "You cross the desert for free, and rivals pay or stay out."
+msgstr "คุณข้ามทะเลทรายฟรี ส่วนคู่แข่งต้องจ่ายหรืออยู่ข้างนอก"
+
+msgid "You don't choose when they turn. After that, the trees sometimes flatten your own borrowers."
+msgstr "คุณไม่ได้เลือกว่าพวกเขาจะเปลี่ยนไปเมื่อไร หลังจากนั้นต้นไม้บางครั้งก็เหยียบผู้กู้ของคุณเองจนแบน"
+
+msgid "You draw 15% less ire."
+msgstr "คุณก่อความโกรธน้อยลง 15%"
+
+msgid "You earn 20% more while you're away."
+msgstr "คุณหาเงินได้เพิ่ม 20% ตอนที่ไม่อยู่"
+
+msgid "You forgive a loan"
+msgstr "คุณยกหนี้ให้"
+
+msgid "You got rich slowly, and people are glad you did. In most towns where you have an office, the shops are taller than it is."
+msgstr "คุณรวยขึ้นอย่างช้าๆ และผู้คนก็ดีใจ ในเมืองส่วนใหญ่ที่คุณมีสำนักงาน ร้านรวงสูงกว่าสำนักงานเสียอีก"
+
+msgid "You have an office here."
+msgstr "คุณมีสำนักงานที่นี่"
+
+msgid "You hire a clerk"
+msgstr "คุณจ้างเสมียน"
+
+msgid "You knock on the door"
+msgstr "คุณเคาะประตู"
+
+msgid "You lend"
+msgstr "คุณปล่อยกู้"
+
+msgid "You owe Forway"
+msgstr "คุณเป็นหนี้ฟอร์เวย์"
+
+msgid "You owe {money}. It takes nine tenths of everything you earn until it's paid. If any is left after the next council, the house is finished."
+msgstr "คุณเป็นหนี้ {money} มันหักเก้าในสิบของทุกอย่างที่คุณหาได้จนกว่าจะจ่ายหมด ถ้ายังเหลือหลังสภาครั้งหน้า ตระกูลนี้จบสิ้น"
+
+msgid "You run a guild that lends money. It's the year {year}. Loans run for thirty days, and a day is a second."
+msgstr "คุณบริหารกิลด์ที่ปล่อยกู้ ตอนนี้คือปี {year} เงินกู้มีอายุสามสิบวัน และหนึ่งวันคือหนึ่งวินาที"
+
+msgid "You sell another month"
+msgstr "คุณขายเวลาอีกหนึ่งเดือน"
+
+msgid "You signed for a loan of {money} from Forway. It takes {n}% of what you earn until it's paid."
+msgstr "คุณลงนามกู้เงิน {money} จากฟอร์เวย์ มันหัก {n}% ของรายได้คุณจนกว่าจะจ่ายหมด"
+
+msgid "You take the shop, and it's boarded up"
+msgstr "คุณยึดร้าน แล้วมันถูกตอกไม้ปิด"
+
+msgid "You threatened a family, and your backers heard. They've turned on you."
+msgstr "คุณข่มขู่ครอบครัวหนึ่ง และผู้หนุนหลังของคุณได้ยิน พวกเธอหันมาเล่นงานคุณแล้ว"
+
+msgid "You win the case and lose the room. Ire goes up."
+msgstr "คุณชนะคดีแต่แพ้ใจคนทั้งห้อง ความโกรธเพิ่มขึ้น"
+
+msgid "You're invited. It's not clear if that's because they like you or because they owe you."
+msgstr "คุณได้รับเชิญ ไม่แน่ชัดว่าเพราะพวกเขาชอบคุณหรือเพราะติดหนี้คุณ"
+
+msgid "Your backer only allows fair and neutral terms."
+msgstr "ผู้หนุนหลังของคุณยอมแค่เงื่อนไขเป็นธรรมและเป็นกลาง"
+
+msgid "Your backer only allows fair and shark terms."
+msgstr "ผู้หนุนหลังของคุณยอมแค่เงื่อนไขเป็นธรรมและหน้าเลือด"
+
+msgid "Your backer only allows fair terms."
+msgstr "ผู้หนุนหลังของคุณยอมแค่เงื่อนไขเป็นธรรม"
+
+msgid "Your backer only allows neutral and shark terms."
+msgstr "ผู้หนุนหลังของคุณยอมแค่เงื่อนไขเป็นกลางและหน้าเลือด"
+
+msgid "Your backer only allows neutral terms."
+msgstr "ผู้หนุนหลังของคุณยอมแค่เงื่อนไขเป็นกลาง"
+
+msgid "Your backer only allows shark terms."
+msgstr "ผู้หนุนหลังของคุณยอมแค่เงื่อนไขหน้าเลือด"
+
+msgid "Your backer's people live here, so loans are {share} bigger."
+msgstr "คนของผู้หนุนหลังคุณอยู่ที่นี่ เงินกู้จึงใหญ่ขึ้น {share}"
+
+msgid "Your backers are gone, and so is your place at the table."
+msgstr "ผู้หนุนหลังของคุณไปแล้ว ที่นั่งของคุณบนโต๊ะก็เช่นกัน"
+
+msgid "Your best people sometimes disappear without a trace, and a proven link to them counts as plotting."
+msgstr "คนเก่งที่สุดของคุณบางครั้งหายตัวไปไร้ร่องรอย และหากพิสูจน์ได้ว่าคุณเกี่ยวข้องกับพวกเขา จะนับเป็นการสมคบคิด"
+
+msgid "Your borrowers have begun to send their children to you with their first pearl, to keep it safe."
+msgstr "ผู้กู้ของคุณเริ่มส่งลูกๆ มาหาคุณพร้อมเพิร์ลแรกในชีวิต เพื่อฝากให้เก็บรักษา"
+
+msgid "Your friend at the embassy has a new desk, closer to the window, and to the bills."
+msgstr "เพื่อนของคุณที่สถานทูตได้โต๊ะใหม่ ใกล้หน้าต่างกว่าเดิม และใกล้บิลกว่าเดิม"
+
+msgid "Your Sanbi borrowers pay the toll too, so more of them fall behind."
+msgstr "ผู้กู้ของคุณในซันบีก็ต้องจ่ายค่าผ่านทาง จึงมีคนค้างชำระมากขึ้น"

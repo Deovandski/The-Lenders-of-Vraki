@@ -1,0 +1,2858 @@
+# The Lenders of Vraki in Tiếng Việt. Written by tools/game-i18n.ts: translate with its todo and apply.
+msgid ""
+msgstr ""
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "50+ members in subgroups, wherever Black Magina, the Blue Wozens, Hidden Soreno, the Triangle Lovers and the Wood People are."
+msgstr "Hơn 50 thành viên chia thành nhóm nhỏ, ở bất cứ đâu có Black Magina, Blue Wozens, Hidden Soreno, Triangle Lovers và Wood People."
+
+msgid "A bad year for gyut"
+msgstr "Một năm tệ cho gyut"
+
+msgid "A bandit leader built Flatland into the biggest village of the oasis. His gang's descendants run it through guilds, and punish anyone who talks badly about them."
+msgstr "Một thủ lĩnh cướp đã dựng Flatland thành ngôi làng lớn nhất ốc đảo. Con cháu băng của hắn điều hành nơi này qua các hội, và trừng phạt bất kỳ ai nói xấu họ."
+
+msgid "A battalion closes an office for good"
+msgstr "Một tiểu đoàn đóng cửa vĩnh viễn một văn phòng"
+
+msgid "A better office"
+msgstr "Một văn phòng tốt hơn"
+
+msgid "A borrower's wedding"
+msgstr "Đám cưới của một người vay"
+
+msgid "A city representative wants to limit what a lender may ask. The vote is close, and the hallway is full of lenders."
+msgstr "Một đại diện thành phố muốn giới hạn mức chủ nợ được đòi. Phiếu bầu sít sao, và hành lang chật kín chủ nợ."
+
+msgid "A collector with a borrowed heart went berserk. There's no office there any more."
+msgstr "Một người đòi nợ mang trái tim vay mượn nổi điên. Ở đó không còn văn phòng nào nữa."
+
+msgid "A contract only holds if it has near equal value for both sides. A borrower has read that sentence out loud, in court, twice."
+msgstr "Hợp đồng chỉ có hiệu lực nếu giá trị gần ngang nhau cho cả hai bên. Một người vay đã đọc to câu đó, trước tòa, hai lần."
+
+msgid "A council begins"
+msgstr "Hội đồng bắt đầu"
+
+msgid "A cut of every crossing, with no loan needed."
+msgstr "Một phần trong mỗi lượt qua, không cần khoản vay nào."
+
+msgid "A deal is a deal"
+msgstr "Giao kèo là giao kèo"
+
+msgid "A favour was called in, in the open this time."
+msgstr "Một ân huệ bị đòi lại, lần này thì công khai."
+
+msgid "A favour was called in. You didn't ask what for."
+msgstr "Một ân huệ bị đòi lại. Bạn không hỏi để làm gì."
+
+msgid "A few loyal houses keep the name until nobody remembers what it was for."
+msgstr "Vài nhà trung thành giữ cái tên cho tới khi không ai còn nhớ nó để làm gì."
+
+msgid "A Forway quest shut one of the village offices down."
+msgstr "Một nhiệm vụ của Forway đã đóng cửa một văn phòng ở làng."
+
+msgid "A friend at the embassy"
+msgstr "Một người bạn ở đại sứ quán"
+
+msgid "A gift for the right desk"
+msgstr "Quà cho đúng bàn"
+
+msgid "A gift for the right desk, or money to or from Forway"
+msgstr "Quà cho đúng bàn, hoặc tiền tới hay từ Forway"
+
+msgid "A handful of people own most of Forway. Everything is stable, and nothing moves. This is the seed of the corrosion that comes near the 2000s."
+msgstr "Một nhúm người sở hữu gần hết Forway. Mọi thứ ổn định, và chẳng gì nhúc nhích. Đây là mầm mống của sự mục ruỗng sẽ tới gần những năm 2000."
+
+msgid "A hidden ending."
+msgstr "Một kết cục ẩn."
+
+msgid "A house in Flatland. They start buying babies out of the desert before the Flatland guilds can catch them."
+msgstr "Một nhà ở Flatland. Họ bắt đầu mua lại trẻ sơ sinh từ sa mạc trước khi các hội của Flatland kịp bắt chúng."
+
+msgid "A ledger in the river"
+msgstr "Cuốn sổ cái dưới sông"
+
+msgid "A lender in every market. The interest is the same everywhere, which people take for fairness."
+msgstr "Chợ nào cũng có một chủ nợ. Lãi ở đâu cũng như nhau, và người ta tưởng thế là công bằng."
+
+msgid "A letter opens"
+msgstr "Một lá thư mở ra"
+
+msgid "A loan here is {money}."
+msgstr "Một khoản vay ở đây là {money}."
+
+msgid "A loan is late"
+msgstr "Một khoản vay trễ hạn"
+
+msgid "A loan is ready to collect"
+msgstr "Một khoản vay sẵn sàng để thu"
+
+msgid "A new franchise opened its door without asking you."
+msgstr "Một cửa nhượng quyền mới mở ra mà không hỏi bạn."
+
+msgid "A new house"
+msgstr "Một gia tộc mới"
+
+msgid "A new office opens"
+msgstr "Một văn phòng mới mở"
+
+msgid "A ninth section was added to the treaty: Forway now manages the goods nobody can live without. The small traders who sold them all need money, and they need it today."
+msgstr "Điều thứ chín được thêm vào hiệp ước: Forway giờ quản lý những hàng hóa mà không ai sống thiếu được. Những tiểu thương từng bán chúng đều cần tiền, và cần ngay hôm nay."
+
+msgid "A Pharaoh of Sundeath tries them under their own law. They can't prove they are innocent."
+msgstr "Một pharaoh của Sundeath xét xử họ theo chính luật của họ. Họ không chứng minh được mình vô tội."
+
+msgid "A quarter fewer borrowers miss the day for five years."
+msgstr "Số người vay trễ ngày giảm một phần tư trong năm năm."
+
+msgid "A quarter fewer borrowers miss the day."
+msgstr "Số người vay trễ ngày giảm một phần tư."
+
+msgid "A quiet network of village markets where a fish still buys boots."
+msgstr "Một mạng lưới chợ làng lặng lẽ, nơi một con cá vẫn mua được đôi ủng."
+
+msgid "A raid goes wrong in Cruro, and Sanbi stops buying the drinks."
+msgstr "Một cuộc đột kích hỏng bét ở Cruro, và Sanbi thôi mời rượu."
+
+msgid "A rival bought a verdict against you. Two shops are theirs now, and they've closed them."
+msgstr "Một đối thủ mua phán quyết chống lại bạn. Hai cửa tiệm giờ là của họ, và họ đã đóng cửa cả hai."
+
+msgid "A rumour about the money"
+msgstr "Tin đồn về tiền"
+
+msgid "A Sapphire for every Pearl you have"
+msgstr "Một Sapphire cho mỗi Pearl bạn có"
+
+msgid "A school without a roof"
+msgstr "Ngôi trường không mái"
+
+msgid "A seat at the back"
+msgstr "Một chỗ ngồi phía sau"
+
+msgid "A second peak, larger than 273 by their own count."
+msgstr "Đỉnh cao thứ hai, lớn hơn 273 theo cách họ tự đếm."
+
+msgid "A share for everyone"
+msgstr "Ai cũng có phần"
+
+msgid "A small bandit group on the roads between Flatland, Sundeath and Forway, flattened by adventurers."
+msgstr "Một nhóm cướp nhỏ trên các con đường giữa Flatland, Sundeath và Forway, bị các nhà mạo hiểm san phẳng."
+
+msgid "A small gift reached the right desk. People are less angry than they were this morning."
+msgstr "Một món quà nhỏ đã tới đúng bàn. Người ta bớt giận hơn sáng nay."
+
+msgid "A small presence in Old Fuhrair, Fuhrair, Flatland and Forway. An urban legend to most people."
+msgstr "Một sự hiện diện nhỏ ở Old Fuhrair, Fuhrair, Flatland và Forway. Với hầu hết mọi người chỉ là truyền thuyết đô thị."
+
+msgid "A small profit now, and some muttering."
+msgstr "Một món lời nhỏ ngay bây giờ, và vài tiếng lầm bầm."
+
+msgid "A splinter group that got sick of Red Winga's BS and runs the houses itself."
+msgstr "Một nhóm tách ra vì chán ngấy trò nhảm nhí khốn kiếp của Red Winga và tự điều hành các nhà."
+
+msgid "A super guild of women adventurers who look out for other women and children. 273 members at their peak, 50+ now."
+msgstr "Một siêu hội gồm các nữ mạo hiểm giả che chở cho phụ nữ khác và trẻ em. 273 thành viên lúc đỉnh cao, giờ là hơn 50."
+
+msgid "A teacher in Freeish reads the treaty out loud in a market. Few people there have heard it before."
+msgstr "Một giáo viên ở Freeish đọc to hiệp ước giữa chợ. Ít người ở đó từng nghe nó."
+
+msgid "A Tolerideme brewery buys the name. Robbing people as a Beer Ball is now a trademark problem, and Forway takes those seriously."
+msgstr "Một xưởng bia Tolerideme mua cái tên. Đi cướp với danh nghĩa Beer Ball giờ là vấn đề nhãn hiệu, mà mấy chuyện đó thì Forway rất nghiêm túc."
+
+msgid "A traveller asks what happened to the towns you lend in. The office is very nice, the traveller says. It's the rest."
+msgstr "Một lữ khách hỏi chuyện gì đã xảy ra với những thị trấn bạn cho vay. Văn phòng đẹp lắm, lữ khách nói. Là phần còn lại kìa."
+
+msgid "A usual loan"
+msgstr "Khoản vay thường thấy"
+
+msgid "A warning, or Forway calls the debt in"
+msgstr "Một lời cảnh báo, hoặc Forway đòi nợ"
+
+msgid "A widow brings a paper your grandfather signed. The debt was paid twice, by mistake."
+msgstr "Một bà góa mang tới tờ giấy ông của bạn đã ký. Món nợ đã được trả hai lần, do nhầm lẫn."
+
+msgid "Achievement: {name}"
+msgstr "Thành tựu: {name}"
+
+msgid "Achievements"
+msgstr "Thành tựu"
+
+msgid "Achievements: {n} of {all}"
+msgstr "Thành tựu: {n} trên {all}"
+
+msgid "Active in the year Sinoi the Fisherman is set in."
+msgstr "Hoạt động vào năm diễn ra Sinoi the Fisherman."
+
+msgid "Adrian"
+msgstr "Adrian"
+
+msgid "Adventurers at the door"
+msgstr "Nhà mạo hiểm trước cửa"
+
+msgid "Adventurers broken by revival fees walk out and set up in Totame."
+msgstr "Những nhà mạo hiểm khánh kiệt vì phí hồi sinh bỏ đi và lập căn cứ ở Totame."
+
+msgid "Adventurers flatten the village, the first big win of their trade, which would explain why they still gloat about it."
+msgstr "Các nhà mạo hiểm san phẳng ngôi làng, chiến thắng lớn đầu tiên trong nghề của họ, có lẽ vì thế mà tới giờ họ vẫn còn khoe."
+
+msgid "Aldemeri"
+msgstr "Aldemeri"
+
+msgid "All right"
+msgstr "Được rồi"
+
+msgid "Almost every loan is repaid on time, so income while you're away is the best in the game. It jumps when the sisters arrive."
+msgstr "Gần như khoản vay nào cũng được trả đúng hạn, nên thu nhập khi bạn vắng mặt là tốt nhất trong trò chơi. Nó tăng vọt khi ba chị em tới."
+
+msgid "An achievement"
+msgstr "Một thành tựu"
+
+msgid "An auditor with a small notebook"
+msgstr "Kiểm toán viên với cuốn sổ nhỏ"
+
+msgid "An authority signed for your exile to Hifuna. That makes {n} of {need}."
+msgstr "Một cơ quan có thẩm quyền đã ký lệnh lưu đày bạn tới Hifuna. Vậy là {n} trên {need}."
+
+msgid "An authority took its signature back. {n} left on the paper for your exile."
+msgstr "Một cơ quan có thẩm quyền rút lại chữ ký. Còn {n} chữ ký trên giấy lưu đày bạn."
+
+msgid "An office in {town}"
+msgstr "Một văn phòng ở {town}"
+
+msgid "An office opened in {town}."
+msgstr "Một văn phòng đã mở ở {town}."
+
+msgid "An old contract"
+msgstr "Một hợp đồng cũ"
+
+msgid "An old name"
+msgstr "Cái tên lâu đời"
+
+msgid "Another lender"
+msgstr "Một chủ nợ khác"
+
+msgid "Another lender's book washed up. It lists everybody who can't say no."
+msgstr "Sổ của một chủ nợ khác dạt vào bờ. Nó liệt kê tất cả những người không biết nói không."
+
+msgid "Another month"
+msgstr "Thêm một tháng"
+
+msgid "Another page, or a card opens"
+msgstr "Mở trang khác, hoặc mở một thẻ"
+
+msgid "Any button that has no sound of its own"
+msgstr "Mọi nút không có âm thanh riêng"
+
+msgid "Arukia is working inside Sanbi Castle for them."
+msgstr "Arukia đang làm việc cho họ bên trong lâu đài Sanbi."
+
+msgid "Asa"
+msgstr "Asa"
+
+msgid "At every gathering, in Paulin, there's a small question for the house. It waits here until the next one."
+msgstr "Mỗi cuộc họp mặt, vào tháng Paulin, có một câu hỏi nhỏ cho gia tộc. Nó chờ ở đây tới cuộc tiếp theo."
+
+msgid "At half of what the town earns, Forway sends a battalion and your office is gone. Lend on fairer terms until this falls."
+msgstr "Khi nợ bằng một nửa thu nhập của thị trấn, Forway cử tiểu đoàn tới và văn phòng của bạn không còn. Hãy cho vay với điều kiện dễ thở hơn tới khi mức này giảm."
+
+msgid "At its widest. Forway fines them, and they pay the fine in fish."
+msgstr "Lúc rộng nhất. Forway phạt họ, và họ nộp phạt bằng cá."
+
+msgid "At its worst, with adventurers after its head."
+msgstr "Lúc tồi tệ nhất, với các nhà mạo hiểm săn đầu nó."
+
+msgid "At their peak, with one runner in three coming back."
+msgstr "Lúc đỉnh cao, cứ ba người chạy hàng thì một người trở về."
+
+msgid "At their widest, and starting to hang the wrong people faster than the right ones."
+msgstr "Lúc rộng nhất, và bắt đầu treo cổ nhầm người nhanh hơn đúng người."
+
+msgid "Back"
+msgstr "Quay lại"
+
+msgid "Back the clerks"
+msgstr "Đứng về phía thư ký"
+
+msgid "Back the collectors"
+msgstr "Đứng về phía người đòi nợ"
+
+msgid "Back to the title"
+msgstr "Về màn hình chính"
+
+msgid "Back to work"
+msgstr "Trở lại làm việc"
+
+msgid "Badge check"
+msgstr "Kiểm tra thẻ"
+
+msgid "Badges are rarely shown, and most contracts are made outside the official system, so you enforce them yourself. Bandits and locals live side by side."
+msgstr "Thẻ căn cước hiếm khi được xuất trình, và hầu hết hợp đồng nằm ngoài hệ thống chính thức, nên bạn phải tự mình thi hành. Cướp và dân địa phương sống cạnh nhau."
+
+msgid "Bagarisa Brothers"
+msgstr "Bagarisa Brothers"
+
+msgid "Bahyum"
+msgstr "Bahyum"
+
+msgid "Bahyum Castle hits one of its biggest Furious moods, and Tolerideme goes to war with it. The oligarchy taxes alcohol to pay for the war."
+msgstr "Lâu đài Bahyum rơi vào một trong những cơn Thịnh nộ lớn nhất, và Tolerideme gây chiến với nó. Giới đầu sỏ đánh thuế rượu để trả cho cuộc chiến."
+
+msgid "Banhia"
+msgstr "Banhia"
+
+msgid "Barter is banned. Forway fines you when it finds out."
+msgstr "Đổi hàng bị cấm. Forway phạt bạn khi phát hiện ra."
+
+msgid "Be counted first"
+msgstr "Để được đếm trước"
+
+msgid "Beer Balls"
+msgstr "Beer Balls"
+
+msgid "Behind the house"
+msgstr "Đứng sau gia tộc"
+
+msgid "Better office ({level})"
+msgstr "Văn phòng tốt hơn ({level})"
+
+msgid "Black Magina"
+msgstr "Black Magina"
+
+msgid "Black Sapphires"
+msgstr "Black Sapphires"
+
+msgid "Blood"
+msgstr "Blood"
+
+msgid "Blood's hunters, who answer Forway with animal guts."
+msgstr "Những thợ săn của Blood, trả lời Forway bằng lòng ruột thú."
+
+msgid "Blue Wozens"
+msgstr "Blue Wozens"
+
+msgid "Boarded up. Somebody else may open here {when}."
+msgstr "Bị đóng ván. Người khác có thể mở ở đây {when}."
+
+msgid "Boarded windows"
+msgstr "Cửa sổ đóng ván"
+
+msgid "Book"
+msgstr "Sách"
+
+msgid "Borrow {money} from Forway"
+msgstr "Vay {money} của Forway"
+
+msgid "Borrow {money} from Forway to pay Forway"
+msgstr "Vay {money} của Forway để trả Forway"
+
+msgid "Borrowers"
+msgstr "Người vay"
+
+msgid "Borrowers under their watch never flee, and their shops grow faster."
+msgstr "Người vay được họ trông nom không bao giờ bỏ trốn, và cửa tiệm của họ lớn nhanh hơn."
+
+msgid "Borrowers with no balls can repay in goods, so few ever default."
+msgstr "Người vay không có bi có thể trả bằng hàng hóa, nên hiếm ai vỡ nợ."
+
+msgid "Brewers begin hiding barrels from the tax."
+msgstr "Dân ủ bia bắt đầu giấu thùng để trốn thuế."
+
+msgid "Brick it up and hire a guard"
+msgstr "Xây bít lại và thuê lính gác"
+
+msgid "Bring a gift"
+msgstr "Mang quà"
+
+msgid "Bring the contract"
+msgstr "Mang hợp đồng"
+
+msgid "Broken Redtree"
+msgstr "Broken Redtree"
+
+msgid "Broken Tip"
+msgstr "Broken Tip"
+
+msgid "Buy a round and sing along"
+msgstr "Đãi một chầu và hát theo"
+
+msgid "Buy adventurers' revival debts and charge them less than Forway does."
+msgstr "Mua lại nợ hồi sinh của các nhà mạo hiểm và tính họ rẻ hơn Forway."
+
+msgid "Buy lunch for the hallway"
+msgstr "Đãi cả hành lang bữa trưa"
+
+msgid "Buy the seat"
+msgstr "Mua chỗ ngồi"
+
+msgid "Buy their empty shops"
+msgstr "Mua những cửa tiệm trống của họ"
+
+msgid "by itself"
+msgstr "tự động"
+
+msgid "By now a handful of people own most of Forway, and you are one of them. Its bill still comes every five years. You take it off what it owes you, and send back the change."
+msgstr "Tới giờ một nhúm người sở hữu gần hết Forway, và bạn là một trong số đó. Hóa đơn của nó vẫn tới năm năm một lần. Bạn trừ vào số nó nợ bạn, rồi gửi lại tiền thối."
+
+msgid "By now at the latest, someone has known one of their crew for about twenty years in 1039."
+msgstr "Muộn nhất là từ lúc này: vào năm 1039, có người đã quen một người trong nhóm họ được khoảng hai mươi năm."
+
+msgid "By sea"
+msgstr "Bằng đường biển"
+
+msgid "by you"
+msgstr "do bạn"
+
+msgid "Centuries of nothing changing make one nation under Forway sound reasonable for the first time."
+msgstr "Hàng thế kỷ chẳng có gì đổi thay khiến một quốc gia dưới quyền Forway lần đầu nghe có lý."
+
+msgid "Cheap rent"
+msgstr "Thuê rẻ"
+
+msgid "Choose"
+msgstr "Chọn"
+
+msgid "Chosen"
+msgstr "Đã chọn"
+
+msgid "City in the {region}"
+msgstr "Thành phố ở {region}"
+
+msgid "City in the {region}, {people} people"
+msgstr "Thành phố ở {region}, {people} người"
+
+msgid "Clear roads"
+msgstr "Đường thông thoáng"
+
+msgid "Clerks cost a third less, and keep less for themselves."
+msgstr "Thư ký rẻ hơn một phần ba, và giữ lại cho mình ít hơn."
+
+msgid "Cliffbay"
+msgstr "Cliffbay"
+
+msgid "Close"
+msgstr "Đóng"
+
+msgid "Cocona Island"
+msgstr "Cocona Island"
+
+msgid "Collect {n}"
+msgid_plural "Collect {n}"
+msgstr[0] "Thu {n}"
+
+msgid "Collect {n} and lend again"
+msgid_plural "Collect {n} and lend again"
+msgstr[0] "Thu {n} và cho vay lại"
+
+msgid "Collecting by hand brings in far more, and rumors about you spread slowly."
+msgstr "Tự tay đi đòi mang về nhiều hơn hẳn, và tin đồn về bạn lan chậm."
+
+msgid "Collectors with a stone never fail."
+msgstr "Người đòi nợ có đá không bao giờ thất bại."
+
+msgid "Congratulate the friend properly"
+msgstr "Chúc mừng người bạn ấy cho phải phép"
+
+msgid "Copied"
+msgstr "Đã sao chép"
+
+msgid "Copy"
+msgstr "Sao chép"
+
+msgid "Copy this text to the other device and open it there. Nothing is sent anywhere by the game."
+msgstr "Sao chép đoạn chữ này sang thiết bị kia và mở ở đó. Trò chơi không gửi gì đi đâu cả."
+
+msgid "Copycats also collect from your borrowers."
+msgstr "Đám nhái cũng đi thu tiền người vay của bạn."
+
+msgid "Costs a fifth of last year's earnings. Loans are 15% bigger for five years."
+msgstr "Tốn một phần năm thu nhập năm ngoái. Khoản vay lớn hơn 15% trong năm năm."
+
+msgid "Costs a fifth of your money. Offices open at half the price for five years."
+msgstr "Tốn một phần năm số tiền của bạn. Mở văn phòng nửa giá trong năm năm."
+
+msgid "Costs a little. Towns grow more loyal."
+msgstr "Tốn một chút. Các thị trấn thêm trung thành."
+
+msgid "Costs a tenth of last year's earnings. Every town grows more loyal."
+msgstr "Tốn một phần mười thu nhập năm ngoái. Thị trấn nào cũng thêm trung thành."
+
+msgid "Costs a tenth of last year's earnings. Forway's bill is a fifth smaller for five years."
+msgstr "Tốn một phần mười thu nhập năm ngoái. Hóa đơn của Forway nhỏ hơn một phần năm trong năm năm."
+
+msgid "Costs a tenth of last year's earnings. Loans are a fifth bigger for two years."
+msgstr "Tốn một phần mười thu nhập năm ngoái. Khoản vay lớn hơn một phần năm trong hai năm."
+
+msgid "Costs a tenth of last year's earnings. Offices are 30% cheaper to open for three years."
+msgstr "Tốn một phần mười thu nhập năm ngoái. Mở văn phòng rẻ hơn 30% trong ba năm."
+
+msgid "Costs a tenth of last year's earnings. Offices open 25% cheaper for two years."
+msgstr "Tốn một phần mười thu nhập năm ngoái. Mở văn phòng rẻ hơn 25% trong hai năm."
+
+msgid "Costs a tenth of last year's earnings. The vote fails."
+msgstr "Tốn một phần mười thu nhập năm ngoái. Cuộc bỏ phiếu thất bại."
+
+msgid "Costs a tenth of your money. Ire falls everywhere."
+msgstr "Tốn một phần mười số tiền của bạn. Phẫn nộ giảm khắp nơi."
+
+msgid "Costs a tenth of your money. Towns climb far out of debt."
+msgstr "Tốn một phần mười số tiền của bạn. Các thị trấn bớt nợ rất nhiều."
+
+msgid "Costs a tenth of your money. Two in five come back rich, with three times that."
+msgstr "Tốn một phần mười số tiền của bạn. Năm nhóm thì hai nhóm về giàu có, với gấp ba số đó."
+
+msgid "Costs a twentieth of last year's earnings."
+msgstr "Tốn một phần hai mươi thu nhập năm ngoái."
+
+msgid "Costs a twentieth of last year's earnings. Fewer borrowers miss the day for two years."
+msgstr "Tốn một phần hai mươi thu nhập năm ngoái. Ít người vay trễ ngày hơn trong hai năm."
+
+msgid "Costs a twentieth of last year's earnings. Forway's next bill is a tenth smaller."
+msgstr "Tốn một phần hai mươi thu nhập năm ngoái. Hóa đơn tiếp theo của Forway nhỏ hơn một phần mười."
+
+msgid "Costs a twentieth of last year's earnings. Ire falls."
+msgstr "Tốn một phần hai mươi thu nhập năm ngoái. Phẫn nộ giảm."
+
+msgid "Costs a twentieth of last year's earnings. Word gets around, the good kind."
+msgstr "Tốn một phần hai mươi thu nhập năm ngoái. Tiếng lành đồn xa."
+
+msgid "Council in {time}"
+msgstr "Hội đồng sau {time}"
+
+msgid "Courtesans in Forway pool their money and their clients' secrets to stop being robbed by the houses they work for."
+msgstr "Các kỹ nữ ở Forway góp tiền của mình và bí mật của khách để thôi bị chính những nhà họ làm việc cướp bóc."
+
+msgid "Courts begin to void contracts without near equal value. Business shrinks to one rich family."
+msgstr "Tòa án bắt đầu hủy những hợp đồng không có giá trị gần ngang nhau. Việc làm ăn teo lại còn một gia đình giàu có."
+
+msgid "Cruro"
+msgstr "Cruro"
+
+msgid "Cruros came up from the swamp and shut two shops that owed you."
+msgstr "Người Cruro từ đầm lầy lên và đóng cửa hai cửa tiệm đang nợ bạn."
+
+msgid "Cruros never borrow from you, and raid your Sanbi offices."
+msgstr "Người Cruro không bao giờ vay của bạn, và đột kích các văn phòng của bạn ở Sanbi."
+
+msgid "Cruros who charge to cross their swamp."
+msgstr "Những người Cruro thu tiền ai băng qua đầm lầy của họ."
+
+msgid "{date}. {nth} generation, {money}."
+msgstr "{date}. Thế hệ thứ {n}, {money}."
+
+msgid "Days a second. A normal game always runs at 1."
+msgstr "Số ngày mỗi giây. Ván thường luôn chạy ở mức 1."
+
+msgid "Dead Fish"
+msgstr "Dead Fish"
+
+msgid "Debt"
+msgstr "Nợ"
+
+msgid "Deep pockets"
+msgstr "Túi sâu"
+
+msgid "Deeper in the towns we have"
+msgstr "Sâu hơn ở những thị trấn đã có"
+
+msgid "Delete"
+msgstr "Xóa"
+
+msgid "Delete this save?"
+msgstr "Xóa bản lưu này?"
+
+msgid "Deltacross"
+msgstr "Deltacross"
+
+msgid "Deltacross trails, the Ganyrami ruins, Aldemeri down to the upper part of Triangle's island, the sea to Endlessfog, and Tastyleaf."
+msgstr "Các lối mòn Deltacross, phế tích Ganyrami, Aldemeri xuống tới phần trên của đảo Triangle, vùng biển tới Endlessfog, và Tastyleaf."
+
+msgid "Depoint"
+msgstr "Depoint"
+
+msgid "Desert guides who hold the Sunpathing Towers, then try to force the Gandew region to separate from Forway."
+msgstr "Dân dẫn đường sa mạc nắm các Tháp Sunpathing, rồi cố ép vùng Gandew tách khỏi Forway."
+
+msgid "Dev Mode: off"
+msgstr "Chế độ Dev: tắt"
+
+msgid "Dev Mode: on"
+msgstr "Chế độ Dev: bật"
+
+msgid "Don't pay"
+msgstr "Không trả"
+
+msgid "Don't pay Forway?"
+msgstr "Không trả Forway?"
+
+msgid "Down the road"
+msgstr "Dọc theo con đường"
+
+msgid "Dry it and read it"
+msgstr "Phơi khô rồi đọc"
+
+msgid "Due at the council {when} ({real}). It's a tenth of what you earn in a kingdom, a fifth in a city and 15% in a village, and more where people are angry."
+msgstr "Đến hạn tại hội đồng {when} ({real}). Đó là một phần mười thu nhập của bạn ở vương quốc, một phần năm ở thành phố và 15% ở làng, và nhiều hơn ở nơi người ta đang giận."
+
+msgid "Due {when}."
+msgstr "Đến hạn {when}."
+
+msgid "Each house pays you steadily and never defaults."
+msgstr "Mỗi nhà trả bạn đều đặn và không bao giờ vỡ nợ."
+
+msgid "Each one goes berserk sooner or later, and costs you the office."
+msgstr "Sớm muộn gì từng người cũng nổi điên, và bạn mất luôn văn phòng."
+
+msgid "Each village you lend in adds a small bonus to all the others. Many small loans beat a few big ones."
+msgstr "Mỗi ngôi làng bạn cho vay cộng thêm một chút thưởng cho mọi làng khác. Nhiều khoản vay nhỏ ăn đứt vài khoản lớn."
+
+msgid "Earned"
+msgstr "Kiếm được"
+
+msgid "Earned since the first book"
+msgstr "Kiếm được từ cuốn sổ đầu tiên"
+
+msgid "Endlessboil"
+msgstr "Endlessboil"
+
+msgid "Endlessfog"
+msgstr "Endlessfog"
+
+msgid "Endlessfog smugglers in leaky boats."
+msgstr "Dân buôn lậu Endlessfog trên những con thuyền rò nước."
+
+msgid "Endlessfog's boats start selling the same goods without the tax."
+msgstr "Thuyền của Endlessfog bắt đầu bán đúng những hàng đó mà không tính thuế."
+
+msgid "Even with every loan called back, there isn't enough for that. The name ends here."
+msgstr "Dù đòi lại hết mọi khoản vay cũng không đủ cho việc đó. Cái tên này kết thúc tại đây."
+
+msgid "Every five years Forway hands out who may sell what. A signature in the right place would help your borrowers."
+msgstr "Cứ năm năm Forway lại phân xem ai được bán gì. Một chữ ký đúng chỗ sẽ giúp được người vay của bạn."
+
+msgid "Every loan is 15% bigger."
+msgstr "Mỗi khoản vay lớn hơn 15%."
+
+msgid "Every new level brings another borrower and bigger loans."
+msgstr "Mỗi cấp mới mang tới thêm một người vay và khoản vay lớn hơn."
+
+msgid "Every time you say a number, the auditor writes down two."
+msgstr "Mỗi lần bạn nói một con số, kiểm toán viên ghi xuống hai."
+
+msgid "Every village counts"
+msgstr "Làng nào cũng đáng kể"
+
+msgid "Every village has balls by now. The last market is in the Ganyrami ruins."
+msgstr "Tới giờ làng nào cũng có bi. Phiên chợ cuối cùng nằm trong phế tích Ganyrami."
+
+msgid "Everyone at the gathering agrees that nothing happened. They discuss it for four days."
+msgstr "Mọi người trong cuộc họp mặt đều đồng ý là chẳng có gì xảy ra. Họ bàn về điều đó suốt bốn ngày."
+
+msgid "Everyone gets a share, so no house ever pays big. Raise a rate and they all leave."
+msgstr "Ai cũng có phần, nên không nhà nào trả lớn. Tăng lãi một lần là họ bỏ đi hết."
+
+msgid "Everyone owes you"
+msgstr "Ai cũng nợ bạn"
+
+msgid "Everything costs one pearl more than last year, and everyone has decided it's the lenders."
+msgstr "Mọi thứ đắt hơn năm ngoái một Pearl, và ai cũng kết luận là tại các chủ nợ."
+
+msgid "Ex-adventurers angry at Forway's revival fees. After a revival, Forway takes 50% of quest profits until the debt is paid."
+msgstr "Những cựu mạo hiểm giả tức giận vì phí hồi sinh của Forway. Sau khi hồi sinh ai đó, Forway lấy 50% lợi nhuận nhiệm vụ cho tới khi trả hết nợ."
+
+msgid "Exile to Hifuna"
+msgstr "Lưu đày tới Hifuna"
+
+msgid "Extended {n} time."
+msgid_plural "Extended {n} times."
+msgstr[0] "Đã gia hạn {n} lần."
+
+msgid "Factions"
+msgstr "Phe phái"
+
+msgid "Fair"
+msgstr "Công bằng"
+
+msgid "Fair loan"
+msgstr "Vay công bằng"
+
+msgid "\"Fair-work and fair-pay\". The price stated is the price, and a promise is kept to the day. The three sisters transform farming around 750 to 810 A.G."
+msgstr "\"Làm công bằng, trả công bằng\". Giá đã nói là giá, và lời hứa được giữ đúng ngày. Ba chị em thay đổi nghề nông vào khoảng 750 đến 810 A.G."
+
+msgid "Fallen Tree"
+msgstr "Fallen Tree"
+
+msgid "Families with no pearls left to dive for start sinking Cruro baskets."
+msgstr "Những gia đình không còn Pearl để lặn tìm bắt đầu đánh chìm giỏ của người Cruro."
+
+msgid "Famous across the four kingdoms, and honest. A fair faction for the middle centuries."
+msgstr "Nổi tiếng khắp bốn vương quốc, và lương thiện. Một phe phái công bằng cho những thế kỷ giữa."
+
+msgid "Fast start"
+msgstr "Khởi đầu nhanh"
+
+msgid "Fastwater"
+msgstr "Fastwater"
+
+msgid "Fiera's Hut"
+msgstr "Fiera's Hut"
+
+msgid "Fight it"
+msgstr "Kiện tới cùng"
+
+msgid "File it"
+msgstr "Cất vào hồ sơ"
+
+msgid "Find the singer"
+msgstr "Tìm người hát"
+
+msgid "Fishing Tree"
+msgstr "Fishing Tree"
+
+msgid "Five thousand pearls"
+msgstr "Năm nghìn Pearl"
+
+msgid "Five years in the book, and {money} earned. The clock waits for you."
+msgstr "Năm năm trong sổ, và kiếm được {money}. Đồng hồ đang chờ bạn."
+
+msgid "Flatland"
+msgstr "Flatland"
+
+msgid "Flatland bandit families"
+msgstr "Các gia đình cướp Flatland"
+
+msgid "Flatland's bandit guilds"
+msgstr "Các hội cướp của Flatland"
+
+msgid "Foggy Point"
+msgstr "Foggy Point"
+
+msgid "Folded under Hidden Soreno."
+msgstr "Về dưới trướng Hidden Soreno."
+
+msgid "Forget about it"
+msgstr "Quên đi"
+
+msgid "Forgive it"
+msgstr "Xóa nợ"
+
+msgid "Forgive twenty loans."
+msgstr "Xóa hai mươi khoản vay."
+
+msgid "Forgiven. People will talk about it."
+msgstr "Đã xóa. Người ta sẽ nhắc tới chuyện này."
+
+msgid "Fork Point"
+msgstr "Fork Point"
+
+msgid "Forway agrees to pay Cruro directly, and the tribes argue about the money until the toll falls apart."
+msgstr "Forway đồng ý trả thẳng cho Cruro, và các bộ tộc cãi nhau về tiền cho tới khi trạm thu phí tan rã."
+
+msgid "Forway asks Blood for a governor and gets a bucket over the embassy."
+msgstr "Forway đòi Blood cử một thống đốc và nhận nguyên một xô đổ lên đại sứ quán."
+
+msgid "Forway borrowed {money} from you. It asked you not to mention it."
+msgstr "Forway đã vay {money} của bạn. Nó nhờ bạn đừng nhắc tới chuyện đó."
+
+msgid "Forway builds lighthouses along the coast and the boats lose the dark."
+msgstr "Forway xây hải đăng dọc bờ biển và những con thuyền mất bóng tối."
+
+msgid "Forway burns out the first den. A new one is up before the year ends."
+msgstr "Forway đốt trụi hang ổ đầu tiên. Một cái mới dựng xong trước khi hết năm."
+
+msgid "Forway burns the den again, properly this time. Kozaku digs a new one in twenty years, because Kozaku has time."
+msgstr "Forway lại đốt hang ổ, lần này cho ra trò. Hai mươi năm sau Kozaku đào cái mới, vì Kozaku có thời gian."
+
+msgid "Forway called the debt in"
+msgstr "Forway đã đòi nợ"
+
+msgid "Forway calls in the debt"
+msgstr "Forway đòi nợ"
+
+msgid "Forway calls it in"
+msgstr "Forway đòi hết"
+
+msgid "Forway can't collect from you in Blood."
+msgstr "Forway không thể thu tiền của bạn ở Blood."
+
+msgid "Forway counts badges this month. Somebody at the embassy asks if you'd like to be counted last."
+msgstr "Tháng này Forway đếm thẻ căn cước. Ai đó ở đại sứ quán hỏi bạn có muốn được đếm sau cùng không."
+
+msgid "Forway found your cellar full of boots, fish and one goat. Barter is banned, and the fine is in balls."
+msgstr "Forway phát hiện hầm nhà bạn đầy ủng, cá và một con dê. Đổi hàng bị cấm, và tiền phạt tính bằng bi."
+
+msgid "Forway gives up on precise killings and signs the special deal: a weaker embassy, with a room for the Lovers."
+msgstr "Forway bỏ cuộc với những vụ ám sát chính xác và ký thỏa thuận đặc biệt: một đại sứ quán yếu hơn, có một căn phòng cho các Lovers."
+
+msgid "Forway is paid"
+msgstr "Forway được trả tiền"
+
+msgid "Forway needs money, and it would rather ask you than its citizens."
+msgstr "Forway cần tiền, và nó thà hỏi bạn hơn là hỏi công dân của mình."
+
+msgid "Forway never sees these loans, so they draw no ire and add nothing to its bill."
+msgstr "Forway không bao giờ thấy những khoản vay này, nên chúng không gây phẫn nộ và không làm tăng hóa đơn của Forway."
+
+msgid "Forway offers them their old badges back with the debt erased. Most say yes."
+msgstr "Forway đề nghị trả lại thẻ cũ cho họ và xóa nợ. Hầu hết đồng ý."
+
+msgid "Forway owes you"
+msgstr "Forway nợ bạn"
+
+msgid "Forway raided the office in {town}, because people in the {region} are angry with you. Contracts over {money} are gone."
+msgstr "Forway khám xét văn phòng ở {town}, vì người dân ở {region} giận bạn. Hợp đồng trị giá {money} đã mất."
+
+msgid "Forway raids an office"
+msgstr "Forway khám xét một văn phòng"
+
+msgid "Forway raises revival fees, and another tree sprouts, this time by Tastyleaf."
+msgstr "Forway tăng phí hồi sinh, và một cái cây khác nảy mầm, lần này gần Tastyleaf."
+
+msgid "Forway saves money on guards, the roads get worse, and women's guilds band together again. They argue about the name for ten years."
+msgstr "Forway tiết kiệm tiền lính canh, đường sá tệ hơn, và các hội phụ nữ lại liên kết với nhau. Họ cãi nhau về cái tên suốt mười năm."
+
+msgid "Forway starts growing Magina itself, as medicine. The price drops and the franchises go broke."
+msgstr "Forway bắt đầu tự trồng Magina, làm thuốc. Giá rớt và các cửa nhượng quyền phá sản."
+
+msgid "Forway stops pushing and pays hunters to be adventurers instead."
+msgstr "Forway thôi ép và thay vào đó trả tiền cho thợ săn làm nhà mạo hiểm."
+
+msgid "Forway takes nine tenths"
+msgstr "Forway lấy chín phần mười"
+
+msgid "Forway takes over bread"
+msgstr "Forway nắm luôn bánh mì"
+
+msgid "Forway takes Totame. The rest scatter."
+msgstr "Forway chiếm Totame. Số còn lại tan tác."
+
+msgid "Forway treats you as a plotter, so your bill starts high and exile starts closer. They're gone by 735, barely more than one generation."
+msgstr "Forway coi bạn là kẻ âm mưu, nên hóa đơn khởi đầu cao và lưu đày khởi đầu gần hơn. Họ biến mất vào năm 735, chỉ hơn một thế hệ chút đỉnh."
+
+msgid "Forway turns the world over looking for them, finds nothing, and spends so much that people blame the taxes on it."
+msgstr "Forway lật tung cả thế giới tìm họ, chẳng thấy gì, và tiêu nhiều tới mức người ta đổ lỗi thuế má cho nó."
+
+msgid "Forway's battalion is here for another {time}."
+msgstr "Tiểu đoàn của Forway còn ở đây thêm {time}."
+
+msgid "Forway's bill"
+msgstr "Hóa đơn của Forway"
+
+msgid "Forway's bill is 10% smaller."
+msgstr "Hóa đơn của Forway nhỏ hơn 10%."
+
+msgid "Forway's bill is paid."
+msgstr "Hóa đơn của Forway đã trả."
+
+msgid "Forway's debt is paid. The embassies open their doors again."
+msgstr "Nợ của Forway đã trả xong. Các đại sứ quán lại mở cửa."
+
+msgid "Forway's loan is paid back."
+msgstr "Khoản vay của Forway đã trả xong."
+
+msgid "Forway's next bill is a tenth bigger. Ire falls."
+msgstr "Hóa đơn tiếp theo của Forway lớn hơn một phần mười. Phẫn nộ giảm."
+
+msgid "Forway's officials arrive to set up the embassy. The city resists and tries to become a kingdom."
+msgstr "Quan chức Forway tới để lập đại sứ quán. Thành phố chống lại và cố trở thành một vương quốc."
+
+msgid "Forway's own rate. Somebody has to collect it."
+msgstr "Mức lãi của chính Forway. Phải có người đi thu."
+
+msgid "Forway's tax"
+msgstr "Thuế của Forway"
+
+msgid "Fostwater"
+msgstr "Fostwater"
+
+msgid "Four authorities signed. You walk north with what you can carry, and the badge is taken off you at the last lamp. The house has no name now, so nobody owes it anything."
+msgstr "Bốn cơ quan có thẩm quyền đã ký. Bạn đi về phương bắc với những gì mang nổi, và thẻ căn cước bị tháo khỏi người bạn ở ngọn đèn cuối cùng. Gia tộc giờ không còn tên, nên chẳng ai nợ nó điều gì."
+
+msgid "Four corners"
+msgstr "Bốn phương"
+
+msgid "Four of Forway's richest families stop suing each other and start sharing agents."
+msgstr "Bốn gia đình giàu nhất Forway thôi kiện nhau và bắt đầu dùng chung tay chân."
+
+msgid "Four sharks at the Deltacross market find out they all own the same fisherman."
+msgstr "Bốn kẻ cho vay nặng lãi ở chợ Deltacross phát hiện ra họ cùng sở hữu một ngư dân."
+
+msgid "Four, and the house is exiled to Hifuna. A calm gathering takes one back."
+msgstr "Đủ bốn là gia tộc bị lưu đày tới Hifuna. Một cuộc họp mặt yên ả rút lại một chữ ký."
+
+msgid "Franchise"
+msgstr "Nhượng quyền"
+
+msgid "free"
+msgstr "miễn phí"
+
+msgid "Freeish outskirts and a band of woods from Freeish to Forway, half-way towards Sanbi."
+msgstr "Vùng ven Freeish và một dải rừng từ Freeish tới Forway, nửa đường về phía Sanbi."
+
+msgid "Freeish Region"
+msgstr "Vùng Freeish"
+
+msgid "Freeish village leaders"
+msgstr "Các trưởng làng Freeish"
+
+msgid "Friends at the embassy"
+msgstr "Bạn bè ở đại sứ quán"
+
+msgid "From Deovandski's #HusbandOutWorld world. An early version: the numbers, the town pictures and the words are still being settled."
+msgstr "Từ thế giới #HusbandOutWorld của Deovandski. Phiên bản sớm: các con số, hình thị trấn và câu chữ vẫn chưa chốt."
+
+msgid "From Tolerideme into Forway, and Bahyum Castle. 5 Masters and 15+ Apprentices."
+msgstr "Từ Tolerideme vào tới Forway, và lâu đài Bahyum. 5 Bậc thầy và hơn 15 Học trò."
+
+msgid "Fuhrair"
+msgstr "Fuhrair"
+
+msgid "Fund the uprising"
+msgstr "Tài trợ cuộc nổi dậy"
+
+msgid "Game over"
+msgstr "Hết trò chơi"
+
+msgid "Gandew Region"
+msgstr "Vùng Gandew"
+
+msgid "Ganyrami Bay"
+msgstr "Ganyrami Bay"
+
+msgid "Ganyrami ruins"
+msgstr "Phế tích Ganyrami"
+
+msgid "Get your first loan paid back."
+msgstr "Nhận lại khoản vay đầu tiên của bạn."
+
+msgid "Give it back"
+msgstr "Trả lại"
+
+msgid "Go on"
+msgstr "Tiếp"
+
+msgid "Gone as a faction. The grudge stays."
+msgstr "Không còn là một phe phái. Mối hận thì còn."
+
+msgid "Gone. The last of them become fishermen."
+msgstr "Biến mất. Những người cuối cùng của họ thành ngư dân."
+
+msgid "Good paper"
+msgstr "Giấy tốt"
+
+msgid "Green Sea"
+msgstr "Green Sea"
+
+msgid "Growing, peaceful, and ignored. It fails for now."
+msgstr "Đang lớn lên, ôn hòa, và bị phớt lờ. Tạm thời nó thất bại."
+
+msgid "Guards on the desert road end the open hunting of Wozefaries. It carries on quietly through the Sand Sea guild."
+msgstr "Lính canh trên con đường sa mạc chấm dứt việc săn Wozefaries công khai. Nó âm thầm tiếp diễn qua hội Biển Cát."
+
+msgid "Guilty for a price"
+msgstr "Có tội, nếu trả tiền"
+
+msgid "Guilty when late"
+msgstr "Trễ là có tội"
+
+msgid "Half the bandits alive say they are Beer Balls. Forway is still counting."
+msgstr "Một nửa số cướp còn sống nói mình là Beer Balls. Forway vẫn đang đếm."
+
+msgid "Hand over the book"
+msgstr "Trao lại cuốn sổ"
+
+msgid "Hand the house to an heir."
+msgstr "Trao gia tộc cho người thừa kế."
+
+msgid "Harry is summoned. This is the present of the novels."
+msgstr "Harry được triệu hồi. Đây là hiện tại của các tiểu thuyết."
+
+msgid "Have an office in every region."
+msgstr "Có văn phòng ở mọi vùng."
+
+msgid "Have an office in every town that borrows."
+msgstr "Có văn phòng ở mọi thị trấn có người vay."
+
+msgid "Have five offices."
+msgstr "Có năm văn phòng."
+
+msgid "Have three signatures for your exile, and get one taken back."
+msgstr "Có ba chữ ký cho lệnh lưu đày bạn, rồi được rút lại một."
+
+msgid "Have twenty offices."
+msgstr "Có hai mươi văn phòng."
+
+msgid "Heads of the house"
+msgstr "Số người đứng đầu"
+
+msgid "Hear every sound"
+msgstr "Nghe mọi âm thanh"
+
+msgid "Heavy in Forway and Flatland, medium in Freeish and Deltacross, some in most other cities, none in Gandew, Fuhrair, Cruro or Ganyrami."
+msgstr "Dày đặc ở Forway và Flatland, vừa phải ở Freeish và Deltacross, lác đác ở hầu hết thành phố khác, không có ở Gandew, Fuhrair, Cruro hay Ganyrami."
+
+msgid "Help them apply"
+msgstr "Giúp họ nộp đơn"
+
+msgid "Hidden"
+msgstr "Ẩn"
+
+msgid "Hidden Soreno has gone too respectable to keep bandits on the books. The old guilds take Flatland back."
+msgstr "Hidden Soreno đã trở nên quá đáng kính để giữ bọn cướp trong sổ sách. Các hội cũ lấy lại Flatland."
+
+msgid "Hire a clerk"
+msgstr "Thuê thư ký"
+
+msgid "Hold a hundred Sapphires."
+msgstr "Có một trăm Sapphire."
+
+msgid "Hold a Sapphire."
+msgstr "Có một Sapphire."
+
+msgid "Hold ten thousand Sapphires."
+msgstr "Có mười nghìn Sapphire."
+
+msgid "House"
+msgstr "Gia tộc"
+
+msgid "Household name"
+msgstr "Cái tên nhà nhà đều biết"
+
+msgid "{house} opened its first book in {town}."
+msgstr "{house} mở cuốn sổ đầu tiên ở {town}."
+
+msgid "{house}, {date}"
+msgstr "{house}, {date}"
+
+msgid "{house}, {date}. It can't be brought back."
+msgstr "{house}, {date}. Không thể khôi phục."
+
+msgid "How angry people are"
+msgstr "Người ta giận tới mức nào"
+
+msgid "{h} h {min} min"
+msgstr "{h} giờ {min} phút"
+
+msgid "I understand"
+msgstr "Tôi hiểu"
+
+msgid "I'll do it"
+msgstr "Để tôi làm"
+
+msgid "Improving an office is a third cheaper for five years."
+msgstr "Nâng cấp văn phòng rẻ hơn một phần ba trong năm năm."
+
+msgid "In 1325 they hold the whole region hostage, and by 1335 they fail. Leave before then, or Forway counts you as a plotter."
+msgstr "Năm 1325 họ bắt cả vùng làm con tin, và tới 1335 thì thất bại. Hãy rời đi trước đó, không thì Forway coi bạn là kẻ âm mưu."
+
+msgid "In the house"
+msgstr "Tiền trong nhà"
+
+msgid "in {n} day"
+msgid_plural "in {n} days"
+msgstr[0] "sau {n} ngày nữa"
+
+msgid "in {n} month"
+msgid_plural "in {n} months"
+msgstr[0] "sau {n} tháng nữa"
+
+msgid "in {n} year"
+msgid_plural "in {n} years"
+msgstr[0] "sau {n} năm nữa"
+
+msgid "Infighting, politics and drama. Again."
+msgstr "Đấu đá nội bộ, chính trị và lùm xùm. Lại nữa."
+
+msgid "Infighting, then politics and drama, then the new name."
+msgstr "Đấu đá nội bộ, rồi chính trị và lùm xùm, rồi cái tên mới."
+
+msgid "Information brokers with blackmail on a lot of people, present in almost every city."
+msgstr "Những kẻ buôn tin nắm chuyện tống tiền của rất nhiều người, có mặt ở gần như mọi thành phố."
+
+msgid "Inside the city almost nobody defaults, and Forway can't raid or seize your offices there."
+msgstr "Trong thành phố gần như không ai vỡ nợ, và Forway không thể khám xét hay tịch thu văn phòng của bạn ở đó."
+
+msgid "Ire"
+msgstr "Phẫn nộ"
+
+msgid "Ire falls a little."
+msgstr "Phẫn nộ giảm một chút."
+
+msgid "Ire falls, and nobody thanks you."
+msgstr "Phẫn nộ giảm, và chẳng ai cảm ơn bạn."
+
+msgid "Ire falls, and towns breathe."
+msgstr "Phẫn nộ giảm, và các thị trấn dễ thở hơn."
+
+msgid "Ire goes up."
+msgstr "Phẫn nộ tăng."
+
+msgid "Iron chest"
+msgstr "Rương sắt"
+
+msgid "It always ends. Adventurers wipe them out, and that generation ends with them."
+msgstr "Nó luôn kết thúc. Các nhà mạo hiểm quét sạch họ, và thế hệ đó kết thúc cùng họ."
+
+msgid "It calls the debt in at once and takes nine tenths of everything you earn. If any of it is left after the next council, the house is finished for good."
+msgstr "Nó sẽ đòi nợ ngay và lấy chín phần mười mọi thu nhập của bạn. Nếu sau hội đồng tới vẫn còn nợ, gia tộc chấm dứt vĩnh viễn."
+
+msgid "It ends under the money. They'd got the wrong wall by one hand's width."
+msgstr "Nó kết thúc ngay dưới chỗ để tiền. Họ nhầm bức tường, lệch đúng một gang tay."
+
+msgid "It grows {rate} a day and takes {takes} of what you earn."
+msgstr "Nó tăng {rate} mỗi ngày và lấy {takes} thu nhập của bạn."
+
+msgid "It owes you {money} already."
+msgstr "Nó đã nợ bạn {money} rồi."
+
+msgid "It plays safer than you would and keeps a fifth of what it earns. It only works while the game is open."
+msgstr "Quản gia chơi an toàn hơn bạn và giữ một phần năm số kiếm được. Chỉ làm việc khi trò chơi đang mở."
+
+msgid "It rhymes your name with something you'd rather not repeat. Every tavern on the road knows it."
+msgstr "Nó gieo vần tên bạn với một thứ bạn thà không nhắc lại. Quán rượu nào dọc đường cũng thuộc."
+
+msgid "It seems to be disbanded. Some say otherwise."
+msgstr "Có vẻ nó đã giải tán. Có người nói khác."
+
+msgid "It's free."
+msgstr "Miễn phí mà."
+
+msgid "Jack Wood"
+msgstr "Jack Wood"
+
+msgid "Julina Forway Sucks-My-Balls dies (born 855), leaving the line that they are only called factions because they aren’t big enough to do as they please. So the word was common by now."
+msgstr "Julina Forway Sucks-My-Balls qua đời (sinh năm 855), để lại câu nói rằng họ chỉ bị gọi là phe phái vì họ chưa đủ lớn để muốn làm gì thì làm. Vậy là lúc này từ đó đã phổ biến."
+
+msgid "Katsuki and Katsumi are born. Red Winga rescues them from the desert as babies, when Laura (born 1009) is about 8."
+msgstr "Katsuki và Katsumi ra đời. Red Winga cứu hai đứa khỏi sa mạc khi còn sơ sinh, lúc Laura (sinh năm 1009) khoảng 8 tuổi."
+
+msgid "Keep every one of them safe"
+msgstr "Giữ an toàn từng viên một"
+
+msgid "Kingdom in the {region}"
+msgstr "Vương quốc ở {region}"
+
+msgid "Kingdom in the {region}, {people} people"
+msgstr "Vương quốc ở {region}, {people} người"
+
+msgid "Knock knock"
+msgstr "Cốc cốc"
+
+msgid "Knock on a hundred doors."
+msgstr "Gõ một trăm cánh cửa."
+
+msgid "Knock on the door"
+msgstr "Gõ cửa"
+
+msgid "Knocking brings in 30% more for two years. Ire goes up."
+msgstr "Gõ cửa mang về nhiều hơn 30% trong hai năm. Phẫn nộ tăng."
+
+msgid "Knocking brings in 40% more for ten years."
+msgstr "Gõ cửa mang về nhiều hơn 40% trong mười năm."
+
+msgid "Knocking brings in half as much again for a year. Ire goes up."
+msgstr "Gõ cửa mang về nhiều hơn một nửa trong một năm. Phẫn nộ tăng."
+
+msgid "Knocking brings in half as much again for five years. Ire goes up."
+msgstr "Gõ cửa mang về nhiều hơn một nửa trong năm năm. Phẫn nộ tăng."
+
+msgid "Knocking on doors brings in 30% more."
+msgstr "Gõ cửa mang về nhiều hơn 30%."
+
+msgid "Known as a shark"
+msgstr "Nổi tiếng cắt cổ"
+
+msgid "Known as fair"
+msgstr "Nổi tiếng công bằng"
+
+msgid "Kozaku Forway is born in Forway City, so nothing here can start before about 950."
+msgstr "Kozaku Forway sinh ra ở thành phố Forway, nên không gì ở đây có thể bắt đầu trước khoảng 950."
+
+msgid "Kozaku hates fine print. Stack too many extensions and he ends that generation himself."
+msgstr "Kozaku ghét chữ nhỏ. Chồng quá nhiều gia hạn là chính anh ta kết thúc thế hệ đó."
+
+msgid "Kozaku turned to crime after a rich man's contract caught him in its fine print. They hold the wilds between Forway and Sanbi."
+msgstr "Kozaku sa vào tội phạm sau khi hợp đồng của một gã nhà giàu gài bẫy anh ta trong dòng chữ nhỏ. Họ chiếm vùng hoang dã giữa Forway và Sanbi."
+
+msgid "Kozaku's lifespan is set at 350 years, which ends here if the Walking Heart stone changes nothing."
+msgstr "Tuổi thọ của Kozaku được định là 350 năm, tức kết thúc ở đây nếu viên đá Walking Heart không thay đổi gì."
+
+msgid "Lakeeye"
+msgstr "Lakeeye"
+
+msgid "Language"
+msgstr "Ngôn ngữ"
+
+msgid "Large"
+msgstr "Lớn"
+
+msgid "Larger"
+msgstr "Lớn hơn"
+
+msgid "Late loans are forgiven, and towns remember it."
+msgstr "Khoản vay trễ hạn được xóa, và các thị trấn nhớ điều đó."
+
+msgid "Late loans are forgiven. Towns climb out of debt."
+msgstr "Khoản vay trễ hạn được xóa. Các thị trấn bớt nợ."
+
+msgid "Late, and owes {money}. They leave town {when}."
+msgstr "Trễ hạn, và nợ {money}. Họ sẽ rời thị trấn {when}."
+
+msgid "Laura takes over and opens house after house through proxies. The biggest jump of any faction in ten years."
+msgstr "Laura nắm quyền và mở hết nhà này tới nhà khác qua người đứng tên hộ. Bước nhảy lớn nhất của bất kỳ phe phái nào trong mười năm."
+
+msgid "Leaky boats. Some of the money sinks on the way."
+msgstr "Thuyền rò nước. Một phần tiền chìm dọc đường."
+
+msgid "Leave a loan late for too long, and they buy it. The shop is theirs for a year."
+msgstr "Để một khoản vay trễ hạn quá lâu là họ mua mất. Cửa tiệm thuộc về họ trong một năm."
+
+msgid "Lend for buckets"
+msgstr "Cho vay để mua xô"
+
+msgid "Lend Forway {money}"
+msgstr "Cho Forway vay {money}"
+
+msgid "Lend the pearls out"
+msgstr "Đem Pearl cho vay"
+
+msgid "Lend them the pearl"
+msgstr "Cho họ vay viên Pearl đó"
+
+msgid "Lend to somebody"
+msgstr "Cho ai đó vay"
+
+msgid "Lend to the traders kindly"
+msgstr "Cho các tiểu thương vay tử tế"
+
+msgid "Lend to them while they panic"
+msgstr "Cho họ vay lúc họ hoảng loạn"
+
+msgid "Lend to {n}: {money} each"
+msgid_plural "Lend to {n}: {money} each"
+msgstr[0] "Cho {n} người vay: mỗi người {money}"
+
+msgid "Let a steward decide for you"
+msgstr "Để quản gia quyết định thay bạn"
+
+msgid "Let it pass"
+msgstr "Cứ để nó thông qua"
+
+msgid "Let them off"
+msgstr "Nới tay cho họ"
+
+msgid "Light hand"
+msgstr "Nhẹ tay"
+
+msgid "Likenia"
+msgstr "Likenia"
+
+msgid "Listen from the street"
+msgstr "Đứng ngoài phố mà nghe"
+
+msgid "Loan sharks who stopped competing and share one book."
+msgstr "Bọn cho vay nặng lãi thôi cạnh tranh và dùng chung một cuốn sổ."
+
+msgid "Loans are 15% bigger for five years."
+msgstr "Khoản vay lớn hơn 15% trong năm năm."
+
+msgid "Loans are 15% bigger this year. Ire goes up."
+msgstr "Khoản vay lớn hơn 15% trong năm nay. Phẫn nộ tăng."
+
+msgid "Loans are a fifth bigger for five years. Towns sink deeper."
+msgstr "Khoản vay lớn hơn một phần năm trong năm năm. Các thị trấn lún sâu hơn."
+
+msgid "Loans are a fifth bigger this year. Ire goes up."
+msgstr "Khoản vay lớn hơn một phần năm trong năm nay. Phẫn nộ tăng."
+
+msgid "Loans are a quarter bigger for five years. Ire goes up everywhere."
+msgstr "Khoản vay lớn hơn một phần tư trong năm năm. Phẫn nộ tăng khắp nơi."
+
+msgid "Loans are a tenth bigger this year. Towns sink a little deeper."
+msgstr "Khoản vay lớn hơn một phần mười trong năm nay. Các thị trấn lún sâu hơn một chút."
+
+msgid "Loans are a tenth smaller for five years."
+msgstr "Khoản vay nhỏ hơn một phần mười trong năm năm."
+
+msgid "Loans are a tenth smaller for two years. Ire falls."
+msgstr "Khoản vay nhỏ hơn một phần mười trong hai năm. Phẫn nộ giảm."
+
+msgid "Loans earn a little less this year. Ire falls."
+msgstr "Khoản vay sinh lời ít hơn một chút trong năm nay. Phẫn nộ giảm."
+
+msgid "Loans forgiven"
+msgstr "Khoản vay đã xóa"
+
+msgid "Loans paid back"
+msgstr "Khoản vay đã trả"
+
+msgid "Lock the door"
+msgstr "Khóa cửa lại"
+
+msgid "Long Bridge"
+msgstr "Long Bridge"
+
+msgid "Long memory"
+msgstr "Trí nhớ dài"
+
+msgid "Looked after"
+msgstr "Được che chở"
+
+msgid "Lose a town to its debts."
+msgstr "Mất một thị trấn vì nợ của nó."
+
+msgid "Lose the key"
+msgstr "Làm mất chìa khóa"
+
+msgid "Loud"
+msgstr "To"
+
+msgid "Lower your fees for a season"
+msgstr "Giảm phí trong một mùa"
+
+msgid "Loyal clerks"
+msgstr "Thư ký trung thành"
+
+msgid "Many groups use the same name, and officials can't tell them apart."
+msgstr "Nhiều nhóm dùng chung một cái tên, và quan chức không phân biệt nổi."
+
+msgid "Map"
+msgstr "Bản đồ"
+
+msgid "Menu"
+msgstr "Menu"
+
+msgid "Midridge"
+msgstr "Midridge"
+
+msgid "Minala"
+msgstr "Minala"
+
+msgid "Miners from Old Fuhrair find out what a black stone sells for in Forway."
+msgstr "Thợ mỏ ở Old Fuhrair biết được một viên đá đen bán được bao nhiêu ở Forway."
+
+msgid "{min} min"
+msgstr "{min} phút"
+
+msgid "Moacir"
+msgstr "Moacir"
+
+msgid "Money for the bill is put aside"
+msgstr "Tiền trả hóa đơn đã để riêng"
+
+msgid "+{money}"
+msgstr "+{money}"
+
+msgid "+{money} a month"
+msgstr "+{money} mỗi tháng"
+
+msgid "{money} lent out"
+msgstr "{money} đang cho vay"
+
+msgid "+{money}, and lent again"
+msgstr "+{money}, và cho vay lại"
+
+msgid "{month} {nth}, {year}"
+msgstr "{day} {month} {year}"
+
+msgid "{month} {nth}, {year} {era}"
+msgstr "{day} {month} {year} {era}"
+
+msgid "More borrowers miss the day this year."
+msgstr "Nhiều người vay trễ ngày hơn trong năm nay."
+
+msgid "More than the kingdom"
+msgstr "Hơn cả vương quốc"
+
+msgid "Move a save"
+msgstr "Chuyển bản lưu"
+
+msgid "Move a save to another device"
+msgstr "Chuyển bản lưu sang thiết bị khác"
+
+msgid "Near equal value"
+msgstr "Giá trị gần ngang nhau"
+
+msgid "Nearest office"
+msgstr "Văn phòng gần nhất"
+
+msgid "Neutral"
+msgstr "Trung lập"
+
+msgid "Neutral loan"
+msgstr "Vay trung lập"
+
+msgid "Never noticed"
+msgstr "Không ai để ý"
+
+msgid "New franchises every year, down to the shores by the river and half-way to Sanbi."
+msgstr "Mỗi năm thêm cửa nhượng quyền mới, xuống tận bờ sông và nửa đường tới Sanbi."
+
+msgid "New Freeish"
+msgstr "New Freeish"
+
+msgid "New towns"
+msgstr "Thị trấn mới"
+
+msgid "Next loan due in a while"
+msgstr "Khoản vay tới còn lâu mới đến hạn"
+
+msgid "Next loan due {when}"
+msgstr "Khoản vay tới đến hạn {when}"
+
+msgid "Night candles"
+msgstr "Nến đêm"
+
+msgid "No court backs you. Whatever goes unpaid has to be collected by hand, and it's lost when the generation ends."
+msgstr "Không tòa án nào đứng sau bạn. Khoản nào không trả thì phải tự tay đi đòi, và nó mất khi thế hệ kết thúc."
+
+msgid "No embassy here"
+msgstr "Ở đây không có đại sứ quán"
+
+msgid "No fear"
+msgstr "Không biết sợ"
+
+msgid "No haggling: you can't raise a rate or sell an extension."
+msgstr "Không mặc cả: bạn không thể tăng lãi hay bán gia hạn."
+
+msgid "No traditions yet. Every heir adds one, for good."
+msgstr "Chưa có truyền thống nào. Mỗi người thừa kế thêm một cái, mãi mãi."
+
+msgid "No violent collecting. Every year a Forway quest shuts some offices down."
+msgstr "Không đòi nợ bằng bạo lực. Mỗi năm một nhiệm vụ của Forway đóng cửa vài văn phòng."
+
+msgid "Nobody borrows here yet. A better office brings the next one."
+msgstr "Ở đây chưa ai vay. Một văn phòng tốt hơn sẽ mang người tiếp theo tới."
+
+msgid "Nobody borrows here."
+msgstr "Không ai vay ở đây."
+
+msgid "Nobody disbands it. The grandchildren just work for the embassy now."
+msgstr "Không ai giải tán nó cả. Các cháu giờ chỉ là làm việc cho đại sứ quán."
+
+msgid "Nobody left to carry the name"
+msgstr "Không còn ai mang cái tên này"
+
+msgid "Nobody talks"
+msgstr "Không ai hé răng"
+
+msgid "Normal"
+msgstr "Thường"
+
+msgid "Northpoint"
+msgstr "Northpoint"
+
+msgid "Not enough money for a loan of {money}"
+msgstr "Không đủ tiền cho khoản vay {money}"
+
+msgid "Not now"
+msgstr "Để sau"
+
+msgid "Nothing changes."
+msgstr "Không có gì thay đổi."
+
+msgid "Nothing comes back until they win, and Tolerideme's old rulers hate you until then."
+msgstr "Không có gì quay về cho tới khi họ thắng, và cho tới lúc đó giới cai trị cũ của Tolerideme ghét bạn."
+
+msgid "Nothing else changes."
+msgstr "Ngoài ra không có gì thay đổi."
+
+msgid "Nothing happened"
+msgstr "Chẳng có gì xảy ra"
+
+msgid "Nothing left to fight. The brewers go back to work under the new Alcohol Leader."
+msgstr "Chẳng còn gì để chống. Dân ủ bia trở lại làm việc dưới Lãnh đạo Rượu mới."
+
+msgid "Nothing saved yet. The game saves itself at every council, and you can save as often as you like."
+msgstr "Chưa lưu gì. Trò chơi tự lưu ở mỗi hội đồng, và bạn có thể lưu bao nhiêu lần tùy thích."
+
+msgid "Nothing to pay"
+msgstr "Không có gì phải trả"
+
+msgid "Nothing to pay. Ire goes up."
+msgstr "Không phải trả gì. Phẫn nộ tăng."
+
+msgid "Nowhere. Fix the roof"
+msgstr "Chẳng đi đâu. Sửa mái nhà đi"
+
+msgid "{nth} generation. The end of the story {when} ({real})."
+msgstr "Thế hệ thứ {n}. Hồi kết câu chuyện {when} ({real})."
+
+msgid "{nth} generation. The heir takes over {when} ({real})."
+msgstr "Thế hệ thứ {n}. Người thừa kế tiếp quản {when} ({real})."
+
+msgid "{n} Amethyst"
+msgid_plural "{n} Amethysts"
+msgstr[0] "{n} bi Amethyst"
+
+msgid "{n} Aquamarine"
+msgid_plural "{n} Aquamarines"
+msgstr[0] "{n} bi Aquamarine"
+
+msgid "{n} day"
+msgid_plural "{n} days"
+msgstr[0] "{n} ngày"
+
+msgid "{n} km away"
+msgstr "cách đây {n} km"
+
+msgid "{n} month"
+msgid_plural "{n} months"
+msgstr[0] "{n} tháng"
+
+msgid "{n} of {all}"
+msgstr "{n} trên {all}"
+
+msgid "{n} of {all} borrowers."
+msgstr "{n} trên {all} người vay."
+
+msgid "{n} of {all}, across every game on this device."
+msgstr "{n} trên {all}, tính mọi ván trên thiết bị này."
+
+msgid "{n} Pearl"
+msgid_plural "{n} Pearls"
+msgstr[0] "{n} bi Pearl"
+
+msgid "{n} Sapphire"
+msgid_plural "{n} Sapphires"
+msgstr[0] "{n} bi Sapphire"
+
+msgid "{n} year"
+msgid_plural "{n} years"
+msgstr[0] "{n} năm"
+
+msgid "{n}B"
+msgstr "{n}B"
+
+msgid "{n}K"
+msgstr "{n}K"
+
+msgid "{n}M"
+msgstr "{n}M"
+
+msgid "{n}Oc"
+msgstr "{n}Oc"
+
+msgid "{n}Qa"
+msgstr "{n}Qa"
+
+msgid "{n}Qi"
+msgstr "{n}Qi"
+
+msgid "{n}Sp"
+msgstr "{n}Sp"
+
+msgid "{n}Sx"
+msgstr "{n}Sx"
+
+msgid "{n}T"
+msgstr "{n}T"
+
+msgid "Off"
+msgstr "Tắt"
+
+msgid "Off the books"
+msgstr "Ngoài sổ sách"
+
+msgid "Offer a loan for it"
+msgstr "Mời họ vay để làm mái"
+
+msgid "Offer them work"
+msgstr "Mời họ làm việc"
+
+msgid "Offices"
+msgstr "Văn phòng"
+
+msgid "Offices are a third cheaper to open for five years."
+msgstr "Mở văn phòng rẻ hơn một phần ba trong năm năm."
+
+msgid "Offices at the end"
+msgstr "Văn phòng lúc kết thúc"
+
+msgid "Offices in Forway, workers sent to the mines of Old Fuhrair and the baths of Flatland."
+msgstr "Văn phòng ở Forway, người làm bị gửi tới mỏ của Old Fuhrair và nhà tắm của Flatland."
+
+msgid "Offices open by themselves and pay you a cut while you're away."
+msgstr "Văn phòng tự mở và chia phần cho bạn khi bạn vắng mặt."
+
+msgid "Officials and Sapphire adventurers who want one nation under Forway, and who research eternal life."
+msgstr "Các quan chức và nhà mạo hiểm Sapphire muốn một quốc gia duy nhất dưới quyền Forway, và nghiên cứu sự sống vĩnh cửu."
+
+msgid "OK"
+msgstr "Ổn"
+
+msgid "Old Fuhrair"
+msgstr "Old Fuhrair"
+
+msgid "Old money"
+msgstr "Tiền cũ"
+
+msgid "Old slavers with lawyers, who lend and then collect the person."
+msgstr "Bọn buôn nô lệ cũ có luật sư, cho vay rồi thu luôn con người."
+
+msgid "Old soldiers with no war left settle by Flatland and rob travelers with the broken weapons the wars left behind."
+msgstr "Lính già hết chiến tranh để đánh định cư gần Flatland và cướp lữ khách bằng những vũ khí hỏng mà chiến tranh bỏ lại."
+
+msgid "Old Village"
+msgstr "Old Village"
+
+msgid "On the run in the Tolerideme region and Tastyleaf. 14+ members."
+msgstr "Đang lẩn trốn ở vùng Tolerideme và Tastyleaf. Hơn 14 thành viên."
+
+msgid "On the run in the year Sinoi the Fisherman is set in."
+msgstr "Đang lẩn trốn vào năm diễn ra Sinoi the Fisherman."
+
+msgid "Once a famous guild of Wood People killers. Later they take protection money from villages, and use Wood People to block the roads."
+msgstr "Từng là một hội nổi tiếng chuyên giết Wood People. Về sau họ thu tiền bảo kê của các làng, và dùng Wood People để chặn đường."
+
+msgid "Once they turn: shut rivals out of the road to Forway."
+msgstr "Khi họ đã biến chất: chặn đối thủ khỏi con đường tới Forway."
+
+msgid "One awkward evening, one good week of payments."
+msgstr "Một buổi tối ngượng ngùng, một tuần thu tiền ngon lành."
+
+msgid "One book"
+msgstr "Một cuốn sổ"
+
+msgid "One farm outside Freeish outsells every other gang by never killing anyone, so nobody hunts them hard."
+msgstr "Một nông trại ngoài Freeish bán được nhiều hơn mọi băng khác nhờ không bao giờ giết ai, nên chẳng ai săn lùng họ gắt gao."
+
+msgid "One nation"
+msgstr "Một quốc gia"
+
+msgid "One of your best clerks is gone. The desk is clean, the tea still warm."
+msgstr "Một trong những thư ký giỏi nhất của bạn đã biến mất. Bàn sạch trơn, trà còn ấm."
+
+msgid "One of your towns asks if the lender with the nicest office could help with the roof."
+msgstr "Một thị trấn của bạn hỏi liệu chủ nợ có văn phòng đẹp nhất có thể giúp lợp mái không."
+
+msgid "One pen away"
+msgstr "Chỉ còn một nét bút"
+
+msgid "One signature left"
+msgstr "Chỉ còn một chữ ký"
+
+msgid "One tribe charges one pearl to cross. Nobody complains, so it charges two."
+msgstr "Một bộ tộc thu một Pearl để qua. Không ai phàn nàn, nên nó thu hai."
+
+msgid "Open"
+msgstr "Mở"
+
+msgid "Open a save"
+msgstr "Mở bản lưu"
+
+msgid "Open an office"
+msgstr "Mở văn phòng"
+
+msgid "Open every drawer"
+msgstr "Mở mọi ngăn kéo"
+
+msgid "Open for business in {town}"
+msgstr "Khai trương ở {town}"
+
+msgid "Open in any city they work in, and pay Forway less."
+msgstr "Mở ở bất kỳ thành phố nào họ hoạt động, và trả Forway ít hơn."
+
+msgid "Open offices in both regions from the start. A late borrower is guilty by default, so seizures are quick."
+msgstr "Mở văn phòng ở cả hai vùng ngay từ đầu. Người vay trễ hạn mặc nhiên có tội, nên tịch thu rất nhanh."
+
+msgid "Open the book"
+msgstr "Mở cuốn sổ"
+
+msgid "Open the cellar and let them look"
+msgstr "Mở hầm cho họ xem"
+
+msgid "Open the text above"
+msgstr "Mở đoạn chữ phía trên"
+
+msgid "Opened an office in {town}, because it pays itself back first."
+msgstr "Đã mở văn phòng ở {town}, vì nơi đó hoàn vốn sớm nhất."
+
+msgid "Opening and improving offices costs 15% less."
+msgstr "Mở và nâng cấp văn phòng rẻ hơn 15%."
+
+msgid "Otherside"
+msgstr "Otherside"
+
+msgid "Over {raids}, raids may come. At {exile}, the region signs for your exile at the yearly gathering. Fair loans and forgiven ones bring it down."
+msgstr "Trên {raids}, có thể bị khám xét. Ở mức {exile}, vùng đó ký lệnh lưu đày bạn tại cuộc họp mặt hằng năm. Khoản vay công bằng và khoản được xóa làm nó giảm xuống."
+
+msgid "Owes {money} now, and it grows {rate} a day."
+msgstr "Giờ nợ {money}, và tăng {rate} mỗi ngày."
+
+msgid "Paid a bribe, because people were angry enough to raid us."
+msgstr "Đã hối lộ, vì người ta giận tới mức có thể khám xét chúng ta."
+
+msgid "Paid Forway {money}, on the day."
+msgstr "Đã trả Forway {money}, đúng ngày."
+
+msgid "Paid in kind"
+msgstr "Trả bằng hiện vật"
+
+msgid "Paint the office"
+msgstr "Sơn lại văn phòng"
+
+msgid "Part of your ire lands on the copycats."
+msgstr "Một phần phẫn nộ dành cho bạn rơi vào đám nhái."
+
+msgid "Pass far more on to the next generation. Unlocked only after several generations."
+msgstr "Truyền lại nhiều hơn hẳn cho thế hệ sau. Chỉ mở khóa sau vài thế hệ."
+
+msgid "Pass the book"
+msgstr "Truyền sổ"
+
+msgid "Paste a save here"
+msgstr "Dán bản lưu vào đây"
+
+msgid "Paulin"
+msgstr "Paulin"
+
+msgid "Pause"
+msgstr "Tạm dừng"
+
+msgid "Paused"
+msgstr "Tạm dừng"
+
+msgid "Pay back {money}"
+msgstr "Trả lại {money}"
+
+msgid "Pay for stones"
+msgstr "Trả tiền đá lát"
+
+msgid "Pay for the roller"
+msgstr "Trả tiền trục lăn"
+
+msgid "Pay for the roof"
+msgstr "Trả tiền lợp mái"
+
+msgid "Pay for the rope"
+msgstr "Trả tiền dây thừng"
+
+msgid "Pay it back"
+msgstr "Trả lại"
+
+msgid "Pay once and a late borrower's shop is yours."
+msgstr "Trả một lần là cửa tiệm của người vay trễ hạn thuộc về bạn."
+
+msgid "Pay or get lost"
+msgstr "Trả tiền hoặc lạc đường"
+
+msgid "Pay to be last"
+msgstr "Trả tiền để được đếm sau cùng"
+
+msgid "Pay {money}"
+msgstr "Trả {money}"
+
+msgid "Pay, or find your own way. Most people pay."
+msgstr "Trả tiền, hoặc tự tìm đường. Hầu hết đều trả."
+
+msgid "Pearls trickle in from Sanbi Bay without any loans."
+msgstr "Pearl nhỏ giọt về từ Vịnh Sanbi mà không cần khoản vay nào."
+
+msgid "People bring the money themselves, borrow more, and come to like you."
+msgstr "Người ta tự mang tiền tới, vay thêm, và dần quý bạn."
+
+msgid "People say please"
+msgstr "Người ta nói làm ơn"
+
+msgid "People say your cellar is empty. People are standing outside the office, waiting to see if people are right."
+msgstr "Người ta nói hầm nhà bạn trống rỗng. Người ta đang đứng ngoài văn phòng, chờ xem người ta nói có đúng không."
+
+msgid "People who want the treaty signed again."
+msgstr "Những người muốn hiệp ước được ký lại."
+
+msgid "Pick what they learned and a backer"
+msgstr "Chọn điều họ học được và một bên hậu thuẫn"
+
+msgid "Pick who stands behind it"
+msgstr "Chọn bên đứng sau"
+
+msgid "PPs (once Pussy Power)"
+msgstr "PPs (từng là Pussy Power)"
+
+msgid "present"
+msgstr "có mặt"
+
+msgid "Press one to hear it, as loud as it is in the game."
+msgstr "Bấm vào một mục để nghe, to đúng như trong trò chơi."
+
+msgid "Put money for the bill aside"
+msgstr "Để riêng tiền trả hóa đơn"
+
+msgid "Putting a guild back in the book costs one Sapphire. The heir turned out every pocket in the house, and then the pockets of the coats of the dead. It wasn't enough."
+msgstr "Đưa một hội trở lại sổ tốn một Sapphire. Người thừa kế lộn hết mọi cái túi trong nhà, rồi tới túi áo khoác của người đã khuất. Vẫn không đủ."
+
+msgid "Putting the guild back in the book costs {money}. The heir gets {share} of the money, every office a little smaller, and the family name, worth {times} times the first one's now."
+msgstr "Đưa hội trở lại sổ tốn {money}. Người thừa kế nhận {share} số tiền, mọi văn phòng nhỏ hơn một chút, và tên gia tộc, giờ đáng giá gấp {times} lần cái tên đầu tiên."
+
+msgid "{question}: \"{answer}\". It was the careful answer."
+msgstr "{question}: \"{answer}\". Đó là câu trả lời cẩn trọng."
+
+msgid "Quiet"
+msgstr "Nhỏ"
+
+msgid "Quiet shoes"
+msgstr "Giày êm"
+
+msgid "Raids into the swamps. Half of Sanbi buys them drinks and the other half pretends not to know."
+msgstr "Những cuộc đột kích vào đầm lầy. Nửa Sanbi mời họ uống và nửa kia giả vờ không biết."
+
+msgid "{rate} a day"
+msgstr "{rate} mỗi ngày"
+
+msgid "{rate} a day, and {takes} of what you earn until it's paid. You know how this works."
+msgstr "{rate} mỗi ngày, và {takes} thu nhập của bạn cho tới khi trả hết. Bạn biết trò này mà."
+
+msgid "Reach 1039 A.G."
+msgstr "Tới năm 1039 A.G."
+
+msgid "Reach 1390 everywhere, and with a clean record."
+msgstr "Tới năm 1390 ở khắp nơi, với lý lịch sạch."
+
+msgid "Reach 1390 with Forway in your book."
+msgstr "Tới năm 1390 với Forway trong sổ của bạn."
+
+msgid "Reach 1390 with towns that are glad of you."
+msgstr "Tới năm 1390 với những thị trấn mừng vì có bạn."
+
+msgid "Reach any coastal town early, with no road to pay for."
+msgstr "Tới sớm bất kỳ thị trấn ven biển nào, không phải trả tiền đường."
+
+msgid "Reach the tenth generation."
+msgstr "Tới thế hệ thứ mười."
+
+msgid "Read how it ended"
+msgstr "Đọc xem nó kết thúc ra sao"
+
+msgid "Read it out loud"
+msgstr "Đọc to lên"
+
+msgid "Read page two"
+msgstr "Đọc trang hai"
+
+msgid "Rebula"
+msgstr "Rebula"
+
+msgid "Red Winga is taken down."
+msgstr "Red Winga bị triệt hạ."
+
+msgid "Refinance"
+msgstr "Tái cấp vốn"
+
+msgid "Remembered birthdays"
+msgstr "Nhớ ngày sinh nhật"
+
+msgid "Rich families marry each other. The four leaders are now one very large dinner table."
+msgstr "Nhà giàu cưới nhà giàu. Bốn thủ lĩnh giờ là một bàn ăn tối rất lớn."
+
+msgid "Rich Island"
+msgstr "Rich Island"
+
+msgid "Rich people order verdicts like they order wine."
+msgstr "Người giàu đặt phán quyết như đặt rượu vang."
+
+msgid "Rival"
+msgstr "Đối thủ"
+
+msgid "Rivals can buy a verdict against you."
+msgstr "Đối thủ có thể mua một phán quyết chống lại bạn."
+
+msgid "{rival} bought a late loan of yours in {town}. That shop is theirs for a year."
+msgid_plural "{rival} bought {n} late loans of yours, one of them in {town}. Those shops are theirs for a year."
+msgstr[0] "{rival} đã mua {n} khoản vay trễ hạn của bạn, trong đó có ở {town}. Cửa tiệm đó thuộc về họ trong một năm."
+
+msgid "{rival} bought this loan. The shop is theirs for another {time}."
+msgstr "{rival} đã mua khoản vay này. Cửa tiệm thuộc về họ thêm {time}."
+
+msgid "River Court"
+msgstr "River Court"
+
+msgid "Roadblock"
+msgstr "Chặn đường"
+
+msgid "run it"
+msgstr "nắm quyền"
+
+msgid "Runners who bring Walking Heart stones down from Hifuna."
+msgstr "Những người chạy hàng mang đá Walking Heart từ Hifuna xuống."
+
+msgid "Runs a franchise model in the countryside and never kills."
+msgstr "Vận hành mô hình nhượng quyền ở vùng quê và không bao giờ giết người."
+
+msgid "Saltwater"
+msgstr "Saltwater"
+
+msgid "Sanbi East"
+msgstr "Sanbi East"
+
+msgid "Sanbi loyalists who want their king back."
+msgstr "Những người trung thành với Sanbi muốn vua của họ trở lại."
+
+msgid "Sanbi pays them for its own Pearls."
+msgstr "Sanbi trả tiền cho họ để lấy chính Pearl của mình."
+
+msgid "Sanbi Region"
+msgstr "Vùng Sanbi"
+
+msgid "Sanbi's pearl collectors, at war with the Cruros."
+msgstr "Những người thu lượm Pearl của Sanbi, đang chiến tranh với người Cruro."
+
+msgid "Sanbi's villages vote for their own leaders again, and the cause runs out of angry people."
+msgstr "Các làng của Sanbi lại bầu lãnh đạo của mình, và chính nghĩa hết người tức giận."
+
+msgid "Sandwich"
+msgstr "Sandwich"
+
+msgid "Save here"
+msgstr "Lưu tại đây"
+
+msgid "Save now"
+msgstr "Lưu ngay"
+
+msgid "Saved"
+msgstr "Đã lưu"
+
+msgid "Saved. The game also saves itself at every council."
+msgstr "Đã lưu. Trò chơi cũng tự lưu ở mỗi hội đồng."
+
+msgid "Saved: the book closes"
+msgstr "Đã lưu: cuốn sổ đóng lại"
+
+msgid "Saves"
+msgstr "Bản lưu"
+
+msgid "Say the ink has faded"
+msgstr "Nói là mực đã phai"
+
+msgid "Section #9 is added to the treaty: Forway manages essential goods and pays subsidies."
+msgstr "Điều #9 được thêm vào hiệp ước: Forway quản lý hàng thiết yếu và trả trợ cấp."
+
+msgid "Section #9 is added: Forway manages essential goods."
+msgstr "Điều #9 được thêm vào: Forway quản lý hàng thiết yếu."
+
+msgid "See what every borrower owes anyone, and buy any of those debts."
+msgstr "Xem mỗi người vay nợ bất kỳ ai bao nhiêu, và mua bất kỳ món nợ nào trong số đó."
+
+msgid "Sell an extension."
+msgstr "Bán một lần gia hạn."
+
+msgid "Sell the same borrower four extensions."
+msgstr "Bán cho cùng một người vay bốn lần gia hạn."
+
+msgid "Send flowers"
+msgstr "Gửi hoa"
+
+msgid "Send the heir out to collect"
+msgstr "Cho người thừa kế ra ngoài đòi nợ"
+
+msgid "Send your regards"
+msgstr "Gửi lời hỏi thăm"
+
+msgid "Settings"
+msgstr "Cài đặt"
+
+msgid "Settle"
+msgstr "Dàn xếp"
+
+msgid "Seven centuries. Everybody owes you something."
+msgstr "Bảy thế kỷ. Ai cũng nợ bạn điều gì đó."
+
+msgid "{share} of what you earn"
+msgstr "{share} thu nhập của bạn"
+
+msgid "Shark"
+msgstr "Cắt cổ"
+
+msgid "Shark loan"
+msgstr "Vay cắt cổ"
+
+msgid "Shark rate here"
+msgstr "Lãi cắt cổ ở đây"
+
+msgid "Shops taken"
+msgstr "Cửa tiệm đã lấy"
+
+msgid "Sick of the BS, they cut the chokers, walk out and keep the keys."
+msgstr "Chán ngấy trò nhảm nhí khốn kiếp đó, họ cắt vòng cổ, bỏ đi và giữ luôn chìa khóa."
+
+msgid "Signed for your exile"
+msgstr "Đã ký lưu đày bạn"
+
+msgid "Signed in blood"
+msgstr "Ký bằng máu"
+
+msgid "Slavery ends on paper, so the slavers move to paper."
+msgstr "Chế độ nô lệ chấm dứt trên giấy, nên bọn buôn nô lệ chuyển sang giấy."
+
+msgid "Slower, but free."
+msgstr "Chậm hơn, nhưng miễn phí."
+
+msgid "Small groups on the Deltacross trails start using the name because nobody takes it seriously."
+msgstr "Các nhóm nhỏ trên những lối mòn Deltacross bắt đầu dùng cái tên này vì chẳng ai coi nó ra gì."
+
+msgid "Small guilds led by women start covering for each other on the Forway to Sanbi road, where the Blue Wozens have just turned up."
+msgstr "Các hội nhỏ do phụ nữ dẫn dắt bắt đầu yểm trợ nhau trên con đường Forway tới Sanbi, nơi Blue Wozens vừa mới xuất hiện."
+
+msgid "Somebody dug a tunnel"
+msgstr "Ai đó đã đào đường hầm"
+
+msgid "Somebody proved you know the wrong people. An authority signed for your exile."
+msgstr "Ai đó chứng minh được bạn quen nhầm người. Một cơ quan có thẩm quyền đã ký lệnh lưu đày bạn."
+
+msgid "Somebody says the word cap"
+msgstr "Ai đó nhắc tới chữ mức trần"
+
+msgid "Somebody signs for your exile"
+msgstr "Ai đó ký lệnh lưu đày bạn"
+
+msgid "Sounds"
+msgstr "Âm thanh"
+
+msgid "Start a house"
+msgstr "Lập gia tộc"
+
+msgid "Start a new house"
+msgstr "Lập gia tộc mới"
+
+msgid "Start with a pile of the old kingdom's money."
+msgstr "Bắt đầu với một đống tiền của vương quốc cũ."
+
+msgid "Stay out of it"
+msgstr "Đừng dính vào"
+
+msgid "Still here"
+msgstr "Vẫn còn đây"
+
+msgid "Still owed from last time"
+msgstr "Còn nợ từ lần trước"
+
+msgid "Still there, still the same size, still the same deal. The one faction that never changed."
+msgstr "Vẫn ở đó, vẫn cỡ đó, vẫn thỏa thuận đó. Phe phái duy nhất chưa từng thay đổi."
+
+msgid "Stop the clock on their debts"
+msgstr "Dừng đồng hồ cho nợ của họ"
+
+msgid "Straight from the shell"
+msgstr "Thẳng từ trong vỏ"
+
+msgid "strong"
+msgstr "mạnh"
+
+msgid "Strong knuckles"
+msgstr "Nắm đấm cứng"
+
+msgid "Sundeath"
+msgstr "Sundeath"
+
+msgid "Sundeath keeps their banners the longest, since it never needed convincing."
+msgstr "Sundeath giữ cờ của họ lâu nhất, vì nó có bao giờ cần được thuyết phục đâu."
+
+msgid "Sundeath's pharaoh"
+msgstr "Pharaoh của Sundeath"
+
+msgid "Sweetlake"
+msgstr "Sweetlake"
+
+msgid "{s} s"
+msgstr "{s} giây"
+
+msgid "Take the shop"
+msgstr "Lấy cửa tiệm"
+
+msgid "Tastyleaf"
+msgstr "Tastyleaf"
+
+msgid "Teach the heir the book"
+msgstr "Dạy người thừa kế về sổ sách"
+
+msgid "Tear up the worst contracts"
+msgstr "Xé những hợp đồng tệ nhất"
+
+msgid "Ten portraits on the stairs"
+msgstr "Mười bức chân dung trên cầu thang"
+
+msgid "Text size"
+msgstr "Cỡ chữ"
+
+msgid "That can't be done"
+msgstr "Không thể làm vậy"
+
+msgid "That family is the baron's, and Kozaku has not forgiven them. The Blue Wozens finish it."
+msgstr "Gia đình đó là của nam tước, và Kozaku chưa tha thứ cho họ. Blue Wozens kết liễu nó."
+
+msgid "That isn't a save"
+msgstr "Đó không phải bản lưu"
+
+msgid "The adventurers came back, one short, with a chest. Your part was as good as they said."
+msgstr "Các nhà mạo hiểm trở về, thiếu một người, cùng một cái rương. Phần của bạn đúng như họ nói."
+
+msgid "The adventurers' rope came back. That's all that did."
+msgstr "Dây thừng của các nhà mạo hiểm đã trở về. Chỉ có nó trở về."
+
+msgid "The angriest region is at {ire} of 100. A gift takes {n} off everywhere, and the next one costs more."
+msgstr "Vùng giận nhất đang ở mức {ire} trên 100. Một món quà bớt {n} ở khắp nơi, và món sau đắt hơn."
+
+msgid "The bad Wood Yabuca get in. The guild starts selling protection from the Wood People it sets loose itself."
+msgstr "Bọn Wood Yabuca xấu lọt vào. Hội bắt đầu bán sự bảo kê khỏi chính những Wood People mà nó thả ra."
+
+msgid "The Bagarisa Brothers' successors, who sell verdicts."
+msgstr "Những kẻ kế tục Bagarisa Brothers, chuyên bán phán quyết."
+
+msgid "The bandits of the Ganyrami ruins and Aldemeri call themselves Beer Balls too."
+msgstr "Bọn cướp ở phế tích Ganyrami và Aldemeri cũng tự gọi mình là Beer Balls."
+
+msgid "The berries were small and the days were long. Half your borrowers ask to be let off a little."
+msgstr "Quả thì nhỏ mà ngày thì dài. Một nửa người vay của bạn xin được nới tay một chút."
+
+msgid "The best run houses in the four kingdoms, with a share for everyone and no secrets for sale. Mostly."
+msgstr "Những nhà được điều hành tốt nhất bốn vương quốc, ai cũng có phần và không bán bí mật nào. Hầu như thế."
+
+msgid "The biggest hand collections in the game, all along that road."
+msgstr "Những lần tự tay đòi nợ lớn nhất trò chơi, dọc suốt con đường đó."
+
+msgid "The bill so far"
+msgstr "Hóa đơn tới giờ"
+
+msgid "The bill wasn't paid, and then it wasn't paid again. They took the balls, the desks and the sign over the door. Someone from the embassy is already measuring the windows."
+msgstr "Hóa đơn không được trả, rồi lại không được trả lần nữa. Họ lấy bi, bàn ghế và tấm biển trên cửa. Ai đó từ đại sứ quán đã đang đo cửa sổ rồi."
+
+msgid "The bill wasn't paid. Forway called the debt in: {money}."
+msgstr "Hóa đơn không được trả. Forway đòi nợ: {money}."
+
+msgid "The bill wasn't paid. You owe {money}. Until it's paid, Forway takes nine tenths of everything you earn. If any of it is still owed after the next council, the house is finished, and it's a final end."
+msgstr "Hóa đơn không được trả. Bạn nợ {money}. Cho tới khi trả hết, Forway lấy chín phần mười mọi thu nhập của bạn. Nếu sau hội đồng tới vẫn còn nợ, gia tộc chấm dứt, và đó là kết thúc thật sự."
+
+msgid "The bill: called in. You owe {money}."
+msgstr "Hóa đơn: bị đòi. Bạn nợ {money}."
+
+msgid "The bill: settled"
+msgstr "Hóa đơn: đã thanh toán"
+
+msgid "The Blood and Soil groups are rivals. Lend too much to one and the other stops paying."
+msgstr "Hai nhóm Blood và Soil là kình địch. Cho một bên vay quá nhiều thì bên kia ngừng trả."
+
+msgid "The book"
+msgstr "Cuốn sổ"
+
+msgid "The book or the door"
+msgstr "Cuốn sổ hay cánh cửa"
+
+msgid "The boss's road"
+msgstr "Con đường của ông trùm"
+
+msgid "The Bright-Reds who stayed start charging."
+msgstr "Những Đỏ Tươi ở lại bắt đầu tính tiền."
+
+msgid "The brothers die of old age within a year of each other. Nobody agrees on who judges next."
+msgstr "Hai anh em chết già cách nhau chưa đầy một năm. Không ai thống nhất được ai sẽ phán xử tiếp."
+
+msgid "The carts are stuck between two of your offices. Forway will fix it in five years, it says, as it said five years ago."
+msgstr "Xe kéo mắc kẹt giữa hai văn phòng của bạn. Forway nói năm năm nữa sẽ sửa, y như nó đã nói năm năm trước."
+
+msgid "The catch: {text}"
+msgstr "Cái giá: {text}"
+
+msgid "The chest won't close"
+msgstr "Rương không đóng lại được"
+
+msgid "The clerk collects and lends by itself now"
+msgstr "Thư ký giờ tự thu nợ và cho vay"
+
+msgid "The clerk collects, lends again and sells extensions."
+msgstr "Thư ký thu nợ, cho vay lại và bán gia hạn."
+
+msgid "The clerks want a raise"
+msgstr "Các thư ký muốn tăng lương"
+
+msgid "The clock runs again"
+msgstr "Đồng hồ chạy tiếp"
+
+msgid "The clock stops"
+msgstr "Đồng hồ dừng"
+
+msgid "The collectors say the money is at the door. The clerks say it's in the book. They've stopped having lunch together."
+msgstr "Người đòi nợ bảo tiền nằm ở cánh cửa. Thư ký bảo tiền nằm trong sổ. Họ đã thôi ăn trưa cùng nhau."
+
+msgid "The contract with the baron goes bad. Kozaku and two others start robbing the baron's family."
+msgstr "Hợp đồng với nam tước đổ bể. Kozaku và hai người khác bắt đầu cướp của gia đình nam tước."
+
+msgid "The council of {year}"
+msgstr "Hội đồng năm {year}"
+
+msgid "The desert is closed, and Forway counts you among the people who closed it. An authority signed for your exile."
+msgstr "Sa mạc bị đóng, và Forway tính bạn vào số những người đã đóng nó. Một cơ quan có thẩm quyền đã ký lệnh lưu đày bạn."
+
+msgid "The end, in 1390"
+msgstr "Hồi kết, năm 1390"
+
+msgid "The family disappears on the road. The two brothers start with the bandits nearest home."
+msgstr "Gia đình biến mất trên đường. Hai anh em bắt đầu với bọn cướp gần nhà nhất."
+
+msgid "The family name is worth 20% more."
+msgstr "Tên gia tộc đáng giá hơn 20%."
+
+msgid "The family sits down with the map. There are more towns on it than chairs in the room."
+msgstr "Cả nhà ngồi xuống trước tấm bản đồ. Trên đó có nhiều thị trấn hơn số ghế trong phòng."
+
+msgid "The farm south of Forway is destroyed when a Hifuna beast explodes in it. The other franchises carry on."
+msgstr "Nông trại phía nam Forway bị phá hủy khi một quái thú Hifuna phát nổ trong đó. Các cửa nhượng quyền khác vẫn tiếp tục."
+
+msgid "The few who are left move toward Fuhrair and turn to living long enough to see it happen."
+msgstr "Số ít còn lại chuyển về phía Fuhrair và quay sang việc sống đủ lâu để thấy điều đó xảy ra."
+
+msgid "The franchise model: one chef, one herbalist and ten cultivators for each farm."
+msgstr "Mô hình nhượng quyền: một đầu bếp, một nhà thảo dược và mười người trồng cho mỗi nông trại."
+
+msgid "The gang is now three generations of people working for one boss who no longer says why."
+msgstr "Băng này giờ là ba thế hệ người làm việc cho một ông trùm không còn nói lý do nữa."
+
+msgid "The guilds take Hidden Soreno's money and protection and answer to them from here on."
+msgstr "Các hội nhận tiền và sự bảo kê của Hidden Soreno và nghe lệnh họ từ đây về sau."
+
+msgid "The heir takes the chair"
+msgstr "Người thừa kế ngồi vào ghế"
+
+msgid "The heir took the chair, with {backer} behind the house."
+msgstr "Người thừa kế ngồi vào ghế, với {backer} đứng sau gia tộc."
+
+msgid "The house is lost"
+msgstr "Gia tộc đã mất"
+
+msgid "The house stands, the book is open, and there is a chair ready for the next one. Twenty-three heirs, and nobody closed the door behind them."
+msgstr "Gia tộc vẫn đứng vững, cuốn sổ vẫn mở, và có một chiếc ghế sẵn cho người tiếp theo. Hai mươi ba người thừa kế, và không ai khép cửa lại sau lưng họ."
+
+msgid "The house stood for"
+msgstr "Gia tộc đứng vững suốt"
+
+msgid "The king's guards refuse to hand in their bows and hold the woods around Sanbi."
+msgstr "Cận vệ của nhà vua không chịu nộp cung và giữ những khu rừng quanh Sanbi."
+
+msgid "The kingdoms still stand. So does the plan, and it has never been this well paid for. Nobody will write down where the money came from. You taught them that."
+msgstr "Các vương quốc vẫn đứng vững. Kế hoạch cũng vậy, và nó chưa bao giờ được trả tiền hậu hĩnh đến thế. Sẽ không ai ghi lại tiền từ đâu tới. Chính bạn đã dạy họ điều đó."
+
+msgid "The largest loans in the game, and one big strike that ruins a rival."
+msgstr "Những khoản vay lớn nhất trò chơi, và một cú đánh lớn làm một đối thủ phá sản."
+
+msgid "The last boat sinks by itself."
+msgstr "Con thuyền cuối cùng tự chìm."
+
+msgid "The last chef takes a job with Forway."
+msgstr "Đầu bếp cuối cùng nhận việc ở Forway."
+
+msgid "The last crew goes up and doesn't come down. Their hidden stones are still out there, and one is waiting for Kozaku."
+msgstr "Nhóm cuối cùng đi lên và không xuống nữa. Những viên đá họ giấu vẫn còn ngoài đó, và một viên đang chờ Kozaku."
+
+msgid "The last guides go back to showing people the way, for tips."
+msgstr "Những người dẫn đường cuối cùng quay lại chỉ đường cho người ta, để lấy tiền boa."
+
+msgid "The last of the first Fallen Tree are caught or revived into debt."
+msgstr "Những người cuối cùng của Fallen Tree đầu tiên bị bắt, hoặc được hồi sinh vào cảnh nợ nần."
+
+msgid "The last of them walk into Bahyum Castle on a bad mood day."
+msgstr "Những người cuối cùng của họ bước vào lâu đài Bahyum vào một ngày nó có tâm trạng xấu."
+
+msgid "The last subgroup stops pretending to be a group."
+msgstr "Nhóm nhỏ cuối cùng thôi giả vờ là một nhóm."
+
+msgid "The last town you lent in has a battalion in its square and a new leader in its hall. There's nobody left who can borrow, and nobody left who would."
+msgstr "Thị trấn cuối cùng bạn cho vay có một tiểu đoàn trên quảng trường và một người lãnh đạo mới trong tòa thị chính. Không còn ai vay nổi, và cũng không còn ai muốn vay."
+
+msgid "The Lenders"
+msgstr "The Lenders"
+
+msgid "The letters for this language couldn't be downloaded"
+msgstr "Không tải được bộ chữ cho ngôn ngữ này"
+
+msgid "The loan from Forway has grown past anything it was. Forway called the debt in: {money}."
+msgstr "Khoản vay từ Forway đã phình to hơn mọi mức trước đây. Forway đòi nợ: {money}."
+
+msgid "The loan from Forway has grown past anything it was. You owe {money}. Until it's paid, Forway takes nine tenths of everything you earn. If any of it is still owed after the next council, the house is finished, and it's a final end."
+msgstr "Khoản vay từ Forway đã phình to hơn mọi mức trước đây. Bạn nợ {money}. Cho tới khi trả hết, Forway lấy chín phần mười mọi thu nhập của bạn. Nếu sau hội đồng tới vẫn còn nợ, gia tộc chấm dứt, và đó là kết thúc thật sự."
+
+msgid "The most money, if you chase it. Four in ten don't pay on the day."
+msgstr "Nhiều tiền nhất, nếu bạn chịu đuổi theo. Mười người thì bốn không trả đúng ngày."
+
+msgid "The name moves toward the terms you lend on, and it decides who will back the next heir. It's worth {times} times the first one's: every loan is that much bigger. The next heir gets {next}."
+msgstr "Cái tên ngả dần theo điều kiện cho vay của bạn, và nó quyết định ai sẽ hậu thuẫn người thừa kế tiếp theo. Nó đáng giá gấp {times} lần cái tên đầu tiên: mỗi khoản vay lớn hơn chừng đó. Người thừa kế tiếp theo nhận {next}."
+
+msgid "The new game ends here."
+msgstr "Phần trò chơi mới kết thúc ở đây."
+
+msgid "The next heir inherits a tenth more of everything."
+msgstr "Người thừa kế tiếp theo được hưởng thêm một phần mười của mọi thứ."
+
+msgid "The next heir inherits a tenth more."
+msgstr "Người thừa kế tiếp theo được hưởng thêm một phần mười."
+
+msgid "The old bandit gang is long gone after a war with its own children. The guilds that descend from it run Flatland and pick who sits in the embassy."
+msgstr "Băng cướp cũ đã biến mất từ lâu sau cuộc chiến với chính con cái mình. Các hội sinh ra từ nó điều hành Flatland và chọn ai ngồi trong đại sứ quán."
+
+msgid "The one who comes after you has opinions, and has started to say them at dinner."
+msgstr "Người sẽ kế tục bạn có chính kiến riêng, và đã bắt đầu nói ra trong bữa tối."
+
+msgid "The only heist by the original Beer Balls: fat men in Tolerideme after beer money, caught on the spot."
+msgstr "Vụ cướp duy nhất của Beer Balls nguyên gốc: mấy gã béo ở Tolerideme kiếm tiền bia, bị tóm ngay tại chỗ."
+
+msgid "The other lender"
+msgstr "Chủ nợ kia"
+
+msgid "The other lender buys a late loan"
+msgstr "Chủ nợ kia mua một khoản vay trễ hạn"
+
+msgid "The palace still has a bench free. Merchants on it hear things a year early."
+msgstr "Cung điện vẫn còn một băng ghế trống. Thương nhân ngồi đó nghe tin sớm trước một năm."
+
+msgid "The peak as Pussy Power, with dog tags and an insignia on the right arm."
+msgstr "Đỉnh cao dưới tên Pussy Power, với thẻ bài và phù hiệu trên cánh tay phải."
+
+msgid "The pharaoh's word is absolute. A decree can cancel a batch of your loans."
+msgstr "Lời của pharaoh là tuyệt đối. Một sắc lệnh có thể hủy cả loạt khoản vay của bạn."
+
+msgid "The pharaoh's word: some of your loans never existed."
+msgstr "Lời của pharaoh: vài khoản vay của bạn chưa từng tồn tại."
+
+msgid "The present day"
+msgstr "Hiện tại"
+
+msgid "The press is stuck again"
+msgstr "Máy in lại kẹt"
+
+msgid "The price of everything"
+msgstr "Giá của mọi thứ"
+
+msgid "The printers can't make contracts until somebody pays for a new roller."
+msgstr "Thợ in không làm được hợp đồng cho tới khi có người trả tiền trục lăn mới."
+
+msgid "The Prosperity Treaty. Forway is founded, with embassies, adventurers and one currency."
+msgstr "Hiệp ước Thịnh vượng. Forway được thành lập, với các đại sứ quán, nhà mạo hiểm và một đồng tiền chung."
+
+msgid "The question of the year lands in the book"
+msgstr "Câu hỏi của năm xuất hiện trong sổ"
+
+msgid "The quickest money of any backer."
+msgstr "Tiền đến nhanh nhất trong mọi hậu thuẫn."
+
+msgid "The research pays off. Some of their members are far older than they should be."
+msgstr "Nghiên cứu đã có kết quả. Vài thành viên của họ già hơn hẳn mức họ nên có."
+
+msgid "The richest people in Forway, slow to act and extremely precise. Flatland's bandit guilds fold into them."
+msgstr "Những người giàu nhất Forway, hành động chậm và cực kỳ chính xác. Các hội cướp của Flatland về dưới trướng họ."
+
+msgid "The road is mud"
+msgstr "Con đường toàn bùn"
+
+msgid "The shop is boarded up. The whole street saw it."
+msgstr "Cửa tiệm bị đóng ván. Cả con phố đều thấy."
+
+msgid "The steward decides for you"
+msgstr "Quản gia quyết định thay bạn"
+
+msgid "The steward holds this council in {n} s."
+msgstr "Quản gia sẽ chủ trì hội đồng này sau {n} giây."
+
+msgid "The three sisters come to Tolerideme and turn it into farmland over the next sixty years."
+msgstr "Ba chị em tới Tolerideme và biến nó thành đất nông nghiệp trong sáu mươi năm sau đó."
+
+msgid "The towns bled dry"
+msgstr "Những thị trấn bị hút cạn"
+
+msgid "The trade grants are renewed"
+msgstr "Giấy phép buôn bán được gia hạn"
+
+msgid "The trees walked over two of your borrowers. The guild says it wasn't on purpose."
+msgstr "Cây cối giẫm lên hai người vay của bạn. Hội bảo là không cố ý."
+
+msgid "The triangle way"
+msgstr "Lối của Triangle"
+
+msgid "The trusted house"
+msgstr "Gia tộc được tin cậy"
+
+msgid "The uprising fails. A desert nobody can cross starves the people holding it first, and Gandew and Forway take the towers back one by one."
+msgstr "Cuộc nổi dậy thất bại. Một sa mạc không ai qua được bỏ đói chính những người giữ nó trước, và Gandew cùng Forway lấy lại từng tòa tháp một."
+
+msgid "The uprising won, and it pays its debts: many times over."
+msgstr "Cuộc nổi dậy đã thắng, và nó trả nợ: gấp nhiều lần."
+
+msgid "The uprising. They put out the tower fires and hold the whole Gandew region hostage: nobody crosses the desert until it separates from Forway."
+msgstr "Cuộc nổi dậy. Họ dập lửa trên tháp và bắt cả vùng Gandew làm con tin: không ai băng sa mạc cho tới khi vùng này tách khỏi Forway."
+
+msgid "The uprising. Tolerideme gets its Farm Leader and its Alcohol Leader."
+msgstr "Cuộc nổi dậy. Tolerideme có Lãnh đạo Nông nghiệp và Lãnh đạo Rượu."
+
+msgid "The villages became a kingdom through the treaty, as an exchange of favors. Leaders and governor keep each other in check, and Deltacross votes by the back door."
+msgstr "Các ngôi làng trở thành một vương quốc nhờ hiệp ước, như một sự trao đổi ân huệ. Các trưởng làng và thống đốc kiềm chế lẫn nhau, còn Deltacross bỏ phiếu bằng cửa sau."
+
+msgid "The Walking Heart stone, then every road between Forway and Sanbi."
+msgstr "Viên đá Walking Heart, rồi tới mọi con đường giữa Forway và Sanbi."
+
+msgid "The wells are low"
+msgstr "Giếng cạn dần"
+
+msgid "The whole south of the map, Sundeath included, and into Forway. 2 Dark-Red and 17+ Bright-Red."
+msgstr "Cả miền nam bản đồ, kể cả Sundeath, và vào tới Forway. 2 Đỏ Sẫm và hơn 17 Đỏ Tươi."
+
+msgid "The wilds between Forway and Sanbi and the Lishin Ruins. The present den is not the first."
+msgstr "Vùng hoang dã giữa Forway và Sanbi cùng Tàn tích Lishin. Hang ổ hiện tại không phải cái đầu tiên."
+
+msgid "The world is as it was. Only the book is different."
+msgstr "Thế giới vẫn như cũ. Chỉ có cuốn sổ là khác."
+
+msgid "The {nth} head of {house} took the chair, with {backer} behind the house."
+msgstr "Người đứng đầu thứ {n} của {house} ngồi vào ghế, với {backer} đứng sau gia tộc."
+
+msgid "Their best years. Every farm that burns is replaced by two."
+msgstr "Những năm đẹp nhất của họ. Mỗi nông trại bị cháy được thay bằng hai cái."
+
+msgid "Their best years: Flatland, Sundeath and the roads into Forway."
+msgstr "Những năm đẹp nhất của họ: Flatland, Sundeath và các con đường vào Forway."
+
+msgid "Their grandchildren join the embassy, so the protection fades each generation."
+msgstr "Cháu của họ vào làm cho đại sứ quán, nên sự bảo vệ phai dần qua từng thế hệ."
+
+msgid "Their insignia goes up on TOP WANTED and never comes down."
+msgstr "Phù hiệu của họ lên bảng TRUY NÃ HÀNG ĐẦU và không bao giờ xuống nữa."
+
+msgid "Their peak: friends in every embassy, and officials in Forway's own ranks."
+msgstr "Đỉnh cao của họ: bạn bè ở mọi đại sứ quán, và quan chức ngay trong hàng ngũ Forway."
+
+msgid "Then it was time for a council, so the clock stopped and waited for you."
+msgstr "Rồi tới lúc họp hội đồng, nên đồng hồ dừng lại và chờ bạn."
+
+msgid "There is an office of yours in every region, and a clean page with your name on it in every embassy. Everyone owes you something. Nobody has noticed that it's everyone."
+msgstr "Vùng nào cũng có văn phòng của bạn, và đại sứ quán nào cũng có một trang sạch sẽ mang tên bạn. Ai cũng nợ bạn điều gì đó. Chẳng ai để ý rằng đó là tất cả mọi người."
+
+msgid "There isn't enough. Forway will call in the rest, and take nine tenths of what you earn until it's paid."
+msgstr "Không đủ tiền. Forway sẽ đòi phần còn lại, và lấy chín phần mười thu nhập của bạn cho tới khi trả hết."
+
+msgid "There isn't enough. You already owe from last time, so this ends the house."
+msgstr "Không đủ tiền. Bạn vẫn còn nợ từ lần trước, nên gia tộc chấm dứt tại đây."
+
+msgid "These would have you, going by your name in {year}."
+msgstr "Những bên này chịu nhận bạn, xét theo tên tuổi của bạn vào năm {year}."
+
+msgid "They act out of Forway, with Flatland's bandit guilds folded under them. 4 leaders and 15+ Sorenos."
+msgstr "Họ hành động từ Forway, với các hội cướp của Flatland dưới trướng. 4 thủ lĩnh và hơn 15 Soreno."
+
+msgid "They buy Flatland's bandit guilds instead of fighting them."
+msgstr "Họ mua các hội cướp của Flatland thay vì đánh chúng."
+
+msgid "They buy up your late borrowers unless you get there first."
+msgstr "Họ mua hết người vay trễ hạn của bạn trừ khi bạn tới trước."
+
+msgid "They call in favors you can't refuse. From about 1220 they work in the open, so everyone knows whose money you use."
+msgstr "Họ đòi những ân huệ bạn không thể từ chối. Từ khoảng 1220 họ làm việc công khai, nên ai cũng biết bạn dùng tiền của ai."
+
+msgid "They can't pay for another month."
+msgstr "Họ không trả nổi thêm một tháng."
+
+msgid "They clear rival bandits and collect at once, across the widest area of any faction."
+msgstr "Họ dẹp bọn cướp đối thủ và thu nợ ngay lập tức, trên địa bàn rộng nhất trong mọi phe phái."
+
+msgid "They distrust outsiders. Every office you open off the island costs much more."
+msgstr "Họ không tin người ngoài. Mỗi văn phòng bạn mở ngoài hòn đảo tốn hơn nhiều."
+
+msgid "They have a quest, a map, and no money for rope. They offer you a part of whatever is at the end of it."
+msgstr "Họ có một nhiệm vụ, một tấm bản đồ, và không có tiền mua dây thừng. Họ mời bạn một phần của bất cứ thứ gì ở cuối đường."
+
+msgid "They have your secrets too, and their price keeps rising. Stop paying and they hand Forway the proof."
+msgstr "Họ cũng nắm bí mật của bạn, và giá của họ cứ tăng. Ngừng trả là họ giao bằng chứng cho Forway."
+
+msgid "They hit Manhia's circus caravan near Deltacross and free everyone in it, Perderhora included."
+msgstr "Họ đánh vào đoàn xe xiếc của Manhia gần Deltacross và giải thoát tất cả mọi người trong đó, có cả Perderhora."
+
+msgid "They hold every crossing between Endlessfog, Tastyleaf and Triangle."
+msgstr "Họ nắm mọi tuyến vượt biển giữa Endlessfog, Tastyleaf và Triangle."
+
+msgid "They leave Forway for good, or so everyone thinks."
+msgstr "Họ rời Forway mãi mãi, hoặc ai cũng nghĩ vậy."
+
+msgid "They punish innocent people too, and that ire is yours."
+msgstr "Họ cũng trừng phạt cả người vô tội, và cơn phẫn nộ đó thuộc về bạn."
+
+msgid "They reach Sundeath, where guilty until proven innocent is already the law, and find half a city that agrees with them."
+msgstr "Họ tới Sundeath, nơi có tội cho tới khi chứng minh được vô tội vốn đã là luật, và thấy nửa thành phố đồng ý với họ."
+
+msgid "They register as an ordinary guild and stop being a faction."
+msgstr "Họ đăng ký thành một hội bình thường và thôi làm phe phái."
+
+msgid "They sent a battalion"
+msgstr "Họ cử cả một tiểu đoàn"
+
+msgid "They set the rate, and they can read your book too."
+msgstr "Họ định mức lãi, và họ cũng đọc được sổ của bạn."
+
+msgid "They stop hiding. What they did in the dark they now do through contracts, and TOP WANTED quietly loses their insignia."
+msgstr "Họ thôi trốn tránh. Những gì từng làm trong bóng tối giờ họ làm qua hợp đồng, và TRUY NÃ HÀNG ĐẦU lặng lẽ mất phù hiệu của họ."
+
+msgid "They take a cut of every collection, and it grows with your success."
+msgstr "Họ ăn phần trong mỗi lần thu nợ, và phần đó lớn dần theo thành công của bạn."
+
+msgid "They take over the villages on the island too, mostly by being the only ones who answer the door."
+msgstr "Họ cũng tiếp quản các làng trên đảo, chủ yếu vì chỉ có họ chịu ra mở cửa."
+
+msgid "They wrote a song about you"
+msgstr "Họ viết một bài hát về bạn"
+
+msgid "They'd never borrow from anyone your backer knows."
+msgstr "Họ sẽ không bao giờ vay của ai mà bên hậu thuẫn bạn quen biết."
+
+msgid "They're ignored and have no money. Everything has to come from your own pocket."
+msgstr "Họ bị phớt lờ và không có tiền. Mọi thứ phải lấy từ túi của chính bạn."
+
+msgid "They're on Forway's kill-on-sight list, so helping them raises your Forway bill."
+msgstr "Họ nằm trong danh sách thấy là giết của Forway, nên giúp họ làm hóa đơn Forway của bạn tăng."
+
+msgid "They've turned on you. The bonus is gone."
+msgstr "Họ đã quay sang chống bạn. Phần thưởng không còn."
+
+msgid "They've written it down, in three copies, with a very good argument on page two."
+msgstr "Họ đã viết ra, thành ba bản, với một lập luận rất hay ở trang hai."
+
+msgid "Things snowball"
+msgstr "Lăn như quả cầu tuyết"
+
+msgid "This is final, but every save you made is still there."
+msgstr "Đây là kết thúc, nhưng mọi bản lưu của bạn vẫn còn đó."
+
+msgid "This save can't be opened"
+msgstr "Không mở được bản lưu này"
+
+msgid "Threaten a family once and they turn on you for the rest of that generation."
+msgstr "Đe dọa một gia đình một lần là họ quay sang chống bạn suốt phần còn lại của thế hệ đó."
+
+msgid "Three guilds have controlled Triangle City since the Greed Period. Forway gave up some of its power there to avoid a massacre."
+msgstr "Ba hội đã kiểm soát thành phố Triangle từ Thời kỳ Tham lam. Forway nhường bớt quyền lực ở đó để tránh một cuộc thảm sát."
+
+msgid "Three nari stone caches robbed, worth tens of Sapphires. One thief bleeds on the floor and is identified."
+msgstr "Ba kho đá nari bị cướp, trị giá hàng chục Sapphire. Một tên trộm chảy máu ra sàn và bị nhận dạng."
+
+msgid "Three of the four authorities have signed for your exile to Hifuna. The next signature ends the house, and it's a final end. Bring the ire under {n} in every region before the next gathering: lend fairly, forgive, or pay a bribe at the council."
+msgstr "Ba trong bốn cơ quan có thẩm quyền đã ký lệnh lưu đày bạn tới Hifuna. Chữ ký tiếp theo chấm dứt gia tộc, và đó là kết thúc thật sự. Hãy đưa phẫn nộ xuống dưới {n} ở mọi vùng trước cuộc họp mặt tới: cho vay công bằng, xóa nợ, hoặc hối lộ tại hội đồng."
+
+msgid "Three regions report the same thing in three different handwritings. People will borrow for water."
+msgstr "Ba vùng báo cáo cùng một chuyện bằng ba nét chữ khác nhau. Người ta sẽ vay vì nước."
+
+msgid "Three Sapphire adventurers swear to finish what the courtroom scientists started."
+msgstr "Ba nhà mạo hiểm Sapphire thề hoàn tất điều mà các nhà khoa học hoàng gia đã khởi đầu."
+
+msgid "{time} went by, and the house earned {money}."
+msgstr "{time} đã trôi qua, và gia tộc kiếm được {money}."
+
+msgid "{title}: {text}"
+msgstr "{title}: {text}"
+
+msgid "Tobame"
+msgstr "Tobame"
+
+msgid "Tocame"
+msgstr "Tocame"
+
+msgid "Todame"
+msgstr "Todame"
+
+msgid "Tofame"
+msgstr "Tofame"
+
+msgid "Togame"
+msgstr "Togame"
+
+msgid "Tohame"
+msgstr "Tohame"
+
+msgid "Tojame"
+msgstr "Tojame"
+
+msgid "Tolame"
+msgstr "Tolame"
+
+msgid "Tolerideme farm villages"
+msgstr "Các làng nông trại Tolerideme"
+
+msgid "Tolerideme Region"
+msgstr "Vùng Tolerideme"
+
+msgid "Tolerideme's brewers against the alcohol tax, which pays for a war against Bahyum."
+msgstr "Dân ủ bia Tolerideme chống thuế rượu, thứ thuế trả cho cuộc chiến với Bahyum."
+
+msgid "Tolerideme's new farms push into the trees. A guild forms to kill the Wood People that fight back, and it is good at it."
+msgstr "Nông trại mới của Tolerideme lấn vào rừng cây. Một hội ra đời để giết những Wood People chống trả, và nó làm việc đó rất giỏi."
+
+msgid "Tomame"
+msgstr "Tomame"
+
+msgid "Toname"
+msgstr "Toname"
+
+msgid "Topame"
+msgstr "Topame"
+
+msgid "Torame"
+msgstr "Torame"
+
+msgid "Tosame"
+msgstr "Tosame"
+
+msgid "Totame"
+msgstr "Totame"
+
+msgid "Town"
+msgstr "Thị trấn"
+
+msgid "Towns are 10% quicker to borrow this year."
+msgstr "Các thị trấn vay nhanh hơn 10% trong năm nay."
+
+msgid "Towns doing well"
+msgstr "Thị trấn làm ăn tốt"
+
+msgid "Towns grow loyal a third faster."
+msgstr "Các thị trấn trở nên trung thành nhanh hơn một phần ba."
+
+msgid "Towns grow loyal. A little ire goes away."
+msgstr "Các thị trấn thêm trung thành. Phẫn nộ bớt đi một chút."
+
+msgid "Towns grow loyal. Thieves look too: a twentieth of your money goes missing."
+msgstr "Các thị trấn thêm trung thành. Kẻ trộm cũng xem: một phần hai mươi số tiền của bạn biến mất."
+
+msgid "Towns grow very loyal."
+msgstr "Các thị trấn trở nên rất trung thành."
+
+msgid "Towns sink into debt 15% slower."
+msgstr "Các thị trấn lún vào nợ chậm hơn 15%."
+
+msgid "Towns that hear them trust you, and your ire drops fast."
+msgstr "Thị trấn nào nghe họ thì tin bạn, và phẫn nộ với bạn giảm nhanh."
+
+msgid "{town} owed half of what it earns. Forway sent a battalion, and your office there is gone."
+msgstr "{town} nợ một nửa số nó kiếm được. Forway cử một tiểu đoàn tới, và văn phòng của bạn ở đó không còn nữa."
+
+msgid "Traditions"
+msgstr "Truyền thống"
+
+msgid "Translated by AI from Deovandski's original English."
+msgstr "Dịch bằng AI từ nguyên tác tiếng Anh của Deovandski."
+
+msgid "Triangle"
+msgstr "Triangle"
+
+msgid "Triangle City's underbelly. 3 Trianglers and 30+ Lovers."
+msgstr "Thế giới ngầm của thành phố Triangle. 3 Trianglers và hơn 30 Lovers."
+
+msgid "Triangle Lovers"
+msgstr "Triangle Lovers"
+
+msgid "Tried to stay out of the treaty, and kept its own ruler and its presumption of guilt. Trades at home price in both the Freeish and Gandew regions."
+msgstr "Từng cố đứng ngoài hiệp ước, và giữ người cai trị riêng cùng nguyên tắc suy đoán có tội. Buôn bán với giá bản địa ở cả vùng Freeish lẫn vùng Gandew."
+
+msgid "Trust"
+msgstr "Tin cậy"
+
+msgid "Two gates"
+msgstr "Hai cánh cổng"
+
+msgid "Two pearls, please"
+msgstr "Hai Pearl, làm ơn"
+
+msgid "up to {n}"
+msgstr "tối đa {n}"
+
+msgid "Use the quiet"
+msgstr "Tận dụng lúc yên ắng"
+
+msgid "Version {version}. The world comes from HusbandOutWorld and Vraki Atlas."
+msgstr "Phiên bản {version}. Thế giới lấy từ HusbandOutWorld và Vraki Atlas."
+
+msgid "Vigilantes across the whole south. Guilty until proven innocent."
+msgstr "Những kẻ tự xử tội khắp miền nam. Có tội cho tới khi chứng minh được vô tội."
+
+msgid "Village in the {region}"
+msgstr "Làng ở {region}"
+
+msgid "Villagers who keep bartering."
+msgstr "Dân làng vẫn tiếp tục đổi hàng lấy hàng."
+
+msgid "Walk around it"
+msgstr "Đi vòng qua"
+
+msgid "War chest"
+msgstr "Quỹ chiến tranh"
+
+msgid "Wasn't us"
+msgstr "Không phải bọn tôi"
+
+msgid "Waterfall"
+msgstr "Waterfall"
+
+msgid "We know things"
+msgstr "Chúng tôi biết nhiều chuyện"
+
+msgid "What did the family learn?"
+msgstr "Gia tộc đã học được gì?"
+
+msgid "What the heir wants"
+msgstr "Điều người thừa kế muốn"
+
+msgid "What's it called?"
+msgstr "Tên của nó là gì?"
+
+msgid "When they win, every loan to them pays back many times over."
+msgstr "Khi họ thắng, mỗi khoản cho họ vay được trả lại gấp nhiều lần."
+
+msgid "Where the house grows next"
+msgstr "Gia tộc phát triển tới đâu tiếp theo"
+
+msgid "While honest: villages near Tolerideme repay faster."
+msgstr "Khi còn lương thiện: các làng gần Tolerideme trả nợ nhanh hơn."
+
+msgid "While you were away"
+msgstr "Khi bạn vắng mặt"
+
+msgid "Who stands behind it, for the first thirty years?"
+msgstr "Ai đứng sau nó, trong ba mươi năm đầu?"
+
+msgid "Who stands behind the house?"
+msgstr "Ai đứng sau gia tộc?"
+
+msgid "Who's here in {year}"
+msgstr "Ai ở đây vào năm {year}"
+
+msgid "Whole villages are born owing them. Hidden Soreno prefers to dine with them than to fight them."
+msgstr "Cả những ngôi làng sinh ra đã nợ họ. Hidden Soreno thích ăn tối với họ hơn là đánh nhau với họ."
+
+msgid "Winga Beak"
+msgstr "Winga Beak"
+
+msgid "Wingarest"
+msgstr "Wingarest"
+
+msgid "Wish them luck"
+msgstr "Chúc họ may mắn"
+
+msgid "With the deal signed they pull back from the rest of the island and keep to the city."
+msgstr "Ký xong thỏa thuận, họ rút khỏi phần còn lại của hòn đảo và ở yên trong thành phố."
+
+msgid "Without Kozaku there are no Blue Wozens."
+msgstr "Không có Kozaku thì không có Blue Wozens."
+
+msgid "Wood People"
+msgstr "Wood People"
+
+msgid "Wood People (the guild)"
+msgstr "Wood People (hội)"
+
+msgid "Word is bond"
+msgstr "Lời nói là giao kèo"
+
+msgid "Wozefaries and Sorefaries whose families were hunted here learn the towers better than anyone."
+msgstr "Những Wozefaries và Sorefaries có gia đình từng bị săn ở đây thuộc các tòa tháp hơn bất kỳ ai."
+
+msgid "Write by hand"
+msgstr "Viết tay"
+
+msgid "You answer a letter"
+msgstr "Bạn trả lời một lá thư"
+
+msgid "You collect one loan"
+msgstr "Bạn thu một khoản vay"
+
+msgid "You collect several at once"
+msgstr "Bạn thu nhiều khoản cùng lúc"
+
+msgid "You come back to a house that worked without you"
+msgstr "Bạn trở lại với gia tộc đã làm việc không có bạn"
+
+msgid "You cross the desert for free, and rivals pay or stay out."
+msgstr "Bạn băng sa mạc miễn phí, còn đối thủ thì trả tiền hoặc ở ngoài."
+
+msgid "You don't choose when they turn. After that, the trees sometimes flatten your own borrowers."
+msgstr "Bạn không được chọn lúc nào họ biến chất. Sau đó, cây cối đôi khi san phẳng chính người vay của bạn."
+
+msgid "You draw 15% less ire."
+msgstr "Bạn gây ít phẫn nộ hơn 15%."
+
+msgid "You earn 20% more while you're away."
+msgstr "Bạn kiếm thêm 20% khi vắng mặt."
+
+msgid "You forgive a loan"
+msgstr "Bạn xóa một khoản vay"
+
+msgid "You got rich slowly, and people are glad you did. In most towns where you have an office, the shops are taller than it is."
+msgstr "Bạn giàu lên từ từ, và người ta mừng vì thế. Ở hầu hết thị trấn có văn phòng của bạn, các cửa tiệm còn cao hơn cả nó."
+
+msgid "You have an office here."
+msgstr "Bạn có văn phòng ở đây."
+
+msgid "You hire a clerk"
+msgstr "Bạn thuê thư ký"
+
+msgid "You knock on the door"
+msgstr "Bạn gõ cửa"
+
+msgid "You lend"
+msgstr "Bạn cho vay"
+
+msgid "You owe Forway"
+msgstr "Bạn nợ Forway"
+
+msgid "You owe {money}. It takes nine tenths of everything you earn until it's paid. If any is left after the next council, the house is finished."
+msgstr "Bạn nợ {money}. Nó lấy chín phần mười mọi thu nhập của bạn cho tới khi trả hết. Nếu sau hội đồng tới vẫn còn nợ, gia tộc chấm dứt."
+
+msgid "You run a guild that lends money. It's the year {year}. Loans run for thirty days, and a day is a second."
+msgstr "Bạn điều hành một hội cho vay tiền. Đây là năm {year}. Khoản vay kéo dài ba mươi ngày, và một ngày là một giây."
+
+msgid "You sell another month"
+msgstr "Bạn bán thêm một tháng"
+
+msgid "You signed for a loan of {money} from Forway. It takes {n}% of what you earn until it's paid."
+msgstr "Bạn đã ký khoản vay {money} từ Forway. Nó lấy {n}% thu nhập của bạn cho tới khi trả hết."
+
+msgid "You take the shop, and it's boarded up"
+msgstr "Bạn lấy cửa tiệm, và nó bị đóng ván"
+
+msgid "You threatened a family, and your backers heard. They've turned on you."
+msgstr "Bạn đe dọa một gia đình, và những người hậu thuẫn bạn đã nghe chuyện. Họ quay sang chống bạn."
+
+msgid "You win the case and lose the room. Ire goes up."
+msgstr "Bạn thắng kiện và mất lòng cả phòng xử. Phẫn nộ tăng."
+
+msgid "You're invited. It's not clear if that's because they like you or because they owe you."
+msgstr "Bạn được mời. Không rõ là vì họ quý bạn hay vì họ nợ bạn."
+
+msgid "Your backer only allows fair and neutral terms."
+msgstr "Bên hậu thuẫn bạn chỉ cho phép điều kiện công bằng và trung lập."
+
+msgid "Your backer only allows fair and shark terms."
+msgstr "Bên hậu thuẫn bạn chỉ cho phép điều kiện công bằng và cắt cổ."
+
+msgid "Your backer only allows fair terms."
+msgstr "Bên hậu thuẫn bạn chỉ cho phép điều kiện công bằng."
+
+msgid "Your backer only allows neutral and shark terms."
+msgstr "Bên hậu thuẫn bạn chỉ cho phép điều kiện trung lập và cắt cổ."
+
+msgid "Your backer only allows neutral terms."
+msgstr "Bên hậu thuẫn bạn chỉ cho phép điều kiện trung lập."
+
+msgid "Your backer only allows shark terms."
+msgstr "Bên hậu thuẫn bạn chỉ cho phép điều kiện cắt cổ."
+
+msgid "Your backer's people live here, so loans are {share} bigger."
+msgstr "Người của bên hậu thuẫn bạn sống ở đây, nên khoản vay lớn hơn {share}."
+
+msgid "Your backers are gone, and so is your place at the table."
+msgstr "Những người hậu thuẫn bạn không còn, và chỗ của bạn ở bàn cũng vậy."
+
+msgid "Your best people sometimes disappear without a trace, and a proven link to them counts as plotting."
+msgstr "Người giỏi nhất của bạn đôi khi biến mất không dấu vết, và mối liên hệ bị chứng minh với họ bị coi là âm mưu."
+
+msgid "Your borrowers have begun to send their children to you with their first pearl, to keep it safe."
+msgstr "Người vay của bạn bắt đầu sai con cái mang viên Pearl đầu tiên tới cho bạn giữ hộ."
+
+msgid "Your friend at the embassy has a new desk, closer to the window, and to the bills."
+msgstr "Người bạn ở đại sứ quán của bạn có bàn làm việc mới, gần cửa sổ hơn, và gần đống hóa đơn hơn."
+
+msgid "Your Sanbi borrowers pay the toll too, so more of them fall behind."
+msgstr "Người vay của bạn ở Sanbi cũng phải trả phí đó, nên nhiều người trễ hạn hơn."
