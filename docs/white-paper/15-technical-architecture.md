@@ -48,6 +48,7 @@ The game is in the website's 14 languages, translated by the AI while its Englis
 
 - **Browser:** the Website workflow exports it to `/play/`.
 - **Steam and phones:** nothing yet. The achievements are in the game and still have to be tied to Steam.
+- **What Google Play asks for:** a terms of service page and a privacy policy page, and the policy linked inside the game too. They are [TERMS.md](../../TERMS.md) and [PRIVACY.md](../../PRIVACY.md), shown at `/terms/` and `/privacy/`, and Settings opens both in the player's language. Their addresses must not change once a store links to them. An Android version has to check the policy again: what it asks the phone for, and whether Android backs up the saves. ([trader rules](https://support.google.com/googleplay/android-developer/answer/17594752), [privacy rules](https://support.google.com/googleplay/android-developer/answer/10144311))
 - **Moving a save** works by copying it as text. Playing on across devices by itself would need a server or a store's cloud ([question 4](10-open-questions.md)).
 
 ## Testing it on people

@@ -1,8 +1,10 @@
-# Privacy
+# Privacy policy
+
+This is the privacy policy of The Lenders of Vraki, the game and its website. Both are made by Deovandski Skibinski Junior ("Deovandski"). **Neither one collects anything about you.** Last changed on December 25, 2026.
 
 ## The website
 
-The website at https://deovandski.github.io/The-Lenders-of-Vraki/ has no cookies, no analytics and no ads. Everything on it runs in your browser; nothing you type is sent anywhere. The site is hosted on GitHub Pages, so [GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement) sees your IP address when it sends you the page.
+The [website](https://deovandski.github.io/The-Lenders-of-Vraki/) has no cookies, no analytics and no ads. Everything on it runs in your browser; nothing you type is sent anywhere. The site is hosted on GitHub Pages, so [GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement) sees your IP address when it sends you the page.
 
 The Settings menu (the gear, top right) saves your Language and Text size choices in your browser's local storage, under the key `The-Lenders-of-Vraki-site`, so they are remembered next time. They never leave your device; clearing the site's data removes them.
 
@@ -14,8 +16,22 @@ The website is also offered in other languages. Those versions were translated a
 
 ## The game
 
-The game keeps your saves, your achievements and your settings (language, text size, sound volume, Dev Mode) on your device: in the browser's storage (IndexedDB) when you play in a browser, or in the game's own folder when you run it on a computer. It has no account, no ads and no analytics, and it sends nothing anywhere. In a browser, picking Chinese, Japanese, Korean, Arabic, Thai or Hindi downloads that language's letters from this same website. "Move a save to another device" gives you your save as text to copy yourself. Clearing the site's data removes the saves.
+The game keeps your saves, your achievements and your settings (language, text size, sound volume, Dev Mode) on your device: in the browser's storage (IndexedDB) when you play in a browser, or in the game's own folder when it's installed on a computer or a phone. It has no account, no ads and no analytics, and it sends nothing anywhere. In a browser, picking Chinese, Japanese, Korean, Arabic, Thai or Hindi downloads that language's letters from this same website. "Move a save to another device" gives you your save as text to copy yourself. The Privacy policy and Terms of service buttons in the game's Settings open this website in your browser.
 
-Questions: open an [issue](https://github.com/Deovandski/The-Lenders-of-Vraki/issues).
+## How long it's kept, and how to delete it
+
+Everything stays on your device until you delete it. Deovandski has no copy, so there is nothing to ask him for or to have him delete.
+
+- **One save:** press Delete next to it under Saves.
+- **Everything, in a browser:** clear this website's data in your browser's settings.
+- **Everything, in an installed game:** clear the app's data, or delete the game's folder on a computer.
+
+## Questions
+
+Write to [Deovandski@outlook.com](mailto:Deovandski@outlook.com), or open an [issue](https://github.com/Deovandski/The-Lenders-of-Vraki/issues) on GitHub, where everybody can read it. If you write an email, Deovandski sees your address and what you wrote. He uses them only to answer you, and deletes them if you ask.
+
+## Changes
+
+When this policy changes, the date at the top changes too. [Every older version](https://github.com/Deovandski/The-Lenders-of-Vraki/commits/main/PRIVACY.md) stays on GitHub.
 
 Copyright (c) 2026, Deovandski Skibinski Junior.

@@ -102,6 +102,8 @@ func _ready() -> void:
 	Saves.set_setting("dev", true)
 	var settings := Menus.settings(_main.screen)
 	await _shot("settings")
+	(settings.body.get_parent().get_parent() as ScrollContainer).scroll_vertical = 9999
+	await _shot("settings-end")
 	Menus.sounds(settings)
 	await _shot("sounds")
 	settings.close()

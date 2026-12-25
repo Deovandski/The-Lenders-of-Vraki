@@ -8,7 +8,7 @@ This repository was built with an AI assistant, **Claude** (by Anthropic), worki
 - **The game is coded by the AI.** Claude wrote the code in [game/](game/), its first numbers, and its words (the questions, news, traditions, achievements and endings), from the white paper. They are proposals until Deovandski rules on them.
 - **No AI-generated images.** The world map is Deovandski's own. The game's small buildings, pins and icon are shapes drawn by code the AI wrote, and stand in until he decides on the art. The night town on the website and the main menu, and its title, are drawn the same way ([tools/hero_art.py](tools/hero_art.py)); he approved that picture.
 - **The sound effects are made by the AI, in code.** Claude wrote the program that makes them ([tools/sounds.ts](tools/sounds.ts)); no recordings and no AI sound generator were used. The music will be Deovandski's.
-- **Some things are AI-written, and they're labeled.** The website's code and its own text (menus, buttons, help), the build and translation tools, and the docs.
+- **Some things are AI-written, and they're labeled.** The website's code and its own text (menus, buttons, help), its terms of service and privacy policy, the build and translation tools, and the docs.
 - **The translations are AI-written, and every translated page says so.** The website is offered in Chinese, Japanese, Portuguese, Spanish, Arabic, Korean, Malay, Thai, German, Vietnamese, Italian, French, Hindi and Indonesian. Claude translated the English ahead of time (not machine translation on the fly), following the author's rules: names are written by sound, never translated. The game is translated into the same languages the same way, and its Settings say so. Each translated page carries a banner saying it was AI-translated from the original, with a link to the English. English is the source; if a translation and the English disagree, the English wins.
 - **A human decides.** Deovandski directs the work, sets the rules and chooses what gets committed.
 
@@ -35,7 +35,7 @@ Modeled on the questions in IBM's [AI Attribution Toolkit](https://www.research.
 | [game/i18n](game/i18n) | The game's English. Place names are spelled as in HusbandOutWorld's glossaries. | **Translated by the AI**, text by text. |
 | [content/i18n](content/i18n) | The website's English. | **Translated by the AI**, segment by segment. Name spellings in each `glossary.json` follow the author's rule (by sound, never translated) and match HusbandOutWorld's. |
 | [.github/](.github) | The workflows of Deovandski's other repositories. | Written by the AI. |
-| [README.md](README.md), [CLAUDE.md](CLAUDE.md), [docs/](docs), [PRIVACY.md](PRIVACY.md), [SECURITY.md](SECURITY.md), this page | Patterns from Deovandski's other repositories. | Written by the AI, from [Deovandski-repo-template](https://github.com/Deovandski/Deovandski-repo-template). |
+| [README.md](README.md), [CLAUDE.md](CLAUDE.md), [docs/](docs), [PRIVACY.md](PRIVACY.md), [TERMS.md](TERMS.md), [SECURITY.md](SECURITY.md), this page | Patterns from Deovandski's other repositories. | Written by the AI, from [Deovandski-repo-template](https://github.com/Deovandski/Deovandski-repo-template). |
 
 ## Contributing
 PRs are welcome, with or without AI help. If you used AI for a contribution, say so in the PR description and add a line to the table above.

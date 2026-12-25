@@ -205,6 +205,7 @@ html[lang^="zh"] body, html[lang="ja"] body, html[lang="ko"] body, html[lang="th
 .page h1 { font-size: calc(40px * var(--scale)); line-height: 1.1; margin: 0 0 18px; }
 .prose { max-width: 44rem; }
 .prose p, .prose li { color: var(--ink); }
+.prose ul { padding: 0 1.4em; } /* both sides, so a list still in English fits a right-to-left page */
 .crumbs { margin: 0 0 8px; font-size: calc(14px * var(--scale)); color: var(--ink-soft); }
 
 /* ---------- Page not found (src/pages/404.astro) ---------- */

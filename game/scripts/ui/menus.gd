@@ -125,6 +125,11 @@ static func _fill_settings(m: Modal) -> void:
 		if Game.playing():
 			m.body.add_child(Ui.button(Words.say("A Sapphire for every Pearl you have"), func() -> void:
 				Game.act(func() -> void: Game.g.money = float(Game.g.money) * 5000.0)))
+	m.body.add_child(Ui.row([
+		# i18n: A button: opens the page that says what the game keeps about you
+		Ui.button(Words.say("Privacy policy"), func() -> void: OS.shell_open(Links.page("privacy"))),
+		# i18n: A button: opens the page with the rules for using the game
+		Ui.button(Words.say("Terms of service"), func() -> void: OS.shell_open(Links.page("terms")))], 6))
 	m.body.add_child(Ui.text(Words.say("Version {version}. The world comes from HusbandOutWorld and Vraki Atlas.", {"version": ProjectSettings.get_setting("application/config/version")}), 13, Ui.DIM))
 	m.body.add_child(Ui.button(Words.say("Close"), func() -> void: m.close()))
 

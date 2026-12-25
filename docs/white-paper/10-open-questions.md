@@ -17,7 +17,8 @@ Everything that waits for Deovandski, in one list. When he answers, the answer g
 ## Before a store page
 
 10. **A trademark check on the name.** Only web searches were made. ([01](01-research-analysis.md))
+11. **Do the [terms of service](../../TERMS.md) and the [privacy policy](../../PRIVACY.md) say it right?** Claude drafted them, and no lawyer has read them. The terms don't name a country's law yet. ([15](15-technical-architecture.md))
 
 ## For vraki-atlas
 
-11. **Names and spots he'll set in vraki-atlas:** the 24 split zones' real names, and where The Deep is. ([08](08-world-map.md))
+12. **Names and spots he'll set in vraki-atlas:** the 24 split zones' real names, and where The Deep is. ([08](08-world-map.md))

@@ -1,0 +1,10 @@
+{
+	"_about": [
+		"The pages the game's Settings open in the browser. Game.",
+		"site is site.config.json's site and base together, which the game can't read once it's exported: change both (tests/test_links.gd compares them).",
+		"The pages are PRIVACY.md and TERMS.md, shown by src/pages/."
+	],
+	"site": "https://deovandski.github.io/The-Lenders-of-Vraki/",
+	"privacy": "privacy/",
+	"terms": "terms/"
+}
