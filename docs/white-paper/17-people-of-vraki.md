@@ -78,7 +78,7 @@ People have no last names. A badge says NAME PLACE GUILD, and a family shares a 
 
 **How long people live** comes from Deovandski's Soul Energy spreadsheet, and it changes the game: humans 70 to 140 years, Wozefaries 50 to 150, Sorefaries 30 to 60, Darfaries **200 to 350**. Four generations span about a century in Sanbi and nearly four in Gandew, where one borrower can see up to nine heads of your house come and go.
 
-**Goodbye Cliff.** Gandew launches its Wozefaries and Sorefaries babies from it (Lore). Here, Flatland raises the ones who live *(proposed)*. In the draft that is about one a year, and each keeps their Gandew parents in the family tree, so a game can find them again.
+**Goodbye Cliff.** Gandew launches its Wozefaries and Sorefaries babies from it, and Flatland rescues and raises many who live (Lore). In the draft that is about one a year, and each keeps their Gandew parents in the family tree, so a game can find them again.
 
 **Professions** are the 58 the lore already has, in its six tiers, and six more that its towns name but its list doesn't *(proposed)*: brewer, honey gatherer, miller, finger cake baker, elevator hand and FoodShare carrier. A child often takes a parent's trade, and children of the two lowest tiers start as apprentices instead of going to school.
 
