@@ -11,6 +11,6 @@
 | 2026-12-25 | Standing orders: a few plain rules with a number to change | Claude | Proposed | Dwarf Fortress's orders with conditions, made small enough for a phone *(inferred)* | [16](../16-depth-and-stewards.md) |
 | 2026-12-25 | Borrowers whose families remember you | Claude | Decided | A tangible effect on the world. Deo: "Yes on the dwarf fortress guesses" | [16](../16-depth-and-stewards.md) |
 | 2026-12-25 | An office with a few desks to fill | Claude | Proposed | Capitalism 2's shop floor made small, for players who want detail *(inferred)* | [16](../16-depth-and-stewards.md) |
-| 2026-12-25 | The book of the house: its 690 years to read back | Claude | Decided | Dwarf Fortress's Legends for one family. Deo: "Yes on the dwarf fortress guesses" |
+| 2026-12-25 | The book of the house: its 690 years to read back | Claude | Decided | Dwarf Fortress's Legends for one family. Deo: "Yes on the dwarf fortress guesses" | [16](../16-depth-and-stewards.md) |
 | 2026-12-25 | The book stays readable after a game over | Claude | Proposed | A final loss leaves a story behind *(inferred)* | [16](../16-depth-and-stewards.md) |
 | 2026-12-25 | Leave out Capitalism 2's stock market and buying up rivals | Claude | Proposed | A family that lends, not a company with shares *(inferred)* | [10](../10-open-questions.md) |
