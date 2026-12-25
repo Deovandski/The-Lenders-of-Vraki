@@ -64,7 +64,7 @@ In the lore, a guild is a registered household, and an embassy recognizes one fo
 
 ## How dark it gets (decided)
 
-In the lore, loan sharks hold a late borrower's family. **The game leaves that to rival sharks.** The player's own house doesn't do it.
+In the lore, loan sharks hold a late borrower's family. **The game leaves that to rival sharks.** The player's own house doesn't do it. Vices and blackmail, added on December 25, are in [chapter 18](18-stories-vices-blackmail.md).
 
 ## Where it's played, and how it's paid for (decided)
 

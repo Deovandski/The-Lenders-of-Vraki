@@ -29,5 +29,7 @@
 | **Progress Knight** | Aging, dying and starting again stronger | [06](06-clock-endings-game-over.md) |
 | **Dungeon of the Endless** | An achievement for never pausing, and closing the way around it through the menu | [16](16-depth-and-stewards.md) |
 | **Idle Loops**, **EVE Online** | A list of actions that plays by itself, limited by how many and not by how long | [16](16-depth-and-stewards.md) |
+| **RimWorld** | Say what happened and let players work out why. A few traits and a family tie are enough for a story | [18](18-stories-vices-blackmail.md) |
+| **Crusader Kings 3** | Secrets that give you something to ask for, once or again, and that others can use on you | [18](18-stories-vices-blackmail.md) |
 | **Freeciv21** | A governor with goals and minimums, who says when they can't be met | [16](16-depth-and-stewards.md) |
 | **My Empire**, **CivClicker** | The two halves the college proposal looks like | [01](01-research-analysis.md) |

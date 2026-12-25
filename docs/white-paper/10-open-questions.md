@@ -17,12 +17,14 @@ Everything that waits for Deovandski, in one list. When he answers, the answer g
 11. **Should stewards take over town by town, with standing orders?** ([16](16-depth-and-stewards.md)) Today there is one steward for the whole house.
 12. **How long must the clock run without stopping for the achievement?** ([16](16-depth-and-stewards.md)) The proposal is one heir's 30 years, about three hours, answering every council yourself within 30 seconds.
 13. **Should opening an office take time instead of happening at once?** ([16](16-depth-and-stewards.md)) A queue needs something to cook. The proposal is a month, 30 seconds, for a new office, and longer for bigger things.
+14. **May the player's own house act against a late borrower's family?** ([18](18-stories-vices-blackmail.md)) On December 24 that was left to rival sharks. On December 25 he asked for family trees for "taking actions against the family", without saying whose.
+15. **Do vices and blackmail work the way they should?** ([18](18-stories-vices-blackmail.md)) That both are in the game is decided. How they work, and what they cost, is proposed.
 
 ## Before a store page
 
-14. **A trademark check on the name.** Only web searches were made. ([01](01-research-analysis.md))
-15. **Do the [terms of service](../../TERMS.md) and the [privacy policy](../../PRIVACY.md) say it right?** Claude drafted them, and no lawyer has read them. The terms don't name a country's law yet. ([15](15-technical-architecture.md))
+16. **A trademark check on the name.** Only web searches were made. ([01](01-research-analysis.md))
+17. **Do the [terms of service](../../TERMS.md) and the [privacy policy](../../PRIVACY.md) say it right?** Claude drafted them, and no lawyer has read them. The terms don't name a country's law yet. ([15](15-technical-architecture.md))
 
 ## For vraki-atlas
 
-16. **Names and spots he'll set in vraki-atlas:** the 24 split zones' real names, and where The Deep is. ([08](08-world-map.md))
+18. **Names and spots he'll set in vraki-atlas:** the 24 split zones' real names, and where The Deep is. ([08](08-world-map.md))
