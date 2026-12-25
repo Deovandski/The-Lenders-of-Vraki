@@ -1,0 +1,90 @@
+{
+ "01051d8b0c60": {
+  "en": "Privacy policy · The Lenders of Vraki",
+  "t": "Kebijakan privasi · The Lenders of Vraki"
+ },
+ "065869c7d25c": {
+  "en": "The <a href=\"https://deovandski.github.io/The-Lenders-of-Vraki/\">website</a> has no cookies, no analytics and no ads. Everything on it runs in your browser; nothing you type is sent anywhere. The site is hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page.",
+  "t": "<a href=\"https://deovandski.github.io/The-Lenders-of-Vraki/\">Situs web</a> ini tidak memakai cookie, analitik, maupun iklan. Semua yang ada di dalamnya berjalan di browser Anda; tidak ada yang Anda ketik dikirim ke mana pun. Situs ini di-host di GitHub Pages, jadi <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> melihat alamat IP Anda saat mengirimkan halamannya."
+ },
+ "24d634781853": {
+  "en": "<strong>One save:</strong> press Delete next to it under Saves.",
+  "t": "<strong>Satu simpanan:</strong> tekan Hapus di sebelahnya di bagian Simpanan."
+ },
+ "2c79773d01e6": {
+  "en": "Everything stays on your device until you delete it. Deovandski has no copy, so there is nothing to ask him for or to have him delete.",
+  "t": "Semuanya tetap di perangkat Anda sampai Anda menghapusnya. Deovandski tidak punya salinannya, jadi tidak ada yang bisa diminta darinya atau dihapus olehnya."
+ },
+ "2ebc4bba757b": {
+  "en": "<strong>Stats for nerds.</strong> The debug page (Settings › DEBUG, <code>/debug/</code>) shows what your browser tells the page about itself: browser and device, screen, storage use, connection, page timings. It reads this only to show it to you on that page. Nothing is saved and nothing is sent anywhere; the page only asks this website for its build file (<code>stats.json</code>) and times three small requests to it.",
+  "t": "<strong>Statistik untuk para nerd.</strong> Halaman debug (Pengaturan › DEBUG, <code>/debug/</code>) menampilkan apa yang browser Anda katakan kepada halaman tentang dirinya: browser dan perangkat, layar, penggunaan penyimpanan, koneksi, waktu muat halaman. Halaman itu membacanya hanya untuk menampilkannya kepada Anda di sana. Tidak ada yang disimpan dan tidak ada yang dikirim; halaman itu hanya meminta file build-nya (<code>stats.json</code>) dari situs ini dan mengukur waktu tiga permintaan kecil ke sana."
+ },
+ "47f7c5e212cb": {
+  "en": "<strong>Everything, in a browser:</strong> clear this website’s data in your browser’s settings.",
+  "t": "<strong>Semuanya, di browser:</strong> hapus data situs web ini di pengaturan browser Anda."
+ },
+ "5886ae7db5f4": {
+  "en": "Copyright (c) 2026, Deovandski Skibinski Junior.",
+  "t": "Hak cipta (c) 2026, Deovandski Skibinski Junior."
+ },
+ "592fabd4e972": {
+  "en": "The Settings menu (the gear, top right) saves your Language and Text size choices in your browser’s local storage, under the key <code>The-Lenders-of-Vraki-site</code>, so they are remembered next time. They never leave your device; clearing the site’s data removes them.",
+  "t": "Menu Pengaturan (ikon roda gigi, kanan atas) menyimpan pilihan Bahasa dan Ukuran teks Anda di penyimpanan lokal browser Anda, dengan kunci <code>The-Lenders-of-Vraki-site</code>, agar diingat di kunjungan berikutnya. Pilihan itu tidak pernah meninggalkan perangkat Anda; menghapus data situs akan menghapusnya."
+ },
+ "5bb8d1089879": {
+  "en": "The website is also offered in other languages. Those versions were translated ahead of time by AI (Claude) from the English original and say so in a banner at the top.",
+  "t": "Situs web ini juga tersedia dalam bahasa lain. Versi-versi itu diterjemahkan sebelumnya oleh AI (Claude) dari naskah asli bahasa Inggris, dan hal ini disebutkan di spanduk di bagian atas."
+ },
+ "61448600e57c": {
+  "en": "<strong>Everything, in an installed game:</strong> clear the app’s data, or delete the game’s folder on a computer.",
+  "t": "<strong>Semuanya, di game yang terpasang:</strong> hapus data aplikasi, atau hapus folder game di komputer."
+ },
+ "66964266c55b": {
+  "en": "The website",
+  "t": "Situs web"
+ },
+ "7ceacdcaab4c": {
+  "en": "Privacy policy",
+  "t": "Kebijakan privasi"
+ },
+ "8aa57de6dce6": {
+  "en": "Changes",
+  "t": "Perubahan"
+ },
+ "94cb534736ad": {
+  "en": "The game",
+  "t": "Game"
+ },
+ "98c0eee29ed5": {
+  "en": "This is the privacy policy of The Lenders of Vraki, the game and its website. Both are made by Deovandski Skibinski Junior (“Deovandski”). <strong>Neither one collects anything about you.</strong> Last changed on December 25, 2026.",
+  "t": "Ini adalah kebijakan privasi The Lenders of Vraki, yaitu game dan situs webnya. Keduanya dibuat oleh Deovandski Skibinski Junior (“Deovandski”). <strong>Keduanya tidak mengumpulkan apa pun tentang Anda.</strong> Terakhir diubah pada 25 Desember 2026."
+ },
+ "9a1fc1731f62": {
+  "en": "Questions",
+  "t": "Pertanyaan"
+ },
+ "a527d3617917": {
+  "en": "Write to <a href=\"mailto:Deovandski@outlook.com\">Deovandski@outlook.com</a>, or open an <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">issue</a> on GitHub, where everybody can read it. If you write an email, Deovandski sees your address and what you wrote. He uses them only to answer you, and deletes them if you ask.",
+  "t": "Tulis ke <a href=\"mailto:Deovandski@outlook.com\">Deovandski@outlook.com</a>, atau buka sebuah <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">isu</a> di GitHub, yang bisa dibaca semua orang. Jika Anda menulis email, Deovandski melihat alamat Anda dan apa yang Anda tulis. Dia hanya memakainya untuk menjawab Anda, dan menghapusnya jika Anda meminta."
+ },
+ "cce14c43696f": {
+  "en": "The game keeps your saves, your achievements and your settings (language, text size, sound volume, Dev Mode) on your device: in the browser’s storage (IndexedDB) when you play in a browser, or in the game’s own folder when it’s installed on a computer or a phone. It has no account, no ads and no analytics, and it sends nothing anywhere. In a browser, picking Chinese, Japanese, Korean, Arabic, Thai or Hindi downloads that language’s letters from this same website. “Move a save to another device” gives you your save as text to copy yourself. The Privacy policy and Terms of service buttons in the game’s Settings open this website in your browser.",
+  "t": "Game ini menyimpan data simpanan, pencapaian, dan pengaturan Anda (bahasa, ukuran teks, volume suara, Mode Dev) di perangkat Anda: di penyimpanan browser (IndexedDB) saat Anda bermain di browser, atau di folder game itu sendiri saat dipasang di komputer atau ponsel. Game ini tidak punya akun, iklan, maupun analitik, dan tidak mengirim apa pun ke mana pun. Di browser, memilih bahasa Mandarin, Jepang, Korea, Arab, Thai, atau Hindi akan mengunduh huruf bahasa itu dari situs web ini juga. “Pindahkan simpanan ke perangkat lain” memberi Anda simpanan Anda dalam bentuk teks untuk disalin sendiri. Tombol Kebijakan privasi dan Ketentuan layanan di Pengaturan game membuka situs web ini di browser Anda."
+ },
+ "d79f3c256bf6": {
+  "en": "What The Lenders of Vraki keeps on your device, how to delete it, and who to ask. The game and its website collect nothing about you.",
+  "t": "Apa yang disimpan The Lenders of Vraki di perangkat Anda, cara menghapusnya, dan ke mana harus bertanya. Game ini dan situs webnya tidak mengumpulkan apa pun tentang Anda."
+ },
+ "d93b0c7975f0": {
+  "en": "When this policy changes, the date at the top changes too. <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/commits/main/PRIVACY.md\">Every older version</a> stays on GitHub.",
+  "t": "Saat kebijakan ini berubah, tanggal di bagian atas juga berubah. <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/commits/main/PRIVACY.md\">Setiap versi lama</a> tetap ada di GitHub."
+ },
+ "f8473f103076": {
+  "en": "How long it’s kept, and how to delete it",
+  "t": "Berapa lama disimpan, dan cara menghapusnya"
+ },
+ "fe47d7837aac": {
+  "en": "<strong>Offline copies.</strong> So the site (and the app, if you install it) opens without a connection, a service worker saves copies of the home page and of every page you open, with their styles, scripts and fonts, in your browser’s Cache Storage. Images and anything from other websites are never saved. The copies stay on your device and are never sent anywhere; clearing the site’s data removes them.",
+  "t": "<strong>Salinan offline.</strong> Agar situs ini (dan aplikasinya, jika Anda memasangnya) bisa dibuka tanpa koneksi, sebuah service worker menyimpan salinan halaman beranda dan setiap halaman yang Anda buka, beserta gaya, skrip, dan fontnya, di Cache Storage browser Anda. Gambar dan apa pun dari situs web lain tidak pernah disimpan. Salinan itu tetap di perangkat Anda dan tidak pernah dikirim ke mana pun; menghapus data situs akan menghapusnya."
+ }
+}

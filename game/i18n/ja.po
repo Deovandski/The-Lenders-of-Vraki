@@ -1698,6 +1698,9 @@ msgstr "いる"
 msgid "Press one to hear it, as loud as it is in the game."
 msgstr "押すと、ゲームと同じ音量で聞ける。"
 
+msgid "Privacy policy"
+msgstr "プライバシーポリシー"
+
 msgid "Put money for the bill aside"
 msgstr "請求の金を取り分ける"
 
@@ -1974,6 +1977,9 @@ msgstr "一番ひどい契約を破り捨てる"
 
 msgid "Ten portraits on the stairs"
 msgstr "階段に並ぶ十の肖像"
+
+msgid "Terms of service"
+msgstr "利用規約"
 
 msgid "Text size"
 msgstr "文字サイズ"

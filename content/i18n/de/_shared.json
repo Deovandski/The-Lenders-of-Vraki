@@ -59,10 +59,6 @@
   "en": "No install button? Open this page in Chrome (⋮ → Open in Chrome), then ⋮ → Install app.",
   "t": "Kein Installieren-Button? Öffne diese Seite in Chrome (⋮ → In Chrome öffnen), dann ⋮ → App installieren."
  },
- "ab3c4032ce1b": {
-  "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/The-Lenders-of-Vraki/#privacy\">Privacy</a>.",
-  "t": "Mit KI-Unterstützung aus den Originalen des Autors erstellt: <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/AI-DISCLOSURE.md\">KI-Offenlegung</a>. <a href=\"/The-Lenders-of-Vraki/#privacy\">Datenschutz</a>."
- },
  "b5608ea73b86": {
   "en": "Stats for nerds",
   "t": "Statistiken für Nerds"
@@ -114,6 +110,10 @@
  "e5f79aa13bd5": {
   "en": "Install app",
   "t": "App installieren"
+ },
+ "e61fca88d4aa": {
+  "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/The-Lenders-of-Vraki/privacy/\">Privacy policy</a>. <a href=\"/The-Lenders-of-Vraki/terms/\">Terms of service</a>.",
+  "t": "Mit KI-Unterstützung aus den Originalen des Autors erstellt: <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/AI-DISCLOSURE.md\">KI-Offenlegung</a>. <a href=\"/The-Lenders-of-Vraki/privacy/\">Datenschutzerklärung</a>. <a href=\"/The-Lenders-of-Vraki/terms/\">Nutzungsbedingungen</a>."
  },
  "f8c94a3b4b1e": {
   "en": "What it is",

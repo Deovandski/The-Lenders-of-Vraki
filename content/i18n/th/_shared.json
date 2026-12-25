@@ -59,10 +59,6 @@
   "en": "No install button? Open this page in Chrome (⋮ → Open in Chrome), then ⋮ → Install app.",
   "t": "ไม่เห็นปุ่มติดตั้ง? เปิดหน้านี้ใน Chrome (⋮ → เปิดใน Chrome) แล้ว ⋮ → ติดตั้งแอป"
  },
- "ab3c4032ce1b": {
-  "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/The-Lenders-of-Vraki/#privacy\">Privacy</a>.",
-  "t": "สร้างขึ้นด้วยความช่วยเหลือของ AI จากผลงานต้นฉบับของผู้เขียน: <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/AI-DISCLOSURE.md\">การเปิดเผยการใช้ AI</a> <a href=\"/The-Lenders-of-Vraki/#privacy\">ความเป็นส่วนตัว</a>"
- },
  "b5608ea73b86": {
   "en": "Stats for nerds",
   "t": "สถิติสำหรับคนเนิร์ด"
@@ -114,6 +110,10 @@
  "e5f79aa13bd5": {
   "en": "Install app",
   "t": "ติดตั้งแอป"
+ },
+ "e61fca88d4aa": {
+  "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/The-Lenders-of-Vraki/privacy/\">Privacy policy</a>. <a href=\"/The-Lenders-of-Vraki/terms/\">Terms of service</a>.",
+  "t": "สร้างขึ้นด้วยความช่วยเหลือของ AI จากผลงานต้นฉบับของผู้เขียน: <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/AI-DISCLOSURE.md\">การเปิดเผยการใช้ AI</a> <a href=\"/The-Lenders-of-Vraki/privacy/\">นโยบายความเป็นส่วนตัว</a> <a href=\"/The-Lenders-of-Vraki/terms/\">ข้อกำหนดในการให้บริการ</a>"
  },
  "f8c94a3b4b1e": {
   "en": "What it is",
