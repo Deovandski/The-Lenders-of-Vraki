@@ -17,12 +17,13 @@ Everything that waits for Deovandski, in one list. When he answers, the answer g
 11. **Which parts of Capitalism 2 should come along?** ([16](16-depth-and-stewards.md)) The proposals take its officers and a small version of its shop floor. They leave out its stock market and buying up rivals.
 12. **Should stewards take over town by town, with standing orders?** ([16](16-depth-and-stewards.md)) Today there is one steward for the whole house.
 13. **How long must the clock run without stopping for the achievement?** ([16](16-depth-and-stewards.md)) The proposal is one heir's 30 years, about three hours, answering every council yourself within 30 seconds.
+14. **Should opening an office take time instead of happening at once?** ([16](16-depth-and-stewards.md)) A queue needs something to cook. The proposal is a month, 30 seconds, for a new office, and longer for bigger things.
 
 ## Before a store page
 
-14. **A trademark check on the name.** Only web searches were made. ([01](01-research-analysis.md))
-15. **Do the [terms of service](../../TERMS.md) and the [privacy policy](../../PRIVACY.md) say it right?** Claude drafted them, and no lawyer has read them. The terms don't name a country's law yet. ([15](15-technical-architecture.md))
+15. **A trademark check on the name.** Only web searches were made. ([01](01-research-analysis.md))
+16. **Do the [terms of service](../../TERMS.md) and the [privacy policy](../../PRIVACY.md) say it right?** Claude drafted them, and no lawyer has read them. The terms don't name a country's law yet. ([15](15-technical-architecture.md))
 
 ## For vraki-atlas
 
-16. **Names and spots he'll set in vraki-atlas:** the 24 split zones' real names, and where The Deep is. ([08](08-world-map.md))
+17. **Names and spots he'll set in vraki-atlas:** the 24 split zones' real names, and where The Deep is. ([08](08-world-map.md))

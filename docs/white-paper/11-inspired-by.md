@@ -28,4 +28,6 @@
 | **Universal Paperclips**, **Magic Research** | An ending in an incremental game | [06](06-clock-endings-game-over.md) |
 | **Progress Knight** | Aging, dying and starting again stronger | [06](06-clock-endings-game-over.md) |
 | **Dungeon of the Endless** | An achievement for never pausing, and closing the way around it through the menu | [16](16-depth-and-stewards.md) |
+| **Idle Loops**, **EVE Online** | A list of actions that plays by itself, limited by how many and not by how long | [16](16-depth-and-stewards.md) |
+| **Freeciv21** | A governor with goals and minimums, who says when they can't be met | [16](16-depth-and-stewards.md) |
 | **My Empire**, **CivClicker** | The two halves the college proposal looks like | [01](01-research-analysis.md) |

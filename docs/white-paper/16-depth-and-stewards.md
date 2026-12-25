@@ -1,12 +1,53 @@
 # 16 — Depth, stewards and a clock that won't stop
 
-Recorded December 25, 2026, from Deovandski's message about Capitalism 2 and Dwarf Fortress. The message and the sources are in the [research note](research/2026-12-25-capitalism-2-and-dwarf-fortress.md). Nothing here is built yet, except where it says so.
+Recorded December 25, 2026, from two of Deovandski's messages. They and the sources are in the research notes on [Capitalism 2 and Dwarf Fortress](research/2026-12-25-capitalism-2-and-dwarf-fortress.md) and on [queuing things up and walking away](research/2026-12-25-queue-and-walk-away.md). Nothing here is built yet, except where it says so.
 
 ## As deep as you want (decided)
 
 Deovandski: "Capitalism 2 is a very close game to what I want to make in terms of interactive, and depth. You can get very micromanaging if you want, but you can automate yourself with stewardness."
 
 So the game serves both kinds of player: one who wants to touch every loan, and one who hands the work over. Dwarf Fortress is an inspiration too (decided). He hasn't said yet which part of it.
+
+He added the same evening: "The idea here is to allow tons of micro and macro customizations for the player."
+
+## Queue it up and let it cook
+
+**Decided: you can queue actions or give a direction, and walk away.** Deovandski: "To have the ability to queue actions, or "direction" and walk away for a bit while "it cooks". That way we have the interesting idle mechanics while also making use of stewardness."
+
+*Proposed,* how it works:
+
+**A direction is the big picture.** One word for the house or for a region, and the stewards there work toward it:
+
+| Direction | What the stewards do |
+| --- | --- |
+| Grow | Open offices, make them bigger, keep little money back |
+| Save | Buy nothing until the chest holds what you asked for |
+| Calm down | Fair terms, no extensions, a gift to Forway when it helps |
+| Squeeze | The highest terms the region can take, up to the ire you allow |
+| Hold | Keep everything as it is |
+
+**The queue is the exact list.** "Open an office in Gandew, then hire a clerk there, then save 10 Sapphires for the heir." Ten steps at most to begin with, however long each takes.
+
+- **Things take time, so there is something to cook.** Today an office opens the moment you pay. Opening one could take a month (30 seconds), making it bigger a season, and winning back an angry region a year or more (6 minutes and up). A few can run side by side, one for each steward.
+- **A step waits, it never fails quietly.** Not enough money, or a closed town: the queue says what it's waiting for. You can let later steps go ahead.
+- **A list can be saved and used again,** such as "how I start in a new town".
+- **When you come back, one page:** what got done, what is cooking, and what is waiting for you.
+
+**The closest setting wins.** That is how micro and macro live together:
+
+| Set it for | For example |
+| --- | --- |
+| The whole house | Direction: Grow |
+| A region | Direction: Calm down |
+| A town | Neutral terms, never take a shop |
+| One borrower | Fair terms, whatever the town does |
+
+The borrower's setting beats the town's, the town's beats the region's, and the region's beats the house's. Each screen shows where a setting comes from, and one press goes back to following the one above.
+
+**How long you can walk away:**
+
+- **With the game open,** the queue and the stewards go on for hours, because the house steward can hold the councils.
+- **With the game closed,** the queue goes on up to the next council, half an hour at most, and waits there. That keeps two decided rules: the game pauses at the next big decision, and a steward only decides while the game is open. The queue isn't a steward deciding. You already did.
 
 ## Handing over, one step at a time (proposed)
 
@@ -45,7 +86,7 @@ A steward follows a few rules you pick from a list, each one a plain sentence wi
 - "Keep **5 Sapphires** in the chest."
 - "Open the next office when it pays for itself within **a year**."
 
-Without any of them, a town's steward keeps the terms you left there and the house steward works as it does today, so nobody has to open this page.
+Without any of them, a town's steward keeps the terms you left there and the house steward works as it does today, so nobody has to open this page. An order is a limit: a direction or a queue never goes past it.
 
 ## More to look into, for who wants it (proposed)
 
@@ -65,7 +106,7 @@ Without any of them, a town's steward keeps the terms you left there and the hou
 - **The pause button is gone,** and Settings, the menu and warnings don't stop the days either. In Dungeon of the Endless the menu is the way around the same achievement.
 - **A council doesn't stop the clock.** It stays open for 30 days, which is 30 seconds, while loans come due behind it. The next heir's choices work the same way, and they belong to the vow.
 - **You have to answer them all yourself.** A council that runs out of time gets the careful answer, as the yearly question does now, and the vow is broken. The game goes on as normal. So leaving it running overnight doesn't earn it.
-- **Clerks and town stewards may help. The house steward may not,** because it holds councils for you.
+- **Clerks, town stewards and the queue may help. The house steward may not,** because it holds councils for you.
 - **Closing the game is allowed.** What's decided for being away stays: the days pass up to the next council and wait there. The 30 seconds start when you're back.
 - **A game over during the vow is a real one,** and the game says so before you swear.
 

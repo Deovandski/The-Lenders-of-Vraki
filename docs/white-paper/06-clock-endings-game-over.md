@@ -37,7 +37,7 @@ At full speed, eight hours away would pass about 79 years. So:
 - **The steward earns less than you would,** so your own decisions stay worth making.
 - **The steward never gambles the house.** If a choice could end the game, the clock stops and waits for you.
 - **A short report** says what was decided and why.
-- **Stewards for single towns,** with standing orders, are in [chapter 16](16-depth-and-stewards.md).
+- **Stewards for single towns, a queue and a direction to leave running (the last two decided)** are in [chapter 16](16-depth-and-stewards.md).
 
 ## Generations (decided)
 

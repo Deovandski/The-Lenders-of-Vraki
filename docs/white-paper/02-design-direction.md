@@ -8,7 +8,7 @@ Recorded December 24, 2026 from Deovandski. Items marked **decided** are settled
 - **Mostly idle, but visible.** "You are a mostly idle game, but you can see the effects in the world, and you are gathering money over time and expanding business across the world Of the story."
 - **An isometric kind of view of building stuff,** on top of the series' own world map, with overlays.
 - **Halfway between a grinder and Civilization 5.** "Because I do want to have some strategy taking place."
-- **As hands-on as you want.** Like Capitalism 2: "You can get very micromanaging if you want, but you can automate yourself with stewardness." How is in [chapter 16](16-depth-and-stewards.md).
+- **As hands-on as you want.** Like Capitalism 2: "You can get very micromanaging if you want, but you can automate yourself with stewardness." You can queue actions, or give a direction, "and walk away for a bit while 'it cooks'". How is in [chapter 16](16-depth-and-stewards.md).
 
 ## Fair or shark (decided), and how it works (proposed)
 
