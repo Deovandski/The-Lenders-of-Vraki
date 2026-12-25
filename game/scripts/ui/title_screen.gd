@@ -8,52 +8,104 @@ var _name := Words.say("The Lenders")
 var _box := VBoxContainer.new()
 var _scroll: ScrollContainer
 var _picking := false
+var _town := NightTown.new()
+var _shade := TextureRect.new()
+var _logo: TextureRect
+var _line: Label
+var _room: Control
+var _wide := false
 
 
 func _ready() -> void:
 	theme = Ui.theme()
 	set_anchors_and_offsets_preset(PRESET_FULL_RECT)
-	var picture := TextureRect.new()
-	picture.texture = load("res://world/map.webp")
-	picture.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS
-	picture.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
-	picture.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
-	picture.set_anchors_and_offsets_preset(PRESET_FULL_RECT)
-	add_child(picture)
-	var dark := ColorRect.new()
-	dark.color = Color(Ui.NIGHT, 0.72)
-	dark.set_anchors_and_offsets_preset(PRESET_FULL_RECT)
-	add_child(dark)
+	for p: Control in [_town, _shade]:
+		p.set_anchors_and_offsets_preset(PRESET_FULL_RECT)
+		add_child(p)
+	_shade.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+	_shade.mouse_filter = MOUSE_FILTER_IGNORE
 	_box.size_flags_horizontal = SIZE_EXPAND_FILL
 	_box.size_flags_vertical = SIZE_EXPAND_FILL
 	_box.add_theme_constant_override("separation", 10)
 	_scroll = Ui.scroll(_box)
 	add_child(_scroll)
+	_wide = _is_wide()
 	resized.connect(_fit)
-	_fit()
+	_box.sort_children.connect(_stand)
 	_build()
+
+
+## Beside the town on a computer, above and under it on a phone.
+func _is_wide() -> bool:
+	return size.x > size.y * 1.2
 
 
 func _fit() -> void:
 	var w := minf(460.0, size.x - 32.0)
-	Ui.put(_scroll, Vector2((size.x - w) / 2.0, 12.0), Vector2(w, size.y - 24.0))
+	var x := (size.x - w) / 2.0
+	if _is_wide() and not _picking:
+		w = 400.0
+		x = size.x * 0.05
+	Ui.put(_scroll, Vector2(x, 12.0), Vector2(w, size.y - 24.0))
+	_stand()
+	# The rest waits while somebody types the name: a phone's keyboard makes the screen shorter.
+	if _picking:
+		return
+	_logo.custom_minimum_size.y = 168.0 if _is_wide() else (140.0 if size.y > 700.0 else 112.0)
+	if _wide != _is_wide():
+		_wide = _is_wide()
+		_build.call_deferred()
+
+
+## Puts the office where nothing covers it, and darkens the town behind the words.
+func _stand() -> void:
+	var shade := GradientTexture2D.new()
+	shade.gradient = Gradient.new()
+	if _picking:
+		_town.stand(size * 0.5)
+		shade.gradient.colors = PackedColorArray([Color(Ui.NIGHT, 0.88), Color(Ui.NIGHT, 0.88)])
+	elif _wide:
+		var free := _scroll.position.x + _scroll.size.x
+		_town.stand(Vector2((free + size.x) / 2.0, size.y * 0.76))
+		shade.gradient.colors = PackedColorArray([Color(Ui.NIGHT, 0.92), Color(Ui.NIGHT, 0.0)])
+		shade.fill_from = Vector2(free / size.x * 0.75, 0.0)
+		shade.fill_to = Vector2(free / size.x * 1.3, 0.0)
+	else:
+		var foot := _scroll.position.y + _room.position.y + _room.size.y
+		# Its flag stays under the words, as long as the door stays in sight.
+		var flag := _scroll.position.y + _line.position.y + _line.size.y + NightTown.TALL * _town.zoom()
+		_town.stand(Vector2(size.x / 2.0, clampf(flag, foot - 8.0, foot + 20.0)))
+		shade.gradient.colors = PackedColorArray([Color(Ui.NIGHT, 0.0), Color(Ui.NIGHT, 0.94)])
+		shade.fill_from = Vector2(0.0, foot / size.y - 0.04)
+		shade.fill_to = Vector2(0.0, foot / size.y + 0.1)
+	_shade.texture = shade
 
 
 func _build() -> void:
 	Ui.empty(_box)
 	if _picking:
+		_fit()
 		_pick()
 		return
 	_box.alignment = BoxContainer.ALIGNMENT_CENTER
-	var name_ := Ui.text("The Lenders of Vraki", 40, Ui.PAPER, "title")
-	name_.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	_box.add_child(name_)
-	var line := Ui.text(Words.say("Seven centuries. Everybody owes you something."), 16, Ui.GOLD)
-	line.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	_box.add_child(line)
-	var room := Control.new()
-	room.custom_minimum_size.y = 18
-	_box.add_child(room)
+	# The game's name, in the series' own letters (tools/hero_art.py).
+	_logo = TextureRect.new()
+	_logo.texture = load("res://assets/menu/title.png")
+	_logo.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS
+	_logo.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+	_logo.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+	_box.add_child(_logo)
+	_line = Ui.text(Words.say("Seven centuries. Everybody owes you something."), 16, Ui.GOLD)
+	_line.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	_line.add_theme_color_override("font_outline_color", Ui.NIGHT)
+	_line.add_theme_constant_override("outline_size", 6)
+	_box.add_child(_line)
+	_room = Control.new()
+	_room.mouse_filter = MOUSE_FILTER_IGNORE
+	_room.custom_minimum_size.y = 18.0 if _wide else 90.0
+	if not _wide:
+		_room.size_flags_vertical = SIZE_EXPAND_FILL
+	_box.add_child(_room)
 	var running := Saves.load_now()
 	if not running.is_empty():
 		_box.add_child(Ui.main_button(Words.say("Go on") + "\n" + Words.say("{house}, {date}", {"house": running.name, "date": VrakiDate.words(int(running.day))}), func() -> void: Game.open_save(running, true)))
@@ -65,6 +117,7 @@ func _build() -> void:
 	var credit := Ui.text(Words.say("From Deovandski's #HusbandOutWorld world. An early version: the numbers, the town pictures and the words are still being settled."), 12, Ui.DIM)
 	credit.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	_box.add_child(credit)
+	_fit()
 
 
 func _start() -> void:
