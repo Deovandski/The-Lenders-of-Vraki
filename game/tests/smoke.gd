@@ -10,12 +10,15 @@ func _ready() -> void:
 
 
 func _after() -> void:
-	var bad := 0
+	# A list, because a function made here only gets a copy of a number.
+	var bad: Array[String] = []
 	var check := func(good: bool, what: String) -> void:
 		print("  ok  " if good else "  FAIL  ", what)
-		bad += 0 if good else 1
+		if not good:
+			bad.append(what)
 	Game.close()
 	check.call(_main.screen is TitleScreen, "closing a game goes back to the title")
+	await _new_house(check)
 	# Two days' real time away: only as far as the first council.
 	var g := House.new_game("Away", "tolerideme-farm-villages", 4)
 	Lending.lend_all(g, "tolerideme")
@@ -67,4 +70,34 @@ func _after() -> void:
 	check.call(AudioServer.is_bus_mute(AudioServer.get_bus_index(Sound.BUS)) and Sound.volume() == "off", "sounds can be turned off, and it's remembered")
 	Sound.set_volume(before)
 	check.call(not AudioServer.is_bus_mute(AudioServer.get_bus_index(Sound.BUS)), "and on again")
-	print("SMOKE OK" if bad == 0 else "SMOKE FAILED (%d)" % bad)
+	print("SMOKE OK" if bad.is_empty() else "SMOKE FAILED (%d)" % bad.size())
+
+
+## Starting a house the way a player does: scroll, choose, scroll on, start.
+func _new_house(check: Callable) -> void:
+	var title: TitleScreen = _main.screen
+	title._start()
+	await _frames(5)
+	var go: Button = title._foot.get_child(1)
+	check.call(go.disabled, "a new house can't start before somebody stands behind it")
+	title._scroll.scroll_vertical = 300
+	await _frames(2)
+	var choose := title._box.find_children("*", "Button", true, false)
+	(choose[1] as Button).pressed.emit()
+	await _frames(5)
+	check.call(title._scroll.scroll_vertical == 300, "choosing a backer leaves the list where it was")
+	title._scroll.scroll_vertical = 400
+	await _frames(3)
+	check.call(title._scroll.scroll_vertical == 400, "and the list still scrolls")
+	go = title._foot.get_child(1)
+	check.call(not go.disabled and title.get_global_rect().encloses(go.get_global_rect()), "the button that starts the game is in sight")
+	go.pressed.emit()
+	await _frames(2)
+	check.call(Game.playing() and _main.screen is PlayScreen, "and it starts the game")
+	Game.close()
+	await _frames(2)
+
+
+func _frames(n: int) -> void:
+	for i in n:
+		await get_tree().process_frame

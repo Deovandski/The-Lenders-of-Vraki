@@ -7,6 +7,8 @@ var _backer := ""
 var _name := Words.say("The Lenders")
 var _box := VBoxContainer.new()
 var _scroll: ScrollContainer
+## Under the list of backers and always in sight: back, and start.
+var _foot := HBoxContainer.new()
 var _picking := false
 var _town := NightTown.new()
 var _shade := TextureRect.new()
@@ -29,6 +31,11 @@ func _ready() -> void:
 	_box.add_theme_constant_override("separation", 10)
 	_scroll = Ui.scroll(_box)
 	add_child(_scroll)
+	_foot.add_theme_constant_override("separation", 8)
+	_foot.minimum_size_changed.connect(func() -> void:
+		if _picking:
+			_fit())
+	add_child(_foot)
 	_wide = _is_wide()
 	resized.connect(_fit)
 	_box.sort_children.connect(_stand)
@@ -46,7 +53,12 @@ func _fit() -> void:
 	if _is_wide() and not _picking:
 		w = 400.0
 		x = size.x * 0.05
-	Ui.put(_scroll, Vector2(x, 12.0), Vector2(w, size.y - 24.0))
+	var foot := 0.0
+	if _picking:
+		foot = _foot.get_combined_minimum_size().y
+		Ui.put(_foot, Vector2(x, size.y - 12.0 - foot), Vector2(w, foot))
+		foot += 10.0
+	Ui.put(_scroll, Vector2(x, 12.0), Vector2(w, size.y - 24.0 - foot))
 	_stand()
 	# The rest waits while somebody types the name: a phone's keyboard makes the screen shorter.
 	if _picking:
@@ -83,9 +95,12 @@ func _stand() -> void:
 
 func _build() -> void:
 	Ui.empty(_box)
+	Ui.empty(_foot)
+	_foot.visible = _picking
 	if _picking:
-		_fit()
 		_pick()
+		# Only now: a list that's measured while it's empty can't be scrolled afterwards.
+		_fit()
 		return
 	_box.alignment = BoxContainer.ALIGNMENT_CENTER
 	# The game's name, in the series' own letters (tools/hero_art.py).
@@ -148,7 +163,8 @@ func _pick() -> void:
 		Sound.play("open")
 		Game.start(_name.strip_edges() if _name.strip_edges() != "" else Words.say("The Lenders"), _backer))
 	go.disabled = _backer == ""
-	_box.add_child(go)
-	_box.add_child(Ui.button(Words.say("Back"), func() -> void:
+	go.size_flags_stretch_ratio = 2.5
+	_foot.add_child(Ui.button(Words.say("Back"), func() -> void:
 		_picking = false
 		_build()))
+	_foot.add_child(go)
