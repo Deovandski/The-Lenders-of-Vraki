@@ -1,6 +1,6 @@
 # 14 — Screens and art
 
-Drafted December 24, 2026, with the first playable version. **All proposed.**
+Drafted December 24, 2026, with the first playable version. **All proposed,** except what says decided.
 
 - **Upright (a phone):** the map, or one page over it: Town, House, Forway, Book. **Landscape (a computer, a Steam Deck):** the map on the left, the page on the right.
 - **The line on top** always shows the money, what a month brings in, the date and the time until the next council, in real minutes.
@@ -16,9 +16,9 @@ The buildings, trees, pins and the icon are simple shapes drawn in code ([shop_a
 ## The website, and a picture for the main menu
 
 - **The website looks like Sinoi the Fisherman's (decided),** in this game's own colours. "Can you get The Lenders of Vraki website in a similar look as the Sinoi?"
-- **The game needs a picture of its own (decided).** "Sinoi has its thing, this needs one to." Which one waits for him ([10](10-open-questions.md)).
-- **What's proposed: one street at night, with a single bright office in the middle.** Left of the door, the borrowers got fair terms: their homes are lit, and people queue. Right of it they got the shark's: windows boarded up, trees bare. Balls roll to the same door from both sides, and more of them from the right. Forway's black tower watches from the hills, and the moon is a Pearl. *(proposed)*
-- **The same town is the main menu,** upright on a phone and wide on a computer, with the title in the sky. *(proposed, not in the game yet)*
+- **The game needs a picture of its own (decided).** "Sinoi has its thing, this needs one to."
+- **It's a town at night, with a single bright office in the middle (decided).** "And yes for the night town pic." Left of the door, the borrowers got fair terms: their homes are lit, and people queue. Right of it they got the shark's: windows boarded up, trees bare. Balls roll to the same door from both sides, and more of them from the right. Forway's black tower watches from the hills, and the moon is a Pearl.
+- **The same town is the main menu,** upright on a phone and wide on a computer, with the title in the sky (decided). The office moves to where the buttons leave room, and the town stands still for somebody who asked their device for less motion.
 - It's pixel art drawn in code ([tools/hero_art.py](../../tools/hero_art.py)); the title is in the series' own type.
 
 ## Sound

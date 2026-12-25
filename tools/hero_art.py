@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""The game's own picture: a night town with one very nice office in the middle (the website's hero, and a proposal for
-the main menu).
+"""The game's own picture: a night town with one very nice office in the middle (the website's hero, and the game's
+main menu).
 
     python3 tools/hero_art.py                                  # the scene: src/assets/hero/town.png
     python3 tools/hero_art.py --title ../HusbandOutWorld       # and the title, in the series' own type, and the
                                                                # picture a shared link shows
-    python3 tools/hero_art.py --menu /tmp/menu                 # the same town as a main menu: upright and wide, one frame
+    python3 tools/hero_art.py --menu                           # the same town for the game's main menu: game/assets/menu/
 
 What it says: the left half of town got fair terms, the right half got the shark's. Everybody's balls roll to the same
 door, and Forway's black tower watches from the hills. The moon is a Pearl.
@@ -25,6 +25,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "src", "assets", "hero")
+MENU = os.path.join(ROOT, "game", "assets", "menu")
 FONTS = os.path.join("Legacy", "Behind The Scenes", "Logo and Font")
 W, H, FRAMES = 560, 270, 8
 
@@ -496,26 +497,33 @@ def preview(name):
     return im.convert("RGB")
 
 
+def sheet(town, path):
+    """Every frame of the town, one under the other, in one picture."""
+    im = Image.new("RGB", (town.w, town.h * FRAMES))
+    for f in range(FRAMES):
+        im.paste(town.frame(f), (0, town.h * f))
+    im.quantize(256, dither=Image.Dither.NONE).save(path, optimize=True)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--title", metavar="LORE", help="a HusbandOutWorld clone: draws the title too")
-    ap.add_argument("--menu", metavar="FOLDER", help="the main menu's versions, one frame each: phone.png and wide.png")
+    ap.add_argument("--menu", action="store_true", help="the main menu's versions: phone.png and wide.png")
     args = ap.parse_args()
-    if args.menu:
-        os.makedirs(args.menu, exist_ok=True)
-        Town(180, 400, front=244, moon=(-62, 122), tower=62).frame(0).save(os.path.join(args.menu, "phone.png"))
-        Town(480, 270, front=206, cx=326, moon=(-40, 34), tower=112).frame(0).save(os.path.join(args.menu, "wide.png"))
-        return
     os.makedirs(OUT, exist_ok=True)
+    os.makedirs(MENU, exist_ok=True)
+    if args.menu:
+        # Where the office stands in each is also in game/scripts/ui/night_town.gd (SHEETS): change both.
+        sheet(Town(180, 400, front=244, moon=(-62, 122), tower=62), os.path.join(MENU, "phone.png"))
+        sheet(Town(480, 270, front=206, cx=326, moon=(-40, 34), tower=112), os.path.join(MENU, "wide.png"))
+        return
     if args.title:
         name = title(os.path.join(args.title, FONTS))
-        name.save(os.path.join(OUT, "title.png"), optimize=True)
+        # Twice, because the game can only load what's in its own folder.
+        for folder in (OUT, MENU):
+            name.save(os.path.join(folder, "title.png"), optimize=True)
         preview(name).save(os.path.join(ROOT, "public", "link-preview.jpg"), quality=88, optimize=True)
-    town = Town()
-    sheet = Image.new("RGB", (W, H * FRAMES))
-    for f in range(FRAMES):
-        sheet.paste(town.frame(f), (0, H * f))
-    sheet.quantize(256, dither=Image.Dither.NONE).save(os.path.join(OUT, "town.png"), optimize=True)
+    sheet(Town(), os.path.join(OUT, "town.png"))
     for n in sorted(os.listdir(OUT)):
         print(n, os.path.getsize(os.path.join(OUT, n)) // 1024, "KB")
 
