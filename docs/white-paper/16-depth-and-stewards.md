@@ -23,7 +23,7 @@ Today a clerk collects in one town, and the steward is all or nothing: switch it
 - **It starts working the moment you hand over,** and says what it's doing. A steward who waits for an order nobody told you about is worse than none.
 - **Affordable from the first town.** A share of what the town earns, as now, never a big wage up front.
 - **Handing over and taking back is one press,** on the steward's portrait in the town.
-- **It runs a town, and opens or closes nothing without you,** unless a standing order says so. Capitalism 2's officers can't build or close anything either.
+- **A town's steward runs that town, and opens or closes nothing without you,** unless a standing order says so. Capitalism 2's officers can't build or close anything either.
 - **You still do better.** A town in your own hands earns more, as already proposed for the house steward ([06](06-clock-endings-game-over.md)).
 
 ## A steward is somebody (proposed)
@@ -45,7 +45,7 @@ A steward follows a few rules you pick from a list, each one a plain sentence wi
 - "Keep **5 Sapphires** in the chest."
 - "Open the next office when it pays for itself within **a year**."
 
-Without any of them the steward works as it does today, so nobody has to open this page.
+Without any of them, a town's steward keeps the terms you left there and the house steward works as it does today, so nobody has to open this page.
 
 ## More to look into, for who wants it (proposed)
 
