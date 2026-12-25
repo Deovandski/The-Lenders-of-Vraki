@@ -29,7 +29,7 @@ This folder is the foundation **The Lenders of Vraki** will be built on: an idle
 | [14 — Screens and art](14-screens-and-art.md): the map, the town, phones and computers | Proposed, and playable, Dec 24, 2026 |
 | [15 — Technical architecture](15-technical-architecture.md): the engine, the world's data, saves, and testing it on people | Proposed, and playable, Dec 24, 2026 |
 
-Research notes, all Dec 24, 2026: [similar games](research/2026-12-24-similar-games.md) (the comparison behind chapter 01), [Deovandski's direction in his own words](research/2026-12-24-direction-in-his-own-words.md), and [his message that started the code](research/2026-12-24-start-building.md).
+Research notes, Dec 24, 2026: [similar games](research/2026-12-24-similar-games.md) (the comparison behind chapter 01), [Deovandski's direction in his own words](research/2026-12-24-direction-in-his-own-words.md), and [his message that started the code](research/2026-12-24-start-building.md). Dec 25, 2026: [which engine](research/2026-12-25-game-engines.md).
 
 ## Fixed requirements
 

@@ -1,6 +1,6 @@
 # 15 — Technical architecture, and testing it on people
 
-Drafted December 24, 2026, with the first playable version. **All proposed,** the engine included: Deovandski said "See Sinoi for structure", and Claude read that as Godot.
+Drafted December 24, 2026, with the first playable version. **All proposed,** the engine included: Deovandski said "See Sinoi for structure", and Claude read that as Godot. He asked for a [comparison with other engines](research/2026-12-25-game-engines.md) on December 25, and it says to stay.
 
 ## How it's put together
 
