@@ -22,3 +22,10 @@ Everything that waits for Deovandski, in one list. When he answers, the answer g
 ## For vraki-atlas
 
 12. **Names and spots he'll set in vraki-atlas:** the 24 split zones' real names, and where The Deep is. ([08](08-world-map.md))
+
+## The people of Vraki
+
+13. **May the people be stored once each, with the five-year snapshots worked out from them?** ([17](17-people-of-vraki.md)) It looks the same on the slider and is far smaller.
+14. **Do the traits, vices and secrets fit?** ([17](17-people-of-vraki.md)) The lists are Claude's drafts, and so are the two limits about children.
+15. **Who lives in Endlessfog and Cruro?** ([17](17-people-of-vraki.md)) Endlessfog is mostly Bruntos, and Cruros have no names. The proposal is only the humans in Endlessfog, and in Cruro only the few with a badge.
+16. **How many people live in a village?** ([17](17-people-of-vraki.md)) The proposal is 200 in each.

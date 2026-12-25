@@ -28,6 +28,7 @@ This folder is the foundation **The Lenders of Vraki** will be built on: an idle
 | [13 — Events](13-events.md): the yearly question, the council, losing, the steward | Proposed, and playable, Dec 24, 2026 |
 | [14 — Screens and art](14-screens-and-art.md): the map, the town, phones and computers | Proposed, and playable, Dec 24, 2026 |
 | [15 — Technical architecture](15-technical-architecture.md): the engine, the world's data, saves, and testing it on people | Proposed, and playable, Dec 24, 2026 |
+| [17 — The people of Vraki](17-people-of-vraki.md): names, trades, families, traits and vices for every town, shared by all games | Asked for by Deovandski, details proposed, Dec 25, 2026 |
 
 Research notes, all Dec 24, 2026: [similar games](research/2026-12-24-similar-games.md) (the comparison behind chapter 01), [Deovandski's direction in his own words](research/2026-12-24-direction-in-his-own-words.md), and [his message that started the code](research/2026-12-24-start-building.md).
 

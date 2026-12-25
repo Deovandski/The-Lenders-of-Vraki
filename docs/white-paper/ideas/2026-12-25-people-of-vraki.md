@@ -1,0 +1,15 @@
+# The people of Vraki
+
+| Date | Idea | From | Status | Why | Where |
+| --- | --- | --- | --- | --- | --- |
+| 2026-12-25 | People with a name, age, profession, gender and family, about 5,000 per city or kingdom, by its own rules | Deo | Decided | Deo: "we will need to interact with tons of people" | [17](../17-people-of-vraki.md) |
+| 2026-12-25 | A family tree of four generations | Deo | Decided | Deo: "for tracking debt for loan sharks tracking and taking actions against the family, like what happens to Itanema" | [17](../17-people-of-vraki.md) |
+| 2026-12-25 | The people live in Vraki Atlas, and its website shows them | Deo | Decided | Deo: "so that all games share that info" | [17](../17-people-of-vraki.md) |
+| 2026-12-25 | Personality traits and vices, in lists beside the professions | Deo | Decided | Deo: "It produces stories", and vices are "something the lenders of vraki can tap into" | [17](../17-people-of-vraki.md) |
+| 2026-12-25 | A snapshot of everybody every five years | Deo | Open | Deo: "it's not a massive amount of data but enough to feed game systems". Measured, it's over 2 GB for the whole map | [17](../17-people-of-vraki.md) |
+| 2026-12-25 | Store each person once, and work out any year's snapshot | Claude | Proposed | The same view for about 14 MB, and it's how the factions are stored already | [17](../17-people-of-vraki.md) |
+| 2026-12-25 | A town's people are fixed once approved | Claude | Proposed | Otherwise a changed rule turns a player's borrower into a stranger | [17](../17-people-of-vraki.md) |
+| 2026-12-25 | Made-up people aren't World Lore, and the games read them straight from the Atlas | Claude | Proposed | Only Deovandski makes something lore | [17](../17-people-of-vraki.md) |
+| 2026-12-25 | Sixteen pairs of traits, twelve vices and ten secrets | Claude | Proposed | Secrets are added because blackmail needs something to know | [17](../17-people-of-vraki.md) |
+| 2026-12-25 | Children have no vice, secret or courtesan's trade, and are only ever taken to make a family pay | Claude | Proposed | A family can be threatened, as in Sinoi, without anything worse | [17](../17-people-of-vraki.md) |
+| 2026-12-25 | Names come from fixed lists | Claude | Proposed | Names are written by sound in six other scripts, and a list can be spelled out once | [17](../17-people-of-vraki.md) |
