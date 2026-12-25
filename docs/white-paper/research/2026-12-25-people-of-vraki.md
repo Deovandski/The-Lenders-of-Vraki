@@ -28,6 +28,12 @@ Research by Deovandski and Claude, for [chapter 17](../17-people-of-vraki.md). H
 
 > Instead of per town, can we do 10,000 people per region and they will have a property of where they live?
 
+## 23:03
+
+After reading the rules and trying the page with the first people of the Sanbi Region:
+
+> Approved on Sanbi Region people. Only one thing. I believe we can track people moving around over the time? I assume it's not many people moving about but I believe we could
+
 ## How Claude read it
 
 - **"Around 5 thousand names for each city/kingdom"** was read as 5,000 people alive at any time. As 5,000 in all, over 710 years, a town would have about 470 alive. The 10,000 per region were read the same way.

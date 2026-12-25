@@ -1,6 +1,6 @@
 # 17 — The people of Vraki
 
-Drafted December 25, 2026, from three of Deovandski's messages, which are in the [research note](research/2026-12-25-people-of-vraki.md) with the measurements. The same evening he chose to start with the Sanbi Region, so **its first 10,000 people are made and wait for him to read them.** The other three regions aren't. What he decided is marked. The rest is proposed.
+Drafted December 25, 2026, from three of Deovandski's messages, which are in the [research note](research/2026-12-25-people-of-vraki.md) with the measurements. The same evening he chose to start with the Sanbi Region, and later that day he **approved its 10,000 people**. The other three regions aren't made yet. What he decided is marked. The rest is proposed.
 
 ## What he asked for (decided)
 
@@ -171,9 +171,17 @@ A **People** panel beside Factions, with the same year slider: pick a region and
 
 The [People page](https://claude.ai/artifact/6SmU2gXfB6zqhvUdxeJw9M) with the 10,000 people of the Sanbi Region is private to Deovandski, and so are its [rules and names](https://claude.ai/artifact/2hurX9KVx38RodNwyG8Zay), which he can change. The region's file is fetched when the panel opens, so the map loads as fast as today.
 
+## Who moved where (decided)
+
+Deovandski, on approving the Sanbi Region: "I believe we can track people moving around over the time?" The people already keep it: each home has the year it began, so every move says who, from where, to where and when.
+
+- **In the Sanbi Region** about 27 people out of 10,000 move in a year, and 18 in 100 live in more than one place in their life.
+- **The People page has a Moves side:** a small map with a thicker line where more people went, how many came to and left each place in the last 5, 25 or 100 years, and the list of who it was.
+- **A game gets it for free,** so a borrower who moves away can still be found.
+
 ## In what order
 
 1. **Rules and name lists for the Sanbi Region (decided),** for him to read. Sinoi and Itanema live there, so both games can use it first.
-2. **Its 10,000 people, with the People page (decided)** to look at them. A first set is made, and it's a draft until he approves it.
+2. **Its 10,000 people, with the People page (decided)** to look at them. Approved by Deovandski on December 25, 2026.
 3. **The other three regions,** once Sanbi feels right.
 4. **The games:** a borrower here gets a name, an age, a trade, a home and a family.
