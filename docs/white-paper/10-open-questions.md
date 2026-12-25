@@ -4,7 +4,7 @@ Everything that waits for Deovandski, in one list. When he answers, the answer g
 
 ## The game's design
 
-1. **Do the four endings and the four ways to lose feel right?** ([06](06-clock-endings-game-over.md)) All of them are in the playable version, with a fifth ending for when none fits.
+1. **Do the four endings and the four ways to lose feel right?** ([06](06-clock-endings-game-over.md)) All of them are in the playable version, with a fifth ending for when none fits. Dev Mode shows each one, and plays up to it ([15](15-technical-architecture.md)).
 2. **Is a council every five years, and a small choice every year, the right rhythm?** ([06](06-clock-endings-game-over.md)) That's how it plays now.
 3. **Should the game warn clearly before a game over?** ([06](06-clock-endings-game-over.md)) It does now, and stops the clock to do it.
 4. **Should a game started on the phone continue in the browser or on Steam?** ([02](02-design-direction.md)) For now a save can be copied as text.

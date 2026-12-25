@@ -114,17 +114,7 @@ static func _fill_settings(m: Modal) -> void:
 		_fill_settings(m)
 		Game.changed.emit()))
 	if dev:
-		m.body.add_child(Ui.text(Words.say("Days a second. A normal game always runs at 1."), 13, Ui.DIM))
-		var speeds := Ui.row([], 6)
-		for n: float in [1.0, 10.0, 60.0, 365.0]:
-			speeds.add_child(Ui.button(str(int(n)), func() -> void:
-				Game.speed = n
-				_fill_settings(m), Ui.GOLD if Game.speed == n else Ui.RAISED, Ui.INK if Game.speed == n else Ui.INK_LIGHT))
-		m.body.add_child(speeds)
-		m.body.add_child(Ui.button(Words.say("Hear every sound"), func() -> void: sounds(m)))
-		if Game.playing():
-			m.body.add_child(Ui.button(Words.say("A Sapphire for every Pearl you have"), func() -> void:
-				Game.act(func() -> void: Game.g.money = float(Game.g.money) * 5000.0)))
+		m.body.add_child(Ui.button(Words.say("Open Dev Mode"), func() -> void: DevMenu.open(m)))
 	m.body.add_child(Ui.row([
 		# i18n: A button: opens the page that says what the game keeps about you
 		Ui.button(Words.say("Privacy policy"), func() -> void: OS.shell_open(Links.page("privacy"))),
@@ -154,17 +144,6 @@ static func _languages(m: Modal) -> void:
 		m.body.add_child(Ui.text(Words.say("Translated by AI from Deovandski's original English."), 13, Ui.DIM))
 
 
-## Dev Mode's list: every sound, and when it plays.
-static func sounds(over: Node) -> Modal:
-	var m := Modal.open(over, [Ui.title(Words.say("Sounds")), Ui.text(Words.say("Press one to hear it, as loud as it is in the game."), 14, Ui.DIM)], true)
-	for id: String in Sound.data().sounds:
-		m.body.add_child(Ui.column([
-			Ui.button(id.capitalize(), func() -> void: Sound.hear(id)),
-			Ui.text(Words.of(Sound.data().sounds[id]["for"]), 13, Ui.DIM)], 2))
-	m.body.add_child(Ui.button(Words.say("Close"), func() -> void: m.close()))
-	return m
-
-
 # ---------------------------------------------------------------- achievements
 
 static func medals(over: Node) -> Modal:
@@ -181,9 +160,13 @@ static func medals(over: Node) -> Modal:
 
 static func menu(over: Node) -> Modal:
 	var m := Modal.open(over, [Ui.title(Game.g.name)])
+	if Game.testing():
+		m.body.add_child(Ui.text(DevMenu.test_words(), 13, Ui.DIM))
 	m.body.add_child(Ui.button(Words.say("Saves"), func() -> void: saves(over)))
 	m.body.add_child(Ui.button(Words.say("Settings"), func() -> void: settings(over)))
 	m.body.add_child(Ui.button(Words.say("Achievements"), func() -> void: medals(over)))
+	if Saves.settings().get("dev", false):
+		m.body.add_child(Ui.button(Words.say("Dev Mode"), func() -> void: DevMenu.open(over)))
 	m.body.add_child(Ui.button(Words.say("Back to the title"), func() -> void:
 		m.close()
 		Game.close()))
