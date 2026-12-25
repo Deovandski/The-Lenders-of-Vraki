@@ -10,6 +10,8 @@
 | **Deovandski's college game proposal** (CSCI 313) | A resource panel that ticks up beside an isometric city you watch grow | [01](01-research-analysis.md) |
 | **Realm Grinder** | Pick a side, then a faction that changes how you play. Deovandski: "a very similar game to kind of what I was thinking" | [02](02-design-direction.md), [04](04-faction-backers.md) |
 | **Civilization 5** | Halfway to it: strategy, a final year, several endings | [06](06-clock-endings-game-over.md) |
+| **Capitalism 2** | As much detail as you want, and stewards for the rest. Deovandski: "a very close game to what I want to make in terms of interactive, and depth" | [16](16-depth-and-stewards.md) |
+| **Dwarf Fortress** | Named by Deovandski as an inspiration. Which part: ask him. *Proposed:* orders with conditions, choosing what stops the clock, a history to read back, borrowers who are people | [16](16-depth-and-stewards.md) |
 | **Sinoi the Fisherman** (Deovandski's other game in this world) | The loan shark rules, the name's pattern, and the form of this paper | [02](02-design-direction.md), [03](03-plan-and-roles.md) |
 | **The Elder Scrolls V: Skyrim** | Save as often as you want, and a game over that is really over | [06](06-clock-endings-game-over.md) |
 
@@ -25,4 +27,5 @@
 | **Against the Storm** | A meter that fills until you lose, a last stand, and something kept after a loss | [06](06-clock-endings-game-over.md) |
 | **Universal Paperclips**, **Magic Research** | An ending in an incremental game | [06](06-clock-endings-game-over.md) |
 | **Progress Knight** | Aging, dying and starting again stronger | [06](06-clock-endings-game-over.md) |
+| **Dungeon of the Endless** | An achievement for never pausing, and closing the way around it through the menu | [16](16-depth-and-stewards.md) |
 | **My Empire**, **CivClicker** | The two halves the college proposal looks like | [01](01-research-analysis.md) |

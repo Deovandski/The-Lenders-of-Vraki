@@ -28,15 +28,17 @@ This folder is the foundation **The Lenders of Vraki** will be built on: an idle
 | [13 — Events](13-events.md): the yearly question, the council, losing, the steward | Proposed, and playable, Dec 24, 2026 |
 | [14 — Screens and art](14-screens-and-art.md): the map, the town, phones and computers | Proposed, and playable, Dec 24, 2026 |
 | [15 — Technical architecture](15-technical-architecture.md): the engine, the world's data, saves, and testing it on people | Proposed, and playable, Dec 24, 2026 |
+| [16 — Depth, stewards and a clock that won't stop](16-depth-and-stewards.md): as hands-on as you want, stewards town by town, the no-stopping achievement | Direction decided, details proposed, Dec 25, 2026 |
 
 Research notes, all Dec 24, 2026: [similar games](research/2026-12-24-similar-games.md) (the comparison behind chapter 01), [Deovandski's direction in his own words](research/2026-12-24-direction-in-his-own-words.md), and [his message that started the code](research/2026-12-24-start-building.md).
 
 ## Fixed requirements
 
-All from Deovandski, December 24, 2026.
+All from Deovandski, December 24, 2026, unless a line has another date.
 
 - **The name is The Lenders of Vraki.**
 - **A mostly idle clicker with a view of buildings:** money builds up over time, and the effects show in the world.
+- **As hands-on as you want** (December 25): micromanage if you like, or leave it to stewards. Capitalism 2 is very close to it.
 - **You are a lender.** Neutral to good means slow growth. Cranking out the debt is fast, and draws ire. Forway has to be paid off.
 - **Halfway between a grinder and Civilization 5:** strategy, a real ending, and game over states.
 - **From 700 to 1390 A.G.,** on the world map as it stands. Factions rise and fall. Cities and kingdoms don't change.

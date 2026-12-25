@@ -1,0 +1,63 @@
+# 16 — Depth, stewards and a clock that won't stop
+
+Recorded December 25, 2026, from Deovandski's message about Capitalism 2 and Dwarf Fortress. The message and the sources are in the [research note](research/2026-12-25-capitalism-2-and-dwarf-fortress.md). Nothing here is built yet, except where it says so.
+
+## As deep as you want (decided)
+
+Deovandski: "Capitalism 2 is a very close game to what I want to make in terms of interactive, and depth. You can get very micromanaging if you want, but you can automate yourself with stewardness."
+
+So the game serves both kinds of player: one who wants to touch every loan, and one who hands the work over. Dwarf Fortress is an inspiration too (decided). He hasn't said yet which part of it.
+
+## Handing over, one step at a time (proposed)
+
+Today a clerk collects in one town, and the steward is all or nothing: switch it on and it runs every town, sets its own terms in each, and holds the councils. Capitalism 2 hands over firm by firm. Here that would be:
+
+| Step | Who does the work | Today |
+| --- | --- | --- |
+| 1. You | Every loan, late borrower and price is yours | Playable |
+| 2. A clerk | Collects in one town for a small wage | Playable |
+| 3. A town's steward | Runs one town by your rules and keeps a fifth of what that town earns | New |
+| 4. The house steward | Runs everything and holds the councils | Playable |
+
+- **What you set by hand stays set.** The steward leaves it alone, and says in its report what it would have done. Players of Capitalism Lab complain about officers who undo their work.
+- **It starts working the moment you hand over,** and says what it's doing. A steward who waits for an order nobody told you about is worse than none.
+- **Affordable from the first town.** A share of what the town earns, as now, never a big wage up front.
+- **You still do better.** A town in your own hands earns more, as already proposed for the house steward ([06](06-clock-endings-game-over.md)).
+
+## Standing orders (proposed)
+
+A steward follows a few rules you pick from a list, each one a plain sentence with a number to change. The idea is Dwarf Fortress's orders with conditions.
+
+- "Go back to fair terms when ire passes **30**."
+- "Never sell a borrower more than **one** extension."
+- "Never take a shop."
+- "Keep **5 Sapphires** in the chest."
+- "Open the next office when it pays for itself within **a year**."
+
+Without any of them the steward works as it does today, so nobody has to open this page.
+
+## More to look into, for who wants it (proposed)
+
+- **Borrowers are people.** A name, a trade, what the loan is for, and a family. Shops are already one borrower each, so tapping one could show who lives there. The baker you forgave has a granddaughter who asks you first. The one whose shop you took has a grandson who signs for your exile.
+- **An office with a few desks.** You choose who sits there: somebody who collects, somebody who knocks, somebody who listens to rumors. It's Capitalism 2's shop floor made small. A new office comes filled in sensibly.
+- **The book of the house.** Every office, heir, big answer and lost town over 690 years, to page back through, and still there after a game over. The heirs' portraits on the stairs show what each one is remembered for. This is Dwarf Fortress's Legends, for one family.
+
+**The guard rail:** both games are known for being hard to learn. Every deeper page is optional, comes filled in, and is one tap below the simple one. A phone never has to show all of it.
+
+## The clock that won't stop
+
+**Decided: there will be an achievement for it.** Deovandski: "There will be an achievement tied to not being able to stop the time... Which normally big decisions would stop."
+
+*Proposed,* how it works:
+
+- **It's a vow an heir takes.** When an heir takes over, or the first head of the house starts, you can swear that this one never stops the clock. Keep it for that heir's 30 years, about three hours, and the achievement is yours. A whole run would be 70 hours, which tests patience more than skill.
+- **The pause button is gone,** and Settings, the menu and warnings don't stop the days either. In Dungeon of the Endless the menu is the way around the same achievement.
+- **A council doesn't stop the clock.** It stays open for 30 days, which is 30 seconds, while loans come due behind it. The next heir's choices work the same way, and they belong to the vow.
+- **You have to answer them all yourself.** A council that runs out of time gets the careful answer, as the yearly question does now, and the vow is broken. The game goes on as normal. So leaving it running overnight doesn't earn it.
+- **Clerks and town stewards may help. The house steward may not,** because it holds councils for you.
+- **Closing the game is allowed.** What's decided for being away stays: the days pass up to the next council and wait there. The 30 seconds start when you're back.
+- **A game over during the vow is a real one,** and the game says so before you swear.
+
+### Choosing what stops the clock (proposed)
+
+For everybody else, Settings could list what may stop the clock, as Dwarf Fortress does: a loan that's late, a raid, a region that turns angry, news of a faction. Each is "stop", "show" or "only the book". Councils always stop it, except under the vow.

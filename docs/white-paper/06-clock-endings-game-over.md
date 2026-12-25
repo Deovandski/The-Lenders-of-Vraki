@@ -37,6 +37,7 @@ At full speed, eight hours away would pass about 79 years. So:
 - **The steward earns less than you would,** so your own decisions stay worth making.
 - **The steward never gambles the house.** If a choice could end the game, the clock stops and waits for you.
 - **A short report** says what was decided and why.
+- **Stewards for single towns,** with standing orders, are in [chapter 16](16-depth-and-stewards.md).
 
 ## Generations (decided)
 
@@ -47,6 +48,7 @@ At full speed, eight hours away would pass about 79 years. So:
 - **A council every five years.** The clock stops and you choose where to expand, whom to back and what to pay. The lore already renews trade grants every five years, and the faction map moves in five-year steps. That is about 138 councils, one every 30 minutes.
 - **A smaller choice every year.** The gathering in Paulin comes round every 6 minutes. One quick decision there fills the half hour between councils.
 - **Shorter games.** A single century is about 10 hours. Starting in a chosen century would suit players who won't play 70, which is long for the genre.
+- **An achievement for a clock that can't be stopped (decided),** not even by a council. How it works is proposed in [chapter 16](16-depth-and-stewards.md).
 
 ## The ending (decided that there is one)
 

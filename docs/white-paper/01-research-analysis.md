@@ -1,6 +1,6 @@
 # 01 — Research analysis
 
-Research by Deovandski and Claude, December 24, 2026. Deovandski brought the games and the college proposal; Claude looked the rest up. Claude read about these games and didn't play them. The full comparison, with every source, is in the [research note](research/2026-12-24-similar-games.md).
+Research by Deovandski and Claude, December 24, 2026. Deovandski brought the games and the college proposal; Claude looked the rest up. Claude read about these games and didn't play them. The full comparison, with every source, is in the [research note](research/2026-12-24-similar-games.md). Capitalism 2 and Dwarf Fortress were added on December 25 and have [a note of their own](research/2026-12-25-capitalism-2-and-dwarf-fortress.md).
 
 ## What it says in short
 
@@ -30,6 +30,8 @@ Two details in it are worth keeping *(proposed)*:
 | CivIdle | Eras, and family members who carry over. |
 | Against the Storm | A meter that fills until you lose, the model for ire. What you keep "win or lose" makes losing bearable. |
 | Progress Knight | You age, die and start again: the closest to heirs. |
+| Capitalism 2 | As much detail as you want, and hired officers for the rest. Avoid officers who undo what you set. |
+| Dwarf Fortress | Orders with conditions, a history you can read back, people with a life of their own. Avoid being hard to learn. |
 | Civilization 5 | A final year, several ways to win, choices that add up for good. Avoid one mood for the whole empire, and a dull second half. |
 
 ## The money math
