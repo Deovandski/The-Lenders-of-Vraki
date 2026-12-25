@@ -6,7 +6,7 @@ Recorded December 25, 2026, from two of Deovandski's messages. They and the sour
 
 Deovandski: "Capitalism 2 is a very close game to what I want to make in terms of interactive, and depth. You can get very micromanaging if you want, but you can automate yourself with stewardness."
 
-So the game serves both kinds of player: one who wants to touch every loan, and one who hands the work over. Dwarf Fortress is an inspiration too (decided). He hasn't said yet which part of it.
+So the game serves both kinds of player: one who wants to touch every loan, and one who hands the work over. Dwarf Fortress is an inspiration too (decided), for the borrowers whose families remember you, the book of your house, and what both games share: "It's having that tangible effect on the world, like capitalism 2. The world is dynamic too."
 
 He added the same evening: "The idea here is to allow tons of micro and macro customizations for the player."
 
@@ -88,11 +88,19 @@ A steward follows a few rules you pick from a list, each one a plain sentence wi
 
 Without any of them, a town's steward keeps the terms you left there and the house steward works as it does today, so nobody has to open this page. An order is a limit: a direction or a queue never goes past it.
 
+## A world that answers back (decided)
+
+What you do leaves a mark you can point at, and the world moves without you too. Two parts of it are decided:
+
+- **Borrowers have families who remember you.** *For example (proposed):* the baker you forgave has a granddaughter who asks you first. The one whose shop you took has a grandson who signs for your exile. Who these people are, with names, ages and family trees, is researched separately.
+- **The book of the house.** You can read back your house's history over 690 years. *Proposed:* it holds every office, heir, big answer and lost town, it's still there after a game over, and the heirs' portraits on the stairs show what each one is remembered for. This is Dwarf Fortress's Legends, for one family.
+
+Already in the game: shops that grow, get boarded up or change hands, and factions that rise and fall by themselves. What stays fixed is decided too: the cities and kingdoms, and the state of the world at the end ([06](06-clock-endings-game-over.md)).
+
 ## More to look into, for who wants it (proposed)
 
-- **Borrowers are people.** A name, a trade, what the loan is for, and a family. Shops are already one borrower each, so tapping one could show who lives there. The baker you forgave has a granddaughter who asks you first. The one whose shop you took has a grandson who signs for your exile.
+- **Who lives there.** Shops are already one borrower each, so tapping one could show their name, their trade, what the loan is for and what their family thinks of you.
 - **An office with a few desks.** You choose who sits there: somebody who collects, somebody who knocks, somebody who listens to rumors. It's Capitalism 2's shop floor made small. A new office comes filled in sensibly.
-- **The book of the house.** Every office, heir, big answer and lost town over 690 years, to page back through, and still there after a game over. The heirs' portraits on the stairs show what each one is remembered for. This is Dwarf Fortress's Legends, for one family.
 
 **The guard rail:** both games are known for being hard to learn. Every deeper page is optional, comes filled in, and is one tap below the simple one. A phone never has to show all of it.
 

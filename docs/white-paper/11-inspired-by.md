@@ -11,7 +11,7 @@
 | **Realm Grinder** | Pick a side, then a faction that changes how you play. Deovandski: "a very similar game to kind of what I was thinking" | [02](02-design-direction.md), [04](04-faction-backers.md) |
 | **Civilization 5** | Halfway to it: strategy, a final year, several endings | [06](06-clock-endings-game-over.md) |
 | **Capitalism 2** | As much detail as you want, and stewards for the rest. Deovandski: "a very close game to what I want to make in terms of interactive, and depth" | [16](16-depth-and-stewards.md) |
-| **Dwarf Fortress** | Named by Deovandski as an inspiration. Which part: ask him. *Proposed:* orders with conditions, choosing what stops the clock, a history to read back, borrowers who are people | [16](16-depth-and-stewards.md) |
+| **Dwarf Fortress** | A tangible effect on a world that is dynamic too: families who remember you, and a history to read back. *Proposed:* orders with conditions, and choosing what stops the clock | [16](16-depth-and-stewards.md) |
 | **Sinoi the Fisherman** (Deovandski's other game in this world) | The loan shark rules, the name's pattern, and the form of this paper | [02](02-design-direction.md), [03](03-plan-and-roles.md) |
 | **The Elder Scrolls V: Skyrim** | Save as often as you want, and a game over that is really over | [06](06-clock-endings-game-over.md) |
 

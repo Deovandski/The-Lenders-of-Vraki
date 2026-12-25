@@ -18,7 +18,17 @@ How Claude read it:
 
 - **"All the goodness"** is the list of [open questions](../10-open-questions.md). They stay open.
 - **The achievement** was read as: for a while nothing stops the clock, neither the pause button nor a council. He said there will be one, so that is decided. How it works is proposed.
-- **He didn't say what he likes about Dwarf Fortress.** What we could take from it is Claude's guess until he says.
+- **He didn't say what he likes about Dwarf Fortress,** so Claude guessed and asked.
+
+## His answer, 22:10 UTC
+
+Claude's guesses from Dwarf Fortress were "borrowers whose families remember you, and a book of your house's history", with the question what he likes most about it.
+
+> Yes on the dwarf fortress guesses. It's having that tangible effect on the world, like capitalism 2.
+>
+> The world is dynamic too.
+
+His yes covers those two. The stewards and the workings of the achievement stay proposed.
 
 ## The two games
 
