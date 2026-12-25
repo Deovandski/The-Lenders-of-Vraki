@@ -1,6 +1,6 @@
 # 18 — Stories, vices and blackmail
 
-Recorded December 25, 2026, from Deovandski's message. It is word for word in the [research note](research/2026-12-25-stories-vices-blackmail.md), with the sources. Nothing here is built yet. The people themselves, with the lists of traits, vices and secrets, are chapter 17's; this chapter is about what a lender does with them.
+Recorded December 25, 2026, from Deovandski's message. It is word for word in the [research note](research/2026-12-25-stories-vices-blackmail.md), with the sources. Nothing here is built yet. The people themselves, with the lists of traits, vices and secrets, are [chapter 17](17-people-of-vraki.md)'s; this chapter is about what a lender does with them.
 
 ## It produces stories (decided)
 

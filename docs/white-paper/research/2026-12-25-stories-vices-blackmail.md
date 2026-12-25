@@ -16,7 +16,7 @@ Deovandski's message, word for word, and what other games teach about it. What i
 
 ## How Claude read it
 
-- **"Building vices"** was read as building the list of vices, next to the list of traits. Both lists belong to the shared people of Vraki, which chapter 17 covers.
+- **"Building vices"** was read as building the list of vices, next to the list of traits. Both lists belong to the shared people of Vraki, which [chapter 17](../17-people-of-vraki.md) covers.
 - **"Tap into"** was read as: a lender can earn from somebody's vice.
 - **Blackmail** is an option the player gets. Nobody has to use it.
 

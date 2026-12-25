@@ -1,0 +1,179 @@
+# 17 — The people of Vraki
+
+Drafted December 25, 2026, from three of Deovandski's messages, which are in the [research note](research/2026-12-25-people-of-vraki.md) with the measurements. **He asked for research, so no population has been made.** What he decided is marked. The rest is proposed.
+
+## What he asked for (decided)
+
+- **People with a name, an age, a profession, a gender and a family tree,** by each kingdom's own rules, with people from other places mixed in.
+- **10,000 for each region, and each person says where they live.** This replaced 5,000 for each city or kingdom, the same evening.
+- **Four generations,** so a debt can be followed through a family, and a loan shark can act against the family, like what happens to Itanema in Sinoi the Fisherman. In this game that has been left to rival sharks since December 24 ([02](02-design-direction.md)). Whether the player's house may do it too is a question of its own ([18](18-stories-vices-blackmail.md), and [open question](10-open-questions.md) 14).
+- **They live in Vraki Atlas,** every game reads the same people, and the Atlas website shows them.
+- **Personality traits and vices** in lists beside the professions. "It produces stories", and lenders can use a vice, or blackmail. How this game uses them is [chapter 18](18-stories-vices-blackmail.md). Borrowers whose families remember you are in [chapter 16](16-depth-and-stewards.md).
+
+His first thought for storing them was a snapshot every five years, like the factions.
+
+## The short answer
+
+**Store each person once, and work out the snapshot.** The factions already work this way: the file holds the steps, and the slider shows any fifth year. A person has a birth, a death, the years they changed trade and the years they moved. From that, any year's list takes a few hundredths of a second.
+
+| How it's stored, for all four regions over 710 years | Size | Compressed |
+| --- | --- | --- |
+| A full list every five years (143 lists for each region) | 1.1 GB | 151 MB |
+| Each person once, one line of text each | | 12 MB |
+| **Each person once, as columns of numbers** | **15 MB** | **6 MB** |
+
+Measured on samples of all four regions, about 400,000 people over the centuries.
+
+- **One file per region,** 1.4 to 1.6 MB. A game loads the region it needs.
+- **It opens in Godot in 27 thousandths of a second,** and who lives where in one year takes 17 more.
+- **Exact years cost almost nothing.** Rounding everything to five years saves about 5%, so people keep their real age between two snapshots.
+
+## Why a region works better than a town
+
+- **A family stays together when it spreads out.** The daughter who moved from Sanbi to Triangle is in the same file as her parents, so a debt can follow her. In the samples, one in five people lives in more than one place in their life.
+- **Villages get real people** without needing thousands each.
+- **It's less than half the data:** 6 MB for the map, where 5,000 for each city came to about 14 MB.
+- **It fits this game,** where ire, interest and the loan sharks go by region already.
+- **What it costs:** a city has fewer people you can meet. Sanbi has about 2,900 of the 10,000 instead of 5,000.
+
+## How many people, and where they live (proposed)
+
+**10,000 alive at any time** in each of the four economic regions, 40,000 in all. Where a town lies in two regions or in none, it goes where this game already puts it.
+
+- **1,500 from each region live in Forway,** so it has 6,000 people from everywhere. The lore calls it mixed, and each of them has family back home.
+- **100 in each village.** The map gives villages no population.
+- **The towns share the rest** by their population on the map, with 200 at least.
+
+| Region | Towns | Villages | Forway |
+| --- | --- | --- | --- |
+| Sanbi | Sanbi 2,934, Triangle 2,351, Endlessfog 1,110, Aldemeri 405, Tastyleaf 200 | 15 with 100 each | 1,500 |
+| Tolerideme | Tolerideme 4,583, Waterfall 2,029, Wingarest 288 | 16 with 100 each | 1,500 |
+| Freeish | Freeish 3,195, Blood 1,506, Deltacross 1,141, Sweetlake 502, Ganyrami 456 | 17 with 100 each | 1,500 |
+| Gandew | Gandew 3,483, Flatland 2,835, Sundeath 1,215, Old Fuhrair 664, Fuhrair 203 | 1 with 100 | 1,500 |
+
+- **About one in ten came from another region.** They keep their number from home, so their family can be found there.
+- **None in Hifuna, Endlessboil and Bahyum's castle,** which have no population on the map, and none in Cruro, whose people have no names (see [the open questions](10-open-questions.md)).
+
+## Each place's rules (Lore)
+
+People have no last names. A badge says NAME PLACE GUILD, and a family shares a guild instead of a surname. A guild costs a Sapphire, so not everybody has one.
+
+| Place | Names sound | What else changes |
+| --- | --- | --- |
+| Sanbi | Brazilian Indigenous or Indian, the most unique of all | People change their name as often as they like |
+| Tolerideme | English, always an even number of letters, often 4 or 6 | No marriage. Both parents raise the child, by law |
+| Gandew | Chinese and Japanese | Only Darfaries live there. The place is High-, Medium- (or Mid-) or Low-Gandew |
+| Freeish | Brazilian | The place is their village, rarely Freeish |
+| Blood, Deltacross, Sweetlake | Like Freeish | Blood has many Sorefaries |
+| Tastyleaf, Triangle, Endlessfog | Like Sanbi | Only humans may live in Triangle. Endlessfog is mostly Bruntos |
+| Flatland | Like Gandew and Forway | Mostly Wozefaries |
+| Waterfall | Like Tolerideme and Sanbi | |
+| Wingarest | Like Tolerideme | |
+| Sundeath | Egyptian | Marriage needs the pharaoh's approval |
+| Ganyrami | Anything | People name themselves, rarely use badges and don't talk about their past |
+| Old Fuhrair | Mixed, leaning toward Gandew | More Darfaries than humans |
+| Forway | Mixed | |
+| Cruro | No names, except through the Half-Cruro guild | |
+
+**How long people live** comes from Deovandski's Soul Energy spreadsheet, and it changes the game: humans 70 to 140 years, Wozefaries 50 to 150, Sorefaries 30 to 60, Darfaries **200 to 350**. Four generations span about a century in Sanbi and nearly four in Gandew, where one borrower can see up to nine heads of your house come and go.
+
+**Professions** are the 58 the lore already has, in its six tiers. A child often takes a parent's trade, and children of the two lowest tiers start as apprentices instead of going to school.
+
+## Character
+
+### Traits (proposed)
+
+Everyone has two, from sixteen pairs of opposites. Two thirds of the words describe characters in the lore already. A trait comes from a parent, from the trade, or by chance, about a third each.
+
+| Trait | Opposite | What it means | Trades that draw the first | Trades that draw the opposite |
+| --- | --- | --- | --- | --- |
+| generous | greedy | Gives, or counts every pearl | innkeeper, teacher | local merchant, region merchant |
+| honest | sly | Says how it is, or leaves things out | teacher, farmer | travelling merchant, local merchant |
+| hardworking | lazy | Up before the sun, or not | farmer, ore miner, blacksmith | bard, lighthouse keeper |
+| brave | cowardly | Steps forward, or finds a back door | city guard, hunter, pearl adventurer | street cleaner, tailor |
+| patient | quick-tempered | Waits it out, or snaps | fisherman, lighthouse keeper, winga tamer | city guard, butcher |
+| careful | reckless | Reads the whole contract, or signs it | ink crafter, teacher, artisan tailor | pearl adventurer, Egua rider |
+| loyal | fickle | Stays, or goes where it's better | city guard, maid | travelling merchant, bard |
+| proud | humble | Would rather starve than ask, or asks | artisan blacksmith, city guard captain | waste manager, stable hand |
+| warm | cold | Knows the whole street, or nobody | innkeeper, maid, bard | butcher, quarryman |
+| discreet | gossip | Keeps it, or tells the tavern | maid, courtroom scientist | innkeeper, street cleaner |
+| forgiving | vengeful | Lets go, or never does | teacher, wooly herder | hunter, city guard captain |
+| ambitious | content | Wants the bigger shop, or has enough | region merchant, construction manager | fisherman, wooly herder |
+| clever | gullible | Sees the catch, or walks into it | courtroom scientist, teacher | stable hand, lumberjack |
+| cheerful | gloomy | Sings at work, or sighs | bard, cheesemaker | ore miner, tanner |
+| stubborn | easily led | Never moves, or always does | quarryman, blacksmith | stable hand, fruit dryer |
+| superstitious | down-to-earth | Touches the triangle first, or doesn't | fisherman, pearl adventurer | construction manager, butcher |
+
+### Vices (proposed)
+
+About three in ten grown people have one.
+
+| Vice | Where it's at home |
+| --- | --- |
+| gambling | Old Fuhrair above all |
+| drink | Everywhere: Bread beer, Black Mead, Lambic |
+| Steen | Chewed all day, Sanbi and Freeish most |
+| Magina | Smoked, sold by Black Magina |
+| the courtesans' houses | Flatland and Forway |
+| nari gels | A new look every month, Forway |
+| fine food | Tolerideme, where nobody calls it a vice |
+| showing off | Clothes and houses they can't pay for |
+| duels | Gandew's pits, over anything |
+| get-rich plans | Each one is the last one |
+| stealing | Small things, and not from need |
+| borrowing | From one lender to pay another |
+
+### Secrets (proposed)
+
+Blackmail needs something to know. About one in ten grown people have one secret:
+
+- A child nobody knows about (names the other person)
+- A lover (names the other person)
+- A second family in another town
+- A badge that isn't theirs
+- Works for a faction
+- A debt their family doesn't know of
+- Signed away their freedom
+- Cheated their guild
+- Ran from another town's law
+- Sells banned gels
+
+### Limits for every game (proposed)
+
+- **Children have no vice, no secret and no courtesan's trade.** They get those when their race is grown, and never before 18.
+- **Sorefaries count as children all their lives** here. The lore gives them the mind of a 5-year-old.
+- **A child can be taken to make a family pay,** as Sinoi's story already has it, and nothing more happens to them. No game puts a child to work in a courtesans' house.
+
+## The family
+
+- **Each person knows their mother, father and partner.** That is enough for the whole tree, and it costs almost nothing. The games and the website stop at four generations.
+- **Nobody marries a first cousin or anyone closer.** In the samples, about 9 people in 10 can follow at least one side of the family back to a great-grandparent. The rest have family in another region.
+- **What a player does stays in their own save.** It keeps only the difference: this person was taken, that one was forgiven. Children they would have had later are then never born in that game.
+
+## Where it lives
+
+```
+Vraki Atlas: the rules, the name lists, the known people, his edits  ->  the people, one file per region  ->  every game
+```
+
+- **The rules are text he can edit,** one line per item like the factions: the names and habits of each place, the trades, the traits, the vices.
+- **A program makes the people** from the rules. The same rules always give the same people, on any computer.
+- **Once he approves a region, its people are fixed.** A changed rule would otherwise swap everybody, and a player's borrower would turn into a stranger. After that, changes are edits to single people.
+- **Known characters go in by hand,** from the lore: Sinoi, Itanema, the royal families. The program never gives them relatives or uses their full names.
+- **The games read them straight from the Atlas,** as they read the faction history today. Made-up people aren't World Lore, so they don't go through HusbandOutWorld, unless Deovandski makes one of them official.
+- **Names come from fixed lists,** a few hundred for each place. The series writes names by sound in Chinese, Japanese, Korean, Arabic, Thai and Hindi, and a list can be spelled out once. Endless made-up names could not.
+
+## On the Atlas website
+
+A **People** panel beside Factions, with the same year slider: pick a region and a year, search by name, guild or trade, filter by home, trait, vice or secret, and open somebody to see four generations and their life year by year.
+
+![The People panel sketched in the Atlas's dark colours: a list of people in the Sanbi Region in 1015 A.G. on the left, each with a trade and a home, and on the right Arabu Triangle Wet-Chimney with two traits, a vice and a family tree from grandparents to children.](img/2026-12-25-people-panel.png)
+
+A [working sketch](https://claude.ai/artifact/6SmU2gXfB6zqhvUdxeJw9M) with sample people from all four regions, a tenth of the real number, is private to Deovandski. The region's file is fetched when the panel opens, so the map loads as fast as today.
+
+## In what order
+
+1. **Rules and name lists for the Sanbi Region,** for him to read. Sinoi and Itanema live there, so both games can use it first.
+2. **Its 10,000 people, with the People panel** to look at them.
+3. **The other three regions,** once Sanbi feels right.
+4. **The games:** a borrower here gets a name, an age, a trade, a home and a family.
