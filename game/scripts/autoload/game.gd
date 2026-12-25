@@ -59,6 +59,20 @@ func open_save(state: Dictionary, catch_up := false) -> void:
 		_away(Time.get_unix_time_from_system() - left)
 
 
+## Dev Mode's: plays a test house (scripts/sim/test_houses.gd). The player's own
+## is written down first and stays as it was: a test house never takes its
+## place, saves itself or earns an achievement.
+func try_out(state: Dictionary) -> void:
+	keep()
+	state.test = true
+	speed = 1.0
+	_open(state)
+
+
+func testing() -> bool:
+	return g.get("test", false)
+
+
 func _open(state: Dictionary) -> void:
 	g = state
 	paused = bool(g.get("paused", false))
@@ -79,9 +93,9 @@ func close() -> void:
 
 
 ## Writes the running game, so closing the app loses nothing. A finished game
-## isn't kept: a game over is final.
+## isn't kept: a game over is final. Neither is a test house.
 func keep() -> void:
-	if g.is_empty():
+	if g.is_empty() or testing():
 		return
 	if g.over != "" or g.ending != "":
 		Saves.clear_now()
@@ -147,7 +161,7 @@ func _waiting(real: float) -> void:
 		return
 	if not _council_shown:
 		_council_shown = true
-		if not (g.council as Dictionary).is_empty():
+		if not (g.council as Dictionary).is_empty() and not testing():
 			Saves.save_as_new(g, true)
 		keep()
 		steward_in = STEWARD_WAITS if g.steward.on and Steward.dares(g) else -1.0
@@ -174,6 +188,8 @@ func _away(real: float) -> void:
 
 
 func _medals() -> void:
+	if testing():
+		return
 	for id: String in Saves.add_medals(Achievements.earned(g)):
 		medal.emit(id)
 

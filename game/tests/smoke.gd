@@ -16,6 +16,13 @@ func _after() -> void:
 		bad += 0 if good else 1
 	Game.close()
 	check.call(_main.screen is TitleScreen, "closing a game goes back to the title")
+	var dev := DevMenu.open(_main.screen)
+	for page: Callable in [DevMenu.endings, DevMenu.houses, DevMenu.questions]:
+		page.call(dev)
+	DevMenu.preview(dev, "exile")
+	await get_tree().process_frame
+	check.call(dev.find_children("*", "EndingScreen", true, false).size() == 1 and not Game.playing(), "Dev Mode's pages and an ending open from the title, without a house")
+	dev.close()
 	# Two days' real time away: only as far as the first council.
 	var g := House.new_game("Away", "tolerideme-farm-villages", 4)
 	Lending.lend_all(g, "tolerideme")
@@ -40,6 +47,24 @@ func _after() -> void:
 	var day := int(Game.g.day)
 	Game.open_save(Game.g, true)
 	check.call(int(Game.g.day) == day, "a device clock that went back does no harm")
+	# A test house never touches the player's own, and says how it ended.
+	Game.g.name = "Mine"
+	var medals := Saves.medals().size()
+	Game.try_out(TestHouses.build("rich"))
+	Game.keep()
+	await get_tree().process_frame
+	check.call(Game.testing() and Saves.load_now().get("name", "") == "Mine", "a test house leaves the running game alone")
+	Game.try_out(TestHouses.build("exile"))
+	Game.speed = 1000.0
+	OS.delay_msec(100)
+	for i in 5:
+		await get_tree().process_frame
+	check.call(Game.g.over == "exile" and _main.screen.find_children("*", "EndingScreen", true, false).size() == 1, "and it plays up to its ending")
+	check.call(Saves.medals().size() == medals and Saves.list().is_empty(), "without an achievement or a save")
+	Game.close()
+	Game.open_save(Saves.load_now())
+	check.call(Game.g.name == "Mine" and not Game.testing(), "and the player's own opens again")
+	Game.speed = 1.0
 	Saves.save_as_new(Game.g)
 	for i in 5:
 		OS.delay_msec(3)

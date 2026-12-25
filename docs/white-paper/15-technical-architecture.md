@@ -58,4 +58,15 @@ The game is in the website's 14 languages, translated by the AI while its Englis
 3. **Fair against shark:** two players, one each. Is fair worth it when the game is left running, and shark when it's played?
 4. **A week of short visits** on a phone: does coming back feel good?
 
-Dev Mode (in Settings) makes days pass faster, to reach a later century without waiting.
+## Dev Mode
+
+Turn it on in Settings, then press "Open Dev Mode" there or "Dev Mode" in the game's menu. It's built after Sinoi the Fisherman's.
+
+- **Days a second:** up to 365, to reach a later century without waiting.
+- **Endings and game overs:** "See it" shows an ending's screen at once. "10 days before" opens a ready-made house that gets there by itself, so the last council and the way in can be tried too.
+- **The house that's running, checked against every ending:** what each one asks for, what the house has today, and which one it would get. "Take a copy of this house to 1390" plays its last ten days.
+- **Ready-made houses:** before a council, before an heir, one signature from exile, with Forway taking nine tenths, and rich in 1039.
+- **Every question** the game can ask, to read or to answer.
+- **Every sound.**
+
+A house opened from Dev Mode is a **test house**: it never replaces the player's own, isn't saved by itself and earns no achievements. The ready-made ones are built in code from today's rules (`scripts/sim/test_houses.gd`), so they always fit the save format, and `tests/test_dev.gd` checks that each reaches the ending it's named after.

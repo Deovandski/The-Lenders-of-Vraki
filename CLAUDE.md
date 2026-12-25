@@ -42,6 +42,7 @@ In [game/](game/), laid out like Sinoi the Fisherman. [Chapter 15](docs/white-pa
 - **The game's translations** are in `game/i18n/<lang>.po`, one line per text, with the English as the key. The loop is the website's: `npm run game:i18n -- status`, then `npm run game:i18n --silent -- todo --lang ja > work.json`, fill in each `"t"`, then `npm run game:i18n -- apply work.json`. The rules under "Translations" below count here too. `--check` (CI) fails on a text that can't be collected and on a broken translation. A place HusbandOutWorld's glossary spells is never asked for. If `--check` says the font lacks a letter, run `tools/game_fonts.py`.
 - **Test it:** `npm run game:test` (about 20 seconds). After changing a number, also `npm run game:test -- --full`, which plays all 690 years three times.
 - **Look at it:** `game/tests/shots.tscn` takes a picture of every screen, on a phone and in landscape; its first lines say how.
+- **Dev Mode** (`scripts/ui/dev_menu.gd`, after Sinoi's) shows every ending and plays up to it in a test house (`scripts/sim/test_houses.gd`), which never touches the player's own. **A new ending or game over gets a test house**; `test_dev.gd` fails without one. What an ending asks for has one source, `House.needs()`.
 - **Never break a save.** A change to what's saved raises `SaveFile.VERSION` and says in SAVE_FORMAT.md how an older one is opened.
 
 ## Rules
