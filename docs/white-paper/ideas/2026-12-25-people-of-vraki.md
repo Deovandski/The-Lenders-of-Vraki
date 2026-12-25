@@ -8,6 +8,9 @@
 | 2026-12-25 | Start with the Sanbi Region: its rules and names, then its 10,000 people and a page on the Atlas | Claude | Decided | Deo picked it over all four regions at once. Sinoi and Itanema live there, and wrong rules or names show up early | [17](../17-people-of-vraki.md) |
 | 2026-12-25 | The first 10,000 people of the Sanbi Region | Claude | Decided | Deo: "Approved on Sanbi Region people" | [17](../17-people-of-vraki.md) |
 | 2026-12-25 | Follow people as they move over the years, on a map and in a list | Deo | Decided | Deo: "I assume it's not many people moving about but I believe we could" | [17](../17-people-of-vraki.md) |
+| 2026-12-25 | As many people leave the Sanbi Region as arrive | Claude | Decided | Four regions can't all gain people from each other. The first set had 15 arriving for each one who left | [17](../17-people-of-vraki.md) |
+| 2026-12-25 | Gandew people move far less, Freeish people leave more, the others are in between | Deo | Decided | Deo: "to make it livable and more grounded" | [17](../17-people-of-vraki.md) |
+| 2026-12-25 | How many move in each region: 80, 50, 45 and 8 a year inside it, 12, 8, 6 and 2 out of it | Claude | Proposed | Worked out from English and Japanese villages | [17](../17-people-of-vraki.md) |
 | 2026-12-25 | 1,500 of each region's people live in Forway, 100 in each village, and towns share the rest by population | Claude | Proposed | Forway is mixed in the lore, and lies in no single region | [17](../17-people-of-vraki.md) |
 | 2026-12-25 | A family tree of four generations | Deo | Decided | Deo: "for tracking debt for loan sharks tracking and taking actions against the family, like what happens to Itanema" | [17](../17-people-of-vraki.md) |
 | 2026-12-25 | The people live in Vraki Atlas, and its website shows them | Deo | Decided | Deo: "so that all games share that info" | [17](../17-people-of-vraki.md) |

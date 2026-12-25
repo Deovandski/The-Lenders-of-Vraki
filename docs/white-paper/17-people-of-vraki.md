@@ -51,7 +51,7 @@ Measured on samples of all four regions, about 400,000 people over the centuries
 | Freeish | Freeish 3,195, Blood 1,506, Deltacross 1,141, Sweetlake 502, Ganyrami 456 | 17 with 100 each | 1,500 |
 | Gandew | Gandew 3,483, Flatland 2,835, Sundeath 1,215, Old Fuhrair 664, Fuhrair 203 | 1 with 100 | 1,500 |
 
-- **About one in ten came from another region.** They keep their number from home, so their family can be found there.
+- **About one in twenty came from another region.** They keep their number from home, so their family can be found there.
 - **None in Hifuna, Endlessboil and Bahyum's castle,** which have no population on the map, and none in Cruro, whose people have no names (see [the open questions](10-open-questions.md)).
 
 ## Each place's rules (Lore)
@@ -175,7 +175,20 @@ The [People page](https://claude.ai/artifact/6SmU2gXfB6zqhvUdxeJw9M) with the 10
 
 Deovandski, on approving the Sanbi Region: "I believe we can track people moving around over the time?" The people already keep it: each home has the year it began, so every move says who, from where, to where and when.
 
-- **In the Sanbi Region** about 27 people out of 10,000 move in a year, and 18 in 100 live in more than one place in their life.
+- **How much each region moves:** "Gandew people move far less. Freeish people leave more. Others are in between." The numbers below are proposed, and come from [what medieval people did](research/2026-12-25-people-of-vraki.md#how-much-people-moved-in-history).
+
+| Region | Move inside it, a year | Leave it, a year | Arrive, a year |
+| --- | --- | --- | --- |
+| Freeish | 80 | 12 | 8 |
+| Sanbi | 50 | 8 | 8 |
+| Tolerideme | 45 | 6 | 9 |
+| Gandew | 8 | 2 | 3 |
+
+Each number is people out of the 10,000 alive. What leaves one region arrives in another, so nobody comes from nowhere.
+
+- **Who moves:** young people without a partner most, then young families, and old people hardly ever. Children go with their parents. Many move for work and take up a new trade.
+- **Where to:** near and big places most. A village by Sanbi swaps about 2 in 100 people a year, and Triangle, far to the south, 3 in 1,000.
+- **In a life:** 38 in 100 people who reach 60 have lived in more than one place.
 - **The People page has a Moves side:** a small map with a thicker line where more people went, how many came to and left each place in the last 5, 25 or 100 years, and the list of who it was.
 - **A game gets it for free,** so a borrower who moves away can still be found.
 
