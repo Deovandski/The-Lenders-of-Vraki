@@ -116,6 +116,7 @@ func _ready() -> void:
 			_main.screen.show_town(t.id)
 			await _shot("town-closed")
 			break
+	await _rivals()
 	await _adventurers()
 	for p in ["house", "forway", "book"]:
 		_main.screen.show_tab(p)
@@ -133,6 +134,9 @@ func _ready() -> void:
 		if p == "worth":   # what a finger on a graph shows
 			_main.screen._stats._cards[0].chart._look(20)
 			await _shot("stats-look")
+		elif p == "anger":   # who is biggest stands lower on the page
+			(_main.screen._stats.find_children("*", "ScrollContainer", true, false)[-1] as ScrollContainer).scroll_vertical = 700
+			await _shot("stats-rivals")
 	_main.screen.show_stats(false)
 	Check.play(Game.g, VrakiDate.start_of(745) - 1)
 	Sim.step(Game.g)
@@ -278,6 +282,54 @@ func _made_up(id: String) -> void:
 		else:
 			t.add_message(item.en, item.t[0])
 	Words.show_translation(t)
+
+
+## The other loan sharks: their page, on the map and in a town.
+func _rivals() -> void:
+	var g := Game.g
+	var here := Rivals.alive(g)
+	var near: String = here[0]
+	for id: String in here:
+		if not Rivals.shared(g, id).is_empty():
+			near = id
+	Rivals.remember(g, here[-1], "gift")
+	Rivals.remember(g, near, "trouble")
+	Rivals.remember(g, near, "told")
+	var town: String = Rivals.shared(g, near)[0] if not Rivals.shared(g, near).is_empty() else g.towns.keys()[0]
+	Rivals.of(g).trouble[town] = {"k": "bard", "from": near, "until": int(g.day) + 300}
+	Rivals.take_shop(g, town, 0, 200, near)
+	Game.changed.emit()
+	for id: String in [near, here[-1]]:
+		_main.screen.show_rival(id)
+		await _shot("rivals-" + id)
+	var list: ScrollContainer = _main.screen._panel.get_node("rivals")
+	Fold.open_all(["rivals-gone", "rivals-how"])
+	_main.screen._pages.rivals.rebuild()
+	for i in 3:
+		await _wait(2)
+		list.scroll_vertical = (i + 1) * 900
+		await _shot("rivals-down-%d" % i)
+	_main.screen._pages.rivals._pick_trouble(near)
+	await _shot("rivals-trouble")
+	for m in _main.find_children("*", "Modal", true, false):
+		m.close()
+	_main.screen._pages.rivals._ask_tell(near)
+	await _shot("rivals-tell")
+	for m in _main.find_children("*", "Modal", true, false):
+		m.close()
+	_main.screen.show_rival(Rivals.factions_near(g).keys()[0])
+	await _shot("rivals-faction")
+	_main.screen.show_town(town)
+	_main.screen._pages.town.press(0)
+	await _shot("rivals-town")
+	_main.screen.show_tab("map")
+	var home := Vraki.town(Rivals.shark(near).home)
+	await _zoomed("rivals-map", func(map: MapView) -> void: map.look(Vector2(home.x, home.y), 0.6))
+	_main.screen.map.show_overlay("rivals")
+	await _zoomed("rivals-map-lines", func(map: MapView) -> void: map.look(Vector2(2000, 1000), 0.0))
+	await _zoomed("rivals-map-near", func(map: MapView) -> void: map.look(Vector2(home.x, home.y), 0.5))
+	_main.screen.map.show_overlay("none")
+	await _zoomed("rivals-map-in", func(map: MapView) -> void: map.fly_to(town))
 
 
 ## A look at the map, once what's on it has arrived.

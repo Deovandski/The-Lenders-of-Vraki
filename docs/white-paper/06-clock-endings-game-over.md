@@ -1,6 +1,6 @@
 # 06 — Clock, endings and game over
 
-Recorded December 24, 2026. The clock, how endings treat the lore, and what a game over means are decided. The four endings and the ways to lose are proposals.
+Recorded December 24, 2026. The clock, how endings treat the lore, and what a game over means are decided. The endings and the ways to lose are proposals.
 
 ## The clock (decided)
 
@@ -36,6 +36,7 @@ At full speed, eight hours away would pass about 79 years. So:
 - **You set the leaning once,** from fair to shark, and can take the seat back at any time.
 - **The steward earns less than you would,** so your own decisions stay worth making.
 - **The steward never gambles the house.** If a choice could end the game, the clock stops and waits for you.
+- **The steward sees exile coming.** Once two of the four signatures are there and a region is close to the next one, Forway gets a gift at once, without waiting for the council.
 - **A short report** says what was decided and why.
 - **Stewards for single towns, a queue and a direction to leave running (the last two decided)** are in [chapter 16](16-depth-and-stewards.md).
 
@@ -60,12 +61,16 @@ Deovandski: "Unlike other [grinders]/clickers where there's no ending, I do want
 | **Never noticed** (neutral) | An office in every region and a clean record | Everyone owes you, and nobody has noticed |
 | **Forway owes you** (shark) | Forway's debt to you is bigger than its bill | By 1390 a handful of people own most of Forway in every ending. In this one, you're one of them |
 | **One nation** (hidden) | Backed by the Black Sapphires to the end | The kingdoms still stand, but the plan is better funded than ever |
+| **The last lender** | No rival shark left, and 8 offices ([19](19-rivals.md)) | The trade is yours for one winter. In spring a new sign goes up across the street |
+| **A table for lenders** | Three rival sharks who are friends, and 8 offices ([19](19-rivals.md)) | Once a year the lenders eat together, and argue about letting you pay |
 
 Reach 1390 without any of these and the guild simply survives.
 
 **The ending can point at the corrosion.** Deovandski has an idea for the lore close to the 2000s A.G., long after this game: Forway corrodes, very few people hold too much money, and the Prosperity Treaty is re-established. The endings can hint at it: by 1390 too few people already own too much, whichever ending you get. The corrosion comes whichever way you played.
 
-**Every ending leaves the world in the same state (decided).** The years after 1039 are official lore, and four different endings can't all be true. So an ending changes what became of your house, never the world.
+**The player bends the story on the way there (decided, December 26).** Deovandski: "It will drift from the story, so to speak, but because we can have multiple endings, the user has that impact on the story, which is an essential thing." How far is proposed in [chapter 19](19-rivals.md).
+
+**Every ending leaves the world in the same state (decided).** The years after 1039 are official lore, and different endings can't all be true. So an ending changes what became of your house, never the world.
 
 ## Game over (decided that it exists, and that it's final)
 

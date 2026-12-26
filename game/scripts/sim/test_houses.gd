@@ -36,6 +36,16 @@ static func build(id: String) -> Dictionary:
 			g.standing = 70.0
 			for t: Dictionary in g.towns.values():
 				t.loyalty = 0.9
+		"last-lender":
+			g = _house("sundeaths-pharaoh", end, _towns(10))
+			for rival: String in Rivals.alive(g):
+				Rivals.of(g).gone[rival] = {"d": g.day, "how": "ruined"}
+			Rivals.dirty()
+		"the-table":
+			g = _house("sundeaths-pharaoh", end, _towns(10))
+			for rival: String in Rivals.alive(g):
+				for i in 5:
+					Rivals.remember(g, rival, "gift")
 		"never-noticed":
 			g = _house("sundeaths-pharaoh", end, _towns(12))
 		"survived":
@@ -107,6 +117,10 @@ static func at_the_end(from: Dictionary) -> Dictionary:
 	g.yearly = ""
 	for m: Dictionary in g.mods:
 		m.until = int(m.until) + skipped
+	# What the rivals think of the house is weighed as it is today, too.
+	for m: Dictionary in Rivals.of(g).past:
+		m.d = int(m.d) + skipped
+	Rivals.of(g).trouble.clear()
 	for t: Dictionary in g.towns.values():
 		t.next = int(g.day) + 1
 		t.since = int(t.since) + skipped

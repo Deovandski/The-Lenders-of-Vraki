@@ -118,6 +118,10 @@ static func need_words(n: Dictionary) -> String:
 		"standing_over":
 			# i18n: The family's name runs from -100 (a shark) to 100 (fair)
 			return Words.say("The family name is at {want} or more. Now: {have}.", {"want": int(n.want), "have": "%.1f" % n.have})
+		"no_rivals_left":
+			return Words.say("Rival sharks still lending: {have}. There must be none.", n)
+		"rival_friends":
+			return Words.say("Rival sharks who are friends: {have} of {want}.", n)
 		"min_towns":
 			return Words.say("Offices: {have} of {want}.", n)
 		"thriving_share":

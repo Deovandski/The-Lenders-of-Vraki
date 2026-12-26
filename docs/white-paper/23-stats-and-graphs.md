@@ -19,7 +19,7 @@ Everything below is how Claude did it, so it's **proposed**.
 | **Money** | Where does it come from, and who takes it? | Of every ball that came in, who got it; money in by terms; money out by who it went to; both as lists; what each region earned |
 | **Loans** | Is the lending any good? | How every loan stands today, the return in a year, late money, paid on the day or not, what became of the late ones, money that never came back |
 | **Towns** | Which town is worth it, and which is in danger? | Every town in order (by last year, ever, lent out, debt or trust), a map of trust and debt with a dot for each town, both over time |
-| **Anger** | Who is coming for you? | Each region's ire in colours over time, the name from shark to fair, what Forway got, raids and closed towns |
+| **Anger** | Who is coming for you? | Each region's ire in colours over time, who is biggest (you and the five biggest [rivals](19-rivals.md)), the name from shark to fair, what Forway got, raids and closed towns |
 | **Family** | How did each heir do? | What was earned under every head of the family, offices, borrowers, what the name is worth |
 
 - **Three spans:** the last 5 years by month, the last 60 by year, and all of it by five years. A young house sees only the ones it has.
@@ -48,7 +48,6 @@ Everything below is how Claude did it, so it's **proposed**.
 
 - **Money kept with Forway** and **influence at the courts** have their graphs, which show up once there is something in them.
 - **Adventurers** have names in the books for what they borrow, bring back and lose.
-- **Rival sharks:** who is biggest, over time, comes with the rivals themselves.
 - **Stewards:** what each one costs and brings in, once there are several.
 
 ## Only an idea

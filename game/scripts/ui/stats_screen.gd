@@ -522,6 +522,17 @@ func _anger() -> void:
 		return {} if lines.is_empty() else {"form": "heat", "days": r.day, "every": r.every, "lines": lines, "heat": MapView.ire_color})
 	_graph("scales", Words.say("The name"), Words.say("What the house is known as: up is fair, down is a shark. It decides who will back the next heir."), func(r: Dictionary) -> Dictionary:
 		return _over_time(r, "points", [_line(Words.say("The name"), Ui.GOLD, Ledger.line(r, "standing"), true)], {"low": -100.0, "most": 100.0}))
+	_graph("fin", Words.say("Who is biggest"), Words.say("What you have out on loan, in gold, and the five biggest of the other lenders."), func(r: Dictionary) -> Dictionary:
+		var most := func(name: String) -> float: return float(Ledger.line(r, name).max())
+		var others := Ledger.starting(r, "rival:").filter(func(name: String) -> bool: return most.call(name) > 0.0)
+		others.sort_custom(func(a: String, b: String) -> bool: return most.call(a) > most.call(b) if most.call(a) != most.call(b) else a < b)
+		if others.is_empty():
+			return {}
+		var lines: Array = [_line(Words.say("Your house"), Ui.GOLD, Ledger.line(r, "lent"))]
+		for name: String in others.slice(0, 5):
+			var id := name.trim_prefix("rival:")
+			lines.append(_line(Rivals.name_of(id), Rivals.color(id), Ledger.line(r, name)))
+		return _over_time(r, "money", lines))
 	_graph("flag", Words.say("Influence"), Words.say("How much say the house has with Forway and at each court, from 0 to 100."), func(r: Dictionary) -> Dictionary:
 		var courts := Ledger.starting(r, "influence:")
 		courts.sort()

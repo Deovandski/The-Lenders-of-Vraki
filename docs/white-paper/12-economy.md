@@ -8,7 +8,7 @@ Drafted December 24, 2026, with the first playable version. **All proposed** unl
 - **Fair** borrowers take bigger loans, nearly always pay, and bring the money themselves. The town comes to trust you, and trust makes loans bigger.
 - **Neutral and shark** loans have to be collected: a tap, or a clerk who keeps a small wage.
 - **A late loan** gives four choices. Sell another month for a fifth of the debt, then two, three and four fifths (Lore). Knock on the door. Take the shop, where belongings count at half their worth (Lore). Or forgive it.
-- A rival lender buys loans left late too long, and that shop is theirs for a year.
+- A rival shark buys loans left late too long, and that shop is theirs for a year. A friend pays the whole loan, an enemy a quarter of it ([19](19-rivals.md)).
 
 - **The borrower is somebody** ([17](17-people-of-vraki.md)): a name, a trade and a family. A family you forgave misses the day less often (0.6 times as often), and one whose shop you took more often (1.5 times). The numbers are in [game/data/borrowers.json](../../game/data/borrowers.json).
 

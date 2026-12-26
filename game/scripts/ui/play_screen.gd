@@ -3,9 +3,9 @@ extends Control
 ## The game itself: the map, one page beside it (or over it, on an upright
 ## phone), the line of money on top and the pages' names at the bottom.
 
-const TABS := ["map", "town", "house", "forway", "book"]
+const TABS := ["map", "town", "house", "rivals", "forway", "book"]
 ## The sign over a tab's name.
-const TAB_SIGNS := {"map": "pin", "town": "office", "house": "crown", "forway": "tower", "book": "book"}
+const TAB_SIGNS := {"map": "pin", "town": "office", "house": "crown", "rivals": "fin", "forway": "tower", "book": "book"}
 const TOP := 58.0
 const BOTTOM := 54.0
 const SIDE := 372.0
@@ -42,6 +42,7 @@ func _ready() -> void:
 		show_town(id))
 	map.traveller_picked.connect(func(_n: int) -> void: _show_adventurers())
 	map.shop_picked.connect(_press_shop)
+	map.rival_picked.connect(show_rival)
 	map.chosen_shop = func() -> int: return _pages.town.shop()
 	_panel.add_theme_stylebox_override("panel", Ui.box(Ui.ROOM, 0, Ui.EDGE, 0, 12))
 	add_child(_panel)
@@ -75,6 +76,8 @@ static func tab_name(id: String) -> String:
 		"town": return Words.say("Town")
 		# i18n: The family's house: a page about the player's own family of lenders
 		"house": return Words.say("House")
+		# i18n: The other loan sharks, a page about them
+		"rivals": return Words.say("Rivals")
 		"forway": return Words.named("Forway")
 		# i18n: The book of days, with the news and the question of the year
 		"book": return Words.say("Book")
@@ -87,13 +90,16 @@ func _make_pages() -> void:
 	town.popped.connect(map.pop)
 	town.on_map.connect(func(id: String) -> void:
 		Sound.play("page")
-		if not _wide:
-			show_tab("map")
-		map.fly_to(id))
+		_see_town(id))
 	var house := HouseSheet.new()
 	house.open_medals.connect(func() -> void: Menus.medals(self))
 	house.open_stats.connect(func() -> void: show_stats())
-	for p: Array in [["town", town], ["house", house], ["forway", ForwaySheet.new()], ["book", BookSheet.new()]]:
+	var rivals := RivalsSheet.new()
+	rivals.go_to.connect(func(id: String) -> void:
+		Sound.play("page")
+		_see_town(id))
+	town.on_rival.connect(show_rival)
+	for p: Array in [["town", town], ["house", house], ["rivals", rivals], ["forway", ForwaySheet.new()], ["book", BookSheet.new()]]:
 		_pages[p[0]] = p[1]
 		var s := Ui.scroll(p[1])
 		s.name = p[0]
@@ -241,7 +247,7 @@ func _make_over_map() -> void:
 	add_child(_over_map)
 	_over_map.add_theme_constant_override("separation", 6)
 	# i18n: Ire is how angry people are with the lender, from 0 to 100
-	for o: Array in [["ire", Words.say("Ire")], ["factions", Words.say("Factions")]]:
+	for o: Array in [["ire", Words.say("Ire")], ["factions", Words.say("Factions")], ["rivals", Words.say("Rivals")]]:
 		var b := Ui.button(o[1], func() -> void:
 			map.show_overlay("none" if map.overlay == o[0] else o[0])
 			refresh(), Color(Ui.NIGHT, 0.85))
@@ -328,6 +334,21 @@ func _press_shop(id: String, shop: int) -> void:
 		show_tab("town")
 	if decide:
 		map.bring(id, shop)
+
+
+## A town on the map itself, whatever page was open.
+func _see_town(id: String) -> void:
+	if not _wide:
+		show_tab("map")
+	map.fly_to(id)
+
+
+## Somebody's face was pressed: their page.
+func show_rival(id: String) -> void:
+	Sound.play("page")
+	_pages.rivals.choose(id)
+	(_panel.get_node("rivals") as ScrollContainer).scroll_vertical = 0
+	show_tab("rivals")
 
 
 func _collect_everywhere() -> void:

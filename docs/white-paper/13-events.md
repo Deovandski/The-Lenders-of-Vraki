@@ -8,7 +8,7 @@ Drafted December 24, 2026, with the first playable version. **All proposed**, an
 | Every five years | The council. The clock stops: Forway's bill, an optional gift for the right desk, and one bigger question. The first, in 705, is about Forway taking over essential goods (Lore) | `councils.json` (12) |
 | Every thirty years | The heir: a tradition out of three, and a new backer | `traditions.json` (12) |
 | When a faction's history says so | News of what happened that year, from Vraki Atlas's approved events | gathered |
-| Any month | A raid where ire is high, a loan bought by a rival, a backer's own surprise | `forway.json`, `backer_effects.json` |
+| Any month | A raid where ire is high, a loan bought by a rival, a backer's own surprise, or something a rival or a faction does for or against you ([19](19-rivals.md)) | `forway.json`, `backer_effects.json`, `rivals.json` |
 
 ## Losing
 
@@ -18,7 +18,7 @@ Drafted December 24, 2026, with the first playable version. **All proposed**, an
 
 ## The end
 
-In 1390 the first ending that fits is the one you get (`endings.json`): One nation (only with the Black Sapphires behind you), Forway owes you, The trusted house, Never noticed. **Still here** is for when none of the four fits, so the last council never ends on nothing.
+In 1390 the first ending that fits is the one you get (`endings.json`): One nation (only with the Black Sapphires behind you), Forway owes you, The last lender, A table for lenders, The trusted house, Never noticed. **Still here** is for when none of them fits, so the last council never ends on nothing.
 
 ## The steward
 

@@ -8,6 +8,8 @@ extends Sheet
 signal go_to(town: String)
 ## "See it on the map": the map glides into the town.
 signal on_map(town: String)
+## Somebody's face was pressed.
+signal on_rival(id: String)
 ## Money that comes out of a shop, or a word about it, to show over the shop.
 signal popped(town: String, shop: int, text: String, color: Color)
 
@@ -39,7 +41,7 @@ func shape() -> Variant:
 	var t: Dictionary = Game.g.towns.get(town, {})
 	if t.is_empty():
 		return [town, Lending.can_open(Game.g, town)]
-	return [town, t.terms, t.clerk, Effects.town(Game.g, town).map(func(e: Dictionary) -> String: return e.kind), VrakiDate.year(int(Game.g.day)), _shop, (t.shops as Array).size(), t.shops[_shop].s if _shop >= 0 and _shop < t.shops.size() else "", BorrowerCard.shape(t.shops[_shop]) if _shop >= 0 and _shop < t.shops.size() else [], int(t.level) >= int(Vraki.town(town).levels), Game.g.backer, StewardCard.shape(Game.g, town)]
+	return [town, t.terms, t.clerk, Effects.town(Game.g, town).map(func(e: Dictionary) -> String: return e.kind), VrakiDate.year(int(Game.g.day)), _shop, (t.shops as Array).size(), t.shops[_shop].s if _shop >= 0 and _shop < t.shops.size() else "", BorrowerCard.shape(t.shops[_shop]) if _shop >= 0 and _shop < t.shops.size() else [], int(t.level) >= int(Vraki.town(town).levels), Game.g.backer, Rivals.in_town(Game.g, town).map(func(id: String) -> String: return id + Rivals.stance(Game.g, id)), StewardCard.shape(Game.g, town)]
 
 
 func build() -> void:
@@ -62,9 +64,11 @@ func build() -> void:
 		chips.append({"kind": "borrowers", "small": true, "value": Words.say("{n} of {all}", {"n": (g.towns[town].shops as Array).size(), "all": int(place.borrowers)})})
 	add_child(Chip.rows(chips + Effects.town(g, town)))
 	if open:
+		_trouble()
 		_office()
 	else:
 		_not_open()
+	_rivals()
 	_who()
 	_history()
 	_words()
@@ -308,9 +312,14 @@ func _shop_card() -> void:
 		"shut":
 			add_child(Ui.card([Chip.rows([{"kind": "shut", "until": int(s.d)}])]))
 		"rival":
-			var who := Backers.rival(g, VrakiDate.year(int(g.day)))
-			var name_ := Backers.name_of(who.id) if not who.is_empty() else Words.say("Another lender")
-			add_child(Ui.card(BorrowerCard.head(town, i) + [Chip.rows([{"icon": "flag", "name": name_, "tone": "rival", "about": Words.of(who.get("lore", ""))}, {"kind": "rival-has-it", "until": int(s.d)}])], Ui.RAISED, Ui.RIVAL))
+			var who := str(s.get("w", ""))
+			var chip := {"icon": "flag", "name": Rivals.name_of(who), "tone": "rival", "about": Words.of(Rivals.shark(who).get("about", ""))}
+			var row := Ui.row([Chip.rows([chip, {"kind": "rival-has-it", "until": int(s.d)}])], 10)
+			if Rivals.is_shark(who):
+				var face := RivalFace.of(who, 48.0, func() -> void: on_rival.emit(who))
+				row.add_child(face)
+				row.move_child(face, 0)
+			add_child(Ui.card(BorrowerCard.head(town, i) + [row], Ui.RAISED, Ui.RIVAL))
 
 
 ## What a borrower's loan is like today. A card about a borrower starts with
@@ -390,11 +399,51 @@ func _deal(i: int, what: Callable) -> void:
 	rebuild()
 
 
+# ---------------------------------------------------------------- the rivals here
+
+## Who else lends here, with their faces.
+func _rivals() -> void:
+	var here := Rivals.in_town(Game.g, town)
+	if here.is_empty():
+		return
+	var row := HFlowContainer.new()
+	row.add_theme_constant_override("h_separation", 10)
+	for id: String in here:
+		var name_ := Ui.label(Rivals.name_of(id), 12)
+		name_.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		var face := RivalFace.of(id, 48.0, func() -> void: on_rival.emit(id))
+		face.size_flags_horizontal = SIZE_SHRINK_CENTER
+		row.add_child(Ui.column([face, name_], 2))
+	add_child(Ui.column([Ui.text(Words.say("Who else lends here"), 13, Ui.DIM), row], 5))
+
+
+## Somebody was sent to sit in this office.
+func _trouble() -> void:
+	var sits := Rivals.trouble_in(Game.g, town)
+	if sits.is_empty():
+		return
+	var about := Rivals.trouble(sits.k)
+	var from: String = sits.from
+	var here := town
+	var go := buy(func() -> String: return Words.say("Pay them to go"), func() -> float: return Rivals.price(Game.g, "pay_off"), func() -> void:
+		Rivals.pay_off(Game.g, here)
+		Sound.play("paid")
+		, Ui.RAISED, "leave")
+	var back := buy(func() -> String: return Words.say("Send them back"), func() -> float: return Rivals.price(Game.g, "send_back"), func() -> void:
+		if Rivals.send_back(Game.g, here):
+			Sound.play("knock")
+			Toasts.say(Words.say("Returned to {who}, with your regards", {"who": Rivals.name_of(from)}), Ui.GOLD), Color("5b3b6e"), "again")
+	add_child(Ui.card([
+		Ui.row([RivalFace.of(from, 48.0, func() -> void: on_rival.emit(from)), Ui.column([Ui.text(Words.of(about.name), 16, Ui.INK_LIGHT, "bold"), Ui.text(Words.of(about.about), 13)], 2)], 10),
+		Chip.rows(Effects.of_mods(about.mods, {"until": int(sits.until)})),
+		Ui.row([go, back], 6)], Ui.RAISED, Ui.BAD))
+
+
 # ---------------------------------------------------------------- whose ground
 
 func _who() -> void:
 	var year := VrakiDate.year(int(Game.g.day))
-	var here := Vraki.factions_in(town, year)
+	var here := Rivals.factions_in(Game.g, town)
 	if here.is_empty():
 		return
 	# i18n: How strong a faction is in a town: it's there, it's strong, or it runs the town
