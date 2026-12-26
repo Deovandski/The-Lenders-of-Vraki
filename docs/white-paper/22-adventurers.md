@@ -31,6 +31,8 @@ How all of it works is proposed.
 | Harder terms, a quest that brought nothing, and who they are: greedy, sly, fickle, gambling, get-rich plans | How dangerous the road is (the map's own levels), and who they are: reckless, brave, duels, drink |
 | Less: honest, loyal, or somebody who paid you before | Less: careful, patient, cowardly |
 
+The page shows the traits that matter. A vice counts in the chance too, but isn't shown: that waits for [chapter 18](18-stories-vices-blackmail.md)'s questions.
+
 ## Somebody is missing (proposed)
 
 You post a quest at the embassy. The notices and their prices are the lore's. The reward is a share of the debt, and is only paid when they're found.

@@ -85,13 +85,14 @@ static func rank_chip(id: String) -> Chip:
 	return Chip.of({"icon": "star", "name": Words.of(r.get("name", "")), "color": Balls.COLORS.get(id, Ui.PAPER), "about": Words.of(r.get("does", ""))})
 
 
-## What they're like, when it matters for a loan.
+## What they're like, when it matters for a loan. A vice counts too, but isn't
+## shown: that waits for chapter 18's questions.
 static func nature_chips(e: Dictionary) -> Array:
 	var all := People.of(e.region) if int(e.who) >= 0 else null
 	if all == null:
 		return []
 	var out: Array = []
-	for t: String in all.traits(int(e.who)) + [all.vice(int(e.who), VrakiDate.year(int(Game.g.day)))]:
+	for t: String in all.traits(int(e.who)):
 		var n: Array = Adventurers.rules().nature.get(t, [])
 		if n.is_empty():
 			continue
