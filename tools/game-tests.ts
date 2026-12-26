@@ -23,6 +23,7 @@ const years = (leaning: string, until?: number): Test => ({
 const all: Test[] = [
   ...['world', 'lending', 'house', 'saves', 'sounds', 'words', 'links', 'dev', 'chips', 'ledger', 'rivals'].map(unit),
   { name: 'smoke', run: ['res://tests/smoke.tscn'], says: 'SMOKE OK', minutes: 3 },
+  { name: 'map', run: ['res://tests/map.tscn', '--fixed-fps', '60'], says: 'MAP OK', minutes: 3 },
   { name: 'screens of Dev Mode', run: ['res://tests/dev_screens.tscn'], says: 'DEV SCREENS OK', minutes: 3 },
   ...['fair', 'neutral', 'shark'].map((l) => years(l, args.includes('--full') ? undefined : 760)),
 ];

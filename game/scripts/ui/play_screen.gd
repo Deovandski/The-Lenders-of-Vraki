@@ -9,6 +9,8 @@ const TAB_SIGNS := {"map": "pin", "town": "office", "house": "crown", "forway": 
 const TOP := 58.0
 const BOTTOM := 54.0
 const SIDE := 372.0
+## How much of an upright screen the map keeps above a town's page.
+const MAP_ABOVE := 0.46
 
 var tab := "map"
 var map := MapView.new()
@@ -17,6 +19,7 @@ var _panel := PanelContainer.new()
 var _tabs := HBoxContainer.new()
 var _top := PanelContainer.new()
 var _over_map := HBoxContainer.new()
+var _zoom := VBoxContainer.new()
 ## What is at work on the house, over the top of the map.
 var _at_work := HFlowContainer.new()
 var _shown: Array = []
@@ -36,10 +39,13 @@ func _ready() -> void:
 	map.picked.connect(func(id: String) -> void:
 		Sound.play("page")
 		show_town(id))
+	map.shop_picked.connect(_press_shop)
+	map.chosen_shop = func() -> int: return _pages.town.shop()
 	_panel.add_theme_stylebox_override("panel", Ui.box(Ui.ROOM, 0, Ui.EDGE, 0, 12))
 	add_child(_panel)
 	_make_pages()
 	_make_over_map()
+	_make_zoom()
 	_make_top()
 	_make_tabs()
 	resized.connect(_fit)
@@ -53,8 +59,8 @@ func _ready() -> void:
 	_pages.town.show_town(home)
 	show_tab("town" if _wide else "map")
 	_fit()
-	map.look(Vector2(Vraki.town(home).x, Vraki.town(home).y), 0.55)
-	map.go_to(home, 0.55)
+	# A house starts in its first town. The world is what's around it.
+	map.enter(home)
 	refresh()
 	if House.waiting(Game.g):
 		show_waiting()
@@ -76,6 +82,12 @@ static func tab_name(id: String) -> String:
 func _make_pages() -> void:
 	var town := TownSheet.new()
 	town.go_to.connect(show_town)
+	town.popped.connect(map.pop)
+	town.on_map.connect(func(id: String) -> void:
+		Sound.play("page")
+		if not _wide:
+			show_tab("map")
+		map.fly_to(id))
 	var house := HouseSheet.new()
 	house.open_medals.connect(func() -> void: Menus.medals(self))
 	for p: Array in [["town", town], ["house", house], ["forway", ForwaySheet.new()], ["book", BookSheet.new()]]:
@@ -256,6 +268,27 @@ func _make_over_map() -> void:
 			_ticker.text = News.words(news[-1]))
 
 
+func _make_zoom() -> void:
+	add_child(_zoom)
+	_zoom.add_theme_constant_override("separation", 6)
+	for closer: bool in [true, false]:
+		_zoom.add_child(Glyph.button("plus" if closer else "minus", Words.say("Closer") if closer else Words.say("Further away"), func() -> void: map.step(closer), Color(Ui.NIGHT, 0.85)))
+
+
+## A shop pressed on the map itself: lend and collect right there, and open
+## the town's page only when there's something to decide.
+func _press_shop(id: String, shop: int) -> void:
+	_pages.town.show_town(id)
+	# What was open before the page was put away is forgotten.
+	if tab != "town":
+		_pages.town.forget_shop()
+	var decide: bool = _pages.town.press(shop)
+	if decide:
+		(_panel.get_node("town") as ScrollContainer).scroll_vertical = 0
+	if decide or _wide:
+		show_tab("town")
+
+
 func _collect_everywhere() -> void:
 	var before := float(Game.g.money)
 	Game.act(func() -> void:
@@ -286,13 +319,16 @@ func _fit() -> void:
 		Ui.put(_panel, Vector2(beside, TOP), Vector2(side, h))
 		Ui.put(_tabs, Vector2(beside, size.y - BOTTOM), Vector2(side, BOTTOM))
 	else:
-		Ui.put(map, Vector2(0, TOP), Vector2(size.x, h))
-		Ui.put(_panel, Vector2(0, TOP), Vector2(size.x, h))
+		# A town's page lies under the map, where the town itself is.
+		var above := roundf(h * MAP_ABOVE) if tab == "town" else 0.0
+		Ui.put(map, Vector2(0, TOP), Vector2(size.x, above if above > 0.0 else h))
+		Ui.put(_panel, Vector2(0, TOP + above), Vector2(size.x, h - above))
 		Ui.put(_tabs, Vector2(0, size.y - BOTTOM), Vector2(size.x, BOTTOM))
 	Ui.put(_ticker, Vector2(map.position.x, map.position.y + map.size.y - 26), Vector2(map.size.x, 26))
 	# The right edge of the map stays free.
 	Ui.put(_at_work, Vector2(map.position.x + (60.0 if is_layout_rtl() else 8.0), map.position.y + 8), Vector2(map.size.x - 68, 0))
 	Ui.put(_over_map, Vector2(map.position.x + 8, _ticker.position.y - Ui.TAP - 8), Vector2(map.size.x - 16, Ui.TAP))
+	Ui.put(_zoom, Vector2(map.position.x + map.size.x - Ui.TAP - 8, _over_map.position.y - Ui.TAP * 2 - 14), Vector2(Ui.TAP, Ui.TAP * 2 + 6))
 
 
 func show_tab(id: String) -> void:
@@ -303,6 +339,7 @@ func show_tab(id: String) -> void:
 	_panel.visible = _wide or id != "map"
 	_over_map.visible = _wide or id == "map"
 	_ticker.visible = _over_map.visible
+	_zoom.visible = _over_map.visible
 	_at_work.visible = _over_map.visible
 	for p: String in _pages:
 		var page: Control = _panel.get_node(p)
@@ -316,13 +353,18 @@ func show_tab(id: String) -> void:
 		(both.get_child(0) as Glyph).color = color
 		(both.get_child(1) as Label).add_theme_color_override("font_color", color)
 	map.chosen = _pages.town.town if id == "town" else ""
+	if not _wide:
+		_fit()
 
 
 func show_town(id: String) -> void:
 	_pages.town.show_town(id)
 	(_panel.get_node("town") as ScrollContainer).scroll_vertical = 0
 	show_tab("town")
-	map.go_to(id)
+	if Game.g.towns.has(id):
+		map.fly_to(id)
+	else:
+		map.go_to(id)
 
 
 func refresh() -> void:

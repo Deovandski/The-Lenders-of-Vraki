@@ -6,15 +6,25 @@ extends Control
 ##
 ## Over it lie the pins, drawn at the screen's own size, and one overlay at a
 ## time: how angry each region is, or whose ground it is this year.
+##
+## Zooming in, the towns come into view as they look from above, and closest
+## the office and the shops stand in them and can be tapped (TownLayer). The
+## pins are for everything further out.
 
 signal picked(town: String)
+signal shop_picked(town: String, shop: int)
 
 const OVERLAYS := ["none", "ire", "factions"]
+## How close the map itself goes. Where a town is on the screen, it goes as
+## close as the town's picture allows.
 const NEAREST_ZOOM := 1.6
+const FLIGHT := 0.55
 const REACH := 30.0
 
 var overlay := "none"
 var chosen := ""
+## Asks which shop of the chosen town the page is about, or -1.
+var chosen_shop := func() -> int: return -1
 ## How much of the view a panel covers on the right and at the bottom.
 var covered := Vector2.ZERO
 
@@ -24,6 +34,9 @@ var _at := Vector2.ZERO   # the world point in the middle of the view
 var _ground := Control.new()
 var _zones := TextureRect.new()
 var _pins := Control.new()
+var _towns := TownLayer.new()
+var _flight := {}         # {at, k, to_at, to_k, t}
+var _pops: Array = []     # {town, shop, text, t, color}
 var _touches := {}
 var _drag := Vector2.INF
 var _moved := 0.0
@@ -41,6 +54,7 @@ func _ready() -> void:
 	var picture := TextureRect.new()
 	picture.texture = load("res://world/map.webp")
 	_fill(picture)
+	_ground.add_child(_towns)
 	picture.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS
 	_zones.texture = load("res://world/zones.png")
 	_fill(_zones)
@@ -77,19 +91,132 @@ func least_zoom() -> float:
 
 
 func look(at: Vector2, zoom: float) -> void:
-	_k = clampf(zoom, least_zoom(), NEAREST_ZOOM)
+	_k = clampf(zoom, least_zoom(), maxf(nearest_zoom(at), minf(_k, zoom)))
 	var half := size / 2.0 / _k
 	# A panel over the map lets the edge come further in.
 	_at = at.clamp(half, _world - half + covered / _k)
 	_ground.scale = Vector2(_k, _k)
 	_ground.position = size / 2.0 - _at * _k
+	_towns.look(Rect2(_at - half, half * 2.0), _k)
 	_pins.queue_redraw()
 
 
+## How close one can get here: closer where a town can be seen.
+func nearest_zoom(at: Vector2) -> float:
+	var most := NEAREST_ZOOM
+	var half := size / 2.0 / maxf(_k, 0.01)
+	var part := Rect2(at - half, half * 2.0)
+	for id: String in Vraki.towns():
+		if _towns.has(id):
+			var a := _towns.area(id)
+			if a.grow(-a.size.y * 0.15).intersects(part):
+				most = maxf(most, _towns.nearest(id))
+	return most
+
+
 func go_to(town: String, zoom := 0.0) -> void:
-	var t := Vraki.town(town)
+	_flight = {}
+	# It's all around already.
+	if _open(town) and _towns.area(town).has_point(_at):
+		return
+	# From inside one town to inside the next.
 	var k := maxf(_k, zoom)
-	look(Vector2(t.x, t.y) + covered / 2.0 / maxf(k, 0.01), k)
+	if _towns.has(town) and _inside():
+		k = _towns.filling(town, size)
+	var at := _town_at(town, k) + covered / 2.0 / maxf(k, 0.01)
+	_k = k
+	look(at, k)
+
+
+## Is there a town around the middle of the view, close enough to see its shops?
+func _inside() -> bool:
+	return _towns.order().any(func(id: String) -> bool: return _towns.open(id) > 0.5 and _towns.area(id).has_point(_at))
+
+
+## The point to look at for a town: its pin from afar, its picture close up.
+func _town_at(town: String, k: float) -> Vector2:
+	var t := Vraki.town(town)
+	var point := Vector2(t.x, t.y)
+	if not _towns.has(town):
+		return point
+	return point if _towns.area(town).size.x * k < TownLayer.OPENS.x else _towns.spot(town, 0)
+
+
+## Where a town's pin is on the map: inside the town, where the office is or
+## would be.
+func pin(t: Dictionary) -> Vector2:
+	return _towns.spot(t.id, 0) if _open(t.id) else Vector2(t.x, t.y)
+
+
+## Glides into a town until it fills the view.
+func fly_to(town: String) -> void:
+	if _open(town) and _towns.area(town).has_point(_at) and _flight.is_empty():
+		return
+	var k := _towns.filling(town, size) if _towns.has(town) else NEAREST_ZOOM
+	fly(_town_at(town, k), k)
+
+
+## The same, at once.
+func enter(town: String) -> void:
+	fly_to(town)
+	if not _flight.is_empty():
+		_flight.t = 1000.0
+		_fly_on(0.0)
+
+
+## To a place far away it goes up, over and down again.
+func fly(at: Vector2, k: float) -> void:
+	_speed = Vector2.ZERO
+	var to := maxf(k, least_zoom())
+	var far := maxf(0.0, _at.distance_to(at) * minf(_k, to) / maxf(size.length(), 1.0) - 0.8)
+	_flight = {"at": _at, "k": _k, "to_at": at, "to_k": to, "t": 0.0, "far": far, "time": FLIGHT * (1.0 if far == 0.0 else 1.7)}
+	if DisplayServer.accessibility_should_reduce_animation() == 1:
+		_flight.t = 1000.0
+
+
+func _open(town: String) -> bool:
+	return _towns.open(town) > 0.5
+
+
+## One step closer or further away, for the buttons over the map. Close to a
+## town, a step closer goes into it.
+func step(closer: bool) -> void:
+	var from: Dictionary = {"at": _at, "k": _k} if _flight.is_empty() else {"at": _flight.to_at, "k": _flight.to_k}
+	if not closer:
+		fly(from.at, maxf(least_zoom(), float(from.k) / 2.0))
+		return
+	var k := float(from.k) * 2.0
+	var near := _nearest_town(from.at, size.length() * 0.35 / float(from.k))
+	if near == "" or k < TownLayer.SHOWS.city.y:
+		fly(from.at, minf(k, maxf(NEAREST_ZOOM, float(from.k))))
+	elif _towns.area(near).size.x * k > TownLayer.OPENS.y * 0.8 and float(from.k) < _towns.filling(near, size) * 0.95:
+		fly_to(near)
+	else:
+		k = minf(k, _towns.nearest(near))
+		fly(from.at if _towns.area(near).has_point(from.at) else _town_at(near, k), k)
+
+
+## The chosen town if it's near enough, or the nearest one with a picture.
+func _nearest_town(at: Vector2, reach: float) -> String:
+	var best := reach
+	var found := ""
+	for id: String in Vraki.towns():
+		if not _towns.has(id):
+			continue
+		var d := maxf(0.0, at.distance_to(_towns.area(id).get_center()) - _towns.area(id).size.y / 2.0)
+		if id == chosen and d < reach:
+			return id
+		if Game.g.towns.has(id):
+			d *= 0.6
+		if d < best:
+			best = d
+			found = id
+	return found
+
+
+## A number that floats up from a shop.
+func pop(town: String, shop: int, text: String, color := Ui.GOLD) -> void:
+	_pops.append({"town": town, "shop": shop, "text": text, "t": 0.0, "color": color})
 
 
 func show_overlay(which: String) -> void:
@@ -107,14 +234,42 @@ func to_world(p: Vector2) -> Vector2:
 
 func _process(delta: float) -> void:
 	_t += delta
-	if _drag == Vector2.INF and _speed.length() > 8.0:
+	if not _flight.is_empty():
+		_fly_on(delta)
+	elif _drag == Vector2.INF and _speed.length() > 8.0:
 		look(_at - _speed * delta / _k, _k)
 		_speed *= exp(-5.0 * delta)
+	elif _drag == Vector2.INF and _touches.is_empty() and _k > nearest_zoom(_at) * 1.001:
+		# The town went out of sight: back up, until the map is sharp again.
+		look(_at, maxf(nearest_zoom(_at), _k * exp(-4.0 * delta)))
+	for p: Dictionary in _pops:
+		p.t += delta
+	_pops = _pops.filter(func(p: Dictionary) -> bool: return p.t < ShopSigns.POP_TIME)
 	if is_visible_in_tree() and Game.playing():
 		_pins.queue_redraw()
 
 
+func _fly_on(delta: float) -> void:
+	var f := _flight
+	f.t += delta
+	var e := smoothstep(0.0, 1.0, minf(1.0, f.t / f.time))
+	var k: float = exp(lerpf(log(f.k), log(f.to_k), e)) / (1.0 + f.far * sin(PI * e))
+	k = maxf(k, least_zoom())
+	# Evenly over the screen, not over the map: the town stays in sight.
+	var gone := e
+	if f.far == 0.0 and absf(f.to_k / f.k - 1.0) > 0.01:
+		gone = 1.0 - (1.0 / k - 1.0 / f.to_k) / (1.0 / f.k - 1.0 / f.to_k)
+	_k = k
+	# What's flown over isn't worth fetching.
+	_towns.passing = f.far > 0.0 and e < 0.8
+	look((f.at as Vector2).lerp(f.to_at, gone), k)
+	if f.t >= f.time:
+		_flight = {}
+
+
 func _gui_input(event: InputEvent) -> void:
+	if event is InputEventScreenTouch or event is InputEventMouseButton or event is InputEventMagnifyGesture or event is InputEventPanGesture:
+		_flight = {}
 	if event is InputEventScreenTouch:
 		if event.pressed:
 			_touches[event.index] = event.position
@@ -142,6 +297,10 @@ func _gui_input(event: InputEvent) -> void:
 				_drag = event.position
 				_moved = 0.0
 				_speed = Vector2.ZERO
+				if event.double_click and _under(event.position).is_empty():
+					_moved = 1000.0
+					var k := minf(_k * 2.2, nearest_zoom(to_world(event.position)))
+					fly(to_world(event.position), maxf(_k, k))
 			else:
 				_drag = Vector2.INF
 				if _moved < 10.0:
@@ -157,23 +316,44 @@ func _gui_input(event: InputEvent) -> void:
 func zoom_at(spot: Vector2, times: float) -> void:
 	var held := to_world(spot)
 	_speed = Vector2.ZERO
+	_flight = {}
 	look(_at, _k * times)
 	look(_at + held - to_world(spot), _k)
 
 
 func _tap(spot: Vector2) -> void:
+	var what := _under(spot)
+	if what.is_empty():
+		return
+	if what[1] >= 0:
+		shop_picked.emit(what[0], what[1])
+	else:
+		picked.emit(what[0])
+
+
+## What's under a finger: [town, shop], with shop -1 for the town itself.
+func _under(spot: Vector2) -> Array:
+	var stands := _towns.hit(spot, Game.g.towns, to_screen)
+	if not stands.is_empty():
+		return stands
 	var best := REACH
 	var id := ""
 	for t: Dictionary in Vraki.towns().values():
-		var d := to_screen(Vector2(t.x, t.y)).distance_to(spot)
+		if Game.g.towns.has(t.id) and _open(t.id):
+			continue
+		var d := to_screen(pin(t)).distance_to(spot)
 		# Your own offices win a close call.
 		if Game.g.towns.has(t.id):
 			d -= 8.0
 		if d < best:
 			best = d
 			id = t.id
-	if id != "":
-		picked.emit(id)
+	if id == "":
+		# The town's picture itself, until its shops can be tapped.
+		for t: String in _towns.order():
+			if _towns.seen(t) > 0.5 and _towns.open(t) < 0.5 and _towns.area(t).grow(-_towns.area(t).size.y * 0.15).has_point(to_world(spot)):
+				id = t
+	return [] if id == "" else [id, -1]
 
 
 # ---------------------------------------------------------------- the overlay
@@ -223,7 +403,7 @@ func _draw_pins() -> void:
 		_draw_factions(g, view)
 	var names := _k > 0.42
 	for t: Dictionary in Vraki.towns().values():
-		var at := to_screen(Vector2(t.x, t.y))
+		var at := to_screen(pin(t))
 		if g.towns.has(t.id) or not view.has_point(at):
 			continue
 		var r := 6.5 if t.kind == "kingdom" else (5.5 if t.kind == "city" else 4.0)
@@ -234,11 +414,23 @@ func _draw_pins() -> void:
 	for id: String in g.towns:
 		var t := Vraki.town(id)
 		var at := to_screen(Vector2(t.x, t.y))
-		if view.has_point(at):
+		if _towns.open(id) <= 0.5 and view.has_point(at):
 			_office(g, id, t, at, names)
+	for id: String in _towns.order():
+		if g.towns.has(id) and _towns.open(id) > 0.0:
+			_towns.draw_town(_pins, id, g.towns[id], to_screen, chosen_shop.call() if id == chosen else -1, int(g.day), _t)
+			if _towns.open(id) > 0.5:
+				_plate(_towns.name_at(id, g.towns[id], to_screen), Vraki.town_name(id))
+	_draw_pops(g)
 	if chosen != "" and not Vraki.town(chosen).is_empty():
 		var t := Vraki.town(chosen)
-		_pins.draw_arc(to_screen(Vector2(t.x, t.y)), 17.0 + sin(_t * 4.0) * 1.5, 0, TAU, 40, Ui.GOLD, 2.5, true)
+		if not (g.towns.has(chosen) and _open(chosen)):
+			_pins.draw_arc(to_screen(pin(t)), 17.0 + sin(_t * 4.0) * 1.5, 0, TAU, 40, Ui.GOLD, 2.5, true)
+
+
+func _draw_pops(g: Dictionary) -> void:
+	var here: Array = _pops.filter(func(p: Dictionary) -> bool: return g.towns.has(p.town) and _towns.open(p.town) > 0.5)
+	ShopSigns.draw_pops(_pins, here.map(func(p: Dictionary) -> Dictionary: return p.merged({"at": _towns.bubble_at(p.town, g.towns[p.town], p.shop, to_screen) - Vector2(0, 8)})))
 
 
 func _office(g: Dictionary, id: String, t: Dictionary, at: Vector2, names: bool) -> void:
@@ -283,8 +475,20 @@ func _name(at: Vector2, words: String, px: int, color: Color) -> void:
 	_pins.draw_string(f, at - Vector2(w / 2.0, 0), words, HORIZONTAL_ALIGNMENT_LEFT, -1, px, color)
 
 
-## Between two offices of yours, money travels the lore's own roads.
+## The name of the town one is in, over its office.
+func _plate(at: Vector2, words: String) -> void:
+	var f := Ui.font("bold")
+	var w := f.get_string_size(words, HORIZONTAL_ALIGNMENT_LEFT, -1, 14).x
+	_pins.draw_style_box(Ui.box(Color(Ui.NIGHT, 0.88), 5, Ui.GOLD, 1, 0), Rect2(at.x - w / 2.0 - 7.0, at.y - 20.0, w + 14.0, 20.0))
+	_pins.draw_string(f, at + Vector2(-w / 2.0, -5.0), words, HORIZONTAL_ALIGNMENT_LEFT, -1, 14, Color.WHITE)
+
+
+## Between two offices of yours, money travels the lore's own roads. Close up
+## the pictures have streets of their own.
 func _draw_roads(g: Dictionary, view: Rect2) -> void:
+	var there := 1.0 - smoothstep(1.4, 2.4, _k)
+	if there <= 0.0:
+		return
 	for road: Dictionary in Db.world("world").get("roads", []):
 		if not (g.towns.has(road.from) and g.towns.has(road.to)):
 			continue
@@ -293,8 +497,8 @@ func _draw_roads(g: Dictionary, view: Rect2) -> void:
 			line.append(to_screen(Vector2(p[0], p[1])))
 		if line.size() < 2 or not Rect2(line[0], Vector2.ZERO).expand(line[-1]).intersects(view):
 			continue
-		_pins.draw_polyline(line, Color(Ui.NIGHT, 0.35), 5.0, true)
-		_pins.draw_polyline(line, Color(Ui.GOLD, 0.75), 2.0, true)
+		_pins.draw_polyline(line, Color(Ui.NIGHT, 0.35 * there), 5.0, true)
+		_pins.draw_polyline(line, Color(Ui.GOLD, 0.75 * there), 2.0, true)
 		var length := 0.0
 		for i in line.size() - 1:
 			length += line[i].distance_to(line[i + 1])
@@ -302,7 +506,7 @@ func _draw_roads(g: Dictionary, view: Rect2) -> void:
 		for i in line.size() - 1:
 			var step := line[i].distance_to(line[i + 1])
 			if gone <= step:
-				_pins.draw_circle(line[i].lerp(line[i + 1], gone / maxf(step, 0.01)), 3.2, Ui.PAPER, true, -1.0, true)
+				_pins.draw_circle(line[i].lerp(line[i + 1], gone / maxf(step, 0.01)), 3.2, Color(Ui.PAPER, there), true, -1.0, true)
 				break
 			gone -= step
 
