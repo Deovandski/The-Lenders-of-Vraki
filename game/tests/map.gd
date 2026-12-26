@@ -15,6 +15,7 @@ func _ready() -> void:
 	Saves.settings_path = "user://map_settings.json"
 	Saves.clear_now()
 	Game.start("Map", "flatland-bandit-families")
+	Game.leave_guide()   # guide.gd is the one that looks at it
 	Game.set_paused(true)
 	Game.g.money = 1.0e6
 	var home: String = Game.g.towns.keys()[0]

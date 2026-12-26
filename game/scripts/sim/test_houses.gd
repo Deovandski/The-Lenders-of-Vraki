@@ -16,7 +16,7 @@ const DAYS := 10
 
 ## The ones that aren't about an ending.
 static func moments() -> Array:
-	return ["council", "heir", "signature", "called-in", "rich"]
+	return ["guide", "council", "heir", "signature", "called-in", "rich"]
 
 
 ## {} for an id there's no house for.
@@ -67,6 +67,9 @@ static func build(id: String) -> Dictionary:
 			g = _house("flatland-bandit-families", VrakiDate.start_of(730), [])
 			g.money = 100.0
 		# ---- the rest
+		"guide":
+			g = House.new_game(Words.say("Test house"), "flatland-bandit-families", 7)
+			Tutorial.begin(g, true)
 		"council":
 			g = _house("sundeaths-pharaoh", VrakiDate.start_of(745), _towns(4))
 		"heir":

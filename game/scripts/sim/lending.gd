@@ -501,7 +501,7 @@ static func minded(g: Dictionary, id: String) -> bool:
 
 
 ## Does somebody deal with this loan when you don't?
-static func _by_itself(g: Dictionary, id: String, terms: String) -> bool:
+static func by_itself(g: Dictionary, terms: String) -> bool:
 	return bool(eco().terms[terms].by_itself) or bool(Mods.rules(g).get("all_by_itself", false))
 
 
@@ -511,7 +511,7 @@ static func _due(g: Dictionary, id: String, i: int, s: Dictionary) -> void:
 	match str(s.s):
 		"idle":
 			Borrowers.look(g, id, i)
-			if not ((minded(g, id) or _by_itself(g, id, t.terms)) and lend(g, id, i)):
+			if not ((minded(g, id) or by_itself(g, t.terms)) and lend(g, id, i)):
 				s.d = day + 3
 		"shut", "rival":
 			t.shops[i] = idle(s, day + 1)
@@ -523,7 +523,7 @@ static func _due(g: Dictionary, id: String, i: int, s: Dictionary) -> void:
 				s.o = owed(s, day)
 				s.s = "ready"
 				s.d = NEVER
-				if _by_itself(g, id, str(s.t)):
+				if by_itself(g, str(s.t)):
 					collect(g, id, i, "door")
 				elif minded(g, id):
 					collect(g, id, i, "clerk")
@@ -531,7 +531,7 @@ static func _due(g: Dictionary, id: String, i: int, s: Dictionary) -> void:
 				s.s = "late"
 				Ledger.add(g, "n:late", 1)
 				s.l = day
-				s.d = day + (5 if minded(g, id) or _by_itself(g, id, str(s.t)) else int(eco().late.flees_after))
+				s.d = day + (5 if minded(g, id) or by_itself(g, str(s.t)) else int(eco().late.flees_after))
 		"late":
 			_late(g, id, i, s)
 

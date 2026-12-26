@@ -9,6 +9,7 @@ Drafted December 24, 2026, with the first playable version. **All proposed,** ex
 - **A borrower** is a row on top of a tapped shop: their name, trade and age, and a chip when their family remembers you. "Family" opens their tree, with what they're like, and "Who borrows here" lists the town ([17](17-people-of-vraki.md)).
 - **A steward** has a card on the page of every town they run, and a page of their own: trust and its reasons, last year's money, who is next in line, the towns they run, and what they wrote down. The house's page lists them all ([20](20-stewards-by-name.md)).
 - **The stats** are a screen of graphs over everything but the line on top ([23](23-stats-and-graphs.md)).
+- **The guide for new players** is one quest at a time, under the line on top on a phone and over the map on a computer ([24](24-first-steps.md)).
 - **Letters somebody wrote** (questions, warnings, endings) are ink on paper. Everything else is the lender's room at night.
 - **Text size** has three steps in Settings.
 
