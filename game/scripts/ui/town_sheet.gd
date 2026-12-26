@@ -31,7 +31,7 @@ func shape() -> Variant:
 	var t: Dictionary = Game.g.towns.get(town, {})
 	if t.is_empty():
 		return [town, Lending.can_open(Game.g, town)]
-	return [town, t.terms, t.clerk, _shop, t.shops[_shop].s if _shop >= 0 and _shop < t.shops.size() else "", int(t.level) >= int(Vraki.town(town).levels), Game.g.backer]
+	return [town, t.terms, t.clerk, _shop, t.shops[_shop].s if _shop >= 0 and _shop < t.shops.size() else "", BorrowerCard.shape(t.shops[_shop]) if _shop >= 0 and _shop < t.shops.size() else [], int(t.level) >= int(Vraki.town(town).levels), Game.g.backer]
 
 
 func rebuild() -> void:
@@ -130,6 +130,7 @@ func _office() -> void:
 		add_child(row)
 	add_child(_terms())
 	_meters()
+	add_child(Ui.button(Words.say("Who borrows here"), func() -> void: BorrowersList.open(self, town)))
 	add_child(said(func() -> String:
 		var t: Dictionary = Game.g.towns[town]
 		return Words.join([
@@ -276,7 +277,7 @@ func _shop_card() -> void:
 	var day := int(g.day)
 	match str(s.s):
 		"out":
-			add_child(Ui.card([
+			add_child(Ui.card(BorrowerCard.head(town, i) + [
 				Ui.text(_loan_name(s.t), 15, Ui.lane_color(s.t), "bold"),
 				said(func() -> String:
 					var o: Dictionary = Game.g.towns[town].shops[i]
@@ -293,7 +294,7 @@ func _shop_card() -> void:
 			add_child(Ui.card([Ui.text(Words.say("Boarded up. Somebody else may open here {when}.", {"when": VrakiDate.ahead(maxi(1, int(s.d) - day))}), 14)]))
 		"rival":
 			var who := Backers.rival(g, VrakiDate.year(day))
-			add_child(Ui.card([Ui.text(Words.say("{rival} bought this loan. The shop is theirs for another {time}.", {"rival": Backers.name_of(who.id) if not who.is_empty() else Words.say("Another lender"), "time": VrakiDate.span(maxi(1, int(s.d) - day))}), 14)]))
+			add_child(Ui.card(BorrowerCard.head(town, i) + [Ui.text(Words.say("{rival} bought this loan. The shop is theirs for another {time}.", {"rival": Backers.name_of(who.id) if not who.is_empty() else Words.say("Another lender"), "time": VrakiDate.span(maxi(1, int(s.d) - day))}), 14)]))
 
 
 static func _loan_name(terms: String) -> String:
@@ -312,7 +313,7 @@ func _late_card(s: Dictionary, i: int) -> void:
 		if o.s != "late":
 			return ""
 		return Words.say("Late, and owes {money}. They leave town {when}.", {"money": Balls.words(Lending.owed(o, int(Game.g.day)) * (1.0 - float(o.k))), "when": VrakiDate.ahead(maxi(1, int(o.l) + int(Lending.eco().late.flees_after) - int(Game.g.day)))}), 14, Ui.INK_LIGHT, "text", true)
-	var pieces: Array = [words]
+	var pieces: Array = BorrowerCard.head(town, i) + [words]
 	var first := Ui.row([], 6)
 	if Lending.can_extend(g, s):
 		var price := Lending.extension_price(s, day)

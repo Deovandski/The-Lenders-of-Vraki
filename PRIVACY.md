@@ -1,6 +1,6 @@
 # Privacy policy
 
-This is the privacy policy of The Lenders of Vraki, the game and its website. Both are made by Deovandski Skibinski Junior ("Deovandski"). **Neither one collects anything about you.** Last changed on December 25, 2026.
+This is the privacy policy of The Lenders of Vraki, the game and its website. Both are made by Deovandski Skibinski Junior ("Deovandski"). **Neither one collects anything about you.** Last changed on December 26, 2026.
 
 ## The website
 
@@ -16,7 +16,7 @@ The website is also offered in other languages. Those versions were translated a
 
 ## The game
 
-The game keeps your saves, your achievements and your settings (language, text size, sound volume, Dev Mode) on your device: in the browser's storage (IndexedDB) when you play in a browser, or in the game's own folder when it's installed on a computer or a phone. It has no account, no ads and no analytics, and it sends nothing anywhere. In a browser, picking Chinese, Japanese, Korean, Arabic, Thai or Hindi downloads that language's letters from this same website. "Move a save to another device" gives you your save as text to copy yourself. The Privacy policy and Terms of service buttons in the game's Settings open this website in your browser.
+The game keeps your saves, your achievements and your settings (language, text size, sound volume, Dev Mode) on your device: in the browser's storage (IndexedDB) when you play in a browser, or in the game's own folder when it's installed on a computer or a phone. It has no account, no ads and no analytics, and it sends nothing anywhere. In a browser, picking Chinese, Japanese, Korean, Arabic, Thai or Hindi downloads that language's letters from this same website, and opening an office in a new region downloads the names of the (made-up) people who live there. "Move a save to another device" gives you your save as text to copy yourself. The Privacy policy and Terms of service buttons in the game's Settings open this website in your browser.
 
 ## How long it's kept, and how to delete it
 
