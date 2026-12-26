@@ -14,7 +14,7 @@
 | **The heir** | | What was stored through the whole last five years goes to the heir whole. The rest is shared like the money in the house |
 
 - **The bill can lie there too.** What's stored counts as put aside for Forway's bill, and a council is paid out of the house first, then out of what's stored.
-- **By itself:** keep 6 or 12 months of earnings in the house, and store the rest every month. The steward does the same, and asks for money back when there is something to buy.
+- **By itself:** keep 6 or 12 months of earnings in the house, and store the rest every month. The steward does the same. A loan for every shop always stays in the house, and comes back when it's missing.
 
 The lore is in *Embassies & Guilds › Banking Services*.
 
@@ -50,7 +50,18 @@ Both are on Forway's page, in chips and bars ([14](14-screens-and-art.md)), with
 
 ## Does it hold?
 
-TRIAL
+96 trial houses, each played by a steward for 60 years, on 24 starts:
+
+| Compared with | It earned |
+| --- | --- |
+| **The bank,** against the game before it | About a third more, and more in 18 of 24 |
+| **Influence at 60 in one court,** against none | About the same: more in 9 of 24 |
+| **Influence at 60 in all five,** against none | Roughly a fifth less, but too close to luck to be sure: more in 10 of 24 |
+
+So influence buys calm and safety, not money, unless somebody uses it better than the trial did: it bought in every court, also where the house had no office. Whether that's fun takes a person playing.
+
+**What the trials found:** a steward could store the last Pearl in a bad month and have nothing left to lend, for 30 years, until the house was lost. Now a loan for every shop always stays in the house. The test for it plays 48 houses.
+
 
 ## With the other new parts
 
