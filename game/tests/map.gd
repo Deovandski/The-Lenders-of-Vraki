@@ -37,17 +37,16 @@ func _ready() -> void:
 ## Lending and collecting by pressing a shop in the town.
 func _shops(home: String) -> void:
 	var shops: Array = Game.g.towns[home].shops
-	var at := _map.to_screen(_map._towns.spot(home, 1)) - Vector2(0, 8)
-	await _press(at)
+	await _press_shop(home)
 	_check(shops[0].s == "out", "pressing a shop on the map lends to it")
 	shops[0].merge({"s": "ready", "o": 50.0}, true)
 	_map._pops.clear()
-	await _press(at)
+	await _press_shop(home)
 	_check(shops[0].s != "ready" and _map._pops.size() == 1, "and collects what's ready, with the number over its roof")
 	shops[0].merge({"s": "late", "o": 50.0, "l": int(Game.g.day), "k": 0.0}, true)
-	await _press(at)
+	await _press_shop(home)
 	_check(_screen.tab == "town" and _screen._pages.town.shop() == 0, "a late one opens on the town's page")
-	await _press(at)
+	await _press_shop(home)
 	_check(_screen._pages.town.shop() == -1, "and closes again")
 
 
@@ -83,6 +82,7 @@ func _wheel() -> void:
 		get_viewport().push_input(e, true)
 		await _frames(1)
 	await _frames(20)
+	print("DBG ", _map._k, " ", _map._at, " ", _map.size, _map._towns.seen("fork-point"), " ", _map._towns.open("fork-point"), _map._towns.area("fork-point"), _screen.tab, _map.to_screen(Vector2(1622,876)))
 	_check(_map._open("fork-point"), "the wheel goes into the village under it")
 
 
@@ -108,6 +108,12 @@ func _phone(home: String) -> void:
 	_check(_screen.map.size.y > 250.0 and _screen._panel.position.y >= _screen.map.position.y + _screen.map.size.y - 1.0, "on a phone the town is above its page")
 	_screen.show_tab("map")
 	_check(_screen.map.size.y > 600.0 and not _screen._panel.visible, "and the map has the screen to itself")
+
+
+## The first shop, wherever it is by now: the map gets shorter on a phone when
+## the town's page opens.
+func _press_shop(town: String) -> void:
+	await _press(_map.to_screen(_map._towns.spot(town, 1)) - Vector2(0, 8))
 
 
 func _press(at: Vector2) -> void:
