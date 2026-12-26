@@ -72,5 +72,4 @@ From the borrowers in the game:
 
 ## First steps
 
-45. **Should the first steward come within the first month?** ([24](24-first-steps.md)) It takes two to four minutes of play to pay for one, and eight with the Tolerideme farm villages. The backer could pay for part of the first one.
 46. **Do the seven quests and their words fit?** ([24](24-first-steps.md)) They're Claude's drafts.
