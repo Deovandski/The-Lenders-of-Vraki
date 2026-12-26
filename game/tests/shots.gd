@@ -110,6 +110,7 @@ func _ready() -> void:
 			_main.screen.show_town(t.id)
 			await _shot("town-closed")
 			break
+	await _adventurers()
 	for p in ["house", "forway", "book"]:
 		_main.screen.show_tab(p)
 		await _shot(p)
@@ -158,6 +159,58 @@ func _ready() -> void:
 	await _after()
 	Saves.clear_now()
 	get_tree().quit()
+
+
+## Adventurers in every state there is: asking, on the road, missing, looked
+## for, found, and a body.
+func _adventurers() -> void:
+	var g := Game.g
+	if Adventurers.ranks().is_empty():
+		return
+	g.adv = {}
+	g.erase("adv")
+	var adv := Adventurers.of(g)
+	g.money = 1.0e7
+	for turn in 60:
+		if (adv.asks as Array).size() >= 9:
+			break
+		g.rng = int(g.rng) + 1
+		Adventurers.ask(g)
+	var asks: Array = (adv.asks as Array).duplicate()
+	for e: Dictionary in asks.slice(0, 7):
+		Adventurers.lend(g, int(e.n), Lending.terms_allowed(g)[0])
+	for i in mini(4, (adv.out as Array).size()):
+		var e: Dictionary = adv.out[0]
+		e.h = ["ran", "dead", "ran", "ran"][i]
+		adv.out.erase(e)
+		Quests.missing(g, e)
+	var shown: Array = ["missing", "body", "found", "hunt"]
+	for i in (adv.gone as Array).size():
+		var m: Dictionary = adv.gone[i]
+		match shown[i]:
+			"missing": m.tried = true
+			"body": Quests._body(g, m)
+			"found": m.merge({"s": "found", "hid": m.at}, true)
+			"hunt":
+				Quests.post(g, int(m.n), 1)
+				Quests._hunt(g, m)
+				m.q.since = int(g.day) - 3
+	for e: Dictionary in adv.out:
+		e.since = int(e.since) - 4
+	Game.changed.emit()
+	_main.screen.show_tab("map")
+	_main.screen.map.look(_main.screen.map._world / 2.0, 0.4)
+	await _shot("adventurers-map")
+	if not (adv.out as Array).is_empty():
+		_main.screen.map.look(Adventurers.spot(adv.out[0], int(g.day)), 0.95)
+		await _shot("adventurers-near")
+	Fold.open_all(["adventurers"])
+	var m := AdventurersSheet.open(_main.screen, func(_n: int) -> void: pass)
+	await _shot("adventurers")
+	for part in 3:
+		(m.body.get_parent().get_parent() as ScrollContainer).scroll_vertical = 1000 * (part + 1)
+		await _shot("adventurers-%d" % (part + 2))
+	m.close()
 
 
 func _made_up(id: String) -> void:

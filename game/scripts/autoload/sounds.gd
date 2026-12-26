@@ -120,7 +120,8 @@ func _look() -> Dictionary:
 	return {
 		"day": int(g.day), "ready": shops.ready, "late": shops.late, "rival": shops.rival,
 		"raid": int(g.stats.get("raids", 0)), "battalion": int(g.stats.get("bled", 0)),
-		"signature": int(g.forway.signatures), "question": int(g.yearly != ""),
+		"signature": int(g.forway.signatures), "question": int(g.yearly != "") + AdventurersSheet.waiting(),
+		"missing": (g.get("adv", {}).get("gone", []) as Array).filter(func(m: Dictionary) -> bool: return m.kind == "adv" and m.s == "missing").size(),
 	}
 
 
@@ -139,6 +140,8 @@ func _listen() -> void:
 			play(id)
 	# A steward sees to these, so there's nothing to call the player for.
 	if not Game.g.steward.on:
+		if now.missing > before.missing:
+			play("late")
 		for id: String in ["late", "ready"]:
 			if now[id] > before[id]:
 				play(id)

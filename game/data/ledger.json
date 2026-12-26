@@ -19,7 +19,7 @@
 		"out-other": {"name": "Other", "color": "8f8599"}
 	},
 	"names": {
-		"in:adventurers": {"icon": "sword", "name": "Adventurers", "group": "in-other"},
+		"in:adventurers": {"icon": "boot", "name": "Adventurers", "group": "in-other"},
 		"in:backer": {"icon": "shield", "name": "From the backer", "group": "in-other"},
 		"in:banked": {"icon": "chest", "name": "The uprising", "group": "in-other"},
 		"in:borrowed": {"icon": "tower", "name": "Borrowed from Forway"},
@@ -36,7 +36,7 @@
 		"in:rival-bought": {"icon": "fin", "name": "Bought by rivals", "group": "in-other"},
 		"in:seized": {"icon": "boards", "name": "Shops taken", "group": "after"},
 		"in:shark": {"icon": "fin", "name": "Shark loans", "group": "shark"},
-		"lost:adventurers": {"icon": "sword", "name": "Adventurers"},
+		"lost:adventurers": {"icon": "boot", "name": "Adventurers"},
 		"lost:choices": {"icon": "scales", "name": "Your answers"},
 		"lost:fled": {"icon": "leave", "name": "Ran away"},
 		"lost:forgiven": {"icon": "dove", "name": "Forgiven"},
