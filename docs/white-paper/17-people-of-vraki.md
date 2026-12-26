@@ -226,7 +226,7 @@ Deovandski said to go ahead on December 26, 2026. **That every borrower is one o
 - **The family remembers.** When you forgive a loan or take a shop yourself, they know it, back to the great-grandparents. A forgiven family misses the day less often, and a wronged one more often. What a clerk does by the rules isn't remembered. The book writes it down: "Tess Tobame Cold-Dimple borrows from you in Tobame now. You forgave Amie in 700, and the family knows it."
 - **A shop you took is opened again** by their family half of the time, and then they know exactly who took it.
 - **On the screen:** a tapped shop says who it is, "Family" opens the tree from grandparents to grandchildren, and "Who borrows here" lists the whole town. Pressing a relative goes on to theirs.
-- **Traits are shown and change nothing yet.** Vices and secrets aren't shown at all: those wait for [chapter 18](18-stories-vices-blackmail.md)'s questions.
+- **Traits are shown.** They change nothing about a shop's loan yet. For an adventurer, traits and vices change who runs off and who dies ([22](22-adventurers.md)). Vices and secrets aren't shown at all: those wait for [chapter 18](18-stories-vices-blackmail.md)'s questions.
 - **Nothing can be done to the family** ([open question](10-open-questions.md) 14).
 - **Goodbye Cliff stays a secret.** The tree of somebody who was thrown says that nobody here knows their parents.
 - **Cruro has no names** (Lore), so its borrowers have none. Rich Island has two people (Lore), so an office with more borrowers has some nobody knows.
