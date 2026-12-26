@@ -1,7 +1,8 @@
 class_name BookSheet
 extends Sheet
 ## The house's book of days: the question of the year, and what people talk
-## about, year by year. The newest year is open; the rest is there to read.
+## about, from council to council. The newest years are open; the rest is there
+## to read.
 
 const COLORS := {"bad": Ui.BAD, "good": Ui.GOOD, "forway": Ui.GOLD, "rival": Ui.RIVAL, "world": Ui.PAPER, "family": Ui.INK_LIGHT, "office": Ui.INK_LIGHT}
 const SIGNS := {"bad": "warning", "good": "star", "forway": "tower", "rival": "fin", "world": "flag", "family": "crown", "office": "office"}
@@ -44,15 +45,17 @@ func build() -> void:
 		add_child(Chip.rows(kinds.keys().map(func(k: String) -> Dictionary: return {"icon": SIGNS.get(k, "info"), "name": kind_name(k), "value": str(kinds[k]), "color": Ui.GOLD if k == _only else Ui.DIM, "press": func() -> void:
 			_only = "" if _only == k else k
 			rebuild()})))
-	var years := {}
+	var every := int(VrakiDate.config().council_years)
+	var spans := {}
 	for n: Dictionary in news:
 		if _only == "" or n.k == _only:
-			years.get_or_add(VrakiDate.year(int(n.d)), []).append(n)
-	for year: int in years:
-		var of_year: Array = years[year]
-		var counts := _counts(of_year)
-		add_child(Fold.make("book-latest" if year == years.keys()[0] else "book-%d" % year, str(year), func() -> Array: return of_year.map(_entry),
-			counts.keys().slice(0, 5).map(func(k: String) -> Chip: return Chip.of({"icon": SIGNS.get(k, "info"), "value": str(counts[k]), "color": COLORS.get(k, Ui.INK_LIGHT)})), "", year == years.keys()[0]))
+			spans.get_or_add(VrakiDate.year(int(n.d)) / every * every, []).append(n)
+	for from: int in spans:
+		var held: Array = spans[from]
+		var counts := _counts(held)
+		var newest: bool = from == spans.keys()[0]
+		add_child(Fold.make("book-latest" if newest else "book-%d" % from, Words.say("{from} to {to}", {"from": from, "to": from + every - 1}), func() -> Array: return held.map(_entry),
+			counts.keys().slice(0, 5).map(func(k: String) -> Chip: return Chip.of({"icon": SIGNS.get(k, "info"), "value": str(counts[k]), "color": COLORS.get(k, Ui.INK_LIGHT)})), "", newest))
 
 
 static func _counts(news: Array) -> Dictionary:
@@ -83,5 +86,8 @@ static func question(e: Dictionary, answer: Callable) -> PanelContainer:
 		for c: Dictionary in chips:
 			c.more = c.get("more", []) + [Ui.titled(Words.of(o.label), Words.of(o.get("note", "")))]
 		var both := Ui.column([Ui.button(Words.of(o.label), func() -> void: answer.call(i), Color("5a3b34"), Ui.PAPER), Chip.rows(chips)], 5)
-		pieces.append(both)
+		var room := MarginContainer.new()
+		room.add_theme_constant_override("margin_top", 4)
+		room.add_child(both)
+		pieces.append(room)
 	return Ui.paper(pieces)

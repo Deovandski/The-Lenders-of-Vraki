@@ -47,4 +47,18 @@ for (const file of fs.readdirSync(path.join(game, 'world', 'people'))) {
   fs.copyFileSync(path.join(game, 'world', 'people', file), to);
   console.log(`people/${path.basename(to)} ${(fs.statSync(to).size / 1e6).toFixed(1)} MB`);
 }
+
+// So do the pictures of the towns (3.7 MB): each is fetched when somebody comes close enough to see it
+// (scripts/map/town_layer.gd).
+const from = path.join(game, 'world', 'towns');
+const towns = path.join(out, 'towns');
+fs.mkdirSync(towns, { recursive: true });
+let bytes = 0;
+const pictures = fs.readdirSync(from).filter((f) => f.endsWith('.png'));
+for (const file of pictures) {
+  fs.copyFileSync(path.join(from, file), path.join(towns, file));
+  bytes += fs.statSync(path.join(towns, file)).size;
+}
+if (!pictures.length) throw new Error('No pictures of the towns. Run: node tools/world.ts');
+console.log(`towns/ ${pictures.length} pictures, ${(bytes / 1e6).toFixed(1)} MB`);
 console.log(`The game is in ${path.relative(ROOT, out)}/`);
