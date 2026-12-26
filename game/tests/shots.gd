@@ -107,7 +107,7 @@ func _ready() -> void:
 	settings.close()
 	var dev := DevMenu.open(_main.screen)
 	await _shot("dev")
-	for page: Array in [["dev-endings", DevMenu.endings], ["dev-houses", DevMenu.houses], ["dev-questions", DevMenu.questions], ["sounds", DevMenu.sounds]]:
+	for page: Array in [["dev-endings", DevMenu.endings], ["dev-houses", DevMenu.houses], ["dev-questions", DevMenu.questions], ["chips", DevMenu.chips], ["sounds", DevMenu.sounds]]:
 		var m: Modal = page[1].call(dev)
 		await _shot(page[0])
 		m.close()

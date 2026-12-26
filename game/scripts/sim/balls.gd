@@ -72,5 +72,12 @@ static func words(pearls: float) -> String:
 	return Words.count("{n} Pearl", "{n} Pearls", n, values)
 
 
+## "+3.4", "−107": a number of balls that comes or goes. Its ball is drawn
+## beside it.
+static func change(pearls: float) -> String:
+	var n := number(unit(absf(pearls))[1])
+	return Words.say("+{n}", {"n": n}) if pearls >= 0.0 else Words.say("−{n}", {"n": n})
+
+
 static func color(pearls: float) -> Color:
 	return COLORS[unit(pearls)[0]]

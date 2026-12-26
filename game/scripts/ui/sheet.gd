@@ -48,6 +48,13 @@ func said(words: Callable, size := 15, color := Ui.INK_LIGHT, face := "text", wr
 	return l
 
 
+## A chip whose value is worked out every day.
+func chip(kind: String, value: Callable, tone := "") -> Chip:
+	var c := Chip.make(kind, "", tone)
+	live(func() -> void: c.value = value.call())
+	return c
+
+
 ## Money: the ball and the number.
 func money(amount: Callable, size := 15, color := Ui.INK_LIGHT) -> HBoxContainer:
 	var dot := Ui.ball(size)
