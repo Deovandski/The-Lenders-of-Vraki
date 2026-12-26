@@ -22,7 +22,7 @@ static func open(over: Node, good: String) -> Modal:
 
 func shape() -> Variant:
 	var g := Game.g
-	return [Market.holders(g, id), Grants.all_of(g).size(), (Market.of(g).past[id] as Array).size(), _months(), Market.held(g, id) > 0.0, Market.room(g, id) > 0.0, Market.can_word(g, id), Lending.terms_allowed(g), Market.of(g).words.has(id)]
+	return [Market.holders(g, id), Grants.all_of(g).size(), (Market.of(g).past[id] as Array).size(), _months(), Market.held(g, id) > 0.0, Market.room(g, id) > 0.0, Market.can_word(g, id), Market.can_buy(g, id), Market.bonus(g, id) > 0.0, Lending.terms_allowed(g), Market.of(g).words.has(id)]
 
 
 static func _months() -> int:
@@ -43,36 +43,52 @@ func build() -> void:
 
 func _price() -> Control:
 	var g := Game.g
+	var fixed := Market.steady(id)
 	var e := Market.good(id)
 	# i18n: The unit a price is for: 12 Pearls for a liter
 	var unit: String = {"kg": Words.say("for a kilo"), "L": Words.say("for a liter")}.get(e.unit, Words.say("each"))
-	var amount := money(func() -> float: return float(e.price) * Market.index(g, id), 22)
+	var amount := money(func() -> float: return Market.usual(g, id) * (1.0 if fixed else Market.index(g, id)), 22)
 	amount.add_child(Ui.label(unit, 13, Ui.DIM))
-	var change := said(func() -> String: return Effects.change(Market.index(g, id) - 1.0), 16, Ui.DIM, "bold")
+	var change := said(func() -> String: return Words.say("Steady") if fixed and Market.bonus(g, id) <= 0.0 else Effects.change(Market.index(g, id) - 1.0), 16, Ui.DIM, "bold")
 	live(func() -> void: change.add_theme_color_override("font_color", MarketSheet.change_color(Market.index(g, id))))
 	var to := Market.heading(g, id)
-	var at := Market.index(g, id)
-	var chips := Chip.row([Chip.make("trade-heading", Effects.change(to - 1.0), "good" if absf(to / at - 1.0) > 0.08 else "")])
+	var at := Market.pressure(g, id)
+	var tone := "good" if absf(to / at - 1.0) > 0.08 else ""
+	var chips := Chip.row(_steady_chips(to, tone) if fixed else [Chip.make("trade-heading", Effects.change(to - 1.0), tone)])
 	for why: Dictionary in Market.reasons(g, id):
-		chips.add_child(reason_chip(why))
-	_chart = ChartCard.make("chart", Words.say("Price"), Words.say("The price at the end of every month, against the usual one. The most the Prosperity Treaty allows is {most}.", {"most": Words.percent(float(Market.rules().price.most))}), 120.0)
+		chips.add_child(reason_chip(why, fixed))
+	_chart = ChartCard.make("crate", Words.say("Shelves"), Words.say("How much there was at the end of every month, of what people need. Forway pays more for it under {low}.", {"low": Words.percent(float(Market.rules().steady.short))}), 120.0) if fixed else ChartCard.make("chart", Words.say("Price"), Words.say("The price at the end of every month, against the usual one. The most the Prosperity Treaty allows is {most}.", {"most": Words.percent(float(Market.rules().price.most))}), 120.0)
 	_chart.show_data(_past())
 	return Ui.column([Ui.row([amount, Ui.gap(), change]), chips, _chart], 8)
 
 
+## What a steady price has beside it: how full the shelves are and will be, what
+## Forway pays on top, and the next board.
+func _steady_chips(to: float, tone: String) -> Array:
+	var g := Game.g
+	var out: Array = [Chip.make("trade-steady"), chip("trade-shelves", func() -> String: return Words.percent(roundf(Market.shelves(g, id) * 100.0) / 100.0)), Chip.make("trade-shelves-to", Words.percent(roundf(100.0 / to) / 100.0), tone)]
+	if Market.bonus(g, id) > 0.0:
+		out.append(chip("trade-bonus", func() -> String: return Effects.change(Market.bonus(g, id))))
+	var step := Market.next_step(g, id) - 1.0
+	# i18n: On a chip about Forway's next price board: this price won't change
+	out.append(Chip.of({"kind": "trade-next-board", "value": Words.say("Same price") if step < 0.005 else Effects.change(step), "until": Market.next_board(g)}))
+	return out
+
+
 func _past() -> Dictionary:
-	var past: Array = Market.of(Game.g).past[id]
+	var past := Market.months(Game.g, id)
+	var fixed := Market.steady(id)
 	var days: Array = []
 	for i in past.size():
 		days.append((_months() - (past.size() - 1 - i)) * 30)
-	return {"form": "line", "days": days, "unit": "percent", "low": 40.0, "most": 200.0, "limits": [{"at": 100.0, "name": Words.say("Usual")}],
-		"lines": [{"name": Words.say("Price"), "color": Ui.GOLD, "values": past, "wash": true}]}
+	return {"form": "line", "days": days, "unit": "percent", "low": 40.0, "most": 200.0, "limits": [{"at": 100.0, "name": Words.say("Enough") if fixed else Words.say("Usual")}],
+		"lines": [{"name": Words.say("Shelves") if fixed else Words.say("Price"), "color": Ui.GOLD, "values": past, "wash": true}]}
 
 
 ## Why the price goes where it goes. Neither up nor down is good by itself, so
-## the colour only says which.
-static func reason_chip(why: Dictionary) -> Chip:
-	var what := {"value": Effects.change(exp(float(why.n)) - 1.0), "tone": "warn" if why.n > 0.0 else "neutral"}
+## the colour only says which. For a steady good it's what goes on the shelves.
+static func reason_chip(why: Dictionary, fixed := false) -> Chip:
+	var what := {"value": Effects.change(exp(float(why.n) * (-1.0 if fixed else 1.0)) - 1.0), "tone": "warn" if why.n > 0.0 else "neutral"}
 	if why.id == "event":
 		var v := Market.event(why.event)
 		what.merge({"icon": v.icon, "name": Words.of(v.name), "about": Words.of(v.about)})
@@ -96,6 +112,8 @@ func _deals() -> Control:
 		pieces.append(Ui.text(Words.say("To buy it, open an office in a region that makes it."), 14, Ui.DIM))
 	else:
 		chips.add_child(chip("trade-room", func() -> String: return Words.percent(roundf(Market.share(g, id) * 100.0) / 100.0)))
+		if not Market.can_buy(g, id):
+			pieces.append(Ui.text(Words.say("There isn't enough of it for everybody, so nobody may put it in their barns today."), 14, Ui.DIM))
 		pieces.append(_parts(true))
 	if Market.held(g, id) > 0.0:
 		pieces.append(_parts(false))
@@ -115,7 +133,7 @@ func _parts(buys: bool) -> Control:
 		live(func() -> void:
 			var sum := Market.cost(Game.g, id, held) if buys else Market.brings(Game.g, id, INF if held == 1.0 else held)
 			b.show_marks([{"pearls": sum, "value": Ui.short(sum)}])
-			b.disabled = sum < 1.0 or (buys and Lending.free_money(Game.g) < sum)
+			b.disabled = sum < 1.0 or (buys and (Lending.free_money(Game.g) < sum or not Market.can_buy(Game.g, id)))
 			b.queue_redraw())
 		row.add_child(b)
 	return row
@@ -183,14 +201,20 @@ func _court() -> Control:
 	var g := Game.g
 	var court := Market.court(g, id)
 	var costs := float(Market.rules().word.cost)
+	var fixed := Market.steady(id)
 	return Fold.make("good-court", Words.say("A word at court"), func() -> Array:
-		var out: Array = [Ui.text(Words.say("Somebody important says something about it, and for a year people pay more for it, or less."), 13, Ui.DIM)]
+		var out: Array = [Ui.text(Words.say("Somebody important sends it here for a year, or somewhere else. The price stays, but the shelves fill or empty. People get angry with whoever empties them."), 13, Ui.DIM) if fixed else Ui.text(Words.say("Somebody important says something about it, and for a year people pay more for it, or less."), 13, Ui.DIM)]
 		var row := Ui.row([], 6)
 		for up: bool in [true, false]:
-			var b := Act.make(Words.say("Make it dearer") if up else Words.say("Make it cheaper"), func() -> void:
+			var words := (Words.say("Send it elsewhere") if up else Words.say("Send more of it here")) if fixed else (Words.say("Make it dearer") if up else Words.say("Make it cheaper"))
+			var by := float(Market.rules().word.by) * (1.0 if up != fixed else -1.0)
+			var marks: Array = [{"icon": "crown", "value": "−%d" % int(costs)}, {"icon": "up" if up != fixed else "down", "value": Effects.change(exp(by) - 1.0)}]
+			if up and fixed:
+				marks.append({"icon": "flame", "value": "+"})
+			var b := Act.make(words, func() -> void:
 				if Game.act(func() -> bool: return Market.word(Game.g, id, up)):
 					Sound.play("page")
-			, [{"icon": "crown", "value": "−%d" % int(costs)}, {"icon": "up" if up else "down", "value": Effects.change(exp(float(Market.rules().word.by) * (1.0 if up else -1.0)) - 1.0)}])
+			, marks)
 			b.disabled = not Market.can_word(Game.g, id)
 			row.add_child(b)
 		return out + [row], [Chip.of({"icon": "crown", "name": Vraki.town_name(court), "value": str(int(Influence.of(g, court))), "tone": "warn" if Influence.of(g, court) >= costs else "", "about": Words.say("Your influence there, of the {n} this takes.", {"n": int(costs)})})], "crown")

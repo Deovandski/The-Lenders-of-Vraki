@@ -51,6 +51,14 @@ static func _day(h: Dictionary, how: String) -> void:
 		var here := Market.regions_now(h)
 		for e: Dictionary in Market.goods():
 			var to := Market._heading(Market.reasons(h, e.id, here))
+			if Market.steady(e.id):
+				# The same with a steady price: before it runs short, and once Forway pays for it.
+				match Market._judges(h, e.id, Market.rules().training.levels[2], to):
+					"sell": Market.sell(h, e.id, 1.0)
+					"buy":
+						if Market.room(h, e.id) > 0.0 and Market.cost(h, e.id, 0.5) < Market.purse(h) * 2.0:
+							Market.buy(h, e.id, 0.5)
+				continue
 			var at := Market.index(h, e.id) / to
 			if Market.held(h, e.id) > 0.0 and (at > 1.04 or (Market.gain(h, e.id) > 0.06 and at > 0.98)):
 				Market.sell(h, e.id, 1.0)

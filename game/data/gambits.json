@@ -26,9 +26,11 @@
 		"money-under": {"icon": "chest", "name": "Months of money under", "for": ["terms", "late", "money", "trade", "grant"], "least": 1, "most": 36, "step": 1, "n": 6, "about": "The house has less money than it earns in this many months. What's stored with Forway counts."},
 		"price-under": {"icon": "coins", "name": "Price under", "for": ["money"], "least": 5, "most": 90, "step": 5, "n": 25, "percent": true, "about": "It costs less than this share of the money you have."},
 		"good-cheap": {"icon": "down", "name": "Cheaper than usual by", "for": ["trade", "grant"], "least": 5, "most": 60, "step": 5, "n": 10, "percent": true, "about": "The good costs this much less than its usual price, or even less than that."},
-		"good-dear": {"icon": "up", "name": "Dearer than usual by", "for": ["trade", "grant"], "least": 5, "most": 100, "step": 5, "n": 10, "percent": true, "about": "The good costs this much more than its usual price, or even more than that."},
+		"good-dear": {"icon": "up", "name": "Dearer than usual by", "for": ["trade", "grant"], "least": 5, "most": 100, "step": 5, "n": 10, "percent": true, "about": "The good costs this much more than its usual price, or even more than that. A steady price stays, so there it's what Forway pays on top."},
 		"good-gain": {"icon": "coins", "name": "Profit over", "for": ["trade"], "least": 5, "most": 100, "step": 5, "n": 15, "percent": true, "about": "Selling what's in your barns would bring this much more than you paid for it."},
-		"good-loss": {"icon": "coins", "name": "Loss over", "for": ["trade"], "least": 5, "most": 60, "step": 5, "n": 20, "percent": true, "about": "Selling what's in your barns would bring this much less than you paid for it."}
+		"good-loss": {"icon": "coins", "name": "Loss over", "for": ["trade"], "least": 5, "most": 60, "step": 5, "n": 20, "percent": true, "about": "Selling what's in your barns would bring this much less than you paid for it."},
+		"shelves-over": {"icon": "crate", "name": "Shelves over", "for": ["trade", "grant"], "least": 60, "most": 160, "step": 5, "n": 105, "percent": true, "about": "There is more of it than this share of what people need. Only for goods with a steady price."},
+		"shelves-under": {"icon": "crate", "name": "Shelves under", "for": ["trade", "grant"], "least": 40, "most": 100, "step": 5, "n": 85, "percent": true, "about": "There is less of it than this share of what people need. Only for goods with a steady price."}
 	},
 	"do": {
 		"fair": {"kind": "terms", "icon": "scales", "name": "Fair terms", "about": "Lend on fair terms in that town."},

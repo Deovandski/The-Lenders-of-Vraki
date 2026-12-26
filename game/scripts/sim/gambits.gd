@@ -207,6 +207,8 @@ static func _fits(g: Dictionary, r: Dictionary, about: Dictionary) -> bool:
 		"price-under": return true   # _buys() looks at the price
 		"good-cheap": return (1.0 - Market.index(g, about.good)) * 100.0 > n
 		"good-dear": return (Market.index(g, about.good) - 1.0) * 100.0 > n
+		"shelves-over": return Market.steady(about.good) and Market.shelves(g, about.good) * 100.0 > n
+		"shelves-under": return Market.steady(about.good) and Market.shelves(g, about.good) * 100.0 < n
 		"good-gain": return Market.held(g, about.good) > 0.0 and Market.gain(g, about.good) * 100.0 > n
 		"good-loss": return Market.held(g, about.good) > 0.0 and -Market.gain(g, about.good) * 100.0 > n
 	return false

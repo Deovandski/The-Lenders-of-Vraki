@@ -130,6 +130,7 @@ func _trades() -> void:
 	Market.sell(g, "iron", 1.0)
 	ok(float(g.money) > then + paid and spent > 0.0, "and sold later, when it's dear, it brings a profit")
 	ok(float(g.market.made) != 0.0 and Ledger.total(Ledger.line(Ledger.rows(g, "all"), "in:goods")) > 0.0, "which is in the books")
+	g.market.p.purplebread = 0.9
 	Market.buy(g, "purplebread", 1.0)
 	var kept := Market.held(g, "purplebread")
 	g.day += 30
@@ -208,6 +209,9 @@ func _gambits() -> void:
 	Market.of(g)
 	var b: Dictionary = g.stewards.gandew
 	var mine: Array = Market.goods().map(func(e: Dictionary) -> String: return e.id).filter(func(id: String) -> bool: return "gandew" in Market.holders(g, id))
+	# Here every price moves. What a steady one does is test_dual.gd's.
+	for id: String in mine:
+		Market.good(id).erase("prices")
 	var all := func(at: float) -> void:
 		for id: String in mine:
 			g.market.p[id] = at

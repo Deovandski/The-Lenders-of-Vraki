@@ -88,6 +88,7 @@
 		"grant-stays": "The {region} makes {good} for all of Vraki now. Nobody remembers that it was an exception.",
 		"grant-taken": "Forway took the grant for {good} back from {who} from {town}. {money} of your loan is gone.",
 		"grant-won": "Forway granted the advantage in {good} to {who} from {town}. They're your client, and everybody knows it.",
+		"trade-board": "A new price board hangs in every market, until {year}. Your steady goods and your clients who make them go by it from today.",
 		"trade-event": "{good}: {event}. You have some of it.",
 		"gift": "A small gift reached the right desk. People are less angry than they were this morning.",
 		"lent-to-forway": "Forway borrowed {money} from you. It asked you not to mention it.",

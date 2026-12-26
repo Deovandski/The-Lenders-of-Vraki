@@ -78,7 +78,13 @@ From the borrowers in the game:
 ## The commodity market
 
 55. **Do the 18 goods and who makes them best fit?** ([26](26-commodity-market.md)) They come from the World Lore and his economy spreadsheet, and are listed on Vraki Atlas's Trade page, each marked written, ruled or proposed.
-56. **Is it worth the right amount?** ([26](26-commodity-market.md)) In test games trading adds 2 to 3% to what a house earns, and clients with an advantage about 6% after paying for the influence.
+56. **Is it worth the right amount?** ([26](26-commodity-market.md)) In test games trading adds 1 to 2% to what a house earns, and clients with an advantage about 5% after paying for the influence.
 57. **May a region keep an advantage you won for it?** ([26](26-commodity-market.md)) After three renewals it does, in that game only.
 58. **Should prices change how borrowers pay?** ([26](26-commodity-market.md)) A miner would pay late when iron is cheap. It isn't built, because then nobody could leave the market alone.
 59. **Are three lessons for a steward right, and may they sell what you bought?** ([26](26-commodity-market.md)) They may now, and a switch on their page stops them.
+
+## Two kinds of prices
+
+60. **May Forway pay a trader extra while a steady good is short?** ([27](27-dual-economy.md)) Up to 35% on top of the price, out of the tax money. Without it there would be nothing to earn with the six steady foods.
+61. **Is a steady trade worth waiting for?** ([27](27-dual-economy.md)) A good chance comes about once in twenty years for each of the six, and can't lose much.
+62. **Should moving goods get dearer over the centuries too?** ([27](27-dual-economy.md)) Their usual price is the same in 700 and in 1390 now, while the steady ones go up by a tenth every hundred years.

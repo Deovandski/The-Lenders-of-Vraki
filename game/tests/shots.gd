@@ -500,7 +500,7 @@ func _market() -> void:
 	await _shot("market-end")
 	m.close()
 	Fold.open_all(["good-regions", "good-clients", "good-court"])
-	for id: String in ["copper", "iron"]:
+	for id: String in ["copper", "iron", "lonllow"]:
 		m = GoodSheet.open(_main.screen, id)
 		await _shot("good-" + id)
 		(m.find_children("*", "ScrollContainer", true, false)[0] as ScrollContainer).scroll_vertical = 9999

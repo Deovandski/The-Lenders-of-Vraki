@@ -103,16 +103,17 @@ static func has_influence(g: Dictionary, costs: Dictionary) -> bool:
 
 ## What a month brings on some terms, at today's price.
 static func month_of(g: Dictionary, good: String, town: String, new: bool, terms: String) -> float:
-	return _pays(g, town, new, terms) * Market.index(g, good)
+	return _pays(g, good, town, new, terms) * Market.index(g, good)
 
 
 ## The same at the usual price: by the town, and by how much the house does
 ## without its grants, or they would feed each other.
-static func _pays(g: Dictionary, town: String, new: bool, terms: String) -> float:
+## A steady good pays a little less, and the same every month.
+static func _pays(g: Dictionary, good: String, town: String, new: bool, terms: String) -> float:
 	var kind := "new" if new else "in"
 	var others: float = all_of(g).reduce(func(sum: float, e: Dictionary) -> float: return sum + float(e.pays), 0.0)
 	var house := maxf(0.0, Choices.year_worth(g) / 12.0 - others)
-	return (size(g, town) * float(rules().pays[kind]) + house * float(rules().of_house[kind])) * float(rules().terms[terms])
+	return (size(g, town) * float(rules().pays[kind]) + house * float(rules().of_house[kind])) * float(rules().terms[terms]) * (float(rules().steady.pays) if Market.steady(good) else 1.0)
 
 
 ## What a running one brings this month.
@@ -137,7 +138,7 @@ static func win(g: Dictionary, good: String, c: Dictionary, terms: String) -> bo
 	g.grant_n = int(g.get("grant_n", 0)) + 1
 	g.get_or_add("grants", []).append({
 		"n": g.grant_n, "good": good, "town": c.town, "region": c.region, "who": int(c.who), "new": c.new, "p": p,
-		"pays": _pays(g, c.town, c.new, terms), "t": terms,
+		"pays": _pays(g, good, c.town, c.new, terms), "t": terms,
 		"since": g.day, "till": int(g.day) + int(rules().years) * VrakiDate.YEAR, "times": 0, "missed": false, "got": 0.0,
 	})
 	g.stats.grants = int(g.stats.get("grants", 0)) + 1
@@ -171,6 +172,8 @@ static func month(g: Dictionary) -> void:
 static func risk(g: Dictionary, e: Dictionary) -> float:
 	var r: Dictionary = rules().misses
 	var out := float(r.base) + float(r.terms[e.t]) + float(g.towns[e.town].strain) * float(r.strain)
+	if Market.steady(e.good):
+		out += float(rules().steady.misses)   # Forway sees to it that they have what they need
 	if Market.index(g, e.good) < float(r.cheap_under):
 		out += float(r.cheap)   # nobody works hard for that price
 	return clampf(out, 0.01, 0.6)
@@ -238,7 +241,7 @@ static func renew(g: Dictionary, e: Dictionary) -> bool:
 	e.till = int(e.till) + int(rules().years) * VrakiDate.YEAR
 	e.times = int(e.times) + 1
 	# The town may have grown since, and the client with it.
-	e.pays = maxf(float(e.pays), _pays(g, e.town, e.new, e.t))
+	e.pays = maxf(float(e.pays), _pays(g, e.good, e.town, e.new, e.t))
 	if e.new and int(e.times) >= int(rules().stays):
 		e.new = false
 		Market.of(g).holders.get_or_add(e.good, []).append(e.region)
