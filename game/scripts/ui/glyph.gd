@@ -18,6 +18,9 @@ var color := Color.WHITE:
 		color = v
 		queue_redraw()
 
+## How big the sign is, where it doesn't fill its field.
+var draw_size := 0.0
+
 
 static func of(sign_: String, size_ := 16.0, tint := Ui.INK_LIGHT) -> Glyph:
 	var g := Glyph.new()
@@ -29,17 +32,23 @@ static func of(sign_: String, size_ := 16.0, tint := Ui.INK_LIGHT) -> Glyph:
 	return g
 
 
-## In the middle of a button that has no words.
-static func on(b: Button, sign_: String, size_ := 16.0, tint := Ui.INK_LIGHT) -> void:
-	var middle := CenterContainer.new()
-	middle.mouse_filter = MOUSE_FILTER_IGNORE
-	middle.set_anchors_preset(PRESET_FULL_RECT)
-	middle.add_child(of(sign_, size_, tint))
-	b.add_child(middle)
+## A small square button with only a sign on it. The words are its tooltip, and
+## what a screen reader says.
+static func button(sign_: String, words: String, press: Callable, fill := Ui.RAISED) -> Button:
+	var b := Ui.button("", press, fill)
+	b.size_flags_horizontal = SIZE_SHRINK_END
+	b.custom_minimum_size = Vector2(Ui.TAP, Ui.TAP)
+	b.tooltip_text = words
+	b.accessibility_name = words
+	var g := of(sign_, 18.0)
+	g.set_anchors_and_offsets_preset(PRESET_FULL_RECT)
+	g.draw_size = 18.0
+	b.add_child(g)
+	return b
 
 
 func _draw() -> void:
-	paint(self, id, size / 2.0, minf(size.x, size.y), color)
+	paint(self, id, size / 2.0, draw_size if draw_size > 0.0 else minf(size.x, size.y), color)
 
 
 static func paint(on: CanvasItem, sign_: String, at: Vector2, size_: float, c: Color) -> void:
@@ -108,6 +117,11 @@ static func paint(on: CanvasItem, sign_: String, at: Vector2, size_: float, c: C
 			fill.call([0, -7, 6.4, 0, 2.4, 0, 2.4, 6.6, -2.4, 6.6, -2.4, 0, -6.4, 0])
 		"down":
 			fill.call([0, 7, -6.4, 0, -2.4, 0, -2.4, -6.6, 2.4, -6.6, 2.4, 0, 6.4, 0])
+		"plus":
+			line.call([-6.4, 0, 6.4, 0], 2.2)
+			line.call([0, -6.4, 0, 6.4], 2.2)
+		"minus":
+			line.call([-6.4, 0, 6.4, 0], 2.2)
 		"pen":
 			fill.call([-6.8, 6.8, -5.6, 2.4, 3.4, -6.6, 6.6, -3.4, -2.4, 5.6])
 		"key":

@@ -120,13 +120,10 @@ func _make_spans() -> void:
 			show_page(page, false))
 		b.tooltip_text = Words.say("Every step up is ten times as much")
 		_spans.add_child(b)
-	var leave := Ui.button("", func() -> void:
+	var leave := Glyph.button("close", Words.say("Close"), func() -> void:
 		Sound.play("page")
 		closed.emit(), Ui.NIGHT)
-	leave.tooltip_text = Words.say("Close")
-	leave.size_flags_horizontal = SIZE_SHRINK_END
 	leave.custom_minimum_size = Vector2(44, 36)
-	Glyph.on(leave, "close")
 	_spans.add_child(leave)
 
 
