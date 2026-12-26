@@ -51,6 +51,8 @@ The borrower's setting beats the town's, the town's beats the region's, and the 
 
 ## Handing over, one step at a time (proposed)
 
+**Running towns by hand is meant to take some zooming in and out,** which "nudges them towards stewards more" (Deovandski, December 26, decided). [Chapter 14](14-screens-and-art.md) says how the map does it.
+
 Today a clerk collects in one town, and the steward is all or nothing: switch it on and it runs every town, sets its own terms in each, and holds the councils. In Capitalism 2 you press the manager's portrait on a firm and hand over that one, or all of them. Here that would be:
 
 | Step | Who does the work | Today |

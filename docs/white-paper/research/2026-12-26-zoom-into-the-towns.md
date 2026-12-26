@@ -22,5 +22,5 @@ The parts of Deovandski's messages about zooming from the world map into a town,
 
 - **"The detailed view"** is the picture Vraki Atlas draws of each town, the one Sinoi the Fisherman and HusbandOutWorld already have. It lies on the world map at the size the Atlas gives it, so a town is in the same place at every zoom.
 - **"The map that shows the differences and things evolving"** is the drawing of the town that sat on top of the Town page. It's gone from there. The office and the borrowers' shops stand in the town itself, and lending and collecting happen on the map.
-- **"Pushes the player into zooming"** is meant to cost some effort. So there is no list that does every shop from one page beyond what was there before: running many towns by hand means going to each, and a clerk or a steward saves the trip.
+- **"Pushes the player into zooming"** is meant to cost some effort. Running many towns by hand means going to each, and a clerk or a steward saves the trip. The buttons that collect a whole town or everything at once were there before and stay.
 - What was picked on the way is in [its ideas file](../ideas/2026-12-26-zoom-into-the-towns.md) as proposed.
