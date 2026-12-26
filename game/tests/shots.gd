@@ -86,7 +86,7 @@ func _ready() -> void:
 		if late >= 0:
 			_main.screen.show_town(id)
 			_main.screen._pages.town.press(late)
-			await _shot("town-late")
+			await _zoomed("town-late", func(map: MapView) -> void: map.enter(id))
 			break
 	# What a chip says, and the panels that open.
 	_main.screen.show_town("flatland")

@@ -10,7 +10,7 @@ Everything that waits for Deovandski, in one list. When he answers, the answer g
 4. **Should a game started on the phone continue in the browser or on Steam?** ([02](02-design-direction.md)) For now a save can be copied as text.
 6. **Do the numbers feel right?** Loan sizes, costs, ire and how fast it grows are first guesses that hold together for 690 years. ([12](12-economy.md))
 7. **Do the game's own words stay?** The questions, news, traditions, achievements and endings are Claude's drafts. ([13](13-events.md))
-8. **What does a town look like?** The buildings are stand-ins drawn in code. ([14](14-screens-and-art.md))
+8. **What do your office and the borrowers' shops look like?** The towns are Vraki Atlas's pictures now. The office and the shops on them are stand-ins drawn in code. ([14](14-screens-and-art.md))
 9. **Do the sound effects fit?** Claude made them in code and can't hear them. Settings, Dev Mode, "Hear every sound" plays them one at a time. ([14](14-screens-and-art.md))
 10. **Which parts of Capitalism 2 should come along?** ([16](16-depth-and-stewards.md)) The proposals take its officers and a small version of its shop floor. They leave out its stock market and buying up rivals.
 11. **Should stewards follow standing orders?** ([16](16-depth-and-stewards.md)) Such as "go back to fair terms when ire passes 30". That each city or kingdom gets its own steward is decided ([20](20-stewards-by-name.md)).

@@ -287,6 +287,8 @@ func _press_shop(id: String, shop: int) -> void:
 		(_panel.get_node("town") as ScrollContainer).scroll_vertical = 0
 	if decide or _wide:
 		show_tab("town")
+	if decide:
+		map.bring(id, shop)
 
 
 func _collect_everywhere() -> void:
