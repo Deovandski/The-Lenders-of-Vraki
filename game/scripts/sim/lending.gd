@@ -87,7 +87,7 @@ static func lent_out(g: Dictionary) -> float:
 	for id: String in g.towns:
 		for s: Dictionary in g.towns[id].shops:
 			sum += float(s.get("p", 0.0))
-	return sum
+	return sum + Adventurers.lent_out(g)
 
 
 ## Freeish's two groups: Soil lives in the middle, Blood on the outskirts
@@ -536,6 +536,7 @@ static func _late(g: Dictionary, id: String, i: int, s: Dictionary) -> void:
 			return
 		g.stats.fled = int(g.stats.get("fled", 0)) + 1
 		Ledger.add(g, "lost:fled", float(s.p))
+		Quests.vanished(g, id, s)
 		shut(g, id, i, int(eco().late.shut_days) / 2)
 		return
 	s.d = flees

@@ -11,6 +11,6 @@
 	"never": ["Classy courtesan", "Common courtesan", "Laying flat", "Moneylender", "On the street"],
 	"stays": 8,
 	"family_opens": 0.5,
-	"remembers": {"forgiven": {"unpaid": 0.6}, "seized": {"unpaid": 1.5}, "keeps": 500},
+	"remembers": {"forgiven": {"unpaid": 0.6}, "seized": {"unpaid": 1.5}, "handed": {"unpaid": 1.2}, "keeps": 500},
 	"gone": 12
 }

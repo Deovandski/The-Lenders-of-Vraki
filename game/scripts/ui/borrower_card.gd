@@ -59,11 +59,19 @@ static func chips(all: People, p: int, year: int, own := false) -> Array:
 	if why.is_empty() or (own and int(why[1]) != p):
 		return []
 	var good: bool = why[0] == "forgiven"
+	var color := Ui.GOOD if good else Ui.BAD
+	var icon := "heart" if good else ("tower" if why[0] == "handed" else "boards")
 	if int(why[1]) == p:
-		return [chip(Words.say("You forgave them in {year}", {"year": why[2]}) if good else Words.say("You took their shop in {year}", {"year": why[2]}), Ui.GOOD if good else Ui.BAD, "heart" if good else "boards")]
+		var year_ := {"year": why[2]}
+		match str(why[0]):
+			"forgiven": return [chip(Words.say("You forgave them in {year}", year_), color, icon)]
+			"handed": return [chip(Words.say("You handed them to Forway in {year}", year_), color, icon)]
+		return [chip(Words.say("You took their shop in {year}", year_), color, icon)]
 	var values := {"name": all.called(int(why[1]), int(why[2])), "year": why[2]}
-	return [chip(Words.say("You forgave {name} in {year}", values) if good else Words.say("You took {name}'s shop in {year}", values), Ui.GOOD if good else Ui.BAD, "heart" if good else "boards")]
-
+	match str(why[0]):
+		"forgiven": return [chip(Words.say("You forgave {name} in {year}", values), color, icon)]
+		"handed": return [chip(Words.say("You handed {name} to Forway in {year}", values), color, icon)]
+	return [chip(Words.say("You took {name}'s shop in {year}", values), color, icon)]
 
 
 static func chip(words: String, color: Color, icon := "person") -> Chip:

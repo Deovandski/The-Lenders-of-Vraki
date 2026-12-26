@@ -30,6 +30,7 @@ In a browser, `user://` is the browser's own storage (IndexedDB). Files are writ
 | `deeds` | What families remember: `<region>/<person>` to what was done to them (`forgiven` or `seized`) and the year. The newest 500 |
 | `vault` | Money stored with Forway: `in`, `out` (on its way back) and `ready` (the day it's there), `old` (the least stored since the last council) and `keep` (months of earnings a standing order leaves in the house) |
 | `influence`, `gifted`, `favours` | Court id to 0 to 100; to the day of the last gift; and `<favour>:<court>` to the day it stops working |
+| `adv` | Adventurers with your money: who `asks`, who is `out`, who is `gone` and looked for (borrowers who fled too), who you have `known`, and when you `handed` somebody to Forway in a region. Read with a default, so it needed no new version |
 | `closed` | Towns Forway closed, and until which day |
 | `mods`, `asked`, `yearly`, `council`, `notices` | Choices still at work, questions asked lately, the question of the year, the council that's on, and warnings waiting to be read (see "Words" below) |
 | `ledger` | The house's books, for the graphs (see "The books" below) |

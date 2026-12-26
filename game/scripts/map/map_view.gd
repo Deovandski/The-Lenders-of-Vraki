@@ -13,6 +13,7 @@ extends Control
 
 signal picked(town: String)
 signal shop_picked(town: String, shop: int)
+signal traveller_picked(n: int)
 
 const OVERLAYS := ["none", "ire", "factions", "influence"]
 ## How close the map itself goes. Where a town is on the screen, it goes as
@@ -329,6 +330,10 @@ func zoom_at(spot: Vector2, times: float) -> void:
 
 
 func _tap(spot: Vector2) -> void:
+	var who := JourneyPins.at(self, Game.g, _k, spot)
+	if who >= 0:
+		traveller_picked.emit(who)
+		return
 	var what := _under(spot)
 	if what.is_empty():
 		return
@@ -431,6 +436,7 @@ func _draw_pins() -> void:
 			_towns.draw_town(_pins, id, g.towns[id], to_screen, chosen_shop.call() if id == chosen else -1, int(g.day), _t)
 			if _towns.open(id) > 0.5:
 				_plate(_towns.name_at(id, g.towns[id], to_screen), Vraki.town_name(id))
+	JourneyPins.draw(self, _pins, g, _k, _t)
 	_draw_pops(g)
 	if chosen != "" and not Vraki.town(chosen).is_empty():
 		var t := Vraki.town(chosen)
@@ -471,11 +477,16 @@ func _office(g: Dictionary, id: String, t: Dictionary, at: Vector2, names: bool)
 
 
 func _badge(at: Vector2, n: int, fill: Color, ink: Color) -> void:
-	_pins.draw_circle(at, 8.0, Ui.NIGHT, true, -1.0, true)
-	_pins.draw_circle(at, 7.0, fill, true, -1.0, true)
+	badge(_pins, at, n, fill, ink)
+
+
+## A small round number, on the map or on a button.
+static func badge(on: CanvasItem, at: Vector2, n: int, fill: Color, ink: Color) -> void:
+	on.draw_circle(at, 8.0, Ui.NIGHT, true, -1.0, true)
+	on.draw_circle(at, 7.0, fill, true, -1.0, true)
 	var words := str(n)
 	var w := Ui.font("bold").get_string_size(words, HORIZONTAL_ALIGNMENT_LEFT, -1, 11).x
-	_pins.draw_string(Ui.font("bold"), at + Vector2(-w / 2.0, 4.0), words, HORIZONTAL_ALIGNMENT_LEFT, -1, 11, ink)
+	on.draw_string(Ui.font("bold"), at + Vector2(-w / 2.0, 4.0), words, HORIZONTAL_ALIGNMENT_LEFT, -1, 11, ink)
 
 
 func _name(at: Vector2, words: String, px: int, color: Color) -> void:

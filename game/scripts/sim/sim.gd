@@ -21,6 +21,7 @@ static func step(g: Dictionary) -> bool:
 			if int(t.next) <= day:
 				Lending.run(g, id)
 			g.next = mini(int(g.next), int(t.next))
+	Adventurers.day(g)
 	if day % 30 == 0:
 		_month(g)
 	var of_year := day % VrakiDate.YEAR
@@ -52,6 +53,7 @@ static func _month(g: Dictionary) -> void:
 		return
 	Forway.month(g)
 	Vault.month(g)
+	Adventurers.month(g)
 	var passive := Mods.add(g, "passive")
 	if passive > 0.0:
 		for id: String in g.towns:

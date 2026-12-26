@@ -13,6 +13,8 @@
 //   factions.json  who holds which ground and when, and what happened, from vraki-atlas's drafts/factions.json
 //   people/        the people of each region from vraki-atlas's people/made/, unchanged, and people.json: the words in them
 //                  that the game shows (trades, traits, vices), once for all four
+//   adventurers.json  what is true about adventurers in every game (ranks, quests, notices), from vraki-atlas's
+//                  people/adventurers.json. Without that file there, nobody in the game asks for an adventurer's loan
 //   backers.json   data/backers.json of this repository, unchanged
 //   towns/         each town's picture from above, for the map's closest zooms, from HusbandOutWorld's content/city-views/
 //                  (tools/town-views.ts works out where they lie; world.json's `views` says it)
@@ -28,7 +30,8 @@ import sharp from 'sharp';
 import { townPicture, WANTED, type TownPicture } from './town-views.ts';
 
 type Point = [number, number];
-interface Zone { id: string; name: string; region: string; kind: string; economy: string[]; label: Point; shapes: Point[][] }
+interface Zone { id: string; name: string; region: string; kind: string; economy: string[]; label: Point; shapes: Point[][]; nature: number; bandits: number }
+interface Levels { nature?: number; bandits?: number }
 interface Place { id: string; name: string; kind: string; x: number; y: number; pop?: number; ruins?: boolean }
 interface Layout { frame: { space: string; on_map?: number[] } }
 interface Hold { faction: string; ground: string; years: Point[] }
@@ -102,7 +105,7 @@ function paintZones(zones: Zone[], width: number, height: number): Buffer {
 
 const lore = source(LORE, value('--lore'), ['/content/world-map.json', '/content/zones.json', '/content/city-views/layouts/', ...WANTED, '/content/i18n/*/glossary.json']);
 const mapFile = lore.read('content/world-map.json'), zonesFile = lore.read('content/zones.json');
-const map = JSON.parse(mapFile.toString('utf8')) as { size: Point; scale: { km_per_px: number }; pictures: { plain: string }; places: Place[]; circles: { id: number; x: number; y: number }[]; routes: { from: string; to: string; ids: number[] }[]; economy: { id: string; name: string; color: string }[] };
+const map = JSON.parse(mapFile.toString('utf8')) as { size: Point; scale: { km_per_px: number }; pictures: { plain: string }; places: Place[]; circles: { id: number; x: number; y: number }[]; danger: { places: Record<string, Levels>; circles: Record<string, Levels> }; routes: { from: string; to: string; ids: number[] }[]; economy: { id: string; name: string; color: string }[] };
 const zones = (JSON.parse(zonesFile.toString('utf8')) as { zones: Zone[] }).zones;
 if (zones.length > 60) throw new Error(`${zones.length} zones: the map's shader (game/shaders/zones.gdshader) has room for 60`);
 
@@ -128,19 +131,27 @@ const towns = map.places.filter((p) => p.kind === 'city' || p.kind === 'village'
   return { id: p.id, name: p.name, kind: p.kind, x: p.x, y: p.y, pop: p.pop ?? 0, ruins: p.ruins ?? false, zone: zone?.id ?? '', economy: zone?.economy ?? [], coast: coast(p.x, p.y) };
 }).sort((a, b) => a.id.localeCompare(b.id));
 
+/** How dangerous a spot is, 0 to 3: the worse of its bandits and its nature. What a circle or a town says itself goes
+ *  before what its zone says. */
+function danger([x, y]: Point, own: Levels = {}): number {
+  const zone = zones.find((z) => inside([x, y], z.shapes));
+  return Math.max(own.nature ?? zone?.nature ?? 0, own.bandits ?? zone?.bandits ?? 0);
+}
 const circles = new Map(map.circles.map((c) => [c.id, [c.x, c.y] as Point]));
+const circleAt = new Map([...circles].map(([id, p]) => [p, id]));
 const at = new Map(map.places.map((p) => [p.id, [p.x, p.y] as Point]));
 const roads = map.routes.filter((r) => at.has(r.from) && at.has(r.to)).map((r) => {
   const [a, b] = [at.get(r.from)!, at.get(r.to)!];
   const between = r.ids.flatMap((id) => (circles.has(id) ? [circles.get(id)!] : []));
   const far = (p: Point | undefined, q: Point): number => (p ? Math.hypot(p[0] - q[0], p[1] - q[1]) : 0);
   if (far(between[0], a) > far(between.at(-1), a)) between.reverse();
-  return { from: r.from, to: r.to, points: [a, ...between, b] };
+  const level = (p: Point): number => danger(p, map.danger.circles[String(circleAt.get(p))]);
+  return { from: r.from, to: r.to, points: [a, ...between, b], danger: [level(a), ...between.map(level), level(b)] };
 });
 const world = {
   size: map.size, km_per_px: map.scale.km_per_px, zone_step: ZONE_STEP,
   regions: map.economy,
-  zones: zones.map((z) => ({ id: z.id, name: z.name, region: z.region, kind: z.kind, economy: z.economy, label: z.label })),
+  zones: zones.map((z) => ({ id: z.id, name: z.name, region: z.region, kind: z.kind, economy: z.economy, label: z.label, danger: Math.max(z.nature, z.bandits) })),
   towns, roads,
 };
 await sharp(grid, { raw: { width: gridW, height: gridH, channels: 1 } }).png().toFile(path.join(OUT, 'zones.png'));
@@ -152,7 +163,7 @@ function smaller(file: string, params: string[]): void {
 smaller('map.webp', ['compress/mode=1', 'compress/lossy_quality=0.85']);
 
 // The faction history, then the people.
-const atlas = source(ATLAS, value('--atlas'), ['/drafts/factions.json', '/people/made/']);
+const atlas = source(ATLAS, value('--atlas'), ['/drafts/factions.json', '/people/made/', '/people/adventurers.json']);
 /** The history's notes to us ("The heist is written; the year is approved.") aren't news anyone in Vraki would tell. */
 const spoken = (text: string): string => text.replace(/ [^.]*; the years? (?:is|are) approved\./g, '').replace(/ \(The notes [^)]*\)/g, '');
 const factions = JSON.parse(atlas.read('drafts/factions.json').toString('utf8')) as { factions: { id: string; name: string; color: string; ruling: string; about: string }[]; holds: Hold[]; events: FactionEvent[]; world: { year: number; text: string }[] };
@@ -184,6 +195,9 @@ for (const { id } of map.economy) {
 fs.writeFileSync(path.join(OUT, 'people.json'), JSON.stringify(Object.fromEntries(Object.entries(said).map(([k, v]) => [k, [...v]]))));
 for (const t of towns) if (t.pop && !housed.has(t.id)) console.warn(`::warning::${t.id} has nobody in vraki-atlas's people: its borrowers have no names.`);
 
+// What every game keeps to about adventurers.
+if (atlas.has('people/adventurers.json')) fs.writeFileSync(path.join(OUT, 'adventurers.json'), atlas.read('people/adventurers.json'));
+else console.warn("::warning::vraki-atlas has no people/adventurers.json yet: nobody asks for an adventurer's loan.");
 // Each town from above, for the map's closest zooms.
 const { towns: { most_borrowers: MOST } } = JSON.parse(fs.readFileSync(path.join(ROOT, 'game', 'data', 'economy.json'), 'utf8')) as { towns: { most_borrowers: number } };
 const views: Record<string, TownPicture> = {};
