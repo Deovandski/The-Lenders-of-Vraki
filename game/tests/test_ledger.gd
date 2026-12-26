@@ -84,6 +84,7 @@ func _by_hand() -> void:
 	Forway.borrow(g)
 	Lending.set_terms(g, "flatland", "shark")
 	var seized := 0
+	var forgiven := false
 	for day in 900:
 		if House.waiting(g):
 			g.notices.clear()
@@ -99,6 +100,10 @@ func _by_hand() -> void:
 						Lending.knock(g, "flatland", i)
 						Lending.seize(g, "flatland", i)
 						seized += 1
+					elif not forgiven:
+						# Before anything was paid back on it, so that there is something to lose.
+						Lending.forgive(g, "flatland", i)
+						forgiven = true
 					elif not Lending.extend(g, "flatland", i):
 						Lending.forgive(g, "flatland", i)
 	Forway.pay_loan(g)

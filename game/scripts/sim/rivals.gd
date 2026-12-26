@@ -23,6 +23,7 @@ extends RefCounted
 
 static var _by_id := {}
 static var _near := {}       # shark -> every lending town of its region, nearest first
+static var _ties := {}       # "a|b" -> how two of them get on at first
 static var _cache := {}
 static var _for: Dictionary
 static var _day := -1
@@ -232,6 +233,13 @@ static func _opposite(a: String, b: String) -> bool:
 ## How two sharks get on, -100 to 100: written down, or worked out from who
 ## they are; and what they did to each other since.
 static func tie(g: Dictionary, a: String, b: String) -> float:
+	var pair := _pair(a, b)
+	if not _ties.has(pair):
+		_ties[pair] = _tie_at_first(a, b)
+	return clampf(float(_ties[pair]) + float(of(g).ties.get(pair, 0.0)), -100.0, 100.0)
+
+
+static func _tie_at_first(a: String, b: String) -> float:
 	var n: Dictionary = rules().ties
 	var v := 0.0
 	var line := tie_line(a, b)
@@ -248,7 +256,7 @@ static func tie(g: Dictionary, a: String, b: String) -> float:
 			v += float(n.faction)
 		if region(a) == region(b):
 			v += float(n.region)
-	return clampf(v + float(of(g).ties.get(_pair(a, b), 0.0)), -100.0, 100.0)
+	return v
 
 
 ## Once a year: old friends help, old enemies fight, and either may ruin
@@ -440,7 +448,6 @@ static func month(g: Dictionary) -> void:
 		return
 	if Lending.roll(g) < float(rules().month.chance):
 		_somebody_acts(g)
-	g.stats.rival_friends = maxi(int(g.stats.get("rival_friends", 0)), friends(g))
 
 
 static func year(g: Dictionary) -> void:
@@ -454,6 +461,7 @@ static func year(g: Dictionary) -> void:
 		if int(r.truce[id]) <= int(g.day):
 			r.truce.erase(id)
 	dirty()
+	g.stats.rival_friends = maxi(int(g.stats.get("rival_friends", 0)), friends(g))
 	var least := float(rules().power.here)
 	for s: Dictionary in all():
 		if r.gone.has(s.id):
