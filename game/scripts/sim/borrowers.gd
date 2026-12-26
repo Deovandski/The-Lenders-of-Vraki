@@ -30,10 +30,10 @@ static func who(s: Dictionary) -> int:
 	return int(s.get("who", -1))
 
 
-## Everybody who can't be picked in a town: they have a shop there, or they
-## lost one not long ago.
+## Everybody who can't be picked in a town: they have a shop there, they lost
+## one not long ago, or they're an adventurer with your money.
 static func taken(g: Dictionary, id: String, gone := true) -> Dictionary:
-	var out := {}
+	var out := Adventurers.busy(g, People.region_of(id))
 	var t: Dictionary = g.towns[id]
 	for s: Dictionary in t.shops:
 		if s.has("who"):
