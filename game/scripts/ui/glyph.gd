@@ -194,6 +194,12 @@ static func paint(on: CanvasItem, sign_: String, at: Vector2, size_: float, c: C
 		"eye":
 			line.call([-7.4, 0, -4, -3.6, 0, -4.8, 4, -3.6, 7.4, 0, 4, 3.6, 0, 4.8, -4, 3.6, -7.4, 0, -6.8, -0.6], 1.5)
 			dot.call(0, 0, 2.2)
+		"chart":
+			line.call([-6.6, -6.8, -6.6, 6.6, 7, 6.6], 1.6)
+			line.call([-4, 3, -0.8, -1.4, 2, 1, 6.4, -5.4], 2.0)
+		"close":
+			line.call([-5, -5, 5, 5], 2.2)
+			line.call([5, -5, -5, 5], 2.2)
 		"info":
 			ring.call(0, 0, 6.2, 1.6)
 			line.call([0, -0.8, 0, 3.4], 1.9)

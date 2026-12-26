@@ -172,6 +172,7 @@ static func hire(g: Dictionary, seat: String, c: Dictionary) -> bool:
 	if can_hire(g, seat) != "" or people_of(seat) == null or Lending.free_money(g) < float(c.price):
 		return false
 	g.money = float(g.money) - float(c.price)
+	Ledger.add(g, "out:hired", float(c.price))
 	_begin(g, seat, int(c.who), float(c.skill), float(c.share), float(rules().trust.starts))
 	g.stats.stewards = int(g.stats.get("stewards", 0)) + 1
 	News.add(g, "office", "steward-hired", {"who": people_of(seat).badge(int(c.who), VrakiDate.year(int(g.day))), "town": seat})
@@ -303,6 +304,8 @@ static func hands_over(g: Dictionary, b: Dictionary, profit: float) -> float:
 	b.earned = float(b.earned) + rest
 	b.kept = float(b.kept) + kept
 	b.lost = float(b.lost) + lost
+	Ledger.add(g, "out:hired-share", kept)
+	Ledger.add(g, "out:hired-lost", profit - rest - kept)
 	return rest
 
 

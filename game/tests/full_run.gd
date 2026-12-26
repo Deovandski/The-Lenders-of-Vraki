@@ -53,4 +53,6 @@ func _init() -> void:
 	print("ended %s over '%s' ending '%s' in %.1f s, stats %s" % [VrakiDate.words(int(g.day)), g.over, g.ending, (Time.get_ticks_msec() - began) / 1000.0, g.stats])
 	ok(g.ending != "" or (until < 999999999 and g.over == ""), "the house reaches 1390 with a steward")
 	ok(is_finite(float(g.money)) and float(g.money) < 1e15, "the money stays a number people can read")
+	var books := Ledger.rows(g, "all")
+	ok(["in:other", "out:other", "lost:other"].all(func(n: String) -> bool: return Ledger.total(Ledger.line(books, n)) <= 0.0), "every Pearl that moved is in the books under a name")
 	done("FULL RUN")

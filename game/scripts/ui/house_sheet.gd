@@ -4,6 +4,7 @@ extends Sheet
 ## steward.
 
 signal open_medals
+signal open_stats
 
 
 func shape() -> Variant:
@@ -42,6 +43,7 @@ func build() -> void:
 		[Words.say("Loans forgiven"), Balls.number(g.stats.get("forgiven", 0))],
 		[Words.say("Shops taken"), Balls.number(g.stats.get("seized", 0))],
 	]
+	add_child(Act.make(Words.say("Stats"), func() -> void: open_stats.emit(), [], Ui.RAISED, "chart"))
 	add_child(Fold.make("house-numbers", Words.say("In numbers"), func() -> Array:
 		return facts.map(func(f: Array) -> Control: return Ui.row([Ui.text(f[0], 14, Ui.DIM), Ui.label(f[1], 14, Ui.INK_LIGHT, "bold")])),
 		[Chip.of({"icon": "ball", "pearls": float(g.lifetime), "value": Ui.short(float(g.lifetime))})], "coins"))

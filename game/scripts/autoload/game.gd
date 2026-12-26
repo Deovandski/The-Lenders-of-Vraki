@@ -82,6 +82,7 @@ func _open(state: Dictionary) -> void:
 	_end_shown = false
 	_last = Time.get_unix_time_from_system()
 	Mods.dirty()
+	Ledger.of(g)
 	# A save from before the borrowers had names gets them now.
 	for id: String in g.towns:
 		Borrowers.look_all(g, id)

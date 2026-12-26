@@ -8,6 +8,7 @@ func _init() -> void:
 	_hiring()
 	_villages()
 	_money()
+	_worth_it()
 	_by_hand()
 	_terms()
 	_late()
@@ -23,6 +24,7 @@ func _init() -> void:
 
 func _new(town := "sanbi") -> Dictionary:
 	var g := House.new_game("Test", "flatland-bandit-families", 5)
+	g.id = "test"   # who can be hired goes by it
 	g.money = 1e9
 	g.forway.aside = false
 	Lending.new_office(g, town, 10)
@@ -129,7 +131,23 @@ func _money() -> void:
 		var from := float(h.towns.sanbi.get("earned", 0.0))
 		Check.play(h, 300)
 		made[who] = float(h.towns.sanbi.earned) - from
-	ok(made.clerk > made.best and made.best > made.cheap and made.cheap > made.clerk * 0.5, "300 days bring %s with a clerk and your eye on it, %s with the best steward, %s with the cheapest" % [Balls.words(made.clerk), Balls.words(made.best), Balls.words(made.cheap)])
+	ok(made.clerk > maxf(made.best, made.cheap) and minf(made.best, made.cheap) > made.clerk * 0.5, "300 days bring %s with a clerk on the same terms, %s with the best steward, %s with the cheapest" % [Balls.words(made.clerk), Balls.words(made.best), Balls.words(made.cheap)])
+
+
+## One of the dear ones may be greedy, so now and then they're no bargain. Over
+## all cities they are.
+func _worth_it() -> void:
+	var net := [0.0, 0.0]
+	for t: Dictionary in _cities():
+		var g := _new(t.id)
+		for year in [720, 900, 1100, 1300]:
+			g.day = VrakiDate.start_of(year)
+			var three := Stewards.candidates(g, t.id)
+			if three.size() == 3:
+				net[0] += three[0].skill - three[0].share
+				net[1] += three[2].skill - three[2].share
+	var n := _cities().size() * 4.0
+	ok(net[1] / n > net[0] / n + 0.03, "of every 100 the dearest hands over %d and the cheapest %d, over all cities" % [roundi(net[1] / n * 100.0), roundi(net[0] / n * 100.0)])
 
 
 func _by_hand() -> void:
