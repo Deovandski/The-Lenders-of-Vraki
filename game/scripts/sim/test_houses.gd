@@ -127,7 +127,7 @@ static func at_the_end(from: Dictionary) -> Dictionary:
 		# What's lent comes home: nobody waits centuries for a loan.
 		for i in (t.shops as Array).size():
 			g.money = float(g.money) + float(t.shops[i].get("p", 0.0))
-			t.shops[i] = {"s": "idle", "d": g.day}
+			t.shops[i] = Lending.idle(t.shops[i], int(g.day))
 	# The last bill comes again, so what Forway owes is weighed as it is today.
 	var bill := float(g.forway.last_bill)
 	Mods.dirty()

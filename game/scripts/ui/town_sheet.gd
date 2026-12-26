@@ -41,7 +41,7 @@ func shape() -> Variant:
 	var t: Dictionary = Game.g.towns.get(town, {})
 	if t.is_empty():
 		return [town, Lending.can_open(Game.g, town)]
-	return [town, t.terms, t.clerk, Effects.town(Game.g, town).map(func(e: Dictionary) -> String: return e.kind), VrakiDate.year(int(Game.g.day)), _shop, (t.shops as Array).size(), t.shops[_shop].s if _shop >= 0 and _shop < t.shops.size() else "", int(t.level) >= int(Vraki.town(town).levels), Game.g.backer, Rivals.in_town(Game.g, town).map(func(id: String) -> String: return id + Rivals.stance(Game.g, id))]
+	return [town, t.terms, t.clerk, Effects.town(Game.g, town).map(func(e: Dictionary) -> String: return e.kind), VrakiDate.year(int(Game.g.day)), _shop, (t.shops as Array).size(), t.shops[_shop].s if _shop >= 0 and _shop < t.shops.size() else "", BorrowerCard.shape(t.shops[_shop]) if _shop >= 0 and _shop < t.shops.size() else [], int(t.level) >= int(Vraki.town(town).levels), Game.g.backer, Rivals.in_town(Game.g, town).map(func(id: String) -> String: return id + Rivals.stance(Game.g, id))]
 
 
 func build() -> void:
@@ -145,6 +145,7 @@ func _office() -> void:
 		add_child(row)
 	add_child(_terms())
 	_meters()
+	add_child(Ui.button(Words.say("Who borrows here"), func() -> void: BorrowersList.open(self, town)))
 
 
 ## Collects what's ready, or lends to whoever isn't borrowing.
@@ -298,7 +299,7 @@ func _shop_card() -> void:
 	var i := _shop
 	match str(s.s):
 		"out":
-			var pieces: Array = [_loan_chips(s, i)]
+			var pieces: Array = BorrowerCard.head(town, i) + [_loan_chips(s, i)]
 			add_child(Ui.card(pieces, Ui.RAISED, Ui.lane_color(s.t)))
 		"late":
 			_late_card(s, i)
@@ -312,7 +313,7 @@ func _shop_card() -> void:
 				var face := RivalFace.of(who, 48.0, func() -> void: on_rival.emit(who))
 				row.add_child(face)
 				row.move_child(face, 0)
-			add_child(Ui.card([row], Ui.RAISED, Ui.RIVAL))
+			add_child(Ui.card(BorrowerCard.head(town, i) + [row], Ui.RAISED, Ui.RIVAL))
 
 
 ## What a borrower's loan is like today. A card about a borrower starts with
@@ -336,7 +337,7 @@ func _loan_chips(s: Dictionary, i: int) -> HFlowContainer:
 func _late_card(s: Dictionary, i: int) -> void:
 	var g := Game.g
 	var rules := Mods.rules(g)
-	var pieces: Array = [_loan_chips(s, i)]
+	var pieces: Array = BorrowerCard.head(town, i) + [_loan_chips(s, i)]
 	var first := Ui.row([], 6)
 	if Lending.can_extend(g, s):
 		first.add_child(_deal_button(i, "extend", Words.say("Another month"), func() -> String:

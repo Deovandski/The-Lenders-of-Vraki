@@ -86,7 +86,15 @@ func _ready() -> void:
 		if late >= 0:
 			_main.screen.show_town(id)
 			_main.screen._pages.town.press(late)
+			Lending.forgive(Game.g, id, late)
+			_main.screen._pages.town.press((Game.g.towns[id].shops as Array).find_custom(func(s: Dictionary) -> bool: return s.s == "late"))
 			await _zoomed("town-late", func(map: MapView) -> void: map.enter(id))
+			var list := BorrowersList.open(self, id)
+			await _shot("borrowers")
+			list.close()
+			var family := FamilyWindow.open(self, People.of(People.region_of(id)), Borrowers.who(Game.g.towns[id].shops[late]))
+			await _shot("family")
+			family.close()
 			break
 	# What a chip says, and the panels that open.
 	_main.screen.show_town("flatland")

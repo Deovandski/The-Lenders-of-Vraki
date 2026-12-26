@@ -188,7 +188,7 @@ static func _fell(g: Dictionary, id: String, by_you: bool) -> bool:
 	if course(id, VrakiDate.year(int(g.day))) < float(rules().power.here) or power(g, id) >= float(rules().power.ruined) or of(g).gone.has(id):
 		return false
 	_out(g, id, "ruined", by_you)
-	News.add(g, "rival", "rival-ruined", {"who": id, "town": shark(id).home})
+	News.add(g, "rival", "rival-ruined", {"rival": id, "town": shark(id).home})
 	return true
 
 
@@ -277,11 +277,11 @@ static func _among_them(g: Dictionary) -> void:
 				# They hurt each other, but only you can finish one off.
 				_drift(g, lost, -minf(float(n.loses), maxf(0.0, power(g, lost) - 0.6)))
 				of(g).ties[_pair(a, b)] = float(of(g).ties.get(_pair(a, b), 0.0)) - 3.0
-				News.add(g, "rival", "rivals-fight", {"who": won, "other": lost})
+				News.add(g, "rival", "rivals-fight", {"rival": won, "other": lost})
 			elif t >= float(n.friends_from) and Lending.roll(g) < float(n.help):
 				_drift(g, b, float(n.wins))
 				of(g).ties[_pair(a, b)] = float(of(g).ties.get(_pair(a, b), 0.0)) + 2.0
-				News.add(g, "rival", "rivals-help", {"who": a, "other": b})
+				News.add(g, "rival", "rivals-help", {"rival": a, "other": b})
 
 
 # ---------------------------------------------------------------- the mood
@@ -471,9 +471,9 @@ static func year(g: Dictionary) -> void:
 		if was < least and is_ >= least:
 			r.drift.erase(s.id)
 			dirty()
-			News.add(g, "rival", "rival-arrives", {"who": s.id, "town": s.home})
+			News.add(g, "rival", "rival-arrives", {"rival": s.id, "town": s.home})
 		elif was >= least and is_ < least:
-			News.add(g, "rival", "rival-leaves", {"who": s.id, "town": s.home})
+			News.add(g, "rival", "rival-leaves", {"rival": s.id, "town": s.home})
 	# A town that trusts you borrows from you, not from them.
 	var p: Dictionary = rules().power
 	for id: String in alive(g).duplicate():
@@ -527,7 +527,7 @@ static func _somebody_acts(g: Dictionary) -> void:
 	var against := mood(g, id) < 0.0
 	if against and at_truce(g, id):
 		of(g).truce.erase(id)
-		News.add(g, "bad", "rival-broke-truce", {"who": id})
+		News.add(g, "bad", "rival-broke-truce", {"rival": id})
 	var can: Array = []
 	for a: Dictionary in rules().acts:
 		if a.side == ("against" if against else "for") and a.by in ["both", "shark" if is_shark(id) else "faction"]:
@@ -562,10 +562,10 @@ static func act(g: Dictionary, id: String, what: String) -> bool:
 			g.money = float(g.money) + float(shops[i].p)   # they pay you off first
 			Ledger.add(g, "in:paid-back", float(shops[i].p))
 			take_shop(g, town, i, int(n.poach_days), id)
-			News.add(g, "rival", "rival-poached", {"who": id, "town": town})
+			News.add(g, "rival", "rival-poached", {"rival": id, "town": town})
 		"whisper":
 			Forway.add_ire(g, Vraki.town(town).region, float(n.whisper))
-			News.add(g, "bad", "rival-whispers", {"who": id, "region": Vraki.town(town).region})
+			News.add(g, "bad", "rival-whispers", {"rival": id, "region": Vraki.town(town).region})
 		"visit":
 			var open: Array = range(shops.size()).filter(func(i: int) -> bool: return shops[i].s in ["out", "idle"])
 			if open.is_empty():
@@ -574,46 +574,46 @@ static func act(g: Dictionary, id: String, what: String) -> bool:
 			Ledger.add(g, "lost:rivals", float(shops[i].get("p", 0.0)))
 			Lending.shut(g, town, i, int(n.visit_days))
 			Lending.fill(g, town)
-			News.add(g, "bad", "rival-visits", {"who": id, "town": town})
+			News.add(g, "bad", "rival-visits", {"rival": id, "town": town})
 		"tip":
 			g.forway.extra = float(g.forway.extra) + float(n.tip)
-			News.add(g, "bad", "rival-tips", {"who": id})
+			News.add(g, "bad", "rival-tips", {"rival": id})
 		"trouble":
 			if of(g).trouble.has(town):
 				return false
 			var k: String = _pick(g, rules().troubles).id
 			if g.towns[town].clerk and Lending.roll(g) < float(n.clerk_stops):
-				News.add(g, "good", "trouble-stopped", {"who": id, "trouble": k, "town": town})
+				News.add(g, "good", "trouble-stopped", {"rival": id, "trouble": k, "town": town})
 			else:
 				of(g).trouble[town] = {"k": k, "from": id, "until": int(g.day) + int(n.trouble_days)}
-				News.add(g, "bad", "trouble-came", {"who": id, "trouble": k, "town": town})
+				News.add(g, "bad", "trouble-came", {"rival": id, "trouble": k, "town": town})
 		"shakedown":
 			var cost := minf(float(g.money) * 0.1, Choices.year_worth(g) * float(n.shakedown))
 			if cost < 1.0:
 				return false
 			g.money = float(g.money) - cost
 			Ledger.add(g, "out:factions", cost)
-			News.add(g, "bad", "faction-shakedown", {"who": id, "town": town, "money": cost})
+			News.add(g, "bad", "faction-shakedown", {"rival": id, "town": town, "money": cost})
 		"customers":
 			g.towns[town].loyalty = minf(1.0, float(g.towns[town].loyalty) + float(n.customers))
-			News.add(g, "good", "rival-customers", {"who": id, "town": town})
+			News.add(g, "good", "rival-customers", {"rival": id, "town": town})
 		"speak":
 			if Forway.ire(g, Vraki.town(town).region) < 1.0:
 				return false
 			Forway.add_ire(g, Vraki.town(town).region, float(n.speak))
-			News.add(g, "good", "rival-speaks", {"who": id, "region": Vraki.town(town).region})
+			News.add(g, "good", "rival-speaks", {"rival": id, "region": Vraki.town(town).region})
 		"purse":
 			var gift := roundf(Choices.year_worth(g) * float(n.purse))
 			g.money = float(g.money) + gift
 			Ledger.add(g, "in:friends", gift)
-			News.add(g, "good", "rival-purse", {"who": id, "money": gift})
+			News.add(g, "good", "rival-purse", {"rival": id, "money": gift})
 		"page":
 			g.forway.extra = maxf(-0.2, float(g.forway.extra) + float(n.page))
-			News.add(g, "good", "rival-page", {"who": id})
+			News.add(g, "good", "rival-page", {"rival": id})
 		"guard", "doors":
 			var name := "unpaid" if what == "guard" else "open"
 			g.mods.append({name: float(n[what]), "until": int(g.day) + int(n.mod_years) * VrakiDate.YEAR})
-			News.add(g, "good", "faction-guards" if what == "guard" else "faction-doors", {"who": id})
+			News.add(g, "good", "faction-guards" if what == "guard" else "faction-doors", {"rival": id})
 		_:
 			return false
 	dirty()
@@ -674,7 +674,7 @@ static func send_back(g: Dictionary, town: String) -> bool:
 	if t.is_empty() or not _pay(g, price(g, "send_back")):
 		return false
 	of(g).trouble.erase(town)
-	News.add(g, "good", "trouble-back", {"who": t.from, "trouble": t.k})
+	News.add(g, "good", "trouble-back", {"rival": t.from, "trouble": t.k})
 	_drift(g, t.from, -float(rules().player.sent_back))
 	g.stats.pranks = int(g.stats.get("pranks", 0)) + 1
 	_fell(g, t.from, true)
@@ -726,7 +726,7 @@ static func truce(g: Dictionary, id: String) -> bool:
 		return false
 	of(g).truce[id] = int(g.day) + int(rules().player.truce_years) * VrakiDate.YEAR
 	remember(g, id, "truce")
-	News.add(g, "good", "truce", {"who": id})
+	News.add(g, "good", "truce", {"rival": id})
 	return true
 
 
@@ -737,7 +737,7 @@ static func _broke(g: Dictionary, id: String) -> void:
 	of(g).truce.erase(id)
 	remember(g, id, "broke")
 	remember(g, "*", "liar")
-	News.add(g, "bad", "you-broke-truce", {"who": id})
+	News.add(g, "bad", "you-broke-truce", {"rival": id})
 
 
 ## How well one kind of trouble would work on somebody: 1 is as usual.
@@ -762,7 +762,7 @@ static func send(g: Dictionary, id: String, kind: String) -> String:
 	_wait(g, id, "trouble")
 	of(g).jokes[id + "/" + kind] = g.day
 	g.stats.pranks = int(g.stats.get("pranks", 0)) + 1
-	News.add(g, "rival", "trouble-sent", {"who": id, "trouble": kind})
+	News.add(g, "rival", "trouble-sent", {"rival": id, "trouble": kind})
 	var seen := Lending.roll(g) < float(rules().player.caught) * trait_times(id, "nose")
 	if seen:
 		remember(g, id, "trouble")
@@ -780,7 +780,7 @@ static func tell(g: Dictionary, id: String) -> bool:
 	_wait(g, id, "tell")
 	remember(g, id, "told")
 	remember(g, "*", "teller")
-	News.add(g, "forway", "you-told", {"who": id})
+	News.add(g, "forway", "you-told", {"rival": id})
 	Forway.add_ire_everywhere(g, float(rules().player.tell_ire))
 	if is_shark(id):
 		_broke(g, id)
@@ -798,7 +798,7 @@ static func fund(g: Dictionary, id: String) -> bool:
 	_wait(g, id, "fund")
 	remember(g, id, "fund")
 	_sway(g, id, float(rules().sway.fund))
-	News.add(g, "rival", "you-funded", {"who": id})
+	News.add(g, "rival", "you-funded", {"rival": id})
 	return true
 
 
@@ -817,10 +817,10 @@ static func buy_out(g: Dictionary, id: String) -> bool:
 	_out(g, id, "bought", true)
 	g.stats.rivals_bought = int(g.stats.get("rivals_bought", 0)) + 1
 	if free.is_empty():
-		News.add(g, "good", "rival-bought-out", {"who": id})
+		News.add(g, "good", "rival-bought-out", {"rival": id})
 	else:
 		Lending.new_office(g, free[0])
-		News.add(g, "good", "rival-bought-out-office", {"who": id, "town": free[0]})
+		News.add(g, "good", "rival-bought-out-office", {"rival": id, "town": free[0]})
 	return true
 
 

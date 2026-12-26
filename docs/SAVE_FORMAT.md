@@ -26,7 +26,8 @@ In a browser, `user://` is the browser's own storage (IndexedDB). Files are writ
 | `generation`, `backer`, `backed_since`, `traditions`, `standing`, `renown`, `terms` | The family |
 | `ire` | Region id to 0 to 100 |
 | `forway` | The bill's base per region, what's put aside, arrears, signatures, bribes, the loan from Forway, and what Forway owes the house |
-| `towns` | Town id to an office: `level`, `terms`, `clerk`, `strain`, `loyalty`, `since`, `next`, `earned` and `shops` (the fields of a shop are at the top of `lending.gd`) |
+| `towns` | Town id to an office: `level`, `terms`, `clerk`, `strain`, `loyalty`, `since`, `next`, `earned` and `shops` (the fields of a shop are at the top of `lending.gd`). `gone` is the last people who fled or lost their shop there |
+| `deeds` | What families remember: `<region>/<person>` to what was done to them (`forgiven` or `seized`) and the year. The newest 500 |
 | `closed` | Towns Forway closed, and until which day |
 | `mods`, `asked`, `yearly`, `council`, `notices` | Choices still at work, questions asked lately, the question of the year, the council that's on, and warnings waiting to be read (see "Words" below) |
 | `news`, `stats`, `steward` | The book, the counts achievements use, and the steward with its report |
@@ -35,6 +36,8 @@ In a browser, `user://` is the browser's own storage (IndexedDB). Files are writ
 | `test` | Only in a house made by Dev Mode: true. It's never written to `now.json`, isn't saved at a council and earns no achievements. One the player saves by hand stays a test house |
 
 Towns, regions and backers are saved by id. A town that is taken off the world map closes when the save is opened. Everything else about it (where it is, its people, its layout) is read fresh, so a changed map shows in old saves too.
+
+**Borrowers are saved by number.** A shop has `who`, the person's number in the file of its town's region; `till`, the day they're gone; and `kin`, what their family remembers. Vraki Atlas never changes a number once a region is approved. Their name, trade and family are read fresh. A shop without `who` (from an older save, in Cruro, or while a browser fetches the file) gets somebody as soon as there is one, so this needed no new version.
 
 ## Words
 
@@ -46,7 +49,7 @@ No sentence of the game is saved, only which one it is and what goes into it. So
 | `steward.report` | `id` and `v`, the same way |
 | `notices` | `id` and `v`, one of the `warnings` in `news.json` |
 
-A value is a number, an amount of money, or the id or name of a town, region, backer, rival or kind of trouble. An id in `news.json` is in people's saves: **never rename or remove one**, only change its words.
+A value is a number, an amount of money, or the id or name of a town, region, backer, rival or kind of trouble. `who` and `relative` are people's names as they were that day. An id in `news.json` is in people's saves: **never rename or remove one**, only change its words.
 
 ## Versions
 

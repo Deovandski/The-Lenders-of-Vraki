@@ -47,14 +47,16 @@ const FIELDS: Record<string, string[] | 'all'> = {
   'game/data/traditions.json': ['name', 'about'],
   'data/backers.json': ['bonus_name', 'bonus', 'catch', 'lore', 'later_bonus_name', 'later_bonus'],
   'game/world/factions.json': ['text'],
+  'game/world/people.json': ['trades', 'traits'],
 };
 const ABOUT: Record<string, string> = {
   'game/data/chips.json': 'a chip: "name" is the word on it (as short as you can, it has to fit a phone), "about" the sentence it says when pressed',
   'game/data/news.json': 'news, a warning or the steward\'s report. {nth} is "3rd"; {n} is the plain number, for languages that don\'t say it that way',
-  'game/data/rivals.json': 'a trait of somebody (one word), or somebody who is sent to sit in an office and annoy everyone, with a line about them',
+  'game/data/rivals.json': 'somebody who is sent to sit in an office and annoy everyone, with a line about them',
   'game/data/sharks.json': 'the rival loan sharks. "name" is a person: write it by sound, never by meaning. "about" introduces them, "calm" and "cross" are what they say to you, "why" is how two of them got on or fell out. Keep the jokes',
   'game/data/sounds.json': "Dev Mode's list: when a sound plays",
   'game/world/factions.json': 'the history of the world, told in the book in the year it happens',
+  'game/world/people.json': "somebody's trade or what they're like, shown by itself; the same word for a woman and a man if the language has one",
 };
 /** Shown as it is in every language. */
 const KEPT = ['The Lenders of Vraki'];
@@ -135,6 +137,7 @@ function data(value: Json, file: string, fields: string[] | 'all', add: Add, at:
   for (const [name, v] of Object.entries(value)) {
     if (name === '_about') continue;
     if (typeof v === 'string' && (fields === 'all' || fields.includes(name))) add(v, file, note(name));
+    else if (Array.isArray(v) && Array.isArray(fields) && fields.includes(name) && v.every((x) => typeof x === 'string')) v.forEach((x) => add(x as string, file, note(name)));
     else data(v, file, fields, add, fields === 'all' ? [name] : [...here, name]);
   }
 }

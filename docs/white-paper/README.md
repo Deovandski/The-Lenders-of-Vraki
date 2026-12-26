@@ -29,7 +29,7 @@ This folder is the foundation **The Lenders of Vraki** will be built on: an idle
 | [14 — Screens and art](14-screens-and-art.md): the map, zooming into a town, chips and panels, phones and computers | Direction on the zoom, chips and panels decided, details proposed, and playable, Dec 26, 2026 |
 | [15 — Technical architecture](15-technical-architecture.md): the engine, the world's data, saves, and testing it on people | Engine decided, the rest proposed, and playable, Dec 25, 2026 |
 | [16 — Depth, stewards and a clock that won't stop](16-depth-and-stewards.md): as hands-on as you want, a queue you can walk away from, stewards town by town, the no-stopping achievement | Direction decided, details proposed, Dec 25, 2026 |
-| [17 — The people of Vraki](17-people-of-vraki.md): names, trades, families, traits and vices, 10,000 people for each region, shared by all games | Asked for by Deovandski, details proposed, Dec 25, 2026 |
+| [17 — The people of Vraki](17-people-of-vraki.md): names, trades, families, traits and vices, 10,000 people for each region, shared by all games | Asked for by Deovandski, details proposed; the borrowers are playable, Dec 26, 2026 |
 | [18 — Stories, vices and blackmail](18-stories-vices-blackmail.md): stories players share, and what a lender does with what people hide | Direction decided, details proposed, Dec 25, 2026 |
 | [19 — Rival loan sharks](19-rivals.md): 34 of them with names and faces, what they think of you and why, and what you can do about it | Direction decided, details proposed, and playable, Dec 26, 2026 |
 | [20 — Stewards by name](20-stewards-by-name.md): one to hire for each city or kingdom, what they cost, how they behave, and their children after them | Direction decided, details proposed, Dec 26, 2026 |

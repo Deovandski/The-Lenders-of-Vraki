@@ -6,6 +6,7 @@ Drafted December 24, 2026, with the first playable version. **All proposed,** ex
 - **The line on top** always shows the money, what a month brings in, the date and the time until the next council, in real minutes.
 - **The map** is Deovandski's own world map. Your offices are pins with a roof in the colour of their terms, how many loans are ready (gold) and how many are late (red). It can be coloured by ire or by who holds each zone that year. The rival sharks' faces stand beside their home towns, and "Rivals" shows where each of them lends ([19](19-rivals.md)).
 - **A town** lies on the map, and zooming in goes into it (below). Your office is in the middle, with one shop per borrower. Shops grow taller where people trust you, get boarded up when they're seized or empty, and fly the rival's flag when one has them. Tap one to lend, collect or deal with it.
+- **A borrower** is a row on top of a tapped shop: their name, trade and age, and a chip when their family remembers you. "Family" opens their tree, with what they're like, and "Who borrows here" lists the town ([17](17-people-of-vraki.md)).
 - **Letters somebody wrote** (questions, warnings, endings) are ink on paper. Everything else is the lender's room at night.
 - **Text size** has three steps in Settings.
 

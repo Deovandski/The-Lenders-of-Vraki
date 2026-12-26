@@ -69,7 +69,7 @@ static func _values(kept: Dictionary) -> Dictionary:
 				out[key] = Balls.words(float(v))
 			"backer":
 				out[key] = Backers.name_of(str(v))
-			"rival", "who", "other":
+			"rival", "other":
 				out[key] = Rivals.name_of(str(v))
 			"trouble":
 				out[key] = Words.of(Rivals.trouble(str(v)).get("name", ""))

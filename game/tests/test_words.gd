@@ -68,7 +68,7 @@ func _names() -> void:
 ## after a save.
 func _book() -> void:
 	var said: Dictionary = Db.data("news")
-	var values := {"town": "sanbi", "region": "sanbi", "money": 170.0, "backer": "triangle-lovers", "rival": "fine-print", "n": 3, "need": 4, "who": "genzo", "other": "walter", "trouble": "bard", "house": "The {n} House", "question": "drought", "answer": "drought/0"}
+	var values := {"town": "sanbi", "region": "sanbi", "money": 170.0, "backer": "triangle-lovers", "rival": "genzo", "other": "walter", "trouble": "bard", "n": 3, "need": 4, "house": "The {n} House", "question": "drought", "answer": "drought/0", "who": "Amie Tobame", "relative": "Tess", "year": 1015}
 	var g := House.new_game("The {n} House", "flatland-bandit-families", 3)
 	for id: String in said.news:
 		News.add(g, "good", id, values)

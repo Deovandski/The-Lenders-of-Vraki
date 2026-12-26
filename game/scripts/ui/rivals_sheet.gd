@@ -88,7 +88,7 @@ func _facts(id: String) -> Array:
 	if Rivals.at_truce(g, id):
 		out.append({"kind": "at-truce", "until": int(Rivals.of(g).truce[id])})
 	for t: String in Rivals.mind(id).traits:
-		out.append({"icon": "person", "name": Words.of(Rivals.rules().traits[t].name), "about": Words.say("It's in their nature. It bends their mood, and what they do about it.")})
+		out.append({"icon": "person", "name": Words.of(t), "about": Words.say("It's in their nature. It bends their mood, and what they do about it.")})
 	if Rivals.is_shark(id):
 		out.append({"kind": "power", "value": Words.say("{n} of {all}", {"n": Words.number("%.1f" % Rivals.power(g, id)), "all": 3})})
 		var faction := str(Rivals.shark(id).get("faction", ""))
