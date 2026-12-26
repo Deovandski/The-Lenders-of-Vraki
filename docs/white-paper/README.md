@@ -32,7 +32,7 @@ This folder is the foundation **The Lenders of Vraki** will be built on: an idle
 | [17 — The people of Vraki](17-people-of-vraki.md): names, trades, families, traits and vices, 10,000 people for each region, shared by all games | Asked for by Deovandski, details proposed; the borrowers are playable, Dec 26, 2026 |
 | [18 — Stories, vices and blackmail](18-stories-vices-blackmail.md): stories players share, and what a lender does with what people hide | Direction decided, details proposed, Dec 25, 2026 |
 | [19 — Rival loan sharks](19-rivals.md): 34 of them with names and faces, what they think of you and why, and what you can do about it | Direction decided, details proposed, and playable, Dec 26, 2026 |
-| [20 — Stewards by name](20-stewards-by-name.md): one to hire for each city or kingdom, what they cost, how they behave, and their children after them | Direction decided, details proposed, Dec 26, 2026 |
+| [20 — Stewards by name](20-stewards-by-name.md): one to hire for each city or kingdom, what they cost, how they behave, and their children after them | Direction decided, details proposed, and playable, Dec 26, 2026 |
 | [22 — Adventurers, and whoever disappears](22-adventurers.md): loans for quests, journeys on the map, and quests to find who didn't come back | Asked for by Deovandski, details proposed, and playable, Dec 26, 2026 |
 | [23 — Stats and graphs](23-stats-and-graphs.md): six pages of graphs about the money, the loans, the towns, the anger and the family, over 690 years | Asked for by Deovandski, details proposed, and playable, Dec 26, 2026 |
 

@@ -315,7 +315,7 @@ static func town(g: Dictionary, id: String) -> Array:
 		out.append({"kind": "doing-well"})
 	if Mods.on_ground(g, id):
 		out.append({"kind": "home-ground", "value": change(float(Lending.eco().ground_bonus))})
-	if t.clerk:
+	if t.clerk and Stewards.of(g, id).is_empty():
 		out.append({"kind": "clerk"})
 	return out
 

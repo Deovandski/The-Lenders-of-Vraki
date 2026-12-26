@@ -41,7 +41,7 @@ func shape() -> Variant:
 	var t: Dictionary = Game.g.towns.get(town, {})
 	if t.is_empty():
 		return [town, Lending.can_open(Game.g, town)]
-	return [town, t.terms, t.clerk, Effects.town(Game.g, town).map(func(e: Dictionary) -> String: return e.kind), VrakiDate.year(int(Game.g.day)), _shop, (t.shops as Array).size(), t.shops[_shop].s if _shop >= 0 and _shop < t.shops.size() else "", BorrowerCard.shape(t.shops[_shop]) if _shop >= 0 and _shop < t.shops.size() else [], int(t.level) >= int(Vraki.town(town).levels), Game.g.backer, Rivals.in_town(Game.g, town).map(func(id: String) -> String: return id + Rivals.stance(Game.g, id))]
+	return [town, t.terms, t.clerk, Effects.town(Game.g, town).map(func(e: Dictionary) -> String: return e.kind), VrakiDate.year(int(Game.g.day)), _shop, (t.shops as Array).size(), t.shops[_shop].s if _shop >= 0 and _shop < t.shops.size() else "", BorrowerCard.shape(t.shops[_shop]) if _shop >= 0 and _shop < t.shops.size() else [], int(t.level) >= int(Vraki.town(town).levels), Game.g.backer, Rivals.in_town(Game.g, town).map(func(id: String) -> String: return id + Rivals.stance(Game.g, id)), StewardCard.shape(Game.g, town)]
 
 
 func build() -> void:
@@ -136,7 +136,7 @@ func _office() -> void:
 				if Lending.level_up(Game.g, town):
 					Sound.play("bigger"),
 			Ui.RAISED, "up"))
-	if not Game.g.towns[town].clerk:
+	if not Lending.minded(Game.g, town):
 		row.add_child(buy(func() -> String: return Words.say("Hire a clerk"), func() -> float: return Lending.clerk_cost(Game.g, town), func() -> void:
 			if Lending.hire_clerk(Game.g, town):
 				Sound.play("clerk")
@@ -145,6 +145,9 @@ func _office() -> void:
 		add_child(row)
 	add_child(_terms())
 	_meters()
+	var steward := StewardCard.on_town(self, town)
+	if steward != null:
+		add_child(steward)
 	add_child(Ui.button(Words.say("Who borrows here"), func() -> void: BorrowersList.open(self, town)))
 
 
@@ -202,13 +205,16 @@ func _terms() -> Control:
 	for terms: String in Lending.TERMS:
 		var on: bool = g.towns[town].terms == terms
 		var b := Act.make(BackerCard.lane_name(terms), func() -> void:
-			Game.act(func() -> void: Lending.set_terms(Game.g, town, terms)), [{"icon": "percent", "value": Words.say("{rate} a day", {"rate": Words.percent(Lending.rate(terms, town))})}], Ui.lane_color(terms) if on else Ui.RAISED, "", Ui.INK if on else Ui.INK_LIGHT)
+			Game.act(func() -> void: Stewards.set_terms(Game.g, town, terms)), [{"icon": "percent", "value": Words.say("{rate} a day", {"rate": Words.percent(Lending.rate(terms, town))})}], Ui.lane_color(terms) if on else Ui.RAISED, "", Ui.INK if on else Ui.INK_LIGHT)
 		b.disabled = not terms in allowed
 		row.add_child(b)
 	var chips := Effects.terms(g, town, g.towns[town].terms)
 	if allowed.size() < 3:
 		chips.append({"icon": "ban", "name": Backers.name_of(g.backer), "about": _only(allowed)})
-	return Ui.column([row, Chip.rows(chips)], 6)
+	var all := Chip.rows(chips)
+	for c: Chip in StewardCard.who_chose(town):
+		all.add_child(c)
+	return Ui.column([row, all], 6)
 
 
 ## What each of the terms means, in words.

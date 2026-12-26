@@ -2,7 +2,7 @@
 	"_about": [
 		"What the house's book, the warnings and the steward's report say. A save keeps only the id and the values (scripts/sim/news.gd), so the words can be changed or translated at any time, in old saves too. Never reuse an id for something else.",
 		"Proposed, and all Game.",
-		"{who} is a borrower's or an adventurer's name as on their badge and {relative} a first name. Both are saved as written, in Latin letters. {year} is a year of the Vraki calendar.",
+		"{who} and {before} are the names of a borrower, a steward or an adventurer as on their badge, and {relative} a first name. All are saved as written, in Latin letters. {year} is a year of the Vraki calendar.",
 		"{town}, {region}, {money}, {backer}, {rival}, {other}, {trouble}, {question} and {answer} are filled in from what the save keeps, {n} is a number and {nth} the same number as '3rd'. 'one' and 'many' are for texts that count.",
 		"What a data file already words itself (the world's history, a backer's yearly surprise, a gamble) isn't here: the book keeps that English, and shows its translation."
 	],
@@ -54,6 +54,12 @@
 		"adv-grave": "What's left of {who} was found near {town}. It's too late for a revival.",
 		"found": "{who} was found in {town}, with a new face.",
 		"hunt-empty": "Whoever went looking for {who} came back alone.",
+		"steward-hired": "{who} runs {town} for you now.",
+		"steward-dismissed": "You let {who} go. {town} is without a steward.",
+		"steward-left": "{who} had enough of you and left. {town} is without a steward, and people there heard why.",
+		"steward-follows": "{who} runs {town} for you now, after {before}. They're family.",
+		"steward-last": "{who} stopped working, and nobody in the family can follow. {town} is without a steward.",
+		"steward-asks": "{who}, your steward in {town}, asks for a bigger share. No answer by the next council means no.",
 		"battalion": "{town} owed half of what it earns. Forway sent a battalion, and your office there is gone.",
 		"uprising-won": "The uprising won, and it pays its debts: many times over.",
 		"debt-paid": "Forway's debt is paid. The embassies open their doors again.",
@@ -87,6 +93,11 @@
 		"paid-forway": "Paid Forway {money}, on the day.",
 		"bribed": "Paid a bribe, because people were angry enough to raid us.",
 		"answered": "{question}: \"{answer}\". It was the careful answer.",
-		"heir": "The heir took the chair, with {backer} behind the house."
+		"heir": "The heir took the chair, with {backer} behind the house.",
+		"year": "Brought the house {money} in a year, and kept {kept}.",
+		"short": "{money} went missing, and nobody can say why.",
+		"level": "Made the office in {town} bigger. It's at level {n} now.",
+		"raise-yes": "Got the raise.",
+		"raise-no": "Didn't get the raise."
 	}
 }

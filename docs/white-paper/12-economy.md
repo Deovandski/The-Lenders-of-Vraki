@@ -32,4 +32,4 @@ Drafted December 24, 2026, with the first playable version. **All proposed** unl
 
 ## Does it hold?
 
-`npm run game:test -- --full` plays all 690 years with a fair, a neutral and a shark steward. All three reach 1390 and the money stays readable. That shows the numbers hold together. It doesn't show that they're fun: that takes a person playing.
+`npm run game:test -- --full` plays all 690 years with a fair, a neutral and a shark steward, and once more with somebody hired in every city that can pay for one. All four reach 1390 and the money stays readable. That shows the numbers hold together. It doesn't show that they're fun: that takes a person playing.

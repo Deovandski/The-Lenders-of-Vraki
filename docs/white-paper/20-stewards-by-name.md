@@ -1,6 +1,6 @@
 # 20 — Stewards by name
 
-Drafted December 26, 2026, from one of Deovandski's messages. It is word for word in the [research note](research/2026-12-26-stewards-by-name.md), with the sources and the measurements. It builds on "Handing over" and "A steward is somebody" in [chapter 16](16-depth-and-stewards.md). Nothing here is in the game yet.
+Drafted December 26, 2026, from one of Deovandski's messages. It is word for word in the [research note](research/2026-12-26-stewards-by-name.md), with the sources and the measurements. It builds on "Handing over" and "A steward is somebody" in [chapter 16](16-depth-and-stewards.md). A first version is in the game: [what's playable](#whats-playable) says what it does today.
 
 ## What he asked for (decided)
 
@@ -10,9 +10,25 @@ Drafted December 26, 2026, from one of Deovandski's messages. It is word for wor
 - **Different stewards have different prices,** and using one costs you.
 - **Their children are next in line** and keep the business going.
 
-He left one thing open: real people with names, or an abstract steward, one per city.
+- **They are real people, one per city.** He left this open in his message, and picked it the same day from three choices. The card said: "You hire somebody who lives there, with traits, trust and children, and they also run the villages nearby."
 
-## The answer: real people, and it isn't hard (proposed)
+## What's playable
+
+The first version, from December 26, 2026. All numbers and texts are proposed, and live in `game/data/stewards.json`.
+
+- **Hiring.** A city or kingdom with an office has a "Hire a steward" button. It shows three people of the town: who they are, what they're like, what they keep, what they lose, the terms they lean to and the price. They stay the same until the year is over.
+- **The work.** They collect, lend, deal with late loans and choose terms, in the city and in the villages of the region nearest to it. Terms you choose yourself stay until you let the steward choose again, and one press takes a town back. No clerk is needed.
+- **The money.** They keep 8% to 30% of the profit, and lose 3% to 24% to mistakes. The price is one to six months of what the city brings in. What you collect by hand has no share in it.
+- **Limits.** Before a town is too deep in debt or Forway too angry, they go back to fair terms. That differs from the first proposal below: your terms count when you set them, and their nature when you don't.
+- **Trust,** 0 to 100, with the reasons beside it. A lot makes them cheaper and better. With little, money goes missing, and in the end they leave and the town hears why.
+- **A raise.** At a council, one of them may ask for three points more.
+- **Family.** At four fifths of their life a child takes over, or else a grandchild, brother, sister, niece or nephew. It happens by itself, with a line in the book, so the clock never stops for it. You can see who is next, and let anyone go.
+- **Bigger offices,** only if you allow it.
+- **"Let a steward decide for you" stays,** for the whole house and its councils. Where you hired somebody, that person runs the town, and the house keeps no fifth there.
+
+**Not yet:** standing orders, a steward who opens a rival house, picking another child yourself, and stewards who tell you what they hear.
+
+## Why real people, and how hard it is
 
 **Hire real people from the [shared people of Vraki](17-people-of-vraki.md), and keep the job itself simple.** The rules of the job are the same work either way: who runs which town, what they cost, what they decide. An abstract steward needs all of that too. The names, the traits, the ages and the families already exist, so a real person adds little work, and gives a reason for everything a steward does.
 
@@ -34,6 +50,8 @@ He left one thing open: real people with names, or an abstract steward, one per 
 - **It's light.** The stewards add about 1 KB to a save of 40 KB. Opening the people of all four regions took about a second, once.
 - **There's always somebody to hire.** Every city and kingdom has at least four suitable people in every generation, except Cruro, whose people have no names. Somebody from another town can go there.
 - **They cost about a quarter of the profit,** wages and mistakes together. Today's steward costs a fifth.
+
+The rest of this chapter is the proposal as it was written before building.
 
 ## Who you can hire (proposed)
 
@@ -101,9 +119,9 @@ One number from 0 to 100, shown as a face and a word.
 - **A family lasts,** but not forever: about 85 years if only children count, about 215 if the wider family does. When a line ends, that's a page in the book of the house.
 - **A steward can outlast you.** A human works about 45 years, and your own heirs change every 30. A Darfarie in Gandew works about 120, so one steward sees four or five heads of your house.
 
-## One for each city, and the villages around it (proposed)
+## One for each city, and the villages around it (decided)
 
-He said city or kingdom, and the numbers agree. There are 20 cities and kingdoms that borrow, and 49 villages.
+He said city or kingdom, picked it with the villages nearby, and the numbers agree. There are 20 cities and kingdoms that borrow, and 49 villages.
 
 | A steward for | Somebody new takes over |
 | --- | --- |
@@ -123,9 +141,9 @@ What chapter 16 proposes still holds: what you set by hand stays set, and one pr
 
 ## In what order (proposed)
 
-1. **The borrowers' names and families,** which other work is already bringing in. Stewards use the same reader.
-2. **One steward per city:** three to choose from, a price, a share, their own leaning, and a report. Playable by itself.
-3. **Trust and children.**
+1. **The borrowers' names and families.** *Playable.* Stewards use the same reader.
+2. **One steward per city:** three to choose from, a price, a share, their own leaning, and a report. *Playable.*
+3. **Trust and children.** *Playable.*
 4. **Standing orders,** then a steward who leaves and opens a rival house.
 
 Saves from before stay good: a house that has today's steward keeps it until you hire somebody.

@@ -18,6 +18,8 @@ static func _wrote(g: Dictionary, id: String, values := {}) -> void:
 ## Every ten days: terms, clerks, whoever a rival sent, and one good buy after another.
 static func work(g: Dictionary) -> void:
 	for id: String in g.towns:
+		if not Stewards.of(g, id).is_empty():
+			continue   # somebody you hired runs it
 		var want := wanted_terms(g, id)
 		if g.towns[id].terms != want:
 			Lending.set_terms(g, id, want)
@@ -41,14 +43,15 @@ static func _calm(g: Dictionary) -> void:
 		_wrote(g, "bribed")
 
 
-## The leaning, held back wherever a town or a region has had enough.
-static func wanted_terms(g: Dictionary, id: String) -> String:
+## The leaning, held back wherever a town or a region has had enough. `care`
+## moves both limits: a careful steward stops earlier.
+static func wanted_terms(g: Dictionary, id: String, leaning := "", care := 1.0) -> String:
 	var allowed := Lending.terms_allowed(g)
-	var want := str(g.steward.leaning)
+	var want := leaning if leaning != "" else str(g.steward.leaning)
 	var t: Dictionary = g.towns[id]
 	var cooling: bool = t.terms == "fair" and want != "fair"
-	var ire_most := (15.0 if cooling else 40.0) if int(g.forway.signatures) == 0 else 10.0
-	if float(t.strain) > (8.0 if cooling else 24.0) or Forway.ire(g, Vraki.town(id).region) > ire_most:
+	var ire_most := (15.0 if cooling else 40.0) * care if int(g.forway.signatures) == 0 else 10.0
+	if float(t.strain) > (8.0 if cooling else 24.0) * care or Forway.ire(g, Vraki.town(id).region) > ire_most:
 		want = "fair"
 	return want if want in allowed else str(allowed[0])
 
@@ -61,7 +64,7 @@ static func _buy(g: Dictionary) -> bool:
 	for id: String in g.towns:
 		var t: Dictionary = g.towns[id]
 		var worth := Lending.unit(g, id)
-		if not t.clerk and Lending.clerk_cost(g, id) <= purse:
+		if not Lending.minded(g, id) and Lending.clerk_cost(g, id) <= purse:
 			what = ["clerk", id]
 			break
 		if int(t.level) < int(Vraki.town(id).levels):
@@ -115,6 +118,8 @@ static func hold_council(g: Dictionary) -> bool:
 	if Forway.most_ire(g) > 55.0 and Forway.bribe_cost(g) < float(g.money) * 0.4:
 		if Forway.bribe(g):
 			_wrote(g, "bribed")
+	for seat: String in Stewards.all_of(g):   # it's paid the same way, and says yes
+		Stewards.answer(g, seat, true)
 	if not c.answered:
 		var e := Choices.event("councils", c.event)
 		var i := Choices.safe_option(e)

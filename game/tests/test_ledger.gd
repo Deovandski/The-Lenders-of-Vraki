@@ -7,6 +7,7 @@ func _init() -> void:
 	_names()
 	_adds_up()
 	_by_hand()
+	_hired()
 	var g := _heirs()
 	_old_house()
 	_size(g)
@@ -75,6 +76,22 @@ func _adds_up() -> void:
 		Sim.run(again, 400)
 		again.notices.clear()
 		ok((again.ledger.year.day as Array).size() == 26, "the books go on after a save is opened")
+
+
+## Stewards you hired: their price, their share and what they lose.
+func _hired() -> void:
+	var g := House.new_game("Hired", "sundeaths-pharaoh", 11)
+	var began := float(g.money) + 1e6
+	g.money = began
+	g.ledger.money = began
+	Lending.open_office(g, "sanbi")
+	Stewards.hire(g, "sanbi", Stewards.candidates(g, "sanbi")[0])
+	Check.play(g, 1500, func(h: Dictionary) -> void:
+		if int(h.day) % 10 == 0:
+			Stewards.work(h))
+	_check(g, began, "with a steward hired")
+	var r := Ledger.rows(g, "5y")
+	ok(["out:hired", "out:hired-share", "out:hired-lost"].all(func(n: String) -> bool: return Ledger.total(Ledger.line(r, n)) > 0.0), "and what they cost can be seen")
 
 
 ## What only a player does: knocking, taking shops, gifts, and Forway's loan.
