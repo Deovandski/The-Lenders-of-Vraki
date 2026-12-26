@@ -43,6 +43,10 @@
   "en": "The website",
   "t": "Laman web"
  },
+ "68609740f73f": {
+  "en": "This is the privacy policy of The Lenders of Vraki, the game and its website. Both are made by Deovandski Skibinski Junior (“Deovandski”). <strong>Neither one collects anything about you.</strong> Last changed on December 26, 2026.",
+  "t": "Ini ialah dasar privasi The Lenders of Vraki, permainan dan laman webnya. Kedua-duanya dibuat oleh Deovandski Skibinski Junior (“Deovandski”). <strong>Kedua-duanya tidak mengumpul apa-apa tentang anda.</strong> Kali terakhir diubah pada 26 Disember 2026."
+ },
  "7ceacdcaab4c": {
   "en": "Privacy policy",
   "t": "Dasar privasi"
@@ -55,10 +59,6 @@
   "en": "The game",
   "t": "Permainan"
  },
- "98c0eee29ed5": {
-  "en": "This is the privacy policy of The Lenders of Vraki, the game and its website. Both are made by Deovandski Skibinski Junior (“Deovandski”). <strong>Neither one collects anything about you.</strong> Last changed on December 25, 2026.",
-  "t": "Ini ialah dasar privasi The Lenders of Vraki, permainan dan laman webnya. Kedua-duanya dibuat oleh Deovandski Skibinski Junior (“Deovandski”). <strong>Kedua-duanya tidak mengumpul apa-apa tentang anda.</strong> Kali terakhir diubah pada 25 Disember 2026."
- },
  "9a1fc1731f62": {
   "en": "Questions",
   "t": "Soalan"
@@ -67,9 +67,9 @@
   "en": "Write to <a href=\"mailto:Deovandski@outlook.com\">Deovandski@outlook.com</a>, or open an <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">issue</a> on GitHub, where everybody can read it. If you write an email, Deovandski sees your address and what you wrote. He uses them only to answer you, and deletes them if you ask.",
   "t": "Tulis kepada <a href=\"mailto:Deovandski@outlook.com\">Deovandski@outlook.com</a>, atau buka satu <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">isu</a> di GitHub, yang boleh dibaca oleh semua orang. Jika anda menulis e-mel, Deovandski melihat alamat anda dan perkara yang anda tulis. Dia menggunakannya hanya untuk menjawab anda, dan memadamnya jika anda minta."
  },
- "cce14c43696f": {
-  "en": "The game keeps your saves, your achievements and your settings (language, text size, sound volume, Dev Mode) on your device: in the browser’s storage (IndexedDB) when you play in a browser, or in the game’s own folder when it’s installed on a computer or a phone. It has no account, no ads and no analytics, and it sends nothing anywhere. In a browser, picking Chinese, Japanese, Korean, Arabic, Thai or Hindi downloads that language’s letters from this same website. “Move a save to another device” gives you your save as text to copy yourself. The Privacy policy and Terms of service buttons in the game’s Settings open this website in your browser.",
-  "t": "Permainan ini menyimpan simpanan, pencapaian dan tetapan anda (bahasa, saiz teks, kelantangan bunyi, Mod Dev) pada peranti anda: dalam storan pelayar (IndexedDB) apabila anda bermain dalam pelayar, atau dalam folder permainan itu sendiri apabila ia dipasang pada komputer atau telefon. Ia tiada akaun, tiada iklan dan tiada analitik, dan tidak menghantar apa-apa ke mana-mana. Dalam pelayar, memilih bahasa Cina, Jepun, Korea, Arab, Thai atau Hindi akan memuat turun huruf bahasa itu daripada laman web ini juga. “Pindahkan simpanan ke peranti lain” memberi anda simpanan anda sebagai teks untuk disalin sendiri. Butang Dasar privasi dan Terma perkhidmatan dalam Tetapan permainan membuka laman web ini dalam pelayar anda."
+ "d13e71795c4e": {
+  "en": "The game keeps your saves, your achievements and your settings (language, text size, sound volume, Dev Mode, and whether you closed or finished the guide for new players) on your device: in the browser’s storage (IndexedDB) when you play in a browser, or in the game’s own folder when it’s installed on a computer or a phone. It has no account, no ads and no analytics, and it sends nothing anywhere. In a browser, picking Chinese, Japanese, Korean, Arabic, Thai or Hindi downloads that language’s letters from this same website, and opening an office in a new region downloads the names of the (made-up) people who live there. “Move a save to another device” gives you your save as text to copy yourself. The Privacy policy and Terms of service buttons in the game’s Settings open this website in your browser.",
+  "t": "Permainan ini menyimpan simpanan, pencapaian dan tetapan anda (bahasa, saiz teks, kelantangan bunyi, Mod Dev, dan sama ada anda telah menutup atau menamatkan panduan untuk pemain baharu) pada peranti anda: dalam storan pelayar (IndexedDB) apabila anda bermain dalam pelayar, atau dalam folder permainan itu sendiri apabila ia dipasang pada komputer atau telefon. Ia tiada akaun, tiada iklan dan tiada analitik, dan tidak menghantar apa-apa ke mana-mana. Dalam pelayar, memilih bahasa Cina, Jepun, Korea, Arab, Thai atau Hindi akan memuat turun huruf bahasa itu daripada laman web ini juga, dan membuka pejabat di wilayah baharu akan memuat turun nama orang (rekaan) yang tinggal di sana. “Pindahkan simpanan ke peranti lain” memberi anda simpanan anda sebagai teks untuk disalin sendiri. Butang Dasar privasi dan Terma perkhidmatan dalam Tetapan permainan membuka laman web ini dalam pelayar anda."
  },
  "d79f3c256bf6": {
   "en": "What The Lenders of Vraki keeps on your device, how to delete it, and who to ask. The game and its website collect nothing about you.",

@@ -31,8 +31,8 @@ msgstr "مكتب أفضل"
 msgid "A borrower's wedding"
 msgstr "زفاف مقترض"
 
-msgid "A chest left the house for {rival}. They'll be heard a little more for some years."
-msgstr "غادر صندوق العائلة إلى {rival}. سيُسمع هذا الصوت أكثر قليلًا لبضع سنوات."
+msgid "A chest left the house for {rival}. They'll be heard a little more from now on."
+msgstr "غادر صندوق العائلة إلى {rival}. سيُسمع هذا الصوت أكثر قليلًا من الآن فصاعدًا."
 
 msgid "A city representative wants to limit what a lender may ask. The vote is close, and the hallway is full of lenders."
 msgstr "يريد ممثل إحدى المدن أن يحدّ مما يحق للمُقرض أن يطلبه. التصويت متقارب، والرواق مليء بالمُقرضين."
@@ -42,6 +42,9 @@ msgstr "كان كاتب في القصر يحتفظ بقائمة الهدايا،
 
 msgid "A clerk gone"
 msgstr "ذهب كاتب"
+
+msgid "A client's grant in its last year"
+msgstr "رخصة زبون في سنتها الأخيرة"
 
 msgid "A collector with a borrowed heart went berserk. There's no office there any more."
 msgstr "هاج محصّل بقلب مستعار. لم يعد هناك مكتب."
@@ -94,6 +97,12 @@ msgstr "زال صديق"
 msgid "A friend of a friend is halfway a friend. A friend of an enemy isn't."
 msgstr "صديق الصديق نصف صديق. أما صديق العدو فلا."
 
+msgid "A gambit above it always fits. Move this one up."
+msgstr "فوقها مناورة تنطبق دائمًا. ارفع هذه."
+
+msgid "A gambit chose the terms here. Pick others yourself, and yours stay."
+msgstr "اختارت مناورةٌ الشروط هنا. اختر غيرها بنفسك فتبقى شروطك."
+
 msgid "A gamble"
 msgstr "مقامرة"
 
@@ -105,6 +114,9 @@ msgstr "هدية للمكتب المناسب، أو مال إلى فورواي �
 
 msgid "A good day to lend. I checked twice."
 msgstr "يوم جيد للإقراض. تحققت مرتين."
+
+msgid "A good on the market"
+msgstr "سلعة في السوق"
 
 msgid "A green line is a friendship, a broken red one a feud. The friend of a friend thinks better of you, and the friend of an enemy doesn't."
 msgstr "الخط الأخضر صداقة، والأحمر المتقطع عداوة. صديق الصديق يحسن الظن بك، وصديق العدو لا يفعل."
@@ -124,6 +136,9 @@ msgstr "مئة مغامر خلال ثلاثة أيام. لم يدفع أحد ث�
 msgid "A kind word"
 msgstr "كلمة طيبة"
 
+msgid "A late loan"
+msgstr "قرض متأخر"
+
 msgid "A ledger in the river"
 msgstr "دفتر في النهر"
 
@@ -142,6 +157,9 @@ msgstr "قرض متأخر"
 msgid "A loan is ready to collect"
 msgstr "قرض جاهز للتحصيل"
 
+msgid "A mine fell in"
+msgstr "انهار منجم"
+
 msgid "A month"
 msgstr "في الشهر"
 
@@ -154,8 +172,14 @@ msgstr "فتح فرع جديد بابه دون أن يسألك."
 msgid "A new house"
 msgstr "عائلة جديدة"
 
+msgid "A new house with the guide, from the first loan to the first steward."
+msgstr "عائلة جديدة مع الدليل، من القرض الأول إلى الوكيل الأول."
+
 msgid "A new office opens"
 msgstr "يُفتح مكتب جديد"
+
+msgid "A new vein"
+msgstr "عرق جديد"
 
 msgid "A ninth section was added to the treaty: Forway now manages the goods nobody can live without. The small traders who sold them all need money, and they need it today."
 msgstr "أُضيف بند تاسع إلى المعاهدة: صارت فورواي تدير البضائع التي لا يعيش أحد بدونها. وصغار التجار الذين كانوا يبيعونها يحتاجون جميعًا إلى المال، ويحتاجونه اليوم."
@@ -174,6 +198,15 @@ msgstr "يقلّ عدد من يفوّتون الموعد بمقدار الربع
 
 msgid "A quarter fewer borrowers miss the day."
 msgstr "يقلّ من يفوّتون الموعد بمقدار الربع."
+
+msgid "A quarter of {rival}'s business is yours. You both smiled when you shook hands. Neither of you meant it."
+msgid_plural "{n} quarters of {rival}'s business are yours now. The biggest chair at the table has your name on it."
+msgstr[0] "لا تملك أي ربع ({n}) من تجارة {rival}."
+msgstr[1] "صار لك ربع ({n}) من تجارة {rival}. ابتسم كلاكما عند المصافحة. ولم يكن أي منكما صادقًا."
+msgstr[2] "صار لك ربعان ({n}) من تجارة {rival}. وأكبر كرسي على المائدة يحمل اسمك."
+msgstr[3] "صار لك {n} أرباع من تجارة {rival}. وأكبر كرسي على المائدة يحمل اسمك."
+msgstr[4] "صار لك {n} ربعًا من تجارة {rival}. وأكبر كرسي على المائدة يحمل اسمك."
+msgstr[5] "صار لك {n} ربع من تجارة {rival}. وأكبر كرسي على المائدة يحمل اسمك."
 
 msgid "A quest you post costs its notice at once. Whoever brings them back gets a share of the debt, and only then."
 msgstr "المهمة التي تعلّقها تكلّفك ثمن الإعلان فورًا. ومن يعيدهم ينال نسبة من الدين، وعندها فقط."
@@ -222,6 +255,9 @@ msgstr "نسبة مما كسبته العام الماضي، دفعة واحدة
 
 msgid "A shop's worth"
 msgstr "قيمة المتجر"
+
+msgid "A sickness went through the herds, and the healthy ones are dear."
+msgstr "مرّ مرض بالقطعان، والسليم منها غالٍ."
 
 msgid "A small bandit group on the roads between Flatland, Sundeath and Forway, flattened by adventurers."
 msgstr "عصابة لصوص صغيرة على الطرق بين فلاتلاند وصنديث وفورواي، سحقها المغامرون."
@@ -283,6 +319,9 @@ msgstr "تحذير، أو فورواي تطالب بالدين"
 msgid "A widow brings a paper your grandfather signed. The debt was paid twice, by mistake."
 msgstr "تحضر أرملة ورقة وقّعها جدّك. سُدّد الدين مرتين بالخطأ."
 
+msgid "A word at court"
+msgstr "كلمة في البلاط"
+
 msgid "Accountant"
 msgstr "محاسب"
 
@@ -297,6 +336,9 @@ msgstr "الإنجازات: {n} من {all}"
 
 msgid "Active in the year Sinoi the Fisherman is set in."
 msgstr "نشطون في السنة التي تدور فيها ⁦Sinoi the Fisherman⁩."
+
+msgid "Add a gambit"
+msgstr "أضف مناورة"
 
 msgid "Adventurer Hunter/Rescuer"
 msgstr "تعقّب المغامرين أو إنقاذهم"
@@ -346,11 +388,17 @@ msgstr "طوال الليل، تحت النافذة، بالقافية. وعند
 msgid "All right"
 msgstr "حسنًا"
 
+msgid "All the quests"
+msgstr "كل المهام"
+
 msgid "Almost 80 years on the road and never revived once. Forway raised its revival fees that year."
 msgstr "قرابة 80 عامًا على الطريق بلا إحياء واحد. وفي ذلك العام رفعت فورواي رسوم الإحياء."
 
 msgid "Almost every loan is repaid on time, so income while you're away is the best in the game. It jumps when the sisters arrive."
 msgstr "يُسدَّد كل قرض تقريبًا في موعده، لذا فالدخل في غيابك هو الأفضل في اللعبة. ويقفز حين تصل الأخوات."
+
+msgid "Always"
+msgstr "دائمًا"
 
 msgid "ambitious"
 msgstr "طموح"
@@ -381,6 +429,9 @@ msgstr "سحبت سلطة توقيعها. الباقي على ورقة نفيك:
 
 msgid "An enemy is gone"
 msgstr "زال عدو"
+
+msgid "An exception"
+msgstr "استثناء"
 
 msgid "An heir takes over, and there's no Sapphire for the guild's book."
 msgstr "يتسلّم وريث، ولا سافاير لدفتر النقابة."
@@ -514,6 +565,9 @@ msgstr "في ذروتهم، ويعود عدّاء واحد من كل ثلاثة.
 msgid "At their widest, and starting to hang the wrong people faster than the right ones."
 msgstr "في أوسع انتشار لهم، وقد بدأوا يشنقون الأشخاص الخطأ أسرع من الصحيحين."
 
+msgid "At work"
+msgstr "تعمل الآن"
+
 msgid "Away"
 msgstr "في الخارج"
 
@@ -544,6 +598,9 @@ msgstr "الداعم: {want}. الآن: {have}."
 msgid "Backer angry"
 msgstr "داعم غاضب"
 
+msgid "Bad harvest"
+msgstr "محصول سيئ"
+
 msgid "Badge check"
 msgstr "تفتيش البطاقات"
 
@@ -570,6 +627,9 @@ msgstr "مصايد قطّاع الطرق"
 
 msgid "Bard"
 msgstr "شاعر جوّال"
+
+msgid "Barns"
+msgstr "المخازن"
 
 msgid "Barter is banned. Forway fines you when it finds out."
 msgstr "المقايضة محظورة. تغرّمك فورواي حين تكتشف الأمر."
@@ -685,6 +745,9 @@ msgstr "المقترضون تحت رعايتهن لا يهربون أبدًا، 
 msgid "Borrowers with no balls can repay in goods, so few ever default."
 msgstr "المقترضون الذين لا كرات معهم يمكنهم السداد بالبضائع، لذا قلّما يتخلف أحد."
 
+msgid "Bought"
+msgstr "مُشترى"
+
 msgid "Bought by rivals"
 msgstr "اشتراه منافسون"
 
@@ -709,6 +772,9 @@ msgstr "أحضر هدية"
 msgid "Bring the contract"
 msgstr "أحضر العقد"
 
+msgid "Broken"
+msgstr "منهار"
+
 msgid "Brothers and sisters"
 msgstr "الإخوة والأخوات"
 
@@ -727,14 +793,38 @@ msgstr "إحراق حقول ماجينا أكثر من أي أحد. وبعد ع�
 msgid "Butcher"
 msgstr "جزّار"
 
+msgid "Buy a quarter"
+msgstr "اشترِ ربعًا"
+
 msgid "Buy a round and sing along"
 msgstr "اشترِ جولة شراب وغنِّ معهم"
+
+msgid "Buy a tenth"
+msgstr "اشترِ العُشر"
 
 msgid "Buy adventurers' revival debts and charge them less than Forway does."
 msgstr "اشترِ ديون إحياء المغامرين وخذ منهم أقل مما تأخذ فورواي."
 
+msgid "Buy all of it"
+msgstr "اشترِ الكل"
+
+msgid "Buy half"
+msgstr "اشترِ النصف"
+
 msgid "Buy lunch for the hallway"
 msgstr "اشترِ الغداء لكل من في الرواق"
+
+msgid "Buy nothing"
+msgstr "لا تشترِ شيئًا"
+
+msgid "Buy some of it, as far as their lessons go, and never with the money your shops need. Stewards trade only what their own region makes best."
+msgstr "اشترِ بعضًا منها، بقدر ما تعلّمه الوكيل، وليس أبدًا بالمال الذي تحتاج إليه متاجرك. لا يتاجر الوكلاء إلا بما تُحسن منطقتهم صنعه."
+
+msgid "Buy the good"
+msgstr "اشترِ السلعة"
+
+msgid "Buy the rest"
+msgstr "اشترِ الباقي"
 
 msgid "Buy the seat"
 msgstr "اشترِ المقعد"
@@ -742,8 +832,17 @@ msgstr "اشترِ المقعد"
 msgid "Buy their empty shops"
 msgstr "اشترِ متاجرهم الفارغة"
 
-msgid "Buy them out"
-msgstr "اشترِ أعماله كلها"
+msgid "Buy what is cheaper than where it's heading, and sell it when it got there. Every deal costs a little."
+msgstr "اشترِ ما هو أرخص من السعر الذي يتجه إليه، وبِعه حين يبلغه. كل صفقة تكلف قليلًا."
+
+msgid "Buy what pays back first"
+msgstr "اشترِ الأسرع استردادًا"
+
+msgid "Buyers"
+msgstr "المشترون"
+
+msgid "Buying a lot of it makes it dearer, and selling a lot makes it cheaper. That fades in a few months."
+msgstr "شراء الكثير منها يرفع سعرها، وبيع الكثير منها يخفضه. ويزول ذلك في بضعة أشهر."
 
 msgid "by 5 years"
 msgstr "كل 5 سنوات"
@@ -778,6 +877,9 @@ msgstr "بالسنة"
 msgid "by you"
 msgstr "منك"
 
+msgid "Calm down"
+msgstr "التهدئة"
+
 msgid "Calming down"
 msgstr "هدوء الغضب"
 
@@ -802,8 +904,14 @@ msgstr "حمل الماء إلى الصحراء حين لم يستطع أحد ع
 msgid "Centuries of nothing changing make one nation under Forway sound reasonable for the first time."
 msgstr "قرون لم يتغير فيها شيء تجعل فكرة أمة واحدة تحت فورواي تبدو معقولة لأول مرة."
 
+msgid "Changed by you"
+msgstr "غيّرتها أنت"
+
 msgid "Cheap rent"
 msgstr "إيجار رخيص"
+
+msgid "Cheaper than usual by"
+msgstr "أرخص من المعتاد بـ"
 
 msgid "cheerful"
 msgstr "مرح"
@@ -819,6 +927,9 @@ msgstr "الأبناء"
 
 msgid "Chips"
 msgstr "الشارات"
+
+msgid "Chitin"
+msgstr "كيتين"
 
 msgid "Choose"
 msgstr "اختر"
@@ -871,6 +982,15 @@ msgstr "ذكي"
 msgid "Close"
 msgstr "إغلاق"
 
+msgid "Close the guide"
+msgstr "أغلق الدليل"
+
+msgid "Close them"
+msgstr "أغلق تجارتهم"
+
+msgid "Close {who} for good?"
+msgstr "أتغلق {who} إلى الأبد؟"
+
 msgid "Closed the book, and nobody made them"
 msgstr "أغلقوا الدفتر، ولم يجبرهم أحد"
 
@@ -913,6 +1033,9 @@ msgstr "اخرج. وأحضر الكاتب. أحضر اثنين."
 msgid "Common courtesan"
 msgstr "من المحظيات العاديات"
 
+msgid "Comparative advantage"
+msgstr "الأفضلية النسبية"
+
 msgid "Congratulate the friend properly"
 msgstr "هنّئ الصديق كما يجب"
 
@@ -933,6 +1056,9 @@ msgstr "طبّاخ"
 
 msgid "Copied"
 msgstr "نُسخ"
+
+msgid "Copper"
+msgstr "نحاس"
 
 msgid "Copy"
 msgstr "نسخ"
@@ -1042,11 +1168,20 @@ msgstr "أيام في الثانية. اللعبة العادية تسير دا�
 msgid "Deadline"
 msgstr "المهلة"
 
+msgid "Dearer than usual by"
+msgstr "أغلى من المعتاد بـ"
+
 msgid "Debt"
 msgstr "الدين"
 
 msgid "Debt grows"
 msgstr "الدين ينمو"
+
+msgid "Debt over"
+msgstr "الدين فوق"
+
+msgid "Debt under"
+msgstr "الدين تحت"
 
 msgid "Deep pockets"
 msgstr "جيوب عميقة"
@@ -1096,6 +1231,9 @@ msgstr "كتوم، دقيق المواعيد، ممل. تكاد تكون كام�
 msgid "Dislikes your name"
 msgstr "لا يعجبه اسمك"
 
+msgid "Do nothing"
+msgstr "لا تفعل شيئًا"
+
 msgid "Does what you say, and what others say too."
 msgstr "يفعل ما تقوله، وما يقوله الآخرون أيضًا."
 
@@ -1104,6 +1242,12 @@ msgstr "لا يدوم"
 
 msgid "Doing well"
 msgstr "حالها جيدة"
+
+msgid "Domar Beer"
+msgstr "بيرة الدومار"
+
+msgid "Domar Flour"
+msgstr "دقيق الدومار"
 
 msgid "Don't pay"
 msgstr "لا تدفع"
@@ -1123,6 +1267,9 @@ msgstr "على امتداد الطريق"
 msgid "down-to-earth"
 msgstr "واقعي"
 
+msgid "Dried Fish"
+msgstr "سمك مجفف"
+
 msgid "Dry it and read it"
 msgstr "جفّفه واقرأه"
 
@@ -1131,6 +1278,9 @@ msgstr "الاستحقاق"
 
 msgid "Due at the council {when} ({real}). It's a tenth of what you earn in a kingdom, a fifth in a city and 15% in a village, and more where people are angry."
 msgstr "تُدفع في المجلس {when} ({real}). هي عُشر ما تكسبه في المملكة، وخُمسه في المدينة، و15% في القرية، وأكثر حيث الناس غاضبون."
+
+msgid "each"
+msgstr "للواحدة"
 
 msgid "Each admires the other's hat"
 msgstr "كل منهما معجب بقبعة الآخر"
@@ -1210,11 +1360,17 @@ msgstr "كل خمس سنوات توزّع فورواي من يحق له بيع �
 msgid "Every five years the clock stops: the bill is paid, and the house answers a question."
 msgstr "كل خمس سنوات تتوقف الساعة: تُدفع الفاتورة، وتجيب العائلة عن سؤال."
 
+msgid "Every five years there's a council, and Forway wants its share. The money for it is put aside by itself."
+msgstr "كل خمس سنوات ينعقد مجلس، وتريد فورواي حصتها. ويُجنَّب المال اللازم من تلقاء نفسه."
+
 msgid "Every gift makes the next one more expensive, until an heir takes over."
 msgstr "كل هدية ترفع ثمن التي تليها، حتى يتسلّم وريث."
 
 msgid "Every head"
 msgstr "كل الرؤساء"
+
+msgid "Every kind of decision, such as a town's terms or a late loan, is read by itself: the first gambit that fits wins, and the ones below it don't count. The colour of what it does shows the kind."
+msgstr "كل نوع من القرارات، مثل شروط بلدة أو قرض متأخر، يُقرأ وحده: أول مناورة تنطبق هي التي تفوز، وما تحتها لا يُحسب. ولون ما تفعله يدل على النوع."
 
 msgid "Every late loan is torn up. Nobody pays it, and nobody forgets it."
 msgstr "يُمزَّق كل قرض متأخر. لا أحد يدفعه، ولا أحد ينساه."
@@ -1273,6 +1429,15 @@ msgstr "صار لدى كل قرية كرات الآن. آخر سوق في أطل
 msgid "Every village you have an office in makes all your loans this much bigger."
 msgstr "كل قرية لك فيها مكتب تكبّر كل قروضك بهذا القدر."
 
+msgid "Everybody has a price. Buy a rival a quarter at a time, and each quarter brings you its share every month. With all four, they work for you."
+msgstr "لكل واحد ثمن. اشترِ منافسًا ربعًا بعد ربع، وكل ربع يجلب لك حصته كل شهر. وبالأربعة يعمل لحسابك."
+
+msgid "Everybody said {rival} would be gone by now. Everybody hadn't seen who pays their bills."
+msgstr "قال الجميع إن {rival} لن يبقى لهم أثر الآن. والجميع لم يروا من يدفع الفواتير."
+
+msgid "Everybody wants armour"
+msgstr "الجميع يريد دروعًا"
+
 msgid "Everyone at the gathering agrees that nothing happened. They discuss it for four days."
 msgstr "يتفق كل من في الاجتماع على أن شيئًا لم يحدث. ويناقشون ذلك أربعة أيام."
 
@@ -1303,14 +1468,17 @@ msgstr "كل ما خرج في المدة المعروضة، الأكثر أول�
 msgid "Everything the game can ask, to read here or to answer in a test house."
 msgstr "كل ما يمكن أن تسأله اللعبة، لتقرأه هنا أو تجيب عنه في عائلة تجريبية."
 
-msgid "Everything the house has, less what it owes: the balls in the chest, what borrowers still have of yours, and what Forway owes back, without its next bill. A gold line is a new head of the family."
-msgstr "كل ما لدى العائلة، ناقص ما عليها: الكرات في الصندوق، وما زال من مالك لدى المقترضين، وما على فورواي أن تعيده، دون فاتورتها التالية. الخط الذهبي رئيس جديد للعائلة."
+msgid "Everything the house has, less what it owes: the balls in the chest, what borrowers still have of yours, what Forway owes back, your part of other lenders and your goods, without Forway's next bill. A gold line is a new head of the family."
+msgstr "كل ما لدى العائلة، ناقص ما عليها: الكرات في الصندوق، وما زال من مالك لدى المقترضين، وما على فورواي أن تعيده، ونصيبك من مُقرضين آخرين، وسلعك، دون فاتورة فورواي التالية. الخط الذهبي رئيس جديد للعائلة."
 
 msgid "Ex-adventurers angry at Forway's revival fees. After a revival, Forway takes 50% of quest profits until the debt is paid."
 msgstr "مغامرون سابقون غاضبون من رسوم الإحياء في فورواي. بعد الإحياء تأخذ فورواي 50% من أرباح المهام حتى يُسدَّد الدين."
 
 msgid "Exile to Hifuna"
 msgstr "النفي إلى هيفونا"
+
+msgid "Extensions from"
+msgstr "التمديدات من"
 
 msgid "Extra months"
 msgstr "أشهر إضافية"
@@ -1327,6 +1495,9 @@ msgstr "الفصائل"
 msgid "Factions around your offices"
 msgstr "الفصائل حول مكاتبك"
 
+msgid "Factions who rob people are strong where it's made, so less of it arrives."
+msgstr "الفصائل التي تسلب الناس قوية حيث تُصنع، لذا يصل منها أقل."
+
 msgid "Fair"
 msgstr "منصف"
 
@@ -1339,6 +1510,12 @@ msgstr "قروض منصفة"
 msgid "Fair name"
 msgstr "اسم منصف"
 
+msgid "Fair terms"
+msgstr "شروط منصفة"
+
+msgid "Fair, or a shark"
+msgstr "منصف، أم مرابٍ"
+
 msgid "\"Fair-work and fair-pay\". The price stated is the price, and a promise is kept to the day. The three sisters transform farming around 750 to 810 A.G."
 msgstr "«عمل منصف وأجر منصف». السعر المعلن هو السعر، والوعد يُوفى به في يومه. الأخوات الثلاث يغيّرن الزراعة بين نحو ⁦750⁩ و⁦810 A.G.⁩"
 
@@ -1347,6 +1524,12 @@ msgstr "عائلات لم يبقَ لها بيرل تغوص لأجله تبدأ 
 
 msgid "Family"
 msgstr "العائلة"
+
+msgid "Family holds it against you"
+msgstr "عائلته تحقد عليك"
+
+msgid "Family likes you"
+msgstr "عائلته تحبك"
 
 msgid "Family name"
 msgstr "اسم العائلة"
@@ -1378,6 +1561,12 @@ msgstr "قاوم"
 msgid "File it"
 msgstr "ضعه في الأدراج"
 
+msgid "Fill the barns"
+msgstr "املأ المخازن"
+
+msgid "Fill the chest. Nothing is bought before a year's earnings are in it, and then only what's cheap."
+msgstr "املأ الصندوق. لا يُشترى شيء قبل أن يصير فيه مكسب سنة، وبعدها لا يُشترى إلا الرخيص."
+
 msgid "Find the singer"
 msgstr "جِد المغني"
 
@@ -1386,6 +1575,18 @@ msgstr "خبّاز كعك الأصابع"
 
 msgid "Finish a rival shark."
 msgstr "أنهِ مرابيًا منافسًا."
+
+msgid "Finish a whole faction."
+msgstr "اقضِ على فصيل بأكمله."
+
+msgid "Finished the lessons in trading. That makes level {n}."
+msgstr "أنهيت دروس التجارة. وصلت إلى المستوى {n}."
+
+msgid "First steps"
+msgstr "الخطوات الأولى"
+
+msgid "First steps is in the menu if you want it."
+msgstr "ستجد «الخطوات الأولى» في القائمة إن أردت."
 
 msgid "First through the door when Forway took Totame."
 msgstr "العبور من الباب قبل الجميع حين استولت فورواي على توتامي."
@@ -1399,8 +1600,14 @@ msgstr "صيّاد سمك"
 msgid "Five dinners a week"
 msgstr "خمس مآدب في الأسبوع"
 
+msgid "Five more years"
+msgstr "خمس سنوات أخرى"
+
 msgid "Five thousand pearls"
 msgstr "خمسة آلاف بيرل"
+
+msgid "Five years are over for {who} from {town} and the {good}. The loan came back: {money}."
+msgstr "{who}، من {town}: انتهت السنوات الخمس. السلعة: {good}. عاد القرض: {money}."
 
 msgid "Five years in the book, and {money} earned. The clock waits for you."
 msgstr "خمس سنوات في الدفتر، والمكسب {money}. الساعة تنتظرك."
@@ -1414,11 +1621,20 @@ msgstr "نقابات اللصوص في فلاتلاند"
 msgid "Folded under Hidden Soreno."
 msgstr "انضوت تحت هيدن سورينو."
 
+msgid "Follows the house"
+msgstr "تتبع العائلة"
+
 msgid "FoodShare carrier"
 msgstr "ناقل تقاسم الطعام"
 
-msgid "For one winter nobody else lends money anywhere. The whole trade is yours, and there's nobody left to argue with. In spring a new sign goes up across the street. You almost send flowers."
-msgstr "طوال شتاء واحد لا يُقرض أحد غيرك مالًا في أي مكان. المهنة كلها لك، ولم يبقَ من تتجادل معه. وفي الربيع تُرفع لافتة جديدة في الجهة المقابلة من الشارع. تكاد ترسل الزهور."
+msgid "for a kilo"
+msgstr "للكيلو"
+
+msgid "for a liter"
+msgstr "للتر"
+
+msgid "For one winter nobody lends money anywhere without your say. The whole trade is yours, and there's nobody left to argue with. In spring a new sign goes up across the street. You almost send flowers."
+msgstr "طوال شتاء واحد لا يُقرض أحد مالًا في أي مكان من دون إذنك. المهنة كلها لك، ولم يبقَ من تتجادل معه. وفي الربيع تُرفع لافتة جديدة في الجهة المقابلة من الشارع. تكاد ترسل الزهور."
 
 msgid "Forget about it"
 msgstr "انسَ الأمر"
@@ -1428,6 +1644,9 @@ msgstr "اعفُ"
 
 msgid "Forgive it"
 msgstr "اعفُ عنه"
+
+msgid "Forgive the loan"
+msgstr "اعفُ عن القرض"
 
 msgid "Forgive twenty loans."
 msgstr "اعفُ عن عشرين قرضًا."
@@ -1501,11 +1720,20 @@ msgstr "تتخلى فورواي عن الاغتيالات الدقيقة وتو�
 msgid "Forway got a letter about {rival}. Nobody signed it, and everybody knows your handwriting."
 msgstr "تلقّت فورواي رسالة عن {rival}. لم يوقّعها أحد، والجميع يعرف خط يدك."
 
+msgid "Forway granted the advantage in {good} to {who} from {town}. They're your client, and everybody knows it."
+msgstr "منحت فورواي الأفضلية إلى {who}، من {town}. السلعة: {good}. من زبائنك، والجميع يعرف ذلك."
+
+msgid "Forway grants the advantage for five years. In the last year you can renew it with influence."
+msgstr "تمنح فورواي الأفضلية لخمس سنوات. وفي السنة الأخيرة يمكنك تجديدها بالنفوذ."
+
 msgid "Forway has called in more than the house has. At the council, pay what there is."
 msgstr "طالبت فورواي بأكثر مما لدى العائلة. في المجلس، ادفع ما هو موجود."
 
 msgid "Forway is paid"
 msgstr "يُدفع لفورواي"
+
+msgid "Forway lets them make it for all of Vraki."
+msgstr "تسمح لهم فورواي بصنعها لكل فراكي."
 
 msgid "Forway lists {who} as Presumed Soul Dead, and keeps the badge."
 msgstr "{who}: روح يُفترض موتها في قوائم فورواي، والبطاقة تبقى لديها."
@@ -1567,6 +1795,9 @@ msgstr "تأخذ فورواي هذا القدر من كل ما تكسبه حتى
 msgid "Forway takes Totame. The rest scatter."
 msgstr "تستولي فورواي على توتامي. ويتفرق الباقون."
 
+msgid "Forway took the grant for {good} back from {who} from {town}. {money} of your loan is gone."
+msgstr "استردت فورواي الرخصة من {who}، من {town}. السلعة: {good}. ضاع من قرضك {money}."
+
 msgid "Forway took what it was owed out of the money you store with it."
 msgstr "أخذت فورواي ما لها عليك من المال الذي تودعه لديها."
 
@@ -1576,8 +1807,14 @@ msgstr "تعاملك فورواي كمتآمر، فتبدأ فاتورتك عا�
 msgid "Forway turns the world over looking for them, finds nothing, and spends so much that people blame the taxes on it."
 msgstr "تقلب فورواي العالم بحثًا عنهم فلا تجد شيئًا، وتنفق كثيرًا حتى صار الناس يلومون الضرائب على ذلك."
 
+msgid "Forway won't hear of another one. More offices make room for more."
+msgstr "لا تريد فورواي أن تسمع عن أخرى. مكاتب أكثر تفسح مكانًا للمزيد."
+
 msgid "Forway's battalion is here for another {time}."
 msgstr "كتيبة فورواي باقية هنا {time} أخرى."
+
+msgid "Forway's battalion sits in towns that make it, so less of it leaves."
+msgstr "كتيبة فورواي تجثم في بلدات تصنعها، لذا يخرج منها أقل."
 
 msgid "Forway's bill"
 msgstr "فاتورة فورواي"
@@ -1590,6 +1827,9 @@ msgstr "دُفعت فاتورة فورواي."
 
 msgid "Forway's debt is paid. The embassies open their doors again."
 msgstr "سُدّد دين فورواي. تفتح السفارات أبوابها من جديد."
+
+msgid "Forway's grants"
+msgstr "رخص فورواي"
 
 msgid "Forway's loan"
 msgstr "قرض فورواي"
@@ -1696,6 +1936,12 @@ msgstr "موّل الانتفاضة"
 msgid "Further away"
 msgstr "أبعد"
 
+msgid "Gambit"
+msgstr "مناورة"
+
+msgid "Gambits for {town}"
+msgstr "مناورات {town}"
+
 msgid "Game over"
 msgstr "انتهت اللعبة"
 
@@ -1726,11 +1972,17 @@ msgstr "غينزو"
 msgid "Gertrude"
 msgstr "غيرترود"
 
+msgid "Get it back"
+msgstr "استرده"
+
 msgid "Get your first loan paid back."
 msgstr "استردّ قرضك الأول."
 
 msgid "Gets around to it. More of your money is lost."
 msgstr "سيفعلها يومًا ما. يضيع من مالك أكثر."
+
+msgid "Gift to Forway"
+msgstr "هدية إلى فورواي"
 
 msgid "Gifts"
 msgstr "الهدايا"
@@ -1740,6 +1992,9 @@ msgstr "هدايا البلاط"
 
 msgid "Gifts to Forway"
 msgstr "هدايا لفورواي"
+
+msgid "Give another month: free on fair terms, and sold for a part of the debt on the others. Somebody who can't pay for it goes to the next gambit."
+msgstr "أعطِ شهرًا آخر: مجانًا بالشروط المنصفة، ومقابل جزء من الدين بغيرها. ومن لا يستطيع دفع ثمنه ينتقل إلى المناورة التالية."
 
 msgid "Give it"
 msgstr "أعطه إياها"
@@ -1768,6 +2023,9 @@ msgstr "زالوا كفصيل. وبقي الحقد."
 msgid "Gone. The last of them become fishermen."
 msgstr "زالوا. يصير آخرهم صيادي سمك."
 
+msgid "Good harvest"
+msgstr "محصول جيد"
+
 msgid "Good news"
 msgstr "أخبار جيدة"
 
@@ -1776,6 +2034,21 @@ msgstr "ورق جيد"
 
 msgid "Good with money. If some is missing, you won't hear it from them."
 msgstr "بارع في المال. إن نقص شيء منه، فلن تسمع ذلك منه."
+
+msgid "Goods"
+msgstr "سلع"
+
+msgid "Goods bought"
+msgstr "سلع مشتراة"
+
+msgid "Goods sold again"
+msgstr "سلع أعيد بيعها"
+
+msgid "{good}, {town}"
+msgstr "{good}، {town}"
+
+msgid "{good}: {event}. You have some of it."
+msgstr "{good}: {event}. لديك منها."
 
 msgid "gossip"
 msgstr "نمّام"
@@ -1792,8 +2065,20 @@ msgstr "الأحفاد"
 msgid "Grandparents"
 msgstr "الأجداد"
 
+msgid "Granted for"
+msgstr "مدة المنح"
+
+msgid "Grants"
+msgstr "الرخص"
+
+msgid "Grants taken back"
+msgstr "رخص مستردّة"
+
 msgid "greedy"
 msgstr "جشع"
+
+msgid "Grow"
+msgstr "التوسع"
 
 msgid "Growing, peaceful, and ignored. It fails for now."
 msgstr "تكبر، وهي سلمية، ولا يأبه بها أحد. تفشل في الوقت الحالي."
@@ -1803,6 +2088,12 @@ msgstr "حراسة العمال الذين بنوا المنارات، ورفض 
 
 msgid "Guards on the desert road end the open hunting of Wozefaries. It carries on quietly through the Sand Sea guild."
 msgstr "حرّاس طريق الصحراء ينهون الصيد العلني للووزيفاريس. ويستمر في هدوء عبر نقابة بحر الرمال."
+
+msgid "Guide me"
+msgstr "أرشدني"
+
+msgid "Guilds are buying armour for their adventurers, and it's made of this."
+msgstr "تشتري النقابات دروعًا لمغامريها، وهي تُصنع من هذا."
 
 msgid "Guilty for a price"
 msgstr "مذنب مقابل ثمن"
@@ -1869,6 +2160,15 @@ msgstr "اجمع ثلاثة تواقيع على نفيك، واجعل أحدها
 
 msgid "Have twenty offices."
 msgstr "امتلك عشرين مكتبًا."
+
+msgid "{have} of {n} day"
+msgid_plural "{have} of {n} days"
+msgstr[0] "{have} من {n} يوم"
+msgstr[1] "{have} من يوم واحد ({n})"
+msgstr[2] "{have} من يومين ({n})"
+msgstr[3] "{have} من {n} أيام"
+msgstr[4] "{have} من {n} يومًا"
+msgstr[5] "{have} من {n} يوم"
 
 msgid "He agrees with whoever spoke last. Speak last."
 msgstr "يوافق آخر من تكلم. تكلم أخيرًا."
@@ -1939,6 +2239,9 @@ msgstr "ابتسم مرة واحدة، عند حجز على بيت. ما زال 
 msgid "Head of the house"
 msgstr "رئيس العائلة"
 
+msgid "Heading for"
+msgstr "يتجه إلى"
+
 msgid "Heads of the house"
 msgstr "رؤساء العائلة"
 
@@ -1953,6 +2256,9 @@ msgstr "كثيرون في فورواي وفلاتلاند، ومتوسطون ف�
 
 msgid "Heir gets whole"
 msgstr "كاملًا للوريث"
+
+msgid "Help for a grant"
+msgstr "عون لرخصة"
 
 msgid "Help them apply"
 msgstr "ساعدهم على التقديم"
@@ -1972,6 +2278,9 @@ msgstr "صار هيدن سورينو محترمين أكثر من أن يُبق�
 msgid "High"
 msgstr "مرتفع"
 
+msgid "High rates bring money, and anger. Fair ones are slow, but people pay by themselves. Press the one you want."
+msgstr "الفوائد العالية تجلب المال، والغضب. والمنصفة بطيئة، لكن الناس يدفعون من تلقاء أنفسهم. اضغط على ما تريد."
+
 msgid "Hire"
 msgstr "وظّف"
 
@@ -1986,6 +2295,9 @@ msgstr "لوحته معلقة في مكتبه هو. وهي الشيء الوحي
 
 msgid "History"
 msgstr "التاريخ"
+
+msgid "Hold"
+msgstr "الثبات"
 
 msgid "Hold a hundred Sapphires."
 msgstr "امتلك مئة سافاير."
@@ -2053,6 +2365,9 @@ msgstr "سرعة وثوق البلدات بك."
 msgid "How fast towns sink into debt."
 msgstr "سرعة غرق البلدات في الدين."
 
+msgid "How full your barns are with it. The bigger your offices where it's made, the more you may hold."
+msgstr "مدى امتلاء مخازنك بها. كلما كبرت مكاتبك حيث تُصنع، سُمح لك بخزن المزيد."
+
 msgid "How it works"
 msgstr "كيف يعمل هذا"
 
@@ -2089,6 +2404,9 @@ msgstr "كم يزيد، أو ينقص، المقترضون الذين يفوّت
 msgid "How many of the same family have run this city for you, one after another."
 msgstr "كم شخصًا من العائلة نفسها أدار هذه المدينة لك، واحدًا بعد الآخر."
 
+msgid "How many of your clients have the comparative advantage in a good, and how many you can have. Every third office makes room for one more."
+msgstr "كم من زبائنك لديه الأفضلية النسبية في سلعة، وكم يمكن أن يكون لديك. كل ثلاثة مكاتب تفسح مكانًا لواحد آخر."
+
 msgid "How many people borrow from this office, and how many the town has. Every new level brings another one."
 msgstr "كم شخصًا يقترض من هذا المكتب، وكم مقترضًا في البلدة. كل مستوى جديد يجلب واحدًا آخر."
 
@@ -2097,6 +2415,9 @@ msgstr "كم شخصًا كان يستطيع أن يقترض من العائلة.
 
 msgid "How many people live here."
 msgstr "كم شخصًا يعيش هنا."
+
+msgid "How many quarters of their business you own. Each pays you its share of what they earn, every month. From two quarters on they do nothing against you, and with all four they work for you. If they're ruined, the quarters are worth nothing."
+msgstr "كم ربعًا من تجارتهم تملك. كل ربع يدفع لك حصته مما يكسبونه، كل شهر. من ربعين فصاعدًا لا يفعلون شيئًا ضدك، وبالأربعة يعملون لحسابك. وإن أفلسوا، فلا قيمة للأرباع."
 
 msgid "How many times bigger your loans are because of the family's name. It grows with every heir."
 msgstr "كم ضعفًا كبرت قروضك بفضل اسم العائلة. ينمو مع كل وريث."
@@ -2127,6 +2448,9 @@ msgstr "كم تكبر، أو تصغر، فاتورة فورواي."
 
 msgid "How much bigger, or smaller, Forway's next bill gets."
 msgstr "كم تكبر، أو تصغر، فاتورة فورواي التالية."
+
+msgid "How much influence you have there, and how much this takes. Buy more on Forway's page."
+msgstr "كم لديك من النفوذ هناك، وكم يحتاج هذا. اشترِ المزيد في صفحة فورواي."
 
 msgid "How much money the house has."
 msgstr "كم من المال لدى العائلة."
@@ -2187,6 +2511,12 @@ msgstr "مدى القوة هذه السنة، من 3. كلما زادت، زاد
 
 msgid "How the bill works"
 msgstr "كيف تعمل الفاتورة"
+
+msgid "How the other regions do. Where people have money, they buy more, and the price goes up."
+msgstr "حال المناطق الأخرى. حيث يملك الناس المال يشترون أكثر، ويرتفع السعر."
+
+msgid "How the regions that make it do. Calm people without debt make more of it, and the price goes down."
+msgstr "حال المناطق التي تصنعها. الناس الهادئون بلا ديون يصنعون أكثر، فينخفض السعر."
 
 msgid "How they get on with the others"
 msgstr "علاقته بالآخرين"
@@ -2257,6 +2587,9 @@ msgstr "سأتولى الأمر"
 msgid "I'll have your office. I've already picked the curtains."
 msgstr "سآخذ مكتبك. اخترت الستائر."
 
+msgid "I'll take it from here"
+msgstr "سأكمل من هنا"
+
 msgid "I'll wait until your heir is more sensible."
 msgstr "سأنتظر حتى يصير وريثك أعقل."
 
@@ -2281,6 +2614,9 @@ msgstr "لو جاء عام 1390 اليوم، لكان نصيب {house}: {ending}
 msgid "If any of the debt is left after the next council, the house is finished, and it's a final end."
 msgstr "إن بقي شيء من الدين بعد المجلس التالي، انتهت العائلة، وهي نهاية لا رجعة فيها."
 
+msgid "If you sell"
+msgstr "إن بعت"
+
 msgid "Improving an office is a third cheaper for five years."
 msgstr "تحسين المكاتب أرخص بمقدار الثلث لخمس سنوات."
 
@@ -2290,14 +2626,29 @@ msgstr "داخل"
 msgid "In 1325 they hold the whole region hostage, and by 1335 they fail. Leave before then, or Forway counts you as a plotter."
 msgstr "في سنة 1325 يحتجزون المنطقة كلها رهينة، وبحلول سنة 1335 يفشلون. ارحل قبل ذلك، وإلا عدّتك فورواي متآمرًا."
 
+msgid "In each region, the steward who learned the most trades. What you bought yourself, they may sell too."
+msgstr "في كل منطقة، يتاجر الوكيل الأكثر تعلّمًا. وما اشتريته بنفسك يجوز له أن يبيعه أيضًا."
+
 msgid "In numbers"
 msgstr "بالأرقام"
+
+msgid "In other histories they last longer. In this one, you had a word with Forway."
+msgstr "في تواريخ أخرى يدومون أطول. أما في هذا التاريخ، فقد تبادلت كلمة مع فورواي."
+
+msgid "In other histories they were gone by now. In this one, you paid for their plans."
+msgstr "في تواريخ أخرى كانوا قد اختفوا الآن. أما في هذا التاريخ، فقد دفعت ثمن خططهم."
+
+msgid "In season"
+msgstr "في موسمها"
 
 msgid "In the chest"
 msgstr "في الصندوق"
 
 msgid "In the house"
 msgstr "مال العائلة"
+
+msgid "In your game more regions have the advantage in it than on the Atlas, so there is more of it."
+msgstr "في لعبتك مناطق لها هذه الأفضلية أكثر مما في Vraki Atlas، لذا يوجد منها أكثر."
 
 msgid "in {n} day"
 msgid_plural "in {n} days"
@@ -2380,8 +2731,17 @@ msgstr "الغضب ينمو"
 msgid "Ire is under {want} everywhere. The most now: {have}."
 msgstr "الغضب تحت {want} في كل مكان. الأعلى الآن: {have}."
 
+msgid "Ire over"
+msgstr "الغضب فوق"
+
+msgid "Ire under"
+msgstr "الغضب تحت"
+
 msgid "Iron chest"
 msgstr "صندوق حديدي"
+
+msgid "Iron Ore"
+msgstr "خام الحديد"
 
 msgid "Isn't borrowing"
 msgstr "لا يقترض"
@@ -2389,11 +2749,17 @@ msgstr "لا يقترض"
 msgid "It always ends. Adventurers wipe them out, and that generation ends with them."
 msgstr "ينتهي الأمر دائمًا. يمحوهم المغامرون، وينتهي ذلك الجيل معهم."
 
+msgid "It brings another borrower and bigger loans. Lend and collect until you can pay for it."
+msgstr "يجلب مقترضًا آخر وقروضًا أكبر. أقرِض وحصّل إلى أن تقدر على ثمنه."
+
 msgid "It calls the debt in at once and takes nine tenths of everything you earn. If any of it is left after the next council, the house is finished for good."
 msgstr "تطالب بالدين فورًا وتأخذ تسعة أعشار كل ما تكسبه. إن بقي منه شيء بعد المجلس التالي، انتهت العائلة إلى الأبد."
 
 msgid "It came out who pays for whose dinners in the {region}. Your friends there don't know you today."
 msgstr "انكشف في {region} من يدفع ثمن عشاء من. أصدقاؤك هناك لا يعرفونك اليوم."
+
+msgid "It costs less than this share of the money you have."
+msgstr "تكلف أقل من هذه النسبة من المال الذي لديك."
 
 msgid "It ends under the money. They'd got the wrong wall by one hand's width."
 msgstr "ينتهي تحت المال مباشرة. أخطأوا الجدار بعرض كفّ واحدة."
@@ -2403,6 +2769,9 @@ msgstr "يتلاشى بمقدار {share} كل سنة."
 
 msgid "It grows by {share} every year."
 msgstr "ينمو بمقدار {share} كل سنة."
+
+msgid "It grows once a year, and the barns get emptier until then."
+msgstr "تنمو مرة في السنة، وتفرغ المخازن شيئًا فشيئًا حتى ذلك الحين."
 
 msgid "It makes no difference to the work."
 msgstr "لا أثر لهذا في العمل."
@@ -2424,6 +2793,9 @@ msgstr "تجعل اسمك على قافية كلمة لا تودّ تكراره�
 
 msgid "It seems to be disbanded. Some say otherwise."
 msgstr "يبدو أنها حُلّت. وبعضهم يقول غير ذلك."
+
+msgid "It takes months to dig it out again."
+msgstr "يستغرق حفره من جديد شهورًا."
 
 msgid "It was a beautiful friendship. Whose turn is it now?"
 msgstr "كانت صداقة جميلة. دور من الآن؟"
@@ -2461,11 +2833,29 @@ msgstr "تموت جولينا فورواي سكس ماي بولز (مواليد 
 msgid "Katsuki and Katsumi are born. Red Winga rescues them from the desert as babies, when Laura (born 1009) is about 8."
 msgstr "يولد كاتسوكي وكاتسومي. تنقذهما ريد وينغا من الصحراء رضيعين، ولورا (مواليد 1009) في الثامنة تقريبًا."
 
+msgid "Keep a faction going after its own history ends."
+msgstr "أبقِ فصيلًا قائمًا بعد انتهاء تاريخه الخاص."
+
 msgid "Keep every one of them safe"
 msgstr "احفظ كل واحدة منها"
 
+msgid "Keep everything as it is. Terms only change when Forway is about to come."
+msgstr "أبقِ كل شيء على حاله. لا تتغير الشروط إلا حين توشك فورواي أن تأتي."
+
 msgid "Keep rivals out"
 msgstr "إبعاد المنافسين"
+
+msgid "Keep the client's comparative advantage for five more years, for half the influence. It takes all three lessons."
+msgstr "احتفظ بالأفضلية النسبية للزبون خمس سنوات أخرى، بنصف النفوذ. يحتاج هذا إلى الدروس الثلاثة كلها."
+
+msgid "Keep the influence. The loan comes back at the end."
+msgstr "احتفظ بالنفوذ. ويعود القرض في النهاية."
+
+msgid "Keep the money. Nothing of the money kind below it gets a turn."
+msgstr "احتفظ بالمال. لا يأتي دور أي شيء من نوع المال تحتها."
+
+msgid "Keep the terms"
+msgstr "أبقِ الشروط"
 
 msgid "Keeps"
 msgstr "يحتفظ بـ"
@@ -2638,6 +3028,18 @@ msgstr "يميل إلى شروط المرابين، ويريد أكثر مقاب
 msgid "Leans to {terms}"
 msgstr "يميل إلى: {terms}"
 
+msgid "Learning to trade"
+msgstr "يتعلم التجارة"
+
+msgid "Leave it to me"
+msgstr "اتركه لي"
+
+msgid "Leave that town on the terms it has."
+msgstr "اترك تلك البلدة على شروطها الحالية."
+
+msgid "Leave the good alone"
+msgstr "اترك السلعة وشأنها"
+
 msgid "Leaves town"
 msgstr "يغادر البلدة"
 
@@ -2655,6 +3057,15 @@ msgstr "أقرِضهم ثمن الدلاء"
 
 msgid "Lend Forway {money}"
 msgstr "أقرِض فورواي {money}"
+
+msgid "Lend on fair terms in that town."
+msgstr "أقرِض بشروط منصفة في تلك البلدة."
+
+msgid "Lend on neutral terms in that town."
+msgstr "أقرِض بشروط محايدة في تلك البلدة."
+
+msgid "Lend on shark terms in that town."
+msgstr "أقرِض بشروط المرابين في تلك البلدة."
 
 msgid "Lend the pearls out"
 msgstr "أقرِض ذلك البيرل"
@@ -2695,6 +3106,9 @@ msgstr "أُقرض لفورواي"
 msgid "Leocadia"
 msgstr "ليوكاديا"
 
+msgid "Less"
+msgstr "أقل"
+
 msgid "Less likely to die on the way."
 msgstr "أقل عرضة للموت في الطريق."
 
@@ -2710,6 +3124,12 @@ msgstr "دع فورواي تدفع"
 msgid "Let it pass"
 msgstr "دعه يمرّ"
 
+msgid "Let the days pass"
+msgstr "دع الأيام تمر"
+
+msgid "Let the grant run out"
+msgstr "دع الرخصة تنتهي"
+
 msgid "Let the steward choose"
 msgstr "دع الوكيل يختار"
 
@@ -2722,11 +3142,14 @@ msgstr "أنهِ خدمته"
 msgid "Let them go?"
 msgstr "تنهي خدمته؟"
 
-msgid "Let them make offices bigger"
-msgstr "اسمح له بتكبير المكاتب"
-
 msgid "Let them off"
 msgstr "تساهل معهم"
+
+msgid "Let them trade"
+msgstr "دعه يتاجر"
+
+msgid "Let them work"
+msgstr "دعهم يعملون"
 
 msgid "Light hand"
 msgstr "يد خفيفة"
@@ -2736,6 +3159,9 @@ msgstr "المساعدة في المنارة"
 
 msgid "Lighthouse keeper"
 msgstr "حارس منارة"
+
+msgid "Like the house: {strategy}"
+msgstr "مثل العائلة: {strategy}"
 
 msgid "Likelier to die on the way."
 msgstr "أكثر عرضة للموت في الطريق."
@@ -2833,11 +3259,20 @@ msgstr "أضِع المفتاح"
 msgid "Loses"
 msgstr "يخسر"
 
+msgid "Loss over"
+msgstr "الخسارة فوق"
+
+msgid "Lost"
+msgstr "الخسارة"
+
 msgid "Lost between heirs"
 msgstr "ضاع بين الورثة"
 
 msgid "Lost by stewards"
 msgstr "خسائر الوكلاء"
+
+msgid "Lost on goods"
+msgstr "خسارة في السلع"
 
 msgid "Lost on the way"
 msgstr "ضاع في الطريق"
@@ -2863,11 +3298,32 @@ msgstr "كتبة أوفياء"
 msgid "Lumberjack"
 msgstr "حطّاب"
 
+msgid "Made best in"
+msgstr "أفضل ما يُصنع في"
+
+msgid "Made elsewhere"
+msgstr "تُصنع في مكان آخر"
+
 msgid "Made the office in {town} bigger. It's at level {n} now."
 msgstr "كبّر المكتب في {town}. صار في المستوى {n}."
 
 msgid "Maid"
 msgstr "خدمة منزلية"
+
+msgid "Make an office bigger"
+msgstr "كبّر مكتبًا"
+
+msgid "Make an office bigger or open a new one, whichever pays itself back sooner. A steward you hired opens offices only in the villages near their city."
+msgstr "كبّر مكتبًا أو افتح مكتبًا جديدًا، أيهما يسترد ثمنه أسرع. الوكيل الذي وظّفته لا يفتح مكاتب إلا في القرى القريبة من مدينته."
+
+msgid "Make it cheaper"
+msgstr "اخفض سعرها"
+
+msgid "Make it dearer"
+msgstr "ارفع سعرها"
+
+msgid "Make one office bigger, where it pays itself back first."
+msgstr "كبّر مكتبًا واحدًا، حيث يسترد ثمنه أسرع."
 
 msgid "Make them pay"
 msgstr "ألزمه بالدفع"
@@ -2881,11 +3337,11 @@ msgstr "الخريطة"
 msgid "Marilene"
 msgstr "ماريليني"
 
+msgid "Market"
+msgstr "السوق"
+
 msgid "Martha"
 msgstr "مارثا"
-
-msgid "May make offices bigger"
-msgstr "يجوز له تكبير المكاتب"
 
 msgid "Medium farm owner"
 msgstr "صاحب مزرعة متوسطة"
@@ -2902,11 +3358,17 @@ msgstr "نشر الأخبار"
 msgid "Miller"
 msgstr "طحّان"
 
+msgid "Miners found more than they can carry."
+msgstr "وجد عمال المناجم أكثر مما يستطيعون حمله."
+
 msgid "Miners from Old Fuhrair find out what a black stone sells for in Forway."
 msgstr "يكتشف عمال مناجم من أولد فورير بكم يُباع حجر أسود في فورواي."
 
 msgid "{min} min"
 msgstr "{min} د"
+
+msgid "Missed the quota"
+msgstr "لم تُستوفَ الحصة"
 
 msgid "Missing"
 msgstr "مفقود"
@@ -2944,6 +3406,9 @@ msgstr "مال يأتي من تلقاء نفسه، كنسبة مما يمكن أ
 msgid "Money that is simply gone. A vice costs some, and so does a steward who doesn't trust you."
 msgstr "مال اختفى ببساطة. العادة السيئة تكلّف بعضه، وكذلك الوكيل الذي لا يثق بك."
 
+msgid "Money to spend"
+msgstr "مال للإنفاق"
+
 msgid "Money you asked back from Forway."
 msgstr "مال طلبت استرداده من فورواي."
 
@@ -2965,14 +3430,26 @@ msgstr "اختفى {money}، ولا أحد يعرف السبب."
 msgid "+{money}, and lent again"
 msgstr "+{money}، وأُقرضت من جديد"
 
+msgid "Months of money over"
+msgstr "أشهر من المال فوق"
+
+msgid "Months of money under"
+msgstr "أشهر من المال تحت"
+
 msgid "{month} {nth}, {year}"
 msgstr "{day} {month}، {year}"
 
 msgid "{month} {nth}, {year} {era}"
 msgstr "{day} {month}، ⁦{year} {era}⁩"
 
+msgid "More"
+msgstr "أكثر"
+
 msgid "More borrowers miss the day this year."
 msgstr "يزداد من يفوّتون الموعد هذا العام."
+
+msgid "More lessons in trading"
+msgstr "دروس أخرى في التجارة"
 
 msgid "More money lies in the house than you use, and now and then somebody finds it. What's stored with Forway is safe."
 msgstr "في البيت مال أكثر مما تستعمل، وبين حين وآخر يعثر عليه أحدهم. أما المودع لدى فورواي ففي أمان."
@@ -2980,11 +3457,20 @@ msgstr "في البيت مال أكثر مما تستعمل، وبين حين و
 msgid "More than the kingdom"
 msgstr "أكثر من المملكة"
 
+msgid "More who make it"
+msgstr "صانعون أكثر"
+
 msgid "Move a save"
 msgstr "نقل حفظ"
 
 msgid "Move a save to another device"
 msgstr "انقل حفظًا إلى جهاز آخر"
+
+msgid "Move it down"
+msgstr "أنزلها"
+
+msgid "Move it up"
+msgstr "ارفعها"
 
 msgid "Move over. No, more. There. Now we can talk."
 msgstr "تزحزح. لا، أكثر. هكذا. الآن نستطيع أن نتكلم."
@@ -3001,6 +3487,12 @@ msgstr "صانع هلام ناري"
 msgid "Near equal value"
 msgstr "قيمة شبه متساوية"
 
+msgid "Needs lessons"
+msgstr "تحتاج إلى دروس"
+
+msgid "Neither buy nor sell it. Nothing of the trade kind below it gets a turn."
+msgstr "لا تشترها ولا تبعها. لا يأتي دور أي شيء من نوع التجارة تحتها."
+
 msgid "Neither of them talks"
 msgstr "لا أحد منهما يتكلم"
 
@@ -3016,8 +3508,14 @@ msgstr "قرض محايد"
 msgid "Neutral loans"
 msgstr "قروض محايدة"
 
+msgid "Neutral terms"
+msgstr "شروط محايدة"
+
 msgid "Never came back"
 msgstr "لم يعد قط"
+
+msgid "Never gets a turn"
+msgstr "لا يأتي دورها أبدًا"
 
 msgid "Never lends in"
 msgstr "لا يُقرض في"
@@ -3100,6 +3598,9 @@ msgstr "لا أشهر إضافية"
 msgid "No fear"
 msgstr "بلا خوف"
 
+msgid "No gambits. The steward decides everything by character."
+msgstr "لا مناورات. يقرر الوكيل كل شيء بحسب طبعه."
+
 msgid "No haggling: you can't raise a rate or sell an extension."
 msgstr "لا مساومة: لا يمكنك رفع النسبة ولا بيع تمديد."
 
@@ -3123,6 +3624,9 @@ msgstr "لا منافسين"
 
 msgid "No shark terms"
 msgstr "لا شروط مرابين"
+
+msgid "No steward follows the house's strategy yet. Hire a steward in a city, or let one decide for the whole house."
+msgstr "لا وكيل يتبع استراتيجية العائلة بعد. وظّف وكيلًا في مدينة، أو دع واحدًا يقرر عن العائلة كلها."
 
 msgid "No stewards hired"
 msgstr "لا وكلاء لديك"
@@ -3151,11 +3655,17 @@ msgstr "لا أحد يقترض هنا بعد. مكتب أفضل يجلب الت�
 msgid "Nobody borrows here."
 msgstr "لا أحد يقترض هنا."
 
+msgid "Nobody can say why, but people buy something else this year."
+msgstr "لا أحد يعرف السبب، لكن الناس يشترون شيئًا آخر هذه السنة."
+
 msgid "Nobody disbands it. The grandchildren just work for the embassy now."
 msgstr "لا أحد يحلّها. الأحفاد يعملون الآن لدى السفارة، هذا كل ما في الأمر."
 
 msgid "Nobody else lends money today. Enjoy it."
 msgstr "لا أحد غيرك يُقرض المال اليوم. استمتع بذلك."
+
+msgid "Nobody follows it"
+msgstr "لا أحد يتبعها"
 
 msgid "Nobody has ever seen her arrive. She leaves faster."
 msgstr "لم يرها أحد تصل قط. وهي أسرع في الرحيل."
@@ -3184,17 +3694,41 @@ msgstr "لا أحد يطلب الآن. المغامرون يدخلون مكات�
 msgid "Nobody left to carry the name"
 msgstr "لم يبقَ من يحمل الاسم"
 
+msgid "Nobody lends forever. When they stop by themselves, you get half back of what you paid for your part of the business."
+msgstr "لا أحد يُقرض إلى الأبد. حين يتوقفون من تلقاء أنفسهم، تسترد نصف ما دفعته مقابل نصيبك من التجارة."
+
 msgid "Nobody talks"
 msgstr "لا أحد يتكلم"
 
+msgid "Nobody touches the loan. You deal with it yourself, before they run off."
+msgstr "لا أحد يمس القرض. تتولاه بنفسك، قبل أن يهربوا."
+
+msgid "Nobody who reads this list has had the lessons for it. Pay for them on a steward's page. Buying and selling takes one, and a client's grant takes all three."
+msgstr "لا أحد ممن يقرأ هذه القائمة أخذ دروسها. ادفع ثمنها في صفحة أحد الوكلاء. البيع والشراء يحتاج إلى درس واحد، ورخصة الزبون تحتاج إلى الثلاثة."
+
 msgid "Nobody will run {town} and the villages that follow it until you hire somebody else. What you paid to hire them is gone."
 msgstr "لن يدير أحد {town} والقرى التي تتبعها حتى توظّف غيره. وما دفعته لتوظيفه ضاع."
+
+msgid "Nobody yet. A steward can take lessons, on their own page."
+msgstr "لا أحد بعد. يمكن للوكيل أن يأخذ دروسًا، في صفحته الخاصة."
+
+msgid "None of your borrowers makes any of these goods today."
+msgstr "لا أحد من مقترضيك يصنع أيًا من هذه السلع اليوم."
+
+msgid "None of your other borrowers lives from it today."
+msgstr "لا أحد من مقترضيك الآخرين يعيش منها اليوم."
 
 msgid "Normal"
 msgstr "عادي"
 
 msgid "Not enough money for a loan of {money}"
 msgstr "المال لا يكفي لقرض بقيمة {money}"
+
+msgid "Not every day, anyway. You can do as much by hand as you like, or hand it over town by town."
+msgstr "ليس كل يوم على الأقل. يمكنك أن تفعل بيدك قدر ما تشاء، أو أن تسلّم الأمر بلدة بعد بلدة."
+
+msgid "Not in the history books"
+msgstr "ليس في كتب التاريخ"
 
 msgid "Not now"
 msgstr "ليس الآن"
@@ -3313,8 +3847,35 @@ msgstr[5] "قبل {n} يوم"
 msgid "{n} each"
 msgstr "{n} لكل واحد"
 
+msgid "{n} good"
+msgid_plural "{n} goods"
+msgstr[0] "لا سلع ({n})"
+msgstr[1] "سلعة واحدة ({n})"
+msgstr[2] "سلعتان ({n})"
+msgstr[3] "{n} سلع"
+msgstr[4] "{n} سلعة"
+msgstr[5] "{n} سلعة"
+
+msgid "{n} grant"
+msgid_plural "{n} grants"
+msgstr[0] "لا رخص ({n})"
+msgstr[1] "رخصة واحدة ({n})"
+msgstr[2] "رخصتان ({n})"
+msgstr[3] "{n} رخص"
+msgstr[4] "{n} رخصة"
+msgstr[5] "{n} رخصة"
+
 msgid "{n} km"
 msgstr "{n} كم"
+
+msgid "{n} loan"
+msgid_plural "{n} loans"
+msgstr[0] "لا قروض ({n})"
+msgstr[1] "قرض واحد ({n})"
+msgstr[2] "قرضان ({n})"
+msgstr[3] "{n} قروض"
+msgstr[4] "{n} قرضًا"
+msgstr[5] "{n} قرض"
 
 msgid "{n} month"
 msgid_plural "{n} months"
@@ -3348,6 +3909,15 @@ msgstr[2] "{n} سافاير"
 msgstr[3] "{n} سافاير"
 msgstr[4] "{n} سافاير"
 msgstr[5] "{n} سافاير"
+
+msgid "{n} town"
+msgid_plural "{n} towns"
+msgstr[0] "لا بلدات ({n})"
+msgstr[1] "بلدة واحدة ({n})"
+msgstr[2] "بلدتان ({n})"
+msgstr[3] "{n} بلدات"
+msgstr[4] "{n} بلدة"
+msgstr[5] "{n} بلدة"
 
 msgid "{n} year"
 msgid_plural "{n} years"
@@ -3454,6 +4024,12 @@ msgstr "تجار رقيق قدامى معهم محامون، يُقرضون ثم
 msgid "Old soldiers with no war left settle by Flatland and rob travelers with the broken weapons the wars left behind."
 msgstr "جنود قدامى لم تبقَ لهم حرب يستقرون قرب فلاتلاند ويسلبون المسافرين بالأسلحة المكسورة التي خلّفتها الحروب."
 
+msgid "On every table"
+msgstr "على كل مائدة"
+
+msgid "On fair terms people bring the money to your door, and borrow again. There's nothing to press."
+msgstr "بالشروط المنصفة يحمل الناس المال إلى بابك، ثم يقترضون من جديد. لا شيء لتضغط عليه."
+
 msgid "On its way"
 msgstr "في الطريق"
 
@@ -3483,6 +4059,9 @@ msgstr "في طريق العودة"
 
 msgid "Once a famous guild of Wood People killers. Later they take protection money from villages, and use Wood People to block the roads."
 msgstr "كانت يومًا نقابة شهيرة لقتل الوود بيبول. لاحقًا يأخذون مال الحماية من القرى، ويستخدمون الوود بيبول لسد الطرق."
+
+msgid "Once a year the Book asks you something. A gold dot on its tab tells you."
+msgstr "مرة في السنة يسألك الدفتر سؤالًا. نقطة ذهبية على تبويبه تخبرك."
 
 msgid "Once a year the lenders of Vraki eat together. It used to end with a fire. Now it ends with the bill, and everyone argues about letting you pay it."
 msgstr "مرة في السنة يأكل مُقرضو فراكي معًا. كان الأمر ينتهي بحريق. أما الآن فينتهي بالفاتورة، ويتجادل الجميع هل يتركونك تدفعها."
@@ -3529,9 +4108,6 @@ msgstr "تسأل إحدى بلداتك إن كان بوسع المُقرض صا�
 msgid "One of your village offices closes, and what was lent there is gone."
 msgstr "يُغلق أحد مكاتبك في القرى، ويضيع ما أُقرض هناك."
 
-msgid "One office at a time, with no more than a quarter of the money you have."
-msgstr "مكتب واحد في كل مرة، وبما لا يزيد على ربع مالك."
-
 msgid "One office is left, in a town that is too deep in debt."
 msgstr "بقي مكتب واحد، في بلدة غارقة في الدين."
 
@@ -3568,6 +4144,9 @@ msgstr "افتح مكتبًا"
 msgid "Open an office here first."
 msgstr "افتح مكتبًا هنا أولًا."
 
+msgid "Open an office in another city. Each one can have its own steward."
+msgstr "افتح مكتبًا في مدينة أخرى. يمكن أن يكون لكل مدينة وكيلها."
+
 msgid "Open Dev Mode"
 msgstr "افتح وضع المطوّر"
 
@@ -3582,6 +4161,9 @@ msgstr "افتح في أي مدينة يعملون فيها، وادفع لفو�
 
 msgid "Open offices in both regions from the start. A late borrower is guilty by default, so seizures are quick."
 msgstr "افتح مكاتب في المنطقتين منذ البداية. المقترض المتأخر مذنب تلقائيًا، لذا فالمصادرة سريعة."
+
+msgid "Open one new office, where it pays itself back first. A steward you hired opens them only in the villages near their city."
+msgstr "افتح مكتبًا جديدًا واحدًا، حيث يسترد ثمنه أسرع. الوكيل الذي وظّفته لا يفتحها إلا في القرى القريبة من مدينته."
 
 msgid "Open the book"
 msgstr "افتح الدفتر"
@@ -3622,6 +4204,12 @@ msgstr "المُقرضون الآخرون يرسلون أحدًا. هي تحب �
 msgid "Out"
 msgstr "خارج"
 
+msgid "Out of fashion"
+msgstr "خارج الموضة"
+
+msgid "Out of season"
+msgstr "خارج الموسم"
+
 msgid "Over {raids}, raids may come. At {exile}, the region signs for your exile at the yearly gathering. Fair loans and forgiven ones bring it down."
 msgstr "فوق {raids} قد تأتي المداهمات. وعند {exile} توقّع المنطقة على نفيك في الاجتماع السنوي. القروض المنصفة والمعفو عنها تخفضه."
 
@@ -3636,6 +4224,9 @@ msgstr "مدين لمُقرض آخر"
 
 msgid "Owes {money}, due {when}"
 msgstr "الدين {money}، يُستحق {when}"
+
+msgid "Own all of a rival's business."
+msgstr "امتلك تجارة أحد المنافسين كلها."
 
 msgid "Page forty-one, then."
 msgstr "الصفحة الحادية والأربعون إذن."
@@ -3685,11 +4276,17 @@ msgstr "شريك الحياة"
 msgid "Partner! Brother! What was your name again?"
 msgstr "شريكي! أخي! ما كان اسمك؟"
 
+msgid "Partners"
+msgstr "شركاء"
+
 msgid "Pass far more on to the next generation. Unlocked only after several generations."
 msgstr "أورِث الجيل التالي أكثر بكثير. لا يُفتح إلا بعد عدة أجيال."
 
 msgid "Pass the book"
 msgstr "سلّم الدفتر"
+
+msgid "Past their time"
+msgstr "بعد زمانهم"
 
 msgid "Paste a save here"
 msgstr "الصق حفظًا هنا"
@@ -3748,6 +4345,9 @@ msgstr "ادفع {money}"
 msgid "Pay, or find your own way. Most people pay."
 msgstr "ادفع، أو جِد طريقك بنفسك. معظم الناس يدفعون."
 
+msgid "Pays you"
+msgstr "يدفع لك"
+
 msgid "Pearl"
 msgstr "بيرل"
 
@@ -3802,11 +4402,29 @@ msgstr "PPs (بوسي باور سابقًا)"
 msgid "present"
 msgstr "حاضرون"
 
+msgid "Press a shop beside your office and lend to whoever is behind the counter. The clock waits for you."
+msgstr "اضغط على متجر بجانب مكتبك وأقرِض من يقف خلف المنضدة. الساعة تنتظرك."
+
 msgid "Press one to hear it, as loud as it is in the game."
 msgstr "اضغط على أحدها لتسمعه، بمستوى صوته في اللعبة."
 
+msgid "Press the gold sign at the top. A day is a second, and a loan runs for thirty."
+msgstr "اضغط على العلامة الذهبية في الأعلى. اليوم ثانية واحدة، والقرض يدوم ثلاثين يومًا."
+
+msgid "Press the shop with the red sign. Every button shows what it brings in and what it costs you."
+msgstr "اضغط على المتجر ذي العلامة الحمراء. كل زر يُظهر ما يجلبه وما يكلّفك."
+
 msgid "Presumed Soul Dead"
 msgstr "روح يُفترض موتها"
+
+msgid "Price"
+msgstr "السعر"
+
+msgid "Price under"
+msgstr "السعر تحت"
+
+msgid "Prices move once a month: by the seasons, by how the towns do, by robbers on the roads, by what you do yourself, and by chance. Every good says why."
+msgstr "تتحرك الأسعار مرة في الشهر: بالمواسم، وبحال البلدات، وبقطّاع الطرق، وبما تفعله أنت، وبالحظ. وكل سلعة تقول السبب."
 
 msgid "Privacy policy"
 msgstr "سياسة الخصوصية"
@@ -3814,11 +4432,20 @@ msgstr "سياسة الخصوصية"
 msgid "Priya"
 msgstr "بريا"
 
+msgid "Profit over"
+msgstr "الربح فوق"
+
 msgid "proud"
 msgstr "فخور"
 
 msgid "Put money for the bill aside"
 msgstr "ضع مال الفاتورة جانبًا"
+
+msgid "Put money in"
+msgstr "ضع مالًا"
+
+msgid "Put the money to work: bigger offices and new ones, as fast as the money allows. It backs off where people are too deep in debt."
+msgstr "شغّل المال: مكاتب أكبر ومكاتب جديدة، بأسرع ما يسمح به المال. وتتراجع حيث غرق الناس في الديون."
 
 msgid "Putting a guild back in the book costs one Sapphire. The heir turned out every pocket in the house, and then the pockets of the coats of the dead. It wasn't enough."
 msgstr "إعادة نقابة إلى الدفتر تكلّف سافاير واحدة. قلب الوريث كل جيب في البيت، ثم جيوب معاطف الموتى. لم يكفِ ذلك."
@@ -3846,6 +4473,9 @@ msgstr "أحذية هادئة"
 
 msgid "Quiet streets"
 msgstr "شوارع هادئة"
+
+msgid "Quota"
+msgstr "الحصة"
 
 msgid "Raids"
 msgstr "المداهمات"
@@ -3895,6 +4525,9 @@ msgstr "ابلغ أي بلدة ساحلية مبكرًا، بلا طريق تد�
 msgid "Reach the tenth generation."
 msgstr "ابلغ الجيل العاشر."
 
+msgid "Read from the top"
+msgstr "تُقرأ من الأعلى"
+
 msgid "Read how it ended"
 msgstr "اقرأ كيف انتهى الأمر"
 
@@ -3931,6 +4564,9 @@ msgstr "مناطق فيها مكتب: {have} من {want}."
 msgid "Remembered birthdays"
 msgstr "أعياد ميلاد لا تُنسى"
 
+msgid "Renew the grant"
+msgstr "جدّد الرخصة"
+
 msgid "Return a year"
 msgstr "العائد السنوي"
 
@@ -3964,14 +4600,23 @@ msgstr "مرابون منافسون أصدقاء: {have} من {want}."
 msgid "Rivals"
 msgstr "المنافسون"
 
+msgid "Rivals bought"
+msgstr "منافسون مشترون"
+
 msgid "Rivals can buy a verdict against you."
 msgstr "يمكن للمنافسين شراء حكم ضدك."
 
 msgid "Rivals out"
 msgstr "المنافسون خارجًا"
 
+msgid "Rivals you own"
+msgstr "منافسون تملكهم"
+
 msgid "{rival} and {other} had words, and then more than words. {other} came off worse."
 msgstr "جرى كلام بين {rival} و{other}، ثم أكثر من الكلام. وكان النصيب الأسوأ لـ{other}."
+
+msgid "{rival} are finished. Forway had a long list, in a handwriting it knows well. They won't be back."
+msgstr "{rival}: انتهى الأمر. كانت لدى فورواي قائمة طويلة، بخط تعرفه جيدًا. لا عودة بعد هذا."
 
 msgid "{rival} are keeping an eye on your borrowers. For a year, more of them will pay on the day."
 msgstr "{rival}: أعينهم على مقترضيك. لمدة سنة، سيدفع عدد أكبر منهم في الموعد."
@@ -3993,6 +4638,15 @@ msgstr "{rival}: زيارة في {town} للحديث عن النوافذ. كلّ
 
 msgid "{rival} closed the book in {town} for the last time. The queue at your door is a little longer."
 msgstr "{rival}: أُغلق الدفتر في {town} للمرة الأخيرة. طال الطابور عند بابك قليلًا."
+
+msgid "{rival} closed, and the office in {town} is yours. The chair is still warm."
+msgid_plural "{rival} closed, and {n} offices are yours, the one in {town} too. The chairs are still warm."
+msgstr[0] "أُغلقت مكاتب {rival}، ولم يصر لك أي مكتب ({n}) في {town}."
+msgstr[1] "أُغلقت مكاتب {rival}، وصار لك مكتب واحد ({n}) في {town}. ما زال الكرسي دافئًا."
+msgstr[2] "أُغلقت مكاتب {rival}، وصار لك مكتبان ({n})، منهما مكتب {town}. ما زال الكرسيان دافئين."
+msgstr[3] "أُغلقت مكاتب {rival}، وصارت لك {n} مكاتب، منها مكتب {town}. ما زالت الكراسي دافئة."
+msgstr[4] "أُغلقت مكاتب {rival}، وصار لك {n} مكتبًا، منها مكتب {town}. ما زالت الكراسي دافئة."
+msgstr[5] "أُغلقت مكاتب {rival}، وصار لك {n} مكتب، منها مكتب {town}. ما زالت الكراسي دافئة."
 
 msgid "{rival} had tea with somebody at the embassy. Forway's next bill will be bigger."
 msgstr "{rival}: شاي مع شخص في السفارة. ستكون فاتورة فورواي التالية أكبر."
@@ -4021,11 +4675,17 @@ msgstr "{rival}: كلمة طيبة عنك في {region}. خفّ غضب النا�
 msgid "{rival} sent people to you in {town}: \"Honest enough, for a lender.\""
 msgstr "{rival}: أُرسل إليك ناس في {town}: «أمانة كافية، بالنسبة إلى مُقرض»."
 
+msgid "{rival} stopped lending, and paid you {money} for your part of it. It cost more when you bought it."
+msgstr "{rival}: انتهى الإقراض، ودُفع لك {money} مقابل نصيبك. كان أغلى حين اشتريته."
+
 msgid "{rival} told stories about you all over the {region}. Some of them are true."
 msgstr "{rival}: حكايات عنك في كل أنحاء {region}. بعضها صحيح."
 
 msgid "{rival} told you which page Forway doesn't read. The next bill will be smaller."
 msgstr "{rival}: صرت تعرف أي صفحة لا تقرؤها فورواي. ستكون الفاتورة التالية أصغر."
+
+msgid "{rival} works for you now. The sign in {town} stays, and the money doesn't."
+msgstr "{rival}: العمل لحسابك من الآن. تبقى اللافتة في {town}، ولا يبقى المال."
 
 msgid "Road"
 msgstr "الطريق"
@@ -4041,6 +4701,9 @@ msgstr "طريق مسدود"
 
 msgid "Robberies"
 msgstr "سرقات"
+
+msgid "Robbers"
+msgstr "قطّاع طرق"
 
 msgid "Ruined"
 msgstr "أفلسوا"
@@ -4099,6 +4762,9 @@ msgstr "سافاير"
 msgid "Sapphire adventurer"
 msgstr "مغامر برتبة سافاير"
 
+msgid "Save"
+msgstr "الادخار"
+
 msgid "Save here"
 msgstr "احفظ هنا"
 
@@ -4153,23 +4819,53 @@ msgstr "انظر إليها على الخريطة"
 msgid "See one at once, or play the last days before it in a test house. Your own house stays as it is."
 msgstr "شاهد واحدة فورًا، أو العب الأيام الأخيرة قبلها في عائلة تجريبية. تبقى عائلتك كما هي."
 
+msgid "See or change the gambits"
+msgstr "اعرض المناورات أو غيّرها"
+
 msgid "See what every borrower owes anyone, and buy any of those debts."
 msgstr "انظر ما يدين به كل مقترض لأي أحد، واشترِ أيًّا من تلك الديون."
+
+msgid "Sell a tenth"
+msgstr "بِع العُشر"
+
+msgid "Sell a third of what your barns can hold, every ten days."
+msgstr "بِع ثلث ما تتسع له مخازنك، كل عشرة أيام."
 
 msgid "Sell an extension."
 msgstr "بِع تمديدًا."
 
+msgid "Sell half"
+msgstr "بِع النصف"
+
+msgid "Sell it all"
+msgstr "بِع الكل"
+
 msgid "Sell more extra months than this, and the generation ends at the next council."
 msgstr "إن بعت أشهرًا إضافية أكثر من هذا، انتهى الجيل عند المجلس التالي."
 
+msgid "Sell the good"
+msgstr "بِع السلعة"
+
 msgid "Sell the same borrower four extensions."
 msgstr "بِع المقترض نفسه أربعة تمديدات."
+
+msgid "Selling what's in your barns would bring this much less than you paid for it."
+msgstr "بيع ما في مخازنك سيجلب أقل مما دفعته بهذا القدر."
+
+msgid "Selling what's in your barns would bring this much more than you paid for it."
+msgstr "بيع ما في مخازنك سيجلب أكثر مما دفعته بهذا القدر."
 
 msgid "Send a gift"
 msgstr "أرسل هدية"
 
 msgid "Send flowers"
 msgstr "أرسل زهورًا"
+
+msgid "Send Forway a gift. It calms every region, and costs more each time until the next council. Never more than 40% of the money at once."
+msgstr "أرسل هدية إلى فورواي. تهدّئ كل المناطق، وتزداد كلفتها كل مرة حتى المجلس التالي. ولا تتجاوز أبدًا 40% من المال دفعة واحدة."
+
+msgid "Send help"
+msgstr "أرسل عونًا"
 
 msgid "Send the battalion home"
 msgstr "إعادة الكتيبة إلى ديارها"
@@ -4188,6 +4884,9 @@ msgstr "أرسل المتاعب عشرين مرة."
 
 msgid "Send your regards"
 msgstr "أبلغهم تحياتك"
+
+msgid "Sent Forway a gift of {money}, as you told me."
+msgstr "أرسلت إلى فورواي هدية بقيمة {money}، كما قلت لي."
 
 msgid "Settings"
 msgstr "الإعدادات"
@@ -4212,6 +4911,9 @@ msgstr "قروض ربا"
 
 msgid "Shark name"
 msgstr "اسم المرابي"
+
+msgid "Shark terms"
+msgstr "شروط المرابين"
 
 msgid "Shark's name"
 msgstr "اسم مرابٍ"
@@ -4282,23 +4984,29 @@ msgstr[3] "اعرض الكل ({n})"
 msgstr[4] "اعرض الكل ({n})"
 msgstr[5] "اعرض الكل ({n})"
 
+msgid "Show me"
+msgstr "أرني"
+
 msgid "Show on the map"
 msgstr "أظهر على الخريطة"
 
 msgid "Shut"
 msgstr "مغلقة"
 
+msgid "Sick animals"
+msgstr "حيوانات مريضة"
+
 msgid "Sick of the BS, they cut the chokers, walk out and keep the keys."
 msgstr "سئمن الهراء، فقصصن الأطواق، ورحلن، واحتفظن بالمفاتيح."
+
+msgid "Signatures from"
+msgstr "التواقيع من"
 
 msgid "Signed for exile"
 msgstr "وقّعوا للنفي"
 
 msgid "Signed in blood"
 msgstr "موقّع بالدم"
-
-msgid "Signed, sealed, and the sign is coming down."
-msgstr "وُقّع وخُتم، واللافتة في طريقها إلى النزول."
 
 msgid "since {year}"
 msgstr "منذ {year}"
@@ -4342,11 +5050,23 @@ msgstr "بعضهم يموت في الطريق، وبعضهم يهرب بوجه �
 msgid "Somebody"
 msgstr "شخص ما"
 
+msgid "Somebody at a court served it to guests. Now everybody has to."
+msgstr "قدّمه أحدهم في بلاط لضيوفه. والآن على الجميع أن يفعلوا ذلك."
+
 msgid "Somebody at the door for you"
 msgstr "أحدهم يسأل عنك عند الباب"
 
+msgid "Somebody didn't pay"
+msgstr "أحدهم لم يدفع"
+
 msgid "Somebody dug a tunnel"
 msgstr "أحدهم حفر نفقًا"
+
+msgid "Somebody from town to lend, collect and chase late loans for you. Save up. You don't need a clerk first."
+msgstr "شخص من البلدة يُقرض ويحصّل ويلاحق القروض المتأخرة بدلًا منك. ادخر المال. لا تحتاج إلى كاتب أولًا."
+
+msgid "Somebody important says something about it, and for a year people pay more for it, or less."
+msgstr "شخص مهم يقول شيئًا عنها، فيدفع الناس فيها أكثر لمدة سنة، أو أقل."
 
 msgid "Somebody is looking"
 msgstr "البحث جارٍ"
@@ -4381,6 +5101,9 @@ msgstr "مساعدة طاقة الروح"
 msgid "Sounds"
 msgstr "الأصوات"
 
+msgid "Squeeze"
+msgstr "العصر"
+
 msgid "Stable hand"
 msgstr "عامل إسطبل"
 
@@ -4414,8 +5137,14 @@ msgstr "وكيل {town}"
 msgid "Stewards hired"
 msgstr "توظيف الوكلاء"
 
+msgid "Stewards who trade"
+msgstr "وكلاء يتاجرون"
+
 msgid "Stewards you hired"
 msgstr "وكلاؤك"
+
+msgid "Stewards' lessons"
+msgstr "دروس الوكلاء"
 
 msgid "Stewards' shares"
 msgstr "حصص الوكلاء"
@@ -4444,6 +5173,9 @@ msgstr "أوقف الساعة على ديونهم"
 msgid "Stopped"
 msgstr "متوقف"
 
+msgid "Stops in"
+msgstr "يتوقف بعد"
+
 msgid "Store"
 msgstr "إيداع"
 
@@ -4459,6 +5191,9 @@ msgstr "مودع لدى فورواي"
 msgid "Straight from the shell"
 msgstr "من الصدفة مباشرة"
 
+msgid "Strategy"
+msgstr "الاستراتيجية"
+
 msgid "Street cleaner"
 msgstr "كنّاس شوارع"
 
@@ -4470,6 +5205,9 @@ msgstr "أقوياء"
 
 msgid "Strong knuckles"
 msgstr "قبضة قوية"
+
+msgid "Stronger"
+msgstr "أقوى"
 
 msgid "stubborn"
 msgstr "عنيد"
@@ -4483,6 +5221,12 @@ msgstr "فرعون صنديث"
 msgid "superstitious"
 msgstr "يؤمن بالخرافات"
 
+msgid "Switch it off"
+msgstr "أوقفها"
+
+msgid "Switch it on"
+msgstr "شغّلها"
+
 msgid "{s} s"
 msgstr "{s} ث"
 
@@ -4495,6 +5239,9 @@ msgstr "تاينارا"
 msgid "Take a copy of this house to 1390"
 msgstr "انقل نسخة من هذه العائلة إلى 1390"
 
+msgid "Take it out"
+msgstr "أزلها"
+
 msgid "Take it, take it! We'll talk about it later."
 msgstr "خذها، خذها! سنتحدث عنها لاحقًا."
 
@@ -4503,6 +5250,9 @@ msgstr "سحب"
 
 msgid "Take the shop"
 msgstr "خذ المتجر"
+
+msgid "Take the shop for the debt. It brings in money and a lot of ire, and the family remembers."
+msgstr "خذ المتجر مقابل الدين. يجلب المال والكثير من الغضب، والعائلة تتذكر."
 
 msgid "Take your time. I'm charging for it."
 msgstr "خذ وقتك. أنا أحاسبك عليه."
@@ -4513,17 +5263,35 @@ msgstr "سُحب من فورواي"
 msgid "Takes it badly when you set terms they don't believe in."
 msgstr "يستاء حين تضع شروطًا لا يؤمن بها."
 
+msgid "Talk Forway into it for one of these. They borrow for five years, and pay every month."
+msgstr "أقنع فورواي من أجل واحد من هؤلاء. يقترضون لخمس سنوات، ويدفعون كل شهر."
+
 msgid "Talked the hunters of Blood into taking Forway's badge, by showing them the pay."
 msgstr "إقناع صيادي بلاد بقبول شارة فورواي، بعد أن رأوا الأجر."
+
+msgid "Tamed Sayna"
+msgstr "ساينا مروّض"
 
 msgid "Tanner"
 msgstr "دبّاغ"
 
+msgid "Tastyleaf Leaves"
+msgstr "أوراق التيستي ليف"
+
+msgid "Teach a steward to trade, and they do all of this without you."
+msgstr "علّم وكيلًا التجارة، فيفعل كل هذا من دونك."
+
 msgid "Teach the heir the book"
 msgstr "علّم الوريث الدفتر"
 
+msgid "Teach them to trade"
+msgstr "علّمه التجارة"
+
 msgid "Teacher"
 msgstr "معلّم"
+
+msgid "Tear up the loan. What was lent is gone, and the town and the region calm down a little."
+msgstr "مزّق القرض. يضيع ما أُقرض، وتهدأ البلدة والمنطقة قليلًا."
 
 msgid "Tear up the worst contracts"
 msgstr "مزّق أسوأ العقود"
@@ -4594,6 +5362,9 @@ msgstr "خلفاء الإخوة باغاريسا، يبيعون الأحكام."
 msgid "The bandits of the Ganyrami ruins and Aldemeri call themselves Beer Balls too."
 msgstr "لصوص أطلال غانيرامي وألديميري يسمّون أنفسهم بير بولز أيضًا."
 
+msgid "The barns are full, and everybody sells at once."
+msgstr "المخازن ممتلئة، والجميع يبيع دفعة واحدة."
+
 msgid "The berries were small and the days were long. Half your borrowers ask to be let off a little."
 msgstr "كانت الثمار صغيرة والأيام طويلة. نصف مقترضيك يطلبون أن تتساهل معهم قليلًا."
 
@@ -4630,6 +5401,15 @@ msgstr "الدفتر"
 msgid "The book or the door"
 msgstr "الدفتر أم الباب"
 
+msgid "The borrower already got this many extra months on this loan, or more."
+msgstr "نال المقترض هذا العدد من الأشهر الإضافية على هذا القرض، أو أكثر."
+
+msgid "The borrower's family remembers a shop you took, or somebody you handed to Forway."
+msgstr "تتذكر عائلة المقترض متجرًا أخذته، أو شخصًا سلّمته إلى فورواي."
+
+msgid "The borrower's family remembers that you forgave one of them."
+msgstr "تتذكر عائلة المقترض أنك عفوت عن واحد منها."
+
 msgid "The boss's road"
 msgstr "طريق الزعيم"
 
@@ -4650,6 +5430,9 @@ msgstr "احتمال أن ينكشف هذا العام لمن تدفع. سيضي
 
 msgid "The chance that the King Fest brings a new king this year. He owes you nothing, and most of your influence there is gone."
 msgstr "احتمال أن يأتي مهرجان الملك بملك جديد هذا العام. لا يدين لك بشيء، ويضيع معظم نفوذك هناك."
+
+msgid "The chance that they miss Forway's quota in a year. Debt in the town, shark terms and a low price make it likelier."
+msgstr "احتمال ألا يستوفوا حصة فورواي خلال سنة. ديون البلدة وشروط المرابين والسعر المنخفض تزيده."
 
 msgid "The chest won't close"
 msgstr "الصندوق لا يُغلق"
@@ -4726,6 +5509,9 @@ msgstr "تُدمَّر المزرعة الواقعة جنوب فورواي حي�
 msgid "The few who are left move toward Fuhrair and turn to living long enough to see it happen."
 msgstr "القلة الباقية تنتقل نحو فورير وتنصرف إلى العيش طويلًا بما يكفي لترى ذلك يتحقق."
 
+msgid "The first day"
+msgstr "اليوم الأول"
+
 msgid "The first month isn't over yet."
 msgstr "لم ينتهِ الشهر الأول بعد."
 
@@ -4734,6 +5520,12 @@ msgstr "نموذج سلسلة الفروع: طاهٍ واحد وعشّاب وا�
 
 msgid "The gang is now three generations of people working for one boss who no longer says why."
 msgstr "العصابة الآن ثلاثة أجيال من الناس يعملون لزعيم واحد لم يعد يقول لماذا."
+
+msgid "The good costs this much less than its usual price, or even less than that."
+msgstr "السلعة أرخص من سعرها المعتاد بهذا القدر، أو بأكثر منه."
+
+msgid "The good costs this much more than its usual price, or even more than that."
+msgstr "السلعة أغلى من سعرها المعتاد بهذا القدر، أو بأكثر منه."
 
 msgid "The guild's book"
 msgstr "دفتر النقابة"
@@ -4753,6 +5545,12 @@ msgstr "يجلس الوريث على الكرسي"
 msgid "The heir took the chair, with {backer} behind the house."
 msgstr "جلس الوريث على الكرسي، ومن وراء العائلة: {backer}."
 
+msgid "The house has less money than it earns in this many months. What's stored with Forway counts."
+msgstr "لدى العائلة مال أقل مما تكسبه في هذا العدد من الأشهر. والمخزون لدى فورواي محسوب."
+
+msgid "The house has more money than it earns in this many months. What's stored with Forway counts."
+msgstr "لدى العائلة مال أكثر مما تكسبه في هذا العدد من الأشهر. والمخزون لدى فورواي محسوب."
+
 msgid "The house is lost"
 msgstr "تضيع العائلة"
 
@@ -4762,8 +5560,11 @@ msgstr "العائلة قائمة، والدفتر مفتوح، وهناك كر�
 msgid "The house stood for"
 msgstr "دامت العائلة"
 
-msgid "The house's own money at the end of each month, year or five years: in the chest, out with borrowers, and out with Forway."
-msgstr "مال العائلة نفسها عند نهاية كل شهر أو سنة أو خمس سنوات: في الصندوق، ولدى المقترضين، ولدى فورواي."
+msgid "The house's gambits"
+msgstr "مناورات العائلة"
+
+msgid "The house's own money at the end of each month, year or five years: in the chest, out with borrowers, out with Forway, in the rivals it owns a part of, and in goods."
+msgstr "مال العائلة نفسها عند نهاية كل شهر أو سنة أو خمس سنوات: في الصندوق، ولدى المقترضين، ولدى فورواي، وفي المنافسين الذين تملك جزءًا منهم، وفي السلع."
 
 msgid "The king is whoever tore out the last one's tusks. Cheap, until the next King Fest."
 msgstr "الملك هو من اقتلع نابَي سلفه. رخيص، حتى مهرجان الملك التالي."
@@ -4813,11 +5614,17 @@ msgstr "The Lenders"
 msgid "The letters for this language couldn't be downloaded"
 msgstr "تعذّر تنزيل حروف هذه اللغة"
 
+msgid "The loan"
+msgstr "القرض"
+
 msgid "The loan from Forway has grown past anything it was. Forway called the debt in: {money}."
 msgstr "كبر قرض فورواي أكثر من أي وقت مضى. طالبت فورواي بالدين: {money}."
 
 msgid "The loan from Forway has grown past anything it was. You owe {money}. Until it's paid, Forway takes nine tenths of everything you earn. If any of it is still owed after the next council, the house is finished, and it's a final end."
 msgstr "كبر قرض فورواي أكثر من أي وقت مضى. أنت مدين بـ{money}. حتى يُسدَّد ذلك، تأخذ فورواي تسعة أعشار كل ما تكسبه. إن بقي منه شيء بعد المجلس التالي، انتهت العائلة، وهي نهاية لا رجعة فيها."
+
+msgid "The most a region can take: shark terms, every extension, and the shop when nobody pays. It lets go before Forway comes."
+msgstr "أقصى ما تحتمله المنطقة: شروط المرابين، وكل تمديد، والمتجر حين لا يدفع أحد. وترخي قبل أن تأتي فورواي."
 
 msgid "The most money, if you chase it. Four in ten don't pay on the day."
 msgstr "أكثر المال، إن لاحقته. أربعة من كل عشرة لا يدفعون في الموعد."
@@ -4891,6 +5698,9 @@ msgstr "الحاضر"
 msgid "The press is stuck again"
 msgstr "المطبعة عالقة مجددًا"
 
+msgid "The price at the end of every month, against the usual one. The most the Prosperity Treaty allows is {most}."
+msgstr "السعر عند نهاية كل شهر، مقارنة بالسعر المعتاد. أقصى ما تسمح به معاهدة الرخاء هو {most}."
+
 msgid "The price of everything"
 msgstr "سعر كل شيء"
 
@@ -4914,6 +5724,18 @@ msgstr "يصل سؤال العام إلى الدفتر"
 
 msgid "The quickest money of any backer."
 msgstr "أسرع مال بين كل الداعمين."
+
+msgid "The region already has the advantage in this good. Your client only has to be named under it, so it costs less influence and brings less."
+msgstr "للمنطقة الأفضلية في هذه السلعة أصلًا. يكفي أن يُسجَّل زبونك تحتها، لذا تكلف نفوذًا أقل وتجلب أقل."
+
+msgid "The region doesn't have the advantage in this good. Forway has to make an exception, which takes more influence and brings more. With one more region making it, the price goes down a little."
+msgstr "ليست للمنطقة الأفضلية في هذه السلعة. على فورواي أن تمنح استثناءً، وهذا يحتاج إلى نفوذ أكثر ويجلب أكثر. ومع منطقة أخرى تصنعها، ينخفض السعر قليلًا."
+
+msgid "The region is angrier than this, from 0 to 100. For money, the angriest region counts."
+msgstr "المنطقة أغضب من هذا، من 0 إلى 100. وفي أمور المال تُحسب أشد المناطق غضبًا."
+
+msgid "The region is calmer than this, from 0 to 100. For money, the angriest region counts."
+msgstr "المنطقة أهدأ من هذا، من 0 إلى 100. وفي أمور المال تُحسب أشد المناطق غضبًا."
 
 msgid "The region is so angry that it signs for your exile at the next yearly gathering."
 msgstr "المنطقة غاضبة إلى حد أنها ستوقّع على نفيك في الاجتماع السنوي التالي."
@@ -4939,8 +5761,14 @@ msgstr "سُدّ المتجر بالألواح. رآه الشارع كله."
 msgid "The shop is empty. Somebody else may open here."
 msgstr "المتجر فارغ. قد يفتح هنا شخص آخر."
 
+msgid "The sign over their door says one name. The book says yours."
+msgstr "اللافتة فوق الباب تقول اسمًا. والدفتر يقول اسمك."
+
 msgid "The steward chose"
 msgstr "اختيار الوكيل"
+
+msgid "The steward decides by character. Add a gambit for what you want done your way."
+msgstr "يقرر الوكيل بحسب طبعه. أضف مناورة لما تريد أن يجري على طريقتك."
 
 msgid "The steward decides for you"
 msgstr "الوكيل يقرر عنك"
@@ -4950,6 +5778,9 @@ msgstr "يعقد الوكيل هذا المجلس بعد {n} ث."
 
 msgid "The steward lends, collects and answers for you, and keeps a fifth of what it earns."
 msgstr "يُقرض الوكيل ويحصّل ويجيب عنك، ويحتفظ بخُمس ما يكسبه."
+
+msgid "The steward passes over it until you switch it on."
+msgstr "يتخطاها الوكيل إلى أن تشغّلها."
 
 msgid "The steward picks the terms here by their own nature. Pick others yourself, and yours stay."
 msgstr "يختار الوكيل الشروط هنا بحسب طبعه. اختر غيرها بنفسك فتبقى شروطك."
@@ -4963,11 +5794,26 @@ msgstr "تمتد القصة من {from} إلى {to}."
 msgid "The terms here are yours, and the steward leaves them alone. If they go against the steward's nature, it costs you trust."
 msgstr "الشروط هنا شروطك، والوكيل لا يمسّها. إن خالفت طبعه، كلّفك ذلك من الثقة."
 
+msgid "The terms of a town"
+msgstr "شروط بلدة"
+
 msgid "The terms they choose where you haven't chosen any. Before a town or Forway has had enough, they go back to fair."
 msgstr "الشروط التي يختارها حيث لم تختر أنت. وقبل أن يطفح الكيل ببلدة أو بفورواي، يعود إلى المنصف."
 
 msgid "The three sisters come to Tolerideme and turn it into farmland over the next sixty years."
 msgstr "تأتي الأخوات الثلاث إلى توليريديمي ويحوّلنها إلى أرض زراعية على مدى الستين سنة التالية."
+
+msgid "The town owes less than this share of what it earns."
+msgstr "على البلدة أقل من هذه النسبة مما تكسبه."
+
+msgid "The town owes more than this share of what it earns. At 50% Forway sends its battalion."
+msgstr "على البلدة أكثر من هذه النسبة مما تكسبه. عند 50% ترسل فورواي كتيبتها."
+
+msgid "The town trusts you less than this. Trust grows on fair terms, and makes loans bigger."
+msgstr "ثقة البلدة بك أقل من هذا. تنمو الثقة بالشروط المنصفة، وتجعل القروض أكبر."
+
+msgid "The town trusts you more than this. Trust grows on fair terms, and makes loans bigger."
+msgstr "ثقة البلدة بك أعلى من هذا. تنمو الثقة بالشروط المنصفة، وتجعل القروض أكبر."
 
 msgid "The towns bled dry"
 msgstr "البلدات المستنزَفة"
@@ -5023,14 +5869,23 @@ msgstr "البراري بين فورواي وسانبي وأطلال ليشين.
 msgid "The world"
 msgstr "العالم"
 
-msgid "The world is as it was. Only the book is different."
-msgstr "العالم كما كان. الدفتر وحده مختلف."
+msgid "The world isn't what it would have been without you:"
+msgstr "ليس العالم كما كان سيكون من دونك:"
+
+msgid "The world went its own way. Only the book is different."
+msgstr "مضى العالم في طريقه. الدفتر وحده مختلف."
 
 msgid "The year"
 msgstr "السنة"
 
 msgid "The {nth} head of {house} took the chair, with {backer} behind the house."
 msgstr "الرئيس رقم {n} لعائلة {house} جلس على الكرسي، ومن وراء العائلة: {backer}."
+
+msgid "The {region} has the comparative advantage in this good."
+msgstr "{region} لها الأفضلية النسبية في هذه السلعة."
+
+msgid "The {region} makes {good} for all of Vraki now. Nobody remembers that it was an exception."
+msgstr "{region} تصنع الآن هذه السلعة لكل فراكي: {good}. لا أحد يتذكر أنها كانت استثناءً."
 
 msgid "Their best years. Every farm that burns is replaced by two."
 msgstr "أفضل سنواتهم. كل مزرعة تحترق تحل محلها اثنتان."
@@ -5050,6 +5905,9 @@ msgstr "توضع شارتهم على «المطلوبين الأوائل» ول�
 msgid "Their names are still on the way. Try again in a moment."
 msgstr "أسماؤهم ما زالت في الطريق. حاول بعد لحظة."
 
+msgid "Their nature"
+msgstr "طبع الوكيل"
+
 msgid "Their pay: this share of the profit of every town they run. What you collect yourself has no share in it."
 msgstr "أجر الوكيل: هذه النسبة من ربح كل بلدة يديرها. ما تحصّله بنفسك لا حصة فيه."
 
@@ -5064,6 +5922,9 @@ msgstr "ثم حان وقت المجلس، فتوقفت الساعة وانتظر
 
 msgid "Then their family"
 msgstr "ثم عائلته"
+
+msgid "Then they buy and sell the goods of their region for you."
+msgstr "عندها يبيع ويشتري لك سلع منطقته."
 
 msgid "There and back"
 msgstr "ذهابًا وإيابًا"
@@ -5083,6 +5944,12 @@ msgstr "ينقص بيرل واحد. أعرف أين تسكن."
 msgid "There's pie. The pie is on the bill."
 msgstr "هناك فطيرة. الفطيرة في الفاتورة."
 
+msgid "These are the house's gambits. Change one here, and this city gets a list of its own."
+msgstr "هذه مناورات العائلة. غيّر واحدة هنا، فتصير لهذه المدينة قائمة خاصة بها."
+
+msgid "These regions have the comparative advantage: Forway lets them make it for all of Vraki. Everybody else pays for the way."
+msgstr "لهذه المناطق الأفضلية النسبية: تسمح لها فورواي بصنعها لكل فراكي. وكل من سواها يدفع ثمن الطريق."
+
 msgid "These would have you, going by your name in {year}."
 msgstr "هؤلاء يقبلون بك، نظرًا إلى اسمك في سنة {year}."
 
@@ -5094,6 +5961,9 @@ msgstr "ينتمي إلى هذا الفصيل، وما تفعله بواحد ي�
 
 msgid "They bet on everything, and nobody pays"
 msgstr "يتراهنان على كل شيء، ولا أحد يدفع"
+
+msgid "They buy and sell goods for you, with a part of the money that no shop needs. They sell what is dear and buy what is cheap, only goods that their own region makes."
+msgstr "يبيع ويشتري السلع لك، بجزء من المال الذي لا يحتاج إليه أي متجر. يبيع الغالي ويشتري الرخيص، ومن السلع التي تصنعها منطقته فقط."
 
 msgid "They buy Flatland's bandit guilds instead of fighting them."
 msgstr "يشترون نقابات اللصوص في فلاتلاند بدل قتالها."
@@ -5113,6 +5983,9 @@ msgstr "لا يطيق أحدهما أسلوب الآخر."
 msgid "They clear rival bandits and collect at once, across the widest area of any faction."
 msgstr "يزيلون اللصوص المنافسين ويحصّلون فورًا، على أوسع رقعة بين كل الفصائل."
 
+msgid "They closed for good. Without you, they would have lasted longer."
+msgstr "أغلقوا إلى الأبد. لولاك لداموا أطول."
+
 msgid "They didn't pay on the day. What they owe keeps growing for a while, and in the end they leave town with it."
 msgstr "لم يدفع في الموعد. يظل ما عليه يكبر مدة، وفي النهاية يغادر البلدة به."
 
@@ -5124,6 +5997,9 @@ msgstr "يعمل ضدك كلما استطاع."
 
 msgid "They do things for you, and pay the full price for your late loans."
 msgstr "يعمل لأجلك، ويدفع الثمن الكامل لقروضك المتأخرة."
+
+msgid "They don't need you anymore"
+msgstr "لم يعودوا بحاجة إليك"
 
 msgid "They don't say how they lend. They back any name."
 msgstr "لا يقولون كيف يُقرضون. ويدعمون أي اسم."
@@ -5149,9 +6025,6 @@ msgstr "يسيطرون على كل معبر بين إندلس فوغ وتيست�
 msgid "They leave Forway for good, or so everyone thinks."
 msgstr "يغادرون فورواي إلى الأبد، أو هكذا يظن الجميع."
 
-msgid "They leave the offices as they are."
-msgstr "يترك المكاتب كما هي."
-
 msgid "They leave you alone, and watch."
 msgstr "يتركك وشأنك، ويراقب."
 
@@ -5160,6 +6033,9 @@ msgstr "يُقرضون بسعر فورواي نفسها، ويدعمون أي ا
 
 msgid "They lend on fair terms, and they back houses with a fair name."
 msgstr "يُقرضون بشروط منصفة، ويدعمون العائلات ذات الاسم المنصف."
+
+msgid "They made less than Forway asked for. Once more, and Forway takes the grant back, and half of your loan is gone."
+msgstr "صنعوا أقل مما طلبته فورواي. مرة أخرى، وتسترد فورواي الرخصة، ويضيع نصف قرضك."
 
 msgid "They punish innocent people too, and that ire is yours."
 msgstr "يعاقبون الأبرياء أيضًا، وذلك الغضب من نصيبك."
@@ -5179,8 +6055,8 @@ msgstr "الهدية تُذكر. وتبهت في بضع سنوات."
 msgid "They remember this one for twenty years."
 msgstr "هذه تُحفظ في الذاكرة عشرين سنة."
 
-msgid "They rise and fall with the years by themselves. Push one down to nothing, and they're gone for good."
-msgstr "يصعدون ويهبطون مع السنين من تلقاء أنفسهم. ادفع أحدهم إلى الصفر، ولن يعود أبدًا."
+msgid "They rise and fall with the years by themselves, and the factions do too. What you do to them on purpose stays: push one down to nothing, and it's gone for good."
+msgstr "يصعدون ويهبطون مع السنين من تلقاء أنفسهم، وكذلك الفصائل. وما تفعله بهم عن قصد يبقى: ادفع أحدهم إلى الصفر، ولن يعود أبدًا."
 
 msgid "They sent a battalion"
 msgstr "أرسلوا كتيبة"
@@ -5188,11 +6064,14 @@ msgstr "أرسلوا كتيبة"
 msgid "They set the rate, and they can read your book too."
 msgstr "هم من يحدد النسبة، ويمكنهم قراءة دفترك أيضًا."
 
+msgid "They sold you everything, and the sign came down."
+msgstr "باعوك كل شيء، وأُنزلت اللافتة."
+
 msgid "They stand behind you, or beside whoever does."
 msgstr "يقف وراءك، أو بجانب من يقف وراءك."
 
-msgid "They stand stronger where they already are."
-msgstr "يزداد قوة حيث هو موجود."
+msgid "They stand stronger where they already are, and it stays that way."
+msgstr "يصيرون أقوى حيث هم أصلًا، ويبقى الأمر كذلك."
 
 msgid "They stop hiding. What they did in the dark they now do through contracts, and TOP WANTED quietly loses their insignia."
 msgstr "يكفّون عن الاختباء. ما كانوا يفعلونه في الظلام يفعلونه الآن بالعقود، وتختفي شارتهم بهدوء من «المطلوبين الأوائل»."
@@ -5208,6 +6087,9 @@ msgstr "يفكران بالطريقة نفسها."
 
 msgid "They told me to be angry with you. So I'm angry with you!"
 msgstr "قالوا لي أن أغضب منك. لذا أنا غاضب منك!"
+
+msgid "They trade for you"
+msgstr "يتاجر لك"
 
 msgid "They trade gifts, and keep count"
 msgstr "يتبادلان الهدايا، ويحسبانها"
@@ -5239,6 +6121,15 @@ msgstr "لن يقترضوا أبدًا من أي شخص يعرفه داعمك."
 msgid "They'll remember it for a while."
 msgstr "سيتذكرها مدة."
 
+msgid "They'll use nearly all of the barns, and renew your clients' grants."
+msgstr "سيستعمل المخازن كلها تقريبًا، ويجدد رخص زبائنك."
+
+msgid "They'll wait for less, and fill more of the barns."
+msgstr "سيرضى بربح أقل، ويملأ من المخازن أكثر."
+
+msgid "They're bringing it in now, and everybody sells at once."
+msgstr "يجمعونها الآن، والجميع يبيع دفعة واحدة."
+
 msgid "They're checked from the top, and the first that fits is the one."
 msgstr "تُفحص من الأعلى، والأولى التي تنطبق هي النهاية."
 
@@ -5250,6 +6141,9 @@ msgstr "هم مرابون، ويدعمون العائلات ذات اسم الم
 
 msgid "They're on Forway's kill-on-sight list, so helping them raises your Forway bill."
 msgstr "هم على قائمة فورواي للقتل عند الرؤية، لذا فمساعدتهم ترفع فاتورتك لدى فورواي."
+
+msgid "They're taking lessons. Until then they leave the market alone, or trade as they did."
+msgstr "يأخذ دروسًا الآن. وحتى ذلك الحين يترك السوق وشأنها، أو يتاجر كما كان."
 
 msgid "They've turned on you. The bonus is gone."
 msgstr "انقلبوا عليك. زالت العلاوة."
@@ -5278,8 +6172,14 @@ msgstr "هذه نهاية لا رجعة فيها، لكن كل ما حفظته �
 msgid "This is going to be so much fun. For me."
 msgstr "سيكون هذا ممتعًا جدًا. لي أنا."
 
+msgid "This is the gambit that decides right now."
+msgstr "هذه هي المناورة التي تقرر الآن."
+
 msgid "This many of your loans are gone, and what was lent is gone with them."
 msgstr "ضاع هذا العدد من قروضك، وضاع معها ما أُقرض."
+
+msgid "This many regions, or more, have signed for your exile. At four you lose the house."
+msgstr "هذا العدد من المناطق، أو أكثر، وقّع على نفيك. عند أربعة تخسر العائلة."
 
 msgid "This many shops that owed you are boarded up, and the money is gone."
 msgstr "سُدّ بالألواح هذا العدد من المتاجر المدينة لك، وضاع المال."
@@ -5301,6 +6201,9 @@ msgstr "هذه السنة حتى الآن"
 
 msgid "Those before"
 msgstr "السابقون"
+
+msgid "Those who make it"
+msgstr "صانعوها"
 
 msgid "Threaten a family once and they turn on you for the rest of that generation."
 msgstr "هدّد عائلة مرة واحدة فينقلبن عليك بقية ذلك الجيل."
@@ -5338,11 +6241,17 @@ msgstr "مرّ {time}، وكسبت العائلة {money}."
 msgid "{title}: {text}"
 msgstr "{title}: {text}"
 
+msgid "To buy it, open an office in a region that makes it."
+msgstr "لشرائها، افتح مكتبًا في منطقة تصنعها."
+
 msgid "To Forway"
 msgstr "إلى فورواي"
 
 msgid "Today"
 msgstr "اليوم"
+
+msgid "Today's price where it's made, against the usual one."
+msgstr "سعر اليوم حيث تُصنع، مقارنة بالسعر المعتاد."
 
 msgid "Tolerideme farm villages"
 msgstr "قرى توليريديمي الزراعية"
@@ -5359,6 +6268,9 @@ msgstr "تتوغل مزارع توليريديمي الجديدة بين الأ�
 msgid "Too angry"
 msgstr "غاضب جدًا"
 
+msgid "Too little grew this year. What there is goes to whoever pays most."
+msgstr "نما القليل جدًا هذه السنة. والموجود يذهب إلى من يدفع أكثر."
+
 msgid "Took the last tower of the Sand Toll back, and lit its fire again."
 msgstr "استعادة آخر برج لساند تول، وإشعال ناره من جديد."
 
@@ -5367,6 +6279,12 @@ msgstr "توشيرو"
 
 msgid "Town"
 msgstr "البلدة"
+
+msgid "Town trust over"
+msgstr "ثقة البلدة فوق"
+
+msgid "Town trust under"
+msgstr "ثقة البلدة تحت"
 
 msgid "Towns"
 msgstr "البلدات"
@@ -5410,8 +6328,17 @@ msgstr "البلدات التي يديرها"
 msgid "{town} owed half of what it earns. Forway sent a battalion, and your office there is gone."
 msgstr "بلغ دين {town} نصف ما تكسبه. أرسلت فورواي كتيبة، وزال مكتبك هناك."
 
+msgid "Trade"
+msgstr "التجارة"
+
+msgid "Trades"
+msgstr "يتاجر"
+
 msgid "{trade}, aged {n}"
 msgstr "{trade}، العمر {n}"
+
+msgid "{trade}, from {town}"
+msgstr "{trade}، من {town}"
 
 msgid "Traditions"
 msgstr "التقاليد"
@@ -5485,6 +6412,15 @@ msgstr "جانبان"
 msgid "Ubirajara"
 msgstr "أوبيراجارا"
 
+msgid "Under new management"
+msgstr "تحت إدارة جديدة"
+
+msgid "Under the region's"
+msgstr "ضمن رخصة المنطقة"
+
+msgid "Undo my changes"
+msgstr "تراجع عن تغييراتي"
+
 msgid "Unfriendly"
 msgstr "غير ودود"
 
@@ -5496,6 +6432,9 @@ msgstr "يستيقظ قبل الشمس. يضيع من مالك أقل."
 
 msgid "Use the quiet"
 msgstr "استغلّ الهدوء"
+
+msgid "Usual"
+msgstr "المعتاد"
 
 msgid "{value} elsewhere"
 msgstr "{value} في غيرها"
@@ -5581,6 +6520,9 @@ msgstr "نحن نعرف أشياء"
 msgid "We'll speak again in fifty years. Eat well."
 msgstr "سنتحدث مرة أخرى بعد خمسين سنة. كُل جيدًا."
 
+msgid "Weaker"
+msgstr "أضعف"
+
 msgid "Went after the head of the Wood People, and got closer than anybody."
 msgstr "مطاردة رأس وود بيبول، واقتراب منه لم يبلغه أحد."
 
@@ -5620,8 +6562,17 @@ msgstr "ما تدفعه لك فورواي كل شهر مقابل الإيداع 
 msgid "What friends say"
 msgstr "كلام الأصدقاء"
 
+msgid "What goods and your clients' grants brought, and what was lost on goods."
+msgstr "ما جلبته السلع ورخص زبائنك، وما ضاع في السلع."
+
 msgid "What ire does"
 msgstr "ما يفعله الغضب"
+
+msgid "What it brings every month at today's price. It goes up and down with the price of the good."
+msgstr "ما تجلبه كل شهر بسعر اليوم. يصعد ويهبط مع سعر السلعة."
+
+msgid "What it costs in each region"
+msgstr "سعرها في كل منطقة"
 
 msgid "What it costs or brings in, at once."
 msgstr "ما يكلّفه أو يجلبه، دفعة واحدة."
@@ -5643,6 +6594,9 @@ msgstr "ما دفعه الناس فوق قروضهم، بحسب شروطهم، �
 
 msgid "What people say the family is. It decides who will back the next heir."
 msgstr "ما يقوله الناس عن العائلة. وهو يقرر من سيدعم الوريث التالي."
+
+msgid "What should they do?"
+msgstr "ماذا عليهم أن يفعلوا؟"
 
 msgid "What the family name is worth: every loan is this many times the first house's."
 msgstr "قيمة اسم العائلة: كل قرض هو هذا العدد من أضعاف قروض أول رئيس."
@@ -5692,11 +6646,29 @@ msgstr "ما بقي هناك طوال السنوات الخمس الأخيرة �
 msgid "What went out"
 msgstr "ما خرج"
 
+msgid "What you changed in the world"
+msgstr "ما غيّرته في العالم"
+
 msgid "What you earn in Tolerideme is kept back until the uprising, and then it's paid many times over."
 msgstr "ما تكسبه في توليريديمي يُحجز حتى الانتفاضة، ثم يُدفع مضاعفًا مرات كثيرة."
 
 msgid "What you have out on loan, in gold, and the five biggest of the other lenders."
 msgstr "ما لك من قروض قائمة، بالذهبي، وأكبر خمسة من المُقرضين الآخرين."
+
+msgid "What you told Forway made them weaker than they'd have been without you."
+msgstr "جعلهم ما قلته لفورواي أضعف مما كانوا سيكونون من دونك."
+
+msgid "What you would make, or lose, on what it cost you."
+msgstr "ما ستربحه، أو تخسره، قياسًا بما كلّفتك."
+
+msgid "What your barns hold of it, at today's price. Food loses a little every month. Metal and stone don't."
+msgstr "ما في مخازنك منها، بسعر اليوم. الطعام ينقص قليلًا كل شهر. أما المعدن والحجر فلا."
+
+msgid "What your client borrows to make that much of it. It comes back when the grant ends."
+msgstr "ما يقترضه زبونك ليصنع هذا القدر. يعود حين تنتهي الرخصة."
+
+msgid "What your part of their business brings in a month."
+msgstr "ما يجلبه نصيبك من تجارتهم في الشهر."
 
 msgid "What's it called?"
 msgstr "ما اسمها؟"
@@ -5710,11 +6682,20 @@ msgstr "ما يضيع بالأخطاء وسوء التقدير. يقل مع ال
 msgid "What's the worst that could happen? Let's find out!"
 msgstr "ما أسوأ ما قد يحدث؟ هيا نكتشف!"
 
+msgid "Whatever happens. Nothing of the same kind below it gets a turn."
+msgstr "مهما حدث. لا يأتي دور أي شيء من النوع نفسه تحتها."
+
+msgid "{what} {number}"
+msgstr "{what} {number}"
+
 msgid "When none of the others fits."
 msgstr "حين لا ينطبق أي من الأخرى."
 
 msgid "When the borrower is gone, and the money with them."
 msgstr "متى يختفي المقترض، والمال معه."
+
+msgid "When the money shows over a shop, press it. You collect, and the same person borrows again."
+msgstr "حين يظهر المال فوق متجر، اضغط عليه. تحصّل المال، ويقترض الشخص نفسه من جديد."
 
 msgid "When the next heir takes over."
 msgstr "متى يتسلّم الوريث التالي."
@@ -5728,11 +6709,20 @@ msgstr "حين يتوقف عن العمل، يتسلّم أحد أبنائه، �
 msgid "When they win, every loan to them pays back many times over."
 msgstr "حين ينتصرون، يعود كل قرض لهم أضعافًا مضاعفة."
 
+msgid "When?"
+msgstr "متى؟"
+
+msgid "Where all the reasons push the price. It gets there bit by bit, and chance has a say every month."
+msgstr "حيث تدفع كل الأسباب السعر. يصل إليه شيئًا فشيئًا، وللحظ كلمة كل شهر."
+
 msgid "Where it goes"
 msgstr "إلى أين يذهب"
 
 msgid "Where it is"
 msgstr "أين هو"
+
+msgid "Where none fits, the steward decides by character."
+msgstr "حين لا تنطبق أي منها، يقرر الوكيل بحسب طبعه."
 
 msgid "Where the house grows next"
 msgstr "أين تنمو العائلة بعد ذلك"
@@ -5743,6 +6733,9 @@ msgstr "في غيابك"
 msgid "While honest: villages near Tolerideme repay faster."
 msgstr "ما داموا شرفاء: القرى القريبة من توليريديمي تسدد أسرع."
 
+msgid "While you did nothing, the house earned {money}."
+msgstr "بينما لم تفعل شيئًا، كسبت العائلة {money}."
+
 msgid "While you were away"
 msgstr "في غيابك"
 
@@ -5751,6 +6744,9 @@ msgstr "قفازات بيضاء، زوجان في اليوم. لا تقول أب
 
 msgid "Who borrows here"
 msgstr "من يقترض هنا"
+
+msgid "Who could get an advantage"
+msgstr "من قد ينال أفضلية"
 
 msgid "Who else lends here"
 msgstr "من يُقرض هنا أيضًا"
@@ -5794,6 +6790,9 @@ msgstr "مقترض جديد لديك في {town}: {who}. سلّمت {relative} �
 msgid "{who} borrows from you in {town} now. You took {relative}'s shop in {year}, and the family knows it."
 msgstr "مقترض جديد لديك في {town}: {who}. أخذت متجر {relative} عام {year}، والعائلة تعرف ذلك."
 
+msgid "{who} from {town} missed Forway's quota for {good}. Once more, and Forway takes the grant back."
+msgstr "{who}، من {town}: لم تُستوفَ حصة فورواي. السلعة: {good}. مرة أخرى، وتسترد فورواي الرخصة."
+
 msgid "{who} had enough of you and left. {town} is without a steward, and people there heard why."
 msgstr "{who}: طفح الكيل منك، وكان الرحيل. {town} بلا وكيل، وسمع الناس هناك السبب."
 
@@ -5812,11 +6811,20 @@ msgstr "{who}: انتهى العمل، ولا أحد في العائلة يقد�
 msgid "{who} was found in {town}, with a new face."
 msgstr "عُثر على {who} في {town}، بوجه جديد."
 
+msgid "{who} works for you now."
+msgstr "{who}: العمل لحسابك من الآن."
+
+msgid "{who}, in {town}"
+msgstr "{who}، في {town}"
+
 msgid "{who}, your steward in {town}, asks for a bigger share. No answer by the next council means no."
 msgstr "{who}، من يدير {town} لك: طلب حصة أكبر. لا جواب قبل المجلس التالي يعني الرفض."
 
 msgid "Will sign"
 msgstr "ستوقّع"
+
+msgid "Win people back: fair terms everywhere, patience with late loans, and a gift to Forway when it helps."
+msgstr "استعد قلوب الناس: شروط منصفة في كل مكان، وصبر على القروض المتأخرة، وهدية إلى فورواي حين تنفع."
 
 msgid "Winga tamer"
 msgstr "مروّض وينغا"
@@ -5836,6 +6844,9 @@ msgstr "لدى منافس"
 msgid "With Forway"
 msgstr "لدى فورواي"
 
+msgid "With influence, Forway gives one of your clients the comparative advantage in a good for five years. They borrow a lot for it, and pay by the price of the good."
+msgstr "بالنفوذ، تمنح فورواي أحد زبائنك الأفضلية النسبية في سلعة لخمس سنوات. يقترض الكثير من أجلها، ويدفع بحسب سعر السلعة."
+
 msgid "With the deal signed they pull back from the rest of the island and keep to the city."
 msgstr "بعد توقيع الاتفاق ينسحبون من بقية الجزيرة ويلزمون المدينة."
 
@@ -5851,6 +6862,9 @@ msgstr "عامل خشب وحجر"
 msgid "Wood People (the guild)"
 msgstr "وود بيبول (النقابة)"
 
+msgid "Wooly Cheese"
+msgstr "جبن الوولي"
+
 msgid "Wooly herder"
 msgstr "راعي الوولي"
 
@@ -5862,6 +6876,9 @@ msgstr "الكلمة عهد"
 
 msgid "“{words}”"
 msgstr "«{words}»"
+
+msgid "Works for you"
+msgstr "يعمل لحسابك"
 
 msgid "Works hard for you, and asks for a raise sooner than others."
 msgstr "يعمل بجد لأجلك، ويطلب زيادة أبكر من غيره."
@@ -5902,6 +6919,9 @@ msgstr "تبدأ بهذا العدد من أضعاف المال المعتاد."
 msgid "You both lend in the same towns."
 msgstr "كلاكما يُقرض في البلدات نفسها."
 
+msgid "You bought one of them. The others count their desks at night."
+msgstr "اشتريت واحدًا منهم. والآخرون يعدّون مكاتبهم ليلًا."
+
 msgid "You bought {rival} out, and the office in {town} is yours. The chair is still warm."
 msgstr "اشتريت أعمال {rival} كلها، وصار المكتب في {town} لك. ما زال الكرسي دافئًا."
 
@@ -5917,11 +6937,17 @@ msgstr "كسرت هدنة مع شخص آخر."
 msgid "You broke the truce with {rival}, and every lender in Vraki knows it."
 msgstr "كسرت الهدنة مع {rival}، وكل مُقرض في فراكي يعرف ذلك."
 
+msgid "You buy up lenders"
+msgstr "تشتري المُقرضين"
+
 msgid "You came back. People do, when they've nowhere better."
 msgstr "عدت. الناس يعودون، حين لا يجدون أفضل."
 
 msgid "You came in with the left foot. That will cost you."
 msgstr "دخلت بالقدم اليسرى. هذا سيكلّفك."
+
+msgid "You can buy a good once you have an office in a region that makes it."
+msgstr "يمكنك شراء سلعة متى كان لديك مكتب في منطقة تصنعها."
 
 msgid "You can hire a steward in every city and kingdom where you have an office. They run it for you, and the villages nearby."
 msgstr "يمكنك أن توظّف وكيلًا في كل مدينة ومملكة لك فيها مكتب. يديرها لك، ومعها القرى القريبة."
@@ -5934,6 +6960,9 @@ msgstr "لا يمكنك أن تبيع متأخرًا شهرًا آخر."
 
 msgid "You can't take a late borrower's shop."
 msgstr "لا يمكنك أن تأخذ متجر مقترض متأخر."
+
+msgid "You changed the gambits of this strategy. The game keeps your list, also while you try another strategy."
+msgstr "غيّرتَ مناورات هذه الاستراتيجية. تحتفظ اللعبة بقائمتك، حتى وأنت تجرّب استراتيجية أخرى."
 
 msgid "You chose"
 msgstr "اختيارك"
@@ -5986,6 +7015,9 @@ msgstr "تعفو عن قرض"
 msgid "You got rich slowly, and people are glad you did. In most towns where you have an office, the shops are taller than it is."
 msgstr "اغتنيت ببطء، والناس مسرورون لذلك. في معظم البلدات التي لك فيها مكتب، المتاجر أعلى منه."
 
+msgid "You had somebody at court say something about it. People will have forgotten after a year."
+msgstr "جعلت أحدًا في البلاط يقول شيئًا عنها. سينسى الناس بعد سنة."
+
 msgid "You handed one of their family to Forway"
 msgstr "سلّمت أحد أفراد عائلته إلى فورواي"
 
@@ -5997,6 +7029,9 @@ msgstr "سلّمت {name} إلى فورواي عام {year}"
 
 msgid "You handed {who} from {town} to Forway. The family will remember it, and so will anyone who thinks of running."
 msgstr "سلّمت {who} من {town} إلى فورواي. ستذكر العائلة ذلك، وكذلك كل من يفكر في الهرب."
+
+msgid "You have"
+msgstr "لديك"
 
 msgid "You have a steward here."
 msgstr "لديك وكيل هنا."
@@ -6040,11 +7075,20 @@ msgstr "تُقرض جيدًا. بالنسبة إلى شخص ليس أنا."
 msgid "You let {who} go. {town} is without a steward."
 msgstr "أنهيت خدمة {who}. {town} بلا وكيل."
 
+msgid "You never need the market. The house does well without it, and nothing here goes wrong while you don't look."
+msgstr "لا تحتاج إلى السوق أبدًا. العائلة بخير من دونها، ولا يسوء شيء هنا وأنت لا تنظر."
+
 msgid "You owe Forway"
 msgstr "أنت مدين لفورواي"
 
 msgid "You owe Forway for a loan of its own. It grows every day, and takes a share of what you earn until it's paid."
 msgstr "أنت مدين لفورواي بقرض منها. يكبر كل يوم، ويأخذ نسبة مما تكسبه حتى يُسدَّد."
+
+msgid "You own a part of their business, and they liked the price."
+msgstr "تملك جزءًا من تجارتهم، وقد أعجبهم السعر."
+
+msgid "You own all of their business. It pays you every month, buys your late loans at the full price, and does nothing against you."
+msgstr "تملك تجارتهم كلها. تدفع لك كل شهر، وتشتري قروضك المتأخرة بسعرها الكامل، ولا تفعل شيئًا ضدك."
 
 msgid "You paid for something they wanted."
 msgstr "دفعت ثمن شيء كان يريده."
@@ -6069,6 +7113,9 @@ msgstr "وقّعت على قرض بقيمة {money} من فورواي. يأخذ 
 
 msgid "You stood by me. That's worth more than the interest."
 msgstr "وقفت إلى جانبي. هذا أثمن من الفائدة."
+
+msgid "You take over their office in every town where you have none, for less than a new one costs. They stop bringing you money, and they don't come back."
+msgstr "تستلم مكتبهم في كل بلدة لا مكتب لك فيها، بأقل من ثمن مكتب جديد. يتوقفون عن جلب المال لك، ولا يعودون."
 
 msgid "You take the shop, and it's boarded up"
 msgstr "تأخذ المتجر، ويُسدّ بالألواح"
@@ -6151,6 +7198,15 @@ msgstr "يختفي أفضل رجالك أحيانًا بلا أثر، والصل
 msgid "Your borrowers have begun to send their children to you with their first pearl, to keep it safe."
 msgstr "بدأ مقترضوك يرسلون إليك أبناءهم بأول بيرل لهم، لتحفظه."
 
+msgid "Your clients' grants"
+msgstr "رخص زبائنك"
+
+msgid "Your first loan"
+msgstr "قرضك الأول"
+
+msgid "Your first steward"
+msgstr "وكيلك الأول"
+
 msgid "Your friend at the embassy has a new desk, closer to the window, and to the bills."
 msgstr "لصديقك في السفارة مكتب جديد، أقرب إلى النافذة، وإلى الفواتير."
 
@@ -6175,14 +7231,29 @@ msgstr "عائلتك معروفة بالقروض المنصفة."
 msgid "Your house is known for shark loans."
 msgstr "عائلتك معروفة بقروض الربا."
 
+msgid "Your influence there, of the {n} this takes."
+msgstr "نفوذك هناك، من أصل {n} يحتاج إليها هذا."
+
 msgid "Your money"
 msgstr "مالك"
+
+msgid "Your money made them stronger than they'd have been without you."
+msgstr "جعلهم مالك أقوى مما كانوا سيكونون من دونك."
+
+msgid "Your name is in {who}'s book now, on the good side."
+msgstr "صار اسمك في دفتر {who}، في الجانب الجيد."
+
+msgid "Your own deals"
+msgstr "صفقاتك أنت"
 
 msgid "Your quest hangs at the embassy, until an adventurer takes it."
 msgstr "مهمتك معلّقة في السفارة، حتى يأخذها مغامر."
 
 msgid "Your Sanbi borrowers pay the toll too, so more of them fall behind."
 msgstr "مقترضوك في سانبي يدفعون المكس أيضًا، فيتأخر عدد أكبر منهم."
+
+msgid "Your steward has the keys. Watch for a minute, or put the game away. The money comes in either way."
+msgstr "المفاتيح مع وكيلك. راقب دقيقة، أو ضع اللعبة جانبًا. المال يدخل في الحالتين."
 
 msgid "Your steward in {town}"
 msgstr "وكيلك في {town}"
@@ -6192,6 +7263,9 @@ msgstr "بلداتك، الأكثر أولًا. اضغط واحدة لتذهب �
 
 msgid "Your word"
 msgstr "كلمتك"
+
+msgid "Yours"
+msgstr "ملكك"
 
 msgid "Zuleica"
 msgstr "زوليكا"

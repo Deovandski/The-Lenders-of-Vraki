@@ -31,8 +31,8 @@ msgstr "Pejabat yang lebih baik"
 msgid "A borrower's wedding"
 msgstr "Perkahwinan seorang peminjam"
 
-msgid "A chest left the house for {rival}. They'll be heard a little more for some years."
-msgstr "Sebuah peti meninggalkan keluarga ini untuk {rival}. Suara mereka akan lebih didengar selama beberapa tahun."
+msgid "A chest left the house for {rival}. They'll be heard a little more from now on."
+msgstr "Sebuah peti meninggalkan rumah untuk {rival}. Mulai sekarang mereka akan kedengaran sedikit lebih kerap."
 
 msgid "A city representative wants to limit what a lender may ask. The vote is close, and the hallway is full of lenders."
 msgstr "Seorang wakil bandar mahu mengehadkan apa yang boleh diminta oleh pemberi pinjaman. Undiannya sengit, dan lorong penuh dengan pemberi pinjaman."
@@ -42,6 +42,9 @@ msgstr "Seorang kerani di istana menyimpan senarai hadiah, dan nama anda ada di 
 
 msgid "A clerk gone"
 msgstr "Kerani hilang"
+
+msgid "A client's grant in its last year"
+msgstr "Geran pelanggan pada tahun terakhirnya"
 
 msgid "A collector with a borrowed heart went berserk. There's no office there any more."
 msgstr "Seorang pengutip dengan jantung pinjaman mengamuk. Sudah tiada pejabat di sana."
@@ -94,6 +97,12 @@ msgstr "Kurang satu kawan"
 msgid "A friend of a friend is halfway a friend. A friend of an enemy isn't."
 msgstr "Kawan kepada kawan sudah separuh kawan. Kawan kepada seteru tidak."
 
+msgid "A gambit above it always fits. Move this one up."
+msgstr "Gambit di atasnya sentiasa sesuai. Naikkan yang ini."
+
+msgid "A gambit chose the terms here. Pick others yourself, and yours stay."
+msgstr "Satu gambit memilih syarat di sini. Pilih yang lain sendiri, dan pilihan anda kekal."
+
 msgid "A gamble"
 msgstr "Satu pertaruhan"
 
@@ -105,6 +114,9 @@ msgstr "Hadiah untuk meja yang betul, atau wang kepada atau daripada Forway"
 
 msgid "A good day to lend. I checked twice."
 msgstr "Hari yang baik untuk memberi pinjaman. Saya sudah semak dua kali."
+
+msgid "A good on the market"
+msgstr "Barang di pasar"
 
 msgid "A green line is a friendship, a broken red one a feud. The friend of a friend thinks better of you, and the friend of an enemy doesn't."
 msgstr "Garis hijau ialah persahabatan, garis merah putus-putus ialah permusuhan. Kawan kepada kawan lebih suka akan anda, dan kawan kepada seteru tidak."
@@ -124,6 +136,9 @@ msgstr "Seratus pengembara dalam tiga hari. Belum pernah ada orang membayarnya."
 msgid "A kind word"
 msgstr "Kata-kata manis"
 
+msgid "A late loan"
+msgstr "Pinjaman lewat"
+
 msgid "A ledger in the river"
 msgstr "Lejar di dalam sungai"
 
@@ -142,6 +157,9 @@ msgstr "Pinjaman lewat"
 msgid "A loan is ready to collect"
 msgstr "Pinjaman sedia dikutip"
 
+msgid "A mine fell in"
+msgstr "Sebuah lombong runtuh"
+
 msgid "A month"
 msgstr "Sebulan"
 
@@ -154,8 +172,14 @@ msgstr "Francais baharu membuka pintunya tanpa bertanya kepada anda."
 msgid "A new house"
 msgstr "Keluarga baharu"
 
+msgid "A new house with the guide, from the first loan to the first steward."
+msgstr "Keluarga baharu dengan panduan, dari pinjaman pertama hingga pentadbir pertama."
+
 msgid "A new office opens"
 msgstr "Pejabat baharu dibuka"
+
+msgid "A new vein"
+msgstr "Telerang baharu"
 
 msgid "A ninth section was added to the treaty: Forway now manages the goods nobody can live without. The small traders who sold them all need money, and they need it today."
 msgstr "Seksyen kesembilan ditambah pada perjanjian: Forway kini menguruskan barang yang tiada siapa boleh hidup tanpanya. Semua peniaga kecil yang menjualnya memerlukan wang, dan mereka memerlukannya hari ini."
@@ -174,6 +198,10 @@ msgstr "Satu perempat lebih sedikit peminjam terlepas harinya selama lima tahun.
 
 msgid "A quarter fewer borrowers miss the day."
 msgstr "Satu perempat lebih sedikit peminjam terlepas harinya."
+
+msgid "A quarter of {rival}'s business is yours. You both smiled when you shook hands. Neither of you meant it."
+msgid_plural "{n} quarters of {rival}'s business are yours now. The biggest chair at the table has your name on it."
+msgstr[0] "{n}/4 perniagaan {rival} kini milik anda. Anda berdua tersenyum semasa berjabat tangan. Kedua-duanya tidak ikhlas."
 
 msgid "A quest you post costs its notice at once. Whoever brings them back gets a share of the debt, and only then."
 msgstr "Misi yang anda tampal memerlukan bayaran notis serta-merta. Siapa yang membawa mereka balik mendapat sebahagian hutang, dan hanya pada masa itu."
@@ -222,6 +250,9 @@ msgstr "Sebahagian pendapatan anda tahun lalu, sekali gus."
 
 msgid "A shop's worth"
 msgstr "Nilai kedai"
+
+msgid "A sickness went through the herds, and the healthy ones are dear."
+msgstr "Penyakit melanda kawanan ternakan, dan yang sihat mahal."
 
 msgid "A small bandit group on the roads between Flatland, Sundeath and Forway, flattened by adventurers."
 msgstr "Kumpulan penyamun kecil di jalan antara Flatland, Sundeath dan Forway, dilenyek oleh pengembara."
@@ -283,6 +314,9 @@ msgstr "Amaran, atau Forway menuntut hutang"
 msgid "A widow brings a paper your grandfather signed. The debt was paid twice, by mistake."
 msgstr "Seorang balu membawa kertas yang ditandatangani datuk anda. Hutang itu dibayar dua kali, secara tidak sengaja."
 
+msgid "A word at court"
+msgstr "Sepatah kata di istana"
+
 msgid "Accountant"
 msgstr "Akauntan"
 
@@ -297,6 +331,9 @@ msgstr "Pencapaian: {n} daripada {all}"
 
 msgid "Active in the year Sinoi the Fisherman is set in."
 msgstr "Aktif pada tahun latar Sinoi the Fisherman."
+
+msgid "Add a gambit"
+msgstr "Tambah gambit"
 
 msgid "Adrian"
 msgstr "Adrian"
@@ -352,11 +389,17 @@ msgstr "Sepanjang malam, di bawah tingkap, berima pula. Menjelang pagi seluruh j
 msgid "All right"
 msgstr "Baiklah"
 
+msgid "All the quests"
+msgstr "Semua misi"
+
 msgid "Almost 80 years on the road and never revived once. Forway raised its revival fees that year."
 msgstr "Hampir 80 tahun di jalanan dan tidak pernah sekali pun dihidupkan semula. Tahun itu Forway menaikkan bayarannya."
 
 msgid "Almost every loan is repaid on time, so income while you're away is the best in the game. It jumps when the sisters arrive."
 msgstr "Hampir setiap pinjaman dibayar balik tepat pada masanya, jadi pendapatan semasa anda tiada ialah yang terbaik dalam permainan. Ia melonjak apabila tiga beradik itu tiba."
+
+msgid "Always"
+msgstr "Sentiasa"
 
 msgid "ambitious"
 msgstr "bercita-cita tinggi"
@@ -387,6 +430,9 @@ msgstr "Satu pihak berkuasa menarik balik tandatangannya. Tinggal {n} di atas ke
 
 msgid "An enemy is gone"
 msgstr "Kurang satu seteru"
+
+msgid "An exception"
+msgstr "Pengecualian"
 
 msgid "An heir takes over, and there's no Sapphire for the guild's book."
 msgstr "Seorang waris mengambil alih, dan tiada Sapphire untuk buku persatuan."
@@ -518,6 +564,9 @@ msgstr "Pada kemuncak mereka, dengan seorang daripada tiga pelari pulang."
 msgid "At their widest, and starting to hang the wrong people faster than the right ones."
 msgstr "Pada tahap paling luas, dan mula menggantung orang yang salah lebih cepat daripada orang yang betul."
 
+msgid "At work"
+msgstr "Sedang bekerja"
+
 msgid "Away"
 msgstr "Di luar"
 
@@ -547,6 +596,9 @@ msgstr "Penyokong: {want}. Sekarang: {have}."
 
 msgid "Backer angry"
 msgstr "Penyokong marah"
+
+msgid "Bad harvest"
+msgstr "Tuaian buruk"
 
 msgid "Badge check"
 msgstr "Pemeriksaan lencana"
@@ -583,6 +635,9 @@ msgstr "Banhia"
 
 msgid "Bard"
 msgstr "Penyair"
+
+msgid "Barns"
+msgstr "Jelapang"
 
 msgid "Barter is banned. Forway fines you when it finds out."
 msgstr "Tukar barang diharamkan. Forway mendenda anda apabila ia tahu."
@@ -710,6 +765,9 @@ msgstr "Peminjam di bawah jagaan mereka tidak pernah lari, dan kedai mereka berk
 msgid "Borrowers with no balls can repay in goods, so few ever default."
 msgstr "Peminjam tanpa bola boleh membayar balik dengan barang, jadi jarang ada yang gagal membayar."
 
+msgid "Bought"
+msgstr "Dibeli"
+
 msgid "Bought by rivals"
 msgstr "Dibeli pesaing"
 
@@ -733,6 +791,9 @@ msgstr "Bawa hadiah"
 
 msgid "Bring the contract"
 msgstr "Bawa kontrak"
+
+msgid "Broken"
+msgstr "Musnah"
 
 msgid "Broken Redtree"
 msgstr "Broken Redtree"
@@ -758,14 +819,38 @@ msgstr "Membakar lebih banyak ladang Magina daripada sesiapa pun. Setahun kemudi
 msgid "Butcher"
 msgstr "Penjual daging"
 
+msgid "Buy a quarter"
+msgstr "Beli suku"
+
 msgid "Buy a round and sing along"
 msgstr "Belanja minum dan nyanyi sekali"
+
+msgid "Buy a tenth"
+msgstr "Beli seper­sepuluh"
 
 msgid "Buy adventurers' revival debts and charge them less than Forway does."
 msgstr "Beli hutang penghidupan semula pengembara dan kenakan bayaran lebih rendah daripada Forway."
 
+msgid "Buy all of it"
+msgstr "Beli semuanya"
+
+msgid "Buy half"
+msgstr "Beli separuh"
+
 msgid "Buy lunch for the hallway"
 msgstr "Belanja seisi lorong makan tengah hari"
+
+msgid "Buy nothing"
+msgstr "Jangan beli apa-apa"
+
+msgid "Buy some of it, as far as their lessons go, and never with the money your shops need. Stewards trade only what their own region makes best."
+msgstr "Beli sedikit, setakat pelajaran mereka, dan tidak pernah dengan wang yang diperlukan kedai anda. Pentadbir hanya berdagang apa yang paling baik dibuat oleh wilayahnya sendiri."
+
+msgid "Buy the good"
+msgstr "Beli barang itu"
+
+msgid "Buy the rest"
+msgstr "Beli bakinya"
 
 msgid "Buy the seat"
 msgstr "Beli tempat duduk itu"
@@ -773,8 +858,17 @@ msgstr "Beli tempat duduk itu"
 msgid "Buy their empty shops"
 msgstr "Beli kedai kosong mereka"
 
-msgid "Buy them out"
-msgstr "Beli perniagaannya"
+msgid "Buy what is cheaper than where it's heading, and sell it when it got there. Every deal costs a little."
+msgstr "Beli yang lebih murah daripada harga yang ditujunya, dan jual apabila ia sampai. Setiap urus niaga ada kos sedikit."
+
+msgid "Buy what pays back first"
+msgstr "Beli yang cepat balik modal"
+
+msgid "Buyers"
+msgstr "Pembeli"
+
+msgid "Buying a lot of it makes it dearer, and selling a lot makes it cheaper. That fades in a few months."
+msgstr "Membeli banyak menjadikannya lebih mahal, dan menjual banyak menjadikannya lebih murah. Itu pudar dalam beberapa bulan."
 
 msgid "by 5 years"
 msgstr "ikut 5 tahun"
@@ -809,6 +903,9 @@ msgstr "ikut tahun"
 msgid "by you"
 msgstr "oleh anda"
 
+msgid "Calm down"
+msgstr "Menenangkan"
+
 msgid "Calming down"
 msgstr "Reda marah"
 
@@ -833,8 +930,14 @@ msgstr "Membawa air ke gurun ketika tiada sesiapa dapat merentasinya, dan member
 msgid "Centuries of nothing changing make one nation under Forway sound reasonable for the first time."
 msgstr "Selepas berabad-abad tiada apa yang berubah, satu negara di bawah Forway kedengaran munasabah buat kali pertama."
 
+msgid "Changed by you"
+msgstr "Diubah oleh anda"
+
 msgid "Cheap rent"
 msgstr "Sewa murah"
+
+msgid "Cheaper than usual by"
+msgstr "Lebih murah daripada biasa"
 
 msgid "cheerful"
 msgstr "ceria"
@@ -850,6 +953,9 @@ msgstr "Anak"
 
 msgid "Chips"
 msgstr "Cip"
+
+msgid "Chitin"
+msgstr "Kitin"
 
 msgid "Choose"
 msgstr "Pilih"
@@ -905,6 +1011,15 @@ msgstr "Cliffbay"
 msgid "Close"
 msgstr "Tutup"
 
+msgid "Close the guide"
+msgstr "Tutup panduan"
+
+msgid "Close them"
+msgstr "Tutup perniagaannya"
+
+msgid "Close {who} for good?"
+msgstr "Tutup {who} selama-lamanya?"
+
 msgid "Closed the book, and nobody made them"
 msgstr "Menutup buku, tanpa dipaksa sesiapa"
 
@@ -940,6 +1055,9 @@ msgstr "Mari keluar. Bawa kerani anda. Bawa dua orang."
 msgid "Common courtesan"
 msgstr "Pelacur biasa"
 
+msgid "Comparative advantage"
+msgstr "Kelebihan berbanding"
+
 msgid "Congratulate the friend properly"
 msgstr "Ucap tahniah kepada kawan itu dengan sepatutnya"
 
@@ -960,6 +1078,9 @@ msgstr "Tukang masak"
 
 msgid "Copied"
 msgstr "Disalin"
+
+msgid "Copper"
+msgstr "Tembaga"
 
 msgid "Copy"
 msgstr "Salin"
@@ -1075,11 +1196,20 @@ msgstr "Dead Fish"
 msgid "Deadline"
 msgstr "Tarikh akhir"
 
+msgid "Dearer than usual by"
+msgstr "Lebih mahal daripada biasa"
+
 msgid "Debt"
 msgstr "Hutang"
 
 msgid "Debt grows"
 msgstr "Hutang bertambah"
+
+msgid "Debt over"
+msgstr "Hutang melebihi"
+
+msgid "Debt under"
+msgstr "Hutang di bawah"
 
 msgid "Deep pockets"
 msgstr "Poket dalam"
@@ -1135,6 +1265,9 @@ msgstr "Berahsia, tepat masa, membosankan. Anda hampir sempurna."
 msgid "Dislikes your name"
 msgstr "Tidak suka nama anda"
 
+msgid "Do nothing"
+msgstr "Jangan buat apa-apa"
+
 msgid "Does what you say, and what others say too."
 msgstr "Buat apa yang anda kata, dan apa yang orang lain kata juga."
 
@@ -1143,6 +1276,12 @@ msgstr "Tidak kekal"
 
 msgid "Doing well"
 msgstr "Makmur"
+
+msgid "Domar Beer"
+msgstr "Bir Domar"
+
+msgid "Domar Flour"
+msgstr "Tepung Domar"
 
 msgid "Don't pay"
 msgstr "Jangan bayar"
@@ -1162,6 +1301,9 @@ msgstr "Di hujung jalan"
 msgid "down-to-earth"
 msgstr "berpijak di bumi nyata"
 
+msgid "Dried Fish"
+msgstr "Ikan Kering"
+
 msgid "Dry it and read it"
 msgstr "Keringkan dan baca"
 
@@ -1170,6 +1312,9 @@ msgstr "Perlu dibayar"
 
 msgid "Due at the council {when} ({real}). It's a tenth of what you earn in a kingdom, a fifth in a city and 15% in a village, and more where people are angry."
 msgstr "Perlu dibayar di majlis {when} ({real}). Ia satu persepuluh daripada pendapatan anda di kerajaan, satu perlima di bandar dan 15% di kampung, dan lebih lagi di tempat orang marah."
+
+msgid "each"
+msgstr "sebiji"
 
 msgid "Each admires the other's hat"
 msgstr "Masing-masing mengagumi topi yang lain"
@@ -1255,11 +1400,17 @@ msgstr "Setiap lima tahun Forway menentukan siapa boleh menjual apa. Satu tandat
 msgid "Every five years the clock stops: the bill is paid, and the house answers a question."
 msgstr "Setiap lima tahun jam berhenti: bil dibayar, dan keluarga menjawab satu soalan."
 
+msgid "Every five years there's a council, and Forway wants its share. The money for it is put aside by itself."
+msgstr "Setiap lima tahun ada majlis, dan Forway mahu bahagiannya. Wang untuknya diketepikan dengan sendirinya."
+
 msgid "Every gift makes the next one more expensive, until an heir takes over."
 msgstr "Setiap hadiah menjadikan yang seterusnya lebih mahal, sehingga waris mengambil alih."
 
 msgid "Every head"
 msgstr "Setiap ketua"
+
+msgid "Every kind of decision, such as a town's terms or a late loan, is read by itself: the first gambit that fits wins, and the ones below it don't count. The colour of what it does shows the kind."
+msgstr "Setiap jenis keputusan, seperti syarat sebuah pekan atau pinjaman lewat, dibaca berasingan: gambit pertama yang sesuai menang, dan yang di bawahnya tidak dikira. Warna tindakannya menunjukkan jenisnya."
 
 msgid "Every late loan is torn up. Nobody pays it, and nobody forgets it."
 msgstr "Setiap pinjaman lewat dikoyakkan. Tiada siapa membayarnya, dan tiada siapa melupakannya."
@@ -1318,6 +1469,15 @@ msgstr "Setiap kampung sudah ada bola. Pasar terakhir ada di runtuhan Ganyrami."
 msgid "Every village you have an office in makes all your loans this much bigger."
 msgstr "Setiap kampung yang ada pejabat anda membesarkan semua pinjaman anda sebanyak ini."
 
+msgid "Everybody has a price. Buy a rival a quarter at a time, and each quarter brings you its share every month. With all four, they work for you."
+msgstr "Setiap orang ada harganya. Beli pesaing suku demi suku, dan setiap suku memberi anda bahagiannya setiap bulan. Dengan keempat-empatnya, mereka bekerja untuk anda."
+
+msgid "Everybody said {rival} would be gone by now. Everybody hadn't seen who pays their bills."
+msgstr "Semua orang kata {rival} sudah lenyap sekarang. Semua orang belum nampak siapa yang membayar bilnya."
+
+msgid "Everybody wants armour"
+msgstr "Semua orang mahu perisai"
+
 msgid "Everyone at the gathering agrees that nothing happened. They discuss it for four days."
 msgstr "Semua orang di perhimpunan bersetuju bahawa tiada apa yang berlaku. Mereka membincangkannya selama empat hari."
 
@@ -1348,14 +1508,17 @@ msgstr "Semua yang keluar dalam tempoh yang ditunjukkan, terbesar dahulu."
 msgid "Everything the game can ask, to read here or to answer in a test house."
 msgstr "Semua yang boleh ditanya permainan, untuk dibaca di sini atau dijawab dalam keluarga ujian."
 
-msgid "Everything the house has, less what it owes: the balls in the chest, what borrowers still have of yours, and what Forway owes back, without its next bill. A gold line is a new head of the family."
-msgstr "Semua yang ada pada keluarga, tolak hutangnya: bola di dalam peti, wang anda yang masih pada peminjam, dan apa yang perlu dipulangkan Forway, tanpa bil seterusnya. Garis emas ialah ketua keluarga baharu."
+msgid "Everything the house has, less what it owes: the balls in the chest, what borrowers still have of yours, what Forway owes back, your part of other lenders and your goods, without Forway's next bill. A gold line is a new head of the family."
+msgstr "Semua yang dimiliki keluarga, tolak hutangnya: bola di dalam peti, wang anda yang masih pada peminjam, apa yang Forway perlu pulangkan, bahagian anda dalam pemberi pinjaman lain dan barang anda, tanpa bil Forway yang seterusnya. Garis emas ialah ketua keluarga baharu."
 
 msgid "Ex-adventurers angry at Forway's revival fees. After a revival, Forway takes 50% of quest profits until the debt is paid."
 msgstr "Bekas pengembara yang marah dengan yuran penghidupan semula Forway. Selepas dihidupkan semula, Forway mengambil 50% daripada keuntungan misi sehingga hutang itu dibayar."
 
 msgid "Exile to Hifuna"
 msgstr "Dibuang ke Hifuna"
+
+msgid "Extensions from"
+msgstr "Lanjutan mulai"
 
 msgid "Extra months"
 msgstr "Bulan tambahan"
@@ -1372,6 +1535,9 @@ msgstr "Puak"
 msgid "Factions around your offices"
 msgstr "Puak di sekitar pejabat anda"
 
+msgid "Factions who rob people are strong where it's made, so less of it arrives."
+msgstr "Puak yang merompak orang kuat di tempat ia dibuat, jadi kurang yang sampai."
+
 msgid "Fair"
 msgstr "Adil"
 
@@ -1383,6 +1549,12 @@ msgstr "Pinjaman adil"
 
 msgid "Fair name"
 msgstr "Nama adil"
+
+msgid "Fair terms"
+msgstr "Syarat adil"
+
+msgid "Fair, or a shark"
+msgstr "Adil, atau ah long"
 
 msgid "\"Fair-work and fair-pay\". The price stated is the price, and a promise is kept to the day. The three sisters transform farming around 750 to 810 A.G."
 msgstr "\"Kerja adil dan upah adil\". Harga yang disebut ialah harganya, dan janji ditepati tepat pada harinya. Tiga beradik perempuan itu mengubah pertanian sekitar 750 hingga 810 A.G."
@@ -1396,6 +1568,12 @@ msgstr "Keluarga yang sudah tiada Pearl untuk diselam mula menenggelamkan bakul 
 msgid "Family"
 msgstr "Keluarga"
 
+msgid "Family holds it against you"
+msgstr "Keluarganya berdendam"
+
+msgid "Family likes you"
+msgstr "Keluarganya suka anda"
+
 msgid "Family name"
 msgstr "Nama keluarga"
 
@@ -1404,6 +1582,9 @@ msgstr "Terkenal"
 
 msgid "Famous across the four kingdoms, and honest. A fair faction for the middle centuries."
 msgstr "Terkenal di empat kerajaan, dan jujur. Puak yang adil untuk abad-abad pertengahan."
+
+msgid "Fanchaki"
+msgstr "Fanchaki"
 
 msgid "Farmer"
 msgstr "Petani"
@@ -1432,6 +1613,12 @@ msgstr "Lawan"
 msgid "File it"
 msgstr "Failkan"
 
+msgid "Fill the barns"
+msgstr "Penuhkan jelapang"
+
+msgid "Fill the chest. Nothing is bought before a year's earnings are in it, and then only what's cheap."
+msgstr "Penuhkan peti. Tiada apa-apa dibeli sebelum pendapatan setahun ada di dalamnya, dan kemudian hanya yang murah."
+
 msgid "Find the singer"
 msgstr "Cari penyanyinya"
 
@@ -1440,6 +1627,18 @@ msgstr "Pembuat Finger Cake"
 
 msgid "Finish a rival shark."
 msgstr "Tamatkan riwayat perniagaan seorang ah long pesaing."
+
+msgid "Finish a whole faction."
+msgstr "Tamatkan satu puak sepenuhnya."
+
+msgid "Finished the lessons in trading. That makes level {n}."
+msgstr "Tamat pelajaran berdagang. Itu menjadikan tahap {n}."
+
+msgid "First steps"
+msgstr "Langkah pertama"
+
+msgid "First steps is in the menu if you want it."
+msgstr "\"Langkah pertama\" ada dalam menu jika anda mahu."
 
 msgid "First through the door when Forway took Totame."
 msgstr "Orang pertama melalui pintu ketika Forway menawan Totame."
@@ -1456,8 +1655,14 @@ msgstr "Fishing Tree"
 msgid "Five dinners a week"
 msgstr "Lima makan malam seminggu"
 
+msgid "Five more years"
+msgstr "Lima tahun lagi"
+
 msgid "Five thousand pearls"
 msgstr "Lima ribu Pearl"
+
+msgid "Five years are over for {who} from {town} and the {good}. The loan came back: {money}."
+msgstr "Lima tahun sudah tamat bagi {who} dari {town}. Barangnya: {good}. Pinjaman kembali: {money}."
 
 msgid "Five years in the book, and {money} earned. The clock waits for you."
 msgstr "Lima tahun dalam buku, dan {money} diperoleh. Jam menunggu anda."
@@ -1477,11 +1682,20 @@ msgstr "Foggy Point"
 msgid "Folded under Hidden Soreno."
 msgstr "Bernaung di bawah Hidden Soreno."
 
+msgid "Follows the house"
+msgstr "Ikut keluarga"
+
 msgid "FoodShare carrier"
 msgstr "Penghantar Makan Bersama"
 
-msgid "For one winter nobody else lends money anywhere. The whole trade is yours, and there's nobody left to argue with. In spring a new sign goes up across the street. You almost send flowers."
-msgstr "Selama satu musim sejuk, tiada orang lain memberi pinjaman di mana-mana. Seluruh bidang ini milik anda, dan tiada sesiapa lagi untuk dilawan bertengkar. Pada musim bunga, papan tanda baharu naik di seberang jalan. Anda hampir menghantar bunga."
+msgid "for a kilo"
+msgstr "sekilo"
+
+msgid "for a liter"
+msgstr "seliter"
+
+msgid "For one winter nobody lends money anywhere without your say. The whole trade is yours, and there's nobody left to argue with. In spring a new sign goes up across the street. You almost send flowers."
+msgstr "Selama satu musim sejuk tiada sesiapa memberi pinjaman di mana-mana tanpa kebenaran anda. Seluruh bidang ini milik anda, dan tiada lagi sesiapa untuk bertengkar. Pada musim bunga, papan tanda baharu naik di seberang jalan. Anda hampir menghantar bunga."
 
 msgid "Forget about it"
 msgstr "Lupakan sahaja"
@@ -1491,6 +1705,9 @@ msgstr "Maafkan"
 
 msgid "Forgive it"
 msgstr "Maafkan"
+
+msgid "Forgive the loan"
+msgstr "Maafkan pinjaman"
 
 msgid "Forgive twenty loans."
 msgstr "Maafkan dua puluh pinjaman."
@@ -1567,11 +1784,20 @@ msgstr "Forway mengalah daripada pembunuhan terancang dan menandatangani perjanj
 msgid "Forway got a letter about {rival}. Nobody signed it, and everybody knows your handwriting."
 msgstr "Forway menerima surat tentang {rival}. Tiada siapa menandatanganinya, dan semua orang kenal tulisan tangan anda."
 
+msgid "Forway granted the advantage in {good} to {who} from {town}. They're your client, and everybody knows it."
+msgstr "Forway memberi kelebihan untuk {good} kepada {who} dari {town}. Dia pelanggan anda, dan semua orang tahu."
+
+msgid "Forway grants the advantage for five years. In the last year you can renew it with influence."
+msgstr "Forway memberi kelebihan itu selama lima tahun. Pada tahun terakhir anda boleh memperbaharuinya dengan pengaruh."
+
 msgid "Forway has called in more than the house has. At the council, pay what there is."
 msgstr "Forway menuntut lebih daripada yang ada pada keluarga. Di majlis, bayar apa yang ada."
 
 msgid "Forway is paid"
 msgstr "Forway dibayar"
+
+msgid "Forway lets them make it for all of Vraki."
+msgstr "Forway membenarkan mereka membuatnya untuk seluruh Vraki."
 
 msgid "Forway lists {who} as Presumed Soul Dead, and keeps the badge."
 msgstr "Forway menulis {who} sebagai dianggap jiwa mati, dan menyimpan lencananya."
@@ -1633,6 +1859,9 @@ msgstr "Forway mengambil sebanyak ini daripada semua pendapatan anda sehingga ia
 msgid "Forway takes Totame. The rest scatter."
 msgstr "Forway menawan Totame. Yang lain bertempiaran."
 
+msgid "Forway took the grant for {good} back from {who} from {town}. {money} of your loan is gone."
+msgstr "Forway menarik balik geran {good} daripada {who} dari {town}. {money} daripada pinjaman anda hilang."
+
 msgid "Forway took what it was owed out of the money you store with it."
 msgstr "Forway mengambil haknya daripada wang yang anda simpan dengannya."
 
@@ -1642,8 +1871,14 @@ msgstr "Forway menganggap anda pengkomplot, jadi bil anda bermula tinggi dan pem
 msgid "Forway turns the world over looking for them, finds nothing, and spends so much that people blame the taxes on it."
 msgstr "Forway menyelongkar seluruh dunia mencari mereka, tidak menemui apa-apa, dan berbelanja begitu banyak sehingga orang menyalahkannya atas cukai."
 
+msgid "Forway won't hear of another one. More offices make room for more."
+msgstr "Forway tidak mahu dengar tentang satu lagi. Lebih banyak pejabat memberi ruang untuk lebih banyak."
+
 msgid "Forway's battalion is here for another {time}."
 msgstr "Batalion Forway berada di sini selama {time} lagi."
+
+msgid "Forway's battalion sits in towns that make it, so less of it leaves."
+msgstr "Batalion Forway menduduki pekan yang membuatnya, jadi kurang yang keluar."
 
 msgid "Forway's bill"
 msgstr "Bil Forway"
@@ -1656,6 +1891,9 @@ msgstr "Bil Forway sudah dibayar."
 
 msgid "Forway's debt is paid. The embassies open their doors again."
 msgstr "Hutang Forway sudah dibayar. Kedutaan membuka pintunya semula."
+
+msgid "Forway's grants"
+msgstr "Geran Forway"
 
 msgid "Forway's loan"
 msgstr "Pinjaman Forway"
@@ -1677,6 +1915,9 @@ msgstr "Pasukan pencari Forway pulang tangan kosong. Mungkin ia tersembunyi terl
 
 msgid "Forway's tax"
 msgstr "Cukai Forway"
+
+msgid "Fost Stone"
+msgstr "Batu Fost"
 
 msgid "Fostwater"
 msgstr "Fostwater"
@@ -1768,6 +2009,12 @@ msgstr "Biayai pemberontakan"
 msgid "Further away"
 msgstr "Lebih jauh"
 
+msgid "Gambit"
+msgstr "Gambit"
+
+msgid "Gambits for {town}"
+msgstr "Gambit untuk {town}"
+
 msgid "Game over"
 msgstr "Permainan tamat"
 
@@ -1801,11 +2048,17 @@ msgstr "Genzo"
 msgid "Gertrude"
 msgstr "Gertrude"
 
+msgid "Get it back"
+msgstr "Dapatkannya semula"
+
 msgid "Get your first loan paid back."
 msgstr "Dapatkan bayaran balik pinjaman pertama anda."
 
 msgid "Gets around to it. More of your money is lost."
 msgstr "Nanti dibuatnya. Lebih banyak wang anda yang hilang."
+
+msgid "Gift to Forway"
+msgstr "Hadiah kepada Forway"
 
 msgid "Gifts"
 msgstr "Hadiah"
@@ -1815,6 +2068,9 @@ msgstr "Hadiah di istana"
 
 msgid "Gifts to Forway"
 msgstr "Hadiah kepada Forway"
+
+msgid "Give another month: free on fair terms, and sold for a part of the debt on the others. Somebody who can't pay for it goes to the next gambit."
+msgstr "Beri sebulan lagi: percuma dengan syarat adil, dan dijual dengan sebahagian hutang untuk syarat lain. Sesiapa yang tidak mampu membayarnya pergi ke gambit seterusnya."
 
 msgid "Give it"
 msgstr "Beri kenaikan"
@@ -1843,6 +2099,9 @@ msgstr "Lenyap sebagai puak. Dendamnya kekal."
 msgid "Gone. The last of them become fishermen."
 msgstr "Lenyap. Yang terakhir antara mereka menjadi nelayan."
 
+msgid "Good harvest"
+msgstr "Tuaian baik"
+
 msgid "Good news"
 msgstr "Berita baik"
 
@@ -1851,6 +2110,21 @@ msgstr "Kertas bermutu"
 
 msgid "Good with money. If some is missing, you won't hear it from them."
 msgstr "Pandai dengan wang. Jika ada yang lesap, anda tidak akan mendengarnya dari sini."
+
+msgid "Goods"
+msgstr "Barang"
+
+msgid "Goods bought"
+msgstr "Barang dibeli"
+
+msgid "Goods sold again"
+msgstr "Barang dijual semula"
+
+msgid "{good}, {town}"
+msgstr "{good}, {town}"
+
+msgid "{good}: {event}. You have some of it."
+msgstr "{good}: {event}. Anda ada sedikit."
 
 msgid "gossip"
 msgstr "kaki gosip"
@@ -1867,11 +2141,26 @@ msgstr "Cucu"
 msgid "Grandparents"
 msgstr "Datuk nenek"
 
+msgid "Granted for"
+msgstr "Diberi selama"
+
+msgid "Grants"
+msgstr "Geran"
+
+msgid "Grants taken back"
+msgstr "Geran ditarik balik"
+
 msgid "greedy"
 msgstr "tamak"
 
 msgid "Green Sea"
 msgstr "Green Sea"
+
+msgid "Greenbread"
+msgstr "Greenbread"
+
+msgid "Grow"
+msgstr "Berkembang"
 
 msgid "Growing, peaceful, and ignored. It fails for now."
 msgstr "Berkembang, aman, dan tidak dipedulikan. Buat masa ini ia gagal."
@@ -1881,6 +2170,12 @@ msgstr "Mengawal pekerja yang membina rumah api, dan menolak setiap rasuah darip
 
 msgid "Guards on the desert road end the open hunting of Wozefaries. It carries on quietly through the Sand Sea guild."
 msgstr "Pengawal di jalan gurun menamatkan pemburuan terbuka Wozefaries. Ia diteruskan senyap-senyap melalui persatuan Laut Pasir."
+
+msgid "Guide me"
+msgstr "Pandu saya"
+
+msgid "Guilds are buying armour for their adventurers, and it's made of this."
+msgstr "Persatuan membeli perisai untuk pengembara mereka, dan ia dibuat daripada ini."
 
 msgid "Guilty for a price"
 msgstr "Bersalah dengan bayaran"
@@ -1947,6 +2242,10 @@ msgstr "Ada tiga tandatangan untuk pembuangan anda, dan satu ditarik balik."
 
 msgid "Have twenty offices."
 msgstr "Miliki dua puluh pejabat."
+
+msgid "{have} of {n} day"
+msgid_plural "{have} of {n} days"
+msgstr[0] "{have} daripada {n} hari"
 
 msgid "He agrees with whoever spoke last. Speak last."
 msgstr "Dia bersetuju dengan siapa yang bercakap terakhir. Bercakaplah terakhir."
@@ -2017,6 +2316,9 @@ msgstr "Dia pernah tersenyum sekali, semasa sita harta. Orang masih bercakap ten
 msgid "Head of the house"
 msgstr "Ketua keluarga"
 
+msgid "Heading for"
+msgstr "Menuju ke"
+
 msgid "Heads of the house"
 msgstr "Ketua keluarga"
 
@@ -2031,6 +2333,9 @@ msgstr "Kuat di Forway dan Flatland, sederhana di Freeish dan Deltacross, sediki
 
 msgid "Heir gets whole"
 msgstr "Penuh kepada waris"
+
+msgid "Help for a grant"
+msgstr "Bantuan untuk geran"
 
 msgid "Help them apply"
 msgstr "Bantu mereka memohon"
@@ -2053,6 +2358,9 @@ msgstr "Hifuna"
 msgid "High"
 msgstr "Tinggi"
 
+msgid "High rates bring money, and anger. Fair ones are slow, but people pay by themselves. Press the one you want."
+msgstr "Kadar tinggi membawa wang, dan kemarahan. Yang adil perlahan, tetapi orang membayar sendiri. Tekan yang anda mahu."
+
 msgid "Hire"
 msgstr "Upah"
 
@@ -2067,6 +2375,9 @@ msgstr "Potretnya tergantung di pejabatnya sendiri. Itu sahaja benda di situ yan
 
 msgid "History"
 msgstr "Sejarah"
+
+msgid "Hold"
+msgstr "Bertahan"
 
 msgid "Hold a hundred Sapphires."
 msgstr "Pegang seratus Sapphire."
@@ -2134,6 +2445,9 @@ msgstr "Betapa cepat pekan mula mempercayai anda."
 msgid "How fast towns sink into debt."
 msgstr "Betapa cepat pekan terjerat hutang."
 
+msgid "How full your barns are with it. The bigger your offices where it's made, the more you may hold."
+msgstr "Betapa penuhnya jelapang anda dengannya. Lebih besar pejabat anda di tempat ia dibuat, lebih banyak yang boleh anda simpan."
+
 msgid "How it works"
 msgstr "Cara ia berfungsi"
 
@@ -2170,6 +2484,9 @@ msgstr "Berapa lebih ramai, atau kurang, peminjam yang terlepas harinya."
 msgid "How many of the same family have run this city for you, one after another."
 msgstr "Berapa ramai daripada keluarga yang sama menguruskan bandar ini untuk anda, seorang demi seorang."
 
+msgid "How many of your clients have the comparative advantage in a good, and how many you can have. Every third office makes room for one more."
+msgstr "Berapa ramai pelanggan anda mempunyai kelebihan berbanding untuk sesuatu barang, dan berapa ramai yang boleh anda ada. Setiap tiga pejabat memberi ruang untuk seorang lagi."
+
 msgid "How many people borrow from this office, and how many the town has. Every new level brings another one."
 msgstr "Berapa ramai orang meminjam di pejabat ini, dan berapa ramai yang ada di pekan itu. Setiap tahap baharu membawa seorang lagi."
 
@@ -2178,6 +2495,9 @@ msgstr "Berapa ramai orang boleh meminjam daripada keluarga."
 
 msgid "How many people live here."
 msgstr "Berapa ramai orang tinggal di sini."
+
+msgid "How many quarters of their business you own. Each pays you its share of what they earn, every month. From two quarters on they do nothing against you, and with all four they work for you. If they're ruined, the quarters are worth nothing."
+msgstr "Berapa suku perniagaan mereka yang anda miliki. Setiap satu membayar anda bahagiannya daripada pendapatan mereka, setiap bulan. Mulai dua suku mereka tidak berbuat apa-apa terhadap anda, dan dengan keempat-empatnya mereka bekerja untuk anda. Jika mereka musnah, suku itu tidak bernilai apa-apa."
 
 msgid "How many times bigger your loans are because of the family's name. It grows with every heir."
 msgstr "Berapa kali ganda lebih besar pinjaman anda kerana nama keluarga. Ia bertambah dengan setiap waris."
@@ -2208,6 +2528,9 @@ msgstr "Berapa lebih besar, atau kecil, bil Forway."
 
 msgid "How much bigger, or smaller, Forway's next bill gets."
 msgstr "Berapa bil Forway seterusnya bertambah, atau berkurang."
+
+msgid "How much influence you have there, and how much this takes. Buy more on Forway's page."
+msgstr "Berapa banyak pengaruh anda di sana, dan berapa yang diperlukan. Beli lagi di halaman Forway."
 
 msgid "How much money the house has."
 msgstr "Berapa banyak wang yang ada pada keluarga."
@@ -2268,6 +2591,12 @@ msgstr "Betapa kuatnya mereka tahun ini, daripada 3. Lebih kuat mereka, lebih ba
 
 msgid "How the bill works"
 msgstr "Cara bil berfungsi"
+
+msgid "How the other regions do. Where people have money, they buy more, and the price goes up."
+msgstr "Keadaan wilayah lain. Di tempat orang ada wang, mereka membeli lebih banyak, dan harganya naik."
+
+msgid "How the regions that make it do. Calm people without debt make more of it, and the price goes down."
+msgstr "Keadaan wilayah yang membuatnya. Orang yang tenang dan tidak berhutang membuat lebih banyak, dan harganya turun."
 
 msgid "How they get on with the others"
 msgstr "Hubungan mereka dengan yang lain"
@@ -2338,6 +2667,9 @@ msgstr "Biar saya buat"
 msgid "I'll have your office. I've already picked the curtains."
 msgstr "Pejabat anda akan jadi milik saya. Saya sudah pilih langsirnya."
 
+msgid "I'll take it from here"
+msgstr "Dari sini saya teruskan"
+
 msgid "I'll wait until your heir is more sensible."
 msgstr "Saya akan tunggu waris anda yang lebih waras."
 
@@ -2362,6 +2694,9 @@ msgstr "Jika 1390 tiba hari ini, {house} akan mendapat: {ending}"
 msgid "If any of the debt is left after the next council, the house is finished, and it's a final end."
 msgstr "Jika masih ada hutang yang berbaki selepas majlis seterusnya, keluarga ini tamat, dan itu pengakhiran yang muktamad."
 
+msgid "If you sell"
+msgstr "Jika dijual"
+
 msgid "Improving an office is a third cheaper for five years."
 msgstr "Menambah baik pejabat satu pertiga lebih murah selama lima tahun."
 
@@ -2371,14 +2706,29 @@ msgstr "Masuk"
 msgid "In 1325 they hold the whole region hostage, and by 1335 they fail. Leave before then, or Forway counts you as a plotter."
 msgstr "Pada 1325 mereka menjadikan seluruh wilayah tebusan, dan menjelang 1335 mereka gagal. Pergi sebelum itu, atau Forway mengira anda sebagai pengkomplot."
 
+msgid "In each region, the steward who learned the most trades. What you bought yourself, they may sell too."
+msgstr "Di setiap wilayah, pentadbir yang paling banyak belajar yang berdagang. Apa yang anda beli sendiri, dia juga boleh jual."
+
 msgid "In numbers"
 msgstr "Dalam angka"
+
+msgid "In other histories they last longer. In this one, you had a word with Forway."
+msgstr "Dalam sejarah lain mereka bertahan lebih lama. Dalam sejarah ini, anda bercakap sebentar dengan Forway."
+
+msgid "In other histories they were gone by now. In this one, you paid for their plans."
+msgstr "Dalam sejarah lain mereka sudah lenyap sekarang. Dalam sejarah ini, anda membayar rancangan mereka."
+
+msgid "In season"
+msgstr "Dalam musim"
 
 msgid "In the chest"
 msgstr "Di dalam peti"
 
 msgid "In the house"
 msgstr "Wang keluarga"
+
+msgid "In your game more regions have the advantage in it than on the Atlas, so there is more of it."
+msgstr "Dalam permainan anda lebih banyak wilayah mempunyai kelebihan ini berbanding dalam Atlas, jadi barangnya lebih banyak."
 
 msgid "in {n} day"
 msgid_plural "in {n} days"
@@ -2446,8 +2796,17 @@ msgstr "Kemarahan bertambah"
 msgid "Ire is under {want} everywhere. The most now: {have}."
 msgstr "Kemarahan di bawah {want} di semua tempat. Tertinggi sekarang: {have}."
 
+msgid "Ire over"
+msgstr "Kemarahan melebihi"
+
+msgid "Ire under"
+msgstr "Kemarahan di bawah"
+
 msgid "Iron chest"
 msgstr "Peti besi"
+
+msgid "Iron Ore"
+msgstr "Bijih Besi"
 
 msgid "Isn't borrowing"
 msgstr "Tidak meminjam"
@@ -2455,11 +2814,17 @@ msgstr "Tidak meminjam"
 msgid "It always ends. Adventurers wipe them out, and that generation ends with them."
 msgstr "Ia sentiasa berakhir. Pengembara menghapuskan mereka, dan generasi itu berakhir bersama mereka."
 
+msgid "It brings another borrower and bigger loans. Lend and collect until you can pay for it."
+msgstr "Ia membawa seorang lagi peminjam dan pinjaman lebih besar. Beri pinjaman dan kutip sehingga anda mampu membayarnya."
+
 msgid "It calls the debt in at once and takes nine tenths of everything you earn. If any of it is left after the next council, the house is finished for good."
 msgstr "Ia menuntut hutang itu serta-merta dan mengambil sembilan persepuluh daripada semua pendapatan anda. Jika masih ada yang berbaki selepas majlis seterusnya, keluarga ini tamat selama-lamanya."
 
 msgid "It came out who pays for whose dinners in the {region}. Your friends there don't know you today."
 msgstr "Terbongkar siapa membayar makan malam siapa di wilayah {region}. Kawan-kawan anda di sana tidak mengenali anda hari ini."
+
+msgid "It costs less than this share of the money you have."
+msgstr "Kosnya kurang daripada bahagian wang anda ini."
 
 msgid "It ends under the money. They'd got the wrong wall by one hand's width."
 msgstr "Ia berakhir di bawah wang itu. Mereka tersilap dinding selebar satu tapak tangan."
@@ -2469,6 +2834,9 @@ msgstr "Berkurang {share} setiap tahun."
 
 msgid "It grows by {share} every year."
 msgstr "Bertambah {share} setiap tahun."
+
+msgid "It grows once a year, and the barns get emptier until then."
+msgstr "Ia tumbuh sekali setahun, dan jelapang makin kosong sehingga itu."
 
 msgid "It makes no difference to the work."
 msgstr "Tidak memberi kesan kepada kerja."
@@ -2490,6 +2858,9 @@ msgstr "Nama anda dirimakan dengan sesuatu yang anda lebih suka tidak ulang. Set
 
 msgid "It seems to be disbanded. Some say otherwise."
 msgstr "Ia nampaknya sudah dibubarkan. Ada yang berkata sebaliknya."
+
+msgid "It takes months to dig it out again."
+msgstr "Berbulan-bulan diperlukan untuk menggalinya semula."
 
 msgid "It was a beautiful friendship. Whose turn is it now?"
 msgstr "Persahabatan yang indah. Sekarang giliran siapa?"
@@ -2530,11 +2901,29 @@ msgstr "Julina Forway Sucks-My-Balls meninggal dunia (lahir 855), meninggalkan k
 msgid "Katsuki and Katsumi are born. Red Winga rescues them from the desert as babies, when Laura (born 1009) is about 8."
 msgstr "Katsuki dan Katsumi dilahirkan. Red Winga menyelamatkan mereka dari gurun semasa bayi, ketika Laura (lahir 1009) berumur kira-kira 8 tahun."
 
+msgid "Keep a faction going after its own history ends."
+msgstr "Kekalkan satu puak selepas sejarahnya sendiri berakhir."
+
 msgid "Keep every one of them safe"
 msgstr "Simpan setiap satunya dengan selamat"
 
+msgid "Keep everything as it is. Terms only change when Forway is about to come."
+msgstr "Kekalkan semuanya seperti sedia ada. Syarat hanya berubah apabila Forway hampir datang."
+
 msgid "Keep rivals out"
 msgstr "Halang pesaing"
+
+msgid "Keep the client's comparative advantage for five more years, for half the influence. It takes all three lessons."
+msgstr "Kekalkan kelebihan berbanding pelanggan selama lima tahun lagi, dengan separuh pengaruh. Ia memerlukan ketiga-tiga pelajaran."
+
+msgid "Keep the influence. The loan comes back at the end."
+msgstr "Simpan pengaruh itu. Pinjaman kembali pada akhirnya."
+
+msgid "Keep the money. Nothing of the money kind below it gets a turn."
+msgstr "Simpan wang itu. Tiada yang jenis wang di bawahnya mendapat giliran."
+
+msgid "Keep the terms"
+msgstr "Kekalkan syarat"
 
 msgid "Keeps"
 msgstr "Menyimpan"
@@ -2710,6 +3099,18 @@ msgstr "Cenderung kepada syarat ah long, dan mahu upah lebih."
 msgid "Leans to {terms}"
 msgstr "Cenderung kepada: {terms}"
 
+msgid "Learning to trade"
+msgstr "Belajar berdagang"
+
+msgid "Leave it to me"
+msgstr "Serahkan kepada saya"
+
+msgid "Leave that town on the terms it has."
+msgstr "Biarkan pekan itu dengan syarat yang ada."
+
+msgid "Leave the good alone"
+msgstr "Biarkan barang itu"
+
 msgid "Leaves town"
 msgstr "Tinggalkan pekan"
 
@@ -2727,6 +3128,15 @@ msgstr "Beri pinjaman untuk baldi"
 
 msgid "Lend Forway {money}"
 msgstr "Beri Forway pinjaman {money}"
+
+msgid "Lend on fair terms in that town."
+msgstr "Beri pinjaman dengan syarat adil di pekan itu."
+
+msgid "Lend on neutral terms in that town."
+msgstr "Beri pinjaman dengan syarat neutral di pekan itu."
+
+msgid "Lend on shark terms in that town."
+msgstr "Beri pinjaman dengan syarat ah long di pekan itu."
 
 msgid "Lend the pearls out"
 msgstr "Pinjamkan Pearl itu"
@@ -2762,6 +3172,9 @@ msgstr "Dipinjam pada Forway"
 msgid "Leocadia"
 msgstr "Leocadia"
 
+msgid "Less"
+msgstr "Kurang"
+
 msgid "Less likely to die on the way."
 msgstr "Kurang mudah mati di jalan."
 
@@ -2777,6 +3190,12 @@ msgstr "Biar Forway bayar"
 msgid "Let it pass"
 msgstr "Biarkan lulus"
 
+msgid "Let the days pass"
+msgstr "Biarkan hari berlalu"
+
+msgid "Let the grant run out"
+msgstr "Biar geran tamat"
+
 msgid "Let the steward choose"
 msgstr "Biar pentadbir pilih"
 
@@ -2789,11 +3208,14 @@ msgstr "Berhentikan"
 msgid "Let them go?"
 msgstr "Berhentikan?"
 
-msgid "Let them make offices bigger"
-msgstr "Biar besarkan pejabat"
-
 msgid "Let them off"
 msgstr "Beri kelonggaran"
+
+msgid "Let them trade"
+msgstr "Biar berdagang"
+
+msgid "Let them work"
+msgstr "Biarkan mereka bekerja"
 
 msgid "Light hand"
 msgstr "Tangan ringan"
@@ -2803,6 +3225,9 @@ msgstr "Bantuan rumah api"
 
 msgid "Lighthouse keeper"
 msgstr "Penjaga rumah api"
+
+msgid "Like the house: {strategy}"
+msgstr "Seperti keluarga: {strategy}"
 
 msgid "Likelier to die on the way."
 msgstr "Lebih mudah mati di jalan."
@@ -2891,6 +3316,9 @@ msgstr "Long Bridge"
 msgid "Long memory"
 msgstr "Ingatan panjang"
 
+msgid "Lonllow"
+msgstr "Lonllow"
+
 msgid "Looked after"
 msgstr "Dijaga rapi"
 
@@ -2906,11 +3334,20 @@ msgstr "Hilangkan kunci"
 msgid "Loses"
 msgstr "Kehilangan"
 
+msgid "Loss over"
+msgstr "Rugi melebihi"
+
+msgid "Lost"
+msgstr "Hilang"
+
 msgid "Lost between heirs"
 msgstr "Hilang antara waris"
 
 msgid "Lost by stewards"
 msgstr "Hilang oleh pentadbir"
+
+msgid "Lost on goods"
+msgstr "Rugi atas barang"
 
 msgid "Lost on the way"
 msgstr "Hilang di jalan"
@@ -2936,11 +3373,32 @@ msgstr "Kerani setia"
 msgid "Lumberjack"
 msgstr "Penebang pokok"
 
+msgid "Made best in"
+msgstr "Paling baik dibuat di"
+
+msgid "Made elsewhere"
+msgstr "Dibuat di tempat lain"
+
 msgid "Made the office in {town} bigger. It's at level {n} now."
 msgstr "Membesarkan pejabat di {town}. Kini ia di tahap {n}."
 
 msgid "Maid"
 msgstr "Pembantu rumah"
+
+msgid "Make an office bigger"
+msgstr "Besarkan pejabat"
+
+msgid "Make an office bigger or open a new one, whichever pays itself back sooner. A steward you hired opens offices only in the villages near their city."
+msgstr "Besarkan pejabat atau buka yang baharu, mana-mana yang lebih cepat balik modal. Pentadbir yang anda upah hanya membuka pejabat di kampung berhampiran bandarnya."
+
+msgid "Make it cheaper"
+msgstr "Jadikan lebih murah"
+
+msgid "Make it dearer"
+msgstr "Jadikan lebih mahal"
+
+msgid "Make one office bigger, where it pays itself back first."
+msgstr "Besarkan satu pejabat, di tempat ia paling cepat balik modal."
 
 msgid "Make them pay"
 msgstr "Suruh bayar"
@@ -2954,11 +3412,11 @@ msgstr "Peta"
 msgid "Marilene"
 msgstr "Marilene"
 
+msgid "Market"
+msgstr "Pasar"
+
 msgid "Martha"
 msgstr "Martha"
-
-msgid "May make offices bigger"
-msgstr "Boleh besarkan pejabat"
 
 msgid "Medium farm owner"
 msgstr "Pemilik ladang sederhana"
@@ -2981,11 +3439,17 @@ msgstr "Pengisar gandum"
 msgid "Minala"
 msgstr "Minala"
 
+msgid "Miners found more than they can carry."
+msgstr "Pelombong menemui lebih daripada yang mampu mereka bawa."
+
 msgid "Miners from Old Fuhrair find out what a black stone sells for in Forway."
 msgstr "Pelombong dari Old Fuhrair mendapat tahu berapa harga sebiji batu hitam di Forway."
 
 msgid "{min} min"
 msgstr "{min} min"
+
+msgid "Missed the quota"
+msgstr "Kuota tidak dicapai"
 
 msgid "Missing"
 msgstr "Lesap"
@@ -3026,6 +3490,9 @@ msgstr "Wang yang masuk sendiri, sebagai sebahagian daripada apa yang boleh diba
 msgid "Money that is simply gone. A vice costs some, and so does a steward who doesn't trust you."
 msgstr "Wang yang lesap begitu sahaja. Tabiat buruk menelan sedikit, begitu juga pentadbir yang tidak percaya kepada anda."
 
+msgid "Money to spend"
+msgstr "Wang untuk dibelanjakan"
+
 msgid "Money you asked back from Forway."
 msgstr "Wang yang anda minta semula daripada Forway."
 
@@ -3047,14 +3514,26 @@ msgstr "{money} lesap, dan tiada siapa dapat menjelaskan sebabnya."
 msgid "+{money}, and lent again"
 msgstr "+{money}, dan dipinjamkan semula"
 
+msgid "Months of money over"
+msgstr "Wang untuk bulan, melebihi"
+
+msgid "Months of money under"
+msgstr "Wang untuk bulan, di bawah"
+
 msgid "{month} {nth}, {year}"
 msgstr "{day} {month} {year}"
 
 msgid "{month} {nth}, {year} {era}"
 msgstr "{day} {month} {year} {era}"
 
+msgid "More"
+msgstr "Lebih"
+
 msgid "More borrowers miss the day this year."
 msgstr "Lebih ramai peminjam terlepas harinya tahun ini."
+
+msgid "More lessons in trading"
+msgstr "Pelajaran berdagang lagi"
 
 msgid "More money lies in the house than you use, and now and then somebody finds it. What's stored with Forway is safe."
 msgstr "Ada lebih banyak wang di rumah daripada yang anda guna, dan sekali-sekala ada orang menjumpainya. Yang disimpan dengan Forway selamat."
@@ -3062,11 +3541,20 @@ msgstr "Ada lebih banyak wang di rumah daripada yang anda guna, dan sekali-sekal
 msgid "More than the kingdom"
 msgstr "Lebih daripada kerajaan"
 
+msgid "More who make it"
+msgstr "Lebih ramai pembuat"
+
 msgid "Move a save"
 msgstr "Pindahkan simpanan"
 
 msgid "Move a save to another device"
 msgstr "Pindahkan simpanan ke peranti lain"
+
+msgid "Move it down"
+msgstr "Turunkan"
+
+msgid "Move it up"
+msgstr "Naikkan"
 
 msgid "Move over. No, more. There. Now we can talk."
 msgstr "Ke tepi. Tidak, lagi. Ha, di situ. Sekarang kita boleh bercakap."
@@ -3083,6 +3571,12 @@ msgstr "Pembuat gel nari"
 msgid "Near equal value"
 msgstr "Nilai hampir sama"
 
+msgid "Needs lessons"
+msgstr "Perlukan pelajaran"
+
+msgid "Neither buy nor sell it. Nothing of the trade kind below it gets a turn."
+msgstr "Jangan beli dan jangan jual. Tiada yang jenis dagang di bawahnya mendapat giliran."
+
 msgid "Neither of them talks"
 msgstr "Kedua-duanya tidak bercakap"
 
@@ -3098,8 +3592,14 @@ msgstr "Pinjaman neutral"
 msgid "Neutral loans"
 msgstr "Pinjaman neutral"
 
+msgid "Neutral terms"
+msgstr "Syarat neutral"
+
 msgid "Never came back"
 msgstr "Tidak pernah kembali"
+
+msgid "Never gets a turn"
+msgstr "Tidak pernah dapat giliran"
 
 msgid "Never lends in"
 msgstr "Tidak pernah beri di"
@@ -3185,6 +3685,9 @@ msgstr "Tiada bulan tambahan"
 msgid "No fear"
 msgstr "Tanpa takut"
 
+msgid "No gambits. The steward decides everything by character."
+msgstr "Tiada gambit. Pentadbir memutuskan semuanya mengikut perwatakannya."
+
 msgid "No haggling: you can't raise a rate or sell an extension."
 msgstr "Tiada tawar-menawar: anda tidak boleh menaikkan kadar atau menjual lanjutan."
 
@@ -3208,6 +3711,9 @@ msgstr "Tiada pesaing"
 
 msgid "No shark terms"
 msgstr "Tiada ah long"
+
+msgid "No steward follows the house's strategy yet. Hire a steward in a city, or let one decide for the whole house."
+msgstr "Belum ada pentadbir yang mengikut strategi keluarga. Upah pentadbir di sebuah bandar, atau biar seorang membuat keputusan untuk seluruh keluarga."
 
 msgid "No stewards hired"
 msgstr "Tiada pentadbir diupah"
@@ -3236,11 +3742,17 @@ msgstr "Belum ada sesiapa meminjam di sini. Pejabat yang lebih baik membawa pemi
 msgid "Nobody borrows here."
 msgstr "Tiada siapa meminjam di sini."
 
+msgid "Nobody can say why, but people buy something else this year."
+msgstr "Tiada sesiapa tahu sebabnya, tetapi orang membeli benda lain tahun ini."
+
 msgid "Nobody disbands it. The grandchildren just work for the embassy now."
 msgstr "Tiada siapa membubarkannya. Cucu-cucunya cuma bekerja untuk kedutaan sekarang."
 
 msgid "Nobody else lends money today. Enjoy it."
 msgstr "Tiada orang lain memberi pinjaman hari ini. Nikmatilah."
+
+msgid "Nobody follows it"
+msgstr "Tiada sesiapa mengikutinya"
 
 msgid "Nobody has ever seen her arrive. She leaves faster."
 msgstr "Tiada siapa pernah nampak dia tiba. Dia pergi lebih pantas lagi."
@@ -3269,11 +3781,29 @@ msgstr "Tiada siapa meminta sekarang. Pengembara masuk sendiri ke pejabat anda."
 msgid "Nobody left to carry the name"
 msgstr "Tiada lagi yang membawa nama itu"
 
+msgid "Nobody lends forever. When they stop by themselves, you get half back of what you paid for your part of the business."
+msgstr "Tiada sesiapa memberi pinjaman selama-lamanya. Apabila mereka berhenti sendiri, anda mendapat balik separuh daripada yang anda bayar untuk bahagian anda."
+
 msgid "Nobody talks"
 msgstr "Tiada siapa buka mulut"
 
+msgid "Nobody touches the loan. You deal with it yourself, before they run off."
+msgstr "Tiada sesiapa menyentuh pinjaman itu. Anda menguruskannya sendiri, sebelum mereka lari."
+
+msgid "Nobody who reads this list has had the lessons for it. Pay for them on a steward's page. Buying and selling takes one, and a client's grant takes all three."
+msgstr "Tiada sesiapa yang membaca senarai ini sudah mendapat pelajarannya. Bayarlah di halaman seorang pentadbir. Jual beli memerlukan satu, dan geran pelanggan memerlukan ketiga-tiganya."
+
 msgid "Nobody will run {town} and the villages that follow it until you hire somebody else. What you paid to hire them is gone."
 msgstr "Tiada siapa menguruskan {town} dan kampung yang mengikutnya sehingga anda mengupah orang lain. Bayaran anda untuk mengupah mereka hilang."
+
+msgid "Nobody yet. A steward can take lessons, on their own page."
+msgstr "Belum ada. Pentadbir boleh mengambil pelajaran, di halamannya sendiri."
+
+msgid "None of your borrowers makes any of these goods today."
+msgstr "Tiada peminjam anda membuat mana-mana barang ini hari ini."
+
+msgid "None of your other borrowers lives from it today."
+msgstr "Tiada peminjam anda yang lain hidup daripadanya hari ini."
 
 msgid "Normal"
 msgstr "Biasa"
@@ -3283,6 +3813,12 @@ msgstr "Northpoint"
 
 msgid "Not enough money for a loan of {money}"
 msgstr "Wang tidak cukup untuk pinjaman {money}"
+
+msgid "Not every day, anyway. You can do as much by hand as you like, or hand it over town by town."
+msgstr "Bukan setiap hari, sekurang-kurangnya. Anda boleh buat sendiri sebanyak yang anda suka, atau serahkannya pekan demi pekan."
+
+msgid "Not in the history books"
+msgstr "Tiada dalam buku sejarah"
 
 msgid "Not now"
 msgstr "Bukan sekarang"
@@ -3381,8 +3917,20 @@ msgstr[0] "{n} hari sebelum"
 msgid "{n} each"
 msgstr "{n} setiap satu"
 
+msgid "{n} good"
+msgid_plural "{n} goods"
+msgstr[0] "{n} barang"
+
+msgid "{n} grant"
+msgid_plural "{n} grants"
+msgstr[0] "{n} geran"
+
 msgid "{n} km"
 msgstr "{n} km"
+
+msgid "{n} loan"
+msgid_plural "{n} loans"
+msgstr[0] "{n} pinjaman"
 
 msgid "{n} month"
 msgid_plural "{n} months"
@@ -3401,6 +3949,10 @@ msgstr[0] "{n} Pearl"
 msgid "{n} Sapphire"
 msgid_plural "{n} Sapphires"
 msgstr[0] "{n} Sapphire"
+
+msgid "{n} town"
+msgid_plural "{n} towns"
+msgstr[0] "{n} pekan"
 
 msgid "{n} year"
 msgid_plural "{n} years"
@@ -3508,6 +4060,12 @@ msgstr "Askar tua yang sudah kehabisan perang menetap berhampiran Flatland dan m
 msgid "Old Village"
 msgstr "Old Village"
 
+msgid "On every table"
+msgstr "Di setiap meja"
+
+msgid "On fair terms people bring the money to your door, and borrow again. There's nothing to press."
+msgstr "Dengan syarat adil orang membawa wang ke pintu anda, dan meminjam lagi. Tiada apa-apa untuk ditekan."
+
 msgid "On its way"
 msgstr "Dalam perjalanan"
 
@@ -3537,6 +4095,9 @@ msgstr "Dalam perjalanan pulang"
 
 msgid "Once a famous guild of Wood People killers. Later they take protection money from villages, and use Wood People to block the roads."
 msgstr "Dulu persatuan pembunuh Wood People yang terkenal. Kemudian mereka mengambil wang perlindungan daripada kampung-kampung, dan menggunakan Wood People untuk menghalang jalan."
+
+msgid "Once a year the Book asks you something. A gold dot on its tab tells you."
+msgstr "Sekali setahun Buku bertanya sesuatu kepada anda. Titik emas pada tabnya memberitahu anda."
 
 msgid "Once a year the lenders of Vraki eat together. It used to end with a fire. Now it ends with the bill, and everyone argues about letting you pay it."
 msgstr "Sekali setahun, pemberi pinjaman Vraki makan bersama. Dahulu ia berakhir dengan kebakaran. Sekarang ia berakhir dengan bil, dan semua orang bertengkar sama ada anda patut dibenarkan membayarnya."
@@ -3583,9 +4144,6 @@ msgstr "Salah satu pekan anda bertanya jika pemberi pinjaman dengan pejabat pali
 msgid "One of your village offices closes, and what was lent there is gone."
 msgstr "Salah satu pejabat kampung anda ditutup, dan apa yang dipinjamkan di sana hilang."
 
-msgid "One office at a time, with no more than a quarter of the money you have."
-msgstr "Satu pejabat pada satu masa, dengan tidak lebih daripada suku wang anda."
-
 msgid "One office is left, in a town that is too deep in debt."
 msgstr "Tinggal satu pejabat, di pekan yang terlalu dalam berhutang."
 
@@ -3622,6 +4180,9 @@ msgstr "Buka pejabat"
 msgid "Open an office here first."
 msgstr "Buka pejabat di sini dahulu."
 
+msgid "Open an office in another city. Each one can have its own steward."
+msgstr "Buka pejabat di bandar lain. Setiap satu boleh ada pentadbirnya sendiri."
+
 msgid "Open Dev Mode"
 msgstr "Buka Mod Dev"
 
@@ -3636,6 +4197,9 @@ msgstr "Buka di mana-mana bandar tempat mereka bekerja, dan bayar Forway lebih s
 
 msgid "Open offices in both regions from the start. A late borrower is guilty by default, so seizures are quick."
 msgstr "Buka pejabat di kedua-dua wilayah dari awal. Peminjam yang lewat dianggap bersalah terus, jadi rampasan berlaku cepat."
+
+msgid "Open one new office, where it pays itself back first. A steward you hired opens them only in the villages near their city."
+msgstr "Buka satu pejabat baharu, di tempat ia paling cepat balik modal. Pentadbir yang anda upah hanya membukanya di kampung berhampiran bandarnya."
 
 msgid "Open the book"
 msgstr "Buka buku"
@@ -3679,6 +4243,12 @@ msgstr "Otherside"
 msgid "Out"
 msgstr "Keluar"
 
+msgid "Out of fashion"
+msgstr "Ketinggalan zaman"
+
+msgid "Out of season"
+msgstr "Luar musim"
+
 msgid "Over {raids}, raids may come. At {exile}, the region signs for your exile at the yearly gathering. Fair loans and forgiven ones bring it down."
 msgstr "Melebihi {raids}, serbuan mungkin berlaku. Pada {exile}, wilayah itu menandatangani pembuangan anda di perhimpunan tahunan. Pinjaman adil dan pinjaman yang dimaafkan menurunkannya."
 
@@ -3693,6 +4263,9 @@ msgstr "Hutang pemberi lain"
 
 msgid "Owes {money}, due {when}"
 msgstr "Hutang {money}, dibayar {when}"
+
+msgid "Own all of a rival's business."
+msgstr "Miliki seluruh perniagaan seorang pesaing."
 
 msgid "Page forty-one, then."
 msgstr "Halaman empat puluh satu, kalau begitu."
@@ -3742,11 +4315,17 @@ msgstr "Pasangan"
 msgid "Partner! Brother! What was your name again?"
 msgstr "Rakan kongsi! Saudaraku! Apa nama anda tadi?"
 
+msgid "Partners"
+msgstr "Rakan kongsi"
+
 msgid "Pass far more on to the next generation. Unlocked only after several generations."
 msgstr "Wariskan jauh lebih banyak kepada generasi seterusnya. Hanya dibuka selepas beberapa generasi."
 
 msgid "Pass the book"
 msgstr "Serahkan buku"
+
+msgid "Past their time"
+msgstr "Melepasi zamannya"
 
 msgid "Paste a save here"
 msgstr "Tampal simpanan di sini"
@@ -3808,6 +4387,9 @@ msgstr "Bayar {money}"
 msgid "Pay, or find your own way. Most people pay."
 msgstr "Bayar, atau cari jalan sendiri. Kebanyakan orang membayar."
 
+msgid "Pays you"
+msgstr "Membayar anda"
+
 msgid "Pearl"
 msgstr "Pearl"
 
@@ -3862,11 +4444,29 @@ msgstr "PPs (dahulu Pussy Power)"
 msgid "present"
 msgstr "ada"
 
+msgid "Press a shop beside your office and lend to whoever is behind the counter. The clock waits for you."
+msgstr "Tekan kedai di sebelah pejabat anda dan beri pinjaman kepada sesiapa di belakang kaunter. Jam menunggu anda."
+
 msgid "Press one to hear it, as loud as it is in the game."
 msgstr "Tekan satu untuk mendengarnya, sekuat dalam permainan."
 
+msgid "Press the gold sign at the top. A day is a second, and a loan runs for thirty."
+msgstr "Tekan tanda emas di atas. Sehari ialah satu saat, dan pinjaman berjalan selama tiga puluh hari."
+
+msgid "Press the shop with the red sign. Every button shows what it brings in and what it costs you."
+msgstr "Tekan kedai dengan tanda merah. Setiap butang menunjukkan apa yang dibawanya dan apa kosnya kepada anda."
+
 msgid "Presumed Soul Dead"
 msgstr "Dianggap jiwa mati"
+
+msgid "Price"
+msgstr "Harga"
+
+msgid "Price under"
+msgstr "Harga di bawah"
+
+msgid "Prices move once a month: by the seasons, by how the towns do, by robbers on the roads, by what you do yourself, and by chance. Every good says why."
+msgstr "Harga bergerak sebulan sekali: kerana musim, keadaan pekan, perompak di jalan, apa yang anda buat sendiri, dan nasib. Setiap barang memberitahu sebabnya."
 
 msgid "Privacy policy"
 msgstr "Dasar privasi"
@@ -3874,11 +4474,23 @@ msgstr "Dasar privasi"
 msgid "Priya"
 msgstr "Priya"
 
+msgid "Profit over"
+msgstr "Untung melebihi"
+
 msgid "proud"
 msgstr "bangga diri"
 
+msgid "Purplebread"
+msgstr "Purplebread"
+
 msgid "Put money for the bill aside"
 msgstr "Ketepikan wang untuk bil"
+
+msgid "Put money in"
+msgstr "Laburkan wang"
+
+msgid "Put the money to work: bigger offices and new ones, as fast as the money allows. It backs off where people are too deep in debt."
+msgstr "Gunakan wang itu: pejabat lebih besar dan pejabat baharu, secepat yang dibenarkan wang. Ia berundur di tempat orang terlalu banyak hutang."
 
 msgid "Putting a guild back in the book costs one Sapphire. The heir turned out every pocket in the house, and then the pockets of the coats of the dead. It wasn't enough."
 msgstr "Memasukkan semula sebuah persatuan ke dalam buku menelan kos satu Sapphire. Waris itu menyelongkar setiap poket di rumah, kemudian poket kot orang mati. Ia tidak mencukupi."
@@ -3906,6 +4518,9 @@ msgstr "Kasut senyap"
 
 msgid "Quiet streets"
 msgstr "Jalan tenang"
+
+msgid "Quota"
+msgstr "Kuota"
 
 msgid "Raids"
 msgstr "Serbuan"
@@ -3955,6 +4570,9 @@ msgstr "Sampai awal ke mana-mana pekan pantai, tanpa jalan yang perlu dibayar."
 msgid "Reach the tenth generation."
 msgstr "Capai generasi kesepuluh."
 
+msgid "Read from the top"
+msgstr "Dibaca dari atas"
+
 msgid "Read how it ended"
 msgstr "Baca bagaimana ia berakhir"
 
@@ -3997,6 +4615,9 @@ msgstr "Wilayah dengan pejabat: {have} daripada {want}."
 msgid "Remembered birthdays"
 msgstr "Hari jadi yang diingati"
 
+msgid "Renew the grant"
+msgstr "Perbaharui geran"
+
 msgid "Return a year"
 msgstr "Pulangan setahun"
 
@@ -4033,14 +4654,23 @@ msgstr "Ah long pesaing yang menjadi kawan: {have} daripada {want}."
 msgid "Rivals"
 msgstr "Pesaing"
 
+msgid "Rivals bought"
+msgstr "Pesaing dibeli"
+
 msgid "Rivals can buy a verdict against you."
 msgstr "Pesaing boleh membeli hukuman terhadap anda."
 
 msgid "Rivals out"
 msgstr "Pesaing keluar"
 
+msgid "Rivals you own"
+msgstr "Pesaing milik anda"
+
 msgid "{rival} and {other} had words, and then more than words. {other} came off worse."
 msgstr "{rival} dan {other} bertikam lidah, kemudian lebih daripada lidah. {other} lebih teruk jadinya."
+
+msgid "{rival} are finished. Forway had a long list, in a handwriting it knows well. They won't be back."
+msgstr "{rival} sudah tamat. Forway ada senarai panjang, dalam tulisan tangan yang dikenalinya. Mereka tidak akan kembali."
 
 msgid "{rival} are keeping an eye on your borrowers. For a year, more of them will pay on the day."
 msgstr "{rival} memerhatikan peminjam anda. Selama setahun, lebih ramai daripada mereka akan membayar tepat pada harinya."
@@ -4057,6 +4687,10 @@ msgstr "{rival} singgah di {town} untuk bercakap tentang tingkap. Kosnya {money}
 
 msgid "{rival} closed the book in {town} for the last time. The queue at your door is a little longer."
 msgstr "{rival} menutup buku di {town} buat kali terakhir. Barisan di pintu anda sedikit lebih panjang."
+
+msgid "{rival} closed, and the office in {town} is yours. The chair is still warm."
+msgid_plural "{rival} closed, and {n} offices are yours, the one in {town} too. The chairs are still warm."
+msgstr[0] "{rival} tutup, dan {n} pejabat menjadi milik anda, termasuk yang di {town}. Kerusinya masih hangat."
 
 msgid "{rival} had tea with somebody at the embassy. Forway's next bill will be bigger."
 msgstr "{rival} minum teh dengan seseorang di kedutaan. Bil Forway seterusnya akan lebih besar."
@@ -4085,11 +4719,17 @@ msgstr "{rival} memuji anda di {region}. Orang kurang marah."
 msgid "{rival} sent people to you in {town}: \"Honest enough, for a lender.\""
 msgstr "{rival} menghantar orang kepada anda di {town}: “Cukup jujur, bagi seorang pemberi pinjaman.”"
 
+msgid "{rival} stopped lending, and paid you {money} for your part of it. It cost more when you bought it."
+msgstr "{rival} berhenti memberi pinjaman, dan membayar anda {money} untuk bahagian anda. Ia lebih mahal semasa anda membelinya."
+
 msgid "{rival} told stories about you all over the {region}. Some of them are true."
 msgstr "{rival} bercerita tentang anda di seluruh {region}. Sebahagiannya benar."
 
 msgid "{rival} told you which page Forway doesn't read. The next bill will be smaller."
 msgstr "{rival} memberitahu anda halaman mana yang tidak dibaca Forway. Bil seterusnya akan lebih kecil."
+
+msgid "{rival} works for you now. The sign in {town} stays, and the money doesn't."
+msgstr "{rival} bekerja untuk anda sekarang. Papan tanda di {town} kekal, wangnya tidak."
 
 msgid "River Court"
 msgstr "River Court"
@@ -4108,6 +4748,9 @@ msgstr "Sekatan jalan"
 
 msgid "Robberies"
 msgstr "Rompakan"
+
+msgid "Robbers"
+msgstr "Perompak"
 
 msgid "Ruined"
 msgstr "Hancur"
@@ -4175,6 +4818,9 @@ msgstr "Sapphire"
 msgid "Sapphire adventurer"
 msgstr "Pengembara Sapphire"
 
+msgid "Save"
+msgstr "Berjimat"
+
 msgid "Save here"
 msgstr "Simpan di sini"
 
@@ -4229,23 +4875,53 @@ msgstr "Lihat di peta"
 msgid "See one at once, or play the last days before it in a test house. Your own house stays as it is."
 msgstr "Lihat satu serta-merta, atau mainkan hari-hari terakhir sebelumnya dalam keluarga ujian. Keluarga anda sendiri kekal seperti sedia ada."
 
+msgid "See or change the gambits"
+msgstr "Lihat atau ubah gambit"
+
 msgid "See what every borrower owes anyone, and buy any of those debts."
 msgstr "Lihat hutang setiap peminjam kepada sesiapa sahaja, dan beli mana-mana hutang itu."
+
+msgid "Sell a tenth"
+msgstr "Jual seper­sepuluh"
+
+msgid "Sell a third of what your barns can hold, every ten days."
+msgstr "Jual satu pertiga daripada muatan jelapang anda, setiap sepuluh hari."
 
 msgid "Sell an extension."
 msgstr "Jual satu lanjutan."
 
+msgid "Sell half"
+msgstr "Jual separuh"
+
+msgid "Sell it all"
+msgstr "Jual semuanya"
+
 msgid "Sell more extra months than this, and the generation ends at the next council."
 msgstr "Jual lebih banyak bulan tambahan daripada ini, dan generasi ini berakhir di majlis seterusnya."
 
+msgid "Sell the good"
+msgstr "Jual barang itu"
+
 msgid "Sell the same borrower four extensions."
 msgstr "Jual empat lanjutan kepada peminjam yang sama."
+
+msgid "Selling what's in your barns would bring this much less than you paid for it."
+msgstr "Menjual isi jelapang anda akan memberi sebanyak ini kurang daripada yang anda bayar."
+
+msgid "Selling what's in your barns would bring this much more than you paid for it."
+msgstr "Menjual isi jelapang anda akan memberi sebanyak ini lebih daripada yang anda bayar."
 
 msgid "Send a gift"
 msgstr "Hantar hadiah"
 
 msgid "Send flowers"
 msgstr "Hantar bunga"
+
+msgid "Send Forway a gift. It calms every region, and costs more each time until the next council. Never more than 40% of the money at once."
+msgstr "Hantar hadiah kepada Forway. Ia menenangkan setiap wilayah, dan makin mahal setiap kali sehingga majlis seterusnya. Tidak pernah lebih daripada 40% wang sekali gus."
+
+msgid "Send help"
+msgstr "Hantar bantuan"
 
 msgid "Send the battalion home"
 msgstr "Hantar batalion pulang"
@@ -4264,6 +4940,9 @@ msgstr "Hantar masalah dua puluh kali."
 
 msgid "Send your regards"
 msgstr "Kirim salam"
+
+msgid "Sent Forway a gift of {money}, as you told me."
+msgstr "Sudah menghantar hadiah {money} kepada Forway, seperti yang anda suruh."
 
 msgid "Settings"
 msgstr "Tetapan"
@@ -4288,6 +4967,9 @@ msgstr "Pinjaman ah long"
 
 msgid "Shark name"
 msgstr "Dikenali ah long"
+
+msgid "Shark terms"
+msgstr "Syarat ah long"
 
 msgid "Shark's name"
 msgstr "Nama ah long"
@@ -4353,23 +5035,29 @@ msgid "Show all {n}"
 msgid_plural "Show all {n}"
 msgstr[0] "Tunjuk semua {n}"
 
+msgid "Show me"
+msgstr "Tunjukkan"
+
 msgid "Show on the map"
 msgstr "Tunjuk di peta"
 
 msgid "Shut"
 msgstr "Ditutup"
 
+msgid "Sick animals"
+msgstr "Haiwan sakit"
+
 msgid "Sick of the BS, they cut the chokers, walk out and keep the keys."
 msgstr "Muak dengan semua karut sialan itu, mereka memotong rantai leher, keluar dan menyimpan kuncinya."
+
+msgid "Signatures from"
+msgstr "Tandatangan mulai"
 
 msgid "Signed for exile"
 msgstr "Untuk pembuangan"
 
 msgid "Signed in blood"
 msgstr "Ditandatangani dengan darah"
-
-msgid "Signed, sealed, and the sign is coming down."
-msgstr "Ditandatangani, dimeterai, dan papan tanda itu sedang diturunkan."
 
 msgid "since {year}"
 msgstr "sejak {year}"
@@ -4413,11 +5101,23 @@ msgstr "Ada yang mati di jalan, dan ada yang lari dengan wajah baharu daripada g
 msgid "Somebody"
 msgstr "Seseorang"
 
+msgid "Somebody at a court served it to guests. Now everybody has to."
+msgstr "Seseorang di istana menghidangkannya kepada tetamu. Sekarang semua orang mesti berbuat begitu."
+
 msgid "Somebody at the door for you"
 msgstr "Ada orang di pintu untuk anda"
 
+msgid "Somebody didn't pay"
+msgstr "Seseorang tidak membayar"
+
 msgid "Somebody dug a tunnel"
 msgstr "Seseorang menggali terowong"
+
+msgid "Somebody from town to lend, collect and chase late loans for you. Save up. You don't need a clerk first."
+msgstr "Orang pekan yang memberi pinjaman, mengutip dan mengejar pinjaman lewat untuk anda. Kumpullah wang. Anda tidak perlukan kerani dahulu."
+
+msgid "Somebody important says something about it, and for a year people pay more for it, or less."
+msgstr "Orang penting berkata sesuatu tentangnya, dan selama setahun orang membayar lebih untuknya, atau kurang."
 
 msgid "Somebody is looking"
 msgstr "Ada yang mencari"
@@ -4452,6 +5152,9 @@ msgstr "Bantuan tenaga jiwa"
 msgid "Sounds"
 msgstr "Bunyi"
 
+msgid "Squeeze"
+msgstr "Memerah"
+
 msgid "Stable hand"
 msgstr "Penjaga kuda"
 
@@ -4485,8 +5188,14 @@ msgstr "Pentadbir {town}"
 msgid "Stewards hired"
 msgstr "Pentadbir diupah"
 
+msgid "Stewards who trade"
+msgstr "Pentadbir yang berdagang"
+
 msgid "Stewards you hired"
 msgstr "Pentadbir anda"
+
+msgid "Stewards' lessons"
+msgstr "Pelajaran pentadbir"
 
 msgid "Stewards' shares"
 msgstr "Bahagian pentadbir"
@@ -4515,6 +5224,9 @@ msgstr "Hentikan jam pada hutang mereka"
 msgid "Stopped"
 msgstr "Berhenti"
 
+msgid "Stops in"
+msgstr "Berhenti dalam"
+
 msgid "Store"
 msgstr "Simpan"
 
@@ -4530,6 +5242,9 @@ msgstr "Disimpan dengan Forway"
 msgid "Straight from the shell"
 msgstr "Terus dari cangkerang"
 
+msgid "Strategy"
+msgstr "Strategi"
+
 msgid "Street cleaner"
 msgstr "Penyapu jalan"
 
@@ -4541,6 +5256,9 @@ msgstr "kuat"
 
 msgid "Strong knuckles"
 msgstr "Buku jari kuat"
+
+msgid "Stronger"
+msgstr "Lebih kuat"
 
 msgid "stubborn"
 msgstr "degil"
@@ -4560,6 +5278,12 @@ msgstr "percaya tahayul"
 msgid "Sweetlake"
 msgstr "Sweetlake"
 
+msgid "Switch it off"
+msgstr "Matikan"
+
+msgid "Switch it on"
+msgstr "Hidupkan"
+
 msgid "{s} s"
 msgstr "{s} s"
 
@@ -4572,6 +5296,9 @@ msgstr "Tainara"
 msgid "Take a copy of this house to 1390"
 msgstr "Bawa salinan keluarga ini ke 1390"
 
+msgid "Take it out"
+msgstr "Keluarkan"
+
 msgid "Take it, take it! We'll talk about it later."
 msgstr "Ambil, ambil! Kita cakap tentangnya kemudian."
 
@@ -4580,6 +5307,9 @@ msgstr "Keluarkan"
 
 msgid "Take the shop"
 msgstr "Ambil kedai"
+
+msgid "Take the shop for the debt. It brings in money and a lot of ire, and the family remembers."
+msgstr "Ambil kedai untuk hutangnya. Ia membawa wang dan banyak kemarahan, dan keluarganya ingat."
 
 msgid "Take your time. I'm charging for it."
 msgstr "Jangan tergesa-gesa. Saya mengenakan bayaran untuk masanya."
@@ -4590,8 +5320,14 @@ msgstr "Diambil dari Forway"
 msgid "Takes it badly when you set terms they don't believe in."
 msgstr "Tidak senang hati apabila anda menetapkan syarat yang tidak dipercayainya."
 
+msgid "Talk Forway into it for one of these. They borrow for five years, and pay every month."
+msgstr "Pujuk Forway untuk salah seorang daripada mereka. Mereka meminjam selama lima tahun, dan membayar setiap bulan."
+
 msgid "Talked the hunters of Blood into taking Forway's badge, by showing them the pay."
 msgstr "Memujuk para pemburu Blood menerima lencana Forway, dengan menunjukkan gajinya."
+
+msgid "Tamed Sayna"
+msgstr "Sayna Jinak"
 
 msgid "Tanner"
 msgstr "Penyamak kulit"
@@ -4599,11 +5335,23 @@ msgstr "Penyamak kulit"
 msgid "Tastyleaf"
 msgstr "Tastyleaf"
 
+msgid "Tastyleaf Leaves"
+msgstr "Daun Tastyleaf"
+
+msgid "Teach a steward to trade, and they do all of this without you."
+msgstr "Ajar pentadbir berdagang, dan dia membuat semua ini tanpa anda."
+
 msgid "Teach the heir the book"
 msgstr "Ajar waris tentang buku"
 
+msgid "Teach them to trade"
+msgstr "Ajar berdagang"
+
 msgid "Teacher"
 msgstr "Guru"
+
+msgid "Tear up the loan. What was lent is gone, and the town and the region calm down a little."
+msgstr "Koyakkan pinjaman. Apa yang dipinjamkan hilang, dan pekan serta wilayahnya tenang sedikit."
 
 msgid "Tear up the worst contracts"
 msgstr "Koyakkan kontrak yang paling teruk"
@@ -4625,6 +5373,9 @@ msgstr "Sepuluh hari sehingga ketua ketiga keluarga memilih penyokong."
 
 msgid "Ten portraits on the stairs"
 msgstr "Sepuluh potret di tangga"
+
+msgid "Tenderthrough"
+msgstr "Tenderthrough"
 
 msgid "Terms against their nature"
 msgstr "Syarat menentang sifat mereka"
@@ -4674,6 +5425,9 @@ msgstr "Pengganti Bagarisa Brothers, yang menjual hukuman."
 msgid "The bandits of the Ganyrami ruins and Aldemeri call themselves Beer Balls too."
 msgstr "Penyamun di runtuhan Ganyrami dan Aldemeri juga menggelar diri mereka Beer Balls."
 
+msgid "The barns are full, and everybody sells at once."
+msgstr "Jelapang penuh, dan semua orang menjual serentak."
+
 msgid "The berries were small and the days were long. Half your borrowers ask to be let off a little."
 msgstr "Berinya kecil dan harinya panjang. Separuh peminjam anda minta diberi sedikit kelonggaran."
 
@@ -4710,6 +5464,15 @@ msgstr "Buku"
 msgid "The book or the door"
 msgstr "Buku atau pintu"
 
+msgid "The borrower already got this many extra months on this loan, or more."
+msgstr "Peminjam sudah mendapat sebanyak ini bulan tambahan untuk pinjaman ini, atau lebih."
+
+msgid "The borrower's family remembers a shop you took, or somebody you handed to Forway."
+msgstr "Keluarga peminjam ingat kedai yang anda ambil, atau seseorang yang anda serahkan kepada Forway."
+
+msgid "The borrower's family remembers that you forgave one of them."
+msgstr "Keluarga peminjam ingat bahawa anda pernah memaafkan hutang salah seorang daripada mereka."
+
 msgid "The boss's road"
 msgstr "Jalan bos"
 
@@ -4730,6 +5493,9 @@ msgstr "Peluang terbongkar tahun ini siapa yang anda bayar. Kebanyakan pengaruh 
 
 msgid "The chance that the King Fest brings a new king this year. He owes you nothing, and most of your influence there is gone."
 msgstr "Peluang King Fest membawa raja baharu tahun ini. Dia tidak berhutang apa-apa kepada anda, dan kebanyakan pengaruh anda di sana hilang."
+
+msgid "The chance that they miss Forway's quota in a year. Debt in the town, shark terms and a low price make it likelier."
+msgstr "Kemungkinan mereka gagal mencapai kuota Forway dalam setahun. Hutang di pekan, syarat ah long dan harga rendah meningkatkannya."
 
 msgid "The chest won't close"
 msgstr "Peti tidak boleh ditutup"
@@ -4806,6 +5572,9 @@ msgstr "Ladang di selatan Forway musnah apabila seekor makhluk buas Hifuna melet
 msgid "The few who are left move toward Fuhrair and turn to living long enough to see it happen."
 msgstr "Segelintir yang tinggal bergerak ke arah Fuhrair dan beralih kepada hidup cukup lama untuk melihatnya berlaku."
 
+msgid "The first day"
+msgstr "Hari pertama"
+
 msgid "The first month isn't over yet."
 msgstr "Bulan pertama belum tamat."
 
@@ -4814,6 +5583,12 @@ msgstr "Model francais: seorang chef, seorang ahli herba dan sepuluh penanam bag
 
 msgid "The gang is now three generations of people working for one boss who no longer says why."
 msgstr "Geng itu kini tiga generasi orang yang bekerja untuk satu bos yang tidak lagi memberitahu sebabnya."
+
+msgid "The good costs this much less than its usual price, or even less than that."
+msgstr "Harga barang ini sebanyak ini lebih rendah daripada biasa, atau lebih rendah lagi."
+
+msgid "The good costs this much more than its usual price, or even more than that."
+msgstr "Harga barang ini sebanyak ini lebih tinggi daripada biasa, atau lebih tinggi lagi."
 
 msgid "The guild's book"
 msgstr "Buku persatuan"
@@ -4833,6 +5608,12 @@ msgstr "Waris mengambil kerusi"
 msgid "The heir took the chair, with {backer} behind the house."
 msgstr "Waris mengambil kerusi, dengan {backer} di belakang keluarga."
 
+msgid "The house has less money than it earns in this many months. What's stored with Forway counts."
+msgstr "Keluarga ada kurang wang daripada pendapatannya dalam sebanyak ini bulan. Yang disimpan dengan Forway dikira."
+
+msgid "The house has more money than it earns in this many months. What's stored with Forway counts."
+msgstr "Keluarga ada lebih banyak wang daripada pendapatannya dalam sebanyak ini bulan. Yang disimpan dengan Forway dikira."
+
 msgid "The house is lost"
 msgstr "Keluarga sudah hilang"
 
@@ -4842,8 +5623,11 @@ msgstr "Keluarga masih berdiri, buku terbuka, dan ada kerusi sedia untuk yang se
 msgid "The house stood for"
 msgstr "Keluarga bertahan selama"
 
-msgid "The house's own money at the end of each month, year or five years: in the chest, out with borrowers, and out with Forway."
-msgstr "Wang keluarga sendiri pada akhir setiap bulan, tahun atau lima tahun: di dalam peti, pada peminjam, dan pada Forway."
+msgid "The house's gambits"
+msgstr "Gambit keluarga"
+
+msgid "The house's own money at the end of each month, year or five years: in the chest, out with borrowers, out with Forway, in the rivals it owns a part of, and in goods."
+msgstr "Wang keluarga sendiri pada akhir setiap bulan, tahun atau lima tahun: di dalam peti, pada peminjam, pada Forway, dalam pesaing yang dimilikinya sebahagian, dan dalam barang."
 
 msgid "The king is whoever tore out the last one's tusks. Cheap, until the next King Fest."
 msgstr "Raja ialah sesiapa yang mencabut gading raja sebelumnya. Murah, sehingga King Fest seterusnya."
@@ -4893,11 +5677,17 @@ msgstr "The Lenders"
 msgid "The letters for this language couldn't be downloaded"
 msgstr "Huruf untuk bahasa ini tidak dapat dimuat turun"
 
+msgid "The loan"
+msgstr "Pinjamannya"
+
 msgid "The loan from Forway has grown past anything it was. Forway called the debt in: {money}."
 msgstr "Pinjaman daripada Forway sudah membesar melebihi apa-apa sebelum ini. Forway menuntut hutang itu: {money}."
 
 msgid "The loan from Forway has grown past anything it was. You owe {money}. Until it's paid, Forway takes nine tenths of everything you earn. If any of it is still owed after the next council, the house is finished, and it's a final end."
 msgstr "Pinjaman daripada Forway sudah membesar melebihi apa-apa sebelum ini. Anda berhutang {money}. Sehingga dibayar, Forway mengambil sembilan persepuluh daripada semua pendapatan anda. Jika masih ada yang berbaki selepas majlis seterusnya, keluarga ini tamat, dan ia muktamad."
+
+msgid "The most a region can take: shark terms, every extension, and the shop when nobody pays. It lets go before Forway comes."
+msgstr "Setakat yang mampu ditanggung sebuah wilayah: syarat ah long, setiap lanjutan, dan kedainya apabila tiada yang membayar. Ia melepaskan sebelum Forway datang."
 
 msgid "The most money, if you chase it. Four in ten don't pay on the day."
 msgstr "Paling banyak wang, kalau anda mengejarnya. Empat daripada sepuluh tidak membayar pada harinya."
@@ -4971,6 +5761,9 @@ msgstr "Masa kini"
 msgid "The press is stuck again"
 msgstr "Mesin cetak tersangkut lagi"
 
+msgid "The price at the end of every month, against the usual one. The most the Prosperity Treaty allows is {most}."
+msgstr "Harga pada akhir setiap bulan, berbanding harga biasa. Paling tinggi yang dibenarkan Perjanjian Kemakmuran ialah {most}."
+
 msgid "The price of everything"
 msgstr "Harga segala-galanya"
 
@@ -4994,6 +5787,18 @@ msgstr "Soalan tahunan sampai di dalam buku"
 
 msgid "The quickest money of any backer."
 msgstr "Wang paling cepat antara semua penyokong."
+
+msgid "The region already has the advantage in this good. Your client only has to be named under it, so it costs less influence and brings less."
+msgstr "Wilayah ini sudah mempunyai kelebihan untuk barang ini. Pelanggan anda hanya perlu didaftarkan di bawahnya, jadi kos pengaruhnya kurang dan hasilnya kurang."
+
+msgid "The region doesn't have the advantage in this good. Forway has to make an exception, which takes more influence and brings more. With one more region making it, the price goes down a little."
+msgstr "Wilayah ini tiada kelebihan untuk barang ini. Forway perlu membuat pengecualian, yang memerlukan lebih banyak pengaruh dan memberi lebih banyak hasil. Dengan satu lagi wilayah membuatnya, harganya turun sedikit."
+
+msgid "The region is angrier than this, from 0 to 100. For money, the angriest region counts."
+msgstr "Wilayah ini lebih marah daripada ini, dari 0 hingga 100. Untuk wang, wilayah yang paling marah dikira."
+
+msgid "The region is calmer than this, from 0 to 100. For money, the angriest region counts."
+msgstr "Wilayah ini lebih tenang daripada ini, dari 0 hingga 100. Untuk wang, wilayah yang paling marah dikira."
 
 msgid "The region is so angry that it signs for your exile at the next yearly gathering."
 msgstr "Wilayah itu begitu marah sehingga ia akan menandatangani pembuangan anda di perhimpunan tahunan seterusnya."
@@ -5019,8 +5824,14 @@ msgstr "Kedai itu dipaku papan. Seluruh jalan melihatnya."
 msgid "The shop is empty. Somebody else may open here."
 msgstr "Kedai itu kosong. Orang lain boleh membuka di sini."
 
+msgid "The sign over their door says one name. The book says yours."
+msgstr "Papan tanda di atas pintu menyebut satu nama. Bukunya menyebut nama anda."
+
 msgid "The steward chose"
 msgstr "Pilihan pentadbir"
+
+msgid "The steward decides by character. Add a gambit for what you want done your way."
+msgstr "Pentadbir membuat keputusan mengikut perwatakannya. Tambah gambit untuk apa yang anda mahu dibuat dengan cara anda."
 
 msgid "The steward decides for you"
 msgstr "Pentadbir membuat keputusan untuk anda"
@@ -5030,6 +5841,9 @@ msgstr "Pentadbir mengendalikan majlis ini dalam {n} s."
 
 msgid "The steward lends, collects and answers for you, and keeps a fifth of what it earns."
 msgstr "Pentadbir memberi pinjaman, mengutip dan menjawab bagi pihak anda, dan menyimpan satu perlima daripada hasilnya."
+
+msgid "The steward passes over it until you switch it on."
+msgstr "Pentadbir melangkauinya sehingga anda menghidupkannya."
 
 msgid "The steward picks the terms here by their own nature. Pick others yourself, and yours stay."
 msgstr "Pentadbir memilih syarat di sini mengikut sifatnya sendiri. Pilih yang lain sendiri, dan pilihan anda kekal."
@@ -5043,11 +5857,26 @@ msgstr "Cerita ini berlangsung dari {from} hingga {to}."
 msgid "The terms here are yours, and the steward leaves them alone. If they go against the steward's nature, it costs you trust."
 msgstr "Syarat di sini milik anda, dan pentadbir membiarkannya. Jika ia bertentangan dengan sifatnya, anda kehilangan kepercayaan."
 
+msgid "The terms of a town"
+msgstr "Syarat sebuah pekan"
+
 msgid "The terms they choose where you haven't chosen any. Before a town or Forway has had enough, they go back to fair."
 msgstr "Syarat yang mereka pilih di tempat anda belum memilih. Sebelum pekan atau Forway muak, mereka kembali kepada yang adil."
 
 msgid "The three sisters come to Tolerideme and turn it into farmland over the next sixty years."
 msgstr "Tiga beradik perempuan itu datang ke Tolerideme dan mengubahnya menjadi tanah ladang sepanjang enam puluh tahun berikutnya."
+
+msgid "The town owes less than this share of what it earns."
+msgstr "Pekan ini berhutang kurang daripada bahagian pendapatannya ini."
+
+msgid "The town owes more than this share of what it earns. At 50% Forway sends its battalion."
+msgstr "Pekan ini berhutang lebih daripada bahagian pendapatannya ini. Pada 50% Forway menghantar batalionnya."
+
+msgid "The town trusts you less than this. Trust grows on fair terms, and makes loans bigger."
+msgstr "Pekan ini mempercayai anda kurang daripada ini. Kepercayaan tumbuh dengan syarat adil, dan membesarkan pinjaman."
+
+msgid "The town trusts you more than this. Trust grows on fair terms, and makes loans bigger."
+msgstr "Pekan ini mempercayai anda lebih daripada ini. Kepercayaan tumbuh dengan syarat adil, dan membesarkan pinjaman."
 
 msgid "The towns bled dry"
 msgstr "Pekan yang diperah kering"
@@ -5103,14 +5932,23 @@ msgstr "Kawasan liar antara Forway dan Sanbi serta Runtuhan Lishin. Sarang sekar
 msgid "The world"
 msgstr "Dunia"
 
-msgid "The world is as it was. Only the book is different."
-msgstr "Dunia masih seperti dulu. Hanya bukunya berbeza."
+msgid "The world isn't what it would have been without you:"
+msgstr "Dunia bukan seperti yang akan jadi tanpa anda:"
+
+msgid "The world went its own way. Only the book is different."
+msgstr "Dunia mengikut jalannya sendiri. Hanya bukunya yang berbeza."
 
 msgid "The year"
 msgstr "Tahun"
 
 msgid "The {nth} head of {house} took the chair, with {backer} behind the house."
 msgstr "Ketua ke-{n} {house} mengambil kerusi, dengan {backer} di belakang keluarga."
+
+msgid "The {region} has the comparative advantage in this good."
+msgstr "{region} mempunyai kelebihan berbanding untuk barang ini."
+
+msgid "The {region} makes {good} for all of Vraki now. Nobody remembers that it was an exception."
+msgstr "{region} kini membuat {good} untuk seluruh Vraki. Tiada sesiapa ingat bahawa itu dahulu satu pengecualian."
 
 msgid "Their best years. Every farm that burns is replaced by two."
 msgstr "Tahun terbaik mereka. Setiap ladang yang terbakar diganti dengan dua."
@@ -5130,6 +5968,9 @@ msgstr "Insignia mereka naik ke PALING DIKEHENDAKI dan tidak pernah turun."
 msgid "Their names are still on the way. Try again in a moment."
 msgstr "Nama mereka masih dalam perjalanan. Cuba lagi sebentar nanti."
 
+msgid "Their nature"
+msgstr "Sifat mereka"
+
 msgid "Their pay: this share of the profit of every town they run. What you collect yourself has no share in it."
 msgstr "Upah mereka: sebanyak ini daripada keuntungan setiap pekan yang mereka uruskan. Apa yang anda kutip sendiri tidak dikira."
 
@@ -5144,6 +5985,9 @@ msgstr "Kemudian tiba masa untuk majlis, jadi jam berhenti dan menunggu anda."
 
 msgid "Then their family"
 msgstr "Kemudian, keluarga mereka"
+
+msgid "Then they buy and sell the goods of their region for you."
+msgstr "Kemudian dia membeli dan menjual barang wilayahnya untuk anda."
 
 msgid "There and back"
 msgstr "Pergi balik"
@@ -5163,6 +6007,12 @@ msgstr "Kurang satu Pearl. Saya tahu di mana anda tinggal."
 msgid "There's pie. The pie is on the bill."
 msgstr "Ada pai. Pai itu masuk dalam bil."
 
+msgid "These are the house's gambits. Change one here, and this city gets a list of its own."
+msgstr "Ini gambit keluarga. Ubah satu di sini, dan bandar ini mendapat senarainya sendiri."
+
+msgid "These regions have the comparative advantage: Forway lets them make it for all of Vraki. Everybody else pays for the way."
+msgstr "Wilayah-wilayah ini mempunyai kelebihan berbanding: Forway membenarkan mereka membuatnya untuk seluruh Vraki. Semua yang lain membayar kos perjalanan."
+
 msgid "These would have you, going by your name in {year}."
 msgstr "Mereka ini sudi menerima anda, berdasarkan nama anda pada {year}."
 
@@ -5174,6 +6024,9 @@ msgstr "Mereka dalam puak ini, dan apa yang anda buat kepada satu pihak, pihak l
 
 msgid "They bet on everything, and nobody pays"
 msgstr "Mereka bertaruh pada segala-galanya, dan tiada siapa membayar"
+
+msgid "They buy and sell goods for you, with a part of the money that no shop needs. They sell what is dear and buy what is cheap, only goods that their own region makes."
+msgstr "Mereka membeli dan menjual barang untuk anda, dengan sebahagian wang yang tidak diperlukan oleh mana-mana kedai. Mereka menjual yang mahal dan membeli yang murah, hanya barang buatan wilayah mereka sendiri."
 
 msgid "They buy Flatland's bandit guilds instead of fighting them."
 msgstr "Mereka membeli persatuan penyamun Flatland dan bukannya melawan mereka."
@@ -5193,6 +6046,9 @@ msgstr "Masing-masing tidak tahan dengan cara yang lain."
 msgid "They clear rival bandits and collect at once, across the widest area of any faction."
 msgstr "Mereka menghapuskan penyamun pesaing dan mengutip serta-merta, di kawasan paling luas antara semua puak."
 
+msgid "They closed for good. Without you, they would have lasted longer."
+msgstr "Mereka tutup buat selama-lamanya. Tanpa anda, mereka tentu bertahan lebih lama."
+
 msgid "They didn't pay on the day. What they owe keeps growing for a while, and in the end they leave town with it."
 msgstr "Mereka tidak membayar pada harinya. Hutang mereka terus bertambah buat seketika, dan akhirnya mereka meninggalkan pekan dengannya."
 
@@ -5204,6 +6060,9 @@ msgstr "Mereka bertindak terhadap anda bila-bila masa yang boleh."
 
 msgid "They do things for you, and pay the full price for your late loans."
 msgstr "Mereka membantu anda, dan membayar harga penuh untuk pinjaman lewat anda."
+
+msgid "They don't need you anymore"
+msgstr "Mereka tidak perlukan anda lagi"
 
 msgid "They don't say how they lend. They back any name."
 msgstr "Mereka tidak menyebut cara mereka memberi pinjaman. Mereka menyokong apa-apa nama."
@@ -5229,9 +6088,6 @@ msgstr "Mereka menguasai setiap penyeberangan antara Endlessfog, Tastyleaf dan T
 msgid "They leave Forway for good, or so everyone thinks."
 msgstr "Mereka meninggalkan Forway selama-lamanya, atau begitulah sangkaan semua orang."
 
-msgid "They leave the offices as they are."
-msgstr "Mereka membiarkan pejabat seperti sedia ada."
-
 msgid "They leave you alone, and watch."
 msgstr "Mereka membiarkan anda, dan memerhati."
 
@@ -5240,6 +6096,9 @@ msgstr "Mereka memberi pinjaman pada kadar Forway sendiri, dan menyokong hampir 
 
 msgid "They lend on fair terms, and they back houses with a fair name."
 msgstr "Mereka memberi pinjaman dengan syarat adil, dan menyokong keluarga yang bernama adil."
+
+msgid "They made less than Forway asked for. Once more, and Forway takes the grant back, and half of your loan is gone."
+msgstr "Mereka membuat kurang daripada yang diminta Forway. Sekali lagi, dan Forway menarik balik geran, dan separuh pinjaman anda hilang."
 
 msgid "They punish innocent people too, and that ire is yours."
 msgstr "Mereka juga menghukum orang yang tidak bersalah, dan kemarahan itu milik anda."
@@ -5259,8 +6118,8 @@ msgstr "Mereka ingat akan hadiah. Ingatan itu pudar dalam beberapa tahun."
 msgid "They remember this one for twenty years."
 msgstr "Yang ini mereka ingat selama dua puluh tahun."
 
-msgid "They rise and fall with the years by themselves. Push one down to nothing, and they're gone for good."
-msgstr "Mereka naik dan jatuh sendiri dengan peredaran tahun. Tolak seorang sampai sifar, dan dia hilang selama-lamanya."
+msgid "They rise and fall with the years by themselves, and the factions do too. What you do to them on purpose stays: push one down to nothing, and it's gone for good."
+msgstr "Mereka naik dan jatuh sendiri dengan peredaran tahun, begitu juga puak. Apa yang anda sengaja buat kepada mereka kekal: tolak satu sampai habis, dan ia hilang selama-lamanya."
 
 msgid "They sent a battalion"
 msgstr "Mereka menghantar sebuah batalion"
@@ -5268,11 +6127,14 @@ msgstr "Mereka menghantar sebuah batalion"
 msgid "They set the rate, and they can read your book too."
 msgstr "Mereka yang menetapkan kadar, dan mereka juga boleh membaca buku anda."
 
+msgid "They sold you everything, and the sign came down."
+msgstr "Mereka menjual semuanya kepada anda, dan papan tandanya diturunkan."
+
 msgid "They stand behind you, or beside whoever does."
 msgstr "Mereka berdiri di belakang anda, atau di sebelah siapa yang berdiri di situ."
 
-msgid "They stand stronger where they already are."
-msgstr "Mereka bertambah kuat di tempat mereka sedia ada."
+msgid "They stand stronger where they already are, and it stays that way."
+msgstr "Mereka lebih kuat di tempat mereka sudah ada, dan ia kekal begitu."
 
 msgid "They stop hiding. What they did in the dark they now do through contracts, and TOP WANTED quietly loses their insignia."
 msgstr "Mereka berhenti bersembunyi. Apa yang dulu dibuat dalam gelap kini dibuat melalui kontrak, dan PALING DIKEHENDAKI kehilangan insignia mereka secara senyap."
@@ -5288,6 +6150,9 @@ msgstr "Mereka sependapat."
 
 msgid "They told me to be angry with you. So I'm angry with you!"
 msgstr "Mereka suruh saya marah dengan anda. Jadi saya marah dengan anda!"
+
+msgid "They trade for you"
+msgstr "Berdagang untuk anda"
 
 msgid "They trade gifts, and keep count"
 msgstr "Mereka bertukar hadiah, dan mencatatnya"
@@ -5319,6 +6184,15 @@ msgstr "Mereka tidak akan meminjam daripada sesiapa yang dikenali penyokong anda
 msgid "They'll remember it for a while."
 msgstr "Mereka akan mengingatinya buat seketika."
 
+msgid "They'll use nearly all of the barns, and renew your clients' grants."
+msgstr "Dia akan menggunakan hampir semua jelapang, dan memperbaharui geran pelanggan anda."
+
+msgid "They'll wait for less, and fill more of the barns."
+msgstr "Dia akan berpuas hati dengan kurang, dan mengisi lebih banyak jelapang."
+
+msgid "They're bringing it in now, and everybody sells at once."
+msgstr "Mereka sedang menuainya, dan semua orang menjual serentak."
+
 msgid "They're checked from the top, and the first that fits is the one."
 msgstr "Ia disemak dari atas, dan yang pertama sepadan ialah penamatnya."
 
@@ -5330,6 +6204,9 @@ msgstr "Mereka ah long, dan menyokong keluarga yang bernama ah long."
 
 msgid "They're on Forway's kill-on-sight list, so helping them raises your Forway bill."
 msgstr "Mereka ada dalam senarai bunuh serta-merta Forway, jadi membantu mereka menaikkan bil Forway anda."
+
+msgid "They're taking lessons. Until then they leave the market alone, or trade as they did."
+msgstr "Mereka sedang mengambil pelajaran. Sehingga itu mereka membiarkan pasar, atau berdagang seperti sebelumnya."
 
 msgid "They've turned on you. The bonus is gone."
 msgstr "Mereka sudah berpaling menentang anda. Bonusnya hilang."
@@ -5358,8 +6235,14 @@ msgstr "Ini muktamad, tetapi setiap simpanan anda masih ada."
 msgid "This is going to be so much fun. For me."
 msgstr "Seronok betul ni nanti. Bagi saya."
 
+msgid "This is the gambit that decides right now."
+msgstr "Inilah gambit yang membuat keputusan sekarang."
+
 msgid "This many of your loans are gone, and what was lent is gone with them."
 msgstr "Sebanyak ini pinjaman anda hilang, dan wang yang dipinjamkan hilang bersamanya."
+
+msgid "This many regions, or more, have signed for your exile. At four you lose the house."
+msgstr "Sebanyak ini wilayah, atau lebih, telah menandatangani pembuangan negeri anda. Dengan empat, anda kehilangan keluarga ini."
 
 msgid "This many shops that owed you are boarded up, and the money is gone."
 msgstr "Sebanyak ini kedai yang berhutang dengan anda dipaku papan, dan wangnya hilang."
@@ -5381,6 +6264,9 @@ msgstr "Tahun ini setakat ini"
 
 msgid "Those before"
 msgstr "Yang terdahulu"
+
+msgid "Those who make it"
+msgstr "Pembuatnya"
 
 msgid "Threaten a family once and they turn on you for the rest of that generation."
 msgstr "Ugut satu keluarga sekali sahaja dan mereka berpaling menentang anda sepanjang baki generasi itu."
@@ -5418,6 +6304,9 @@ msgstr "{time} berlalu, dan keluarga memperoleh {money}."
 msgid "{title}: {text}"
 msgstr "{title}: {text}"
 
+msgid "To buy it, open an office in a region that makes it."
+msgstr "Untuk membelinya, buka pejabat di wilayah yang membuatnya."
+
 msgid "To Forway"
 msgstr "Kepada Forway"
 
@@ -5432,6 +6321,9 @@ msgstr "Todame"
 
 msgid "Today"
 msgstr "Hari ini"
+
+msgid "Today's price where it's made, against the usual one."
+msgstr "Harga hari ini di tempat ia dibuat, berbanding harga biasa."
 
 msgid "Tofame"
 msgstr "Tofame"
@@ -5469,6 +6361,9 @@ msgstr "Toname"
 msgid "Too angry"
 msgstr "Terlalu marah"
 
+msgid "Too little grew this year. What there is goes to whoever pays most."
+msgstr "Terlalu sedikit yang tumbuh tahun ini. Yang ada pergi kepada sesiapa yang membayar paling banyak."
+
 msgid "Took the last tower of the Sand Toll back, and lit its fire again."
 msgstr "Merampas semula menara terakhir Sand Toll, dan menyalakan apinya semula."
 
@@ -5489,6 +6384,12 @@ msgstr "Totame"
 
 msgid "Town"
 msgstr "Pekan"
+
+msgid "Town trust over"
+msgstr "Kepercayaan melebihi"
+
+msgid "Town trust under"
+msgstr "Kepercayaan di bawah"
 
 msgid "Towns"
 msgstr "Pekan"
@@ -5532,8 +6433,17 @@ msgstr "Tempat yang diuruskan"
 msgid "{town} owed half of what it earns. Forway sent a battalion, and your office there is gone."
 msgstr "{town} berhutang separuh daripada pendapatannya. Forway menghantar batalion, dan pejabat anda di sana sudah tiada."
 
+msgid "Trade"
+msgstr "Dagang"
+
+msgid "Trades"
+msgstr "Berdagang"
+
 msgid "{trade}, aged {n}"
 msgstr "{trade}, umur {n}"
+
+msgid "{trade}, from {town}"
+msgstr "{trade}, dari {town}"
 
 msgid "Traditions"
 msgstr "Tradisi"
@@ -5613,6 +6523,15 @@ msgstr "Dua pihak"
 msgid "Ubirajara"
 msgstr "Ubirajara"
 
+msgid "Under new management"
+msgstr "Pengurusan baharu"
+
+msgid "Under the region's"
+msgstr "Bawah geran wilayah"
+
+msgid "Undo my changes"
+msgstr "Buat asal perubahan saya"
+
 msgid "Unfriendly"
 msgstr "Bermusuhan"
 
@@ -5624,6 +6543,9 @@ msgstr "Bangun sebelum matahari. Kurang wang anda yang hilang."
 
 msgid "Use the quiet"
 msgstr "Gunakan ketenangan ini"
+
+msgid "Usual"
+msgstr "Biasa"
 
 msgid "{value} elsewhere"
 msgstr "{value} di tempat lain"
@@ -5712,6 +6634,9 @@ msgstr "Kami tahu macam-macam"
 msgid "We'll speak again in fifty years. Eat well."
 msgstr "Kita bercakap lagi lima puluh tahun lagi. Makan elok-elok."
 
+msgid "Weaker"
+msgstr "Lebih lemah"
+
 msgid "Went after the head of the Wood People, and got closer than anybody."
 msgstr "Memburu ketua Wood People, dan sampai lebih dekat daripada sesiapa pun."
 
@@ -5751,8 +6676,17 @@ msgstr "Apa yang Forway bayar kepada anda setiap bulan kerana menyimpan denganny
 msgid "What friends say"
 msgstr "Kata kawan"
 
+msgid "What goods and your clients' grants brought, and what was lost on goods."
+msgstr "Hasil barang dan geran pelanggan anda, dan apa yang hilang atas barang."
+
 msgid "What ire does"
 msgstr "Apa yang dibuat kemarahan"
+
+msgid "What it brings every month at today's price. It goes up and down with the price of the good."
+msgstr "Hasilnya setiap bulan pada harga hari ini. Ia naik dan turun dengan harga barang itu."
+
+msgid "What it costs in each region"
+msgstr "Harganya di setiap wilayah"
 
 msgid "What it costs or brings in, at once."
 msgstr "Berapa kosnya atau hasilnya, sekali gus."
@@ -5774,6 +6708,9 @@ msgstr "Apa yang dibayar orang melebihi pinjaman mereka, mengikut syarat mereka,
 
 msgid "What people say the family is. It decides who will back the next heir."
 msgstr "Apa kata orang tentang keluarga ini. Ia menentukan siapa yang akan menyokong waris seterusnya."
+
+msgid "What should they do?"
+msgstr "Apa yang patut mereka buat?"
 
 msgid "What the family name is worth: every loan is this many times the first house's."
 msgstr "Berapa nilai nama keluarga: setiap pinjaman ialah sebanyak ini kali ganda pinjaman keluarga pertama."
@@ -5823,11 +6760,29 @@ msgstr "Yang berada di sana sepanjang lima tahun terakhir pergi kepada waris sep
 msgid "What went out"
 msgstr "Apa yang keluar"
 
+msgid "What you changed in the world"
+msgstr "Apa yang anda ubah di dunia"
+
 msgid "What you earn in Tolerideme is kept back until the uprising, and then it's paid many times over."
 msgstr "Pendapatan anda di Tolerideme ditahan sehingga pemberontakan, kemudian dibayar berkali-kali ganda."
 
 msgid "What you have out on loan, in gold, and the five biggest of the other lenders."
 msgstr "Pinjaman anda di luar, dalam warna emas, dan lima terbesar antara pemberi pinjaman lain."
+
+msgid "What you told Forway made them weaker than they'd have been without you."
+msgstr "Apa yang anda beritahu Forway menjadikan mereka lebih lemah daripada tanpa anda."
+
+msgid "What you would make, or lose, on what it cost you."
+msgstr "Apa yang anda akan untung, atau rugi, berbanding kos anda."
+
+msgid "What your barns hold of it, at today's price. Food loses a little every month. Metal and stone don't."
+msgstr "Isi jelapang anda, pada harga hari ini. Makanan susut sedikit setiap bulan. Logam dan batu tidak."
+
+msgid "What your client borrows to make that much of it. It comes back when the grant ends."
+msgstr "Apa yang dipinjam pelanggan anda untuk membuat sebanyak itu. Ia kembali apabila geran tamat."
+
+msgid "What your part of their business brings in a month."
+msgstr "Hasil bahagian anda daripada perniagaan mereka dalam sebulan."
 
 msgid "What's it called?"
 msgstr "Apa namanya?"
@@ -5841,11 +6796,20 @@ msgstr "Apa yang hilang kerana silap dan salah agak. Ia berkurang dengan tahun, 
 msgid "What's the worst that could happen? Let's find out!"
 msgstr "Apa yang paling teruk boleh jadi? Mari kita tengok!"
 
+msgid "Whatever happens. Nothing of the same kind below it gets a turn."
+msgstr "Walau apa pun berlaku. Tiada yang sejenis di bawahnya mendapat giliran."
+
+msgid "{what} {number}"
+msgstr "{what} {number}"
+
 msgid "When none of the others fits."
 msgstr "Apabila tiada yang lain sepadan."
 
 msgid "When the borrower is gone, and the money with them."
 msgstr "Bila peminjam itu akan pergi, dan wang itu bersamanya."
+
+msgid "When the money shows over a shop, press it. You collect, and the same person borrows again."
+msgstr "Apabila wang muncul di atas sebuah kedai, tekan kedai itu. Anda mengutip, dan orang yang sama meminjam lagi."
 
 msgid "When the next heir takes over."
 msgstr "Bila waris seterusnya mengambil alih."
@@ -5859,11 +6823,20 @@ msgstr "Apabila mereka berhenti bekerja, seorang anak mengambil alih, atau orang
 msgid "When they win, every loan to them pays back many times over."
 msgstr "Apabila mereka menang, setiap pinjaman kepada mereka dibayar balik berkali-kali ganda."
 
+msgid "When?"
+msgstr "Bila?"
+
+msgid "Where all the reasons push the price. It gets there bit by bit, and chance has a say every month."
+msgstr "Ke mana semua sebab menolak harganya. Ia sampai sedikit demi sedikit, dan nasib turut campur setiap bulan."
+
 msgid "Where it goes"
 msgstr "Ke mana ia pergi"
 
 msgid "Where it is"
 msgstr "Di mana wangnya"
+
+msgid "Where none fits, the steward decides by character."
+msgstr "Jika tiada yang sesuai, pentadbir memutuskan mengikut perwatakannya."
 
 msgid "Where the house grows next"
 msgstr "Ke mana keluarga berkembang seterusnya"
@@ -5874,6 +6847,9 @@ msgstr "Semasa tiada"
 msgid "While honest: villages near Tolerideme repay faster."
 msgstr "Selagi jujur: kampung berhampiran Tolerideme membayar balik lebih cepat."
 
+msgid "While you did nothing, the house earned {money}."
+msgstr "Semasa anda tidak berbuat apa-apa, keluarga memperoleh {money}."
+
 msgid "While you were away"
 msgstr "Semasa anda tiada"
 
@@ -5882,6 +6858,9 @@ msgstr "Sarung tangan putih, dua pasang sehari. Dia tidak pernah kata apa jadi d
 
 msgid "Who borrows here"
 msgstr "Siapa meminjam di sini"
+
+msgid "Who could get an advantage"
+msgstr "Siapa boleh dapat kelebihan"
 
 msgid "Who else lends here"
 msgstr "Siapa lagi memberi pinjaman di sini"
@@ -5925,6 +6904,9 @@ msgstr "{who} kini meminjam daripada anda di {town}. Anda menyerahkan {relative}
 msgid "{who} borrows from you in {town} now. You took {relative}'s shop in {year}, and the family knows it."
 msgstr "{who} kini meminjam daripada anda di {town}. Anda mengambil kedai {relative} pada {year}, dan keluarganya tahu."
 
+msgid "{who} from {town} missed Forway's quota for {good}. Once more, and Forway takes the grant back."
+msgstr "{who} dari {town} gagal mencapai kuota Forway untuk {good}. Sekali lagi, dan Forway menarik balik geran."
+
 msgid "{who} had enough of you and left. {town} is without a steward, and people there heard why."
 msgstr "{who} sudah muak dengan anda lalu pergi. {town} tiada pentadbir, dan orang di sana dengar sebabnya."
 
@@ -5943,11 +6925,23 @@ msgstr "{who} sudah berhenti bekerja, dan tiada ahli keluarga yang boleh mengamb
 msgid "{who} was found in {town}, with a new face."
 msgstr "{who} dijumpai di {town}, dengan wajah baharu."
 
+msgid "{who} works for you now."
+msgstr "{who} bekerja untuk anda sekarang."
+
+msgid "{who}, in {town}"
+msgstr "{who}, di {town}"
+
 msgid "{who}, your steward in {town}, asks for a bigger share. No answer by the next council means no."
 msgstr "{who}, yang menguruskan {town} untuk anda, meminta bahagian lebih besar. Tiada jawapan sebelum majlis seterusnya bermakna tidak."
 
 msgid "Will sign"
 msgstr "Akan tandatangan"
+
+msgid "Win people back: fair terms everywhere, patience with late loans, and a gift to Forway when it helps."
+msgstr "Pikat semula orang ramai: syarat adil di mana-mana, sabar dengan pinjaman lewat, dan hadiah kepada Forway apabila membantu."
+
+msgid "Winga"
+msgstr "Winga"
 
 msgid "Winga Beak"
 msgstr "Winga Beak"
@@ -5973,6 +6967,9 @@ msgstr "Pada pesaing"
 msgid "With Forway"
 msgstr "Di Forway"
 
+msgid "With influence, Forway gives one of your clients the comparative advantage in a good for five years. They borrow a lot for it, and pay by the price of the good."
+msgstr "Dengan pengaruh, Forway memberi salah seorang pelanggan anda kelebihan berbanding untuk sesuatu barang selama lima tahun. Dia meminjam banyak untuknya, dan membayar mengikut harga barang itu."
+
 msgid "With the deal signed they pull back from the rest of the island and keep to the city."
 msgstr "Selepas perjanjian ditandatangani, mereka berundur dari seluruh pulau dan kekal di bandar."
 
@@ -5991,6 +6988,9 @@ msgstr "Wood People"
 msgid "Wood People (the guild)"
 msgstr "Wood People (persatuan)"
 
+msgid "Wooly Cheese"
+msgstr "Keju Wooly"
+
 msgid "Wooly herder"
 msgstr "Gembala Wooly"
 
@@ -6002,6 +7002,9 @@ msgstr "Kata dikota"
 
 msgid "“{words}”"
 msgstr "“{words}”"
+
+msgid "Works for you"
+msgstr "Bekerja untuk anda"
 
 msgid "Works hard for you, and asks for a raise sooner than others."
 msgstr "Bekerja keras untuk anda, dan meminta kenaikan lebih awal daripada orang lain."
@@ -6042,6 +7045,9 @@ msgstr "Anda bermula dengan sebanyak ini kali ganda wang biasa."
 msgid "You both lend in the same towns."
 msgstr "Anda berdua memberi pinjaman di pekan yang sama."
 
+msgid "You bought one of them. The others count their desks at night."
+msgstr "Anda membeli salah seorang daripada mereka. Yang lain mengira meja mereka pada waktu malam."
+
 msgid "You bought {rival} out, and the office in {town} is yours. The chair is still warm."
 msgstr "Anda membeli perniagaan {rival}, dan pejabat di {town} kini milik anda. Kerusinya masih hangat."
 
@@ -6057,11 +7063,17 @@ msgstr "Anda melanggar gencatan dengan orang lain."
 msgid "You broke the truce with {rival}, and every lender in Vraki knows it."
 msgstr "Anda melanggar gencatan dengan {rival}, dan setiap pemberi pinjaman di Vraki tahu."
 
+msgid "You buy up lenders"
+msgstr "Anda membeli pemberi pinjaman"
+
 msgid "You came back. People do, when they've nowhere better."
 msgstr "Anda kembali. Begitulah orang, kalau tiada tempat yang lebih baik."
 
 msgid "You came in with the left foot. That will cost you."
 msgstr "Anda masuk dengan kaki kiri dahulu. Anda akan rugi kerananya."
+
+msgid "You can buy a good once you have an office in a region that makes it."
+msgstr "Anda boleh membeli barang sebaik sahaja anda ada pejabat di wilayah yang membuatnya."
 
 msgid "You can hire a steward in every city and kingdom where you have an office. They run it for you, and the villages nearby."
 msgstr "Anda boleh mengupah pentadbir di setiap bandar dan kerajaan yang ada pejabat anda. Mereka menguruskannya untuk anda, bersama kampung berdekatan."
@@ -6074,6 +7086,9 @@ msgstr "Anda tidak boleh menjual sebulan lagi kepada peminjam lewat."
 
 msgid "You can't take a late borrower's shop."
 msgstr "Anda tidak boleh mengambil kedai peminjam lewat."
+
+msgid "You changed the gambits of this strategy. The game keeps your list, also while you try another strategy."
+msgstr "Anda mengubah gambit strategi ini. Permainan menyimpan senarai anda, juga semasa anda mencuba strategi lain."
 
 msgid "You chose"
 msgstr "Pilihan anda"
@@ -6126,6 +7141,9 @@ msgstr "Anda memaafkan pinjaman"
 msgid "You got rich slowly, and people are glad you did. In most towns where you have an office, the shops are taller than it is."
 msgstr "Anda menjadi kaya perlahan-lahan, dan orang gembira kerananya. Di kebanyakan pekan tempat anda ada pejabat, kedai-kedainya lebih tinggi daripada pejabat itu."
 
+msgid "You had somebody at court say something about it. People will have forgotten after a year."
+msgstr "Anda menyuruh seseorang di istana berkata sesuatu tentangnya. Orang akan lupa selepas setahun."
+
 msgid "You handed one of their family to Forway"
 msgstr "Anda menyerahkan ahli keluarga mereka kepada Forway"
 
@@ -6137,6 +7155,9 @@ msgstr "Anda menyerahkan {name} kepada Forway pada {year}"
 
 msgid "You handed {who} from {town} to Forway. The family will remember it, and so will anyone who thinks of running."
 msgstr "Anda menyerahkan {who} dari {town} kepada Forway. Keluarganya akan mengingatinya, begitu juga sesiapa yang terfikir untuk lari."
+
+msgid "You have"
+msgstr "Anda ada"
 
 msgid "You have a steward here."
 msgstr "Anda ada pentadbir di sini."
@@ -6180,11 +7201,20 @@ msgstr "Anda pandai memberi pinjaman. Bagi seseorang yang bukan saya."
 msgid "You let {who} go. {town} is without a steward."
 msgstr "Anda memberhentikan {who}. {town} tiada pentadbir."
 
+msgid "You never need the market. The house does well without it, and nothing here goes wrong while you don't look."
+msgstr "Anda tidak pernah memerlukan pasar. Keluarga baik-baik sahaja tanpanya, dan tiada apa-apa di sini yang silap semasa anda tidak melihat."
+
 msgid "You owe Forway"
 msgstr "Anda berhutang dengan Forway"
 
 msgid "You owe Forway for a loan of its own. It grows every day, and takes a share of what you earn until it's paid."
 msgstr "Anda berhutang pinjaman kepada Forway sendiri. Ia bertambah setiap hari, dan mengambil sebahagian pendapatan anda sehingga dibayar."
+
+msgid "You own a part of their business, and they liked the price."
+msgstr "Anda memiliki sebahagian perniagaan mereka, dan mereka suka harganya."
+
+msgid "You own all of their business. It pays you every month, buys your late loans at the full price, and does nothing against you."
+msgstr "Seluruh perniagaan mereka milik anda. Ia membayar anda setiap bulan, membeli pinjaman lewat anda pada harga penuh, dan tidak berbuat apa-apa terhadap anda."
 
 msgid "You paid for something they wanted."
 msgstr "Anda membayar untuk sesuatu yang mereka mahu."
@@ -6209,6 +7239,9 @@ msgstr "Anda menandatangani pinjaman {money} daripada Forway. Ia mengambil {n}% 
 
 msgid "You stood by me. That's worth more than the interest."
 msgstr "Anda berpihak kepada saya. Itu lebih bernilai daripada faedah."
+
+msgid "You take over their office in every town where you have none, for less than a new one costs. They stop bringing you money, and they don't come back."
+msgstr "Anda mengambil alih pejabat mereka di setiap pekan yang anda tiada, dengan kos kurang daripada yang baharu. Mereka berhenti memberi anda wang, dan mereka tidak kembali."
 
 msgid "You take the shop, and it's boarded up"
 msgstr "Anda mengambil kedai, dan ia dipaku papan"
@@ -6291,6 +7324,15 @@ msgstr "Orang terbaik anda kadang-kadang hilang tanpa jejak, dan hubungan yang t
 msgid "Your borrowers have begun to send their children to you with their first pearl, to keep it safe."
 msgstr "Peminjam anda sudah mula menghantar anak mereka kepada anda dengan Pearl pertama mereka, untuk disimpan dengan selamat."
 
+msgid "Your clients' grants"
+msgstr "Geran pelanggan anda"
+
+msgid "Your first loan"
+msgstr "Pinjaman pertama anda"
+
+msgid "Your first steward"
+msgstr "Pentadbir pertama anda"
+
 msgid "Your friend at the embassy has a new desk, closer to the window, and to the bills."
 msgstr "Kawan anda di kedutaan mendapat meja baharu, lebih dekat dengan tingkap, dan dengan bil-bil."
 
@@ -6315,14 +7357,29 @@ msgstr "Keluarga anda dikenali kerana pinjaman adil."
 msgid "Your house is known for shark loans."
 msgstr "Keluarga anda dikenali kerana pinjaman ah long."
 
+msgid "Your influence there, of the {n} this takes."
+msgstr "Pengaruh anda di sana, daripada {n} yang diperlukan."
+
 msgid "Your money"
 msgstr "Wang anda"
+
+msgid "Your money made them stronger than they'd have been without you."
+msgstr "Wang anda menjadikan mereka lebih kuat daripada tanpa anda."
+
+msgid "Your name is in {who}'s book now, on the good side."
+msgstr "Nama anda kini ada dalam buku {who}, di sebelah yang baik."
+
+msgid "Your own deals"
+msgstr "Urus niaga anda sendiri"
 
 msgid "Your quest hangs at the embassy, until an adventurer takes it."
 msgstr "Misi anda tergantung di kedutaan sehingga ada pengembara mengambilnya."
 
 msgid "Your Sanbi borrowers pay the toll too, so more of them fall behind."
 msgstr "Peminjam Sanbi anda juga membayar tol, jadi lebih ramai yang ketinggalan."
+
+msgid "Your steward has the keys. Watch for a minute, or put the game away. The money comes in either way."
+msgstr "Pentadbir anda memegang kuncinya. Tengok sekejap, atau simpan permainan ini. Wangnya masuk juga."
 
 msgid "Your steward in {town}"
 msgstr "Pentadbir anda di {town}"
@@ -6332,6 +7389,9 @@ msgstr "Pekan anda, terbesar dahulu. Tekan satu untuk ke sana. Warnanya ialah sy
 
 msgid "Your word"
 msgstr "Janji anda"
+
+msgid "Yours"
+msgstr "Milik anda"
 
 msgid "Zuleica"
 msgstr "Zuleica"
