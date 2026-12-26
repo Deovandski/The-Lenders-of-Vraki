@@ -30,6 +30,10 @@ HusbandOutWorld looks at Vraki Atlas several times a day and keeps one pull requ
 - A town **without a layout** gets a plain square, one with only streets gets its shops along them.
 - The tests name anything that no longer fits, such as a backer who starts in a town that's gone.
 
+## Chips say what the rules do
+
+`scripts/sim/effects.gd` turns a bonus, a tradition or an answer into a list of effects, from the same data the rules read. A deal with a late borrower is tried on a copy of the house with the real rules, so a button never promises anything else than what happens. The screens only draw that list as chips ([14](14-screens-and-art.md)). Each kind has one line in `data/chips.json`, and `tests/test_chips.gd` fails when an effect has none.
+
 ## The clock
 
 One real second is one day. The time since the last frame is measured, so days that passed while the game was closed or in the background are played at once when it comes back, and never past the next council.
@@ -68,5 +72,6 @@ Turn it on in Settings, then press "Open Dev Mode" there or "Dev Mode" in the ga
 - **Ready-made houses:** before a council, before an heir, one signature from exile, with Forway taking nine tenths, and rich in 1039.
 - **Every question** the game can ask, to read or to answer.
 - **Every sound.**
+- **Every chip,** with its sign and what it says.
 
 A house opened from Dev Mode is a **test house**: it never replaces the player's own, isn't saved by itself and earns no achievements. The ready-made ones are built in code from today's rules (`scripts/sim/test_houses.gd`), so they always fit the save format, and `tests/test_dev.gd` checks that each reaches the ending it's named after.
