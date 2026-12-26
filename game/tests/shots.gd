@@ -82,7 +82,7 @@ func _ready() -> void:
 		late = (Game.g.towns[id].shops as Array).find_custom(func(s: Dictionary) -> bool: return s.s == "late")
 		if late >= 0:
 			_main.screen.show_town(id)
-			_main.screen._pages.town._tap(late)
+			_main.screen._pages.town.press(late)
 			await _shot("town-late")
 			break
 	for t: Dictionary in Vraki.lending_towns():

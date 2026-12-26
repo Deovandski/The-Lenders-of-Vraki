@@ -260,6 +260,9 @@ func _make_zoom() -> void:
 ## the town's page only when there's something to decide.
 func _press_shop(id: String, shop: int) -> void:
 	_pages.town.show_town(id)
+	# What was open before the page was put away is forgotten.
+	if tab != "town":
+		_pages.town.forget_shop()
 	var decide: bool = _pages.town.press(shop)
 	if decide:
 		(_panel.get_node("town") as ScrollContainer).scroll_vertical = 0
