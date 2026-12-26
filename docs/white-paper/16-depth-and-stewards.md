@@ -69,6 +69,8 @@ Today a clerk collects in one town, and the steward is all or nothing: switch it
 
 ## A steward is somebody (proposed)
 
+**Decided on December 26:** each city or kingdom has its own steward to hire, at different prices, who acts by character and trust, and whose children are next in line. [Chapter 20](20-stewards-by-name.md) works it out, and goes before this section and the table above where they differ.
+
 In Capitalism 2 the officers are people, which makes hiring one a decision. Here a steward could have:
 
 - **A name and a character,** from careful to greedy, that shows in what they do when no order fits.
