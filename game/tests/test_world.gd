@@ -20,22 +20,34 @@ func _init() -> void:
 	done("WORLD")
 
 
-## Every town can be drawn, on a phone and on a computer, whatever its layout.
+## Every town can be entered on the map, and there's room for its shops.
 func _plans() -> void:
+	var layer := TownLayer.new()
+	layer._ready()
+	var size: Array = Db.world("world").size
+	var whole := Rect2(0, 0, size[0], size[1])
 	var bad: Array = []
-	for view: Vector2 in [Vector2(330, 260), Vector2(420, 400)]:
-		for t: Dictionary in Vraki.lending_towns():
-			var plan := TownPlan.make(t.id, view, int(t.borrowers))
-			var fine := plan.spots.size() == int(t.borrowers) + 1
-			for i in plan.spots.size():
-				fine = fine and Rect2(Vector2.ZERO, view).has_point(plan.spots[i])
-				for j in range(i + 1, plan.spots.size()):
-					# Close enough to tap the wrong one.
-					fine = fine and plan.spots[i].distance_to(plan.spots[j]) > 34.0
-			if not fine:
-				bad.append(t.id)
-	ok(bad.is_empty(), "every town has room for its shops %s" % [bad])
-	ok(TownPlan.make("no-such-town", Vector2(330, 260), 6).spots.size() == 7, "a town with no layout gets a plain square")
+	var bare: Array = []
+	for t: Dictionary in Vraki.lending_towns():
+		var fine := whole.intersects(layer.area(t.id)) and layer.area(t.id).grow(30.0).has_point(Vector2(t.x, t.y))
+		if layer._views[t.id].has("bare"):
+			bare.append(t.id)
+		elif not FileAccess.file_exists("res://world/towns/%s.png" % t.id):
+			fine = false
+		var view: Dictionary = layer._views[t.id]
+		fine = fine and (view.spots as Array).size() > int(t.borrowers)
+		var spots: Array = (view.spots as Array).slice(0, int(t.borrowers) + 1).map(func(s: Array) -> Vector2: return Vector2(s[0], s[1]))
+		for i in spots.size():
+			fine = fine and Rect2(Vector2.ZERO, Vector2(view.units[0], view.units[1])).has_point(spots[i])
+			for j in range(i + 1, spots.size()):
+				# Close enough to tap the wrong one.
+				fine = fine and spots[i].distance_to(spots[j]) * TownLayer.DOT_INSIDE > 26.0
+		if not fine:
+			bad.append(t.id)
+	ok(bad.is_empty(), "every town can be entered on the map, with room for its shops %s" % [bad])
+	ok(bare.is_empty(), "and every one has its picture %s" % [bare])
+	ok((TownLayer._bare(Vraki.lending_towns()[0]).spots as Array).size() == 13, "a town with no picture gets its shops on the bare map")
+	layer.free()
 
 
 func _backers() -> void:

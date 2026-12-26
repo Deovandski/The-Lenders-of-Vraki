@@ -45,9 +45,9 @@ Checked December 24, 2026. **All 126 are drafts,** until Deovandski approves the
 
 ## A town that changes with how you treat it
 
-**The layout stays the same, and the game draws the change on top** *(proposed, and playable)*. Shops that grow, get boarded up or change hands are the game's own ([chapter 14](14-screens-and-art.md)), so the layouts don't need several versions of a town. What they do need for it:
+**The layout stays the same, and the game draws the change on top** *(proposed, and playable)*. The game lays the Atlas's picture of the town on its world map. Shops that grow, get boarded up or change hands are the game's own ([chapter 14](14-screens-and-art.md)), so the layouts don't need several versions of a town. What they do need for it:
 
-- **Houses of their own.** The 17 traced cities have streets and hardly any houses. The game puts its shops along the streets by itself, so a redrawn street can move a shop the player knows. Houses with ids in the layout would keep each shop in its place.
+- **Houses of their own.** The 17 traced cities have streets and hardly any houses. The game picks the spots for its shops by itself, among the houses in the picture, so a redrawn town can move a shop the player knows. Houses with ids in the layout would keep each shop in its place.
 - **Heights.** Gandew's three terraces and Waterfall's two halves sit above one another, the layouts have no key for it, and the lore doesn't say how high.
-- **Gandew needs its own drawing in the game.** Its layout is a mountainside seen from the front and says so (`"view": "front"`). The game doesn't read that yet, and turns it as if it were seen from above.
+- **Gandew stands the right way up since December 26, 2026.** Its layout is a mountainside seen from the front (`"view": "front"`), and the game used to turn it as if it were seen from above. The Atlas's picture shows it from the front.
 - **Dates for buildings.** Every item has room for its years, and none is filled in. Only about ten landmarks have any hint of when they were built. A game that starts in 700 needs to know what stood then, even if the layout stays the same.
