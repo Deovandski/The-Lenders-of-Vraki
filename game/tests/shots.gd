@@ -86,6 +86,7 @@ func _ready() -> void:
 			await _shot("family")
 			family.close()
 			break
+	await _stewards()
 	# What a chip says, and the panels that open.
 	_main.screen.show_town("flatland")
 	var chip: Chip = _main.screen._pages.town.find_children("*", "Chip", true, false).filter(func(c: Chip) -> bool: return c.data.get("kind", "") == "debt")[0]
@@ -157,6 +158,40 @@ func _ready() -> void:
 	await _after()
 	Saves.clear_now()
 	get_tree().quit()
+
+
+## Hiring one, forty years later their page, and a village they run.
+func _stewards() -> void:
+	var before: Dictionary = Game.g.duplicate(true)
+	var seat: String = Game.g.towns.keys().filter(func(id: String) -> bool: return Vraki.town(id).kind != "village")[0]
+	Game.g.money = 1e7
+	_main.screen.show_town(seat)
+	var hire := HireWindow.open(_main.screen, seat)
+	await _shot("hire")
+	hire.close()
+	Stewards.hire(Game.g, seat, Stewards.candidates(Game.g, seat)[1])
+	var b: Dictionary = Game.g.stewards[seat]
+	b.report = [{"d": Game.g.day, "id": "year", "v": {"money": 5200.0, "kept": 800.0}}, {"d": Game.g.day, "id": "short", "v": {"money": 90.0}}]
+	b.last = [5200.0, 800.0, 420.0]
+	b.asks = float(b.share) + 0.03
+	b.since = int(b.since) - 12 * VrakiDate.YEAR
+	Game.changed.emit()
+	await _shot("steward-town")
+	(_main.screen._panel.get_node("town") as ScrollContainer).scroll_vertical = 9999
+	await _shot("steward-town-end")
+	Fold.open_all(["hired-towns", "hired-report"])
+	var page := StewardWindow.open(_main.screen, seat)
+	await _shot("steward")
+	(page.body.get_parent().get_parent() as ScrollContainer).scroll_vertical = 9999
+	await _shot("steward-end")
+	page.close()
+	Fold.forget()
+	_main.screen.show_tab("house")
+	(_main.screen._panel.get_node("house") as ScrollContainer).scroll_vertical = 500
+	await _shot("steward-house")
+	Game.g = before
+	Mods.dirty()
+	Game.changed.emit()
 
 
 func _made_up(id: String) -> void:

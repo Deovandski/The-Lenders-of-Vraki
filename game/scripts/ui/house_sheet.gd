@@ -8,7 +8,7 @@ signal open_medals
 
 func shape() -> Variant:
 	var g := Game.g
-	return [g.generation, g.backer, g.steward.on, g.steward.leaning, (g.steward.report as Array).size(), VrakiDate.year(int(g.day)), g.get("angry", false), Effects.house(g).map(func(e: Dictionary) -> String: return e.kind)]
+	return [g.generation, g.backer, g.steward.on, g.steward.leaning, (g.steward.report as Array).size(), VrakiDate.year(int(g.day)), g.get("angry", false), Effects.house(g).map(func(e: Dictionary) -> String: return e.kind), StewardCard.shape(g)]
 
 
 func build() -> void:
@@ -32,6 +32,7 @@ func build() -> void:
 	add_child(BackerCard.make(Backers.get_one(g.backer), year, Words.say("Behind the house"), g.get("angry", false), Callable(), false, Mods.years_backed(g)))
 	_name()
 	_steward()
+	add_child(StewardCard.on_house(self))
 	_traditions()
 	var facts := [
 		[Words.say("Earned since the first book"), Balls.words(float(g.lifetime))],

@@ -60,7 +60,7 @@
 		"answered": "{question}: \"{answer}\". It was the careful answer.",
 		"heir": "The heir took the chair, with {backer} behind the house.",
 		"year": "Brought the house {money} in a year, and kept {kept}.",
-		"short": "{money} is missing, and there's no good reason why.",
+		"short": "{money} went missing, and nobody can say why.",
 		"level": "Made the office in {town} bigger. It's at level {n} now.",
 		"raise-yes": "Got the raise.",
 		"raise-no": "Didn't get the raise."

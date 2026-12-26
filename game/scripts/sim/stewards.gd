@@ -32,14 +32,19 @@ static func all_of(g: Dictionary) -> Dictionary:
 	return g.get("stewards", {})
 
 
+## The city whose steward runs a town, or "".
+static func seat_of(g: Dictionary, town: String) -> String:
+	return "" if all_of(g).is_empty() or not g.towns.has(town) or g.towns[town].get("mine", false) else Mods.nearest_steward(g, town)
+
+
 ## The steward who runs a town, or {}.
 static func of(g: Dictionary, town: String) -> Dictionary:
-	return all_of(g).get(Mods.steward_seat(g, town), {})
+	return all_of(g).get(seat_of(g, town), {})
 
 
 ## Every town a city's steward runs.
 static func towns_of(g: Dictionary, seat: String) -> Array:
-	return (g.towns as Dictionary).keys().filter(func(id: String) -> bool: return Mods.steward_seat(g, id) == seat)
+	return (g.towns as Dictionary).keys().filter(func(id: String) -> bool: return seat_of(g, id) == seat)
 
 
 static func people_of(seat: String) -> People:
@@ -244,7 +249,7 @@ static func run_yourself(g: Dictionary, town: String, yes: bool) -> void:
 	else:
 		g.towns[town].erase("mine")
 	Mods.dirty()
-	var seat := Mods.steward_seat(g, town)
+	var seat := seat_of(g, town)
 	if not yes and seat != "":
 		take_over(g, seat)
 

@@ -58,6 +58,8 @@ func _build() -> void:
 		{"kind": "earned", "pearls": float(c.earned), "value": Balls.change(float(c.earned)), "more": [words]},
 		{"icon": "clock", "name": Words.say("Stopped"), "about": words}] + Effects.house(g).filter(func(e: Dictionary) -> bool: return Effects.tone_of(e) == "bad" and not e.has("until"))))
 	_bill(g, c)
+	for asks: Control in StewardCard.on_council():
+		_box.add_child(asks)
 	if c.settled:
 		if not c.answered:
 			_box.add_child(BookSheet.question(Choices.event("councils", c.event), func(i: int) -> void:
