@@ -9,7 +9,7 @@ Drafted December 24, 2026, with the first playable version. **The engine is deci
 | `data/` | The game's own numbers and words, as JSON |
 | `i18n/` | The translations, one file per language ([tools/game-i18n.ts](../../tools/game-i18n.ts) keeps them) |
 | `assets/` | The letters, the sound effects ([tools/sounds.ts](../../tools/sounds.ts) makes them) and the main menu's picture ([tools/hero_art.py](../../tools/hero_art.py) draws it) |
-| `world/` | Gathered by [tools/world.ts](../../tools/world.ts), never committed: the map, zones, towns, roads and city layouts from HusbandOutWorld; the faction history from Vraki Atlas; the backers from [data/backers.json](../../data/backers.json) |
+| `world/` | Gathered by [tools/world.ts](../../tools/world.ts), never committed: the map, zones, towns, roads and city layouts from HusbandOutWorld; the faction history and the people of each region from Vraki Atlas; the backers from [data/backers.json](../../data/backers.json) |
 | `scripts/sim/` | The rules: functions over one Dictionary, which is also the save. They need no screen, so a test can play 690 years in about three minutes |
 | `scripts/autoload/` | The clock, saves, the screen's size, short messages, sound |
 | `scripts/map/`, `scripts/town/`, `scripts/ui/` | The screens. They read the state and ask the rules to change it |
@@ -38,13 +38,21 @@ HusbandOutWorld looks at Vraki Atlas several times a day and keeps one pull requ
 
 One real second is one day. The time since the last frame is measured, so days that passed while the game was closed or in the background are played at once when it comes back, and never past the next council.
 
+## The people
+
+The borrowers are people from Vraki Atlas ([17](17-people-of-vraki.md)), about 409,000 of them over the centuries.
+- **The files come along unchanged,** one per region, about 2 MB each. A region opens in about a tenth of a second.
+- **In a browser they stay out of the game's own download.** They lie next to it, and a region's file is fetched when the first office opens there. Until it arrives its borrowers have no names, and the loans run the same.
+- **A save keeps a person's number,** and everything about them is read fresh.
+- **A version for Steam or phones** has to pack the files: add `world/people/*.vppl.gz` to its export.
+
 ## In other languages
 
 The game is in the website's 14 languages, translated by the AI while its English was still a draft. A text that is reworded shows in English until it's translated again.
 - **The English is the key,** so there is no second copy of it. A text that isn't translated shows in English.
 - **Whole sentences,** with the number and the names filled in, because other languages put them in another order and have other plurals.
 - **The book is saved as facts, not as sentences** ([SAVE_FORMAT.md](../SAVE_FORMAT.md)), so an old house reads in a language picked later.
-- **Names** come spelled from HusbandOutWorld's glossaries. A name they don't have yet is translated here until they do.
+- **Names** come spelled from HusbandOutWorld's glossaries. A name they don't have yet is translated here until they do. **People's names** show in Latin letters everywhere for now: spelling about 4,000 first names and thousands of guild names by sound in six scripts is a job of its own, done once for every game *(proposed)*.
 - **Letters:** [tools/game_fonts.py](../../tools/game_fonts.py) cuts each script's font to what the game needs. The browser downloads the letters of Chinese, Japanese, Korean, Arabic, Thai or Hindi only when somebody picks that language (up to 1.3 MB). In Arabic the screens are mirrored, and the map isn't.
 - **Which languages show:** a language is in Settings once some of it is translated, and is picked by itself on a device in that language from 90%. Dev Mode lists them all.
 
