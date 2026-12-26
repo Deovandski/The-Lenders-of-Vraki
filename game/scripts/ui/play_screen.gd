@@ -28,6 +28,7 @@ var _collect: Button
 var _buttons := {}
 var _live: Array[Callable] = []
 var _council: CouncilScreen
+var _stats: StatsScreen
 var _notice: Modal
 var _wide := false
 
@@ -91,6 +92,7 @@ func _make_pages() -> void:
 		map.fly_to(id))
 	var house := HouseSheet.new()
 	house.open_medals.connect(func() -> void: Menus.medals(self))
+	house.open_stats.connect(func() -> void: show_stats())
 	for p: Array in [["town", town], ["house", house], ["forway", ForwaySheet.new()], ["book", BookSheet.new()]]:
 		_pages[p[0]] = p[1]
 		var s := Ui.scroll(p[1])
@@ -137,7 +139,14 @@ func _make_top() -> void:
 		var left := VrakiDate.next_council(int(g.day)) - int(g.day)
 		# i18n: {time} is real time: "12 min"
 		council.text = Words.say("Paused") if Game.paused else Words.say("Council in {time}", {"time": VrakiDate.real_time(left)}))
+	# The money opens the graphs behind it.
 	var left_side := Ui.column([Ui.row([dot, money], 6), month], 0)
+	left_side.mouse_filter = MOUSE_FILTER_STOP
+	left_side.mouse_default_cursor_shape = CURSOR_POINTING_HAND
+	left_side.tooltip_text = Words.say("Stats")
+	left_side.gui_input.connect(func(e: InputEvent) -> void:
+		if e is InputEventMouseButton and not e.pressed and e.button_index == MOUSE_BUTTON_LEFT:
+			show_stats(_stats == null))
 	var right := Ui.column([date, council], 2)
 	right.size_flags_horizontal = SIZE_SHRINK_END
 	var pause := _square("pause", func() -> void:
@@ -240,6 +249,15 @@ func _make_over_map() -> void:
 		b.size_flags_horizontal = SIZE_SHRINK_BEGIN
 		_over_map.add_child(b)
 		_live.append(func() -> void: Ui.paint(b, Ui.GOLD if map.overlay == o[0] else Color(Ui.NIGHT, 0.85), Ui.INK if map.overlay == o[0] else Ui.INK_LIGHT))
+	var stats := Ui.button("", func() -> void: show_stats(), Color(Ui.NIGHT, 0.85))
+	# i18n: The graphs: how the house did over time
+	stats.tooltip_text = Words.say("Stats")
+	stats.size_flags_horizontal = SIZE_SHRINK_BEGIN
+	stats.custom_minimum_size.x = Ui.TAP
+	var graph := Glyph.of("chart", 18.0)
+	graph.set_anchors_and_offsets_preset(PRESET_CENTER, PRESET_MODE_MINSIZE)
+	stats.add_child(graph)
+	_over_map.add_child(stats)
 	_over_map.add_child(Ui.gap())
 	_collect = Ui.main_button("", _collect_everywhere)
 	_collect.autowrap_mode = TextServer.AUTOWRAP_OFF
@@ -353,11 +371,31 @@ func _fit() -> void:
 		Ui.put(map, Vector2(0, TOP), Vector2(size.x, above if above > 0.0 else h))
 		Ui.put(_panel, Vector2(0, TOP + above), Vector2(size.x, h - above))
 		Ui.put(_tabs, Vector2(0, size.y - BOTTOM), Vector2(size.x, BOTTOM))
+	if _stats != null:
+		Ui.put(_stats, Vector2(0, TOP), Vector2(size.x, size.y - TOP))
 	Ui.put(_ticker, Vector2(map.position.x, map.position.y + map.size.y - 26), Vector2(map.size.x, 26))
 	# The right edge of the map stays free.
 	Ui.put(_at_work, Vector2(map.position.x + (60.0 if is_layout_rtl() else 8.0), map.position.y + 8), Vector2(map.size.x - 68, 0))
 	Ui.put(_over_map, Vector2(map.position.x + 8, _ticker.position.y - Ui.TAP - 8), Vector2(map.size.x - 16, Ui.TAP))
 	Ui.put(_zoom, Vector2(map.position.x + map.size.x - Ui.TAP - 8, _over_map.position.y - Ui.TAP * 3 - 20), Vector2(Ui.TAP, Ui.TAP * 3 + 12))
+
+
+## The graphs, over everything but the line of money. The clock goes on.
+func show_stats(on := true) -> void:
+	if on == (_stats != null):
+		return
+	Sound.play("page")
+	if on:
+		_stats = StatsScreen.new()
+		_stats.closed.connect(func() -> void: show_stats(false))
+		_stats.go_to.connect(func(id: String) -> void:
+			show_stats(false)
+			show_town(id))
+		add_child(_stats)
+		_fit()
+	else:
+		_stats.queue_free()
+		_stats = null
 
 
 func show_tab(id: String) -> void:
