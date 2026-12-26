@@ -166,6 +166,17 @@ func enter(town: String) -> void:
 		_fly_on(0.0)
 
 
+## Where a shop stands in the view, with the sign over its roof. Empty while
+## its town isn't open.
+func shop_at(town: String, shop: int) -> Rect2:
+	if not _open(town) or not Game.g.towns.has(town):
+		return Rect2()
+	var foot := to_screen(_towns.spot(town, shop + 1))
+	var top := _towns.bubble_at(town, Game.g.towns[town], shop, to_screen) - Vector2(0, 12)
+	var wide := maxf(26.0 * _towns.dot(town), 44.0)
+	return Rect2(foot.x - wide / 2.0, top.y, wide, foot.y - top.y + 4.0)
+
+
 ## Back into sight, when the page that opened for a shop covered it.
 func bring(town: String, shop: int) -> void:
 	var at := _towns.spot(town, shop + 1)

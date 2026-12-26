@@ -11,6 +11,8 @@ const BOTTOM := 54.0
 const SIDE := 372.0
 ## How much of an upright screen the map keeps above a town's page.
 const MAP_ABOVE := 0.46
+## And while the guide takes some of the room.
+const MAP_ABOVE_GUIDED := 0.4
 
 var tab := "map"
 var map := MapView.new()
@@ -30,6 +32,8 @@ var _live: Array[Callable] = []
 var _council: CouncilScreen
 var _stats: StatsScreen
 var _notice: Modal
+var _guide: Guide
+var _pause: Button
 var _wide := false
 
 
@@ -51,6 +55,8 @@ func _ready() -> void:
 	_make_zoom()
 	_make_top()
 	_make_tabs()
+	_guide = Guide.make(self)
+	add_child(_guide)
 	resized.connect(_fit)
 	Game.day_passed.connect(refresh)
 	Game.changed.connect(refresh)
@@ -155,11 +161,11 @@ func _make_top() -> void:
 			show_stats(_stats == null))
 	var right := Ui.column([date, council], 2)
 	right.size_flags_horizontal = SIZE_SHRINK_END
-	var pause := _square("pause", func() -> void:
+	_pause = _square("pause", func() -> void:
 		Game.set_paused(not Game.paused)
 		Sound.play("pause" if Game.paused else "go"))
-	_live.append(func() -> void: pause.get_child(0).queue_redraw())
-	_top.add_child(Ui.row([left_side, right, pause, _square("menu", func() -> void: Menus.menu(self))], 6))
+	_live.append(func() -> void: _pause.get_child(0).queue_redraw())
+	_top.add_child(Ui.row([left_side, right, _pause, _square("menu", func() -> void: Menus.menu(self))], 6))
 
 
 ## A small square button with a drawn sign.
@@ -219,6 +225,8 @@ func _make_tabs() -> void:
 
 ## Is there something new behind a tab?
 func _wants(id: String) -> bool:
+	if not Game.playing():
+		return false
 	match id:
 		"book":
 			return Game.g.yearly != ""
@@ -339,6 +347,7 @@ func _press_shop(id: String, shop: int) -> void:
 		show_tab("town")
 	if decide:
 		map.bring(id, shop)
+		_guide.bring_late()
 
 
 ## A town on the map itself, whatever page was open.
@@ -377,7 +386,9 @@ func _fit() -> void:
 	var side := clampf(size.x * 0.36, SIDE, 460.0) if wide else 0.0
 	_buttons.map.visible = not wide
 	Ui.put(_top, Vector2.ZERO, Vector2(size.x, TOP))
-	var h := size.y - TOP - BOTTOM
+	# The guide lies above a phone's page, and over the map beside one.
+	var top := TOP + (0.0 if wide else _guide.high(size.x))
+	var h := size.y - top - BOTTOM
 	if wide:
 		# The panel is on the right, or on the left where people read from the right.
 		var mirrored := is_layout_rtl()
@@ -387,15 +398,16 @@ func _fit() -> void:
 		Ui.put(_tabs, Vector2(beside, size.y - BOTTOM), Vector2(side, BOTTOM))
 	else:
 		# A town's page lies under the map, where the town itself is.
-		var above := roundf(h * MAP_ABOVE) if tab == "town" else 0.0
-		Ui.put(map, Vector2(0, TOP), Vector2(size.x, above if above > 0.0 else h))
-		Ui.put(_panel, Vector2(0, TOP + above), Vector2(size.x, h - above))
+		var above := roundf(h * (MAP_ABOVE if top == TOP else MAP_ABOVE_GUIDED)) if tab == "town" else 0.0
+		Ui.put(map, Vector2(0, top), Vector2(size.x, above if above > 0.0 else h))
+		Ui.put(_panel, Vector2(0, top + above), Vector2(size.x, h - above))
 		Ui.put(_tabs, Vector2(0, size.y - BOTTOM), Vector2(size.x, BOTTOM))
+	_guide.stand(TOP, Rect2(map.position, map.size), wide)
 	if _stats != null:
 		Ui.put(_stats, Vector2(0, TOP), Vector2(size.x, size.y - TOP))
 	Ui.put(_ticker, Vector2(map.position.x, map.position.y + map.size.y - 26), Vector2(map.size.x, 26))
 	# The right edge of the map stays free.
-	Ui.put(_at_work, Vector2(map.position.x + (60.0 if is_layout_rtl() else 8.0), map.position.y + 8), Vector2(map.size.x - 68, 0))
+	Ui.put(_at_work, Vector2(map.position.x + (60.0 if is_layout_rtl() else 8.0), maxf(map.position.y, _guide.foot) + 8), Vector2(map.size.x - 68, 0))
 	Ui.put(_over_map, Vector2(map.position.x + 8, _ticker.position.y - Ui.TAP - 8), Vector2(map.size.x - 16, Ui.TAP))
 	Ui.put(_zoom, Vector2(map.position.x + map.size.x - Ui.TAP - 8, _over_map.position.y - Ui.TAP * 3 - 20), Vector2(Ui.TAP, Ui.TAP * 3 + 12))
 
@@ -461,6 +473,7 @@ func refresh() -> void:
 		_pages.town.show_town(Game.g.towns.keys()[0])
 	for c in _live:
 		c.call()
+	_guide.refresh()
 	# The steward held the council, or it's over.
 	if _council != null and (Game.g.council as Dictionary).is_empty():
 		_council.queue_free()

@@ -1,0 +1,30 @@
+{
+	"_about": [
+		"The guide through the first months of a new house: small quests, one after another (scripts/sim/tutorial.gd says when each is done, scripts/ui/guide.gd shows them). That there is one, up to the first steward and a little time doing nothing, and that an X closes it, is Deovandski's. The quests and their words are Game, and proposed.",
+		"'quests' come in this order. 'text' is one or two short sentences, because it has to fit over the map on a phone. 'by_itself' replaces it where people bring the money to the door (fair terms).",
+		"'side' is a quest that comes up when it happens, and may never.",
+		"'idle_days': how long the house works without the player before the guide says goodbye.",
+		"'goodbye' is the letter at the end: what it says, and what comes next.",
+		"An id is in people's saves: never rename one."
+	],
+	"idle_days": 60,
+	"quests": [
+		{"id": "lend", "icon": "ball", "name": "Your first loan", "text": "Press a shop beside your office and lend to whoever is behind the counter. The clock waits for you."},
+		{"id": "clock", "icon": "clock", "name": "Let the days pass", "text": "Press the gold sign at the top. A day is a second, and a loan runs for thirty."},
+		{"id": "collect", "icon": "coins", "name": "Get it back", "text": "When the money shows over a shop, press it. You collect, and the same person borrows again.", "by_itself": "On fair terms people bring the money to your door, and borrow again. There's nothing to press."},
+		{"id": "terms", "icon": "percent", "name": "Fair, or a shark", "text": "High rates bring money, and anger. Fair ones are slow, but people pay by themselves. Press the one you want."},
+		{"id": "bigger", "icon": "up", "name": "A better office", "text": "It brings another borrower and bigger loans. Lend and collect until you can pay for it."},
+		{"id": "steward", "icon": "hat", "name": "Your first steward", "text": "Somebody from town to lend, collect and chase late loans for you. Save up. You don't need a clerk first."},
+		{"id": "idle", "icon": "moon", "name": "Do nothing", "text": "Your steward has the keys. Watch for a minute, or put the game away. The money comes in either way."}
+	],
+	"side": {"id": "late", "icon": "warning", "name": "Somebody didn't pay", "text": "Press the shop with the red sign. Every button shows what it brings in and what it costs you."},
+	"goodbye": {
+		"title": "They don't need you anymore",
+		"text": "Not every day, anyway. You can do as much by hand as you like, or hand it over town by town.",
+		"next": [
+			{"icon": "office", "text": "Open an office in another city. Each one can have its own steward."},
+			{"icon": "book", "text": "Once a year the Book asks you something. A gold dot on its tab tells you."},
+			{"icon": "tower", "text": "Every five years there's a council, and Forway wants its share. The money for it is put aside by itself."}
+		]
+	}
+}
