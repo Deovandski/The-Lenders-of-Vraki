@@ -13,6 +13,7 @@ extends Control
 
 signal picked(town: String)
 signal shop_picked(town: String, shop: int)
+signal rival_picked(id: String)
 
 const OVERLAYS := ["none", "ire", "factions"]
 ## How close the map itself goes. Where a town is on the screen, it goes as
@@ -329,6 +330,10 @@ func zoom_at(spot: Vector2, times: float) -> void:
 
 
 func _tap(spot: Vector2) -> void:
+	var rival := RivalPins.at(self, spot)
+	if rival != "":
+		rival_picked.emit(rival)
+		return
 	var what := _under(spot)
 	if what.is_empty():
 		return
@@ -369,7 +374,7 @@ func refresh() -> void:
 	if not Game.playing():
 		return
 	_shown_year = VrakiDate.year(int(Game.g.day))
-	_zones.visible = overlay != "none"
+	_zones.visible = not overlay in ["none", "rivals"]
 	if _zones.visible:
 		var colors := PackedVector4Array()
 		for z: Dictionary in Db.world("world").zones:
@@ -386,7 +391,7 @@ static func zone_color(g: Dictionary, z: Dictionary, which: String) -> Color:
 		if (z.economy as Array).is_empty():
 			return Color.TRANSPARENT
 		return Color(ire_color(Forway.ire(g, z.economy[0])), 0.42)
-	var here := Vraki.holders(str(z.id), VrakiDate.year(int(g.day)))
+	var here := Rivals.holders(g, str(z.id))
 	if here.is_empty():
 		return Color.TRANSPARENT
 	return Color(Color(str(Vraki.faction(here[0][0]).get("color", "#888888"))), 0.32 + 0.13 * float(here[0][1]))
@@ -408,6 +413,8 @@ func _draw_pins() -> void:
 	_draw_roads(g, view)
 	if overlay == "factions":
 		_draw_factions(g, view)
+	elif overlay == "rivals":
+		RivalPins.draw_ground(self, _pins)
 	var names := _k > 0.42
 	for t: Dictionary in Vraki.towns().values():
 		var at := to_screen(pin(t))
@@ -428,6 +435,7 @@ func _draw_pins() -> void:
 			_towns.draw_town(_pins, id, g.towns[id], to_screen, chosen_shop.call() if id == chosen else -1, int(g.day), _t)
 			if _towns.open(id) > 0.5:
 				_plate(_towns.name_at(id, g.towns[id], to_screen), Vraki.town_name(id))
+	RivalPins.draw(self, _pins)
 	_draw_pops(g)
 	if chosen != "" and not Vraki.town(chosen).is_empty():
 		var t := Vraki.town(chosen)
@@ -522,7 +530,7 @@ func _draw_factions(g: Dictionary, view: Rect2) -> void:
 	if _k < 0.3:
 		return
 	for z: Dictionary in Db.world("world").zones:
-		var here := Vraki.holders(str(z.id), VrakiDate.year(int(g.day)))
+		var here := Rivals.holders(g, str(z.id))
 		var at := to_screen(Vector2(z.label[0], z.label[1]))
 		if not here.is_empty() and view.has_point(at):
 			var f := Vraki.faction(here[0][0])

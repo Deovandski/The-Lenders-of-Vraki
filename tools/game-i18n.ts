@@ -41,6 +41,8 @@ const FIELDS: Record<string, string[] | 'all'> = {
   'game/data/endings.json': ['name', 'text'],
   'game/data/gatherings.json': ['title', 'text', 'label', 'note', 'won', 'lost'],
   'game/data/news.json': 'all',
+  'game/data/rivals.json': ['name', 'about'],
+  'game/data/sharks.json': ['name', 'about', 'calm', 'cross', 'why'],
   'game/data/sounds.json': ['for'],
   'game/data/traditions.json': ['name', 'about'],
   'data/backers.json': ['bonus_name', 'bonus', 'catch', 'lore', 'later_bonus_name', 'later_bonus'],
@@ -49,6 +51,8 @@ const FIELDS: Record<string, string[] | 'all'> = {
 const ABOUT: Record<string, string> = {
   'game/data/chips.json': 'a chip: "name" is the word on it (as short as you can, it has to fit a phone), "about" the sentence it says when pressed',
   'game/data/news.json': 'news, a warning or the steward\'s report. {nth} is "3rd"; {n} is the plain number, for languages that don\'t say it that way',
+  'game/data/rivals.json': 'a trait of somebody (one word), or somebody who is sent to sit in an office and annoy everyone, with a line about them',
+  'game/data/sharks.json': 'the rival loan sharks. "name" is a person: write it by sound, never by meaning. "about" introduces them, "calm" and "cross" are what they say to you, "why" is how two of them got on or fell out. Keep the jokes',
   'game/data/sounds.json': "Dev Mode's list: when a sound plays",
   'game/world/factions.json': 'the history of the world, told in the book in the year it happens',
 };
