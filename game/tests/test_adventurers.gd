@@ -16,6 +16,7 @@ func _init() -> void:
 	_lending()
 	_missing()
 	_borrower()
+	_famous()
 	_years()
 	done("ADVENTURERS")
 
@@ -199,6 +200,43 @@ func _borrower() -> void:
 	ok((g.adv.gone as Array).size() == int(Adventurers.rules().shops.keeps), "but only the last few")
 	_days(g, 400)
 	ok((g.adv.gone as Array).is_empty(), "for a year")
+
+
+## The ones every game knows, from Vraki Atlas.
+func _famous() -> void:
+	var list: Array = Adventurers.lore().get("famous", [])
+	if list.is_empty():
+		print("  nobody famous on Vraki Atlas is approved yet")
+		return
+	var wrong: Array = []
+	for f: Dictionary in list:
+		var all := People.of(f.region)
+		if Adventurers.rank_in(all, int(f.who), int(f.year)) < 0 or str(f.says) == "":
+			wrong.append(f)
+	ok(wrong.is_empty(), "the %d famous ones are adventurers in the year they're known for %s" % [list.size(), wrong.slice(0, 3)])
+	# One of them, some years before, with an office where they live.
+	var f: Dictionary = list.filter(func(x: Dictionary) -> bool: return x.region == "sanbi")[0]
+	var g := _house("Famous")
+	var year := int(f.year) - 5
+	g.day = VrakiDate.start_of(year) + 10
+	var town := People.of(f.region).town(int(f.who), year)
+	if not g.towns.has(town):
+		Lending.new_office(g, town)
+	g.towns[town].level = 99
+	var came := {}
+	for turn in 200:
+		g.rng = int(g.rng) + 1
+		var e := Adventurers.ask(g)
+		if not e.is_empty() and int(e.who) == int(f.who) and e.region == f.region:
+			came = e
+			break
+		Adventurers.of(g).asks = []
+	ok(not came.is_empty(), "a famous one walks in where they live")
+	if came.is_empty():
+		return
+	ok(Adventurers.runs(g, came, "shark") == 0.0 and Adventurers.dies(g, came) == 0.0, "and always comes back before the year they're known for")
+	g.day = VrakiDate.start_of(int(f.year) + 1)
+	ok(Adventurers.runs(g, came, "shark") > 0.0 and Adventurers.dies(g, came) > 0.0, "but not after it")
 
 
 func _years() -> void:

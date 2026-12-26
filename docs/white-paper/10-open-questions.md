@@ -32,7 +32,7 @@ Everything that waits for Deovandski, in one list. When he answers, the answer g
 
 ## Adventurers
 
-36. **Which of the 28 famous adventurers stay, and is what they're known for right?** ([22](22-adventurers.md)) They're on Vraki Atlas as a proposal. Then: should they come to your offices more often, or cost more?
+36. **How should the famous adventurers stand out?** ([22](22-adventurers.md)) Now they come when they live near an office, 3 times in 10, and always come back until the year they're known for. They could also borrow more, or bring your house a good name. And should shopkeepers and stewards have faces too, now that the adventurers do?
 37. **Is one loan one quest?** ([22](22-adventurers.md)) They borrow, walk to it, come back and pay. A longer debt over many quests would be the other way.
 38. **Should the game keep quiet about whether somebody died or ran off?** ([22](22-adventurers.md)) It does now, until they're found.
 39. **Is it right that handing a runaway to Forway makes others think twice?** ([22](22-adventurers.md)) Half as many run in that region for five years, and the family holds it against you.

@@ -19,8 +19,11 @@ static func _show(m: Modal, all: People, p: int, way: Array) -> void:
 	var year := VrakiDate.year(int(Game.g.day))
 	Ui.empty(m.body)
 	(m.body.get_parent().get_parent() as ScrollContainer).scroll_vertical = 0
-	m.body.add_child(BorrowerCard.name_line(all, p, year, 22))
-	m.body.add_child(BorrowerCard.about_line(all, p, year))
+	var head := Ui.column([BorrowerCard.name_line(all, p, year, 22), BorrowerCard.about_line(all, p, year)], 2)
+	var face := Face.of(all, p, 96.0) if Adventurers.rank_in(all, p, mini(year, all.died(p) - 1)) >= 0 else null
+	if face != null:
+		head.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	m.body.add_child(head if face == null else Ui.row([face, head]))
 	if all.alive(p, year):
 		# i18n: {place} is a town, a village or a region
 		m.body.add_child(Ui.text(Words.say("Lives in {place}", {"place": Words.named(all.home_name(p, year))}), 13, Ui.DIM))

@@ -11,6 +11,8 @@ extends RefCounted
 const FADES := Vector2(1.4, 2.4)
 const NAMES := 0.7
 const REACH := 16.0
+## Closer than NAMES, their face walks there.
+const FACE := 30.0
 
 
 ## [[n, where on the map, color, sign or "", name, way], …]
@@ -59,6 +61,10 @@ static func draw(map: MapView, on: CanvasItem, g: Dictionary, k: float, t: float
 		else:
 			# A little hop while they walk.
 			var hop := absf(sin(t * 5.0 + w[0])) * 1.6 if not Game.paused else 0.0
+			var all_ := People.of(w[4].region) if k > NAMES and int(w[4].who) >= 0 else null
+			if all_ != null and Face.draw_on(on, all_, int(w[4].who), at - Vector2(0, 6.0 + hop), FACE, Color(w[2]), there):
+				_name(on, at + Vector2(0, 26), all_.called(int(w[4].who), VrakiDate.year(int(g.day))), Color(Color.WHITE, there))
+				continue
 			on.draw_circle(at + Vector2(0, 1), 9.0, Color(Ui.NIGHT, 0.88 * there), true, -1.0, true)
 			on.draw_arc(at + Vector2(0, 1), 8.6, 0, TAU, 24, Color(w[2], 0.9 * there), 1.5, true)
 			Glyph.paint(on, "person" if w[3] == "" else w[3], at - Vector2(0, hop - 0.5), 11.0, Color(w[2], there))
