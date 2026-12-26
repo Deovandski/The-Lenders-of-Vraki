@@ -135,3 +135,24 @@ static func events(year: int) -> Array:
 		if int(e.year) == year:
 			out.append([str(e.text), str(e.faction)])
 	return out
+
+
+## What happened, up to a year, to the factions that have ever stood in a
+## town: [{year, faction, text}, …], newest first.
+static func history(id: String, year: int) -> Array:
+	var here := {}
+	for ground: String in ["place:" + id, str(town(id).get("zone", ""))]:
+		for h: Dictionary in _by_ground().get(ground, []):
+			if not (h.years as Array).is_empty() and float(h.years[0][0]) <= year:
+				here[str(h.faction)] = true
+	var out: Array = Db.world("factions").get("events", []).filter(func(e: Dictionary) -> bool: return int(e.year) <= year and here.has(str(e.faction)))
+	out.sort_custom(func(a: Dictionary, b: Dictionary) -> bool: return int(a.year) > int(b.year) if a.year != b.year else str(a.text) < str(b.text))
+	return out
+
+
+## Whose history a line of the book is, or "": the book keeps only the line.
+static func faction_told(english: String) -> String:
+	for e: Dictionary in Db.world("factions").get("events", []):
+		if e.text == english:
+			return str(e.faction)
+	return ""

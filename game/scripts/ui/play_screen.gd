@@ -4,8 +4,10 @@ extends Control
 ## phone), the line of money on top and the pages' names at the bottom.
 
 const TABS := ["map", "town", "house", "forway", "book"]
+## The sign over a tab's name.
+const TAB_SIGNS := {"map": "pin", "town": "office", "house": "crown", "forway": "tower", "book": "book"}
 const TOP := 58.0
-const BOTTOM := 50.0
+const BOTTOM := 54.0
 const SIDE := 372.0
 
 var tab := "map"
@@ -156,12 +158,23 @@ func _make_tabs() -> void:
 	add_child(_tabs)
 	_tabs.add_theme_constant_override("separation", 2)
 	for id: String in TABS:
-		var b := Ui.button(tab_name(id), func() -> void:
+		var b := Ui.button("", func() -> void:
 			Sound.play("page")
 			show_tab(id), Ui.NIGHT)
-		b.autowrap_mode = TextServer.AUTOWRAP_OFF
 		b.size_flags_vertical = SIZE_EXPAND_FILL
+		b.tooltip_text = tab_name(id)
 		_tabs.add_child(b)
+		var sign_ := Glyph.of(TAB_SIGNS[id], 19.0)
+		var name_ := Ui.label(tab_name(id), 12, Ui.INK_LIGHT, "bold")
+		name_.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		name_.clip_text = true
+		name_.resized.connect(func() -> void: Ui.fit(name_, 12, 9))
+		var both := Ui.column([sign_, name_], 1)
+		sign_.size_flags_horizontal = SIZE_SHRINK_CENTER
+		both.mouse_filter = MOUSE_FILTER_IGNORE
+		both.alignment = BoxContainer.ALIGNMENT_CENTER
+		both.set_anchors_and_offsets_preset(PRESET_FULL_RECT)
+		b.add_child(both)
 		_buttons[id] = b
 		var dot := Control.new()
 		dot.mouse_filter = MOUSE_FILTER_IGNORE
@@ -275,7 +288,11 @@ func show_tab(id: String) -> void:
 		if p == id:
 			_pages[p].tick()
 	for b: String in _buttons:
-		Ui.paint(_buttons[b], Ui.RAISED if b == id else Ui.NIGHT, Ui.GOLD if b == id else Ui.INK_LIGHT)
+		Ui.paint(_buttons[b], Ui.RAISED if b == id else Ui.NIGHT)
+		var color := Ui.GOLD if b == id else Ui.INK_LIGHT
+		var both: Node = _buttons[b].get_child(0)
+		(both.get_child(0) as Glyph).color = color
+		(both.get_child(1) as Label).add_theme_color_override("font_color", color)
 	map.chosen = _pages.town.town if id == "town" else ""
 
 

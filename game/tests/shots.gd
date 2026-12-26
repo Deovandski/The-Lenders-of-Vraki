@@ -72,9 +72,9 @@ func _ready() -> void:
 		late = (Game.g.towns[id].shops as Array).find_custom(func(s: Dictionary) -> bool: return s.s == "late")
 		if late >= 0:
 			_main.screen.show_town(id)
-			_main.screen._pages.town._tap(late)
+			_main.screen._pages.town.press(late)
 			Lending.forgive(Game.g, id, late)
-			_main.screen._pages.town._tap((Game.g.towns[id].shops as Array).find_custom(func(s: Dictionary) -> bool: return s.s == "late"))
+			_main.screen._pages.town.press((Game.g.towns[id].shops as Array).find_custom(func(s: Dictionary) -> bool: return s.s == "late"))
 			await _shot("town-late")
 			var list := BorrowersList.open(self, id)
 			await _shot("borrowers")
@@ -115,7 +115,7 @@ func _ready() -> void:
 	settings.close()
 	var dev := DevMenu.open(_main.screen)
 	await _shot("dev")
-	for page: Array in [["dev-endings", DevMenu.endings], ["dev-houses", DevMenu.houses], ["dev-questions", DevMenu.questions], ["sounds", DevMenu.sounds]]:
+	for page: Array in [["dev-endings", DevMenu.endings], ["dev-houses", DevMenu.houses], ["dev-questions", DevMenu.questions], ["chips", DevMenu.chips], ["sounds", DevMenu.sounds]]:
 		var m: Modal = page[1].call(dev)
 		await _shot(page[0])
 		m.close()

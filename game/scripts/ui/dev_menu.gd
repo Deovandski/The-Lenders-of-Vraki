@@ -36,6 +36,7 @@ static func _fill(m: Modal) -> void:
 	m.body.add_child(Ui.button(Words.say("Endings and game overs"), func() -> void: endings(m)))
 	m.body.add_child(Ui.button(Words.say("Ready-made houses"), func() -> void: houses(m)))
 	m.body.add_child(Ui.button(Words.say("Every question"), func() -> void: questions(m)))
+	m.body.add_child(Ui.button(Words.say("See every chip"), func() -> void: chips(m)))
 	m.body.add_child(Ui.button(Words.say("Hear every sound"), func() -> void: sounds(m)))
 	_close(m)
 
@@ -189,6 +190,16 @@ static func _ask(m: Modal, kind: String, title: String) -> void:
 		pieces.append(Ui.button(Words.say("Answer it in a test house"), func() -> void:
 			_try(TestHouses.asked(kind, e.id))))
 		m.body.add_child(Ui.card(pieces))
+
+
+# ---------------------------------------------------------------- every chip
+
+## Every kind of chip, to press and read.
+static func chips(over: Node) -> Modal:
+	var m := Modal.open(over, [Ui.title(Words.say("Chips")), Ui.text(Words.say("Everything a chip can stand for. Press one to read what it says."), 14, Ui.DIM),
+		Chip.row(Db.data("chips").chips.keys().map(func(id: String) -> Chip: return Chip.make(id)))], true)
+	_close(m)
+	return m
 
 
 # ---------------------------------------------------------------- every sound
