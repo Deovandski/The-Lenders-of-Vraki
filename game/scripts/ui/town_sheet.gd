@@ -3,6 +3,10 @@ extends Sheet
 ## One town: the picture of it, what people owe, and what the office can do.
 
 signal go_to(town: String)
+## "See it on the map": the map glides into the town.
+signal on_map(town: String)
+## A number floated up from a shop: the map shows it too.
+signal popped(town: String, shop: int, text: String, color: Color)
 
 var town := ""
 var _view: TownView
@@ -45,6 +49,7 @@ func build() -> void:
 	var place := Vraki.town(town)
 	var open: bool = g.towns.has(town)
 	var head := Ui.row([Ui.title(Vraki.town_name(town), 24)])
+	head.add_child(Sign.button("map", Words.say("See it on the map"), func() -> void: on_map.emit(town)))
 	if g.towns.size() > 1 and open:
 		for step in [-1, 1]:
 			var b := Ui.button("‹" if step < 0 else "›", _tour.bind(step))
@@ -264,9 +269,22 @@ func _tap(i: int) -> void:
 func _collect(i: int) -> float:
 	var brought := float(Game.g.towns[town].shops[i].o)
 	var got := Lending.collect(Game.g, town, i)
-	if _view != null:
-		_view.pop(i, "+" + Ui.short(brought), Ui.PAPER)
+	_pop(i, "+" + Ui.short(brought), Ui.PAPER)
 	return got
+
+
+func _pop(i: int, words: String, color: Color) -> void:
+	if _view != null:
+		_view.pop(i, words, color)
+	popped.emit(town, i, words, color)
+
+
+## A shop pressed on the map. True when there's something to decide, so the
+## page has to be seen.
+func press(shop: int) -> bool:
+	_shop = -1
+	_tap(shop)
+	return _shop >= 0
 
 
 func _shop_card() -> void:
@@ -322,7 +340,7 @@ func _late_card(s: Dictionary, i: int) -> void:
 			var got := Lending.extension_price(Game.g.towns[town].shops[i], int(Game.g.day))
 			if Lending.extend(Game.g, town, i):
 				Sound.play("extend")
-				_view.pop(i, "+" + Ui.short(got) if got > 0.0 else Words.say("OK"), Ui.GOLD)
+				_pop(i, "+" + Ui.short(got) if got > 0.0 else Words.say("OK"), Ui.GOLD)
 				return ""
 			Sound.play("no")
 			return Words.say("They can't pay for another month."))))
@@ -332,7 +350,7 @@ func _late_card(s: Dictionary, i: int) -> void:
 		first.add_child(Ui.button(Words.say("Knock on the door"), func() -> void: _deal(i, func() -> String:
 			Sound.play("knock")
 			var got := Lending.knock(Game.g, town, i)
-			_view.pop(i, "+" + Ui.short(got), Ui.GOLD)
+			_pop(i, "+" + Ui.short(got), Ui.GOLD)
 			return "")))
 	pieces.append(first)
 	var second := Ui.row([], 6)
@@ -340,7 +358,7 @@ func _late_card(s: Dictionary, i: int) -> void:
 		second.add_child(Ui.button(Words.say("Take the shop"), func() -> void: _deal(i, func() -> String:
 			Sound.play("seize")
 			var got := Lending.seize(Game.g, town, i)
-			_view.pop(i, "+" + Ui.short(got), Ui.BAD)
+			_pop(i, "+" + Ui.short(got), Ui.BAD)
 			return Words.say("The shop is boarded up. The whole street saw it.")), Color("6b2f33")))
 	second.add_child(Ui.button(Words.say("Forgive it"), func() -> void: _deal(i, func() -> String:
 		Sound.play("forgive")

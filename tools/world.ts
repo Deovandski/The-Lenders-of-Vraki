@@ -13,6 +13,8 @@
 //   factions.json  who holds which ground and when, and what happened, from vraki-atlas's drafts/factions.json
 //   layouts.json   the city and village layouts, from HusbandOutWorld's content/city-views/layouts/ (Vraki Atlas makes them)
 //   backers.json   data/backers.json of this repository, unchanged
+//   towns/         each town's picture from above, for the map's closest zooms, from HusbandOutWorld's content/city-views/
+//                  (tools/town-views.ts works out where they lie; world.json's `views` says it)
 //   names.json     how each language spells the names the game shows, from HusbandOutWorld's glossaries
 //   index.json     which commits all of it came from
 import { execFileSync } from 'node:child_process';
@@ -21,12 +23,13 @@ import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
+import { townPicture, WANTED, type TownPicture } from './town-views.ts';
 
 type Point = [number, number];
 interface Zone { id: string; name: string; region: string; kind: string; economy: string[]; label: Point; shapes: Point[][] }
 interface Place { id: string; name: string; kind: string; x: number; y: number; pop?: number; ruins?: boolean }
 interface Shape { kind: string; points: Point[]; closed: boolean; from: number | null; to: number | null; width?: number }
-interface Layout { id: string; frame: { space: string; bounds: number[] }; ground: Shape[]; ways: Shape[]; walls: Shape[]; districts: Shape[]; buildings: Shape[] }
+interface Layout { id: string; frame: { space: string; bounds: number[]; on_map?: number[] }; ground: Shape[]; ways: Shape[]; walls: Shape[]; districts: Shape[]; buildings: Shape[] }
 interface Hold { faction: string; ground: string; years: Point[] }
 interface FactionEvent { faction: string; year: number | null; basis: string; text: string }
 
@@ -43,7 +46,7 @@ const value = (name: string): string | undefined => (args.includes(name) ? args[
 const git = (...words: string[]): string => execFileSync('git', words, { encoding: 'utf8' }).trim();
 const round = (n: number): number => Math.round(n * 10) / 10;
 
-interface Source { commit: string; read: (file: string) => Buffer; has: (file: string) => boolean; done: () => void }
+export interface Source { commit: string; read: (file: string) => Buffer; has: (file: string) => boolean; done: () => void }
 
 /** A repository's files: a clone on this computer, or a small clone of the newest commit with only the wanted files. One
  *  clone and not a download per file: a hundred downloads in a row made GitHub answer "429 Too Many Requests". */
@@ -99,7 +102,7 @@ function paintZones(zones: Zone[], width: number, height: number): Buffer {
 
 const shape = (s: Shape): object => ({ kind: s.kind, points: s.points.map(([x, y]) => [round(x), round(y)]), closed: s.closed, from: s.from, to: s.to, ...(s.width ? { width: s.width } : {}) });
 
-const lore = source(LORE, value('--lore'), ['/content/world-map.json', '/content/zones.json', '/content/city-views/layouts/', '/content/i18n/*/glossary.json']);
+const lore = source(LORE, value('--lore'), ['/content/world-map.json', '/content/zones.json', '/content/city-views/layouts/', ...WANTED, '/content/i18n/*/glossary.json']);
 const mapFile = lore.read('content/world-map.json'), zonesFile = lore.read('content/zones.json');
 const map = JSON.parse(mapFile.toString('utf8')) as { size: Point; scale: { km_per_px: number }; pictures: { plain: string }; places: Place[]; circles: { id: number; x: number; y: number }[]; routes: { from: string; to: string; ids: number[] }[]; economy: { id: string; name: string; color: string }[] };
 const zones = (JSON.parse(zonesFile.toString('utf8')) as { zones: Zone[] }).zones;
@@ -142,11 +145,13 @@ const world = {
   zones: zones.map((z) => ({ id: z.id, name: z.name, region: z.region, kind: z.kind, economy: z.economy, label: z.label })),
   towns, roads,
 };
-fs.writeFileSync(path.join(OUT, 'world.json'), JSON.stringify(world));
 await sharp(grid, { raw: { width: gridW, height: gridH, channels: 1 } }).png().toFile(path.join(OUT, 'zones.png'));
 await sharp(lore.read(map.pictures.plain)).flatten({ background: '#3f62a0' }).webp({ quality: 80 }).toFile(path.join(OUT, 'map.webp'));
-// Smaller copies of the picture, so the map doesn't shimmer when it's zoomed out. Godot fills in the rest of the file.
-fs.writeFileSync(path.join(OUT, 'map.webp.import'), '[remap]\n\nimporter="texture"\ntype="CompressedTexture2D"\n\n[deps]\n\nsource_file="res://world/map.webp"\n\n[params]\n\ncompress/mode=1\ncompress/lossy_quality=0.85\nmipmaps/generate=true\n');
+/** Smaller copies of a picture, so it doesn't shimmer when it's zoomed out. Godot fills in the rest of the file. */
+function smaller(file: string, params: string[]): void {
+  fs.writeFileSync(path.join(OUT, `${file}.import`), ['[remap]', '', 'importer="texture"', 'type="CompressedTexture2D"', '', '[deps]', '', `source_file="res://world/${file}"`, '', '[params]', '', ...params, 'mipmaps/generate=true', ''].join('\n'));
+}
+smaller('map.webp', ['compress/mode=1', 'compress/lossy_quality=0.85']);
 
 // The faction history, then the layouts.
 const atlas = source(ATLAS, value('--atlas'), ['/drafts/factions.json']);
@@ -173,6 +178,23 @@ for (const [i, town] of towns.entries()) {
   layouts[town.id] = { bounds: l.frame.bounds, ground: l.ground.map(shape), ways: l.ways.map(shape), walls: l.walls.map(shape), buildings: l.buildings.map(shape) };
 }
 fs.writeFileSync(path.join(OUT, 'layouts.json'), JSON.stringify(layouts));
+
+// Each town from above, for the map's closest zooms.
+const { towns: { most_borrowers: MOST } } = JSON.parse(fs.readFileSync(path.join(ROOT, 'game', 'data', 'economy.json'), 'utf8')) as { towns: { most_borrowers: number } };
+const views: Record<string, TownPicture> = {};
+const villages = towns.filter((t) => t.kind === 'village').map((t): Point => [t.x, t.y]);
+fs.mkdirSync(path.join(OUT, 'towns'));
+for (const [i, town] of towns.entries()) {
+  const l = drawn[i], view = l && townPicture(lore, town, villages, l.frame, MOST);
+  if (!view) { console.warn(`::warning::${town.id} has no picture yet: the map only shows its pin.`); continue; }
+  views[town.id] = view.place;
+  for (const [name, picture] of [[town.id, view.near], [`${town.id}-outside`, view.far]] as const) {
+    if (!picture) continue;
+    fs.writeFileSync(path.join(OUT, 'towns', `${name}.png`), picture);
+    smaller(`towns/${name}.png`, ['compress/mode=0']);
+  }
+}
+fs.writeFileSync(path.join(OUT, 'world.json'), JSON.stringify({ ...world, views }));
 fs.copyFileSync(path.join(ROOT, 'data', 'backers.json'), path.join(OUT, 'backers.json'));
 
 // How each language spells those names (HusbandOutWorld's glossaries). A name that isn't in one yet can be translated with
@@ -195,4 +217,4 @@ fs.writeFileSync(path.join(OUT, 'names.json'), JSON.stringify({ all: shown, ...n
 fs.writeFileSync(path.join(OUT, 'index.json'), `${JSON.stringify({ lore: lore.commit, atlas: atlas.commit }, null, 1)}\n`);
 lore.done();
 atlas.done();
-console.log(`game/world/: HusbandOutWorld ${lore.commit.slice(0, 7)} and vraki-atlas ${atlas.commit.slice(0, 7)}: ${zones.length} zones, ${towns.length} towns, ${roads.length} roads, ${Object.keys(layouts).length} layouts, ${kept.size} factions, ${shown.length} names in ${Object.keys(names).length} other languages.`);
+console.log(`game/world/: HusbandOutWorld ${lore.commit.slice(0, 7)} and vraki-atlas ${atlas.commit.slice(0, 7)}: ${zones.length} zones, ${towns.length} towns, ${roads.length} roads, ${Object.keys(layouts).length} layouts, ${Object.keys(views).length} town pictures, ${kept.size} factions, ${shown.length} names in ${Object.keys(names).length} other languages.`);

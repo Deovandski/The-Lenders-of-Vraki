@@ -67,6 +67,16 @@ func _ready() -> void:
 	for id: String in big.slice(0, 3) + [big[-1]]:
 		_main.screen.show_town(id)
 		await _shot("town-" + id)
+	# From the whole world into a town, step by step, and into some of the others.
+	_main.screen.show_tab("map")
+	var home: String = big[0]
+	var here := Vector2(Vraki.town(home).x, Vraki.town(home).y)
+	for k: float in [0.0, 0.55, 0.95, 1.4]:
+		await _zoomed("zoom-%.2f" % k, func(map: MapView) -> void: map.look(here, k))
+	for id: String in [home, "gandew", "sundeath", "flatland", "sanbi-east", "cruro"]:
+		await _zoomed("zoom-in-" + id, func(map: MapView) -> void: map.fly_to(id))
+	await _zoomed("zoom-sundeath-outside", func(map: MapView) -> void: map.look(map._towns.area("sundeath").get_center(), 1.05))
+	_main.screen.map.look(here, 0.55)
 	var late := -1
 	for id: String in big:
 		late = (Game.g.towns[id].shops as Array).find_custom(func(s: Dictionary) -> bool: return s.s == "late")
@@ -141,6 +151,14 @@ func _made_up(id: String) -> void:
 		else:
 			t.add_message(item.en, item.t[0])
 	Words.show_translation(t)
+
+
+## A look at the map, once what's on it has arrived.
+func _zoomed(name_: String, look: Callable) -> void:
+	look.call(_main.screen.map)
+	for i in 70 if _dir != "" else 3:
+		await get_tree().process_frame
+	await _shot(name_)
 
 
 ## smoke.gd's own checks.

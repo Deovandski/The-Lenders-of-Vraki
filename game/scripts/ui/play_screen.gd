@@ -15,6 +15,7 @@ var _panel := PanelContainer.new()
 var _tabs := HBoxContainer.new()
 var _top := PanelContainer.new()
 var _over_map := HBoxContainer.new()
+var _zoom := VBoxContainer.new()
 var _ticker := Label.new()
 var _collect: Button
 var _buttons := {}
@@ -31,10 +32,13 @@ func _ready() -> void:
 	map.picked.connect(func(id: String) -> void:
 		Sound.play("page")
 		show_town(id))
+	map.shop_picked.connect(_press_shop)
+	map.chosen_shop = func() -> int: return _pages.town._shop
 	_panel.add_theme_stylebox_override("panel", Ui.box(Ui.ROOM, 0, Ui.EDGE, 0, 12))
 	add_child(_panel)
 	_make_pages()
 	_make_over_map()
+	_make_zoom()
 	_make_top()
 	_make_tabs()
 	resized.connect(_fit)
@@ -71,6 +75,12 @@ static func tab_name(id: String) -> String:
 func _make_pages() -> void:
 	var town := TownSheet.new()
 	town.go_to.connect(show_town)
+	town.popped.connect(map.pop)
+	town.on_map.connect(func(id: String) -> void:
+		Sound.play("page")
+		if not _wide:
+			show_tab("map")
+		map.fly_to(id))
 	var house := HouseSheet.new()
 	house.open_medals.connect(func() -> void: Menus.medals(self))
 	for p: Array in [["town", town], ["house", house], ["forway", ForwaySheet.new()], ["book", BookSheet.new()]]:
@@ -224,6 +234,24 @@ func _make_over_map() -> void:
 			_ticker.text = News.words(news[-1]))
 
 
+func _make_zoom() -> void:
+	add_child(_zoom)
+	_zoom.add_theme_constant_override("separation", 6)
+	for closer: bool in [true, false]:
+		_zoom.add_child(Sign.button("closer" if closer else "further", Words.say("Closer") if closer else Words.say("Further away"), func() -> void: map.step(closer), Color(Ui.NIGHT, 0.85)))
+
+
+## A shop pressed on the map itself: lend and collect right there, and open
+## the town's page only when there's something to decide.
+func _press_shop(id: String, shop: int) -> void:
+	_pages.town.show_town(id)
+	var decide: bool = _pages.town.press(shop)
+	if decide:
+		(_panel.get_node("town") as ScrollContainer).scroll_vertical = 0
+	if decide or _wide:
+		show_tab("town")
+
+
 func _collect_everywhere() -> void:
 	var before := float(Game.g.money)
 	Game.act(func() -> void:
@@ -259,6 +287,7 @@ func _fit() -> void:
 		Ui.put(_tabs, Vector2(0, size.y - BOTTOM), Vector2(size.x, BOTTOM))
 	Ui.put(_ticker, Vector2(map.position.x, map.position.y + map.size.y - 26), Vector2(map.size.x, 26))
 	Ui.put(_over_map, Vector2(map.position.x + 8, _ticker.position.y - Ui.TAP - 8), Vector2(map.size.x - 16, Ui.TAP))
+	Ui.put(_zoom, Vector2(map.position.x + map.size.x - Ui.TAP - 8, _over_map.position.y - Ui.TAP * 2 - 14), Vector2(Ui.TAP, Ui.TAP * 2 + 6))
 
 
 func show_tab(id: String) -> void:
@@ -269,6 +298,7 @@ func show_tab(id: String) -> void:
 	_panel.visible = _wide or id != "map"
 	_over_map.visible = _wide or id == "map"
 	_ticker.visible = _over_map.visible
+	_zoom.visible = _over_map.visible
 	for p: String in _pages:
 		var page: Control = _panel.get_node(p)
 		page.visible = p == id

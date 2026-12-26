@@ -7,6 +7,7 @@ extends Control
 signal tapped(shop: int)
 
 const NEVER_SHOWN := -1
+const POP_TIME := 1.3
 
 var town := ""
 var chosen := NEVER_SHOWN
@@ -88,7 +89,7 @@ func _process(delta: float) -> void:
 	_t += delta
 	for p: Dictionary in _pops:
 		p.t += delta
-	_pops = _pops.filter(func(p: Dictionary) -> bool: return p.t < 1.3)
+	_pops = _pops.filter(func(p: Dictionary) -> bool: return p.t < POP_TIME)
 	_shops.queue_redraw()
 
 
@@ -189,56 +190,60 @@ func _draw_shops() -> void:
 		elif i - 1 >= (t.shops as Array).size():
 			ShopArt.lot(_shops, at)
 		else:
-			ShopArt.shop(_shops, at, _floors(t, i - 1), worn, t.shops[i - 1].s, p, i + town.hash() % 7)
+			ShopArt.shop(_shops, at, floors(t, i - 1), worn, t.shops[i - 1].s, p, i + town.hash() % 7)
 	for i: int in order:
 		if i > 0 and i - 1 < (t.shops as Array).size():
-			_bubble(_plan.spots[i], t, i - 1)
-	for q: Dictionary in _pops:
-		var f := Ui.font("bold")
-		var w := f.get_string_size(q.text, HORIZONTAL_ALIGNMENT_LEFT, -1, 17).x
-		var at: Vector2 = q.at + Vector2(-w / 2.0, -28.0 * ease(q.t / 1.3, 0.4))
-		var fade := clampf((1.3 - q.t) * 2.5, 0.0, 1.0)
-		_shops.draw_string_outline(f, at, q.text, HORIZONTAL_ALIGNMENT_LEFT, -1, 17, 6, Color(Ui.NIGHT, fade))
-		_shops.draw_string(f, at, q.text, HORIZONTAL_ALIGNMENT_LEFT, -1, 17, Color(q.color, fade))
+			bubble(_shops, _plan.spots[i] + Vector2(0, -36.0 - 12.0 * (floors(t, i - 1) - 1)), t.shops[i - 1], i - 1, _t)
+	draw_pops(_shops, _pops)
 
 
 ## Shops grow with the town's trust, one after another.
-static func _floors(t: Dictionary, i: int) -> int:
+static func floors(t: Dictionary, i: int) -> int:
 	return clampi(1 + int(float(t.loyalty) * 2.4 + (i * 7 % 10) / 10.0 - float(t.strain) / 25.0), 1, 3)
 
 
-## What a shop wants, over its roof.
-func _bubble(spot: Vector2, t: Dictionary, i: int) -> void:
-	var s: Dictionary = t.shops[i]
+## What a shop wants, over its roof. The world map draws the same ones
+## (scripts/map/town_layer.gd).
+static func bubble(on: CanvasItem, at: Vector2, s: Dictionary, i: int, time: float) -> void:
 	var day := int(Game.g.day)
-	var at := spot + Vector2(0, -36.0 - 12.0 * (_floors(t, i) - 1))
 	match str(s.s):
 		"idle":
-			_shops.draw_circle(at, 9.0, Color(Ui.NIGHT, 0.55), true, -1.0, true)
-			_shops.draw_line(at - Vector2(4, 0), at + Vector2(4, 0), Color(1, 1, 1, 0.9), 2.0, true)
-			_shops.draw_line(at - Vector2(0, 4), at + Vector2(0, 4), Color(1, 1, 1, 0.9), 2.0, true)
+			on.draw_circle(at, 9.0, Color(Ui.NIGHT, 0.55), true, -1.0, true)
+			on.draw_line(at - Vector2(4, 0), at + Vector2(4, 0), Color(1, 1, 1, 0.9), 2.0, true)
+			on.draw_line(at - Vector2(0, 4), at + Vector2(0, 4), Color(1, 1, 1, 0.9), 2.0, true)
 		"out":
 			var left := clampf(float(int(s.d) - day) / float(Lending.eco().loan_days), 0.0, 1.0)
-			_shops.draw_circle(at, 7.0, Color(Ui.NIGHT, 0.6), true, -1.0, true)
-			_shops.draw_arc(at, 6.0, 0, TAU, 24, Color(1, 1, 1, 0.25), 3.0, true)
-			_shops.draw_arc(at, 6.0, -PI / 2, -PI / 2 + TAU * (1.0 - left), 24, Ui.lane_color(s.t), 3.0, true)
+			on.draw_circle(at, 7.0, Color(Ui.NIGHT, 0.6), true, -1.0, true)
+			on.draw_arc(at, 6.0, 0, TAU, 24, Color(1, 1, 1, 0.25), 3.0, true)
+			on.draw_arc(at, 6.0, -PI / 2, -PI / 2 + TAU * (1.0 - left), 24, Ui.lane_color(s.t), 3.0, true)
 		"ready":
-			at.y += sin(_t * 5.0 + i) * 2.5
-			_tag(at, float(s.o), Ui.PAPER, Ui.INK)
+			at.y += sin(time * 5.0 + i) * 2.5
+			tag(on, at, float(s.o), Ui.PAPER, Ui.INK)
 		"late":
-			at.x += sin(_t * 22.0) * 1.2 if fmod(_t + i, 2.2) < 0.35 else 0.0
-			_tag(at, Lending.owed(s, day), Ui.SHARK, Color.WHITE, "!")
+			at.x += sin(time * 22.0) * 1.2 if fmod(time + i, 2.2) < 0.35 else 0.0
+			tag(on, at, Lending.owed(s, day), Ui.SHARK, Color.WHITE, "!")
 		"rival":
-			_shops.draw_line(at + Vector2(0, 10), at + Vector2(0, -8), Color("3a2a44"), 2.0, true)
-			_shops.draw_colored_polygon(PackedVector2Array([at + Vector2(0, -8), at + Vector2(13, -4), at + Vector2(0, 1)]), Color("9a5cc0"))
+			on.draw_line(at + Vector2(0, 10), at + Vector2(0, -8), Color("3a2a44"), 2.0, true)
+			on.draw_colored_polygon(PackedVector2Array([at + Vector2(0, -8), at + Vector2(13, -4), at + Vector2(0, 1)]), Color("9a5cc0"))
 
 
-func _tag(at: Vector2, pearls: float, fill_: Color, ink: Color, mark := "") -> void:
+static func tag(on: CanvasItem, at: Vector2, pearls: float, fill_: Color, ink: Color, mark := "") -> void:
 	var f := Ui.font("bold")
 	var words := mark + Ui.short(pearls)
 	var w := f.get_string_size(words, HORIZONTAL_ALIGNMENT_LEFT, -1, 13).x
 	var box := Rect2(at.x - w / 2.0 - 13.0, at.y - 10.0, w + 24.0, 19.0)
-	_shops.draw_style_box(Ui.box(fill_, 9, Ui.NIGHT, 1, 0), box)
-	_shops.draw_colored_polygon(PackedVector2Array([Vector2(at.x - 4, box.end.y - 1), Vector2(at.x + 4, box.end.y - 1), Vector2(at.x, box.end.y + 5)]), fill_)
-	BallDot.paint(_shops, Vector2(box.position.x + 10.0, at.y - 0.5), 5.5, Balls.color(pearls))
-	_shops.draw_string(f, Vector2(box.position.x + 18.0, at.y + 4.0), words, HORIZONTAL_ALIGNMENT_LEFT, -1, 13, ink)
+	on.draw_style_box(Ui.box(fill_, 9, Ui.NIGHT, 1, 0), box)
+	on.draw_colored_polygon(PackedVector2Array([Vector2(at.x - 4, box.end.y - 1), Vector2(at.x + 4, box.end.y - 1), Vector2(at.x, box.end.y + 5)]), fill_)
+	BallDot.paint(on, Vector2(box.position.x + 10.0, at.y - 0.5), 5.5, Balls.color(pearls))
+	on.draw_string(f, Vector2(box.position.x + 18.0, at.y + 4.0), words, HORIZONTAL_ALIGNMENT_LEFT, -1, 13, ink)
+
+
+## Numbers floating up: {at, text, t (seconds so far), color}.
+static func draw_pops(on: CanvasItem, pops: Array) -> void:
+	for q: Dictionary in pops:
+		var f := Ui.font("bold")
+		var w := f.get_string_size(q.text, HORIZONTAL_ALIGNMENT_LEFT, -1, 17).x
+		var at: Vector2 = q.at + Vector2(-w / 2.0, -28.0 * ease(q.t / POP_TIME, 0.4))
+		var fade := clampf((POP_TIME - q.t) * 2.5, 0.0, 1.0)
+		on.draw_string_outline(f, at, q.text, HORIZONTAL_ALIGNMENT_LEFT, -1, 17, 6, Color(Ui.NIGHT, fade))
+		on.draw_string(f, at, q.text, HORIZONTAL_ALIGNMENT_LEFT, -1, 17, Color(q.color, fade))
