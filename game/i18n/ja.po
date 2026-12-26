@@ -16,8 +16,14 @@ msgstr "ギュットの悪い年"
 msgid "A bandit leader built Flatland into the biggest village of the oasis. His gang's descendants run it through guilds, and punish anyone who talks badly about them."
 msgstr "盗賊の頭がフラットランドをオアシス一の村に育てた。その一味の子孫がギルドを通して仕切り、悪口を言う者を罰する。"
 
+msgid "A bard who sings your rates"
+msgstr "利率を歌う吟遊詩人"
+
 msgid "A battalion closes an office for good"
 msgstr "大隊が貸付所を永久に閉める"
+
+msgid "A bet neither of them paid"
+msgstr "どちらも払わなかった賭け"
 
 msgid "A better office"
 msgstr "もっといい貸付所"
@@ -25,8 +31,17 @@ msgstr "もっといい貸付所"
 msgid "A borrower's wedding"
 msgstr "借り手の結婚式"
 
+msgid "A chest left the house for {rival}. They'll be heard a little more for some years."
+msgstr "家から{rival}のもとへ箱がひとつ運ばれた。これから数年、あの人の声は少し大きくなる。"
+
 msgid "A city representative wants to limit what a lender may ask. The vote is close, and the hallway is full of lenders."
 msgstr "ある都市の代表が、金貸しの取り分を制限したがっている。票は僅差で、廊下は金貸しでいっぱいだ。"
+
+msgid "A clerk at the palace kept a list of gifts, and your name was on every page."
+msgstr "宮殿の書記が贈り物の一覧をつけていて、どのページにもあなたの名前があった。"
+
+msgid "A clerk gone"
+msgstr "事務員が消える"
 
 msgid "A collector with a borrowed heart went berserk. There's no office there any more."
 msgstr "借り物の心臓を持つ取り立て屋が暴走した。そこにもう貸付所はない。"
@@ -37,11 +52,23 @@ msgstr "契約は、両者にとってほぼ等しい価値があるときだけ
 msgid "A council begins"
 msgstr "評議会が始まる"
 
+msgid "A court takes one gift a month. Two would look like a bribe."
+msgstr "宮廷が受け取る贈り物は月に一つ。二つでは賄賂に見える。"
+
+msgid "A cup of tea every ten years"
+msgstr "十年に一度のお茶"
+
 msgid "A cut of every crossing, with no loan needed."
 msgstr "貸付なしで、通行のたびに分け前が入る。"
 
+msgid "A day"
+msgstr "一日"
+
 msgid "A deal is a deal"
 msgstr "約束は約束"
+
+msgid "A debt of 4 Sapphires was called in, and there are three years to pay it."
+msgstr "4サファイアの借金を取り立てられた。返すまで三年ある。"
 
 msgid "A favour was called in, in the open this time."
 msgstr "貸しを返せと頼みごとが来た。今度は堂々と。"
@@ -58,11 +85,29 @@ msgstr "フォーウェイの依頼で、村の貸付所がひとつつぶされ
 msgid "A friend at the embassy"
 msgstr "大使館の友人"
 
+msgid "A friend in the right place"
+msgstr "いい場所にいい友人"
+
+msgid "A friend is gone"
+msgstr "友人が消えた"
+
+msgid "A friend of a friend is halfway a friend. A friend of an enemy isn't."
+msgstr "友人の友人は、半分友人。敵の友人はそうはいかない。"
+
+msgid "A gamble"
+msgstr "賭け"
+
 msgid "A gift for the right desk"
 msgstr "しかるべき机への贈り物"
 
 msgid "A gift for the right desk, or money to or from Forway"
 msgstr "しかるべき机への贈り物、またはフォーウェイとの金のやり取り"
+
+msgid "A good day to lend. I checked twice."
+msgstr "貸すにはいい日だ。二度確かめた。"
+
+msgid "A green line is a friendship, a broken red one a feud. The friend of a friend thinks better of you, and the friend of an enemy doesn't."
+msgstr "緑の線は友情、途切れた赤い線は不仲。友人の友人はあなたを見直し、敵の友人は見直さない。"
 
 msgid "A handful of people own most of Forway. Everything is stable, and nothing moves. This is the seed of the corrosion that comes near the 2000s."
 msgstr "一握りの人間がフォーウェイのほとんどを所有する。すべてが安定し、何も動かない。2000年代の近くに来る腐食の種がこれだ。"
@@ -73,6 +118,12 @@ msgstr "隠された結末。"
 msgid "A house in Flatland. They start buying babies out of the desert before the Flatland guilds can catch them."
 msgstr "フラットランドに館がひとつ。フラットランドのギルドに捕まる前に、砂漠から赤ん坊を買い取り始める。"
 
+msgid "A hundred adventurers within three days. Nobody has ever paid for one."
+msgstr "三日以内に冒険者百人。金を出した者はまだいない。"
+
+msgid "A kind word"
+msgstr "優しい一言"
+
 msgid "A ledger in the river"
 msgstr "川の中の帳簿"
 
@@ -82,14 +133,20 @@ msgstr "どの市にも金貸しがいる。利息はどこも同じで、人は
 msgid "A letter opens"
 msgstr "手紙が開く"
 
-msgid "A loan here is {money}."
-msgstr "ここの貸付は{money}。"
+msgid "A loan"
+msgstr "貸付一件"
 
 msgid "A loan is late"
 msgstr "貸付が延滞した"
 
 msgid "A loan is ready to collect"
 msgstr "貸付が回収できる"
+
+msgid "A month"
+msgstr "ひと月"
+
+msgid "A name to make"
+msgstr "いずれ有名"
 
 msgid "A new franchise opened its door without asking you."
 msgstr "新しいフランチャイズが、あなたに断りもなく店を開けた。"
@@ -103,14 +160,23 @@ msgstr "新しい貸付所が開く"
 msgid "A ninth section was added to the treaty: Forway now manages the goods nobody can live without. The small traders who sold them all need money, and they need it today."
 msgstr "条約に第九条が加わった。誰もがなしでは生きられない品は、これからフォーウェイが管理する。それを売っていた小さな商人たちはみな金が要る。しかも今日じゅうに。"
 
+msgid "A painter who won't leave"
+msgstr "帰らない画家"
+
 msgid "A Pharaoh of Sundeath tries them under their own law. They can't prove they are innocent."
 msgstr "サンデスのファラオが、彼ら自身の法で彼らを裁く。自分たちの無実を証明できない。"
+
+msgid "A purse came from {rival}: {money}. There was no letter with it."
+msgstr "{rival}から財布が届いた。{money}入り。手紙はなかった。"
 
 msgid "A quarter fewer borrowers miss the day for five years."
 msgstr "5年間、期日に遅れる借り手が4分の1減る。"
 
 msgid "A quarter fewer borrowers miss the day."
 msgstr "期日に遅れる借り手が4分の1減る。"
+
+msgid "A quest you post costs its notice at once. Whoever brings them back gets a share of the debt, and only then."
+msgstr "依頼を出すと、掲示料がその場でかかる。連れ帰った者は借金の一部を受け取る。払うのは成功したときだけ。"
 
 msgid "A quiet network of village markets where a fish still buys boots."
 msgstr "魚一匹で今もブーツが買える、村の市の静かなつながり。"
@@ -121,8 +187,14 @@ msgstr "クルロでの襲撃がしくじり、サンビは酒をおごるのを
 msgid "A rival bought a verdict against you. Two shops are theirs now, and they've closed them."
 msgstr "商売敵があなたに不利な判決を買った。店が2軒そいつのものになり、もう閉められている。"
 
+msgid "A rounding error"
+msgstr "端数の間違い"
+
 msgid "A rumour about the money"
 msgstr "金の噂"
+
+msgid "A rumour of a curse"
+msgstr "呪いの噂"
 
 msgid "A Sapphire for every Pearl you have"
 msgstr "持っているパールをすべてサファイアに"
@@ -139,6 +211,18 @@ msgstr "二度目の最盛期。自分たちの数えでは273人を超える。
 msgid "A share for everyone"
 msgstr "みんなに分け前"
 
+msgid "A share of all your money, at once."
+msgstr "持っている金すべての一部を、一度に。"
+
+msgid "A share of the money in the house, at once."
+msgstr "家の金の一部。その場で。"
+
+msgid "A share of what you earned last year, at once."
+msgstr "去年の稼ぎの一部。その場で。"
+
+msgid "A shop's worth"
+msgstr "店の値打ち"
+
 msgid "A small bandit group on the roads between Flatland, Sundeath and Forway, flattened by adventurers."
 msgstr "フラットランド、サンデス、フォーウェイの間の道にいた小さな盗賊団。冒険者にぺしゃんこにされた。"
 
@@ -154,11 +238,26 @@ msgstr "今は小さな儲け、それと少しの陰口。"
 msgid "A splinter group that got sick of Red Winga's BS and runs the houses itself."
 msgstr "レッドウィンガのクソみたいな話にうんざりして分かれ、自分たちで館を営む集団。"
 
+msgid "A steward does all the daily work: collecting, lending, late loans and the terms. You don't need a clerk where they work. You can still do anything yourself, and what you collect yourself has no share in it."
+msgstr "執事が毎日の仕事をすべてこなす。回収、貸付、延滞、条件。執事のいる所に事務員は要らない。自分でやってもよく、自分で回収した分は執事の取り分に入らない。"
+
+msgid "A steward for {town}"
+msgstr "{town}の執事"
+
 msgid "A super guild of women adventurers who look out for other women and children. 273 members at their peak, 50+ now."
 msgstr "ほかの女性と子どもを守る、女冒険者たちの大ギルド。最盛期は273人、今は50人以上。"
 
+msgid "A table for lenders"
+msgstr "金貸したちの食卓"
+
 msgid "A teacher in Freeish reads the treaty out loud in a market. Few people there have heard it before."
 msgstr "フリーイッシュの教師が、市で条約を声に出して読む。聞いたことのある人はほとんどいない。"
+
+msgid "A test house. It isn't kept when you close it and earns no achievements. Your own house is as you left it."
+msgstr "試しの家。閉じると残らず、実績も得られない。自分の家は離れたときのまま。"
+
+msgid "A test house. Your own is kept as it was."
+msgstr "試しの家。自分の家はそのまま残っている。"
 
 msgid "A Tolerideme brewery buys the name. Robbing people as a Beer Ball is now a trademark problem, and Forway takes those seriously."
 msgstr "トレリデメの醸造所がこの名前を買う。ビアボールズとして人を襲うのは今や商標の問題で、フォーウェイはそういうことには本気だ。"
@@ -166,14 +265,26 @@ msgstr "トレリデメの醸造所がこの名前を買う。ビアボールズ
 msgid "A traveller asks what happened to the towns you lend in. The office is very nice, the traveller says. It's the rest."
 msgstr "旅人が、あなたの貸している町に何があったのかと聞く。貸付所はとても立派だ、と旅人は言う。問題はそれ以外だ。"
 
-msgid "A usual loan"
-msgstr "ふつうの貸付"
+msgid "A truce for five years. Everybody saw it."
+msgstr "五年間の休戦。みんなが見ていた。"
+
+msgid "A village follows the steward of the nearest city in its region."
+msgstr "村は、地域で一番近い都市の執事に従う。"
+
+msgid "A village lost"
+msgstr "村を失う"
+
+msgid "A village office"
+msgstr "村の貸付所"
 
 msgid "A warning, or Forway calls the debt in"
 msgstr "警告、またはフォーウェイが借金を取り立てる"
 
 msgid "A widow brings a paper your grandfather signed. The debt was paid twice, by mistake."
 msgstr "夫を亡くした女性が、あなたの祖父が署名した紙を持ってくる。その借金は、間違って二度払われていた。"
+
+msgid "Accountant"
+msgstr "会計士"
 
 msgid "Achievement: {name}"
 msgstr "実績：{name}"
@@ -187,6 +298,12 @@ msgstr "実績：{n} / {all}"
 msgid "Active in the year Sinoi the Fisherman is set in."
 msgstr "Sinoi the Fishermanの舞台の年にも活動中。"
 
+msgid "Adventurer Hunter/Rescuer"
+msgstr "冒険者の追跡・救助"
+
+msgid "Adventurers"
+msgstr "冒険者"
+
 msgid "Adventurers at the door"
 msgstr "戸口の冒険者"
 
@@ -196,14 +313,62 @@ msgstr "蘇生費でつぶれた冒険者たちが出ていき、トタメに居
 msgid "Adventurers flatten the village, the first big win of their trade, which would explain why they still gloat about it."
 msgstr "冒険者がその村をぺしゃんこにする。冒険者稼業で初めての大勝利で、今も自慢しているのはそのせいだろう。"
 
+msgid "After all my pie. After ALL my pie."
+msgstr "あれだけパイを食べておいて。あれだけ、パイを、食べておいて。"
+
+msgid "After that"
+msgstr "そのあと"
+
+msgid "After the day"
+msgstr "期日後の返済"
+
+msgid "Aged {n}"
+msgstr "{n}歳"
+
+msgid "Aged {n}, from {town}"
+msgstr "{n}歳、{town}出身"
+
+msgid "Alistair"
+msgstr "アリステア"
+
+msgid "All"
+msgstr "すべて"
+
+msgid "All by itself"
+msgstr "ひとりでに"
+
+msgid "All correct. I checked. I'll check again."
+msgstr "すべて正しい。確かめた。もう一度確かめる。"
+
+msgid "All night, under the window, in rhyme. By morning the whole street hums the interest."
+msgstr "夜通し、窓の下で、韻を踏んで。朝には通りじゅうが利息を口ずさんでいる。"
+
 msgid "All right"
 msgstr "わかった"
+
+msgid "Almost 80 years on the road and never revived once. Forway raised its revival fees that year."
+msgstr "ほぼ80年旅をして、蘇生は一度もなし。その年、フォーウェイは蘇生の料金を上げた。"
 
 msgid "Almost every loan is repaid on time, so income while you're away is the best in the game. It jumps when the sisters arrive."
 msgstr "ほぼすべての貸付が期日どおりに返るので、留守中の収入はゲーム中で一番いい。三姉妹が来ると跳ね上がる。"
 
+msgid "ambitious"
+msgstr "野心家"
+
+msgid "Amethyst"
+msgstr "アメジスト"
+
+msgid "Amethyst adventurer"
+msgstr "アメジストの冒険者"
+
 msgid "An achievement"
 msgstr "実績"
+
+msgid "An adventurer borrows for gear, walks to a quest by the roads, a circle a day, and pays when they're back at your office."
+msgstr "冒険者は装備のために借り、道を一日に円ひとつ分歩いて依頼へ向かい、貸付所に戻ったときに払う。"
+
+msgid "An adventurer took your quest and is on the road. Look for the gold figure on the map."
+msgstr "冒険者があなたの依頼を受けて、もう道の上。地図で金色の人影を探そう。"
 
 msgid "An auditor with a small notebook"
 msgstr "小さな手帳の監査人"
@@ -214,11 +379,29 @@ msgstr "ある権威が、あなたのヒフナへの追放に署名した。こ
 msgid "An authority took its signature back. {n} left on the paper for your exile."
 msgstr "ある権威が署名を取り下げた。追放の書類に残る署名は{n}つ。"
 
+msgid "An enemy is gone"
+msgstr "敵が消えた"
+
+msgid "An heir takes over, and there's no Sapphire for the guild's book."
+msgstr "跡継ぎが継ぐが、ギルドの帳簿に払うサファイアがない。"
+
+msgid "An honest accountant"
+msgstr "正直な会計士"
+
+msgid "An office in every town that borrows, and a hundred thousand Sapphires."
+msgstr "借りる町すべてに貸付所があり、十万サファイアを持っている。"
+
 msgid "An office in {town}"
 msgstr "{town}に貸付所"
 
+msgid "An office lost"
+msgstr "貸付所を失う"
+
 msgid "An office opened in {town}."
 msgstr "{town}に貸付所が開いた。"
+
+msgid "An office opens by itself, in a village you aren't in yet."
+msgstr "まだ進出していない村に、貸付所がひとりでに開く。"
 
 msgid "An old contract"
 msgstr "古い契約書"
@@ -226,8 +409,33 @@ msgstr "古い契約書"
 msgid "An old name"
 msgstr "古い名"
 
+msgid "Anahi"
+msgstr "アナイ"
+
+msgid "And after everything I gave you. I have a list of what I gave you."
+msgstr "あれだけやったのに。何をやったか、一覧にしてあるぞ。"
+
+msgid "And the villages nearby"
+msgstr "近くの村々も"
+
+msgid "and {n} more"
+msgid_plural "and {n} more"
+msgstr[0] "ほか{n}人"
+
+msgid "Anger"
+msgstr "怒り"
+
+msgid "Angry streets"
+msgstr "怒れる通り"
+
+msgid "Ankhhor"
+msgstr "アンクホール"
+
 msgid "Another lender"
 msgstr "よその金貸し"
+
+msgid "Another lender bought this loan. The shop is theirs until then."
+msgstr "よその金貸しがこの貸付を買い取った。それまで店はあちらのもの。"
 
 msgid "Another lender's book washed up. It lists everybody who can't say no."
 msgstr "よその金貸しの帳簿が流れ着いた。断れない人が全員載っている。"
@@ -238,11 +446,47 @@ msgstr "もうひと月"
 msgid "Another page, or a card opens"
 msgstr "別のページ、またはカードが開く"
 
+msgid "Answer it in a test house"
+msgstr "試しの家で答える"
+
 msgid "Any button that has no sound of its own"
 msgstr "専用の音がないボタンすべて"
 
+msgid "Aquamarine"
+msgstr "アクアマリン"
+
+msgid "Aquamarine adventurer"
+msgstr "アクアマリンの冒険者"
+
+msgid "Archeologist Assistance"
+msgstr "考古学者の手伝い"
+
+msgid "Area Surveillance"
+msgstr "地域の見張り"
+
+msgid "Aristides"
+msgstr "アリスティデス"
+
+msgid "Artisan blacksmith"
+msgstr "鍛冶の名工"
+
+msgid "Artisan cheesemaker"
+msgstr "チーズの名工"
+
+msgid "Artisan tailor"
+msgstr "仕立ての名工"
+
 msgid "Arukia is working inside Sanbi Castle for them."
 msgstr "アルキアが彼らのためにサンビ城の中で働いている。"
+
+msgid "As agreed on page forty. You did read page forty?"
+msgstr "四十ページで合意したとおりです。四十ページ、読みましたよね？"
+
+msgid "Asks for more"
+msgstr "昇給を要求"
+
+msgid "At a council, every five years"
+msgstr "評議会で、五年ごと"
 
 msgid "At every gathering, in Paulin, there's a small question for the house. It waits here until the next one."
 msgstr "毎年パウリンの会合で、家にちょっとした問いが出る。次の会合までここで待っている。"
@@ -256,14 +500,23 @@ msgstr "最大の広がり。フォーウェイは罰金を科し、彼らは魚
 msgid "At its worst, with adventurers after its head."
 msgstr "最悪の時期。冒険者に首を狙われている。"
 
+msgid "At the gathering, every year"
+msgstr "会合で、毎年"
+
 msgid "At their peak, with one runner in three coming back."
 msgstr "最盛期。三人にひとりの運び屋が戻ってくる。"
 
 msgid "At their widest, and starting to hang the wrong people faster than the right ones."
 msgstr "縄張りは最大。そして正しい相手より間違った相手を早く吊るし始める。"
 
+msgid "Away"
+msgstr "外出中"
+
 msgid "Back"
 msgstr "戻る"
+
+msgid "Back among the living. They rest, and then take the next quest to pay you."
+msgstr "生者の世界に帰ってきた。ひと休みしたら、次の依頼を受けてあなたに返す。"
 
 msgid "Back the clerks"
 msgstr "事務員の肩を持つ"
@@ -277,6 +530,15 @@ msgstr "タイトルに戻る"
 msgid "Back to work"
 msgstr "仕事に戻る"
 
+msgid "Back to {name}"
+msgstr "{name}に戻る"
+
+msgid "Backed by {want}. Now: {have}."
+msgstr "後ろ盾が{want}。今：{have}。"
+
+msgid "Backer angry"
+msgstr "後ろ盾が立腹"
+
 msgid "Badge check"
 msgstr "身分証の検査"
 
@@ -289,17 +551,83 @@ msgstr "バガリサ・ブラザーズ"
 msgid "Bahyum Castle hits one of its biggest Furious moods, and Tolerideme goes to war with it. The oligarchy taxes alcohol to pay for the war."
 msgstr "バヒュム城が最大級の「激怒」に入り、トレリデメが戦争を始める。寡頭政治は戦費のために酒に税をかける。"
 
+msgid "Baker"
+msgstr "パン屋"
+
+msgid "Baltazar"
+msgstr "バルタザール"
+
+msgid "Bandit camps, dangerous beasts, and rescue parties for the presumed dead."
+msgstr "盗賊の野営地、危険な獣、死んだと思われる人の救助隊。"
+
+msgid "Bandit Extermination"
+msgstr "盗賊退治"
+
+msgid "Bandit Traps"
+msgstr "盗賊の罠"
+
+msgid "Bard"
+msgstr "吟遊詩人"
+
 msgid "Barter is banned. Forway fines you when it finds out."
 msgstr "物々交換は禁止だ。フォーウェイに見つかると罰金を取られる。"
+
+msgid "Battalion near"
+msgstr "大隊接近"
 
 msgid "Be counted first"
 msgstr "最初に数えてもらう"
 
+msgid "Be found out buying influence."
+msgstr "影響力を買っているのがばれる。"
+
+msgid "Beast Hunt"
+msgstr "獣狩り"
+
+msgid "Bed maker"
+msgstr "寝台職人"
+
+msgid "Before a council"
+msgstr "評議会の前"
+
+msgid "Before an heir"
+msgstr "跡継ぎの前"
+
+msgid "Before its time"
+msgstr "まだその時ではない"
+
+msgid "{before} to {after}"
+msgstr "{before} → {after}"
+
 msgid "Behind the house"
 msgstr "家の後ろ盾"
 
+msgid "Believes every excuse, and it costs you."
+msgstr "どんな言い訳も信じる。その代償はあなた持ち。"
+
+msgid "Benedita"
+msgstr "ベネジータ"
+
 msgid "Better office ({level})"
 msgstr "もっといい貸付所（{level}）"
+
+msgid "Better offices"
+msgstr "貸付所の改良"
+
+msgid "Better terms for you make them likelier to run. So does what they're like: press a word to read it."
+msgstr "あなたに得な条件ほど、逃げやすくなる。人柄も効く。言葉を押すと説明が読める。"
+
+msgid "Big house"
+msgstr "大きな家"
+
+msgid "Bigger offices"
+msgstr "貸付所の拡張"
+
+msgid "Bills"
+msgstr "請求"
+
+msgid "Blacksmith"
+msgstr "鍛冶屋"
 
 msgid "Blood"
 msgstr "ブラッド"
@@ -307,29 +635,65 @@ msgstr "ブラッド"
 msgid "Blood's hunters, who answer Forway with animal guts."
 msgstr "ブラッドの狩人たち。フォーウェイには獣のはらわたで答える。"
 
-msgid "Boarded up. Somebody else may open here {when}."
-msgstr "板が打たれている。{when}、ほかの誰かがここで店を開くかもしれない。"
+msgid "Boarded up"
+msgstr "板が打たれた"
 
 msgid "Boarded windows"
 msgstr "板を打たれた窓"
 
+msgid "Boat repairer"
+msgstr "船の修理工"
+
+msgid "Boatman"
+msgstr "船頭"
+
+msgid "Body found"
+msgstr "遺体発見"
+
 msgid "Book"
 msgstr "帳簿"
 
-msgid "Borrow {money} from Forway"
-msgstr "フォーウェイから{money}借りる"
+msgid "Borrow from Forway"
+msgstr "フォーウェイから借りる"
 
 msgid "Borrow {money} from Forway to pay Forway"
 msgstr "フォーウェイに払うため、フォーウェイから{money}借りる"
 
+msgid "Borrowed from Forway"
+msgstr "フォーウェイの金"
+
+msgid "Borrowed from six lenders for one quest and never came back. All six still have the contract."
+msgstr "一つの依頼のために六人の金貸しから借り、二度と戻らなかった。六人とも、まだ契約書を持っている。"
+
+msgid "Borrower"
+msgstr "借り手"
+
+msgid "Borrower in {town}"
+msgstr "{town}の借り手"
+
 msgid "Borrowers"
 msgstr "借り手"
+
+msgid "Borrowers in {town}"
+msgstr "{town}の借り手"
 
 msgid "Borrowers under their watch never flee, and their shops grow faster."
 msgstr "見守られている借り手は決して逃げず、店の育ちも早い。"
 
 msgid "Borrowers with no balls can repay in goods, so few ever default."
 msgstr "ボールのない借り手も品物で返せるので、踏み倒しはほとんどない。"
+
+msgid "Bought by rivals"
+msgstr "商売敵が買取"
+
+msgid "Bounty Hunting"
+msgstr "賞金稼ぎ"
+
+msgid "brave"
+msgstr "勇敢"
+
+msgid "Brewer"
+msgstr "醸造家"
 
 msgid "Brewers begin hiding barrels from the tax."
 msgstr "醸造家たちが税を逃れて樽を隠し始める。"
@@ -349,6 +713,24 @@ msgstr "ブロークン・レッドツリー"
 msgid "Broken Tip"
 msgstr "ブロークン・ティップ"
 
+msgid "Brothers and sisters"
+msgstr "きょうだい"
+
+msgid "Brought the house"
+msgstr "家への稼ぎ"
+
+msgid "Brought the house {money} in a year, and kept {kept}."
+msgstr "一年で家に{money}をもたらし、{kept}を取った。"
+
+msgid "Brought the raiders back out of Cruro when their last raid went wrong."
+msgstr "最後の襲撃が失敗したとき、襲撃者たちをクルロから連れ帰った。"
+
+msgid "Burned more Magina farms than anybody. A year later Forway began to grow it."
+msgstr "誰よりも多くのマジナ畑を焼いた。一年後、フォーウェイがそれを育て始めた。"
+
+msgid "Butcher"
+msgstr "肉屋"
+
 msgid "Buy a round and sing along"
 msgstr "一杯おごって一緒に歌う"
 
@@ -364,8 +746,23 @@ msgstr "席を買う"
 msgid "Buy their empty shops"
 msgstr "空いた店を買う"
 
+msgid "Buy them out"
+msgstr "まるごと買い取る"
+
+msgid "by 5 years"
+msgstr "5年ごと"
+
+msgid "By itself"
+msgstr "ひとりでに"
+
 msgid "by itself"
 msgstr "自動"
+
+msgid "by month"
+msgstr "月ごと"
+
+msgid "By nature"
+msgstr "性分"
 
 msgid "By now a handful of people own most of Forway, and you are one of them. Its bill still comes every five years. You take it off what it owes you, and send back the change."
 msgstr "今ではほんの一握りの人間がフォーウェイのほとんどを所有し、あなたもそのひとりだ。請求は相変わらず5年ごとに来る。向こうの借りから差し引いて、釣りを送り返す。"
@@ -373,11 +770,38 @@ msgstr "今ではほんの一握りの人間がフォーウェイのほとんど
 msgid "By now at the latest, someone has known one of their crew for about twenty years in 1039."
 msgstr "遅くともこのころ。1039年には、その一味のひとりと二十年ほどの知り合いだという者がいる。"
 
+msgid "By region"
+msgstr "地域別"
+
 msgid "By sea"
 msgstr "海から"
 
+msgid "by year"
+msgstr "年ごと"
+
 msgid "by you"
 msgstr "手動"
+
+msgid "Calming down"
+msgstr "怒りの静まり"
+
+msgid "Came back empty"
+msgstr "手ぶらで帰還"
+
+msgid "careful"
+msgstr "慎重"
+
+msgid "Cargo Protection"
+msgstr "積み荷の護衛"
+
+msgid "Carriage protection, beasts and bounties out in the wild. Often takes a Pearl along."
+msgstr "荒野での馬車の護衛、獣、賞金首。よくパールをひとり連れていく。"
+
+msgid "Carried 41 bodies back to an embassy in time for a revival, most of them to Tastyleaf."
+msgstr "蘇生に間に合うように41体の遺体を大使館へ運んだ。ほとんどはテイスティリーフへ。"
+
+msgid "Carried water into the desert when nobody could cross it, and gave it to both sides."
+msgstr "誰も渡れなかった砂漠に水を運び、両方の側に分けた。"
 
 msgid "Centuries of nothing changing make one nation under Forway sound reasonable for the first time."
 msgstr "何世紀も何も変わらないおかげで、フォーウェイのもとのひとつの国という話が、初めてもっともらしく聞こえる。"
@@ -385,11 +809,35 @@ msgstr "何世紀も何も変わらないおかげで、フォーウェイのも
 msgid "Cheap rent"
 msgstr "安い家賃"
 
+msgid "cheerful"
+msgstr "陽気"
+
+msgid "Cheesemaker"
+msgstr "チーズ職人"
+
+msgid "Child, aged {n}"
+msgstr "子ども、{n}歳"
+
+msgid "Children"
+msgstr "子ども"
+
+msgid "Chips"
+msgstr "札"
+
 msgid "Choose"
 msgstr "選ぶ"
 
 msgid "Chosen"
 msgstr "選択中"
+
+msgid "City"
+msgstr "都市"
+
+msgid "City guard"
+msgstr "衛兵"
+
+msgid "City guard captain"
+msgstr "衛兵隊長"
 
 msgid "City in the {region}"
 msgstr "{region}の都市"
@@ -397,14 +845,44 @@ msgstr "{region}の都市"
 msgid "City in the {region}, {people} people"
 msgstr "{region}の都市、人口{people}人"
 
+msgid "Clarence"
+msgstr "クラレンス"
+
+msgid "Classy courtesan"
+msgstr "上品な娼婦"
+
 msgid "Clear roads"
 msgstr "通れる道"
+
+msgid "Clerk"
+msgstr "事務員"
+
+msgid "Clerks cost"
+msgstr "事務員の費用"
 
 msgid "Clerks cost a third less, and keep less for themselves."
 msgstr "事務員が3分の1安くなり、懐に入れる分も減る。"
 
+msgid "Clerks hired"
+msgstr "雇った事務員"
+
+msgid "Clerks' wages"
+msgstr "事務員の給金"
+
+msgid "clever"
+msgstr "賢い"
+
 msgid "Close"
 msgstr "閉じる"
+
+msgid "Closed the book, and nobody made them"
+msgstr "帳簿を閉じた。誰に強いられたわけでもない"
+
+msgid "Closer"
+msgstr "近づく"
+
+msgid "cold"
+msgstr "冷たい"
 
 msgid "Collect {n}"
 msgid_plural "Collect {n}"
@@ -420,8 +898,32 @@ msgstr "手で取り立てるとずっと多く入り、あなたの噂は広ま
 msgid "Collectors with a stone never fail."
 msgstr "石を持った取り立て屋はしくじらない。"
 
+msgid "Collects, lends and chooses terms"
+msgstr "回収し、貸し、条件を選ぶ"
+
+msgid "Come outside. Bring the clerk. Bring two."
+msgstr "表へ出な。事務員も連れてきな。二人だ。"
+
+msgid "Common courtesan"
+msgstr "ふつうの娼婦"
+
 msgid "Congratulate the friend properly"
 msgstr "友人をきちんと祝う"
+
+msgid "Construction Assistance"
+msgstr "建設の手伝い"
+
+msgid "Construction manager"
+msgstr "工事の監督"
+
+msgid "Construction worker"
+msgstr "建設作業員"
+
+msgid "content"
+msgstr "足るを知る"
+
+msgid "Cook"
+msgstr "料理人"
 
 msgid "Copied"
 msgstr "コピーした"
@@ -434,6 +936,9 @@ msgstr "この文字列を別の端末にコピーして、そこで開く。ゲ
 
 msgid "Copycats also collect from your borrowers."
 msgstr "まねした連中も、あなたの借り手から取り立てる。"
+
+msgid "Cornelia"
+msgstr "コルネリア"
 
 msgid "Costs a fifth of last year's earnings. Loans are 15% bigger for five years."
 msgstr "去年の稼ぎの5分の1がかかる。5年間、貸付が15%大きくなる。"
@@ -486,14 +991,26 @@ msgstr "去年の稼ぎの20分の1がかかる。怒りが下がる。"
 msgid "Costs a twentieth of last year's earnings. Word gets around, the good kind."
 msgstr "去年の稼ぎの20分の1がかかる。噂が広まる。いいほうの噂だ。"
 
+msgid "Council"
+msgstr "評議会"
+
 msgid "Council in {time}"
 msgstr "評議会まで{time}"
+
+msgid "Courier"
+msgstr "配達人"
 
 msgid "Courtesans in Forway pool their money and their clients' secrets to stop being robbed by the houses they work for."
 msgstr "フォーウェイの娼婦たちが、働く館に搾られるのをやめるため、自分たちの金と客の秘密を持ち寄る。"
 
 msgid "Courts begin to void contracts without near equal value. Business shrinks to one rich family."
 msgstr "ほぼ等しい価値のない契約を、法廷が無効にし始める。商売は金持ち一家だけに縮む。"
+
+msgid "cowardly"
+msgstr "臆病"
+
+msgid "Cross her once and her grandchildren will know your grandchildren."
+msgstr "一度でも怒らせれば、その孫があなたの孫を覚えている。"
 
 msgid "Cruros came up from the swamp and shut two shops that owed you."
 msgstr "クルロが沼から上がってきて、あなたに借りのある店を2軒閉めた。"
@@ -504,14 +1021,26 @@ msgstr "クルロたちは決してあなたから借りず、サンビの貸付
 msgid "Cruros who charge to cross their swamp."
 msgstr "自分たちの沼を渡る者から金を取るクルロたち。"
 
+msgid "Cut down the people the Bagarisa Brothers hanged by mistake, and got some of them to an embassy in time."
+msgstr "バガリサ・ブラザーズが間違えて吊るした人々を下ろし、何人かは間に合ううちに大使館へ運んだ。"
+
+msgid "Daichi"
+msgstr "ダイチ"
+
 msgid "{date}. {nth} generation, {money}."
 msgstr "{date}。{n}代目、{money}。"
 
 msgid "Days a second. A normal game always runs at 1."
 msgstr "1秒あたりの日数。普通のゲームではいつも1。"
 
+msgid "Deadline"
+msgstr "期限"
+
 msgid "Debt"
 msgstr "借金"
+
+msgid "Debt grows"
+msgstr "借金が増す"
 
 msgid "Deep pockets"
 msgstr "深い懐"
@@ -531,11 +1060,44 @@ msgstr "デルタクロスの小道、ガニラミの遺跡、アルデメリか
 msgid "Desert guides who hold the Sunpathing Towers, then try to force the Gandew region to separate from Forway."
 msgstr "サンパシングの塔を押さえ、のちにガンデュー地域をフォーウェイから切り離そうとする砂漠の案内人たち。"
 
+msgid "Dev Mode"
+msgstr "開発者モード"
+
 msgid "Dev Mode: off"
 msgstr "開発者モード：オフ"
 
 msgid "Dev Mode: on"
 msgstr "開発者モード：オン"
+
+msgid "Didn't get the raise."
+msgstr "昇給はなかった。"
+
+msgid "Died in {year}, aged {n}"
+msgstr "{year}年没、享年{n}"
+
+msgid "Diener"
+msgstr "遺体安置係"
+
+msgid "Disappeared"
+msgstr "行方知れず"
+
+msgid "discreet"
+msgstr "口が堅い"
+
+msgid "Discreet, punctual, dull. You're nearly perfect."
+msgstr "口が堅く、時間に正確で、退屈。ほぼ完璧ね。"
+
+msgid "Dislikes your name"
+msgstr "あなたの名が嫌い"
+
+msgid "Does what you say, and what others say too."
+msgstr "あなたの言うとおりにする。ほかの人の言うとおりにも。"
+
+msgid "Doesn't last"
+msgstr "長続きしない"
+
+msgid "Doing well"
+msgstr "栄えている"
 
 msgid "Don't pay"
 msgstr "払わない"
@@ -543,23 +1105,44 @@ msgstr "払わない"
 msgid "Don't pay Forway?"
 msgstr "フォーウェイに払わない？"
 
+msgid "Dorotea"
+msgstr "ドロテア"
+
+msgid "Double or nothing! No? You're no fun, but you're honest."
+msgstr "倍か、ゼロか！やらない？つまらんが、正直だな。"
+
 msgid "Down the road"
 msgstr "道の先まで"
+
+msgid "down-to-earth"
+msgstr "地に足がついた"
 
 msgid "Dry it and read it"
 msgstr "乾かして読む"
 
+msgid "Due"
+msgstr "期日"
+
 msgid "Due at the council {when} ({real}). It's a tenth of what you earn in a kingdom, a fifth in a city and 15% in a village, and more where people are angry."
 msgstr "{when}の評議会が期日（{real}）。王国では稼ぎの10分の1、都市では5分の1、村では15%。人々が怒っているところではもっと多い。"
 
-msgid "Due {when}."
-msgstr "期日は{when}。"
+msgid "Each admires the other's hat"
+msgstr "お互いの帽子に感心している"
 
 msgid "Each house pays you steadily and never defaults."
 msgstr "どの館も安定して払い、決して踏み倒さない。"
 
+msgid "Each knock"
+msgstr "ノックごと"
+
+msgid "Each knows where the other hides"
+msgstr "お互いの隠れ場所を知っている"
+
 msgid "Each one goes berserk sooner or later, and costs you the office."
 msgstr "遅かれ早かれ全員が暴走し、貸付所をひとつ失う。"
+
+msgid "Each village"
+msgstr "村ごと"
 
 msgid "Each village you lend in adds a small bonus to all the others. Many small loans beat a few big ones."
 msgstr "貸している村ひとつごとに、ほかのすべての村に小さなボーナスがつく。小さな貸付をたくさんのほうが、大きいのを数件より強い。"
@@ -570,26 +1153,110 @@ msgstr "稼ぎ"
 msgid "Earned since the first book"
 msgstr "最初の帳簿からの稼ぎ"
 
+msgid "easily led"
+msgstr "流されやすい"
+
+msgid "Eat something, love. It's only two Pearls."
+msgstr "何かお食べ。たったの2パールだよ。"
+
+msgid "Edna"
+msgstr "エドナ"
+
+msgid "Egua rider"
+msgstr "エグア乗り"
+
+msgid "Elevator hand"
+msgstr "昇降機係"
+
+msgid "Embassy clerk"
+msgstr "大使館の事務員"
+
+msgid "Emergency"
+msgstr "緊急"
+
+msgid "Endings and game overs"
+msgstr "結末とゲームオーバー"
+
 msgid "Endlessfog smugglers in leaky boats."
 msgstr "水漏れする船に乗ったエンドレスフォグの密輸人たち。"
 
 msgid "Endlessfog's boats start selling the same goods without the tax."
 msgstr "エンドレスフォグの船が、同じ品を税抜きで売り始める。"
 
+msgid "Enemy"
+msgstr "敵"
+
 msgid "Even with every loan called back, there isn't enough for that. The name ends here."
 msgstr "すべての貸付を引き上げても、それには足りない。この名はここで終わる。"
+
+msgid "Ever"
+msgstr "これまで"
+
+msgid "Ever earned"
+msgstr "稼ぎの累計"
+
+msgid "Every day in the game is a real second. A year is a little over six minutes."
+msgstr "ゲームの一日は現実の一秒。一年は六分あまり。"
 
 msgid "Every five years Forway hands out who may sell what. A signature in the right place would help your borrowers."
 msgstr "誰が何を売ってよいか、フォーウェイが5年ごとに割り振る。しかるべきところに署名があれば、借り手の助けになる。"
 
+msgid "Every five years the clock stops: the bill is paid, and the house answers a question."
+msgstr "五年ごとに時計が止まる。請求を払い、家が問いにひとつ答える。"
+
+msgid "Every gift makes the next one more expensive, until an heir takes over."
+msgstr "贈るたびに次が高くなる。跡継ぎが継ぐまで続く。"
+
+msgid "Every head"
+msgstr "歴代の当主"
+
+msgid "Every late loan is torn up. Nobody pays it, and nobody forgets it."
+msgstr "延滞した貸付はすべて破られる。誰も払わないし、誰も忘れない。"
+
 msgid "Every loan is 15% bigger."
 msgstr "すべての貸付が15%大きくなる。"
+
+msgid "Every loan runs for thirty days, and grows every day of them."
+msgstr "貸付はどれも三十日で、その間毎日ふくらむ。"
+
+msgid "Every month"
+msgstr "毎月"
+
+msgid "Every month, what's more than this much of your earnings is stored with Forway by itself."
+msgstr "毎月、稼ぎのこの分を超えた金が、ひとりでにフォーウェイに預けられる。"
 
 msgid "Every new level brings another borrower and bigger loans."
 msgstr "段階が上がるごとに、借り手がひとり増え、貸付が大きくなる。"
 
+msgid "Every office gets a little smaller when an heir takes over."
+msgstr "跡継ぎが継ぐと、どの貸付所も少し小さくなる。"
+
+msgid "Every one of them has moods of their own. The chips under a name say where today's comes from, and old gifts and grudges fade."
+msgstr "誰にでも機嫌がある。名前の下の札が、今日の機嫌の理由を示す。昔の贈り物も恨みも薄れていく。"
+
+msgid "Every pearl is in the book, whatever happens between you."
+msgstr "二人の間に何があろうと、1パール残らず帳簿に載せる。"
+
+msgid "Every question"
+msgstr "すべての問い"
+
+msgid "Every shop that borrows from the house, and how its loan stands today."
+msgstr "家から借りる店すべてと、その貸付の今日の様子。"
+
+msgid "Every step up is ten times as much"
+msgstr "一段上がるごとに十倍"
+
+msgid "Every thirty years an heir takes over: a part of the money, a new tradition and a new backer."
+msgstr "三十年ごとに跡継ぎが継ぐ。金の一部と、新しい伝統と、新しい後ろ盾を受け取って。"
+
 msgid "Every time you say a number, the auditor writes down two."
 msgstr "あなたが数字をひとつ言うたびに、監査人はふたつ書き留める。"
+
+msgid "Every town"
+msgstr "すべての町"
+
+msgid "Every town is a dot: to the right is more debt, up is more trust, and a bigger dot has more of your money. At half, on the right edge, Forway's battalion comes."
+msgstr "点ひとつが町ひとつ。右ほど借金が多く、上ほど信用が厚く、大きいほどあなたの金が多い。半分、つまり右端に達すると、フォーウェイの大隊が来る。"
 
 msgid "Every village counts"
 msgstr "どの村も大事"
@@ -597,8 +1264,14 @@ msgstr "どの村も大事"
 msgid "Every village has balls by now. The last market is in the Ganyrami ruins."
 msgstr "今ではどの村にもボールがある。最後の市はガニラミの遺跡にある。"
 
+msgid "Every village you have an office in makes all your loans this much bigger."
+msgstr "貸付所のある村ひとつにつき、すべての貸付がこれだけ大きくなる。"
+
 msgid "Everyone at the gathering agrees that nothing happened. They discuss it for four days."
 msgstr "会合の全員が、何も起きなかったという点で一致する。それを四日間話し合う。"
+
+msgid "Everyone calls her Auntie. Nobody can say whose."
+msgstr "みんながおばさんと呼ぶ。誰のおばさんかは誰も知らない。"
 
 msgid "Everyone gets a share, so no house ever pays big. Raise a rate and they all leave."
 msgstr "みんなに分け前があるので、大きく払う館はない。利率を上げれば全員出ていく。"
@@ -606,8 +1279,26 @@ msgstr "みんなに分け前があるので、大きく払う館はない。利
 msgid "Everyone owes you"
 msgstr "みんながあなたに借りがある"
 
+msgid "Everything a chip can stand for. Press one to read what it says."
+msgstr "札が表すもののすべて。押すと説明が読める。"
+
 msgid "Everything costs one pearl more than last year, and everyone has decided it's the lenders."
 msgstr "何もかもが去年より1パール高く、みんな金貸しのせいだと決めつけている。"
+
+msgid "Everything she says is true. Read it again."
+msgstr "言うことはすべて本当。もう一度読むこと。"
+
+msgid "Everything that came in over the time shown, the most first."
+msgstr "表示期間に入ったすべて。多い順。"
+
+msgid "Everything that went out over the time shown, the most first."
+msgstr "表示期間に出たすべて。多い順。"
+
+msgid "Everything the game can ask, to read here or to answer in a test house."
+msgstr "ゲームが問うことのすべて。ここで読むことも、試しの家で答えることもできる。"
+
+msgid "Everything the house has, less what it owes: the balls in the chest, what borrowers still have of yours, and what Forway owes back, without its next bill. A gold line is a new head of the family."
+msgstr "家が持つすべてから借りを引いた額。箱のボール、借り手の手元にあるあなたの金、フォーウェイが返す分（次の請求は除く）。金の線は当主の代替わり。"
 
 msgid "Ex-adventurers angry at Forway's revival fees. After a revival, Forway takes 50% of quest profits until the debt is paid."
 msgstr "フォーウェイの蘇生費に怒る元冒険者たち。蘇生のあと、フォーウェイは借金が返るまで依頼の儲けの50%を取る。"
@@ -615,12 +1306,20 @@ msgstr "フォーウェイの蘇生費に怒る元冒険者たち。蘇生のあ
 msgid "Exile to Hifuna"
 msgstr "ヒフナへの追放"
 
-msgid "Extended {n} time."
-msgid_plural "Extended {n} times."
-msgstr[0] "延長{n}回。"
+msgid "Extra months"
+msgstr "延長した月"
+
+msgid "Extra months sold"
+msgstr "売った延長"
+
+msgid "Extra months, then over"
+msgstr "延長の上限"
 
 msgid "Factions"
 msgstr "派閥"
+
+msgid "Factions around your offices"
+msgstr "貸付所の周りの派閥"
 
 msgid "Fair"
 msgstr "良心的"
@@ -628,20 +1327,47 @@ msgstr "良心的"
 msgid "Fair loan"
 msgstr "良心的な貸付"
 
+msgid "Fair loans"
+msgstr "良心的な貸付"
+
+msgid "Fair name"
+msgstr "良心的な名"
+
 msgid "\"Fair-work and fair-pay\". The price stated is the price, and a promise is kept to the day. The three sisters transform farming around 750 to 810 A.G."
 msgstr "「公正な仕事に公正な報酬」。言った値段がその値段で、約束は一日も違えない。750〜810 A.G.ごろ、三姉妹が農業を変える。"
 
 msgid "Families with no pearls left to dive for start sinking Cruro baskets."
 msgstr "潜っても採れるパールのなくなった家々が、クルロのかごを沈め始める。"
 
+msgid "Family"
+msgstr "家族"
+
+msgid "Family name"
+msgstr "家の名"
+
+msgid "Famous"
+msgstr "有名"
+
 msgid "Famous across the four kingdoms, and honest. A fair faction for the middle centuries."
 msgstr "四王国に名をはせ、まっとうだ。中ごろの世紀の、良心的な派閥。"
+
+msgid "Farmer"
+msgstr "農夫"
 
 msgid "Fast start"
 msgstr "速い出だし"
 
 msgid "Fastwater"
 msgstr "ファストウォーター"
+
+msgid "Fauna Hunting"
+msgstr "動物狩り"
+
+msgid "Favours"
+msgstr "頼みごと"
+
+msgid "fickle"
+msgstr "気まぐれ"
 
 msgid "Fiera's Hut"
 msgstr "フィエラの小屋"
@@ -655,8 +1381,26 @@ msgstr "書類棚にしまう"
 msgid "Find the singer"
 msgstr "歌い手を探し出す"
 
+msgid "Finger cake baker"
+msgstr "フィンガーケーキ職人"
+
+msgid "Finish a rival shark."
+msgstr "商売敵の高利貸しをひとり廃業させる。"
+
+msgid "First through the door when Forway took Totame."
+msgstr "フォーウェイがトタメを落としたとき、最初に扉をくぐった。"
+
+msgid "Fish dryer"
+msgstr "干し魚職人"
+
+msgid "Fisherman"
+msgstr "漁師"
+
 msgid "Fishing Tree"
 msgstr "フィッシング・ツリー"
+
+msgid "Five dinners a week"
+msgstr "週に五回の晩餐"
 
 msgid "Five thousand pearls"
 msgstr "五千パール"
@@ -676,8 +1420,17 @@ msgstr "フォギー・ポイント"
 msgid "Folded under Hidden Soreno."
 msgstr "ヒドゥン・ソレノの傘下に入った。"
 
+msgid "FoodShare carrier"
+msgstr "分け合い飯の運び屋"
+
+msgid "For one winter nobody else lends money anywhere. The whole trade is yours, and there's nobody left to argue with. In spring a new sign goes up across the street. You almost send flowers."
+msgstr "ひと冬のあいだ、どこを探しても金を貸す者はほかにいない。商売はまるごとあなたのもので、言い争う相手ももういない。春になると、通りの向かいに新しい看板が上がる。花を贈りそうになる。"
+
 msgid "Forget about it"
 msgstr "忘れてくれ"
+
+msgid "Forgive"
+msgstr "帳消しにする"
 
 msgid "Forgive it"
 msgstr "帳消しにする"
@@ -685,11 +1438,23 @@ msgstr "帳消しにする"
 msgid "Forgive twenty loans."
 msgstr "貸付を20件帳消しにする。"
 
+msgid "Forgiven"
+msgstr "帳消し"
+
 msgid "Forgiven. People will talk about it."
 msgstr "帳消しにした。噂になるだろう。"
 
+msgid "forgiving"
+msgstr "寛大"
+
 msgid "Fork Point"
 msgstr "フォーク・ポイント"
+
+msgid "Forty cousins, one question each"
+msgstr "いとこ四十人、質問はひとりひとつ"
+
+msgid "Forway"
+msgstr "フォーウェイ"
 
 msgid "Forway agrees to pay Cruro directly, and the tribes argue about the money until the toll falls apart."
 msgstr "フォーウェイがクルロに直接払うと決め、部族たちは金のことでもめ続け、通行料は立ち消えになる。"
@@ -712,14 +1477,23 @@ msgstr "フォーウェイがまた巣穴を焼く。今度は徹底的に。コ
 msgid "Forway called the debt in"
 msgstr "フォーウェイが借金を取り立てた"
 
+msgid "Forway called the debt in, and takes nine tenths of everything you earn until it's paid."
+msgstr "フォーウェイが借金を取り立て、返し終えるまで稼ぎの十分の九を取る。"
+
 msgid "Forway calls in the debt"
 msgstr "フォーウェイが借金を取り立てる"
 
 msgid "Forway calls it in"
 msgstr "フォーウェイが取り立てに来る"
 
+msgid "Forway came by with a list, in your handwriting."
+msgstr "フォーウェイが名簿を手にやって来た。あなたの筆跡だった。"
+
 msgid "Forway can't collect from you in Blood."
 msgstr "ブラッドでは、フォーウェイはあなたから取り立てられない。"
+
+msgid "Forway can't raid your offices there."
+msgstr "フォーウェイはそこの貸付所を手入れできない。"
 
 msgid "Forway counts badges this month. Somebody at the embassy asks if you'd like to be counted last."
 msgstr "今月、フォーウェイが身分証を数える。大使館の誰かが、最後に数えてほしいかと聞いてくる。"
@@ -727,11 +1501,23 @@ msgstr "今月、フォーウェイが身分証を数える。大使館の誰か
 msgid "Forway found your cellar full of boots, fish and one goat. Barter is banned, and the fine is in balls."
 msgstr "あなたの地下室がブーツと魚とヤギ一頭でいっぱいなのを、フォーウェイが見つけた。物々交換は禁止で、罰金はボール払いだ。"
 
+msgid "Forway gave them up. If they died, it's too late for a revival. If they ran, they can still be found."
+msgstr "フォーウェイはもうあきらめた。死んでいたなら蘇生には遅すぎる。逃げたのなら、まだ見つかるかもしれない。"
+
 msgid "Forway gives up on precise killings and signs the special deal: a weaker embassy, with a room for the Lovers."
 msgstr "フォーウェイは狙いすました殺しをあきらめ、特別な取り決めに署名する。力の弱い大使館と、ラヴァーズのための一部屋だ。"
 
+msgid "Forway got a letter about {rival}. Nobody signed it, and everybody knows your handwriting."
+msgstr "フォーウェイに{rival}についての手紙が届いた。署名はないが、あなたの筆跡は誰もが知っている。"
+
+msgid "Forway has called in more than the house has. At the council, pay what there is."
+msgstr "フォーウェイの取り立ては、家の持ち金より多い。評議会で、あるだけ払おう。"
+
 msgid "Forway is paid"
 msgstr "フォーウェイに払う"
+
+msgid "Forway lists {who} as Presumed Soul Dead, and keeps the badge."
+msgstr "フォーウェイは{who}を推定魂死とし、身分証を手元に置いた。"
 
 msgid "Forway needs money, and it would rather ask you than its citizens."
 msgstr "フォーウェイは金が要る。市民に頼むより、あなたに頼みたいらしい。"
@@ -742,14 +1528,23 @@ msgstr "フォーウェイはこの貸付を目にしない。だから怒りも
 msgid "Forway offers them their old badges back with the debt erased. Most say yes."
 msgstr "フォーウェイが、借金を帳消しにして元の身分証を返すと持ちかける。ほとんどがうんと言う。"
 
+msgid "Forway owes the house more than its last bill, {want}. Now: {have}."
+msgstr "フォーウェイが家に、前回の請求{want}より多く借りている。今：{have}。"
+
 msgid "Forway owes you"
 msgstr "フォーウェイはあなたに借りがある"
+
+msgid "Forway pays {rate} a month on what you store with it, on as much as {n} years of your earnings. There is no fee and no limit, and it takes {days} days to come back."
+msgstr "フォーウェイは預けた金に月{rate}を払う。対象は稼ぎの{n}年分まで。手数料も上限もなく、戻るまでに{days}日かかる。"
 
 msgid "Forway raided the office in {town}, because people in the {region} are angry with you. Contracts over {money} are gone."
 msgstr "{region}の人々があなたに怒っているため、フォーウェイが{town}の貸付所を手入れした。{money}分の契約が消えた。"
 
 msgid "Forway raids an office"
 msgstr "フォーウェイが貸付所を手入れする"
+
+msgid "Forway raids them, and is a little kinder to you. They'll know who talked, and none of the others like a lender who does."
+msgstr "フォーウェイが手入れに入り、あなたには少し優しくなる。誰がしゃべったかは伝わり、そういう金貸しを好む者はほかにもいない。"
 
 msgid "Forway raises revival fees, and another tree sprouts, this time by Tastyleaf."
 msgstr "フォーウェイが蘇生費を上げ、別の木が芽を出す。今度はテイスティリーフのそばで。"
@@ -763,14 +1558,26 @@ msgstr "フォーウェイが薬として自らマジナを育て始める。値
 msgid "Forway stops pushing and pays hunters to be adventurers instead."
 msgstr "フォーウェイは押しつけるのをやめ、代わりに金を払って狩人を冒険者にする。"
 
+msgid "Forway takes it out of what you store with it. What's missing after that is called in, and any of it that's left after the next council finishes the house for good."
+msgstr "フォーウェイが預けた金から取る。足りない分は取り立てられ、次の評議会のあとに少しでも残っていれば、家は完全に終わる。"
+
 msgid "Forway takes nine tenths"
 msgstr "フォーウェイが十分の九を取る"
+
+msgid "Forway takes nine tenths of everything you earn until this is paid. If any is left after the next council, the house is finished."
+msgstr "これを返し終えるまで、フォーウェイが稼ぎの十分の九を取る。次の評議会のあとに少しでも残っていれば、家は終わる。"
 
 msgid "Forway takes over bread"
 msgstr "フォーウェイがパンを握る"
 
+msgid "Forway takes this much of everything you earn until it's paid back."
+msgstr "返し終えるまで、フォーウェイが稼ぎ全体からこれだけ取る。"
+
 msgid "Forway takes Totame. The rest scatter."
 msgstr "フォーウェイがトタメを取る。残りは散り散りになる。"
+
+msgid "Forway took what it was owed out of the money you store with it."
+msgstr "フォーウェイが、預けてある金から貸しの分を持っていった。"
 
 msgid "Forway treats you as a plotter, so your bill starts high and exile starts closer. They're gone by 735, barely more than one generation."
 msgstr "フォーウェイはあなたを陰謀者とみなすので、請求は高く、追放は近いところから始まる。735年には消えていて、一代より少し長いだけだ。"
@@ -793,6 +1600,9 @@ msgstr "フォーウェイの請求は支払い済みだ。"
 msgid "Forway's debt is paid. The embassies open their doors again."
 msgstr "フォーウェイの借金は返した。大使館がまた扉を開く。"
 
+msgid "Forway's loan"
+msgstr "フォーウェイの貸付"
+
 msgid "Forway's loan is paid back."
 msgstr "フォーウェイからの借入は返し終えた。"
 
@@ -805,11 +1615,23 @@ msgstr "フォーウェイの役人が大使館を設けに来る。街は抵抗
 msgid "Forway's own rate. Somebody has to collect it."
 msgstr "フォーウェイと同じ利率。誰かが回収しなければならない。"
 
+msgid "Forway's search party came back with nothing. It may be too well hidden, or there is none."
+msgstr "フォーウェイの捜索隊は何も持たずに戻った。隠し方がうますぎるのか、そもそも遺体がないのか。"
+
 msgid "Forway's tax"
 msgstr "フォーウェイの税"
 
 msgid "Fostwater"
 msgstr "フォストウォーター"
+
+msgid "Found"
+msgstr "見つかった"
+
+msgid "Found again"
+msgstr "見つかった人"
+
+msgid "Found out"
+msgstr "発覚"
 
 msgid "Four authorities signed. You walk north with what you can carry, and the badge is taken off you at the last lamp. The house has no name now, so nobody owes it anything."
 msgstr "四つの権威が署名した。持てるだけの物を持って北へ歩き、最後の灯りの下で身分証を外される。家にはもう名前がない。だから、誰も何ひとつ借りていない。"
@@ -820,6 +1642,9 @@ msgstr "四方八方"
 msgid "Four of Forway's richest families stop suing each other and start sharing agents."
 msgstr "フォーウェイで一番の金持ち四家が、訴え合うのをやめて手先を分け合い始める。"
 
+msgid "Four people share the power, and one of them counts every Pearl. Dear, but it lasts."
+msgstr "四人が権力を分け合い、一人は一パール残らず数える。高いが、長持ちする。"
+
 msgid "Four sharks at the Deltacross market find out they all own the same fisherman."
 msgstr "デルタクロスの市の高利貸し四人が、全員同じ漁師の持ち主だと気づく。"
 
@@ -829,7 +1654,7 @@ msgstr "4つそろうと、家はヒフナへ追放される。穏やかな会�
 msgid "Franchise"
 msgstr "フランチャイズ"
 
-msgid "free"
+msgid "Free"
 msgstr "無料"
 
 msgid "Freeish outskirts and a band of woods from Freeish to Forway, half-way towards Sanbi."
@@ -841,20 +1666,56 @@ msgstr "フリーイッシュ地域"
 msgid "Freeish village leaders"
 msgstr "フリーイッシュの村の長たち"
 
+msgid "Friend"
+msgstr "友人"
+
+msgid "Friendly"
+msgstr "好意的"
+
 msgid "Friends at the embassy"
 msgstr "大使館の友人たち"
+
+msgid "Friends pay well for your late loans and put in a word at Forway. Enemies take your borrowers and send people to sit in your office. You can do the same to them."
+msgstr "友人は延滞した貸付をいい値で買い、フォーウェイに口添えしてくれる。敵は借り手を奪い、貸付所に居座る者を送り込む。あなたも同じことができる。"
+
+msgid "Friends with interest"
+msgstr "利息つきの友情"
 
 msgid "From Deovandski's #HusbandOutWorld world. An early version: the numbers, the town pictures and the words are still being settled."
 msgstr "Deovandskiの#HusbandOutWorldの世界から。初期バージョンなので、数値も町の絵も文章もまだ固まっていない。"
 
+msgid "From Forway"
+msgstr "フォーウェイから"
+
+msgid "From friends"
+msgstr "友人から"
+
+msgid "From the backer"
+msgstr "後ろ盾から"
+
 msgid "From Tolerideme into Forway, and Bahyum Castle. 5 Masters and 15+ Apprentices."
 msgstr "トレリデメからフォーウェイまで、そしてバヒュム城。マスター5人、弟子15人以上。"
+
+msgid "{from} to {to}"
+msgstr "{from}～{to}"
+
+msgid "Fruit and herb dryer"
+msgstr "果物と薬草の乾燥屋"
 
 msgid "Fund the uprising"
 msgstr "蜂起の資金を出す"
 
+msgid "Further away"
+msgstr "遠ざかる"
+
 msgid "Game over"
 msgstr "ゲームオーバー"
+
+msgid "Game overs"
+msgstr "ゲームオーバー"
+
+msgid "Gandew has a new king, and the old one has no tusks. The new one owes you nothing."
+msgstr "ガンデューに新しい王が立ち、前の王には牙がない。新しい王はあなたに何の借りもない。"
 
 msgid "Gandew Region"
 msgstr "ガンデュー地域"
@@ -865,14 +1726,56 @@ msgstr "ガニラミ湾"
 msgid "Ganyrami ruins"
 msgstr "ガニラミの遺跡"
 
+msgid "General"
+msgstr "一般"
+
+msgid "generous"
+msgstr "気前がいい"
+
+msgid "Genivaldo"
+msgstr "ジェニヴァルド"
+
+msgid "Genzo"
+msgstr "ゲンゾウ"
+
+msgid "Gertrude"
+msgstr "ガートルード"
+
 msgid "Get your first loan paid back."
 msgstr "初めての貸付を返してもらう。"
+
+msgid "Gets around to it. More of your money is lost."
+msgstr "そのうちやる。失う金が増える。"
+
+msgid "Gifts"
+msgstr "贈り物"
+
+msgid "Gifts at court"
+msgstr "宮廷への贈り物"
+
+msgid "Gifts to Forway"
+msgstr "フォーウェイへ贈答"
+
+msgid "Give it"
+msgstr "認める"
 
 msgid "Give it back"
 msgstr "返す"
 
+msgid "Glassmaker"
+msgstr "ガラス職人"
+
+msgid "gloomy"
+msgstr "陰気"
+
 msgid "Go on"
 msgstr "続ける"
+
+msgid "Goes back to fair terms well before a town is in trouble."
+msgstr "町が困るずっと前に、良心的な条件へ戻す。"
+
+msgid "Goes on until Forway notices."
+msgstr "フォーウェイに気づかれるまで続ける。"
 
 msgid "Gone as a faction. The grudge stays."
 msgstr "派閥としては消えた。恨みは残る。"
@@ -880,11 +1783,38 @@ msgstr "派閥としては消えた。恨みは残る。"
 msgid "Gone. The last of them become fishermen."
 msgstr "消えた。最後の者たちは漁師になる。"
 
+msgid "Good news"
+msgstr "いい知らせ"
+
 msgid "Good paper"
 msgstr "いい紙"
 
+msgid "Good with money. If some is missing, you won't hear it from them."
+msgstr "金の扱いはうまい。足りなくても、本人からは聞けない。"
+
+msgid "gossip"
+msgstr "噂好き"
+
+msgid "Got the raise."
+msgstr "昇給を勝ち取った。"
+
+msgid "Got the women's guilds to sit at one table again. They argued about the name for ten years."
+msgstr "女性のギルドをもう一度同じ卓につかせた。名前のことで十年もめた。"
+
+msgid "Grandchildren"
+msgstr "孫"
+
+msgid "Grandparents"
+msgstr "祖父母"
+
+msgid "greedy"
+msgstr "欲深い"
+
 msgid "Growing, peaceful, and ignored. It fails for now."
 msgstr "育っていて、平和で、相手にされない。今のところは失敗だ。"
+
+msgid "Guarded the crews who built the lighthouses, and turned down every bribe from the Wet Bottoms."
+msgstr "灯台を建てる作業隊を守り、ウェットボトムズの賄賂をすべて断った。"
 
 msgid "Guards on the desert road end the open hunting of Wozefaries. It carries on quietly through the Sand Sea guild."
 msgstr "砂漠の道の番兵が、ウォゼファリエスの公然の狩りを終わらせる。砂の海のギルドを通して、ひそかに続く。"
@@ -895,6 +1825,12 @@ msgstr "金で買う有罪"
 msgid "Guilty when late"
 msgstr "遅れたら有罪"
 
+msgid "gullible"
+msgstr "だまされやすい"
+
+msgid "Ha! I like you! Don't be late!"
+msgstr "はっ！気に入った！遅れるなよ！"
+
 msgid "Half the bandits alive say they are Beer Balls. Forway is still counting."
 msgstr "生きている盗賊の半分がビアボールズを名乗る。フォーウェイはまだ数えている。"
 
@@ -904,8 +1840,32 @@ msgstr "帳簿を渡す"
 msgid "Hand the house to an heir."
 msgstr "家を跡継ぎに渡す。"
 
+msgid "Hand to Forway"
+msgstr "フォーウェイに引き渡す"
+
+msgid "Hard to win over"
+msgstr "なびきにくい"
+
+msgid "Hardly ever makes a mistake with your money."
+msgstr "あなたの金で間違えることはめったにない。"
+
+msgid "hardworking"
+msgstr "働き者"
+
 msgid "Harry is summoned. This is the present of the novels."
 msgstr "ハリーが召喚される。小説の「今」はここだ。"
+
+msgid "Has enough, and asks for less."
+msgstr "足りていて、多くを求めない。"
+
+msgid "Has taken more Pearls along on a first quest than anybody."
+msgstr "初めての依頼に連れていったパールの数は、誰よりも多い。"
+
+msgid "Has {money} ready for you"
+msgstr "{money}を用意して待っている"
+
+msgid "Have 50 influence in Forway and all four kingdoms at once."
+msgstr "フォーウェイと四つの王国すべてで、同時に影響力50を持つ。"
 
 msgid "Have an office in every region."
 msgstr "すべての地域に貸付所を持つ。"
@@ -916,14 +1876,89 @@ msgstr "借り手のいるすべての町に貸付所を持つ。"
 msgid "Have five offices."
 msgstr "貸付所を5つ持つ。"
 
+msgid "Have three rival sharks for friends at once."
+msgstr "商売敵の高利貸し三人と同時に友人になる。"
+
 msgid "Have three signatures for your exile, and get one taken back."
 msgstr "追放の署名が3つそろい、ひとつ取り下げてもらう。"
 
 msgid "Have twenty offices."
 msgstr "貸付所を20持つ。"
 
+msgid "He agrees with whoever spoke last. Speak last."
+msgstr "最後に話した人に賛成する。話すなら最後に。"
+
+msgid "He asks the sand about every loan. The sand always wants more interest."
+msgstr "どの貸付も砂に尋ねる。砂はいつも、もっと利息をほしがる。"
+
+msgid "He bet his shop on a race. He won, so now it's worse."
+msgstr "競走に店を賭けた。勝ってしまったので、もっとひどくなった。"
+
+msgid "He bit her clerk"
+msgstr "事務員に噛みついた"
+
+msgid "He closes at noon. He has everything he wants, and it annoys people."
+msgstr "昼には店じまい。ほしいものは全部あり、それが人を苛立たせる。"
+
+msgid "He counts it, his wife counts it, and then he counts his wife's counting."
+msgstr "自分が数え、妻が数え、それから妻の数え方を数える。"
+
+msgid "He dreams, she files it"
+msgstr "片方が夢を見て、片方が綴じる"
+
+msgid "He fell asleep while she spoke"
+msgstr "話の途中で眠った"
+
+msgid "He gives you a gift first. Then you owe him for the gift."
+msgstr "まず贈り物をくれる。すると、贈り物の借りができる。"
+
+msgid "He has a clerk for lending, a clerk for collecting and a clerk for the stairs."
+msgstr "貸す事務員、回収する事務員、階段を上がる事務員がいる。"
+
+msgid "He has never lost a bet. The people who say otherwise have moved away."
+msgstr "賭けに負けたことがない。違うと言う人は、みんな引っ越した。"
+
+msgid "He kept him waiting until lunch"
+msgstr "昼まで待たせた"
+
+msgid "He laughed at the portrait"
+msgstr "肖像画を笑った"
+
+msgid "He left without paying for the pie"
+msgstr "パイ代を払わずに帰った"
+
+msgid "He lent money to a landslide once. It paid back."
+msgstr "昔、山崩れに金を貸した。ちゃんと返ってきた。"
+
+msgid "He looks asleep. That's how he heard about your bill."
+msgstr "眠っているように見える。あなたの請求のことも、そうやって聞いた。"
+
+msgid "He put his feet on her table"
+msgstr "テーブルに足をのせた"
+
+msgid "He said she was right"
+msgstr "あなたが正しい、と言った"
+
+msgid "He sent her flowers with an invoice"
+msgstr "花に請求書をつけて贈った"
+
+msgid "He signed, then he moved"
+msgstr "署名して、引っ越した"
+
+msgid "He slams the door, then comes back in to laugh about it."
+msgstr "ドアを叩きつけて出ていき、また入ってきてそれを笑う。"
+
+msgid "He smiled once, at a foreclosure. People still talk about it."
+msgstr "一度だけ笑った。差し押さえのときに。今でも語り草だ。"
+
+msgid "Head of the house"
+msgstr "当主"
+
 msgid "Heads of the house"
 msgstr "歴代当主"
+
+msgid "Healer"
+msgstr "癒し手"
 
 msgid "Hear every sound"
 msgstr "すべての音を聞く"
@@ -931,8 +1966,17 @@ msgstr "すべての音を聞く"
 msgid "Heavy in Forway and Flatland, medium in Freeish and Deltacross, some in most other cities, none in Gandew, Fuhrair, Cruro or Ganyrami."
 msgstr "フォーウェイとフラットランドに多く、フリーイッシュとデルタクロスに中くらい、ほかのほとんどの都市に少し。ガンデュー、フライア、クルロ、ガニラミにはいない。"
 
+msgid "Heir gets whole"
+msgstr "丸ごと跡継ぎへ"
+
 msgid "Help them apply"
 msgstr "申請を手伝う"
+
+msgid "Helped to burn out the first den of the Blue Wozens, and had to go back before the year was over."
+msgstr "ブルーウォゼンズの最初の巣を焼き払うのを手伝い、その年が終わる前にまた行くはめになった。"
+
+msgid "Helpers"
+msgstr "手伝い"
 
 msgid "Hidden"
 msgstr "非公開"
@@ -940,8 +1984,23 @@ msgstr "非公開"
 msgid "Hidden Soreno has gone too respectable to keep bandits on the books. The old guilds take Flatland back."
 msgstr "ヒドゥン・ソレノは上品になりすぎて、盗賊を帳簿に置いておけない。古いギルドがフラットランドを取り戻す。"
 
+msgid "High"
+msgstr "高い"
+
+msgid "Hire"
+msgstr "雇う"
+
 msgid "Hire a clerk"
 msgstr "事務員を雇う"
+
+msgid "Hire a steward"
+msgstr "執事を雇う"
+
+msgid "His portrait hangs in his own office. It's the only thing there that's paid for."
+msgstr "自分の事務所に自分の肖像画。そこで支払いが済んでいるのはそれだけ。"
+
+msgid "History"
+msgstr "歴史"
 
 msgid "Hold a hundred Sapphires."
 msgstr "サファイアを100持つ。"
@@ -951,6 +2010,15 @@ msgstr "サファイアを1つ持つ。"
 
 msgid "Hold ten thousand Sapphires."
 msgstr "サファイアを10,000持つ。"
+
+msgid "Home ground"
+msgstr "地元"
+
+msgid "honest"
+msgstr "正直"
+
+msgid "Honey gatherer"
+msgstr "蜂蜜採り"
 
 msgid "House"
 msgstr "家"
@@ -967,23 +2035,281 @@ msgstr "{house}, {date}"
 msgid "{house}, {date}. It can't be brought back."
 msgstr "{house}、{date}。元には戻せない。"
 
+msgid "How angry each region is, from 0 to 100. Raids may come from {raids} on, and at {exile} a region signs for your exile."
+msgstr "地域ごとの怒り、0から100まで。{raids}から手入れがあるかもしれず、{exile}で地域が追放に署名する。"
+
 msgid "How angry people are"
 msgstr "人々の怒り"
+
+msgid "How angry people get when you take a shop."
+msgstr "店を取り上げたとき、人々がどれだけ怒るか。"
+
+msgid "How angry people in a region are, from 0 to 100. It makes Forway's bill bigger. When it's high, raids come, and then signatures for your exile."
+msgstr "地域の人々の怒り、0から100まで。フォーウェイの請求が増える。高くなると手入れが来て、やがて追放の署名が集まる。"
+
+msgid "How dangerous the way is, from bandits and beasts, and how likely they are to die on it."
+msgstr "盗賊や獣で道がどれだけ危ないか、そして道中で死ぬ見込み。"
+
+msgid "How deep the town is in debt, as a share of what it earns. At half, Forway sends a battalion and your office is gone. It falls by itself, and faster on fair terms."
+msgstr "町の借金の深さ。稼ぎに対する割合。半分に達すると、フォーウェイが大隊を送り、貸付所は消える。ひとりでに下がり、良心的な条件ならもっと早い。"
+
+msgid "How deep your towns are in debt, on average, as a share of what they earn. A town at half is lost."
+msgstr "町の借金の深さの平均。稼ぎに対する割合。半分に達した町は失われる。"
+
+msgid "How far the nearest of your offices is. The further it is, the more it costs to open here."
+msgstr "一番近い貸付所までの距離。遠いほど、ここで開くのに金がかかる。"
+
+msgid "How fast ire fades by itself."
+msgstr "怒りがひとりでに静まる速さ。"
+
+msgid "How fast towns come to trust you."
+msgstr "町があなたを信用するまでの速さ。"
+
+msgid "How fast towns sink into debt."
+msgstr "町が借金に沈む速さ。"
+
+msgid "How it works"
+msgstr "しくみ"
+
+msgid "How lending works"
+msgstr "貸付のしくみ"
+
+msgid "How likely they are to find out who sent it. Then they remember it for eight years."
+msgstr "誰が送ったか突き止められる見込み。ばれれば八年覚えている。"
+
+msgid "How long they wait for your answer, before they ask somebody else."
+msgstr "あなたの返事をどれだけ待つか。過ぎればよそへ頼みに行く。"
+
+msgid "How many adventurers have your money, and how many you can keep an eye on. More offices, more adventurers."
+msgstr "あなたの金を持っている冒険者の数と、目が届く人数。貸付所が増えれば冒険者も増える。"
+
+msgid "How many borrowers in a hundred pay on time here, on these terms."
+msgstr "この条件で、ここの借り手百人のうち何人が期日に返すか。"
+
+msgid "How many days until they're back at your office: a day for every circle of the road, and the quest itself."
+msgstr "貸付所に戻るまでの日数。道の円ひとつにつき一日と、依頼そのものの日数。"
+
+msgid "How many fewer raids there are, in every region."
+msgstr "すべての地域で、手入れがどれだけ減るか。"
+
+msgid "How many late borrowers leave town with the money."
+msgstr "延滞した借り手のうち、金ごと町を出る数。"
+
+msgid "How many loans they've paid back. Each one makes them less likely to run."
+msgstr "これまでに返した貸付の数。返すたびに逃げにくくなる。"
+
+msgid "How many more, or fewer, borrowers miss the day."
+msgstr "期日を守らない借り手が、どれだけ増えるか減るか。"
+
+msgid "How many of the same family have run this city for you, one after another."
+msgstr "同じ一家の何人が、続けてこの都市を任されてきたか。"
+
+msgid "How many people borrow from this office, and how many the town has. Every new level brings another one."
+msgstr "この貸付所の借り手の数と、町にいる借り手の数。レベルが上がるたびにひとり増える。"
+
+msgid "How many people could borrow from the house."
+msgstr "家から借りられた人の数。"
+
+msgid "How many people live here."
+msgstr "ここに住んでいる人の数。"
+
+msgid "How many times bigger your loans are because of the family's name. It grows with every heir."
+msgstr "家の名のおかげで、貸付が何倍になっているか。跡継ぎのたびに増える。"
+
+msgid "How many times this borrower has bought another month."
+msgstr "この借り手がもうひと月を買った回数。"
+
+msgid "How many towns Forway closed to you there. They all open again."
+msgstr "フォーウェイがそこであなたに閉ざした町の数。すべてまた開く。"
+
+msgid "How many towns the house had an office in. A gold line is a new head of the family."
+msgstr "貸付所のあった町の数。金の線は当主の代替わり。"
+
+msgid "How many towns they run: the city, and the villages near it."
+msgstr "受け持つ町の数。その都市と、近くの村々。"
+
+msgid "How many towns you have an office in."
+msgstr "貸付所を構えている町の数。"
+
+msgid "How much a loan grows every day."
+msgstr "貸付が一日にふくらむ割合。"
+
+msgid "How much bigger, or smaller, every loan is."
+msgstr "すべての貸付が、どれだけ大きくなるか小さくなるか。"
+
+msgid "How much bigger, or smaller, Forway's bill is."
+msgstr "フォーウェイの請求が、どれだけ増えるか減るか。"
+
+msgid "How much bigger, or smaller, Forway's next bill gets."
+msgstr "フォーウェイの次の請求が、どれだけ増えるか減るか。"
+
+msgid "How much money the house has."
+msgstr "家が持っている金。"
+
+msgid "How much more a shop is worth when you take it."
+msgstr "取り上げた店の値打ちがどれだけ上がるか。"
+
+msgid "How much more of the debt one knock on the door brings in."
+msgstr "ドアを一度叩くと、借金をどれだけ多く取り立てられるか。"
+
+msgid "How much more the family name is worth to the next heir."
+msgstr "家の名が次の跡継ぎにとってどれだけ値打ちを増すか。"
+
+msgid "How much more, or less, a knock on the door brings in."
+msgstr "ドアを叩いて取れる額が、どれだけ増えるか減るか。"
+
+msgid "How much more, or less, of the money the next heir keeps."
+msgstr "次の跡継ぎに残る金が、どれだけ増えるか減るか。"
+
+msgid "How much more, or less, people are angered by what you do."
+msgstr "あなたのすることに人々がどれだけ腹を立てるか。"
+
+msgid "How much more, or less, you earn while the game is closed."
+msgstr "ゲームを閉じている間の稼ぎが、どれだけ増えるか減るか。"
+
+msgid "How much of the money the heir gets."
+msgstr "跡継ぎが受け取る金の割合。"
+
+msgid "How much of what you earn here Forway puts on its bill."
+msgstr "ここでの稼ぎのうち、フォーウェイが請求に載せる割合。"
+
+msgid "How much of what's lent out is late. The higher it is, the more of it you may never see again."
+msgstr "貸した金のうち延滞している割合。高いほど、二度と戻らないかもしれない金が多い。"
+
+msgid "How much people trust the house, on average over your towns."
+msgstr "人々が家をどれだけ信用しているか。町の平均。"
+
+msgid "How much say the house has with Forway and at each court, from 0 to 100."
+msgstr "フォーウェイとそれぞれの宮廷で、家の発言力がどれだけあるか、0から100まで。"
+
+msgid "How much the town trusts you, from fair loans. The more it does, the more people borrow."
+msgstr "町があなたをどれだけ信用しているか。良心的な貸付で増える。厚いほど借り手が増える。"
+
+msgid "How much weaker it makes them. The same joke twice in ten years works half as well."
+msgstr "どれだけ弱らせるか。十年のうちに同じ冗談を二度やると、効き目は半分。"
+
+msgid "How much you have to say in Forway and in the kingdoms. An heir keeps a part of it: the court knew the parent."
+msgstr "フォーウェイと各王国で、どれだけ発言力があるか。跡継ぎは一部を引き継ぐ。宮廷は親を知っていたから。"
+
+msgid "How rivals work"
+msgstr "商売敵のしくみ"
+
+msgid "How storing works"
+msgstr "預け金のしくみ"
+
+msgid "How strong they are this year, out of 3. The stronger, the more towns they lend in."
+msgstr "今年の勢い、3が最高。勢いがあるほど、多くの町で貸している。"
+
+msgid "How the bill works"
+msgstr "請求のしくみ"
+
+msgid "How they get on with the others"
+msgstr "ほかの人との仲"
+
+msgid "Huifang"
+msgstr "フイファン"
+
+msgid "humble"
+msgstr "謙虚"
+
+msgid "Hunter"
+msgstr "狩人"
 
 msgid "{h} h {min} min"
 msgstr "{h}時間{min}分"
 
+msgid "I bite. Ask the last one."
+msgstr "わしは噛むぞ。前のやつに聞いてみな。"
+
+msgid "I buried the matter. I know exactly where."
+msgstr "あの件は埋めた。どこに埋めたかは、はっきり覚えている。"
+
+msgid "I can wait. Can you?"
+msgstr "私は待てる。あなたは？"
+
+msgid "I dreamed of your office. It was on fire. It was a good dream."
+msgstr "おまえの貸付所の夢を見た。燃えていた。いい夢だった。"
+
+msgid "I expected this. I expect most things."
+msgstr "こうなると思っていたわ。たいていのことは思っているの。"
+
+msgid "I hear nothing, dear. I hear it very well."
+msgstr "なんにも聞こえないよ、あんた。とってもよく聞こえるよ。"
+
+msgid "I keep a list. It has one page. You're on both sides of it."
+msgstr "名簿をつけてる。一ページだけだ。表も裏もあんただ。"
+
+msgid "I know something about you. I know several things."
+msgstr "あんたのこと、ひとつ知ってるよ。いくつも知ってるよ。"
+
+msgid "I said no in the spring. It's still no."
+msgstr "春にだめだと言った。今もだめよ。"
+
+msgid "I said nothing. You should worry about that."
+msgstr "私は何も言っていません。そこを心配なさい。"
+
+msgid "I told everyone. I'd have told you, but you were the story."
+msgstr "みんなに話しちゃった。あなたにも話したかったけど、あなたの話だったから。"
+
 msgid "I understand"
 msgstr "了解"
+
+msgid "I was never here, and it was a pleasure."
+msgstr "私はここに来ていない。楽しかったわ。"
+
+msgid "I'd ruin you myself, but it's such a long walk."
+msgstr "自分であなたを潰したいところだが、なにしろ歩くと遠くてね。"
+
+msgid "I'd say it to your face, but I've already gone home."
+msgstr "面と向かって言いたいけれど、もう家に帰ったの。"
+
+msgid "I'll bet you're gone by spring. I've put money on it."
+msgstr "春までにいなくなるほうに賭ける。もう金は置いてきた。"
 
 msgid "I'll do it"
 msgstr "自分でやる"
 
+msgid "I'll have your office. I've already picked the curtains."
+msgstr "あなたの貸付所はもらう。カーテンはもう選んだわ。"
+
+msgid "I'll wait until your heir is more sensible."
+msgstr "跡継ぎがもう少し分別をつけるまで待つとしよう。"
+
+msgid "I'm not angry. I'm only writing your name down."
+msgstr "怒ってないよ。名前を書いてるだけ。"
+
+msgid "I'm not shouting! THIS is shouting!"
+msgstr "怒鳴ってなどいない！怒鳴るってのはな、こうだ！"
+
+msgid "I've been told you're laughing at me. Everybody told me."
+msgstr "君が私を笑っていると聞いた。みんなが教えてくれた。"
+
+msgid "I've outlasted worse than you, and they had better shoes."
+msgstr "あんたよりひどいのも見送ってきた。靴はもっと上等だったよ。"
+
+msgid "I've worked out what you'll have left. It's a short number."
+msgstr "あなたの手元に残る額を出しておいた。短い数字よ。"
+
+msgid "If 1390 came today, {house} would get: {ending}"
+msgstr "今日が1390年なら、{house}の結末は：{ending}"
+
+msgid "If any of the debt is left after the next council, the house is finished, and it's a final end."
+msgstr "次の評議会のあとに借金が少しでも残っていれば、家は終わる。本当の終わりだ。"
+
 msgid "Improving an office is a third cheaper for five years."
 msgstr "5年間、貸付所をよくするのが3分の1安くなる。"
 
+msgid "In"
+msgstr "入"
+
 msgid "In 1325 they hold the whole region hostage, and by 1335 they fail. Leave before then, or Forway counts you as a plotter."
 msgstr "1325年に地域全体を人質に取り、1335年までに失敗する。その前に離れないと、フォーウェイに陰謀者とみなされる。"
+
+msgid "In numbers"
+msgstr "数字で見る"
+
+msgid "In the chest"
+msgstr "箱の中"
 
 msgid "In the house"
 msgstr "家の金"
@@ -1006,11 +2332,29 @@ msgstr "内輪もめ、政治、ごたごた。またか。"
 msgid "Infighting, then politics and drama, then the new name."
 msgstr "内輪もめ、それから政治とごたごた、それから新しい名前。"
 
+msgid "Influence"
+msgstr "影響力"
+
 msgid "Information brokers with blackmail on a lot of people, present in almost every city."
 msgstr "大勢の弱みを握る情報屋。ほとんどすべての都市にいる。"
 
+msgid "Inheritance"
+msgstr "相続"
+
+msgid "Ink crafter"
+msgstr "インク職人"
+
+msgid "Innkeeper"
+msgstr "宿屋の主人"
+
 msgid "Inside the city almost nobody defaults, and Forway can't raid or seize your offices there."
 msgstr "街の中では踏み倒しがほぼなく、フォーウェイはそこの貸付所を手入れも差し押さえもできない。"
+
+msgid "Interest from Forway"
+msgstr "フォーウェイの利息"
+
+msgid "Iracema"
+msgstr "イラセマ"
 
 msgid "Ire"
 msgstr "怒り"
@@ -1024,11 +2368,23 @@ msgstr "怒りが下がる。誰も礼は言わない。"
 msgid "Ire falls, and towns breathe."
 msgstr "怒りが下がり、町は一息つく。"
 
+msgid "Ire for a shop"
+msgstr "店への怒り"
+
 msgid "Ire goes up."
 msgstr "怒りが上がる。"
 
+msgid "Ire grows"
+msgstr "怒りが増す"
+
+msgid "Ire is under {want} everywhere. The most now: {have}."
+msgstr "どこでも怒りが{want}未満。今の最高：{have}。"
+
 msgid "Iron chest"
 msgstr "鉄の金庫"
+
+msgid "Isn't borrowing"
+msgstr "借りていない"
 
 msgid "It always ends. Adventurers wipe them out, and that generation ends with them."
 msgstr "必ず終わる。冒険者に一掃され、その代も一緒に終わる。"
@@ -1036,11 +2392,26 @@ msgstr "必ず終わる。冒険者に一掃され、その代も一緒に終わ
 msgid "It calls the debt in at once and takes nine tenths of everything you earn. If any of it is left after the next council, the house is finished for good."
 msgstr "すぐに借金を取り立て、稼ぎの十分の九を取る。次の評議会のあとにも残っていれば、家は永遠に終わる。"
 
+msgid "It came out who pays for whose dinners in the {region}. Your friends there don't know you today."
+msgstr "{region}で、誰が誰の晩餐代を払っているかがばれた。そこの友人たちは、今日はあなたを知らない。"
+
 msgid "It ends under the money. They'd got the wrong wall by one hand's width."
 msgstr "終点は金の真下。手のひらひとつ分、壁を間違えていた。"
 
-msgid "It grows {rate} a day and takes {takes} of what you earn."
-msgstr "1日に{rate}ふくらみ、稼ぎの{takes}を取る。"
+msgid "It fades by {share} every year."
+msgstr "毎年{share}ずつ薄れる。"
+
+msgid "It grows by {share} every year."
+msgstr "毎年{share}ずつ増える。"
+
+msgid "It makes no difference to the work."
+msgstr "仕事には影響しない。"
+
+msgid "It may come back many times over, or not at all."
+msgstr "何倍にもなって返るかもしれないし、まったく返らないかもしれない。"
+
+msgid "It may happen once a year: {chance}."
+msgstr "年に一度、起こるかもしれない：{chance}。"
 
 msgid "It owes you {money} already."
 msgstr "すでにあなたから{money}借りている。"
@@ -1054,11 +2425,38 @@ msgstr "あなたの名前と、口にしたくない言葉とで韻を踏んで
 msgid "It seems to be disbanded. Some say otherwise."
 msgstr "解散したらしい。違うと言う者もいる。"
 
+msgid "It was a beautiful friendship. Whose turn is it now?"
+msgstr "美しい友情だった。さて、次は誰の番だ？"
+
+msgid "It worked, and {who} knows it was you."
+msgstr "うまくいった。{who}はあなたの仕業だと知っている。"
+
+msgid "It worked. {who} suspects everybody else."
+msgstr "うまくいった。{who}はほかの全員を疑っている。"
+
+msgid "It would do"
+msgstr "まあまあ"
+
+msgid "It's all right. It won't last, but it's all right."
+msgstr "今は大丈夫。長くは続かないけれど、大丈夫。"
+
 msgid "It's free."
 msgstr "ただだから。"
 
+msgid "It's in their nature. It bends their mood, and what they do about it."
+msgstr "これは性分。機嫌と、機嫌に任せてすることを左右する。"
+
+msgid "Jaciara"
+msgstr "ジャシアラ"
+
 msgid "Jack Wood"
 msgstr "ジャック・ウッド"
+
+msgid "Join me or get out of the way. I haven't decided which."
+msgstr "組むか、どくか。どっちにするかは決めてない。"
+
+msgid "Jokichi"
+msgstr "ジョウキチ"
 
 msgid "Julina Forway Sucks-My-Balls dies (born 855), leaving the line that they are only called factions because they aren’t big enough to do as they please. So the word was common by now."
 msgstr "ジュリナ・フォーウェイ・サックス・マイ・ボールズが死ぬ（855年生まれ）。派閥と呼ばれるのは好き勝手できるほど大きくないからにすぎない、という言葉を残して。つまり、この言葉はもう広まっていた。"
@@ -1068,6 +2466,33 @@ msgstr "カツキとカツミが生まれる。レッドウィンガが赤ん坊
 
 msgid "Keep every one of them safe"
 msgstr "ひとつ残らず大切に預かる"
+
+msgid "Keep rivals out"
+msgstr "商売敵を締め出す"
+
+msgid "Keeps"
+msgstr "取り分"
+
+msgid "Kept"
+msgstr "残り"
+
+msgid "Kept back"
+msgstr "預かり"
+
+msgid "Kept for the uprising"
+msgstr "蜂起への預け金"
+
+msgid "Kept for themselves"
+msgstr "執事の取り分"
+
+msgid "Kept Tolerideme's new farms standing when the Wood People fought back."
+msgstr "ウッドピープルが反撃したとき、トレリデメの新しい農場を守り抜いた。"
+
+msgid "Kingdom"
+msgstr "王国"
+
+msgid "Kingdom Alert"
+msgstr "王国警報"
 
 msgid "Kingdom in the {region}"
 msgstr "{region}の王国"
@@ -1084,6 +2509,9 @@ msgstr "100回ドアを叩く。"
 msgid "Knock on the door"
 msgstr "ドアを叩く"
 
+msgid "Knocking"
+msgstr "ノック"
+
 msgid "Knocking brings in 30% more for two years. Ire goes up."
 msgstr "2年間、ドアを叩いて入る金が30%増える。怒りが上がる。"
 
@@ -1096,8 +2524,17 @@ msgstr "1年間、ドアを叩いて入る金が5割増える。怒りが上が�
 msgid "Knocking brings in half as much again for five years. Ire goes up."
 msgstr "5年間、ドアを叩いて入る金が5割増える。怒りが上がる。"
 
+msgid "Knocking on doors"
+msgstr "取り立て"
+
 msgid "Knocking on doors brings in 30% more."
 msgstr "ドアを叩いて入る金が30%増える。"
+
+msgid "Knocks"
+msgstr "ノック"
+
+msgid "Known as"
+msgstr "評判"
 
 msgid "Known as a shark"
 msgstr "高利貸しとして知られる"
@@ -1117,14 +2554,29 @@ msgstr "コザクは金持ちの契約の小さな字にはめられ、犯罪に
 msgid "Kozaku's lifespan is set at 350 years, which ends here if the Walking Heart stone changes nothing."
 msgstr "コザクの寿命は350年と定められている。ウォーキングハートの石が何も変えなければ、ここで終わる。"
 
+msgid "Kunal"
+msgstr "クナル"
+
 msgid "Language"
 msgstr "言語"
 
 msgid "Large"
 msgstr "大"
 
+msgid "Large farm owner"
+msgstr "大農場主"
+
 msgid "Larger"
 msgstr "特大"
+
+msgid "Last seen"
+msgstr "最後の目撃"
+
+msgid "Last year"
+msgstr "去年"
+
+msgid "Late"
+msgstr "延滞"
 
 msgid "Late loans are forgiven, and towns remember it."
 msgstr "延滞した貸付が帳消しになり、町はそれを覚えている。"
@@ -1132,17 +2584,74 @@ msgstr "延滞した貸付が帳消しになり、町はそれを覚えている
 msgid "Late loans are forgiven. Towns climb out of debt."
 msgstr "延滞した貸付が帳消しになる。町が借金からはい上がる。"
 
-msgid "Late, and owes {money}. They leave town {when}."
-msgstr "延滞中、借りは{money}。{when}に町を出ていく。"
+msgid "Late loans by hand"
+msgstr "延滞は手作業"
+
+msgid "Late loans forgiven"
+msgstr "延滞を帳消し"
+
+msgid "Late money"
+msgstr "延滞の金"
+
+msgid "Late now"
+msgstr "今の延滞"
+
+msgid "Late payers"
+msgstr "延滞する人"
+
+msgid "Late, and owes {money}"
+msgstr "延滞、借り{money}"
 
 msgid "Laura takes over and opens house after house through proxies. The biggest jump of any faction in ten years."
 msgstr "ラウラが後を継ぎ、代理人を通して次々に館を開く。十年でこれほど伸びた派閥はほかにない。"
 
+msgid "Law Compliance"
+msgstr "法の遵守"
+
+msgid "Laying flat"
+msgstr "寝そべり"
+
+msgid "lazy"
+msgstr "怠け者"
+
 msgid "Leaky boats. Some of the money sinks on the way."
 msgstr "船は水漏れする。金の一部は途中で沈む。"
 
-msgid "Leave a loan late for too long, and they buy it. The shop is theirs for a year."
-msgstr "延滞した貸付を放っておくと、買い取られる。店は一年間、彼らのものだ。"
+msgid "Leans to fair terms, and forgives a late loan at once."
+msgstr "良心的な条件に傾き、延滞した貸付はすぐ帳消しにする。"
+
+msgid "Leans to fair terms, and keeps less."
+msgstr "良心的な条件に傾き、取り分も少ない。"
+
+msgid "Leans to fair terms, and waits."
+msgstr "良心的な条件に傾き、待ってやる。"
+
+msgid "Leans to fair terms. People like them, and they like you."
+msgstr "良心的な条件に傾く。人に好かれ、おかげであなたも好かれる。"
+
+msgid "Leans to shark terms, and takes offence."
+msgstr "高利に傾き、すぐ腹を立てる。"
+
+msgid "Leans to shark terms, and takes the shop when nobody pays."
+msgstr "高利に傾き、誰も払わなければ店を取り上げる。"
+
+msgid "Leans to shark terms, and wants more for the work."
+msgstr "高利に傾き、働きに多くを求める。"
+
+msgid "Leans to {terms}"
+msgstr "{terms}寄り"
+
+msgid "Leaves town"
+msgstr "町を出る日"
+
+msgid "Led the party that flattened Broken Tip, and never spoke of it again."
+msgstr "ブロークン・ティップを叩き潰した隊を率い、二度とその話をしなかった。"
+
+msgid "Led the second burning of the Blue Wozens' den, and found Kozaku's chair still warm."
+msgstr "ブルーウォゼンズの巣を二度目に焼いた隊を率い、まだ温かいコザクの椅子を見つけた。"
+
+msgid "Left to no heir"
+msgstr "跡継ぎなし"
 
 msgid "Lend for buckets"
 msgstr "バケツ代を貸す"
@@ -1165,15 +2674,54 @@ msgstr "商人たちに親切に貸す"
 msgid "Lend to them while they panic"
 msgstr "慌てているうちに貸す"
 
-msgid "Lend to {n}: {money} each"
-msgid_plural "Lend to {n}: {money} each"
-msgstr[0] "{n}人に貸す：各{money}"
+msgid "Lend to {n}"
+msgid_plural "Lend to {n}"
+msgstr[0] "{n}件貸す"
+
+msgid "Lent"
+msgstr "貸した額"
+
+msgid "Lent money the house lost for good, and why."
+msgstr "貸したまま家が永久に失った金と、その理由。"
+
+msgid "Lent out"
+msgstr "貸し出し"
+
+msgid "Lent to Forway"
+msgstr "フォーウェイへ貸付"
+
+msgid "Leocadia"
+msgstr "レオカディア"
+
+msgid "Less likely to die on the way."
+msgstr "道中で死ににくい。"
+
+msgid "Less likely to run away."
+msgstr "逃げにくい。"
 
 msgid "Let a steward decide for you"
 msgstr "執事に決めてもらう"
 
+msgid "Let Forway pay"
+msgstr "フォーウェイに払わせる"
+
 msgid "Let it pass"
 msgstr "通してやる"
+
+msgid "Let the steward choose"
+msgstr "執事に選ばせる"
+
+msgid "Let the steward run it again"
+msgstr "また執事に任せる"
+
+msgid "Let them go"
+msgstr "暇を出す"
+
+msgid "Let them go?"
+msgstr "暇を出す？"
+
+msgid "Let them make offices bigger"
+msgstr "拡張を許す"
 
 msgid "Let them off"
 msgstr "大目に見る"
@@ -1181,14 +2729,38 @@ msgstr "大目に見る"
 msgid "Light hand"
 msgstr "軽い手"
 
+msgid "Lighthouse Assistance"
+msgstr "灯台の手伝い"
+
+msgid "Lighthouse keeper"
+msgstr "灯台守"
+
+msgid "Likelier to die on the way."
+msgstr "道中で死にやすい。"
+
+msgid "Likelier to run away."
+msgstr "逃げやすい。"
+
 msgid "Likenia"
 msgstr "リケニア"
+
+msgid "Likes your name"
+msgstr "あなたの名が好き"
 
 msgid "Listen from the street"
 msgstr "通りから聞く"
 
+msgid "Little debt and a lot of trust. Some endings count towns like this one."
+msgstr "借金が少なく、信用が厚い。こういう町を数える結末もある。"
+
+msgid "Lives in {place}"
+msgstr "{place}在住"
+
 msgid "Loan sharks who stopped competing and share one book."
 msgstr "競い合うのをやめ、一冊の帳簿を分け合う高利貸したち。"
+
+msgid "Loans"
+msgstr "貸付"
 
 msgid "Loans are 15% bigger for five years."
 msgstr "5年間、貸付が15%大きくなる。"
@@ -1214,14 +2786,32 @@ msgstr "5年間、貸付が10分の1小さくなる。"
 msgid "Loans are a tenth smaller for two years. Ire falls."
 msgstr "2年間、貸付が10分の1小さくなる。怒りが下がる。"
 
+msgid "Loans cancelled"
+msgstr "取り消された貸付"
+
 msgid "Loans earn a little less this year. Ire falls."
 msgstr "今年は貸付の儲けが少し減る。怒りが下がる。"
 
 msgid "Loans forgiven"
 msgstr "帳消しにした貸付"
 
+msgid "Loans from Forway, and bills it called in."
+msgstr "フォーウェイからの借入と、取り立てられた請求。"
+
+msgid "Loans made"
+msgstr "貸した額"
+
 msgid "Loans paid back"
 msgstr "返ってきた貸付"
+
+msgid "Loans that were paid on the day, and loans that weren't."
+msgstr "期日に返った貸付と、返らなかった貸付。"
+
+msgid "Local merchant"
+msgstr "地元の商人"
+
+msgid "Local Warning"
+msgstr "地域警報"
 
 msgid "Lock the door"
 msgstr "ドアに鍵をかける"
@@ -1232,20 +2822,56 @@ msgstr "長い記憶"
 msgid "Looked after"
 msgstr "見守られて"
 
+msgid "Lose a page"
+msgstr "一枚なくす"
+
 msgid "Lose a town to its debts."
 msgstr "借金のせいで町をひとつ失う。"
 
 msgid "Lose the key"
 msgstr "鍵をなくす"
 
+msgid "Loses"
+msgstr "損失"
+
+msgid "Lost between heirs"
+msgstr "代替わりの損"
+
+msgid "Lost by stewards"
+msgstr "執事の損失"
+
+msgid "Lost on the way"
+msgstr "途中で失った分"
+
+msgid "Lost to rivals"
+msgstr "商売敵に負けた"
+
 msgid "Loud"
 msgstr "大きく"
+
+msgid "Low"
+msgstr "低い"
 
 msgid "Lower your fees for a season"
 msgstr "ひと季節、手数料を下げる"
 
+msgid "loyal"
+msgstr "忠実"
+
 msgid "Loyal clerks"
 msgstr "忠実な事務員"
+
+msgid "Lumberjack"
+msgstr "木こり"
+
+msgid "Made the office in {town} bigger. It's at level {n} now."
+msgstr "{town}の貸付所を大きくした。今はレベル{n}。"
+
+msgid "Maid"
+msgstr "使用人"
+
+msgid "Make them pay"
+msgstr "払わせる"
 
 msgid "Many groups use the same name, and officials can't tell them apart."
 msgstr "多くの集団が同じ名前を使っていて、役人には見分けがつかない。"
@@ -1253,8 +2879,29 @@ msgstr "多くの集団が同じ名前を使っていて、役人には見分け
 msgid "Map"
 msgstr "地図"
 
+msgid "Marilene"
+msgstr "マリレーネ"
+
+msgid "Martha"
+msgstr "マーサ"
+
+msgid "May make offices bigger"
+msgstr "貸付所の拡張を許可"
+
+msgid "Medium farm owner"
+msgstr "中農場主"
+
+msgid "Menial tasks in and around the towns, lighthouses, roads and watch duty, from town to town."
+msgstr "町とその周り、灯台、道、見張りの雑用を、町から町へ。"
+
 msgid "Menu"
 msgstr "メニュー"
+
+msgid "Message Spreader"
+msgstr "知らせを広める"
+
+msgid "Miller"
+msgstr "粉屋"
 
 msgid "Minala"
 msgstr "ミナラ"
@@ -1265,17 +2912,59 @@ msgstr "オールド・フライアの鉱夫たちが、黒い石がフォーウ
 msgid "{min} min"
 msgstr "{min}分"
 
+msgid "Missing"
+msgstr "行方不明"
+
+msgid "Missing Person"
+msgstr "行方不明者"
+
+msgid "Mm? Oh, it's you. Lovely. Carry on."
+msgstr "ん？ああ、あなたか。結構。続けて。"
+
+msgid "Money"
+msgstr "金"
+
+msgid "Money at the start"
+msgstr "はじめの金"
+
 msgid "Money for the bill is put aside"
 msgstr "請求の金を取り分けてある"
 
-msgid "+{money}"
-msgstr "+{money}"
+msgid "Money in"
+msgstr "入った金"
+
+msgid "Money is brought and lent again with nobody sent for it."
+msgstr "金が勝手に届き、また貸される。誰も使いに出さなくていい。"
+
+msgid "Money kept"
+msgstr "残る金"
+
+msgid "Money out"
+msgstr "出た金"
+
+msgid "Money that comes in by itself, as a share of what your borrowers could bring."
+msgstr "ひとりでに入ってくる金。借り手がもたらせる額に対する割合。"
+
+msgid "Money that is simply gone. A vice costs some, and so does a steward who doesn't trust you."
+msgstr "ただ消えた金。悪い癖に消える分もあれば、あなたを信用しない執事のせいで消える分もある。"
+
+msgid "Money you asked back from Forway."
+msgstr "フォーウェイから引き出した金。"
+
+msgid "Money you store with Forway. The bill is paid from it when the house is empty."
+msgstr "フォーウェイに預けた金。家が空のとき、請求はここから払われる。"
+
+msgid "Moneylender"
+msgstr "金貸し"
 
 msgid "+{money} a month"
 msgstr "月+{money}"
 
 msgid "{money} lent out"
 msgstr "{money}を貸付中"
+
+msgid "{money} went missing, and nobody can say why."
+msgstr "{money}が消えた。理由は誰にもわからない。"
 
 msgid "+{money}, and lent again"
 msgstr "+{money}、また貸した"
@@ -1289,6 +2978,9 @@ msgstr "{year} {era} {month}{day}日"
 msgid "More borrowers miss the day this year."
 msgstr "今年は期日に遅れる借り手が増える。"
 
+msgid "More money lies in the house than you use, and now and then somebody finds it. What's stored with Forway is safe."
+msgstr "使う分より多くの金が家にあり、ときどき誰かに見つかる。フォーウェイに預けた金は安全。"
+
 msgid "More than the kingdom"
 msgstr "王国よりも多く"
 
@@ -1298,11 +2990,26 @@ msgstr "セーブを移す"
 msgid "Move a save to another device"
 msgstr "セーブを別の端末に移す"
 
+msgid "Move over. No, more. There. Now we can talk."
+msgstr "どいとくれ。いや、もっと。そこだ。さあ、話ができる。"
+
+msgid "My grandmother warned me about your family. She had notes."
+msgstr "祖母があなたの家には気をつけろと言っていた。覚え書きもあったわ。"
+
+msgid "{name} runs {town} for you now"
+msgstr "これからは{name}が{town}を任される"
+
+msgid "Nari gel maker"
+msgstr "ナリジェル職人"
+
 msgid "Near equal value"
 msgstr "ほぼ等しい価値"
 
-msgid "Nearest office"
-msgstr "一番近い貸付所"
+msgid "Neither of them talks"
+msgstr "どちらもしゃべらない"
+
+msgid "Neither of you does anything to the other until then."
+msgstr "それまでは、お互いに手を出さない。"
 
 msgid "Neutral"
 msgstr "中立"
@@ -1310,8 +3017,29 @@ msgstr "中立"
 msgid "Neutral loan"
 msgstr "中立の貸付"
 
+msgid "Neutral loans"
+msgstr "中立の貸付"
+
+msgid "Never came back"
+msgstr "戻らなかった金"
+
+msgid "Never lends in"
+msgstr "貸さない場所"
+
 msgid "Never noticed"
 msgstr "気づかれぬまま"
+
+msgid "Never paid the Sand Toll. Walked around every tower, and was three weeks late for everything."
+msgstr "サンドトールを一度も払わなかった。塔をすべて迂回し、何もかも三週間遅れた。"
+
+msgid "Never quite yours. Trust is hard to win."
+msgstr "完全にはなびかない。信用を得るのは難しい。"
+
+msgid "Never signs"
+msgstr "署名しない"
+
+msgid "New debt"
+msgstr "新たな借金"
 
 msgid "New franchises every year, down to the shores by the river and half-way to Sanbi."
 msgstr "毎年新しいフランチャイズができ、川沿いの岸まで、そしてサンビへの中ほどまで広がる。"
@@ -1319,8 +3047,29 @@ msgstr "毎年新しいフランチャイズができ、川沿いの岸まで、
 msgid "New Freeish"
 msgstr "ニュー・フリーイッシュ"
 
+msgid "New ire"
+msgstr "新たな怒り"
+
+msgid "New king"
+msgstr "新しい王"
+
+msgid "New offices"
+msgstr "新しい貸付所"
+
 msgid "New towns"
 msgstr "新しい町へ"
+
+msgid "Next bill"
+msgstr "次の請求"
+
+msgid "Next council"
+msgstr "次の評議会"
+
+msgid "Next gift"
+msgstr "次の贈り物"
+
+msgid "Next in line"
+msgstr "次に継ぐ者"
 
 msgid "Next loan due in a while"
 msgstr "次の貸付の期日はまだ先"
@@ -1328,8 +3077,23 @@ msgstr "次の貸付の期日はまだ先"
 msgid "Next loan due {when}"
 msgstr "次の貸付の期日は{when}"
 
+msgid "Nice day. Lend a little. Go home."
+msgstr "いい日だ。少し貸して、家に帰りな。"
+
 msgid "Night candles"
 msgstr "夜のろうそく"
+
+msgid "Nine locks on the door, and a tenth in case somebody counts."
+msgstr "ドアに錠が九つ。数える人がいたときのために、十個目も。"
+
+msgid "Nine tenths to Forway"
+msgstr "九割はフォーウェイへ"
+
+msgid "No body"
+msgstr "遺体なし"
+
+msgid "No clerk and no court deals with late loans. You do, or nobody does."
+msgstr "延滞した貸付を扱う事務員も法廷もない。あなたがやるか、誰もやらないか。"
 
 msgid "No court backs you. Whatever goes unpaid has to be collected by hand, and it's lost when the generation ends."
 msgstr "味方する法廷はない。返ってこない分は手で取り立てるしかなく、代が終われば失われる。"
@@ -1337,17 +3101,56 @@ msgstr "味方する法廷はない。返ってこない分は手で取り立て
 msgid "No embassy here"
 msgstr "ここに大使館はない"
 
+msgid "No extra months"
+msgstr "延長なし"
+
 msgid "No fear"
 msgstr "恐れ知らず"
 
 msgid "No haggling: you can't raise a rate or sell an extension."
 msgstr "駆け引きなし。利率を上げることも、延長を売ることもできない。"
 
+msgid "No knocking"
+msgstr "ノックなし"
+
+msgid "No more months"
+msgstr "これ以上の延長なし"
+
+msgid "No other lender buys your late loans in this region."
+msgstr "この地域では、ほかの金貸しがあなたの延滞した貸付を買わない。"
+
+msgid "No question now"
+msgstr "今は問いなし"
+
+msgid "No raids"
+msgstr "手入れなし"
+
+msgid "No rivals"
+msgstr "商売敵なし"
+
+msgid "No shark terms"
+msgstr "高利は不可"
+
+msgid "No stewards hired"
+msgstr "雇った執事はいない"
+
+msgid "No taking shops"
+msgstr "店は取れない"
+
+msgid "No threats"
+msgstr "脅しは不可"
+
+msgid "No traditions yet"
+msgstr "伝統はまだない"
+
 msgid "No traditions yet. Every heir adds one, for good."
 msgstr "伝統はまだない。跡継ぎごとにひとつ、ずっと残るものが加わる。"
 
 msgid "No violent collecting. Every year a Forway quest shuts some offices down."
 msgstr "暴力での取り立ては禁止。毎年、フォーウェイの依頼でいくつかの貸付所がつぶされる。"
+
+msgid "Nobody"
+msgstr "誰もいない"
 
 msgid "Nobody borrows here yet. A better office brings the next one."
 msgstr "まだ誰も借りていない。貸付所をよくすれば、次の借り手が来る。"
@@ -1358,11 +3161,41 @@ msgstr "ここでは誰も借りない。"
 msgid "Nobody disbands it. The grandchildren just work for the embassy now."
 msgstr "誰も解散させてはいない。孫たちが今は大使館で働いているだけだ。"
 
+msgid "Nobody else lends money today. Enjoy it."
+msgstr "今日はほかに金を貸す者がいない。楽しもう。"
+
+msgid "Nobody has ever seen her arrive. She leaves faster."
+msgstr "来るところを見た者はいない。帰るのはもっと早い。"
+
+msgid "Nobody here is looking for the work this year."
+msgstr "今年、ここでこの仕事を探している人はいない。"
+
+msgid "Nobody here knows their parents."
+msgstr "ここでは誰も両親を知らない。"
+
+msgid "Nobody here says their name."
+msgstr "ここでは誰も名乗らない。"
+
+msgid "Nobody hired him. He reads the book out loud at the counter, slowly, and shakes his head."
+msgstr "誰が雇ったわけでもない。窓口で帳簿をゆっくり読み上げ、首を振る。"
+
+msgid "Nobody in the family is old enough today."
+msgstr "今日の時点で、一家に年頃の者はいない。"
+
+msgid "Nobody is angry with you anywhere."
+msgstr "あなたに怒っている人はどこにもいない。"
+
+msgid "Nobody is asking now. Adventurers walk into your offices by themselves."
+msgstr "今は誰も頼みに来ていない。冒険者は自分から貸付所に入ってくる。"
+
 msgid "Nobody left to carry the name"
 msgstr "名を継ぐ者なし"
 
 msgid "Nobody talks"
 msgstr "誰もしゃべらない"
+
+msgid "Nobody will run {town} and the villages that follow it until you hire somebody else. What you paid to hire them is gone."
+msgstr "ほかの誰かを雇うまで、{town}とそれに従う村々を任される者がいない。雇うときに払った金は戻らない。"
 
 msgid "Normal"
 msgstr "ふつう"
@@ -1375,6 +3208,21 @@ msgstr "{money}の貸付には金が足りない"
 
 msgid "Not now"
 msgstr "今はいい"
+
+msgid "Not paying"
+msgstr "払わない"
+
+msgid "Not this time"
+msgstr "今回は見送る"
+
+msgid "Not under the mattress"
+msgstr "マットレスの下ではなく"
+
+msgid "not yet"
+msgstr "まだ"
+
+msgid "Nothing changes"
+msgstr "変化なし"
 
 msgid "Nothing changes."
 msgstr "何も変わらない。"
@@ -1391,6 +3239,9 @@ msgstr "何も起きなかった"
 msgid "Nothing left to fight. The brewers go back to work under the new Alcohol Leader."
 msgstr "もう戦う相手がいない。醸造家たちは新しい酒の長のもとで仕事に戻る。"
 
+msgid "Nothing personal. It's never personal. That's the point."
+msgstr "個人的な恨みはない。いつだってない。そこが肝心だ。"
+
 msgid "Nothing saved yet. The game saves itself at every council, and you can save as often as you like."
 msgstr "まだ何も保存していない。評議会のたびに自動で保存され、好きなだけ自分でも保存できる。"
 
@@ -1400,6 +3251,15 @@ msgstr "払うものはない"
 msgid "Nothing to pay. Ire goes up."
 msgstr "払うものはない。怒りが上がる。"
 
+msgid "Notice posted"
+msgstr "掲示済み"
+
+msgid "Now and then they do something against you."
+msgstr "ときどき、あなたの邪魔をする。"
+
+msgid "Now and then they do something for you."
+msgstr "ときどき、あなたのために何かしてくれる。"
+
 msgid "Nowhere. Fix the roof"
 msgstr "どこにも。屋根を直せ"
 
@@ -1408,6 +3268,21 @@ msgstr "{n}代目。物語の終わりは{when}（{real}）。"
 
 msgid "{nth} generation. The heir takes over {when} ({real})."
 msgstr "{n}代目。跡継ぎに代わるのは{when}（{real}）。"
+
+msgid "{nth} of the family"
+msgstr "一家で{n}代目"
+
+msgid "{nth}: {backer}"
+msgstr "{n}代目：{backer}"
+
+msgid "+{n}"
+msgstr "+{n}"
+
+msgid "×{n}"
+msgstr "×{n}"
+
+msgid "−{n}"
+msgstr "−{n}"
 
 msgid "{n} Amethyst"
 msgid_plural "{n} Amethysts"
@@ -1421,8 +3296,15 @@ msgid "{n} day"
 msgid_plural "{n} days"
 msgstr[0] "{n}日"
 
-msgid "{n} km away"
-msgstr "{n} km先"
+msgid "{n} day before"
+msgid_plural "{n} days before"
+msgstr[0] "{n}日前"
+
+msgid "{n} each"
+msgstr "各{n}"
+
+msgid "{n} km"
+msgstr "{n} km"
 
 msgid "{n} month"
 msgid_plural "{n} months"
@@ -1430,9 +3312,6 @@ msgstr[0] "{n}か月"
 
 msgid "{n} of {all}"
 msgstr "{n} / {all}"
-
-msgid "{n} of {all} borrowers."
-msgstr "借り手{n} / {all}人。"
 
 msgid "{n} of {all}, across every game on this device."
 msgstr "{n} / {all}（この端末のすべてのゲームの合計）。"
@@ -1452,11 +3331,17 @@ msgstr[0] "{n}年"
 msgid "{n}B"
 msgstr "{n}B"
 
+msgid "{n}d"
+msgstr "{n}日"
+
 msgid "{n}K"
 msgstr "{n}K"
 
 msgid "{n}M"
 msgstr "{n}M"
+
+msgid "{n}m"
+msgstr "{n}か月"
 
 msgid "{n}Oc"
 msgstr "{n}Oc"
@@ -1476,6 +3361,15 @@ msgstr "{n}Sx"
 msgid "{n}T"
 msgstr "{n}T"
 
+msgid "{n}y"
+msgstr "{n}年"
+
+msgid "Of everything that came in, the part each one took, and what was left for the house."
+msgstr "入ってきたすべてのうち、それぞれが取った分と、家に残った分。"
+
+msgid "Of what you earn"
+msgstr "稼ぎから"
+
 msgid "Off"
 msgstr "オフ"
 
@@ -1488,6 +3382,9 @@ msgstr "その金を貸すと持ちかける"
 msgid "Offer them work"
 msgstr "仕事をやらないかと誘う"
 
+msgid "Office"
+msgstr "貸付所"
+
 msgid "Offices"
 msgstr "貸付所"
 
@@ -1497,17 +3394,26 @@ msgstr "5年間、貸付所を開くのが3分の1安くなる。"
 msgid "Offices at the end"
 msgstr "最後の貸付所の数"
 
+msgid "Offices closed"
+msgstr "閉まった貸付所"
+
 msgid "Offices in Forway, workers sent to the mines of Old Fuhrair and the baths of Flatland."
 msgstr "フォーウェイに事務所。働き手はオールド・フライアの鉱山とフラットランドの浴場へ送られる。"
 
 msgid "Offices open by themselves and pay you a cut while you're away."
 msgstr "貸付所がひとりでに開き、留守中も分け前を払ってくれる。"
 
+msgid "Offices: {have} of {want}."
+msgstr "貸付所：{have} / {want}。"
+
 msgid "Officials and Sapphire adventurers who want one nation under Forway, and who research eternal life."
 msgstr "フォーウェイのもとでひとつの国を望み、永遠の命を研究する役人とサファイアの冒険者たち。"
 
 msgid "OK"
 msgstr "OK"
+
+msgid "Old family"
+msgstr "古い家柄"
 
 msgid "Old money"
 msgstr "古い金"
@@ -1521,14 +3427,38 @@ msgstr "戦のなくなった老兵たちがフラットランドのそばに住
 msgid "Old Village"
 msgstr "オールド・ビレッジ"
 
+msgid "On its way"
+msgstr "届く途中"
+
+msgid "On the day"
+msgstr "期日に"
+
+msgid "On the general board and in the weekly news. A Pearl may see it."
+msgstr "一般掲示板と週の知らせに載る。パールも見られる。"
+
+msgid "On the quest board, and called out every Monnalow. This is what most quests are, missing people included."
+msgstr "依頼板に貼られ、モナロウごとに読み上げられる。行方不明者も含め、ほとんどの依頼がこれ。"
+
+msgid "On the road"
+msgstr "道中"
+
 msgid "On the run in the Tolerideme region and Tastyleaf. 14+ members."
 msgstr "トレリデメ地域とテイスティリーフを逃亡中。構成員14人以上。"
 
 msgid "On the run in the year Sinoi the Fisherman is set in."
 msgstr "Sinoi the Fishermanの舞台の年には逃亡中。"
 
+msgid "On the street"
+msgstr "路上暮らし"
+
+msgid "On the way back"
+msgstr "帰り道"
+
 msgid "Once a famous guild of Wood People killers. Later they take protection money from villages, and use Wood People to block the roads."
 msgstr "かつてはウッドピープル殺しで名高いギルド。のちに村からみかじめ料を取り、ウッドピープルを使って道をふさぐ。"
+
+msgid "Once a year the lenders of Vraki eat together. It used to end with a fire. Now it ends with the bill, and everyone argues about letting you pay it."
+msgstr "年に一度、ヴラキの金貸したちは食卓を囲む。昔は火事で終わったものだ。今は勘定で終わり、あなたに払わせるかどうかで全員がもめる。"
 
 msgid "Once they turn: shut rivals out of the road to Forway."
 msgstr "道を外れたあとは、フォーウェイへの道から商売敵を締め出す。"
@@ -1539,8 +3469,20 @@ msgstr "気まずい夜が一晩、よく返ってくる週が一週間。"
 msgid "One book"
 msgstr "一冊の帳簿"
 
+msgid "One chair less"
+msgstr "椅子がひとつ空いた"
+
 msgid "One farm outside Freeish outsells every other gang by never killing anyone, so nobody hunts them hard."
 msgstr "フリーイッシュの外の農園ひとつが、誰も殺さないことでほかのどの一味よりも売り上げる。だから誰も本気で追わない。"
+
+msgid "One gentleman knows another. I read that somewhere."
+msgstr "紳士は紳士を知る。どこかで読んだ。"
+
+msgid "One gives orders, the other likes them"
+msgstr "命令する人と、命令が好きな人"
+
+msgid "One knock, or one shop taken, and they turn on you."
+msgstr "一度でもドアを叩くか店を取り上げれば、敵に回る。"
 
 msgid "One nation"
 msgstr "ひとつの国"
@@ -1548,17 +3490,44 @@ msgstr "ひとつの国"
 msgid "One of your best clerks is gone. The desk is clean, the tea still warm."
 msgstr "腕利きの事務員がひとり消えた。机は片づき、お茶はまだ温かい。"
 
+msgid "One of your clerks disappears, and the office is on its own again."
+msgstr "事務員がひとり姿を消し、その貸付所はまた人手なしになる。"
+
+msgid "One of your offices closes, and what was lent there is gone."
+msgstr "貸付所がひとつ閉まり、そこで貸した金も消える。"
+
 msgid "One of your towns asks if the lender with the nicest office could help with the roof."
 msgstr "町のひとつが、一番立派な貸付所を持つ金貸しに、屋根を手伝ってもらえないかと聞いてくる。"
+
+msgid "One of your village offices closes, and what was lent there is gone."
+msgstr "村の貸付所がひとつ閉まり、そこで貸した金も消える。"
+
+msgid "One office at a time, with no more than a quarter of the money you have."
+msgstr "一度に貸付所ひとつ、使うのは持ち金の四分の一まで。"
+
+msgid "One office is left, in a town that is too deep in debt."
+msgstr "残る貸付所はひとつ。借金に沈みすぎた町にある。"
 
 msgid "One pen away"
 msgstr "あとペン一本"
 
+msgid "One signature from exile"
+msgstr "追放まで署名ひとつ"
+
 msgid "One signature left"
 msgstr "残る署名はひとつ"
 
+msgid "One tells it, the other shouts it"
+msgstr "片方が話し、片方が叫ぶ"
+
 msgid "One tribe charges one pearl to cross. Nobody complains, so it charges two."
 msgstr "ある部族が通行料に1パール取る。誰も文句を言わないので、2パール取る。"
+
+msgid "Only fair"
+msgstr "良心的のみ"
+
+msgid "Only shark"
+msgstr "高利のみ"
 
 msgid "Open"
 msgstr "開く"
@@ -1568,6 +3537,12 @@ msgstr "セーブを開く"
 
 msgid "Open an office"
 msgstr "貸付所を開く"
+
+msgid "Open an office here first."
+msgstr "まずここに貸付所を開こう。"
+
+msgid "Open Dev Mode"
+msgstr "開発者モードを開く"
 
 msgid "Open every drawer"
 msgstr "引き出しを全部開ける"
@@ -1590,23 +3565,74 @@ msgstr "地下室を開けて見せる"
 msgid "Open the text above"
 msgstr "上の文字列を開く"
 
+msgid "Open this page while a house is running to see what each ending still asks of it."
+msgstr "家が動いているときにこのページを開くと、それぞれの結末にあと何が要るか見られる。"
+
 msgid "Opened an office in {town}, because it pays itself back first."
 msgstr "{town}に貸付所を開いた。一番早く元が取れるからだ。"
 
 msgid "Opening and improving offices costs 15% less."
 msgstr "貸付所を開くのもよくするのも15%安くなる。"
 
+msgid "Ore miner"
+msgstr "鉱夫"
+
+msgid "Ore smelter"
+msgstr "鉱石の精錬工"
+
+msgid "Osvaldo"
+msgstr "オズヴァルド"
+
+msgid "Other"
+msgstr "その他"
+
+msgid "Other lenders leave your late loans alone."
+msgstr "よその金貸しは、あなたの延滞した貸付に手を出さない。"
+
+msgid "Other lenders send someone. She likes the walk."
+msgstr "よその金貸しは人をやる。この人は歩くのが好き。"
+
 msgid "Otherside"
 msgstr "アザーサイド"
+
+msgid "Out"
+msgstr "出"
 
 msgid "Over {raids}, raids may come. At {exile}, the region signs for your exile at the yearly gathering. Fair loans and forgiven ones bring it down."
 msgstr "{raids}を超えると、手入れがあるかもしれない。{exile}で、その地域が年に一度の会合であなたの追放に署名する。良心的な貸付と帳消しで下がる。"
 
-msgid "Owes {money} now, and it grows {rate} a day."
-msgstr "今の借りは{money}、1日に{rate}ふくらむ。"
+msgid "Owed to Forway"
+msgstr "フォーウェイへの借り"
+
+msgid "Owes"
+msgstr "借り"
+
+msgid "Owes another lender"
+msgstr "よその金貸しに借りている"
+
+msgid "Owes {money}, due {when}"
+msgstr "借り{money}、期日は{when}"
+
+msgid "Page forty-one, then."
+msgstr "では、四十一ページを。"
+
+msgid "Page one"
+msgstr "一面記事"
 
 msgid "Paid a bribe, because people were angry enough to raid us."
 msgstr "賄賂を払った。手入れされかねないほど人々が怒っていたからだ。"
+
+msgid "Paid a revival off to the last Pearl in the year Fallen Tree walked out over theirs."
+msgstr "フォールンツリーが自分たちの蘇生の借金を蹴って出ていった年に、蘇生の借金を最後の一パールまで返した。"
+
+msgid "Paid back"
+msgstr "返済済み"
+
+msgid "Paid back to Forway"
+msgstr "フォーウェイへ返済"
+
+msgid "Paid for the revivals of strangers with borrowed money, and owed half of Triangle City for it."
+msgstr "借りた金で見知らぬ人々の蘇生代を払い、そのせいでトライアングル・シティの半分に借りを作った。"
 
 msgid "Paid Forway {money}, on the day."
 msgstr "フォーウェイに{money}を期日どおり払った。"
@@ -1614,11 +3640,26 @@ msgstr "フォーウェイに{money}を期日どおり払った。"
 msgid "Paid in kind"
 msgstr "現物払い"
 
+msgid "Paid you before"
+msgstr "返済歴"
+
 msgid "Paint the office"
 msgstr "貸付所を塗り直す"
 
+msgid "Paper crafter"
+msgstr "紙職人"
+
+msgid "Parents"
+msgstr "両親"
+
 msgid "Part of your ire lands on the copycats."
 msgstr "あなたへの怒りの一部は、まねした連中に向かう。"
+
+msgid "Partner"
+msgstr "連れ合い"
+
+msgid "Partner! Brother! What was your name again?"
+msgstr "相棒！兄弟！名前、なんだっけ？"
 
 msgid "Pass far more on to the next generation. Unlocked only after several generations."
 msgstr "次の代にずっと多く残せる。何代か続いてはじめて解放される。"
@@ -1629,14 +3670,14 @@ msgstr "帳簿を渡す"
 msgid "Paste a save here"
 msgstr "ここにセーブを貼り付ける"
 
+msgid "patient"
+msgstr "我慢強い"
+
 msgid "Pause"
 msgstr "一時停止"
 
 msgid "Paused"
 msgstr "一時停止"
-
-msgid "Pay back {money}"
-msgstr "{money}返す"
 
 msgid "Pay for stones"
 msgstr "石の金を出す"
@@ -1650,14 +3691,29 @@ msgstr "屋根の金を出す"
 msgid "Pay for the rope"
 msgstr "縄の金を出す"
 
+msgid "Pay for their plans"
+msgstr "計画に金を出す"
+
 msgid "Pay it back"
 msgstr "返す"
+
+msgid "Pay it by then"
+msgstr "返済期限"
+
+msgid "Pay on the day"
+msgstr "期日に返済"
 
 msgid "Pay once and a late borrower's shop is yours."
 msgstr "一度払えば、延滞した借り手の店はあなたのもの。"
 
 msgid "Pay or get lost"
 msgstr "払うか、迷うか"
+
+msgid "Pay the revival"
+msgstr "蘇生代を払う"
+
+msgid "Pay them to go"
+msgstr "金を払って帰す"
 
 msgid "Pay to be last"
 msgstr "金を払って最後にしてもらう"
@@ -1668,11 +3724,26 @@ msgstr "{money}払う"
 msgid "Pay, or find your own way. Most people pay."
 msgstr "払うか、自分で道を探すか。ほとんどの人は払う。"
 
+msgid "Pearl"
+msgstr "パール"
+
+msgid "Pearl adventurer"
+msgstr "パールの冒険者"
+
 msgid "Pearls trickle in from Sanbi Bay without any loans."
 msgstr "貸付なしで、サンビ湾からパールがぽつぽつ入ってくる。"
 
+msgid "People"
+msgstr "人口"
+
+msgid "People all over Vraki know this adventurer."
+msgstr "ヴラキじゅうの人がこの冒険者を知っている。"
+
 msgid "People bring the money themselves, borrow more, and come to like you."
 msgstr "人々は自分で金を持ってきて、もっと借り、だんだんあなたを好きになる。"
+
+msgid "People in the region are angry enough for Forway to raid your offices. Fair loans and forgiven ones bring the ire down."
+msgstr "地域の人々の怒りが、フォーウェイが貸付所を手入れできるほどになった。良心的な貸付と帳消しで怒りは下がる。"
 
 msgid "People say please"
 msgstr "「お願いします」と言われる"
@@ -1683,11 +3754,23 @@ msgstr "あなたの地下室は空だと人は言う。人の言うとおりか
 msgid "People who want the treaty signed again."
 msgstr "条約にもう一度署名してほしい人たち。"
 
+msgid "People will talk about them one day, for something they haven't done yet. Until then they always come back."
+msgstr "いつか人々の話の種になる。まだしていない何かのおかげで。それまでは必ず帰ってくる。"
+
+msgid "Perfumer"
+msgstr "調香師"
+
+msgid "Personal Protection"
+msgstr "身辺警護"
+
 msgid "Pick what they learned and a backer"
 msgstr "学んだことと後ろ盾を選ぶ"
 
 msgid "Pick who stands behind it"
 msgstr "後ろ盾を選ぶ"
+
+msgid "Plays safe"
+msgstr "堅実"
 
 msgid "PPs (once Pussy Power)"
 msgstr "PPs（かつてのプッシーパワー）"
@@ -1698,8 +3781,17 @@ msgstr "いる"
 msgid "Press one to hear it, as loud as it is in the game."
 msgstr "押すと、ゲームと同じ音量で聞ける。"
 
+msgid "Presumed Soul Dead"
+msgstr "推定魂死"
+
 msgid "Privacy policy"
 msgstr "プライバシーポリシー"
+
+msgid "Priya"
+msgstr "プリヤ"
+
+msgid "proud"
+msgstr "誇り高い"
 
 msgid "Put money for the bill aside"
 msgstr "請求の金を取り分ける"
@@ -1710,8 +3802,17 @@ msgstr "ギルドを帳簿に戻すには1サファイアかかる。跡継ぎ�
 msgid "Putting the guild back in the book costs {money}. The heir gets {share} of the money, every office a little smaller, and the family name, worth {times} times the first one's now."
 msgstr "ギルドを帳簿に戻すには{money}かかる。跡継ぎが受け継ぐのは、金の{share}、少し小さくなったすべての貸付所、そして家の名。その値打ちは今、初代の{times}倍だ。"
 
+msgid "Quarryman"
+msgstr "石切り工"
+
 msgid "{question}: \"{answer}\". It was the careful answer."
 msgstr "{question}：「{answer}」。それが慎重な答えだった。"
+
+msgid "Quests posted"
+msgstr "出した依頼"
+
+msgid "quick-tempered"
+msgstr "短気"
 
 msgid "Quiet"
 msgstr "小さく"
@@ -1719,8 +3820,23 @@ msgstr "小さく"
 msgid "Quiet shoes"
 msgstr "静かな靴"
 
+msgid "Quiet streets"
+msgstr "静かな通り"
+
+msgid "Raids"
+msgstr "手入れ"
+
 msgid "Raids into the swamps. Half of Sanbi buys them drinks and the other half pretends not to know."
 msgstr "沼への襲撃。サンビの半分は酒をおごり、もう半分は知らないふりをする。"
+
+msgid "Raids on your offices, and towns a battalion closed."
+msgstr "貸付所への手入れと、大隊に閉じられた町。"
+
+msgid "Ran away"
+msgstr "夜逃げ"
+
+msgid "Raoni"
+msgstr "ラオニ"
 
 msgid "{rate} a day"
 msgstr "1日{rate}"
@@ -1737,8 +3853,17 @@ msgstr "至るところに貸付所を持ち、きれいな経歴で1390年に�
 msgid "Reach 1390 with Forway in your book."
 msgstr "フォーウェイを帳簿に載せたまま1390年に達する。"
 
+msgid "Reach 1390 with no rival left."
+msgstr "商売敵がひとりも残っていない状態で1390年を迎える。"
+
+msgid "Reach 1390 with three rivals for friends."
+msgstr "商売敵三人と友人のまま1390年を迎える。"
+
 msgid "Reach 1390 with towns that are glad of you."
 msgstr "あなたがいてよかったと思う町々とともに1390年に達する。"
+
+msgid "Reach 75 influence in one court."
+msgstr "一つの宮廷で影響力75に届く。"
 
 msgid "Reach any coastal town early, with no road to pay for."
 msgstr "道に金を払わず、海辺の町ならどこへでも早くから行ける。"
@@ -1755,14 +3880,44 @@ msgstr "声に出して読む"
 msgid "Read page two"
 msgstr "2ページ目を読む"
 
+msgid "Reads the treaty out loud to every new Pearl. Forway keeps asking for it to be done quietly."
+msgstr "新しいパールが来るたび、条約を声に出して読み聞かせる。フォーウェイは静かにやってくれと頼み続けている。"
+
+msgid "Ready"
+msgstr "回収可"
+
+msgid "Ready-made houses"
+msgstr "用意された家"
+
+msgid "reckless"
+msgstr "無鉄砲"
+
 msgid "Red Winga is taken down."
 msgstr "レッドウィンガがつぶされる。"
 
 msgid "Refinance"
 msgstr "借り換え"
 
+msgid "Region merchant"
+msgstr "地域の商人"
+
+msgid "Regions with an office: {have} of {want}."
+msgstr "貸付所のある地域：{have} / {want}。"
+
 msgid "Remembered birthdays"
 msgstr "覚えていた誕生日"
+
+msgid "Return a year"
+msgstr "年の利回り"
+
+msgid "Returned to {who}, with your regards"
+msgstr "よろしくと添えて、{who}に返した"
+
+msgid "Revivals"
+msgstr "蘇生"
+
+msgid "Revived"
+msgstr "蘇生した"
 
 msgid "Rich families marry each other. The four leaders are now one very large dinner table."
 msgstr "金持ちの家同士が結婚する。四人の頭は、今やひとつのとても大きな食卓だ。"
@@ -1773,33 +3928,132 @@ msgstr "リッチ・アイランド"
 msgid "Rich people order verdicts like they order wine."
 msgstr "金持ちは、ワインを頼むように判決を注文する。"
 
+msgid "Rich, in 1039"
+msgstr "1039年の大金持ち"
+
 msgid "Rival"
+msgstr "商売敵"
+
+msgid "Rival sharks still lending: {have}. There must be none."
+msgstr "まだ貸している商売敵の高利貸し：{have}。ゼロでなければならない。"
+
+msgid "Rival sharks who are friends: {have} of {want}."
+msgstr "友人になった商売敵の高利貸し：{have} / {want}。"
+
+msgid "Rivals"
 msgstr "商売敵"
 
 msgid "Rivals can buy a verdict against you."
 msgstr "商売敵もあなたに不利な判決を買える。"
 
+msgid "Rivals out"
+msgstr "商売敵お断り"
+
+msgid "{rival} and {other} had words, and then more than words. {other} came off worse."
+msgstr "{rival}と{other}が言い合いになり、言い合いでは済まなくなった。ひどい目にあったのは{other}のほう。"
+
+msgid "{rival} are keeping an eye on your borrowers. For a year, more of them will pay on the day."
+msgstr "{rival}があなたの借り手に目を光らせている。一年のあいだ、期日に返す人が増える。"
+
 msgid "{rival} bought a late loan of yours in {town}. That shop is theirs for a year."
 msgid_plural "{rival} bought {n} late loans of yours, one of them in {town}. Those shops are theirs for a year."
 msgstr[0] "{rival}が、{town}のものを含む延滞した貸付を{n}件買い取った。そこの店は一年間、彼らのものだ。"
 
-msgid "{rival} bought this loan. The shop is theirs for another {time}."
-msgstr "{rival}がこの貸付を買い取った。店はあと{time}、彼らのものだ。"
+msgid "{rival} broke the truce. It was only paper, apparently."
+msgstr "{rival}が休戦を破った。ただの紙切れだったらしい。"
+
+msgid "{rival} came by in {town} to talk about the windows. It cost {money}, and the windows are fine."
+msgstr "{rival}が{town}にやって来て、窓の話をした。{money}かかった。窓は無事だ。"
+
+msgid "{rival} closed the book in {town} for the last time. The queue at your door is a little longer."
+msgstr "{rival}が{town}で最後の帳簿を閉じた。あなたの店先の列が少し伸びた。"
+
+msgid "{rival} had tea with somebody at the embassy. Forway's next bill will be bigger."
+msgstr "{rival}が大使館の誰かとお茶を飲んだ。フォーウェイの次の請求が増える。"
+
+msgid "{rival} is finished. The sign in {town} came down before lunch."
+msgstr "{rival}は終わった。{town}の看板は昼前に下ろされた。"
+
+msgid "{rival} know somebody everywhere. For a year, new offices are cheaper."
+msgstr "{rival}はどこにでも知り合いがいる。一年のあいだ、新しい貸付所が安くなる。"
+
+msgid "{rival} lent {other} a hand. Nobody has said what it cost."
+msgstr "{rival}が{other}に手を貸した。いくらかかったのかは、誰も言わない。"
+
+msgid "{rival} opened a lender's office in {town}. There was a ribbon."
+msgstr "{rival}が{town}に貸付所を開いた。リボンまで切っていた。"
+
+msgid "{rival} paid a visit to a shop in {town} that owed you. It's boarded up now."
+msgstr "{rival}が、あなたに借りのある{town}の店を訪ねた。今は板が打たれている。"
+
+msgid "{rival} paid off a borrower of yours in {town}, and kept them."
+msgstr "{rival}が{town}の借り手の借金を肩代わりし、そのまま自分の客にした。"
+
+msgid "{rival} put in a word for you in the {region}. People are less angry."
+msgstr "{rival}が{region}で口添えしてくれた。人々の怒りが少し収まった。"
+
+msgid "{rival} sent people to you in {town}: \"Honest enough, for a lender.\""
+msgstr "{rival}が{town}であなたに客を回してくれた。「金貸しにしては正直だよ」"
+
+msgid "{rival} told stories about you all over the {region}. Some of them are true."
+msgstr "{rival}が{region}じゅうであなたの噂を広めた。いくつかは本当だ。"
+
+msgid "{rival} told you which page Forway doesn't read. The next bill will be smaller."
+msgstr "{rival}が、フォーウェイの読まないページを教えてくれた。次の請求は減る。"
+
+msgid "Road"
+msgstr "道中"
+
+msgid "Road maintainer"
+msgstr "道路整備員"
+
+msgid "Road Maintenance Assistance"
+msgstr "道路整備の手伝い"
 
 msgid "Roadblock"
 msgstr "通せんぼ"
 
+msgid "Robberies"
+msgstr "盗難"
+
+msgid "Ruined"
+msgstr "破産した"
+
+msgid "Run away"
+msgstr "夜逃げ"
+
 msgid "run it"
 msgstr "支配"
+
+msgid "Run it yourself"
+msgstr "自分でやる"
 
 msgid "Runners who bring Walking Heart stones down from Hifuna."
 msgstr "ウォーキングハートの石をヒフナから運び下ろす運び屋たち。"
 
+msgid "Running"
+msgstr "貸付中"
+
 msgid "Runs a franchise model in the countryside and never kills."
 msgstr "田舎でフランチャイズを営み、決して殺さない。"
 
+msgid "Runs {town} for you since {year}."
+msgstr "{year}年から{town}を任されている。"
+
+msgid "Rupert"
+msgstr "ルパート"
+
+msgid "Salt maker"
+msgstr "塩職人"
+
 msgid "Saltwater"
 msgstr "ソルトウォーター"
+
+msgid "Same side"
+msgstr "同じ側"
+
+msgid "Same towns"
+msgstr "同じ町"
 
 msgid "Sanbi loyalists who want their king back."
 msgstr "王を取り戻したいサンビの忠臣たち。"
@@ -1819,6 +4073,12 @@ msgstr "サンビの村々がまた自分たちの長を選び、大義は怒れ
 msgid "Sandwich"
 msgstr "サンドイッチ"
 
+msgid "Sapphire"
+msgstr "サファイア"
+
+msgid "Sapphire adventurer"
+msgstr "サファイアの冒険者"
+
 msgid "Save here"
 msgstr "ここに保存"
 
@@ -1837,8 +4097,20 @@ msgstr "保存：帳簿が閉じる"
 msgid "Saves"
 msgstr "セーブ"
 
+msgid "Say nothing"
+msgstr "何も言わない"
+
 msgid "Say the ink has faded"
 msgstr "インクが薄れたと言う"
+
+msgid "Says there was a Walking Flathead, and that running works. People only believe the running."
+msgstr "ウォーキング・フラットヘッドは本当にいた、逃げるのが効く、と言う。皆が信じるのは逃げるほうだけ。"
+
+msgid "Scandals"
+msgstr "醜聞"
+
+msgid "Secret quests and official matters for Forway, after Adventurer School and years of loyal service."
+msgstr "フォーウェイの極秘の依頼と公務。冒険者学校を出て、長年忠実に勤めた者だけ。"
 
 msgid "Section #9 is added to the treaty: Forway manages essential goods and pays subsidies."
 msgstr "条約に第9条が加わる。フォーウェイが必需品を管理し、補助金を払う。"
@@ -1846,20 +4118,53 @@ msgstr "条約に第9条が加わる。フォーウェイが必需品を管理�
 msgid "Section #9 is added: Forway manages essential goods."
 msgstr "第9条が加わる。フォーウェイが必需品を管理する。"
 
+msgid "See every chip"
+msgstr "すべての札を見る"
+
+msgid "See how it went"
+msgstr "どうだったか見る"
+
+msgid "See it"
+msgstr "見る"
+
+msgid "See it on the map"
+msgstr "地図で見る"
+
+msgid "See one at once, or play the last days before it in a test house. Your own house stays as it is."
+msgstr "すぐに見るか、その直前の数日を試しの家で遊ぶ。自分の家はそのまま。"
+
 msgid "See what every borrower owes anyone, and buy any of those debts."
 msgstr "借り手が誰にいくら借りているか全部見えて、そのどれでも買い取れる。"
 
 msgid "Sell an extension."
 msgstr "延長を1回売る。"
 
+msgid "Sell more extra months than this, and the generation ends at the next council."
+msgstr "これより多くひと月を売ると、次の評議会でこの代が終わる。"
+
 msgid "Sell the same borrower four extensions."
 msgstr "同じ借り手に延長を4回売る。"
+
+msgid "Send a gift"
+msgstr "贈り物を送る"
 
 msgid "Send flowers"
 msgstr "花を贈る"
 
+msgid "Send the battalion home"
+msgstr "大隊を帰らせる"
+
 msgid "Send the heir out to collect"
 msgstr "跡継ぎを取り立てに出す"
+
+msgid "Send them back"
+msgstr "送り返す"
+
+msgid "Send trouble"
+msgstr "厄介ごとを送る"
+
+msgid "Send trouble twenty times."
+msgstr "厄介ごとを20回送りつける。"
 
 msgid "Send your regards"
 msgstr "よろしくと伝える"
@@ -1873,8 +4178,8 @@ msgstr "和解する"
 msgid "Seven centuries. Everybody owes you something."
 msgstr "七つの世紀。だれもがあなたに借りがある。"
 
-msgid "{share} of what you earn"
-msgstr "稼ぎの{share}"
+msgid "Shake hands"
+msgstr "握手する"
 
 msgid "Shark"
 msgstr "高利貸し"
@@ -1882,20 +4187,99 @@ msgstr "高利貸し"
 msgid "Shark loan"
 msgstr "高利貸しの貸付"
 
-msgid "Shark rate here"
-msgstr "ここの高利貸しの利率"
+msgid "Shark loans"
+msgstr "高利の貸付"
+
+msgid "Shark name"
+msgstr "高利貸しの名"
+
+msgid "Shark's name"
+msgstr "高利貸しの名"
+
+msgid "She asks after your mother, and she knows what your mother owes."
+msgstr "お母さんは元気かと聞いてくる。お母さんの借りの額も知っている。"
+
+msgid "She called her old. To her face"
+msgstr "年寄りと言った。面と向かって"
+
+msgid "She corrected his sum"
+msgstr "足し算を直した"
+
+msgid "She does the sum in her head, and then she does you."
+msgstr "まず暗算で勘定を済ませ、それからあなたを片づける。"
+
+msgid "She forgives nobody, but she always tells you so first."
+msgstr "誰も許さない。でも、必ず先にそう言ってくれる。"
+
+msgid "She forgives your debt with a sigh you'll hear for years."
+msgstr "何年も耳に残るため息とともに、借金を許してくれる。"
+
+msgid "She has never raised her voice. Nobody has ever asked her to repeat herself."
+msgstr "声を荒らげたことがない。聞き返した者もいない。"
+
+msgid "She left before the bill"
+msgstr "勘定の前に帰った"
+
+msgid "She lends money so that people have a reason to come in and talk."
+msgstr "金を貸すのは、みんなが寄っておしゃべりする口実になるから。"
+
+msgid "She lets the tea go cold while you explain. It always goes cold."
+msgstr "あなたが言い訳するあいだ、お茶が冷めるままにする。必ず冷める。"
+
+msgid "She means to own the coast by forty. She has said so for ten years."
+msgstr "四十歳までに海岸をまるごと手に入れるつもり。もう十年そう言っている。"
+
+msgid "She offered to buy the shop"
+msgstr "店を買おうと申し出た"
+
+msgid "She reads you the whole contract out loud. Twice, if you yawn."
+msgstr "契約書を最初から最後まで読み上げる。あくびをすれば、二度。"
+
+msgid "She told people who won"
+msgstr "どっちが勝ったか、言いふらした"
+
+msgid "She writes his contracts"
+msgstr "契約書を代わりに書いている"
+
+msgid "Shizue"
+msgstr "シズエ"
+
+msgid "Shops shut"
+msgstr "閉まった店"
 
 msgid "Shops taken"
 msgstr "取り上げた店"
 
+msgid "Shouted across the kingdom's towns to gather every adventurer who is free. It can't be taken back quietly."
+msgstr "王国の町じゅうに叫んで、手の空いた冒険者を全員集める。こっそり取り下げることはできない。"
+
+msgid "Show all {n}"
+msgid_plural "Show all {n}"
+msgstr[0] "{n}か所すべて見る"
+
+msgid "Show on the map"
+msgstr "地図で見る"
+
+msgid "Shut"
+msgstr "閉店"
+
 msgid "Sick of the BS, they cut the chokers, walk out and keep the keys."
 msgstr "クソみたいな話にうんざりして、チョーカーを切り、出ていき、鍵は手放さない。"
 
-msgid "Signed for your exile"
-msgstr "追放に署名した地域"
+msgid "Signed for exile"
+msgstr "追放に署名"
 
 msgid "Signed in blood"
 msgstr "血の署名"
+
+msgid "Signed, sealed, and the sign is coming down."
+msgstr "署名も印も済み、看板が下ろされていく。"
+
+msgid "since {year}"
+msgstr "{year}年から"
+
+msgid "Sit down. You look thin. How is the family?"
+msgstr "お座り。痩せたね。家族は元気？"
 
 msgid "Slavery ends on paper, so the slavers move to paper."
 msgstr "奴隷制が紙の上で終わる。だから奴隷商人は紙の上に移る。"
@@ -1903,14 +4287,44 @@ msgstr "奴隷制が紙の上で終わる。だから奴隷商人は紙の上に
 msgid "Slower, but free."
 msgstr "遅いが、ただだ。"
 
+msgid "sly"
+msgstr "ずる賢い"
+
+msgid "Small farm owner"
+msgstr "小農場主"
+
 msgid "Small groups on the Deltacross trails start using the name because nobody takes it seriously."
 msgstr "デルタクロスの小道の小さな集団が、誰も本気にしないからと、この名前を使い始める。"
 
 msgid "Small guilds led by women start covering for each other on the Forway to Sanbi road, where the Blue Wozens have just turned up."
 msgstr "女性が率いる小さなギルドが、フォーウェイからサンビへの道で互いをかばい始める。ブルーウォゼンズが現れたばかりの道だ。"
 
+msgid "Small house"
+msgstr "小さな家"
+
+msgid "Small, old and in your way."
+msgstr "小さくて、年寄りで、邪魔なところにいる。"
+
+msgid "Soft heart"
+msgstr "情け深い"
+
+msgid "Sold everything to you"
+msgstr "すべてをあなたに売った"
+
+msgid "Some die on the way, and some run away with a new face from a nari gel. You don't know which until somebody finds them."
+msgstr "道中で死ぬ者もいれば、ナリジェルで顔を変えて逃げる者もいる。誰かが見つけるまで、どちらかはわからない。"
+
+msgid "Somebody"
+msgstr "誰か"
+
+msgid "Somebody at the door for you"
+msgstr "お客さんですよ"
+
 msgid "Somebody dug a tunnel"
 msgstr "誰かがトンネルを掘った"
+
+msgid "Somebody is looking"
+msgstr "捜索中"
 
 msgid "Somebody proved you know the wrong people. An authority signed for your exile."
 msgstr "まずい相手と知り合いだと、誰かに証明された。ある権威があなたの追放に署名した。"
@@ -1921,8 +4335,32 @@ msgstr "誰かが「上限」と口にする"
 msgid "Somebody signs for your exile"
 msgstr "誰かがあなたの追放に署名する"
 
+msgid "Somebody was sent to sit in this office. Pay them to go, or send them back."
+msgstr "誰かが送り込まれて、この貸付所に居座っている。金を払って帰すか、送り返すか。"
+
+msgid "Somebody who borrowed from your office in town and ran away with what they owed."
+msgstr "町の貸付所で借りて、借りたまま逃げた誰か。"
+
+msgid "Somebody will be over to threaten you. After lunch."
+msgstr "誰かが脅しに行くよ。昼飯のあとで。"
+
+msgid "Somebody wrote this address on all the mail. They land on the roof, and they wait for an answer."
+msgstr "誰かが郵便という郵便にこの住所を書いた。屋根に降りて、返事を待っている。"
+
+msgid "Somewhere, people are very angry with you."
+msgstr "どこかで、人々があなたにひどく怒っている。"
+
+msgid "Soul Energy Assist"
+msgstr "魂のエネルギー補助"
+
 msgid "Sounds"
 msgstr "サウンド"
+
+msgid "Stable hand"
+msgstr "厩舎係"
+
+msgid "Stable hand manager"
+msgstr "厩舎の頭"
 
 msgid "Start a house"
 msgstr "家を興す"
@@ -1933,11 +4371,38 @@ msgstr "新しい家を興す"
 msgid "Start with a pile of the old kingdom's money."
 msgstr "古い王国の金を山ほど持って始まる。"
 
+msgid "Stats"
+msgstr "記録"
+
 msgid "Stay out of it"
 msgstr "関わらない"
 
+msgid "Stays with you, and trust grows easily."
+msgstr "そばにいてくれて、信用も育ちやすい。"
+
+msgid "Steward"
+msgstr "執事"
+
+msgid "Steward of {town}"
+msgstr "{town}の執事"
+
+msgid "Stewards hired"
+msgstr "雇った執事"
+
+msgid "Stewards you hired"
+msgstr "雇った執事"
+
+msgid "Stewards' shares"
+msgstr "執事の取り分"
+
+msgid "Still a Pearl after 66 years. Turned down every promotion, and mended half the roads around Sanbi."
+msgstr "66年たってもパールのまま。昇格をすべて断り、サンビ周辺の道の半分を直した。"
+
 msgid "Still here"
 msgstr "まだここにいる"
+
+msgid "Still owed"
+msgstr "残りの借り"
 
 msgid "Still owed from last time"
 msgstr "前回の残り"
@@ -1945,11 +4410,35 @@ msgstr "前回の残り"
 msgid "Still there, still the same size, still the same deal. The one faction that never changed."
 msgstr "まだそこにいて、まだ同じ大きさで、まだ同じ取り決めだ。一度も変わらなかった唯一の派閥。"
 
+msgid "Stolen"
+msgstr "盗まれた"
+
 msgid "Stop the clock on their debts"
 msgstr "借金の時計を止める"
 
+msgid "Stopped"
+msgstr "停止中"
+
+msgid "Store"
+msgstr "預ける"
+
+msgid "Store a hundred Sapphires with Forway."
+msgstr "フォーウェイに100サファイアを預ける。"
+
+msgid "Store by itself, keep"
+msgstr "自動で預ける、残すのは"
+
+msgid "Stored with Forway"
+msgstr "フォーウェイに預けた金"
+
 msgid "Straight from the shell"
 msgstr "殻から取れたて"
+
+msgid "Street cleaner"
+msgstr "道路の掃除人"
+
+msgid "Strength"
+msgstr "勢い"
 
 msgid "strong"
 msgstr "強い"
@@ -1957,29 +4446,92 @@ msgstr "強い"
 msgid "Strong knuckles"
 msgstr "固いこぶし"
 
+msgid "stubborn"
+msgstr "頑固"
+
 msgid "Sundeath keeps their banners the longest, since it never needed convincing."
 msgstr "サンデスが一番長く彼らの旗を掲げる。もともと説得など要らなかったからだ。"
 
 msgid "Sundeath's pharaoh"
 msgstr "サンデスのファラオ"
 
+msgid "superstitious"
+msgstr "迷信深い"
+
 msgid "{s} s"
 msgstr "{s}秒"
+
+msgid "Tailor"
+msgstr "仕立屋"
+
+msgid "Tainara"
+msgstr "タイナラ"
+
+msgid "Take a copy of this house to 1390"
+msgstr "この家の写しを1390年へ"
+
+msgid "Take it, take it! We'll talk about it later."
+msgstr "いいから、取っときな！話はまた今度だ。"
+
+msgid "Take out"
+msgstr "引き出す"
 
 msgid "Take the shop"
 msgstr "店を取り上げる"
 
+msgid "Take your time. I'm charging for it."
+msgstr "ごゆっくり。その分も請求するから。"
+
+msgid "Taken from Forway"
+msgstr "引き出し"
+
+msgid "Takes it badly when you set terms they don't believe in."
+msgstr "納得しない条件を押しつけると、機嫌を損ねる。"
+
+msgid "Talked the hunters of Blood into taking Forway's badge, by showing them the pay."
+msgstr "給金を見せて、ブラッドの狩人たちにフォーウェイのバッジを受け取らせた。"
+
+msgid "Tanner"
+msgstr "革なめし職人"
+
 msgid "Teach the heir the book"
 msgstr "跡継ぎに帳簿を教える"
+
+msgid "Teacher"
+msgstr "教師"
 
 msgid "Tear up the worst contracts"
 msgstr "一番ひどい契約を破り捨てる"
 
+msgid "Tell Forway"
+msgstr "フォーウェイに密告"
+
+msgid "Tell Forway about {who}?"
+msgstr "{who}をフォーウェイに密告する？"
+
+msgid "Tell them everything"
+msgstr "洗いざらい話す"
+
+msgid "Ten days to go, with enough money for the bill."
+msgstr "あと十日。請求を払う金は足りている。"
+
+msgid "Ten days until the third head of the house picks a backer."
+msgstr "三代目当主が後ろ盾を選ぶまで、あと十日。"
+
 msgid "Ten portraits on the stairs"
 msgstr "階段に並ぶ十の肖像"
 
+msgid "Terms against their nature"
+msgstr "性分に反する条件"
+
 msgid "Terms of service"
 msgstr "利用規約"
+
+msgid "Test house"
+msgstr "試しの家"
+
+msgid "Test the game"
+msgstr "ゲームを試す"
 
 msgid "Text size"
 msgstr "文字サイズ"
@@ -1993,6 +4545,9 @@ msgstr "その一家とは男爵の家で、コザクは許していない。ブ
 msgid "That isn't a save"
 msgstr "それはセーブではない"
 
+msgid "That was the last straw. {who} closed for good."
+msgstr "それがとどめになった。{who}は店を閉じ、二度と開けなかった。"
+
 msgid "The adventurers came back, one short, with a chest. Your part was as good as they said."
 msgstr "冒険者たちが戻ってきた。ひとり足りず、箱をひとつ持って。分け前は言っていたとおりだった。"
 
@@ -2001,6 +4556,9 @@ msgstr "冒険者の縄が戻ってきた。戻ってきたのはそれだけだ
 
 msgid "The angriest region is at {ire} of 100. A gift takes {n} off everywhere, and the next one costs more."
 msgstr "一番怒っている地域は100のうち{ire}。贈り物ひとつで至るところが{n}下がり、次はもっと高くつく。"
+
+msgid "The backer's cut"
+msgstr "後ろ盾の取り分"
 
 msgid "The bad Wood Yabuca get in. The guild starts selling protection from the Wood People it sets loose itself."
 msgstr "悪いウッド・ヤブカが入り込む。ギルドは、自分で放ったウッドピープルから守ってやると言って金を取り始める。"
@@ -2032,14 +4590,14 @@ msgstr "請求が払われなかった。フォーウェイが借金を取り立
 msgid "The bill wasn't paid. You owe {money}. Until it's paid, Forway takes nine tenths of everything you earn. If any of it is still owed after the next council, the house is finished, and it's a final end."
 msgstr "請求が払われなかった。借りは{money}。返し終えるまで、フォーウェイが稼ぎの十分の九を取る。次の評議会のあとにも残っていれば、家は終わる。やり直しはきかない。"
 
-msgid "The bill: called in. You owe {money}."
-msgstr "請求：取り立て中。借りは{money}。"
-
 msgid "The bill: settled"
 msgstr "請求：支払い済み"
 
 msgid "The Blood and Soil groups are rivals. Lend too much to one and the other stops paying."
 msgstr "ブラッドとソイルのグループは敵同士。片方に貸しすぎると、もう片方が払わなくなる。"
+
+msgid "The body of {who} was found near {town}. There's still time for a revival."
+msgstr "{who}の遺体が{town}の近くで見つかった。まだ蘇生に間に合う。"
 
 msgid "The book"
 msgstr "帳簿"
@@ -2061,6 +4619,12 @@ msgstr "貸付所と貸付所の間で荷車が立ち往生している。フォ
 
 msgid "The catch: {text}"
 msgstr "難点：{text}"
+
+msgid "The chance that it comes out this year who you pay. Most of your influence there would be gone, and people would be angrier. It grows with your influence and with their ire."
+msgstr "誰に金を払っているか、今年ばれる見込み。そこでの影響力はほとんど消え、人々の怒りも増す。影響力と怒りが大きいほど高くなる。"
+
+msgid "The chance that the King Fest brings a new king this year. He owes you nothing, and most of your influence there is gone."
+msgstr "今年のキング祭で王が代わる見込み。新しい王はあなたに何の借りもなく、そこでの影響力はほとんど消える。"
 
 msgid "The chest won't close"
 msgstr "閉まらない金庫"
@@ -2089,8 +4653,17 @@ msgstr "男爵との契約がこじれる。コザクとほか二人が、男爵
 msgid "The council of {year}"
 msgstr "{year}年の評議会"
 
+msgid "The day this loan has to be paid back."
+msgstr "この貸付を返さなければならない日。"
+
 msgid "The desert is closed, and Forway counts you among the people who closed it. An authority signed for your exile."
 msgstr "砂漠は閉ざされ、フォーウェイはあなたも閉ざした側に数えている。ある権威があなたの追放に署名した。"
+
+msgid "The desk was too high for him"
+msgstr "机が高すぎた"
+
+msgid "The end"
+msgstr "終わり"
 
 msgid "The end, in 1390"
 msgstr "結末、1390年"
@@ -2098,11 +4671,29 @@ msgstr "結末、1390年"
 msgid "The family disappears on the road. The two brothers start with the bandits nearest home."
 msgstr "家族が道中で消える。兄弟は家から一番近い盗賊から始める。"
 
+msgid "The family gets a fairer name. It decides who will back the next heir."
+msgstr "家の名が良心的なほうへ動く。次の跡継ぎに誰がつくかを決める。"
+
+msgid "The family gets a shark's name. It decides who will back the next heir."
+msgstr "家の名が高利貸しのほうへ動く。次の跡継ぎに誰がつくかを決める。"
+
+msgid "The family name is at {want} or more. Now: {have}."
+msgstr "家の名が{want}以上。今：{have}。"
+
+msgid "The family name is under {want}. Now: {have}."
+msgstr "家の名が{want}未満。今：{have}。"
+
 msgid "The family name is worth 20% more."
 msgstr "家の名の値打ちが20%上がる。"
 
 msgid "The family sits down with the map. There are more towns on it than chairs in the room."
 msgstr "家族が地図を囲んで座る。地図の町のほうが、部屋の椅子より多い。"
+
+msgid "The family's own"
+msgstr "家の収入"
+
+msgid "The Farm King and the Booze King don't haggle. The price stated is the price, the first time and the tenth."
+msgstr "ファームキングとブーズキングは値切らせない。言った値段が値段だ。一度目も、十度目も。"
 
 msgid "The farm south of Forway is destroyed when a Hifuna beast explodes in it. The other franchises carry on."
 msgstr "フォーウェイの南の農園が、中でヒフナの魔獣が爆発して壊れる。ほかのフランチャイズは続く。"
@@ -2110,14 +4701,26 @@ msgstr "フォーウェイの南の農園が、中でヒフナの魔獣が爆発
 msgid "The few who are left move toward Fuhrair and turn to living long enough to see it happen."
 msgstr "残ったわずかな者はフライアのほうへ移り、その日を見届けられるほど長く生きることに力を注ぐ。"
 
+msgid "The first month isn't over yet."
+msgstr "最初のひと月がまだ終わっていない。"
+
 msgid "The franchise model: one chef, one herbalist and ten cultivators for each farm."
 msgstr "フランチャイズ方式。農園ごとに料理人1人、薬草師1人、栽培者10人。"
 
 msgid "The gang is now three generations of people working for one boss who no longer says why."
 msgstr "一味は今や三世代。もう理由を言わなくなった親分ひとりのために働いている。"
 
+msgid "The guild's book"
+msgstr "ギルドの帳簿"
+
+msgid "The guild's Sapphire"
+msgstr "ギルドのサファイア"
+
 msgid "The guilds take Hidden Soreno's money and protection and answer to them from here on."
 msgstr "ギルドはヒドゥン・ソレノの金と庇護を受け、ここから先は彼らに従う。"
+
+msgid "The heir"
+msgstr "跡継ぎ"
 
 msgid "The heir takes the chair"
 msgstr "跡継ぎが椅子に着く"
@@ -2133,6 +4736,12 @@ msgstr "家は立ち、帳簿は開き、次の者のための椅子がある。
 
 msgid "The house stood for"
 msgstr "家が続いた年月"
+
+msgid "The house's own money at the end of each month, year or five years: in the chest, out with borrowers, and out with Forway."
+msgstr "月、年、五年の終わりごとの家自身の金。箱の中、借り手のもと、フォーウェイのもと。"
+
+msgid "The king is whoever tore out the last one's tusks. Cheap, until the next King Fest."
+msgstr "王とは、前の王の牙を引っこ抜いた者。安い。次のキング祭までは。"
 
 msgid "The king's guards refuse to hand in their bows and hold the woods around Sanbi."
 msgstr "王の番兵たちが弓を差し出すのを拒み、サンビのまわりの森を押さえる。"
@@ -2155,11 +4764,17 @@ msgstr "最後の一団が登り、下りてこない。隠した石は今もど
 msgid "The last guides go back to showing people the way, for tips."
 msgstr "最後の案内人たちは、心づけをもらって道を教える仕事に戻る。"
 
+msgid "The last lender"
+msgstr "最後の金貸し"
+
 msgid "The last of the first Fallen Tree are caught or revived into debt."
 msgstr "最初のフォールンツリーの最後の者たちが、捕まるか、蘇生されて借金を背負う。"
 
 msgid "The last of them walk into Bahyum Castle on a bad mood day."
 msgstr "最後の者たちが、機嫌の悪い日にバヒュム城へ入っていく。"
+
+msgid "The last place anybody saw them."
+msgstr "最後に姿を見られた場所。"
 
 msgid "The last subgroup stops pretending to be a group."
 msgstr "最後の小集団が、集団のふりをやめる。"
@@ -2182,17 +4797,35 @@ msgstr "フォーウェイからの借入が、かつてないほどふくらん
 msgid "The most money, if you chase it. Four in ten don't pay on the day."
 msgstr "追いかけるなら、一番金になる。十人に四人は期日に払わない。"
 
+msgid "The most now"
+msgstr "今の最高"
+
+msgid "The name"
+msgstr "名"
+
 msgid "The name moves toward the terms you lend on, and it decides who will back the next heir. It's worth {times} times the first one's: every loan is that much bigger. The next heir gets {next}."
 msgstr "名は貸付の条件のほうへ動き、次の跡継ぎに誰がつくかを決める。値打ちは初代の{times}倍で、その分すべての貸付が大きくなる。次の跡継ぎが受け継ぐのは{next}。"
 
+msgid "The name's worth"
+msgstr "名の値打ち"
+
 msgid "The new game ends here."
 msgstr "新しいゲームはここで終わる。"
+
+msgid "The next heir"
+msgstr "次の跡継ぎ"
 
 msgid "The next heir inherits a tenth more of everything."
 msgstr "次の跡継ぎが受け継ぐものすべてが10分の1増える。"
 
 msgid "The next heir inherits a tenth more."
 msgstr "次の跡継ぎが受け継ぐ分が10分の1増える。"
+
+msgid "The next one"
+msgstr "次の贈り物"
+
+msgid "The office's level. Every level brings another borrower, until the town is full, and bigger loans."
+msgstr "貸付所のレベル。上がるたびに借り手がひとり増え（町がいっぱいになるまで）、貸付も大きくなる。"
 
 msgid "The old bandit gang is long gone after a war with its own children. The guilds that descend from it run Flatland and pick who sits in the embassy."
 msgstr "古い盗賊団は、自分の子どもたちとの争いの末にとうに消えた。その流れをくむギルドがフラットランドを仕切り、大使館に誰が座るかを選ぶ。"
@@ -2203,14 +4836,14 @@ msgstr "あなたのあとを継ぐ者には意見があり、夕食の席で口
 msgid "The only heist by the original Beer Balls: fat men in Tolerideme after beer money, caught on the spot."
 msgstr "元祖ビアボールズの唯一の強盗。トレリデメの太った男たちがビール代を狙い、その場で捕まった。"
 
-msgid "The other lender"
-msgstr "もうひとりの金貸し"
-
 msgid "The other lender buys a late loan"
 msgstr "もうひとりの金貸しが延滞した貸付を買う"
 
 msgid "The palace still has a bench free. Merchants on it hear things a year early."
 msgstr "宮殿にはまだ長椅子がひとつ空いている。そこに座る商人は、一年早く話を聞く。"
+
+msgid "The palace. Somebody always knows which drawer the paper is in."
+msgstr "宮殿。その書類がどの引き出しにあるか、必ず誰かが知っている。"
 
 msgid "The peak as Pussy Power, with dog tags and an insignia on the right arm."
 msgstr "プッシーパワーとしての最盛期。認識票と、右腕の記章。"
@@ -2220,6 +4853,12 @@ msgstr "ファラオの言葉は絶対だ。勅令ひとつで貸付がまとめ
 
 msgid "The pharaoh's word: some of your loans never existed."
 msgstr "ファラオの言葉：あなたの貸付のいくつかは、初めから存在しなかった。"
+
+msgid "The pie adds up"
+msgstr "パイの計算が合う"
+
+msgid "The portrait is free. It takes three months, the sitter mustn't move, and the painter needs the good chair."
+msgstr "肖像画は無料。三か月かかり、モデルは動いてはならず、画家にはいい椅子が要る。"
 
 msgid "The present day"
 msgstr "今このとき"
@@ -2236,11 +4875,23 @@ msgstr "誰かが新しいローラーの金を出すまで、印刷屋は契約
 msgid "The Prosperity Treaty. Forway is founded, with embassies, adventurers and one currency."
 msgstr "繁栄条約。フォーウェイができ、大使館と冒険者とひとつの通貨が生まれる。"
 
+msgid "The quest brought too little. They paid a part, rest a few days, and go again for the remainder."
+msgstr "依頼の儲けが足りなかった。一部だけ払って数日休み、残りを稼ぎにまた出る。"
+
+msgid "The quest is over, and they're walking home to your office."
+msgstr "依頼は終わり、あなたの貸付所へ歩いて戻っている。"
+
+msgid "The quest they took at the embassy, near {town}."
+msgstr "大使館で受けた、{town}の近くの依頼。"
+
 msgid "The question of the year lands in the book"
 msgstr "年に一度の問いが帳簿に載る"
 
 msgid "The quickest money of any backer."
 msgstr "どの後ろ盾よりも早く金になる。"
+
+msgid "The region is so angry that it signs for your exile at the next yearly gathering."
+msgstr "怒りが激しく、次の年に一度の会合であなたの追放に署名する。"
 
 msgid "The research pays off. Some of their members are far older than they should be."
 msgstr "研究が実を結ぶ。仲間の何人かは、ありえないほど年を取っている。"
@@ -2248,17 +4899,47 @@ msgstr "研究が実を結ぶ。仲間の何人かは、ありえないほど年
 msgid "The richest people in Forway, slow to act and extremely precise. Flatland's bandit guilds fold into them."
 msgstr "フォーウェイ一の金持ちたち。動きは遅く、きわめて正確。フラットランドの盗賊ギルドがその傘下に入る。"
 
+msgid "The right desk"
+msgstr "しかるべき机"
+
 msgid "The road is mud"
 msgstr "道が泥だらけ"
 
+msgid "The sand likes you. The sand has poor taste."
+msgstr "砂はおまえを気に入った。砂は趣味が悪い。"
+
 msgid "The shop is boarded up. The whole street saw it."
 msgstr "店に板が打たれた。通りじゅうが見ていた。"
+
+msgid "The shop is empty. Somebody else may open here."
+msgstr "店は空いている。別の誰かがここで開くかもしれない。"
+
+msgid "The steward chose"
+msgstr "執事が選択"
 
 msgid "The steward decides for you"
 msgstr "執事が代わりに決めている"
 
 msgid "The steward holds this council in {n} s."
 msgstr "あと{n}秒で執事がこの評議会を進める。"
+
+msgid "The steward lends, collects and answers for you, and keeps a fifth of what it earns."
+msgstr "執事が代わりに貸し、回収し、返事をする。稼ぎの五分の一は執事のもの。"
+
+msgid "The steward picks the terms here by their own nature. Pick others yourself, and yours stay."
+msgstr "ここの条件は執事が性分で選ぶ。自分で別の条件を選べば、そちらが残る。"
+
+msgid "The steward's fifth"
+msgstr "執事の五分の一"
+
+msgid "The story runs from {from} to {to}."
+msgstr "物語は{from}年から{to}年まで。"
+
+msgid "The terms here are yours, and the steward leaves them alone. If they go against the steward's nature, it costs you trust."
+msgstr "ここの条件はあなたが決めたもの。執事は手を出さない。執事の性分に反していれば、信用が減る。"
+
+msgid "The terms they choose where you haven't chosen any. Before a town or Forway has had enough, they go back to fair."
+msgstr "あなたが条件を選んでいない所で、執事が選ぶ条件。町やフォーウェイが限界になる前に、良心的に戻す。"
 
 msgid "The three sisters come to Tolerideme and turn it into farmland over the next sixty years."
 msgstr "三姉妹がトレリデメに来て、それから六十年かけて農地に変える。"
@@ -2275,8 +4956,14 @@ msgstr "木々があなたの借り手をふたり踏んでいった。わざと
 msgid "The triangle way"
 msgstr "トライアングル流"
 
+msgid "The truce"
+msgstr "休戦の約束"
+
 msgid "The trusted house"
 msgstr "信頼される家"
+
+msgid "The uprising"
+msgstr "蜂起"
 
 msgid "The uprising fails. A desert nobody can cross starves the people holding it first, and Gandew and Forway take the towers back one by one."
 msgstr "蜂起は失敗する。誰も渡れない砂漠は、まず押さえている者たちを飢えさせる。ガンデューとフォーウェイが塔をひとつずつ取り返す。"
@@ -2293,6 +4980,9 @@ msgstr "蜂起。トレリデメに農業の長と酒の長ができる。"
 msgid "The villages became a kingdom through the treaty, as an exchange of favors. Leaders and governor keep each other in check, and Deltacross votes by the back door."
 msgstr "村々は条約によって、持ちつ持たれつで王国になった。長たちと総督は互いを見張り合い、デルタクロスは裏口から票を入れる。"
 
+msgid "The villages of the region follow the nearest city that has a steward. You can take any of them back."
+msgstr "地域の村は、執事のいる一番近い都市に従う。どの村もあとで取り戻せる。"
+
 msgid "The Walking Heart stone, then every road between Forway and Sanbi."
 msgstr "まずウォーキングハートの石、それからフォーウェイとサンビの間のすべての道。"
 
@@ -2305,8 +4995,14 @@ msgstr "サンデスを含む地図の南全体、そしてフォーウェイま
 msgid "The wilds between Forway and Sanbi and the Lishin Ruins. The present den is not the first."
 msgstr "フォーウェイとサンビの間の荒野と、リシン遺跡。今の巣穴は最初のものではない。"
 
+msgid "The world"
+msgstr "世の中"
+
 msgid "The world is as it was. Only the book is different."
 msgstr "世界は元のまま。違うのは帳簿だけだ。"
+
+msgid "The year"
+msgstr "年"
 
 msgid "The {nth} head of {house} took the chair, with {backer} behind the house."
 msgstr "{house}の{n}代目当主が椅子に着いた。家の後ろには{backer}がいる。"
@@ -2317,17 +5013,35 @@ msgstr "彼らの最盛期。農園がひとつ焼けるたびに、ふたつで
 msgid "Their best years: Flatland, Sundeath and the roads into Forway."
 msgstr "彼らの最盛期。フラットランド、サンデス、フォーウェイへの道。"
 
+msgid "Their cut"
+msgstr "取り分"
+
 msgid "Their grandchildren join the embassy, so the protection fades each generation."
 msgstr "孫たちは大使館に加わるので、守りは代ごとに薄れていく。"
 
 msgid "Their insignia goes up on TOP WANTED and never comes down."
 msgstr "彼らの記章が「最重要指名手配」に貼られ、二度とはがされない。"
 
+msgid "Their names are still on the way. Try again in a moment."
+msgstr "名前はまだこちらに向かっている。少ししてからもう一度。"
+
+msgid "Their pay: this share of the profit of every town they run. What you collect yourself has no share in it."
+msgstr "給金。受け持つ町それぞれの儲けから、これだけ取る。あなたが自分で回収した分は含まれない。"
+
 msgid "Their peak: friends in every embassy, and officials in Forway's own ranks."
 msgstr "彼らの絶頂期。すべての大使館に友人がいて、フォーウェイの中にも役人がいる。"
 
+msgid "Theirs for"
+msgstr "よそのもの"
+
 msgid "Then it was time for a council, so the clock stopped and waited for you."
 msgstr "そして評議会の時が来たので、時計は止まってあなたを待っていた。"
+
+msgid "Then their family"
+msgstr "その後は一家が"
+
+msgid "There and back"
+msgstr "往復"
 
 msgid "There is an office of yours in every region, and a clean page with your name on it in every embassy. Everyone owes you something. Nobody has noticed that it's everyone."
 msgstr "どの地域にもあなたの貸付所があり、どの大使館にもあなたの名が載ったきれいなページがある。だれもがあなたに借りがある。それが本当に全員だとは、誰も気づいていない。"
@@ -2338,11 +5052,23 @@ msgstr "金が足りない。フォーウェイは残りを取り立て、返し
 msgid "There isn't enough. You already owe from last time, so this ends the house."
 msgstr "金が足りない。前回の借りが残っているので、家はここで終わる。"
 
+msgid "There's a Pearl missing. I know where you live."
+msgstr "1パール足りない。住所は知っているぞ。"
+
+msgid "There's pie. The pie is on the bill."
+msgstr "パイがある。パイ代は請求に入っている。"
+
 msgid "These would have you, going by your name in {year}."
 msgstr "{year}年のあなたの名なら、受け入れてくれるのはこの者たち。"
 
 msgid "They act out of Forway, with Flatland's bandit guilds folded under them. 4 leaders and 15+ Sorenos."
 msgstr "フォーウェイを拠点に動き、フラットランドの盗賊ギルドを傘下に置く。頭4人、ソレノ15人以上。"
+
+msgid "They belong to this faction, and what you do to one, the other hears about."
+msgstr "この派閥の一員。片方にしたことは、もう片方の耳にも入る。"
+
+msgid "They bet on everything, and nobody pays"
+msgstr "何でも賭けて、誰も払わない"
 
 msgid "They buy Flatland's bandit guilds instead of fighting them."
 msgstr "フラットランドの盗賊ギルドと戦う代わりに、買い取る。"
@@ -2356,11 +5082,32 @@ msgstr "断れない頼みごとを持ちかけてくる。1220年ごろから�
 msgid "They can't pay for another month."
 msgstr "もうひと月分を払えない。"
 
+msgid "They can't stand each other's ways."
+msgstr "お互いのやり方が我慢ならない。"
+
 msgid "They clear rival bandits and collect at once, across the widest area of any faction."
 msgstr "商売敵の盗賊を片づけ、その場で取り立てる。縄張りはどの派閥よりも広い。"
 
+msgid "They didn't pay on the day. What they owe keeps growing for a while, and in the end they leave town with it."
+msgstr "期日に払わなかった。借りはしばらくふくらみ続け、しまいには金ごと町を出ていく。"
+
 msgid "They distrust outsiders. Every office you open off the island costs much more."
 msgstr "よそ者を信用しない。島の外に開く貸付所はどれもずっと高くつく。"
+
+msgid "They do things against you as often as they can."
+msgstr "隙さえあれば、あなたの邪魔をする。"
+
+msgid "They do things for you, and pay the full price for your late loans."
+msgstr "あなたのために動き、延滞した貸付も満額で買い取る。"
+
+msgid "They don't say how they lend. They back any name."
+msgstr "どう貸しているかは言わない。どんな名でも支える。"
+
+msgid "They find out"
+msgstr "ばれる"
+
+msgid "They found out who sent it."
+msgstr "誰が送ったのか、突き止められた。"
 
 msgid "They have a quest, a map, and no money for rope. They offer you a part of whatever is at the end of it."
 msgstr "依頼があり、地図があり、縄を買う金がない。その先に何があろうと、分け前をくれるという。"
@@ -2377,8 +5124,23 @@ msgstr "エンドレスフォグ、テイスティリーフ、トライアング
 msgid "They leave Forway for good, or so everyone thinks."
 msgstr "フォーウェイから永遠に去る。少なくとも、みんなそう思っている。"
 
+msgid "They leave the offices as they are."
+msgstr "貸付所は今のままにしておく。"
+
+msgid "They leave you alone, and watch."
+msgstr "手は出さず、ただ見ている。"
+
+msgid "They lend at Forway's own rate, and they back almost any name."
+msgstr "フォーウェイと同じ利率で貸し、ほとんどどんな名でも支える。"
+
+msgid "They lend on fair terms, and they back houses with a fair name."
+msgstr "良心的な条件で貸し、良心的な名の家を支える。"
+
 msgid "They punish innocent people too, and that ire is yours."
 msgstr "無実の人まで罰する。その怒りはあなたのものだ。"
+
+msgid "They queue politely. The question is always about the small letters. Then they go to the back of the queue."
+msgstr "行儀よく並ぶ。質問はいつも細かい字のこと。終わるとまた列の最後尾へ回る。"
 
 msgid "They reach Sundeath, where guilty until proven innocent is already the law, and find half a city that agrees with them."
 msgstr "サンデスにたどり着く。無実が証明されるまで有罪、がもとから法律の街で、街の半分が賛成してくれる。"
@@ -2386,11 +5148,26 @@ msgstr "サンデスにたどり着く。無実が証明されるまで有罪、
 msgid "They register as an ordinary guild and stop being a faction."
 msgstr "普通のギルドとして登録し、派閥であることをやめる。"
 
+msgid "They remember a gift. It fades in a few years."
+msgstr "贈り物は覚えているもの。数年で薄れる。"
+
+msgid "They remember this one for twenty years."
+msgstr "これは二十年覚えている。"
+
+msgid "They rise and fall with the years by themselves. Push one down to nothing, and they're gone for good."
+msgstr "年とともに、ひとりでに栄えたり衰えたりする。ひとりをゼロまで押し下げれば、二度と戻らない。"
+
 msgid "They sent a battalion"
 msgstr "大隊が来た"
 
 msgid "They set the rate, and they can read your book too."
 msgstr "利率を決めるのは彼らで、あなたの帳簿も読める。"
+
+msgid "They stand behind you, or beside whoever does."
+msgstr "あなたの後ろに、または後ろ盾の隣に立っている。"
+
+msgid "They stand stronger where they already are."
+msgstr "すでにいる場所で、もっと強くなる。"
 
 msgid "They stop hiding. What they did in the dark they now do through contracts, and TOP WANTED quietly loses their insignia."
 msgstr "隠れるのをやめる。闇でやっていたことを今は契約でやり、「最重要指名手配」から記章がそっと消える。"
@@ -2401,14 +5178,50 @@ msgstr "取り立てのたびに取り分を持っていき、それはあなた
 msgid "They take over the villages on the island too, mostly by being the only ones who answer the door."
 msgstr "島の村々も手に入れる。おもに、戸を叩いて出てくるのが彼らだけだったからだ。"
 
+msgid "They think alike."
+msgstr "考え方が似ている。"
+
+msgid "They told me to be angry with you. So I'm angry with you!"
+msgstr "あなたに怒れと言われた。だから怒っているぞ！"
+
+msgid "They trade gifts, and keep count"
+msgstr "贈り物を交わし、数えている"
+
+msgid "They want a bigger share of what they bring in. No answer by the next council means no."
+msgstr "稼いでくる金の取り分を増やしてほしいという。次の評議会までに返事がなければ、断ったことになる。"
+
+msgid "They were living there with a new face. If you don't decide, they pay what they have."
+msgstr "新しい顔でそこに暮らしていた。あなたが決めなければ、持っているだけ払う。"
+
+msgid "They worry together"
+msgstr "一緒に心配している"
+
+msgid "They write to each other about the weather"
+msgstr "天気のことを手紙で書き合う"
+
 msgid "They wrote a song about you"
 msgstr "あなたの歌ができた"
+
+msgid "They'd hate this"
+msgstr "ひどく嫌がる"
+
+msgid "They'd laugh"
+msgstr "笑われる"
 
 msgid "They'd never borrow from anyone your backer knows."
 msgstr "後ろ盾の知り合いからは、決して借りようとしない。"
 
+msgid "They'll remember it for a while."
+msgstr "しばらくは覚えていてくれる。"
+
+msgid "They're checked from the top, and the first that fits is the one."
+msgstr "上から順に確かめ、最初に合ったものになる。"
+
 msgid "They're ignored and have no money. Everything has to come from your own pocket."
 msgstr "相手にされず、金もない。すべて自分の懐から出すしかない。"
+
+msgid "They're loan sharks, and they back houses with a shark's name."
+msgstr "高利貸しで、高利貸しの名の家を支える。"
 
 msgid "They're on Forway's kill-on-sight list, so helping them raises your Forway bill."
 msgstr "フォーウェイの見つけ次第殺せの名簿に載っているので、助けるとフォーウェイの請求が上がる。"
@@ -2419,20 +5232,68 @@ msgstr "もう味方ではない。ボーナスは消えた。"
 msgid "They've written it down, in three copies, with a very good argument on page two."
 msgstr "三部の書面にまとめてあり、2ページ目の言い分がとてもいい。"
 
+msgid "Thieves could take from"
+msgstr "盗まれうる金"
+
+msgid "Thieves found the chest: {money} gone. What's stored with Forway is still there."
+msgstr "泥棒が箱を見つけた。{money}が消えた。フォーウェイに預けた分は無事だ。"
+
+msgid "Thieves only find what's in the house. But Forway helps itself when you owe it, and the courts know what you have."
+msgstr "泥棒が見つけるのは家にある金だけ。ただし借りがあればフォーウェイは勝手に取っていくし、宮廷はあなたの持ち金を知っている。"
+
 msgid "Things snowball"
 msgstr "雪だるま式"
+
+msgid "This costs nothing and brings nothing."
+msgstr "金もかからず、何も入らない。"
 
 msgid "This is final, but every save you made is still there."
 msgstr "これで終わりだが、これまでの保存はすべて残っている。"
 
+msgid "This is going to be so much fun. For me."
+msgstr "これは楽しくなるぞ。俺が。"
+
+msgid "This many of your loans are gone, and what was lent is gone with them."
+msgstr "これだけの貸付が消えた。貸した金も一緒に消えた。"
+
+msgid "This many shops that owed you are boarded up, and the money is gone."
+msgstr "借りのある店がこれだけ板を打たれ、金も消えた。"
+
+msgid "This much of every collection goes to the backer."
+msgstr "回収のたび、これだけが後ろ盾に渡る。"
+
+msgid "This much was there since the last council. It goes to the heir whole, not shared like the rest."
+msgstr "前の評議会からずっとそこにある金。ほかの金のように分けられず、丸ごと跡継ぎに渡る。"
+
+msgid "This region never signs for your exile, however angry it is."
+msgstr "この地域は、どんなに怒っていてもあなたの追放に署名しない。"
+
 msgid "This save can't be opened"
 msgstr "このセーブは開けない"
+
+msgid "This year so far"
+msgstr "今年ここまで"
+
+msgid "Those before"
+msgstr "かつての人々"
 
 msgid "Threaten a family once and they turn on you for the rest of that generation."
 msgstr "一度でも家族を脅せば、その代の残りはずっと敵に回る。"
 
+msgid "Three floods, two fires and one battalion. The shop opened on time."
+msgstr "洪水三回、火事二回、大隊が一度。店は時間どおりに開いた。"
+
 msgid "Three guilds have controlled Triangle City since the Greed Period. Forway gave up some of its power there to avoid a massacre."
 msgstr "グリード・ピリオド以来、三つのギルドがトライアングル・シティを支配してきた。フォーウェイは虐殺を避けるため、そこでの力の一部を手放した。"
+
+msgid "Three have signed, and people are furious. The gathering brings the fourth."
+msgstr "三つが署名し、人々は激怒している。会合が四つ目をもたらす。"
+
+msgid "Three have signed, but nobody is angry now, so the gathering takes one back."
+msgstr "三つが署名したが、今は誰も怒っていないので、会合でひとつ取り下げられる。"
+
+msgid "Three hundred wingas"
+msgstr "ウィンガ三百羽"
 
 msgid "Three nari stone caches robbed, worth tens of Sapphires. One thief bleeds on the floor and is identified."
 msgstr "ナリストーンの隠し場所が3つ襲われる。サファイア数十個分だ。泥棒のひとりが床に血を落とし、身元が割れる。"
@@ -2452,6 +5313,9 @@ msgstr "{time}が過ぎ、家は{money}を稼いだ。"
 msgid "{title}: {text}"
 msgstr "{title}: {text}"
 
+msgid "To Forway"
+msgstr "フォーウェイへ"
+
 msgid "Tobame"
 msgstr "トバメ"
 
@@ -2460,6 +5324,9 @@ msgstr "トカメ"
 
 msgid "Todame"
 msgstr "トダメ"
+
+msgid "Today"
+msgstr "今日"
 
 msgid "Tofame"
 msgstr "トファメ"
@@ -2491,11 +5358,20 @@ msgstr "トマメ"
 msgid "Toname"
 msgstr "トナメ"
 
+msgid "Too angry"
+msgstr "怒りすぎている"
+
+msgid "Took the last tower of the Sand Toll back, and lit its fire again."
+msgstr "サンドトールの最後の塔を取り戻し、その火をまた灯した。"
+
 msgid "Topame"
 msgstr "トパメ"
 
 msgid "Tosame"
 msgstr "トサメ"
+
+msgid "Toshiro"
+msgstr "トシロウ"
 
 msgid "Totame"
 msgstr "トタメ"
@@ -2503,8 +5379,14 @@ msgstr "トタメ"
 msgid "Town"
 msgstr "町"
 
+msgid "Towns"
+msgstr "町"
+
 msgid "Towns are 10% quicker to borrow this year."
 msgstr "今年は町が10%早く借りる。"
+
+msgid "Towns closed"
+msgstr "閉じられた町"
 
 msgid "Towns doing well"
 msgstr "栄えている町"
@@ -2521,20 +5403,38 @@ msgstr "町の忠誠が増す。泥棒も見に来る。金の20分の1がなく
 msgid "Towns grow very loyal."
 msgstr "町がとても忠実になる。"
 
+msgid "Towns opened"
+msgstr "町の再開"
+
 msgid "Towns sink into debt 15% slower."
 msgstr "町が借金に沈むのが15%遅くなる。"
+
+msgid "Towns that do well: {have} of {want}."
+msgstr "栄えている町：{have} / {want}。"
 
 msgid "Towns that hear them trust you, and your ire drops fast."
 msgstr "彼らの話を聞いた町はあなたを信用し、怒りもすぐに下がる。"
 
+msgid "Towns they run"
+msgstr "受け持つ町"
+
 msgid "{town} owed half of what it earns. Forway sent a battalion, and your office there is gone."
 msgstr "{town}の借金が稼ぎの半分に達した。フォーウェイが大隊を送り、そこの貸付所はもうない。"
+
+msgid "{trade}, aged {n}"
+msgstr "{trade}、{n}歳"
 
 msgid "Traditions"
 msgstr "伝統"
 
+msgid "Training"
+msgstr "訓練"
+
 msgid "Translated by AI from Deovandski's original English."
 msgstr "Deovandskiの英語の原作からAIが翻訳。"
+
+msgid "Travelling merchant"
+msgstr "行商人"
 
 msgid "Triangle City's underbelly. 3 Trianglers and 30+ Lovers."
 msgstr "トライアングル・シティの裏社会。トライアングラーズ3人、ラヴァーズ30人以上。"
@@ -2542,20 +5442,86 @@ msgstr "トライアングル・シティの裏社会。トライアングラー
 msgid "Tried to stay out of the treaty, and kept its own ruler and its presumption of guilt. Trades at home price in both the Freeish and Gandew regions."
 msgstr "条約に加わるまいとし、独自の支配者と有罪の推定を守った。フリーイッシュ地域でもガンデュー地域でも地元の値で商う。"
 
+msgid "Trouble"
+msgstr "厄介ごと"
+
+msgid "{trouble} was on the way to your office in {town}. The clerk pointed the other way."
+msgstr "{trouble}。{town}の貸付所へ向かっていたが、事務員が反対の方向を指した。"
+
+msgid "{trouble}, at your office in {town}. {rival} sends regards."
+msgstr "{trouble}。{town}の貸付所にいる。{rival}がよろしくとのこと。"
+
+msgid "{trouble}, back on the doorstep of {rival}. With a bow on it."
+msgstr "{trouble}。{rival}の戸口に戻した。リボンをかけて。"
+
+msgid "{trouble}, on the way to {rival}. You have no idea how that happened."
+msgstr "{trouble}。{rival}のところへ向かっている。なぜそうなったのか、あなたには見当もつかない。"
+
+msgid "Truce"
+msgstr "休戦"
+
 msgid "Trust"
 msgstr "信用"
+
+msgid "Trust and debt"
+msgstr "信用と借金"
+
+msgid "Trust grows"
+msgstr "信用が増す"
+
+msgid "Trust moves a little every year, toward what all of these add up to."
+msgstr "信用は毎年少しずつ、これらを足し合わせたところへ動く。"
+
+msgid "Trusts easily"
+msgstr "信用しやすい"
+
+msgid "Trusts you"
+msgstr "あなたへの信用"
+
+msgid "Turn them away"
+msgstr "断る"
 
 msgid "Two gates"
 msgstr "ふたつの門"
 
+msgid "Two hundred years behind the same desk. The desk gave up first."
+msgstr "同じ机に座って二百年。先に音を上げたのは机のほう。"
+
 msgid "Two pearls, please"
 msgstr "2パール、よろしく"
 
-msgid "up to {n}"
-msgstr "最大{n}"
+msgid "Two sides"
+msgstr "両陣営"
+
+msgid "Ubirajara"
+msgstr "ウビラジャラ"
+
+msgid "Unfriendly"
+msgstr "非好意的"
+
+msgid "Until {date}."
+msgstr "{date}まで。"
+
+msgid "Up before the sun. Less of your money is lost."
+msgstr "日の出より早く起きる。失う金が減る。"
 
 msgid "Use the quiet"
 msgstr "この静けさを生かす"
+
+msgid "{value} elsewhere"
+msgstr "よそで{value}"
+
+msgid "{value} in {place}"
+msgstr "{place}で{value}"
+
+msgid "{value} on the coast"
+msgstr "海岸で{value}"
+
+msgid "{value} on their ground"
+msgstr "地元で{value}"
+
+msgid "vengeful"
+msgstr "執念深い"
 
 msgid "Version {version}. The world comes from HusbandOutWorld and Vraki Atlas."
 msgstr "バージョン{version}。世界はHusbandOutWorldとVraki Atlasから。"
@@ -2563,44 +5529,245 @@ msgstr "バージョン{version}。世界はHusbandOutWorldとVraki Atlasから�
 msgid "Vigilantes across the whole south. Guilty until proven innocent."
 msgstr "南全体に広がる自警団。無実が証明されるまでは有罪。"
 
+msgid "Vikram"
+msgstr "ヴィクラム"
+
+msgid "Village"
+msgstr "村"
+
+msgid "Village Checker"
+msgstr "村の見回り"
+
 msgid "Village in the {region}"
 msgstr "{region}の村"
+
+msgid "Village leaders are voted in, and so is the governor. Every office you have there makes the votes cheaper."
+msgstr "村長は選挙で決まり、総督もそう。そこに貸付所が一つ増えるごとに、票が安くなる。"
 
 msgid "Villagers who keep bartering."
 msgstr "物々交換を続ける村人たち。"
 
+msgid "Waits"
+msgstr "待つ"
+
 msgid "Walk around it"
 msgstr "よけて歩く"
+
+msgid "Walked into Bahyum Castle in its Furious year, walked back out, and never went near it again."
+msgstr "激怒の年のバヒュム城に歩いて入り、歩いて出て、二度と近寄らなかった。"
+
+msgid "Walked the desert road for almost 200 years, and saw the open hunting of Wozefaries end."
+msgstr "ほぼ200年、砂漠の道を歩き、ウォゼファリエスの公然の狩りが終わるのを見届けた。"
+
+msgid "Walter"
+msgstr "ウォルター"
 
 msgid "War chest"
 msgstr "軍資金"
 
+msgid "warm"
+msgstr "温かい"
+
+msgid "Wary"
+msgstr "警戒"
+
+msgid "Was paid for two years to look for the Black Sapphires. Found nothing, or so the report says."
+msgstr "二年分の給金をもらってブラックサファイアズを探した。何も見つからなかった。少なくとも報告書ではそうなっている。"
+
+msgid "Was there when Broken Tip was flattened, and told it in every tavern. The party got bigger each time."
+msgstr "ブロークン・ティップが叩き潰された場に居合わせ、どの酒場でもその話をした。隊は話すたびに大きくなった。"
+
 msgid "Wasn't us"
 msgstr "うちらじゃない"
+
+msgid "Waste manager"
+msgstr "ごみ処理係"
+
+msgid "Watch out"
+msgstr "注意"
 
 msgid "We know things"
 msgstr "いろいろ知ってる"
 
+msgid "We'll speak again in fifty years. Eat well."
+msgstr "五十年後にまた話しましょう。よく食べて。"
+
+msgid "Went after the head of the Wood People, and got closer than anybody."
+msgstr "ウッドピープルの頭を追い、誰よりも近くまで迫った。"
+
+msgid "What a clerk costs, and what they keep for themselves."
+msgstr "事務員を雇う費用と、自分の懐に入れる額。"
+
+msgid "What a gift to calm everybody costs at the council."
+msgstr "評議会で皆をなだめる贈り物にかかる金。"
+
+msgid "What a name does"
+msgstr "名の影響"
+
+msgid "What adventurers still have of your own money."
+msgstr "冒険者の手元にまだある、あなた自身の金。"
+
+msgid "What an heir gets"
+msgstr "跡継ぎが受け取るもの"
+
+msgid "What became of the late ones, and how often you knocked."
+msgstr "延滞した貸付がどうなったか、そしてドアを何度叩いたか。"
+
+msgid "What came in"
+msgstr "入ったもの"
+
 msgid "What did the family learn?"
 msgstr "一族は何を学んだ？"
+
+msgid "What each region earned for the house."
+msgstr "地域ごとの家の稼ぎ。"
+
+msgid "What Forway got: its bills, and gifts to keep it friendly."
+msgstr "フォーウェイが受け取ったもの。請求と、機嫌を取るための贈り物。"
+
+msgid "What Forway pays you every month for storing with it."
+msgstr "預けた金に、フォーウェイが毎月払う利息。"
+
+msgid "What friends say"
+msgstr "友人の評"
+
+msgid "What ire does"
+msgstr "怒りの影響"
+
+msgid "What it costs or brings in, at once."
+msgstr "その場でかかる金、または入る金。"
+
+msgid "What it costs to improve an office."
+msgstr "貸付所をよくするのにかかる金。"
+
+msgid "What it costs to open an office."
+msgstr "貸付所を開くのにかかる金。"
+
+msgid "What it costs to put the guild back in Forway's book under the heir's name."
+msgstr "跡継ぎの名でギルドをフォーウェイの帳簿に戻すのにかかる金。"
+
+msgid "What one borrower takes here."
+msgstr "ここで借り手ひとりが借りる額。"
+
+msgid "What people paid on top of their loans, by the terms they had, and everything else that came in. The loans themselves aren't in it."
+msgstr "人々が元金に上乗せして払った額を条件ごとに分け、そのほかに入った金も加えたもの。元金は含まない。"
+
+msgid "What people say the family is. It decides who will back the next heir."
+msgstr "家が世間でどう言われているか。次の跡継ぎに誰がつくかを決める。"
+
+msgid "What the family name is worth: every loan is this many times the first house's."
+msgstr "家の名の値打ち。どの貸付も初代の何倍になるか。"
+
+msgid "What the family name will be worth to the next heir, from everything the house has ever earned."
+msgstr "家の名が次の跡継ぎにもたらす値打ち。家がこれまでに稼いだすべてで決まる。"
+
+msgid "What the heir gets of the money stored with Forway. What was there for the whole last five years goes on whole."
+msgstr "フォーウェイに預けた金のうち、跡継ぎが受け取る分。この五年間ずっとあった金は、丸ごと引き継がれる。"
 
 msgid "What the heir wants"
 msgstr "跡継ぎの望み"
 
+msgid "What the house earned in a year for every hundred Pearls it had, lent out or in the chest. A chest full of money that nobody borrows brings it down."
+msgstr "家の持ち金100パールにつき、一年でいくら稼いだか。貸した金も箱の金も数える。誰も借りない金で箱がいっぱいだと下がる。"
+
+msgid "What the house earned since the last council."
+msgstr "前の評議会から家が稼いだ額。"
+
+msgid "What the house earned under each head of the family, the newest first. The colour is who stood behind them: fair, neutral or a shark."
+msgstr "当主ごとの家の稼ぎ、新しい順。色は後ろ盾の種類。良心的、中立、高利貸し。"
+
+msgid "What the house earned, after its helpers took their part."
+msgstr "手伝いの者が取り分を受け取ったあとの、家の稼ぎ。"
+
+msgid "What the house is known as: up is fair, down is a shark. It decides who will back the next heir."
+msgstr "家の評判。上が良心的、下が高利貸し。次の跡継ぎに誰がつくかを決める。"
+
+msgid "What the house spent, and what others took. Money lent out isn't in it: that comes back."
+msgstr "家が使った金と、ほかの者が取った金。貸した金は含まない。戻ってくるからだ。"
+
+msgid "What the steward did"
+msgstr "執事の働き"
+
+msgid "What they wrote down"
+msgstr "執事の書き置き"
+
+msgid "What they're like. It has little to do with you."
+msgstr "もともとこういう人。あなたとはあまり関係ない。"
+
+msgid "What this borrower owes today."
+msgstr "この借り手が今日時点で借りている額。"
+
+msgid "What was there for the whole last five years goes to the heir whole."
+msgstr "この五年間ずっと預けてあった金は、丸ごと跡継ぎに渡る。"
+
+msgid "What went out"
+msgstr "出たもの"
+
+msgid "What you earn in Tolerideme is kept back until the uprising, and then it's paid many times over."
+msgstr "トレリデメでの稼ぎは蜂起まで預けられ、そのとき何倍にもなって支払われる。"
+
+msgid "What you have out on loan, in gold, and the five biggest of the other lenders."
+msgstr "金色があなたの貸している額。あとは、ほかの金貸しの上位五人。"
+
 msgid "What's it called?"
 msgstr "名前は？"
+
+msgid "What's left of {who} was found near {town}. It's too late for a revival."
+msgstr "{who}の亡骸が{town}の近くで見つかった。蘇生にはもう遅い。"
+
+msgid "What's lost to mistakes and bad guesses. It gets less with the years, and less again when they trust you."
+msgstr "間違いや見込み違いで失う額。年とともに減り、信用されればさらに減る。"
+
+msgid "What's the worst that could happen? Let's find out!"
+msgstr "最悪どうなるって？試してみよう！"
+
+msgid "When none of the others fits."
+msgstr "ほかのどれにも合わないとき。"
+
+msgid "When the borrower is gone, and the money with them."
+msgstr "借り手が金ごと消える日。"
+
+msgid "When the next heir takes over."
+msgstr "次の跡継ぎが継ぐとき。"
+
+msgid "When these backers are gone, so is this generation: the next council brings the next heir."
+msgstr "この後ろ盾が消えれば、この代も終わる。次の評議会で次の跡継ぎが来る。"
+
+msgid "When they stop working, a child takes over, or else somebody close to them. The family can stay with you for centuries."
+msgstr "仕事をやめると、子どもか、いなければ身近な誰かが継ぐ。一家は何百年もあなたのもとにいられる。"
 
 msgid "When they win, every loan to them pays back many times over."
 msgstr "彼らが勝てば、貸した分はすべて何倍にもなって返ってくる。"
 
+msgid "Where it goes"
+msgstr "金の行き先"
+
+msgid "Where it is"
+msgstr "金のありか"
+
 msgid "Where the house grows next"
 msgstr "家をどこへ伸ばすか"
+
+msgid "While away"
+msgstr "留守中"
 
 msgid "While honest: villages near Tolerideme repay faster."
 msgstr "まっとうなうちは、トレリデメ近くの村の返済が早い。"
 
 msgid "While you were away"
 msgstr "留守の間に"
+
+msgid "White gloves, two pairs a day. She never says what happens to the first pair."
+msgstr "白い手袋を一日に二組。一組目がどうなるのかは決して言わない。"
+
+msgid "Who borrows here"
+msgstr "ここの借り手"
+
+msgid "Who else lends here"
+msgstr "ここの商売敵"
+
+msgid "Who is biggest"
+msgstr "一番大きいのは"
 
 msgid "Who stands behind it, for the first thirty years?"
 msgstr "最初の三十年、後ろに立つのは誰？"
@@ -2611,26 +5778,110 @@ msgstr "家の後ろに立つのは誰？"
 msgid "Who's here in {year}"
 msgstr "{year}年にここにいるのは"
 
+msgid "Whoever pays for the revival is owed for it. If Forway pays, it takes half of what they earn, and you see only half of the debt."
+msgstr "蘇生の代金は、払った者への借りになる。フォーウェイが払えば稼ぎの半分を取り、あなたに戻る借金は半分だけ。"
+
+msgid "Whoever signs at this desk loses a boot within a week. Two people already have. It was the same person."
+msgstr "この机で署名した者は、一週間以内に靴を片方なくすという。もう二人なくした。同じ人だった。"
+
+msgid "Whoever takes a quest accepts a deadline. After it, a search party goes out for them."
+msgstr "依頼を受けた者は期限も受け入れる。それを過ぎると、捜索隊が出る。"
+
+msgid "Whoever went looking for {who} came back alone."
+msgstr "{who}を捜しに行った者は、ひとりで戻ってきた。"
+
 msgid "Whole villages are born owing them. Hidden Soreno prefers to dine with them than to fight them."
 msgstr "村ごと、生まれたときから彼らに借りがある。ヒドゥン・ソレノは、戦うより一緒に食事をするほうを選ぶ。"
+
+msgid "Whom do you send?"
+msgstr "誰を送る？"
+
+msgid "{who} borrows from you in {town} now. You forgave {relative} in {year}, and the family knows it."
+msgstr "{town}で{who}が借りるようになった。{year}年に{relative}の借りを帳消しにしたことを、一家は知っている。"
+
+msgid "{who} borrows from you in {town} now. You handed {relative} to Forway in {year}, and the family knows it."
+msgstr "{town}で{who}が借りるようになった。{year}年に{relative}をフォーウェイに引き渡したことを、一家は知っている。"
+
+msgid "{who} borrows from you in {town} now. You took {relative}'s shop in {year}, and the family knows it."
+msgstr "{town}で{who}が借りるようになった。{year}年に{relative}の店を取り上げたことを、一家は知っている。"
+
+msgid "{who} had enough of you and left. {town} is without a steward, and people there heard why."
+msgstr "{who}はあなたに愛想を尽かして去った。{town}には執事がおらず、町の人々は理由を聞いた。"
+
+msgid "{who} hasn't come back from a quest near {town}, with {money} of your money."
+msgstr "{who}が{town}の近くの依頼から戻らない。あなたの{money}を持ったまま。"
+
+msgid "{who} runs {town} for you now, after {before}. They're family."
+msgstr "{before}のあとを継いで、{who}が{town}を任される。同じ一家だ。"
+
+msgid "{who} runs {town} for you now."
+msgstr "これからは{who}が{town}を任される。"
+
+msgid "{who} stopped working, and nobody in the family can follow. {town} is without a steward."
+msgstr "{who}が仕事をやめ、一家に継げる者がいない。{town}には執事がいない。"
+
+msgid "{who} was found in {town}, with a new face."
+msgstr "{who}が{town}で見つかった。新しい顔になっていた。"
+
+msgid "{who}, your steward in {town}, asks for a bigger share. No answer by the next council means no."
+msgstr "{town}の執事、{who}が取り分を増やしてほしいという。次の評議会までに返事がなければ、断ったことになる。"
+
+msgid "Will sign"
+msgstr "署名しそう"
 
 msgid "Winga Beak"
 msgstr "ウィンガ・ビーク"
 
+msgid "Winga tamer"
+msgstr "ウィンガ使い"
+
+msgid "Winnie"
+msgstr "ウィニー"
+
 msgid "Wish them luck"
 msgstr "幸運を祈る"
+
+msgid "With a lot of trust they keep and lose less. With little, money goes missing, and in the end they leave."
+msgstr "信用が厚ければ、取り分も損失も減る。薄ければ金が消え、しまいには去っていく。"
+
+msgid "With a rival"
+msgstr "商売敵の客"
+
+msgid "With Forway"
+msgstr "フォーウェイに"
 
 msgid "With the deal signed they pull back from the rest of the island and keep to the city."
 msgstr "取り決めが済むと、島のほかの場所から手を引き、街にとどまる。"
 
+msgid "Without a loan"
+msgstr "貸付なし"
+
 msgid "Without Kozaku there are no Blue Wozens."
 msgstr "コザクなしのブルーウォゼンズはない。"
+
+msgid "Wood and stone worker"
+msgstr "木と石の職人"
 
 msgid "Wood People (the guild)"
 msgstr "ウッドピープル（ギルド）"
 
+msgid "Wooly herder"
+msgstr "ウーリー飼い"
+
+msgid "Wooly herder manager"
+msgstr "ウーリー飼いの頭"
+
 msgid "Word is bond"
 msgstr "言葉が証文"
+
+msgid "“{words}”"
+msgstr "「{words}」"
+
+msgid "Works hard for you, and asks for a raise sooner than others."
+msgstr "よく働くが、人より早く昇給を求める。"
+
+msgid "Worth"
+msgstr "資産"
 
 msgid "Wozefaries and Sorefaries whose families were hunted here learn the towers better than anyone."
 msgstr "ここで家族を狩られたウォゼファリエスとソレファリエスが、誰よりも塔に詳しくなる。"
@@ -2638,8 +5889,68 @@ msgstr "ここで家族を狩られたウォゼファリエスとソレファリ
 msgid "Write by hand"
 msgstr "手で書く"
 
+msgid "Write it off"
+msgstr "あきらめる"
+
+msgid "Years together"
+msgstr "共に過ごした年月"
+
+msgid "Years with a clean record: {have} of {want}."
+msgstr "記録がきれいな年数：{have} / {want}。"
+
+msgid "yes"
+msgstr "はい"
+
+msgid "You add up. Most people don't."
+msgstr "あなたは計算が合う。たいていの人は合わないの。"
+
+msgid "You and {rival} shook hands on a truce. Both of you counted your fingers."
+msgstr "{rival}と休戦の握手をした。そのあと、お互い自分の指を数えた。"
+
 msgid "You answer a letter"
 msgstr "手紙に答える"
+
+msgid "You begin with this many times the usual money."
+msgstr "ふつうの何倍の金で始まるか。"
+
+msgid "You both lend in the same towns."
+msgstr "お互い同じ町で貸している。"
+
+msgid "You bought {rival} out, and the office in {town} is yours. The chair is still warm."
+msgstr "{rival}をまるごと買い取り、{town}の貸付所はあなたのものになった。椅子はまだ温かい。"
+
+msgid "You bought {rival} out. The desk was worth more than the business."
+msgstr "{rival}をまるごと買い取った。商売より机のほうが高かった。"
+
+msgid "You broke a truce"
+msgstr "休戦を破った"
+
+msgid "You broke a truce with somebody else."
+msgstr "あなたは別の誰かとの休戦を破った。"
+
+msgid "You broke the truce with {rival}, and every lender in Vraki knows it."
+msgstr "{rival}との休戦を破った。ヴラキじゅうの金貸しが知っている。"
+
+msgid "You came back. People do, when they've nowhere better."
+msgstr "戻ってきたのね。みんなそうよ、ほかに行くところがなければ。"
+
+msgid "You came in with the left foot. That will cost you."
+msgstr "左足から入ってきたな。高くつくぞ。"
+
+msgid "You can hire a steward in every city and kingdom where you have an office. They run it for you, and the villages nearby."
+msgstr "貸付所のある都市や王国ごとに、執事をひとり雇える。その町と近くの村々を任せられる。"
+
+msgid "You can't knock on a late borrower's door."
+msgstr "延滞した借り手のドアを叩けない。"
+
+msgid "You can't sell a late borrower another month."
+msgstr "延滞した借り手に、もうひと月を売れない。"
+
+msgid "You can't take a late borrower's shop."
+msgstr "延滞した借り手の店を取り上げられない。"
+
+msgid "You chose"
+msgstr "あなたが選択"
 
 msgid "You collect one loan"
 msgstr "貸付をひとつ回収する"
@@ -2653,6 +5964,9 @@ msgstr "留守の間も働いていた家に戻る"
 msgid "You cross the desert for free, and rivals pay or stay out."
 msgstr "あなたは砂漠をただで渡れる。商売敵は払うか、入れないかだ。"
 
+msgid "You do the running. I'll do the resting."
+msgstr "走るのは君。休むのは私。"
+
 msgid "You don't choose when they turn. After that, the trees sometimes flatten your own borrowers."
 msgstr "いつ道を外れるかは選べない。そのあとは、木々があなたの借り手をぺしゃんこにすることもある。"
 
@@ -2662,29 +5976,92 @@ msgstr "買う怒りが15%減る。"
 msgid "You earn 20% more while you're away."
 msgstr "留守中の稼ぎが20%増える。"
 
+msgid "You finished somebody they couldn't stand."
+msgstr "この人が我慢ならなかった相手を、あなたが廃業させた。"
+
+msgid "You finished somebody they liked."
+msgstr "この人が気に入っていた相手を、あなたが廃業させた。"
+
+msgid "You forgave their family"
+msgstr "一家の借りを帳消しにした"
+
+msgid "You forgave them in {year}"
+msgstr "{year}年に借りを帳消しにした"
+
+msgid "You forgave {name} in {year}"
+msgstr "{year}年に{name}の借りを帳消しにした"
+
+msgid "You forgave {who} in {town} what was still owed. The family will remember it."
+msgstr "{town}の{who}の残りの借りを帳消しにした。あの一家は覚えているだろう。"
+
 msgid "You forgive a loan"
 msgstr "貸付を帳消しにする"
 
 msgid "You got rich slowly, and people are glad you did. In most towns where you have an office, the shops are taller than it is."
 msgstr "あなたはゆっくり金持ちになり、人々はそれを喜んでいる。貸付所のあるほとんどの町で、店のほうが貸付所より背が高い。"
 
+msgid "You handed one of their family to Forway"
+msgstr "一家の者をフォーウェイに引き渡した"
+
+msgid "You handed them to Forway in {year}"
+msgstr "{year}年にフォーウェイへ引き渡した"
+
+msgid "You handed {name} to Forway in {year}"
+msgstr "{year}年に{name}をフォーウェイへ引き渡した"
+
+msgid "You handed {who} from {town} to Forway. The family will remember it, and so will anyone who thinks of running."
+msgstr "{town}の{who}をフォーウェイに引き渡した。一家は覚えているだろう。逃げようと考えている者も。"
+
+msgid "You have a steward here."
+msgstr "ここには執事がいる。"
+
 msgid "You have an office here."
 msgstr "ここに貸付所がある。"
+
+msgid "You have fifteen offices or more."
+msgstr "貸付所が十五か所以上ある。"
+
+msgid "You have five offices or fewer."
+msgstr "貸付所は五か所以下。"
+
+msgid "You have forty offices. When do you sit down?"
+msgstr "貸付所が四十もあって。いつ座るんだい？"
 
 msgid "You hire a clerk"
 msgstr "事務員を雇う"
 
+msgid "You keep your word. Good. So do I, and it's exhausting."
+msgstr "約束を守るのね。よろしい。私もよ。くたくただわ。"
+
 msgid "You knock on the door"
 msgstr "ドアを叩く"
+
+msgid "You knock on your own doors. I respect that."
+msgstr "自分でドアを叩くんだってね。見上げたもんだ。"
+
+msgid "You left a mark on my table. I'm having it removed."
+msgstr "私のテーブルに跡をつけたわね。消させているところよ。"
 
 msgid "You lend"
 msgstr "貸す"
 
+msgid "You lend far more to the other side of the Freeish villages, so people here pay three times as badly."
+msgstr "フリーイッシュの村々の反対側に貸しすぎている。だからここの人々は三倍払わない。"
+
+msgid "You lend well. For somebody who isn't me."
+msgstr "貸すのがうまいな。俺じゃないにしては。"
+
+msgid "You let {who} go. {town} is without a steward."
+msgstr "{who}に暇を出した。{town}には執事がいない。"
+
 msgid "You owe Forway"
 msgstr "フォーウェイへの借り"
 
-msgid "You owe {money}. It takes nine tenths of everything you earn until it's paid. If any is left after the next council, the house is finished."
-msgstr "借りは{money}。返し終えるまで、稼ぎの十分の九を取られる。次の評議会のあとにも残っていれば、家は終わる。"
+msgid "You owe Forway for a loan of its own. It grows every day, and takes a share of what you earn until it's paid."
+msgstr "フォーウェイ自身から借りた金がある。毎日ふくらみ、返し終えるまで稼ぎの一部を取っていく。"
+
+msgid "You paid for something they wanted."
+msgstr "この人の望みに、あなたが金を出した。"
 
 msgid "You run a guild that lends money. It's the year {year}. Loans run for thirty days, and a day is a second."
 msgstr "あなたは金を貸すギルドを営む。今は{year}年。貸付は三十日で、一日は一秒だ。"
@@ -2692,20 +6069,68 @@ msgstr "あなたは金を貸すギルドを営む。今は{year}年。貸付は
 msgid "You sell another month"
 msgstr "もうひと月を売る"
 
+msgid "You sent trouble"
+msgstr "厄介ごとの主"
+
+msgid "You shook hands on a truce. If they find out, all of them will hear of it."
+msgstr "休戦の握手をした相手だ。ばれれば、全員の耳に入る。"
+
+msgid "You shook hands on it."
+msgstr "握手を交わした。"
+
 msgid "You signed for a loan of {money} from Forway. It takes {n}% of what you earn until it's paid."
 msgstr "フォーウェイから{money}の借入に署名した。返し終えるまで、稼ぎの{n}%を取られる。"
+
+msgid "You stood by me. That's worth more than the interest."
+msgstr "あなたは味方でいてくれた。利息より値打ちがあるわ。"
 
 msgid "You take the shop, and it's boarded up"
 msgstr "店を取り上げ、板が打たれる"
 
+msgid "You talk to Forway"
+msgstr "フォーウェイと通じる"
+
 msgid "You threatened a family, and your backers heard. They've turned on you."
 msgstr "あなたが家族を脅したことが、後ろ盾の耳に入った。もう味方ではない。"
+
+msgid "You told Forway"
+msgstr "密告した"
+
+msgid "You told on somebody else. Any of them could be next."
+msgstr "あなたはよその誰かを密告した。次は自分かもしれないと誰もが思う。"
+
+msgid "You took a shop from their family"
+msgstr "一家の店を取り上げた"
+
+msgid "You took the shop of {who} in {town}. The family will remember it."
+msgstr "{town}の{who}の店を取り上げた。あの一家は覚えているだろう。"
+
+msgid "You took their shop in {year}"
+msgstr "{year}年に店を取り上げた"
+
+msgid "You took {name}'s shop in {year}"
+msgstr "{year}年に{name}の店を取り上げた"
 
 msgid "You win the case and lose the room. Ire goes up."
 msgstr "裁判には勝ち、その場の心は失う。怒りが上がる。"
 
+msgid "You'll never guess who's behind on his payments. Go on, guess!"
+msgstr "誰が支払いを遅らせてると思う？ほら、当ててみて！"
+
+msgid "You're efficient. I'd hate for that to become a problem."
+msgstr "手際がいい。それが問題にならないといいが。"
+
 msgid "You're invited. It's not clear if that's because they like you or because they owe you."
 msgstr "招待された。好かれているからか、借りがあるからかは、はっきりしない。"
+
+msgid "You're right. You're so right. What did you say?"
+msgstr "そのとおりだ。まったくそのとおり。で、なんて言った？"
+
+msgid "You've been decent. I wrote down the date."
+msgstr "まともな扱いだったわ。日付を書いておいた。"
+
+msgid "Your answers"
+msgstr "あなたの返事"
 
 msgid "Your backer only allows fair and neutral terms."
 msgstr "後ろ盾が許すのは良心的か中立の条件だけ。"
@@ -2725,11 +6150,14 @@ msgstr "後ろ盾が許すのは中立の条件だけ。"
 msgid "Your backer only allows shark terms."
 msgstr "後ろ盾が許すのは高利貸しの条件だけ。"
 
-msgid "Your backer's people live here, so loans are {share} bigger."
-msgstr "後ろ盾の仲間がここに住んでいるので、貸付が{share}大きい。"
+msgid "Your backer's people live here, so loans are bigger."
+msgstr "後ろ盾の仲間が住んでいるので、貸付が大きくなる。"
 
 msgid "Your backers are gone, and so is your place at the table."
 msgstr "後ろ盾はもういない。食卓のあなたの席もない。"
+
+msgid "Your best friend until Tuesday. On Tuesday he has another best friend."
+msgstr "火曜日までは一番の親友。火曜日には別の一番の親友ができる。"
 
 msgid "Your best people sometimes disappear without a trace, and a proven link to them counts as plotting."
 msgstr "腕利きの部下がときどき跡形もなく消える。つながりが証明されれば、陰謀とみなされる。"
@@ -2740,5 +6168,44 @@ msgstr "借り手たちが、子どもに初めてのパールを持たせて、
 msgid "Your friend at the embassy has a new desk, closer to the window, and to the bills."
 msgstr "大使館の友人の机が新しくなった。窓に近く、そして請求書にも近い。"
 
+msgid "Your gift"
+msgstr "あなたの贈り物"
+
+msgid "Your great-grandfather also came to see me. He was taller."
+msgstr "あんたのひいじいさんも訪ねてきたよ。もっと背が高かった。"
+
+msgid "Your house"
+msgstr "あなたの家"
+
+msgid "Your house has had eight heads or more."
+msgstr "当主が八人以上続いている。"
+
+msgid "Your house is known for being kind. Not everybody in this trade likes that."
+msgstr "あなたの家は情け深いと知られている。この商売では、誰もが喜ぶわけではない。"
+
+msgid "Your house is known for fair loans."
+msgstr "あなたの家は良心的な貸付で知られている。"
+
+msgid "Your house is known for shark loans."
+msgstr "あなたの家は高利の貸付で知られている。"
+
+msgid "Your money"
+msgstr "あなたの金"
+
+msgid "Your quest hangs at the embassy, until an adventurer takes it."
+msgstr "あなたの依頼は大使館に貼られている。冒険者が受けるまで。"
+
 msgid "Your Sanbi borrowers pay the toll too, so more of them fall behind."
 msgstr "サンビの借り手も通行料を払うので、遅れる者が増える。"
+
+msgid "Your steward in {town}"
+msgstr "{town}の執事"
+
+msgid "Your towns, the most first. Press one to go there. The colour is its terms."
+msgstr "あなたの町、多い順。押すとそこへ行く。色は条件を表す。"
+
+msgid "Your word"
+msgstr "あなたの約束"
+
+msgid "Zuleica"
+msgstr "ズレイカ"
