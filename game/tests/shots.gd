@@ -88,7 +88,7 @@ func _ready() -> void:
 			_main.screen._pages.town.press(late)
 			Lending.forgive(Game.g, id, late)
 			_main.screen._pages.town.press((Game.g.towns[id].shops as Array).find_custom(func(s: Dictionary) -> bool: return s.s == "late"))
-			await _shot("town-late")
+			await _zoomed("town-late", func(map: MapView) -> void: map.enter(id))
 			var list := BorrowersList.open(self, id)
 			await _shot("borrowers")
 			list.close()
