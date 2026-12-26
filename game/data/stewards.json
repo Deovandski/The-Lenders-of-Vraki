@@ -39,7 +39,7 @@
 	"trust": {
 		"starts": 50, "moves": 0.15, "aim": 55,
 		"name": 12, "name_against": -25, "years": 0.5, "years_most": 15, "against": -20,
-		"kin": {"forgiven": 15, "seized": -30},
+		"kin": {"forgiven": 15, "handed": -30, "seized": -30},
 		"high": 70, "high_skill": 0.02, "high_share": -0.03,
 		"low": 35, "short": 0.15,
 		"leaves": 18, "leaves_chance": 0.3, "leaves_loyalty": -0.15,

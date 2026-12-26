@@ -213,6 +213,8 @@ func _trust() -> void:
 	g.standing = -80.0
 	var hated := Stewards.aim(g, "sanbi")
 	ok(liked > hated + 30.0, "a kind steward trusts a kind house (%d) more than a feared one (%d)" % [liked, hated])
+	var kinds: Array = Borrowers.rules().remembers.keys().filter(func(k: String) -> bool: return k != "keeps")
+	ok(kinds.all(func(k: String) -> bool: return Stewards.rules().trust.kin.has(k)), "everything a family remembers counts for trust %s" % [kinds])
 	Stewards.set_terms(g, "sanbi", "shark")
 	ok(Stewards.aim(g, "sanbi") < hated and Stewards.reasons(g, "sanbi").any(func(r: Dictionary) -> bool: return r.id == "against"), "and less when told to lend like a shark")
 	var b: Dictionary = g.stewards.sanbi

@@ -26,6 +26,7 @@ static func work(g: Dictionary) -> void:
 		if g.towns[id].shops.any(func(s: Dictionary) -> bool: return s.s == "ready"):
 			Lending.collect_all(g, id)
 		Lending.lend_all(g, id)
+	Adventurers.steward(g)
 	for turn in 6:
 		if not _buy(g):
 			break

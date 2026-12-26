@@ -109,6 +109,11 @@ func keep() -> void:
 	_since_save = 0.0
 
 
+## The day with the part of it that has passed, for whoever is walking.
+func today() -> float:
+	return float(g.day) + (minf(_part, 1.0) if not g.is_empty() else 0.0)
+
+
 func set_paused(on: bool) -> void:
 	paused = on
 	changed.emit()

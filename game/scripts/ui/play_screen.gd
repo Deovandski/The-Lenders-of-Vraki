@@ -40,6 +40,7 @@ func _ready() -> void:
 	map.picked.connect(func(id: String) -> void:
 		Sound.play("page")
 		show_town(id))
+	map.traveller_picked.connect(func(_n: int) -> void: _show_adventurers())
 	map.shop_picked.connect(_press_shop)
 	map.chosen_shop = func() -> int: return _pages.town.shop()
 	_panel.add_theme_stylebox_override("panel", Ui.box(Ui.ROOM, 0, Ui.EDGE, 0, 12))
@@ -283,8 +284,34 @@ func _make_over_map() -> void:
 func _make_zoom() -> void:
 	add_child(_zoom)
 	_zoom.add_theme_constant_override("separation", 6)
+	_zoom.add_child(_adventurers())
 	for closer: bool in [true, false]:
 		_zoom.add_child(Glyph.button("plus" if closer else "minus", Words.say("Closer") if closer else Words.say("Further away"), func() -> void: map.step(closer), Color(Ui.NIGHT, 0.85)))
+
+
+## Opens the page about adventurers. The number on it is how many wait for an
+## answer.
+func _adventurers() -> Button:
+	var b := Glyph.button("boot", Words.say("Adventurers"), _show_adventurers, Color(Ui.NIGHT, 0.85))
+	var badge := Control.new()
+	badge.mouse_filter = MOUSE_FILTER_IGNORE
+	badge.set_anchors_and_offsets_preset(PRESET_FULL_RECT)
+	badge.draw.connect(func() -> void:
+		var n := AdventurersSheet.waiting() if Game.playing() else 0
+		if n > 0:
+			MapView.badge(badge, Vector2(badge.size.x - 6, 6), n, Ui.GOLD, Ui.INK))
+	b.add_child(badge)
+	_live.append(func() -> void: badge.queue_redraw())
+	return b
+
+
+func _show_adventurers() -> void:
+	AdventurersSheet.open(self, func(n: int) -> void:
+		var at := JourneyPins.where(Game.g, n)
+		if at != Vector2.INF:
+			if not _wide:
+				show_tab("map")
+			map.fly(at, 0.9))
 
 
 ## A shop pressed on the map itself: lend and collect right there, and open
@@ -344,7 +371,7 @@ func _fit() -> void:
 	# The right edge of the map stays free.
 	Ui.put(_at_work, Vector2(map.position.x + (60.0 if is_layout_rtl() else 8.0), map.position.y + 8), Vector2(map.size.x - 68, 0))
 	Ui.put(_over_map, Vector2(map.position.x + 8, _ticker.position.y - Ui.TAP - 8), Vector2(map.size.x - 16, Ui.TAP))
-	Ui.put(_zoom, Vector2(map.position.x + map.size.x - Ui.TAP - 8, _over_map.position.y - Ui.TAP * 2 - 14), Vector2(Ui.TAP, Ui.TAP * 2 + 6))
+	Ui.put(_zoom, Vector2(map.position.x + map.size.x - Ui.TAP - 8, _over_map.position.y - Ui.TAP * 3 - 20), Vector2(Ui.TAP, Ui.TAP * 3 + 12))
 
 
 ## The graphs, over everything but the line of money. The clock goes on.

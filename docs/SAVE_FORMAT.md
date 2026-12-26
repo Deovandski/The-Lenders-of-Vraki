@@ -28,6 +28,7 @@ In a browser, `user://` is the browser's own storage (IndexedDB). Files are writ
 | `forway` | The bill's base per region, what's put aside, arrears, signatures, bribes, the loan from Forway, and what Forway owes the house |
 | `towns` | Town id to an office: `level`, `terms`, `clerk`, `strain`, `loyalty`, `since`, `next`, `earned` and `shops` (the fields of a shop are at the top of `lending.gd`). `gone` is the last people who fled or lost their shop there, `asked` the last stewards who left, `set` is true where you chose the terms yourself, and `mine` where you run a town without its steward |
 | `deeds` | What families remember: `<region>/<person>` to what was done to them (`forgiven` or `seized`) and the year. The newest 500 |
+| `adv` | Adventurers with your money: who `asks`, who is `out`, who is `gone` and looked for (borrowers who fled too), who you have `known`, and when you `handed` somebody to Forway in a region. Read with a default, so it needed no new version |
 | `closed` | Towns Forway closed, and until which day |
 | `mods`, `asked`, `yearly`, `council`, `notices` | Choices still at work, questions asked lately, the question of the year, the council that's on, and warnings waiting to be read (see "Words" below) |
 | `ledger` | The house's books, for the graphs (see "The books" below) |

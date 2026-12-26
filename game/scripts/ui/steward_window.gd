@@ -71,6 +71,7 @@ static func _why(id: String) -> String:
 		"years": return Words.say("Years together")
 		"against": return Words.say("Terms against their nature")
 		"kin-forgiven": return Words.say("You forgave their family")
+		"kin-handed": return Words.say("You handed one of their family to Forway")
 		"kin-seized": return Words.say("You took a shop from their family")
 		"nature": return Words.say("Trusts easily")
 	return Words.say("Hard to win over")

@@ -222,6 +222,21 @@ func trade(i: int, year: int) -> String:
 	return str(tables.trades[t].name) if t >= 0 else ""
 
 
+## Since when they've had one of some trades, without a break, up to a year.
+func trade_since(i: int, year: int, among: Array) -> int:
+	var from: PackedInt32Array = _from.trades
+	var out := year
+	for k in range(from[i], from[i + 1]):
+		var y := _data.decode_u16(_at["trades.year"] + k * 2) + int(tables.first)
+		if y > year:
+			break
+		if not str(tables.trades[_value(i, "trades", k)].name) in among:
+			out = year
+		elif out == year:
+			out = y
+	return out
+
+
 ## The trades they still take up after a year: [[year, trade], …].
 func trades_after(i: int, year: int) -> Array:
 	var out: Array = []
