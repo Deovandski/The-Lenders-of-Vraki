@@ -25,6 +25,7 @@ static func work(g: Dictionary) -> void:
 			Lending.collect_all(g, id)
 		Lending.lend_all(g, id)
 	Rivals.steward(g)
+	Adventurers.steward(g)
 	for turn in 6:
 		if not _buy(g):
 			break

@@ -47,6 +47,7 @@ const FIELDS: Record<string, string[] | 'all'> = {
   'game/data/sounds.json': ['for'],
   'game/data/traditions.json': ['name', 'about'],
   'data/backers.json': ['bonus_name', 'bonus', 'catch', 'lore', 'later_bonus_name', 'later_bonus'],
+  'game/world/adventurers.json': ['name', 'does'],
   'game/world/factions.json': ['text'],
   'game/world/people.json': ['trades', 'traits'],
 };
@@ -57,6 +58,7 @@ const ABOUT: Record<string, string> = {
   'game/data/rivals.json': 'somebody who is sent to sit in an office and annoy everyone, with a line about them',
   'game/data/sharks.json': 'the rival loan sharks. "name" is a person: write it by sound, never by meaning. "about" introduces them, "calm" and "cross" are what they say to you, "why" is how two of them got on or fell out. Keep the jokes',
   'game/data/sounds.json': "Dev Mode's list: when a sound plays",
+  'game/world/adventurers.json': "a rank of adventurers and what it does, a kind of quest, or a notice at an embassy: names made of plain words are translated",
   'game/world/factions.json': 'the history of the world, told in the book in the year it happens',
   'game/world/people.json': "somebody's trade or what they're like, shown by itself; the same word for a woman and a man if the language has one",
 };
@@ -92,7 +94,8 @@ function collect(): Map<string, Text> {
     texts.set(key(en, many), t);
   };
   scripts(add);
-  for (const [file, fields] of Object.entries(FIELDS)) data(json(file), file, fields, add);
+  // vraki-atlas may not have its rules for adventurers yet.
+  for (const [file, fields] of Object.entries(FIELDS)) if (file !== 'game/world/adventurers.json' || fs.existsSync(path.join(ROOT, file))) data(json(file), file, fields, add);
   for (const name of (json('game/world/names.json') as { all: string[] }).all) add(name, 'game/world/names.json', "a name from the World Lore: write it as HusbandOutWorld's glossary would", undefined, true);
   return texts;
 }

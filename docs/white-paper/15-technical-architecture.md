@@ -9,7 +9,7 @@ Drafted December 24, 2026, with the first playable version. **The engine is deci
 | `data/` | The game's own numbers and words, as JSON |
 | `i18n/` | The translations, one file per language ([tools/game-i18n.ts](../../tools/game-i18n.ts) keeps them) |
 | `assets/` | The letters, the sound effects ([tools/sounds.ts](../../tools/sounds.ts) makes them) and the main menu's picture ([tools/hero_art.py](../../tools/hero_art.py) draws it) |
-| `world/` | Gathered by [tools/world.ts](../../tools/world.ts), never committed: the map, zones, towns, roads and the towns' pictures from HusbandOutWorld; the faction history and the people of each region from Vraki Atlas; the backers from [data/backers.json](../../data/backers.json) |
+| `world/` | Gathered by [tools/world.ts](../../tools/world.ts), never committed: the map, zones, towns, roads and the towns' pictures from HusbandOutWorld; the faction history, the people of each region and what is true about adventurers from Vraki Atlas; the backers from [data/backers.json](../../data/backers.json) |
 | `scripts/sim/` | The rules: functions over one Dictionary, which is also the save. They need no screen, so a test can play 690 years in about three minutes |
 | `scripts/autoload/` | The clock, saves, the screen's size, short messages, sound |
 | `scripts/map/`, `scripts/ui/` | The screens. They read the state and ask the rules to change it |

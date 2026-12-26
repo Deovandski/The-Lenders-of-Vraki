@@ -32,6 +32,14 @@ Everything that waits for Deovandski, in one list. When he answers, the answer g
 27. **Does a city's steward also run the villages nearest to it?** ([20](20-stewards-by-name.md)) The proposal is yes. One for every village would mean somebody new about every 12 minutes, late in the game.
 28. **Do a price to hire and a share of the profit, 10% to 30%, fit as the cost?** ([20](20-stewards-by-name.md)) Today's steward keeps a fifth.
 
+## Adventurers
+
+36. **Are the adventurers the ones already among the people of Vraki?** ([22](22-adventurers.md)) The proposal is yes. The other ways are to add famous ones by hand, or to make new ones on top.
+37. **Is one loan one quest?** ([22](22-adventurers.md)) They borrow, walk to it, come back and pay. A longer debt over many quests would be the other way.
+38. **Should the game keep quiet about whether somebody died or ran off?** ([22](22-adventurers.md)) It does now, until they're found.
+39. **Is it right that handing a runaway to Forway makes others think twice?** ([22](22-adventurers.md)) Half as many run in that region for five years, and the family holds it against you.
+40. **Do the lines marked proposed on Vraki Atlas's Adventurers page fit?** ([22](22-adventurers.md)) Above all: everybody starts as a Pearl, and no child or Sorefaries is ever one.
+
 ## Before a store page
 
 16. **A trademark check on the name.** Only web searches were made. ([01](01-research-analysis.md))

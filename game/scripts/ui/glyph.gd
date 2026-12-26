@@ -104,6 +104,9 @@ static func paint(on: CanvasItem, sign_: String, at: Vector2, size_: float, c: C
 			line.call([-4.2, 7, -4.2, -7, 4.2, -7, 4.2, 7], 1.8)
 			line.call([-6.6, 7, 6.6, 7], 1.6)
 			dot.call(1.7, 0.6, 1.2)
+		"boot":
+			fill.call([-4.4, -7.4, 1.2, -7.4, 1.2, 0.2, 6.6, 2.4, 6.9, 4.6, -4.4, 4.6])
+			line.call([-4.6, 6.6, 7.0, 6.6], 1.7)
 		"boards":
 			line.call([-5.4, 6.4, -5.4, -6.4, 5.4, -6.4, 5.4, 6.4, -5.4, 6.4], 1.5)
 			line.call([-7, -4.6, 7, 0.4], 2.2)

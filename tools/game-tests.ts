@@ -21,7 +21,7 @@ const years = (leaning: string, until?: number): Test => ({
   name: `${leaning} until ${until ?? 1390}`, run: ['-s', 'res://tests/full_run.gd', '--', leaning, ...(until ? [`until=${until}`] : [])], says: 'FULL RUN OK', minutes: until ? 4 : 20,
 });
 const all: Test[] = [
-  ...['world', 'lending', 'house', 'saves', 'sounds', 'words', 'links', 'dev', 'borrowers', 'chips', 'ledger', 'rivals'].map(unit),
+  ...['world', 'lending', 'house', 'saves', 'sounds', 'words', 'links', 'dev', 'borrowers', 'chips', 'ledger', 'rivals', 'adventurers'].map(unit),
   { name: 'smoke', run: ['res://tests/smoke.tscn'], says: 'SMOKE OK', minutes: 3 },
   { name: 'map', run: ['res://tests/map.tscn', '--fixed-fps', '60'], says: 'MAP OK', minutes: 3 },
   { name: 'screens of Dev Mode', run: ['res://tests/dev_screens.tscn'], says: 'DEV SCREENS OK', minutes: 3 },
