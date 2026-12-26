@@ -82,7 +82,6 @@ func _wheel() -> void:
 		get_viewport().push_input(e, true)
 		await _frames(1)
 	await _frames(20)
-	print("DBG ", _map._k, " ", _map._at, " ", _map.size, _map._towns.seen("fork-point"), " ", _map._towns.open("fork-point"), _map._towns.area("fork-point"), _screen.tab, _map.to_screen(Vector2(1622,876)))
 	_check(_map._open("fork-point"), "the wheel goes into the village under it")
 
 
