@@ -110,7 +110,25 @@ static func month(g: Dictionary) -> void:
 	Ledger.add(g, "out:stash", more)
 	_rob(g)
 	if int(v.keep) > 0 and int(g.day) >= int(rules().keep_after):
-		store(g, Lending.free_money(g) - Sim.monthly(g) * int(v.keep))
+		balance(g, int(v.keep))
+
+
+## Leaves so many months of earnings in the house and stores the rest, or asks
+## for what's missing. Never less than a loan for every shop: a house that stored
+## its last Pearl in a bad month would have nothing left to lend.
+static func balance(g: Dictionary, months: float, at_least := 0.0) -> void:
+	if float(of(g).out) > 0.0:
+		return
+	var loans := 0.0
+	for id: String in g.towns:
+		loans += Lending.loan_size(g, id) * (g.towns[id].shops as Array).size()
+	var here := maxf(maxf(Sim.monthly(g) * months, loans), at_least)
+	var free := Lending.free_money(g)
+	if free > here:
+		store(g, free - here)
+	elif float(g.money) < loans:
+		# Only what the shops need: the rest of the months fills up by itself.
+		take(g, loans - float(g.money))
 
 
 ## Half a percent a month (Lore), on as much as two years of earnings (Game):

@@ -11,6 +11,7 @@ func _init() -> void:
 	_put_aside()
 	_heir()
 	_steward()
+	_always_lends()
 	_old_save()
 	done("VAULT")
 
@@ -135,6 +136,31 @@ func _steward() -> void:
 	g.vault.keep = 6
 	Vault.month(g)
 	ok(absf(float(g.money) - 60000.0) < 1.0 and Vault.stored(g) > 9e5, "a standing order does the same without a steward")
+
+
+## A young house with a bad month once stored its last Pearl and never lent again.
+func _always_lends() -> void:
+	var stuck := []
+	for seed_ in 24:
+		for leaning: String in ["fair", "shark"]:
+			var g := House.new_game("Vault", "tolerideme-farm-villages" if leaning == "fair" else "flatland-bandit-families", 40 + seed_)
+			g.steward.on = true
+			g.steward.leaning = leaning
+			g.day = 1
+			play(g, 3 * VrakiDate.YEAR, func(h: Dictionary) -> void:
+				if int(h.day) % 10 == 0:
+					Steward.work(h))
+			var loan := Lending.loan_size(g, g.towns.keys()[0])
+			if Lending.lent_out(g) <= 0.0 and float(g.money) < loan and float(Vault.of(g)["in"]) >= loan:
+				stuck.append([leaning, 40 + seed_])
+	ok(stuck.is_empty(), "no steward stores what the shops need %s" % [stuck])
+	var own := _house(300.0)
+	own.day = 80
+	own.vault["in"] = 5000.0
+	own.vault.keep = 6
+	own.money = 0.0
+	Vault.month(own)
+	ok(float(own.vault.out) > 0.0, "the player's own order brings money back when the shops need it")
 
 
 func _old_save() -> void:

@@ -27,8 +27,8 @@ static func work(g: Dictionary) -> void:
 	for turn in 6:
 		if not _buy(g):
 			break
-	if Vault.of(g).out <= 0.0:
-		Vault.store(g, Lending.free_money(g) - Sim.monthly(g) * float(Vault.rules().steward_keeps))
+	# The half it would spend stays here, so a good buy never waits for the money.
+	Vault.balance(g, float(Vault.rules().steward_keeps), _purse(g))
 
 
 ## The leaning, held back wherever a town or a region has had enough.
@@ -43,11 +43,15 @@ static func wanted_terms(g: Dictionary, id: String) -> String:
 	return want if want in allowed else str(allowed[0])
 
 
+## Half of all the money that isn't Forway's.
+static func _purse(g: Dictionary) -> float:
+	return maxf(0.0, Vault.all(g) - (Forway.due(g) if g.forway.aside else 0.0)) * 0.5
+
+
 ## The buy that pays itself back first, while it leaves half the money. What's
 ## stored with Forway counts: it's asked for, and the buy waits for it.
 static func _buy(g: Dictionary) -> bool:
-	var spare := maxf(0.0, Vault.all(g) - (Forway.due(g) if g.forway.aside else 0.0))
-	var purse := spare * 0.5
+	var purse := _purse(g)
 	var best := INF
 	var best_cost := 0.0
 	var what: Array = []
