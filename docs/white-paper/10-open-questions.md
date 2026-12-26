@@ -39,3 +39,8 @@ Everything that waits for Deovandski, in one list. When he answers, the answer g
 19. **May the people be stored once each, with the five-year snapshots worked out from them?** ([17](17-people-of-vraki.md)) It looks the same on the slider and is far smaller.
 20. **Do the traits, vices and secrets fit?** ([17](17-people-of-vraki.md)) The lists are Claude's drafts, and so are the limits about children and Sorefaries.
 21. **Who lives in Endlessfog and Cruro?** ([17](17-people-of-vraki.md)) Endlessfog is mostly Bruntos, and Cruros have no names. The proposal is only the humans in Endlessfog, and in Cruro only the few with a badge.
+
+From the borrowers in the game:
+
+41. **Does a family's memory count for enough?** ([17](17-people-of-vraki.md)) A forgiven family misses the day 0.6 times as often, and one whose shop you took 1.5 times.
+42. **Should people's names be spelled by sound in the six other scripts?** ([15](15-technical-architecture.md)) They're in Latin letters in every language now. It would be about 4,000 first names and thousands of guild names, done once for every game.

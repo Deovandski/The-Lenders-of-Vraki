@@ -216,10 +216,25 @@ Each number is people out of the 10,000 alive. What leaves one region arrives in
 - **The People page has a Moves side:** a small map with a thicker line where more people went, how many came to and left each place in the last 5, 25 or 100 years, and the list of who it was.
 - **A game gets it for free,** so a borrower who moves away can still be found.
 
+## Who borrows from you (playable)
+
+Deovandski said to go ahead on December 26, 2026. **That every borrower is one of these people is decided.** How the game picks them and what they remember is proposed, and in [game/data/borrowers.json](../../game/data/borrowers.json).
+
+- **One person behind every counter.** The same person borrows again and again until they die, move away, stop working, or lose the shop. That's 26 years in the middle, 6 to 60 for most, and up to two centuries for a Darfaries in Gandew.
+- **They're picked from the town they live in:** somebody grown, with a trade, and rather one with a counter, a workshop or land of their own. Never a child, a Sorefaries, a courtesan, a moneylender, or anybody laying flat or on the street.
+- **The family takes over.** First a child, then the partner, then a brother or sister, as long as they live in town. Measured over 690 years in every town, about two times out of three it stays in the family.
+- **The family remembers.** When you forgive a loan or take a shop yourself, they know it, back to the great-grandparents. A forgiven family misses the day less often, and a wronged one more often. What a clerk does by the rules isn't remembered. The book writes it down: "Tess Tobame Cold-Dimple borrows from you in Tobame now. You forgave Amie in 700, and the family knows it."
+- **A shop you took is opened again** by their family half of the time, and then they know exactly who took it.
+- **On the screen:** a tapped shop says who it is, "Family" opens the tree from grandparents to grandchildren, and "Who borrows here" lists the whole town. Pressing a relative goes on to theirs.
+- **Traits are shown and change nothing yet.** Vices and secrets aren't shown at all: those wait for [chapter 18](18-stories-vices-blackmail.md)'s questions.
+- **Nothing can be done to the family** ([open question](10-open-questions.md) 14).
+- **Goodbye Cliff stays a secret.** The tree of somebody who was thrown says that nobody here knows their parents.
+- **Cruro has no names** (Lore), so its borrowers have none. Rich Island has two people (Lore), so an office with more borrowers has some nobody knows.
+
 ## In what order
 
 1. **Rules and name lists for the Sanbi Region (decided),** for him to read. Sinoi and Itanema live there, so both games can use it first.
 2. **Its 10,000 people, with the People page (decided)** to look at them. Approved by Deovandski on December 25, 2026.
 3. **The other three regions, all at once (decided).** Approved by Deovandski the same day. They go into Vraki Atlas with the People page.
 4. **Laying flat, the street, laziness, the 14 trades and the Carbeylands (decided),** as a change to the people who are there. Made on December 25, 2026.
-5. **The games:** a borrower here gets a name, an age, a trade, a home and a family.
+5. **The games:** a borrower here gets a name, an age, a trade, a home and a family. **Done in this game** on December 26, 2026.
