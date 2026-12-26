@@ -347,17 +347,18 @@ static func _grow(g: Dictionary, b: Dictionary, mine: Array) -> void:
 		_wrote(g, b, "level", {"town": where, "n": int(g.towns[where].level)})
 
 
-## A late loan. True when the steward dealt with it in their own way.
-static func forgives(town: String, b: Dictionary) -> bool:
+## Would they tear up a late loan at once? With the game closed nobody decides
+## anything, and a clerk's rules count.
+static func forgives(g: Dictionary, town: String, b: Dictionary) -> bool:
 	var all := People.of(People.region_of(town))
-	return all != null and is_(all, int(b.who), "mercy")
+	return all != null and not g.get("away", false) and is_(all, int(b.who), "mercy")
 
 
 ## Somebody hard takes the shop, as long as nobody is angry yet.
 static func seizes(g: Dictionary, town: String, b: Dictionary) -> bool:
 	var most := float(rules().seizes_under)
 	var all := People.of(People.region_of(town))
-	return all != null and is_(all, int(b.who), "takes") and float(g.towns[town].strain) < most and Forway.ire(g, str(Vraki.town(town).region)) < most and not Mods.rules(g).get("no_seizing", false)
+	return all != null and not g.get("away", false) and is_(all, int(b.who), "takes") and float(g.towns[town].strain) < most and Forway.ire(g, str(Vraki.town(town).region)) < most and not Mods.rules(g).get("no_seizing", false)
 
 
 # ---------------------------------------------------------------- the years

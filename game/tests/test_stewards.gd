@@ -183,6 +183,8 @@ func _late() -> void:
 				g.towns.sanbi.strain = 0.0
 				g.forway.ire = {}
 		ok(int(g.stats.get(case[1], 0)) > before, "a late loan is %s by the kind that does" % case[1])
+	g.away = true
+	ok(not Stewards.seizes(g, "sanbi", g.stewards.sanbi), "but nothing is taken while the game is closed")
 
 
 func _trust() -> void:

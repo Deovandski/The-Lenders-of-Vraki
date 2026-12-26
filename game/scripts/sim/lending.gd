@@ -532,7 +532,7 @@ static func _late(g: Dictionary, id: String, i: int, s: Dictionary) -> void:
 	if Mods.rules(g).get("late_by_hand", false):
 		return
 	var boss := Stewards.of(g, id)
-	if not boss.is_empty() and Stewards.forgives(id, boss):
+	if not boss.is_empty() and Stewards.forgives(g, id, boss):
 		forgive(g, id, i, "clerk")
 		return
 	if extend(g, id, i, "clerk"):

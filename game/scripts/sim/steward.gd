@@ -106,6 +106,8 @@ static func hold_council(g: Dictionary) -> bool:
 	if Forway.most_ire(g) > 55.0 and Forway.bribe_cost(g) < float(g.money) * 0.4:
 		if Forway.bribe(g):
 			_wrote(g, "bribed")
+	for seat: String in Stewards.all_of(g):   # it's paid the same way, and says yes
+		Stewards.answer(g, seat, true)
 	if not c.answered:
 		var e := Choices.event("councils", c.event)
 		var i := Choices.safe_option(e)
