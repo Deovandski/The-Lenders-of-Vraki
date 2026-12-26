@@ -3,7 +3,7 @@
 //
 //   node tools/world.ts                             the newest commits on GitHub
 //   node tools/world.ts --lore ../HusbandOutWorld   a clone on this computer, as it is right now
-//   node tools/world.ts --atlas ../vraki-atlas      the same for the faction history
+//   node tools/world.ts --atlas ../vraki-atlas      the same for the faction history and the people
 //
 // This repository never keeps a second copy of the map, the zones or the city layouts (CLAUDE.md, "The white paper"),
 // so a border, a town or a layout that Deovandski changes is in the game at its next build:
@@ -11,6 +11,8 @@
 //   zones.png      which zone each spot is in: the grey of a pixel is the zone's place in world.json's list, plus one
 //   world.json     the zones, the towns (cities and villages) and the roads, cut down to what the game reads
 //   factions.json  who holds which ground and when, and what happened, from vraki-atlas's drafts/factions.json
+//   people/        the people of each region from vraki-atlas's people/made/, unchanged, and people.json: the words in them
+//                  that the game shows (trades, traits, vices), once for all four
 //   backers.json   data/backers.json of this repository, unchanged
 //   towns/         each town's picture from above, for the map's closest zooms, from HusbandOutWorld's content/city-views/
 //                  (tools/town-views.ts works out where they lie; world.json's `views` says it)
@@ -21,6 +23,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { gunzipSync } from 'node:zlib';
 import sharp from 'sharp';
 import { townPicture, WANTED, type TownPicture } from './town-views.ts';
 
@@ -148,8 +151,8 @@ function smaller(file: string, params: string[]): void {
 }
 smaller('map.webp', ['compress/mode=1', 'compress/lossy_quality=0.85']);
 
-// The faction history.
-const atlas = source(ATLAS, value('--atlas'), ['/drafts/factions.json']);
+// The faction history, then the people.
+const atlas = source(ATLAS, value('--atlas'), ['/drafts/factions.json', '/people/made/']);
 /** The history's notes to us ("The heist is written; the year is approved.") aren't news anyone in Vraki would tell. */
 const spoken = (text: string): string => text.replace(/ [^.]*; the years? (?:is|are) approved\./g, '').replace(/ \(The notes [^)]*\)/g, '');
 const factions = JSON.parse(atlas.read('drafts/factions.json').toString('utf8')) as { factions: { id: string; name: string; color: string; ruling: string; about: string }[]; holds: Hold[]; events: FactionEvent[]; world: { year: number; text: string }[] };
@@ -161,6 +164,26 @@ fs.writeFileSync(path.join(OUT, 'factions.json'), JSON.stringify({
   events: factions.events.filter((e) => e.year !== null && e.basis !== 'proposed' && kept.has(e.faction)).map(({ faction, year, text }) => ({ faction, year, text: spoken(text) })),
   world: factions.world.map(({ year, text }) => ({ year, text })),
 }));
+// The people (their README there says what's in a file). The game reads a region's file when its first office opens there.
+interface Crowd { version: number; people: number; places: { id: string; in?: string }[]; trades: { name: string }[]; traits: string[]; vices: string[] }
+const said = { trades: new Set<string>(), traits: new Set<string>(), vices: new Set<string>() }, housed = new Set<string>();
+let everybody = 0;
+fs.mkdirSync(path.join(OUT, 'people'));
+for (const { id } of map.economy) {
+  const file = atlas.read(`people/made/${id}.vppl.gz`), open = gunzipSync(file);
+  if (open.toString('latin1', 0, 4) !== 'VPPL') throw new Error(`vraki-atlas's people/made/${id}.vppl.gz isn't a file of people`);
+  const crowd = JSON.parse(open.toString('utf8', 8, 8 + open.readUInt32LE(4))) as Crowd;
+  if (crowd.version !== 1) throw new Error(`The people of ${id} are version ${crowd.version}, and scripts/sim/people.gd reads version 1`);
+  fs.writeFileSync(path.join(OUT, 'people', `${id}.vppl.gz`), file);
+  crowd.trades.forEach((t) => said.trades.add(t.name));
+  crowd.traits.forEach((t) => said.traits.add(t));
+  crowd.vices.forEach((v) => said.vices.add(v));
+  crowd.places.forEach((p) => housed.add(p.in ?? p.id));
+  everybody += crowd.people;
+}
+fs.writeFileSync(path.join(OUT, 'people.json'), JSON.stringify(Object.fromEntries(Object.entries(said).map(([k, v]) => [k, [...v]]))));
+for (const t of towns) if (t.pop && !housed.has(t.id)) console.warn(`::warning::${t.id} has nobody in vraki-atlas's people: its borrowers have no names.`);
+
 // Each town from above, for the map's closest zooms.
 const { towns: { most_borrowers: MOST } } = JSON.parse(fs.readFileSync(path.join(ROOT, 'game', 'data', 'economy.json'), 'utf8')) as { towns: { most_borrowers: number } };
 const views: Record<string, TownPicture> = {};
@@ -201,4 +224,4 @@ fs.writeFileSync(path.join(OUT, 'names.json'), JSON.stringify({ all: shown, ...n
 fs.writeFileSync(path.join(OUT, 'index.json'), `${JSON.stringify({ lore: lore.commit, atlas: atlas.commit }, null, 1)}\n`);
 lore.done();
 atlas.done();
-console.log(`game/world/: HusbandOutWorld ${lore.commit.slice(0, 7)} and vraki-atlas ${atlas.commit.slice(0, 7)}: ${zones.length} zones, ${towns.length} towns, ${roads.length} roads, ${Object.keys(views).length} town pictures, ${kept.size} factions, ${shown.length} names in ${Object.keys(names).length} other languages.`);
+console.log(`game/world/: HusbandOutWorld ${lore.commit.slice(0, 7)} and vraki-atlas ${atlas.commit.slice(0, 7)}: ${zones.length} zones, ${towns.length} towns, ${roads.length} roads, ${Object.keys(views).length} town pictures, ${kept.size} factions, ${everybody.toLocaleString('en')} people, ${shown.length} names in ${Object.keys(names).length} other languages.`);

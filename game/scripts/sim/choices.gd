@@ -132,7 +132,8 @@ static func apply(g: Dictionary, effects: Dictionary) -> void:
 			"forgive_late":
 				for id: String in g.towns:
 					for i in (g.towns[id].shops as Array).size():
-						Lending.forgive(g, id, i)
+						Lending.forgive(g, id, i, "all")
+				Borrowers.hear(g)
 			"gamble":
 				# The stake is what the option already took (money_share).
 				if Lending.roll(g) < float(v.chance):
@@ -171,7 +172,7 @@ static func _hit_shops(g: Dictionary, n: int, close: bool, region: String) -> vo
 			Lending.shut(g, id, i, 180)
 		else:
 			Ledger.add(g, "lost:choices", float(g.towns[id].shops[i].get("p", 0.0)))
-			g.towns[id].shops[i] = {"s": "idle", "d": int(g.day) + 5}
+			g.towns[id].shops[i] = Lending.idle(g.towns[id].shops[i], int(g.day) + 5)
 		Lending.fill(g, id)
 
 

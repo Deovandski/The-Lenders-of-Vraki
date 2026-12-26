@@ -121,7 +121,7 @@ static func _raid(g: Dictionary, region: String) -> void:
 		if s.s in ["out", "ready", "late"] and Lending.roll(g) < float(rules().raid.takes):
 			lost += float(s.p)
 			Ledger.add(g, "lost:raids", float(s.p))
-			t.shops[i] = {"s": "idle", "d": int(g.day) + 5}
+			t.shops[i] = Lending.idle(s, int(g.day) + 5)
 	Lending.fill(g, id)
 	add_ire(g, region, -float(rules().raid.calms))
 	g.stats.raids = int(g.stats.get("raids", 0)) + 1

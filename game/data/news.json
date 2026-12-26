@@ -2,6 +2,7 @@
 	"_about": [
 		"What the house's book, the warnings and the steward's report say. A save keeps only the id and the values (scripts/sim/news.gd), so the words can be changed or translated at any time, in old saves too. Never reuse an id for something else.",
 		"Proposed, and all Game.",
+		"{who} is a borrower's name as on their badge and {relative} a first name. Both are saved as written, in Latin letters. {year} is a year of the Vraki calendar.",
 		"{town}, {region}, {money}, {backer}, {rival}, {question} and {answer} are filled in from what the save keeps, {n} is a number and {nth} the same number as '3rd'. 'one' and 'many' are for texts that count.",
 		"What a data file already words itself (the world's history, a backer's yearly surprise, a gamble) isn't here: the book keeps that English, and shows its translation."
 	],
@@ -14,6 +15,10 @@
 			"one": "{rival} bought a late loan of yours in {town}. That shop is theirs for a year.",
 			"many": "{rival} bought {n} late loans of yours, one of them in {town}. Those shops are theirs for a year."
 		},
+		"forgiven": "You forgave {who} in {town} what was still owed. The family will remember it.",
+		"seized": "You took the shop of {who} in {town}. The family will remember it.",
+		"kin-forgiven": "{who} borrows from you in {town} now. You forgave {relative} in {year}, and the family knows it.",
+		"kin-seized": "{who} borrows from you in {town} now. You took {relative}'s shop in {year}, and the family knows it.",
 		"battalion": "{town} owed half of what it earns. Forway sent a battalion, and your office there is gone.",
 		"uprising-won": "The uprising won, and it pays its debts: many times over.",
 		"debt-paid": "Forway's debt is paid. The embassies open their doors again.",

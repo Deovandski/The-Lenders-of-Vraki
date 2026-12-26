@@ -158,7 +158,7 @@ static func succeed(g: Dictionary, backer: String, tradition: String) -> bool:
 			elif s.s == "late":
 				Ledger.add(g, "lost:heirs", float(s.p))
 			if not s.s in ["shut", "rival"]:
-				g.towns[id].shops[i] = {"s": "idle", "d": int(g.day) + 1}
+				g.towns[id].shops[i] = Lending.idle(s, int(g.day) + 1)
 	if Vault.all(g) < fee():
 		lose(g, "no-name")
 		return false

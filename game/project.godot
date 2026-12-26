@@ -24,6 +24,7 @@ ScreenFitter="*res://scripts/autoload/screen_fit.gd"
 Toasts="*res://scripts/autoload/toasts.gd"
 TouchScroll="*res://scripts/autoload/touch_scroll.gd"
 Sounds="*res://scripts/autoload/sounds.gd"
+PeopleFiles="*res://scripts/autoload/people_files.gd"
 
 [display]
 

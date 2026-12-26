@@ -87,7 +87,7 @@ func _forway_helps_itself() -> void:
 func _put_aside() -> void:
 	var g := _house(1000.0)
 	g.forway.aside = true
-	g.forway.base = {"gandew": 6000.0}
+	g.forway.base = {"gandew": 600.0}
 	var due := Forway.due(g)
 	ok(due > 300.0 and due < 900.0 and absf(Lending.free_money(g) - (1000.0 - due)) < 1.0, "the bill is kept back in the house")
 	Vault.store(g, 200.0)

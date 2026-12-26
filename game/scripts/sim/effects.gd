@@ -114,40 +114,53 @@ static func of_answer(effects: Dictionary, g := {}) -> Array:
 	return out if not out.is_empty() else [{"kind": "nothing"}]
 
 
-## What dealing with a late loan does: "extend", "knock", "seize" or
-## "forgive". The ire is what one shop adds to the whole region.
+## What dealing with a late loan does: "extend" (if they say yes), "knock",
+## "seize" or "forgive". It's tried with the real rules on a copy, so a button
+## never promises anything else than what happens.
 static func of_deal(g: Dictionary, id: String, i: int, what: String) -> Array:
-	var s: Dictionary = g.towns[id].shops[i]
-	var late: Dictionary = Lending.eco().late
-	var rules: Dictionary = Forway.rules().ire
-	var money := 0.0
-	var ire := 0.0
-	var debt := 0.0
+	var after := _copy(g, id)
 	match what:
 		"extend":
-			money = Lending.extension_price(s, int(g.day))
-			ire = float(rules.extension) * (int(s.x) + 1) if money > 0.0 else 0.0
+			Lending.grant(after, id, i)
 		"knock":
-			money = Lending.knock_worth(g, id, s)
-			ire = float(late.knock_ire)
+			Lending.knock(after, id, i)
 		"seize":
-			money = Lending.seize_worth(g, s)
-			ire = float(late.seize_ire) * Mods.mult(g, "seize_ire")
-			debt = float(late.seize_strain)
+			Lending.seize(after, id, i)
 		"forgive":
-			ire = -2.0
-			debt = -2.0
+			Lending.forgive(after, id, i)
+	var region := str(Vraki.town(id).region)
+	var t: Dictionary = after.towns[id]
+	var money := float(after.money) - float(g.money)
+	if what == "knock" and t.shops[i].s == "out":
+		money += float(t.shops[i].p)   # the last knock lends again at once, and that isn't a cost
+	var kept_back := float(after.get("banked", 0.0)) - float(g.get("banked", 0.0))
+	var ire := Forway.ire(after, region) - Forway.ire(g, region)
+	var debt := float(t.strain) - float(g.towns[id].strain)
+	var trust := float(t.loyalty) - float(g.towns[id].loyalty)
 	var out: Array = []
 	if money > 0.0:
 		out.append({"kind": "money", "pearls": money, "value": Balls.change(money), "tone": "good"})
-	ire = ire / maxf(1.0, Mods.borrowers(g, Vraki.town(id).region)) * (Mods.mult(g, "ire") if ire > 0.0 else 1.0)
+	if kept_back > 0.0:
+		out.append({"kind": "banks", "pearls": kept_back, "value": Balls.change(kept_back)})
 	if absf(ire) >= 0.05:
 		out.append({"kind": "ire", "value": _signed(ire), "tone": "bad" if ire > 0.0 else "good"})
-	debt = debt / float((g.towns[id].shops as Array).size()) * (Mods.mult(g, "strain", id) if debt > 0.0 else 1.0)
-	if absf(debt) >= 0.05:
+	if absf(debt) >= 0.5:
 		out.append({"kind": "debt", "value": change(debt / 100.0), "tone": "bad" if debt > 0.0 else "good"})
-	if what == "forgive":
-		out.append({"kind": "trust", "value": change(0.02), "tone": "good"})
+	if absf(trust) >= 0.005:
+		out.append({"kind": "trust", "value": change(trust), "tone": "good" if trust > 0.0 else "bad"})
+	return out
+
+
+## The house as it is, to try something on: its own copy of all that one town's
+## deal can touch. The other towns are only read, and the book starts empty.
+static func _copy(g: Dictionary, id: String) -> Dictionary:
+	var out := {}
+	for key: String in g:
+		if key != "towns" and key != "news":
+			out[key] = g[key].duplicate(true) if g[key] is Dictionary or g[key] is Array else g[key]
+	out.news = []
+	out.towns = (g.towns as Dictionary).duplicate()
+	out.towns[id] = (g.towns[id] as Dictionary).duplicate(true)
 	return out
 
 
