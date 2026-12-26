@@ -39,7 +39,7 @@ for (const file of fs.readdirSync(path.join(game, 'assets', 'fonts')).filter((f)
   console.log(`fonts/${file} ${(fs.statSync(path.join(letters, file)).size / 1e3).toFixed(0)} KB`);
 }
 
-// So do the pictures of the towns (3.7 MB): each is fetched when somebody comes close enough to see it
+// So do the pictures of the towns (3.4 MB): each is fetched when somebody comes close enough to see it
 // (scripts/map/town_layer.gd).
 const from = path.join(game, 'world', 'towns');
 const towns = path.join(out, 'towns');
@@ -52,4 +52,14 @@ for (const file of pictures) {
 }
 if (!pictures.length) throw new Error('No pictures of the towns. Run: node tools/world.ts');
 console.log(`towns/ ${pictures.length} pictures, ${(bytes / 1e6).toFixed(1)} MB`);
+
+// The people of each region, 2 MB each, are fetched when the first office opens there (scripts/autoload/people_files.gd).
+// Without the .gz in their names, so no server unpacks them on the way.
+const people = path.join(out, 'people');
+fs.mkdirSync(people, { recursive: true });
+for (const file of fs.readdirSync(path.join(game, 'world', 'people'))) {
+  const to = path.join(people, file.replace(/\.gz$/, ''));
+  fs.copyFileSync(path.join(game, 'world', 'people', file), to);
+  console.log(`people/${path.basename(to)} ${(fs.statSync(to).size / 1e6).toFixed(1)} MB`);
+}
 console.log(`The game is in ${path.relative(ROOT, out)}/`);
