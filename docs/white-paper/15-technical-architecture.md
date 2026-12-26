@@ -25,7 +25,7 @@ The layouts take the same way to every game (December 24, 2026):
 Vraki Atlas drafts/layouts/  ->  HusbandOutWorld content/city-views/  ->  The Lenders of Vraki, Sinoi the Fisherman
 ```
 
-HusbandOutWorld looks at Vraki Atlas several times a day and keeps one pull request open with what changed. Once Deovandski merges it, this game's next build reads it. Vraki Atlas also draws each named place as a finished picture (`pixel`, and other types later). Since December 26, 2026 this game lays those on its world map ([14](14-screens-and-art.md)), and no longer draws the towns itself.
+HusbandOutWorld looks at Vraki Atlas once a day and keeps one pull request open with what changed. Once Deovandski merges it, this game's next build reads it. Vraki Atlas also draws each named place as a finished picture (`pixel`, and other types later). Since December 26, 2026 this game lays those on its world map ([14](14-screens-and-art.md)), and no longer draws the towns itself.
 
 - **Where a picture lies** and how big it is follow Vraki Atlas's Detailed View, from the layout's own frame. The picture fades at its border into the world map.
 - **Where the office and the shops stand** is worked out by [tools/town-views.ts](../../tools/town-views.ts) from what the Atlas says about the picture: near the houses, clear of water and of the places with a name.
