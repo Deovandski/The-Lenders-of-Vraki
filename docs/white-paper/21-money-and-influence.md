@@ -50,7 +50,7 @@ Both are on Forway's page, in chips and bars ([14](14-screens-and-art.md)), with
 
 ## Does it hold?
 
-96 trial houses, each played by a steward for 60 years, on 24 starts:
+96 trial houses, each played by a steward for 60 years, on 24 starts (before the hired stewards and the rival sharks were in the game):
 
 | Compared with | It earned |
 | --- | --- |
@@ -65,7 +65,7 @@ So influence buys calm and safety, not money, unless somebody uses it better tha
 
 ## With the other new parts
 
-- **Rival loan sharks** ask `Influence.keeps_rivals_out()` before they move into a region.
+- **Rival loan sharks** ask `Influence.keeps_rivals_out()` before they do anything in one of your towns.
 - **The books** ([ledger](../../game/scripts/sim/ledger.gd)) keep what was stored, its interest, thefts, gifts and the influence in each court, for the graphs.
-- **The stewards you hire** don't buy influence or store money; the one who decides for you stores it. That could be something to tell one to do later.
+- **The stewards you hire** don't buy influence or store money; the one who decides for you stores it. That could be something to tell them later.
 - **An idea for later:** a court could ask *you* for something, such as a loan to its king.

@@ -12,3 +12,4 @@
 | 2026-12-26 | Influence works by itself at 25, 50 and 75, and can be spent on favours | Claude | Proposed | A choice between keeping it and using it *(inferred)* | [21](../21-money-and-influence.md) |
 | 2026-12-26 | It fades, and it can come out as a scandal | Claude | Proposed | Bought once and kept forever, there would be nothing left to decide *(inferred)* | [21](../21-money-and-influence.md) |
 | 2026-12-26 | A court for each independent town | Claude | Cut | Too many bars to look after on a phone. They count with their region *(inferred)* | [21](../21-money-and-influence.md) |
+| 2026-12-26 | The map's colours are buttons with a sign instead of a word | Claude | Proposed | With rivals and influence there are four, and four words don't fit on a phone *(inferred)* | [14](../14-screens-and-art.md) |
