@@ -151,6 +151,11 @@ static func in_town(g: Dictionary, town: String) -> Array:
 	return alive(g).filter(func(id: String) -> bool: return town in towns(g, id))
 
 
+## Is a town closed to the rivals? They ask before anything they do in one.
+static func kept_out(_g: Dictionary, _town: String) -> bool:
+	return false
+
+
 ## The towns where both of you lend.
 static func shared(g: Dictionary, id: String) -> Array:
 	return towns(g, id).filter(func(t: String) -> bool: return g.towns.has(t))
@@ -531,6 +536,10 @@ static func _somebody_acts(g: Dictionary) -> void:
 static func act(g: Dictionary, id: String, what: String) -> bool:
 	var n: Dictionary = rules().does
 	var there: Array = shared(g, id) if is_shark(id) else factions_near(g).get(id, [])
+	if is_shark(id) and what in ["poach", "visit", "trouble"]:
+		there = there.filter(func(t: String) -> bool: return not kept_out(g, t))
+		if there.is_empty():
+			return false
 	var where: Array = there if not there.is_empty() else g.towns.keys()
 	if where.is_empty():
 		return false
@@ -539,10 +548,11 @@ static func act(g: Dictionary, id: String, what: String) -> bool:
 	match what:
 		"poach":
 			var out: Array = range(shops.size()).filter(func(i: int) -> bool: return shops[i].s == "out")
-			if there.is_empty() or out.is_empty():
+			if out.is_empty():
 				return false
 			var i: int = _pick(g, out)
 			g.money = float(g.money) + float(shops[i].p)   # they pay you off first
+			Ledger.add(g, "in:paid-back", float(shops[i].p))
 			take_shop(g, town, i, int(n.poach_days), id)
 			News.add(g, "rival", "rival-poached", {"who": id, "town": town})
 		"whisper":
@@ -552,7 +562,9 @@ static func act(g: Dictionary, id: String, what: String) -> bool:
 			var open: Array = range(shops.size()).filter(func(i: int) -> bool: return shops[i].s in ["out", "idle"])
 			if open.is_empty():
 				return false
-			Lending.shut(g, town, _pick(g, open), int(n.visit_days))
+			var i: int = _pick(g, open)
+			Ledger.add(g, "lost:rivals", float(shops[i].get("p", 0.0)))
+			Lending.shut(g, town, i, int(n.visit_days))
 			Lending.fill(g, town)
 			News.add(g, "bad", "rival-visits", {"who": id, "town": town})
 		"tip":
@@ -572,6 +584,7 @@ static func act(g: Dictionary, id: String, what: String) -> bool:
 			if cost < 1.0:
 				return false
 			g.money = float(g.money) - cost
+			Ledger.add(g, "out:factions", cost)
 			News.add(g, "bad", "faction-shakedown", {"who": id, "town": town, "money": cost})
 		"customers":
 			g.towns[town].loyalty = minf(1.0, float(g.towns[town].loyalty) + float(n.customers))
@@ -584,6 +597,7 @@ static func act(g: Dictionary, id: String, what: String) -> bool:
 		"purse":
 			var gift := roundf(Choices.year_worth(g) * float(n.purse))
 			g.money = float(g.money) + gift
+			Ledger.add(g, "in:friends", gift)
 			News.add(g, "good", "rival-purse", {"who": id, "money": gift})
 		"page":
 			g.forway.extra = maxf(-0.2, float(g.forway.extra) + float(n.page))
@@ -608,6 +622,8 @@ static func take_shop(g: Dictionary, town: String, i: int, days: int, who: Strin
 ## Who would buy a loan that's been late for too long: the strongest shark in
 ## town, or else the lending faction of the time. {who, pays}, or {}.
 static func buyer(g: Dictionary, town: String) -> Dictionary:
+	if kept_out(g, town):
+		return {}
 	var here := in_town(g, town)
 	if not here.is_empty():
 		return {"who": here[0], "pays": float(rules().late[stance(g, here[0])])}
@@ -659,11 +675,8 @@ static func send_back(g: Dictionary, town: String) -> bool:
 
 # ---------------------------------------------------------------- what you can do
 
-static func _pay(g: Dictionary, cost: float) -> bool:
-	if Lending.free_money(g) < cost:
-		return false
-	g.money = float(g.money) - cost
-	return true
+static func _pay(g: Dictionary, cost: float, what := "out:rivals") -> bool:
+	return Lending._spend(g, cost, what)
 
 
 ## What something costs: a share of a year's earnings, more for the strong.
@@ -688,7 +701,7 @@ static func _wait(g: Dictionary, id: String, what: String) -> void:
 
 
 static func gift(g: Dictionary, id: String) -> bool:
-	if waits(g, id, "gift") > 0 or not _pay(g, price(g, "gift", id)):
+	if waits(g, id, "gift") > 0 or not _pay(g, price(g, "gift", id), "out:rivals" if is_shark(id) else "out:factions"):
 		return false
 	_wait(g, id, "gift")
 	remember(g, id, "gift")
@@ -772,7 +785,7 @@ static func tell(g: Dictionary, id: String) -> bool:
 
 ## Money for a faction: it stands a little stronger where it already is.
 static func fund(g: Dictionary, id: String) -> bool:
-	if is_shark(id) or waits(g, id, "fund") > 0 or not _pay(g, price(g, "fund", id)):
+	if is_shark(id) or waits(g, id, "fund") > 0 or not _pay(g, price(g, "fund", id), "out:factions"):
 		return false
 	_wait(g, id, "fund")
 	remember(g, id, "fund")

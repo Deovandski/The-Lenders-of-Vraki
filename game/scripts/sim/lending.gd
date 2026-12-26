@@ -177,15 +177,17 @@ static func free_money(g: Dictionary) -> float:
 	return maxf(0.0, float(g.money) - (Forway.due(g) if g.forway.aside else 0.0))
 
 
-static func _spend(g: Dictionary, cost: float) -> bool:
+## `what`: its name in the ledger.
+static func _spend(g: Dictionary, cost: float, what := "out:other") -> bool:
 	if free_money(g) < cost:
 		return false
 	g.money = float(g.money) - cost
+	Ledger.add(g, what, cost)
 	return true
 
 
 static func open_office(g: Dictionary, id: String) -> bool:
-	if can_open(g, id) != "" or not _spend(g, open_cost(g, id)):
+	if can_open(g, id) != "" or not _spend(g, open_cost(g, id), "out:offices"):
 		return false
 	new_office(g, id)
 	News.add(g, "office", "office-opened", {"town": id})
@@ -194,7 +196,7 @@ static func open_office(g: Dictionary, id: String) -> bool:
 
 static func level_up(g: Dictionary, id: String) -> bool:
 	var t: Dictionary = g.towns[id]
-	if int(t.level) >= int(Vraki.town(id).levels) or not _spend(g, level_cost(g, id)):
+	if int(t.level) >= int(Vraki.town(id).levels) or not _spend(g, level_cost(g, id), "out:levels"):
 		return false
 	t.level = int(t.level) + 1
 	fill(g, id)
@@ -203,7 +205,7 @@ static func level_up(g: Dictionary, id: String) -> bool:
 
 static func hire_clerk(g: Dictionary, id: String) -> bool:
 	var t: Dictionary = g.towns[id]
-	if t.clerk or not _spend(g, clerk_cost(g, id)):
+	if t.clerk or not _spend(g, clerk_cost(g, id), "out:clerks"):
 		return false
 	t.clerk = true
 	collect_all(g, id, "clerk")
@@ -222,6 +224,8 @@ static func set_terms(g: Dictionary, id: String, terms: String) -> bool:
 
 ## Closes an office. What's lent there is lost with it.
 static func lose_office(g: Dictionary, id: String) -> void:
+	for s: Dictionary in g.towns[id].shops:
+		Ledger.add(g, "lost:offices", float(s.get("p", 0.0)))
 	g.towns.erase(id)
 	Mods.dirty()
 
@@ -234,8 +238,9 @@ static func lend(g: Dictionary, id: String, i: int) -> bool:
 	if s.s != "idle":
 		return false
 	var size := loan_size(g, id)
-	if not _spend(g, size):
+	if not _spend(g, size, "out:lent"):
 		return false
+	Ledger.add(g, "n:lent", 1)
 	t.shops[i] = {"s": "out", "t": t.terms, "r": rate(t.terms, id), "p": size, "o": size, "b": g.day, "d": int(g.day) + int(eco().loan_days), "x": 0, "k": 0.0}
 	wake(g, int(t.shops[i].d))
 	t.next = mini(int(t.next), int(t.shops[i].d))
@@ -252,30 +257,41 @@ static func lend_all(g: Dictionary, id: String) -> int:
 
 
 ## Money comes back. `how`: "door" (they brought it), "clerk" or "hand".
-## What's left of the loan itself comes first, the rest is profit.
-static func receive(g: Dictionary, id: String, s: Dictionary, amount: float, how: String) -> float:
+## What's left of the loan itself comes first, the rest is profit. `what`: its
+## name in the ledger, or else the terms.
+static func receive(g: Dictionary, id: String, s: Dictionary, amount: float, how: String, what := "") -> float:
 	var t: Dictionary = g.towns[id]
 	var back := minf(float(s.p), amount)
 	s.p = float(s.p) - back
 	g.money = float(g.money) + back
+	Ledger.add(g, "in:paid-back", back)
 	var raw := amount - back
 	if raw <= 0.0:
 		return 0.0
-	var profit := raw * (1.0 - clampf(Mods.add(g, "cut"), 0.0, 0.6))
+	Ledger.add(g, what if what != "" else "in:" + str(s.t), raw)
+	var profit := _keeps(g, raw, 1.0 - clampf(Mods.add(g, "cut"), 0.0, 0.6), "backer")
 	if how == "clerk":
-		profit *= 1.0 - float(eco().office.clerk_wage) * Mods.mult(g, "clerk")
+		profit = _keeps(g, profit, 1.0 - float(eco().office.clerk_wage) * Mods.mult(g, "clerk"), "wages")
 	if g.get("away", false):
-		profit *= float(eco().away) * Mods.mult(g, "away")
+		profit = _keeps(g, profit, float(eco().away) * Mods.mult(g, "away"), "away")
 	if g.steward.on:
-		profit *= float(eco().steward)
+		profit = _keeps(g, profit, float(eco().steward), "steward")
 	_weigh(g, id, str(s.t), raw / unit(g, id))
 	var bank: Dictionary = Mods.rules(g).get("banks_until", {})
 	if not bank.is_empty() and VrakiDate.year(int(g.day)) < int(bank.year) and Vraki.town(id).region == bank.region:
 		g.banked = float(g.get("banked", 0.0)) + profit
+		Ledger.add(g, "out:banked", profit)
 		return 0.0
 	Forway.earn(g, profit, str(Vraki.town(id).region), float(Vraki.town(id).tax) * Mods.mult(g, "bill", id))
 	t.earned = float(t.get("earned", 0.0)) + profit
+	Ledger.add(g, "r:" + str(Vraki.town(id).region), profit)
 	return profit
+
+
+## The part of a payment that reaches the house. The rest goes to `who`.
+static func _keeps(g: Dictionary, amount: float, share: float, who: String) -> float:
+	Ledger.moved_by(g, who, amount * (share - 1.0))
+	return amount * share
 
 
 ## What a payment does to the town, the region and the family's name. `r` is
@@ -360,7 +376,7 @@ static func extend(g: Dictionary, id: String, i: int, how := "hand") -> bool:
 	if s.t == "fair":
 		s.r = 0.0   # a fair lender's extra month is free
 	else:
-		receive(g, id, s, price, how)
+		receive(g, id, s, price, how, "in:extensions")
 		Forway.offend(g, str(Vraki.town(id).region), float(Db.data("forway").ire.extension) * int(s.x))
 		g.stats.extensions = int(g.stats.get("extensions", 0)) + 1
 		g.extended = int(g.get("extended", 0)) + 1
@@ -392,7 +408,7 @@ static func knock(g: Dictionary, id: String, i: int) -> float:
 	var late: Dictionary = eco().late
 	var got := knock_worth(g, id, s)
 	s.k = float(s.k) + knock_share(g, s)
-	receive(g, id, s, got, "hand")
+	receive(g, id, s, got, "hand", "in:knocks")
 	Forway.offend(g, str(Vraki.town(id).region), float(late.knock_ire))
 	g.stats.knocks = int(g.stats.get("knocks", 0)) + 1
 	_threatened(g)
@@ -410,7 +426,8 @@ static func seize(g: Dictionary, id: String, i: int) -> float:
 		return 0.0
 	var late: Dictionary = eco().late
 	var got := seize_worth(g, s)
-	receive(g, id, s, got, "hand")
+	receive(g, id, s, got, "hand", "in:seized")
+	Ledger.add(g, "lost:seized", float(s.p))
 	Forway.offend(g, str(Vraki.town(id).region), float(late.seize_ire) * Mods.mult(g, "seize_ire"))
 	add_strain(g, id, float(late.seize_strain))
 	g.stats.seized = int(g.stats.get("seized", 0)) + 1
@@ -423,6 +440,7 @@ static func forgive(g: Dictionary, id: String, i: int) -> void:
 	var s: Dictionary = g.towns[id].shops[i]
 	if s.s != "late":
 		return
+	Ledger.add(g, "lost:forgiven", float(s.p))
 	g.towns[id].shops[i] = {"s": "idle", "d": g.day}
 	Forway.offend(g, str(Vraki.town(id).region), -2.0)
 	add_strain(g, id, -2.0)
@@ -485,6 +503,7 @@ static func _due(g: Dictionary, id: String, i: int, s: Dictionary) -> void:
 					collect(g, id, i, "clerk")
 			else:
 				s.s = "late"
+				Ledger.add(g, "n:late", 1)
 				s.l = day
 				s.d = day + (5 if t.clerk or _by_itself(g, id, str(s.t)) else int(eco().late.flees_after))
 		"late":
@@ -499,9 +518,11 @@ static func _late(g: Dictionary, id: String, i: int, s: Dictionary) -> void:
 	if day >= flees:
 		if Mods.mult(g, "flee") <= 0.0:
 			receive(g, id, s, owed(s, day) * 0.5, "door")
+			Ledger.add(g, "lost:fled", float(s.p))
 			g.towns[id].shops[i] = {"s": "idle", "d": day + 1}
 			return
 		g.stats.fled = int(g.stats.get("fled", 0)) + 1
+		Ledger.add(g, "lost:fled", float(s.p))
 		shut(g, id, i, int(eco().late.shut_days) / 2)
 		return
 	s.d = flees
@@ -528,6 +549,8 @@ static func month(g: Dictionary) -> void:
 			var rival := Rivals.buyer(g, id)
 			if not rival.is_empty() and roll(g) < float(eco().late.rival_chance):
 				g.money = float(g.money) + float(s.p) * float(rival.pays)
+				Ledger.add(g, "in:rival-bought", float(s.p) * float(rival.pays))
+				Ledger.add(g, "lost:rivals", float(s.p))
 				Rivals.take_shop(g, id, i, int(eco().late.rival_days), rival.who)
 				bought[rival.who] = [int(bought.get(rival.who, [0])[0]) + 1, id]
 		if float(t.strain) >= float(st.most):

@@ -123,7 +123,7 @@ func _acts() -> void:
 	var g := _house()
 	var town: String = g.towns.keys()[0]
 	var size := Lending.loan_size(g, town)
-	g.rivals.trouble[town] = {"k": "bard", "from": "genzo", "until": int(g.day) + 300}
+	Rivals.of(g).trouble[town] = {"k": "bard", "from": "genzo", "until": int(g.day) + 300}
 	Rivals.dirty()
 	ok(Lending.loan_size(g, town) < size, "a bard at the office makes loans smaller")
 	var was := Rivals.power(g, "genzo")
