@@ -42,7 +42,7 @@ Everything below is how Claude did it, so it's **proposed**.
 
 ## How long it takes
 
-The first four quests fit in the first month and a half. A steward costs two and a half to five times what a house starts with, so the sixth takes two to four minutes with five of the backers, and about eight with the Tolerideme farm villages. Deovandski's "first month" would need a cheaper first steward, or a backer who pays for part of it. That changes the start of every game, so it's a question for him ([chapter 10](10-open-questions.md)).
+The first four quests fit in the first month and a half. A steward costs two and a half to five times what a house starts with, so the sixth takes two to four minutes with five of the backers, and about eight with the Tolerideme farm villages. Fitting it in one month would need a cheaper first steward, or a backer who pays for part of it. **The price stays (decided):** Deovandski picked "Keep the price", so the guide goes on until the steward is there.
 
 ## Where it is
 

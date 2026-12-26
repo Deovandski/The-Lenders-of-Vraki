@@ -26,4 +26,8 @@ A month is 30 days, so 30 seconds. The house can't pay for a steward that soon. 
 | Day that's paid for, with five of the six backers | about 120 to 210, so two to four minutes |
 | With the Tolerideme farm villages, who only allow fair terms | about 480, so eight minutes |
 
-So the first month teaches lending, collecting and the terms, and the guide stays until the steward is there. Whether the first one should come sooner is a question for Deovandski ([chapter 10](../10-open-questions.md)).
+So the first month teaches lending, collecting and the terms, and the guide stays until the steward is there. Whether the first one should come sooner was a question for Deovandski.
+
+## 05:35 UTC
+
+A card asked him: "Should the first steward be affordable within the first month?" He picked **"Keep the price"**: "The guide stays until the steward: two to four minutes of play, about eight with the Tolerideme farm villages." The other choice was "Backer pays for part".
