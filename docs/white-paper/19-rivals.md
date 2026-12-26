@@ -81,7 +81,7 @@ When trouble sits in one of your own offices, you can pay it to go, or pay more 
 - **From two quarters on they do nothing against you.** With all four they work for you: they buy your late loans at the full price, and no longer count as a rival. Buy everybody, and "The last lender" is yours.
 - **You can put money in.** A business that's partly yours grows a little stronger for it, for good.
 - **You can close one that's all yours,** and take over its office in every town where you have none, for less than a new one costs.
-- **It isn't safe.** If they're ruined, the quarters are worth nothing. When they stop by themselves, half the price comes back, or one office if they were all yours. A chip says when that's coming.
+- **It isn't safe.** If they're ruined, the quarters are worth nothing. When they stop by themselves, half the price comes back. A chip says when that's coming.
 - **The others notice.** Their friends hold it against you, their enemies thank you, and everybody likes a lender who buys up lenders a little less.
 - **A steward never buys a rival.** It's a big step, so it stays yours.
 

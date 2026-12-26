@@ -156,10 +156,7 @@ static func alive(g: Dictionary) -> Array:
 
 ## The towns a shark lends in: home, and the nearest of its region.
 static func towns(g: Dictionary, id: String) -> Array:
-	return _reach(id, power(g, id))
-
-
-static func _reach(id: String, p: float) -> Array:
+	var p := power(g, id)
 	if p <= 0.0:
 		return []
 	if not _near.has(id):
@@ -592,7 +589,7 @@ static func year(g: Dictionary) -> void:
 			News.add(g, "rival", "rival-arrives", {"rival": s.id, "town": s.home})
 		elif was >= least and is_ < least:
 			News.add(g, "rival", "rival-leaves", {"rival": s.id, "town": s.home})
-			_time_up(g, s.id, was)
+			_time_up(g, s.id)
 	for f: String in r.sway.keys():
 		_settle(g, f)
 	# A town that trusts you borrows from you, not from them.
@@ -1033,11 +1030,12 @@ static func free_offices(g: Dictionary, id: String) -> Array:
 ## What those offices cost: a part of the usual price, because the door, the desk
 ## and the queue are there already.
 static func close_price(g: Dictionary, id: String) -> float:
-	var n: Dictionary = rules().shares
 	var sum := 0.0
+	var grows := 1.0
 	for t: String in free_offices(g, id):
-		sum += minf(Lending.open_cost(g, t) * float(n.offices), Choices.year_worth(g) * float(n.offices_most))
-	return roundf(sum)
+		sum += Lending.open_cost(g, t) * grows
+		grows *= float(Lending.eco().office.open_growth)
+	return roundf(sum * float(rules().shares.offices))
 
 
 ## Closes a shark you own: every office of theirs in a town where you have none
@@ -1048,11 +1046,6 @@ static func close(g: Dictionary, id: String) -> bool:
 	var free := free_offices(g, id)
 	if not _pay(g, close_price(g, id), "out:offices"):
 		return false
-	_hand_over(g, id, free)
-	return true
-
-
-static func _hand_over(g: Dictionary, id: String, free: Array) -> void:
 	_out(g, id, "bought", false)
 	for t: String in free:
 		Lending.new_office(g, t)
@@ -1060,19 +1053,20 @@ static func _hand_over(g: Dictionary, id: String, free: Array) -> void:
 		News.add(g, "good", "rival-bought-out", {"rival": id})
 	else:
 		News.add(g, "good", "rival-hands-over", {"rival": id, "town": free[0], "n": free.size()})
+	return true
 
 
-## Their own time is over. A business that's all yours leaves you the office
-## nearest its home, and a part is paid back, less than it cost.
-static func _time_up(g: Dictionary, id: String, was: float) -> void:
-	if owned(g, id):
-		_hand_over(g, id, _reach(id, clampf(was + float(of(g).moved.get(id, 0.0)), 1.0, 3.0)).filter(func(t: String) -> bool: return Lending.can_open(g, t) == "").slice(0, 1))
-	elif parts(g, id) > 0:
-		var back := roundf(float(of(g).stake[id].paid) * float(rules().shares.back))
-		of(g).stake.erase(id)
-		g.money = float(g.money) + back
-		Ledger.add(g, "in:shares", back)
-		News.add(g, "good", "rival-pays-parts", {"rival": id, "money": back})
+## Their own time is over: your part of it is paid back, less than it cost. No
+## office comes free: a late one costs what the whole house earns in years, and
+## a house that got one from every rival earned up to thirty times as much.
+static func _time_up(g: Dictionary, id: String) -> void:
+	if parts(g, id) == 0:
+		return
+	var back := roundf(float(of(g).stake[id].paid) * float(rules().shares.back))
+	of(g).stake.erase(id)
+	g.money = float(g.money) + back
+	Ledger.add(g, "in:shares", back)
+	News.add(g, "good", "rival-pays-parts", {"rival": id, "money": back})
 
 
 ## The first day of the year they stop by themselves, or 0 when they're still
