@@ -30,6 +30,7 @@ In a browser, `user://` is the browser's own storage (IndexedDB). Files are writ
 | `closed` | Towns Forway closed, and until which day |
 | `mods`, `asked`, `yearly`, `council`, `notices` | Choices still at work, questions asked lately, the question of the year, the council that's on, and warnings waiting to be read (see "Words" below) |
 | `news`, `stats`, `steward` | The book, the counts achievements use, and the steward with its report |
+| `rivals` | What the rival sharks and the factions remember, and what changed about them in this game: `past`, `drift`, `gone`, `truce`, `busy`, `trouble`, `jokes`, `sway`, `ties` (each is explained at the top of `rivals.gd`). An older save has none of it, and starts with none |
 | `over`, `ending` | How the game was lost, or how it ended |
 | `test` | Only in a house made by Dev Mode: true. It's never written to `now.json`, isn't saved at a council and earns no achievements. One the player saves by hand stays a test house |
 
@@ -45,7 +46,7 @@ No sentence of the game is saved, only which one it is and what goes into it. So
 | `steward.report` | `id` and `v`, the same way |
 | `notices` | `id` and `v`, one of the `warnings` in `news.json` |
 
-A value is a number, an amount of money, or the id or name of a town, region, backer or rival. An id in `news.json` is in people's saves: **never rename or remove one**, only change its words.
+A value is a number, an amount of money, or the id or name of a town, region, backer, rival or kind of trouble. An id in `news.json` is in people's saves: **never rename or remove one**, only change its words.
 
 ## Versions
 

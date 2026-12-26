@@ -89,7 +89,7 @@ He approved these six as factions, and turned down a seventh, Quest Makers.
 
 <!-- /backers:after-novels -->
 
-**The main rival changes hands.** Fine Print holds that spot until 970, and Thirty Days from 1070, though a shark can choose to join them instead. In the century between, the lore's unnamed loan sharks can fill in as many small rivals who undercut each other.
+**The main rival changes hands.** Fine Print holds that spot until 970, and Thirty Days from 1070, though a shark can choose to join them instead. Beside them, from the first year to the last, are [the rival loan sharks](19-rivals.md), who have names of their own. A late loan goes to a shark who lends in that town, and to the faction only where there is none.
 
 **Second Signature** gives a fair guild something to build toward at the end.
 

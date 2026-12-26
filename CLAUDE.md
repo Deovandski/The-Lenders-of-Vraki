@@ -47,6 +47,7 @@ In [game/](game/), laid out like Sinoi the Fisherman. [Chapter 15](docs/white-pa
 - **The towns lie on the world map** (`scripts/map/`): `town_layer.gd` shows Vraki Atlas's picture of each as the player zooms in, and `tools/town-views.ts` says where it lies and where the office and the shops stand. Never draw a town in the game: change it in the Atlas. The browser fetches the pictures one by one (`Beside.fetch`), so they stay out of the export.
 - **Test it:** `npm run game:test` (about 20 seconds). After changing a number, also `npm run game:test -- --full`, which plays all 690 years three times.
 - **Look at it:** `game/tests/shots.tscn` takes a picture of every screen, on a phone and in landscape; its first lines say how.
+- **Rival sharks:** who they are is `game/data/sharks.json`, how they behave is `game/data/rivals.json`, and `scripts/sim/rivals.gd` is the rules (white paper 19). Anything that changes a mood is a reason the player can see (`why-…` in `chips.json`). After changing a `look` or the order in `sharks.json`, run `python3 tools/shark_portraits.py`. None of them ever goes into the World Lore.
 - **Dev Mode** (`scripts/ui/dev_menu.gd`, after Sinoi's) shows every ending and plays up to it in a test house (`scripts/sim/test_houses.gd`), which never touches the player's own. **A new ending or game over gets a test house**; `test_dev.gd` fails without one. What an ending asks for has one source, `House.needs()`.
 - **Never break a save.** A change to what's saved raises `SaveFile.VERSION` and says in SAVE_FORMAT.md how an older one is opened.
 

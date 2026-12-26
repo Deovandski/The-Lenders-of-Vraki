@@ -79,6 +79,8 @@ In the lore, loan sharks hold a late borrower's family. **The game leaves that t
 - **Saves can move between devices.** Sinoi's export and import of a save is the simplest way.
 - **Plan early for a controller and a small screen,** which keeps the Steam Deck possible.
 
-## Rivals (proposed)
+## Rivals
 
-Two of the new factions do the player's job worse: **Fine Print** in the early centuries, and **Thirty Days** after the novels ([chapter 07](07-faction-history.md)). Both are approved as factions. Biny, who funds adventurers for 30% of every quest, was also suggested as a rival for the years of the novels.
+**Rival loan sharks with names and faces, who act by their character (decided, December 26).** Who they are and how it works is in [chapter 19](19-rivals.md).
+
+*Proposed:* two of the new factions do the player's job worse: **Fine Print** in the early centuries, and **Thirty Days** after the novels ([chapter 07](07-faction-history.md)). Both are approved as factions. Biny, who funds adventurers for 30% of every quest, was also suggested as a rival for the years of the novels.
