@@ -28,6 +28,24 @@ Research by Deovandski and Claude, for [chapter 17](../17-people-of-vraki.md). H
 
 > Instead of per town, can we do 10,000 people per region and they will have a property of where they live?
 
+## 23:03
+
+After reading the rules and trying the page with the first people of the Sanbi Region:
+
+> Approved on Sanbi Region people. Only one thing. I believe we can track people moving around over the time? I assume it's not many people moving about but I believe we could
+
+## 23:14
+
+He chose to make the Sanbi people again, so as many leave the region as arrive, and wrote:
+
+> Gandew people move far less. Freeish people leave more. Others are in between. Look up medieval history to help with calculations to make it livable and more grounded
+
+## 23:30
+
+He chose to make the people of the other three regions all at once, and wrote about the moves:
+
+> Approved on vraki people moved . Feels natural.
+
 ## How Claude read it
 
 - **"Around 5 thousand names for each city/kingdom"** was read as 5,000 people alive at any time. As 5,000 in all, over 710 years, a town would have about 470 alive. The 10,000 per region were read the same way.
@@ -68,6 +86,29 @@ Before he asked for regions, the same was tried with 5,000 alive in one town.
 - **Reading the same people as lines of text** took Godot 385 ms instead of 12 ms for Sanbi.
 - **The same rules gave the same file twice.**
 - **Character has dice of its own.** Adding traits, vices and secrets later changed nobody's birth, parents or trade, so new lists can be added without making new people.
+
+## How much people moved in history
+
+People in the past moved often, but mostly not far.
+
+| Where | What was counted | Source |
+| --- | --- | --- |
+| Clayworth, England, 1676 to 1688 | 38 in 100 had moved away after 12 years, and 40 in 100 had moved in | [Cambridge](https://www.campop.geog.cam.ac.uk/blog/2024/08/22/stuck-in-the-mud/) |
+| Cogenhoe, England, 1618 to 1628 | 38 in 100 had moved away after 10 years | [Cambridge](https://www.campop.geog.cam.ac.uk/blog/2024/08/22/stuck-in-the-mud/) |
+| Four Essex parishes, early 1300s | Men over 12 came and went about as much as in the 1600s | [Cambridge](https://www.campop.geog.cam.ac.uk/blog/2024/08/22/stuck-in-the-mud/) |
+| Three villages in north-east Japan, 1708 to 1870 | 5,201 departures in 113,759 years lived, so about 4.6 in 100 people a year | [Tsuya and Kurosu](https://iussp.org/sites/default/files/event_call_for_papers/IUSSPBusan2013_Tsuya%26Kurosu_ExtendedAbst%28Oct2012REVMarch2013%29.pdf) |
+| Serfs who left two Essex manors, about 1291 to 1361 | Almost half stayed within ten miles, almost three quarters within twenty, and 31 in 100 went to towns | [Raven](https://doi.org/10.1017/S0268416024000183) |
+| England, about 1440 | About 1 person in 100 came from abroad | [Medievalists.net](https://www.medievalists.net/2015/02/immigrants-made-1-population-medieval-england-researchers-find/) |
+
+How that became the Sanbi Region's numbers:
+
+1. About 3 to 5 in 100 people left a village each year.
+2. Named places in Vraki lie 30 km apart or more, about 20 miles. Only a quarter of the moves went that far, so about 1 in 100 people a year would show. The shorter ones stay inside a place, and nothing is written about them.
+3. People in Vraki live about twice as long. If they move about as often in a life, that is half as many a year: **50 in 10,000**. This step is a guess.
+4. Between regions, 1,000 to 4,000 km apart, moves are rare. Eight people a year give a region where about 5 in 100 were born elsewhere. That is more than in England, because the four kingdoms share one badge and one money.
+5. Freeish is set above that and Gandew far below, as Deovandski asked. How far is a guess.
+
+Most of the counts are from the 1600s and later, because medieval villages kept no lists of everybody. Two more studies of Japanese villages couldn't be opened.
 
 ## What others do
 

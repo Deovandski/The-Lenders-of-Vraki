@@ -1,6 +1,6 @@
 # 17 — The people of Vraki
 
-Drafted December 25, 2026, from three of Deovandski's messages, which are in the [research note](research/2026-12-25-people-of-vraki.md) with the measurements. **He asked for research, so no population has been made.** What he decided is marked. The rest is proposed.
+Drafted December 25, 2026, from three of Deovandski's messages, which are in the [research note](research/2026-12-25-people-of-vraki.md) with the measurements. The same evening he chose to start with the Sanbi Region, and later that day he **approved its 10,000 people**. Then he said yes to the other three regions: each has rules, names and a first 10,000 people, which are drafts until he approves them. What he decided is marked. The rest is proposed.
 
 ## What he asked for (decided)
 
@@ -24,7 +24,7 @@ His first thought for storing them was a snapshot every five years, like the fac
 
 Measured on samples of all four regions, about 400,000 people over the centuries.
 
-- **One file per region,** 1.4 to 1.6 MB. A game loads the region it needs.
+- **One file per region.** The samples came to 1.4 to 1.6 MB each, and the ones really made, with every move and more names, to 1.4 to 2 MB, about 7 MB for all four. A game loads the region it needs.
 - **It opens in Godot in 27 thousandths of a second,** and who lives where in one year takes 17 more.
 - **Exact years cost almost nothing.** Rounding everything to five years saves about 5%, so people keep their real age between two snapshots.
 
@@ -34,7 +34,7 @@ Measured on samples of all four regions, about 400,000 people over the centuries
 - **Villages get real people** without needing thousands each.
 - **It's less than half the data:** 6 MB for the map, where 5,000 for each city came to about 14 MB.
 - **It fits this game,** where ire, interest and the loan sharks go by region already.
-- **What it costs:** a city has fewer people you can meet. Sanbi has about 2,900 of the 10,000 instead of 5,000.
+- **What it costs:** a city has fewer people you can meet. Sanbi has about 3,000 of the 10,000 instead of 5,000.
 
 ## How many people, and where they live (proposed)
 
@@ -46,12 +46,13 @@ Measured on samples of all four regions, about 400,000 people over the centuries
 
 | Region | Towns | Villages | Forway |
 | --- | --- | --- | --- |
-| Sanbi | Sanbi 2,934, Triangle 2,351, Endlessfog 1,110, Aldemeri 405, Tastyleaf 200 | 15 with 100 each | 1,500 |
+| Sanbi | Sanbi 3,032, Triangle 2,351, Endlessfog 1,110, Aldemeri 405, Tastyleaf 200 | 14 with 100 each, and Rich Island with the 2 the lore gives it | 1,500 |
 | Tolerideme | Tolerideme 4,583, Waterfall 2,029, Wingarest 288 | 16 with 100 each | 1,500 |
-| Freeish | Freeish 3,195, Blood 1,506, Deltacross 1,141, Sweetlake 502, Ganyrami 456 | 17 with 100 each | 1,500 |
-| Gandew | Gandew 3,483, Flatland 2,835, Sundeath 1,215, Old Fuhrair 664, Fuhrair 203 | 1 with 100 | 1,500 |
+| Freeish | Freeish 3,195 in its 12 villages, Blood 1,506, Deltacross 1,141, Sweetlake 502, Ganyrami 456 | 17 with 100 each | 1,500 |
+| Gandew | Gandew 3,483 (Low 1,500, Medium 1,200, High 783), Flatland 2,835, Sundeath 1,215, Old Fuhrair 664, Fuhrair 203 | 1 with 100 | 1,500 |
 
-- **About one in ten came from another region.** They keep their number from home, so their family can be found there.
+- **Freeish and Gandew are split** the way the lore splits them, so a home there is Carbeyland or High Gandew. How many live in each part is a guess.
+- **About one in twenty came from another region.** They keep their number from home, so their family can be found there.
 - **None in Hifuna, Endlessboil and Bahyum's castle,** which have no population on the map, and none in Cruro, whose people have no names (see [the open questions](10-open-questions.md)).
 
 ## Each place's rules (Lore)
@@ -60,7 +61,7 @@ People have no last names. A badge says NAME PLACE GUILD, and a family shares a 
 
 | Place | Names sound | What else changes |
 | --- | --- | --- |
-| Sanbi | Brazilian Indigenous or Indian, the most unique of all | People change their name as often as they like |
+| Sanbi | Brazilian Indigenous or Indian, the most unique of all | People change their name as often as they like. About one grown person in five has *(proposed)* |
 | Tolerideme | English, always an even number of letters, often 4 or 6 | No marriage. Both parents raise the child, by law |
 | Gandew | Chinese and Japanese | Only Darfaries live there. The place is High-, Medium- (or Mid-) or Low-Gandew |
 | Freeish | Brazilian | The place is their village, rarely Freeish |
@@ -77,7 +78,9 @@ People have no last names. A badge says NAME PLACE GUILD, and a family shares a 
 
 **How long people live** comes from Deovandski's Soul Energy spreadsheet, and it changes the game: humans 70 to 140 years, Wozefaries 50 to 150, Sorefaries 30 to 60, Darfaries **200 to 350**. Four generations span about a century in Sanbi and nearly four in Gandew, where one borrower can see up to nine heads of your house come and go.
 
-**Professions** are the 58 the lore already has, in its six tiers. A child often takes a parent's trade, and children of the two lowest tiers start as apprentices instead of going to school.
+**Goodbye Cliff.** Gandew launches its Wozefaries and Sorefaries babies from it, and Flatland rescues and raises many who live (Lore). In the draft that is about one a year, and each keeps their Gandew parents in the family tree, so a game can find them again.
+
+**Professions** are the 58 the lore already has, in its six tiers, and six more that its towns name but its list doesn't *(proposed)*: brewer, honey gatherer, miller, finger cake baker, elevator hand and FoodShare carrier. A child often takes a parent's trade, and children of the two lowest tiers start as apprentices instead of going to school.
 
 ## Character
 
@@ -161,7 +164,7 @@ Vraki Atlas: the rules, the name lists, the known people, his edits  ->  the peo
 - **Once he approves a region, its people are fixed.** A changed rule would otherwise swap everybody, and a player's borrower would turn into a stranger. After that, changes are edits to single people.
 - **Known characters go in by hand,** from the lore: Sinoi, Itanema, the royal families. The program never gives them relatives or uses their full names.
 - **The games read them straight from the Atlas,** as they read the faction history today. Made-up people aren't World Lore, so they don't go through HusbandOutWorld, unless Deovandski makes one of them official.
-- **Names come from fixed lists,** a few hundred for each place. The series writes names by sound in Chinese, Japanese, Korean, Arabic, Thai and Hindi, and a list can be spelled out once. Endless made-up names could not.
+- **Names come from fixed lists:** 1,237 first names for the Sanbi Region, and 2,857 more for the other three, with Egyptian names for Sundeath. In Tolerideme every name has an even number of letters. Of Sanbi's, 782 are built from two Tupi words, the way Itanema means "stinking stone". The series writes names by sound in Chinese, Japanese, Korean, Arabic, Thai and Hindi, and a list can be spelled out once. Endless made-up names could not.
 
 ## On the Atlas website
 
@@ -169,11 +172,32 @@ A **People** panel beside Factions, with the same year slider: pick a region and
 
 ![The People panel sketched in the Atlas's dark colours: a list of people in the Sanbi Region in 1015 A.G. on the left, each with a trade and a home, and on the right Arabu Triangle Wet-Chimney with two traits, a vice and a family tree from grandparents to children.](img/2026-12-25-people-panel.png)
 
-A [working sketch](https://claude.ai/artifact/6SmU2gXfB6zqhvUdxeJw9M) with sample people from all four regions, a tenth of the real number, is private to Deovandski. The region's file is fetched when the panel opens, so the map loads as fast as today.
+The [People page](https://claude.ai/artifact/6SmU2gXfB6zqhvUdxeJw9M) with the people of all four regions is private to Deovandski. So are the rules and names, which he can change: [Sanbi](https://claude.ai/artifact/2hurX9KVx38RodNwyG8Zay), and [Freeish, Tolerideme and Gandew](https://claude.ai/artifact/F5h3Rn4Yj2Lr6Ch4yyH845). A region's file is fetched when the panel opens, so the map loads as fast as today.
+
+## Who moved where (decided)
+
+Deovandski, on approving the Sanbi Region: "I believe we can track people moving around over the time?" The people already keep it: each home has the year it began, so every move says who, from where, to where and when.
+
+- **How much each region moves:** "Gandew people move far less. Freeish people leave more. Others are in between." The numbers below come from [what medieval people did](research/2026-12-25-people-of-vraki.md#how-much-people-moved-in-history), and he approved them: "Feels natural."
+
+| Region | Move inside it, a year | Leave it, a year | Arrive, a year |
+| --- | --- | --- | --- |
+| Freeish | 80 | 12 | 8 |
+| Sanbi | 50 | 8 | 8 |
+| Tolerideme | 45 | 6 | 9 |
+| Gandew | 8 | 2 | 3 |
+
+Each number is people out of the 10,000 alive. What leaves one region arrives in another, so nobody comes from nowhere.
+
+- **Who moves:** young people without a partner most, then young families, and old people hardly ever. Children go with their parents. Many move for work and take up a new trade.
+- **Where to:** near and big places most. A village by Sanbi swaps about 2 in 100 people a year, and Triangle, far to the south, 3 in 1,000.
+- **In a life:** 38 in 100 people who reach 60 have lived in more than one place.
+- **The People page has a Moves side:** a small map with a thicker line where more people went, how many came to and left each place in the last 5, 25 or 100 years, and the list of who it was.
+- **A game gets it for free,** so a borrower who moves away can still be found.
 
 ## In what order
 
-1. **Rules and name lists for the Sanbi Region,** for him to read. Sinoi and Itanema live there, so both games can use it first.
-2. **Its 10,000 people, with the People panel** to look at them.
-3. **The other three regions,** once Sanbi feels right.
+1. **Rules and name lists for the Sanbi Region (decided),** for him to read. Sinoi and Itanema live there, so both games can use it first.
+2. **Its 10,000 people, with the People page (decided)** to look at them. Approved by Deovandski on December 25, 2026.
+3. **The other three regions, all at once (decided).** Their rules, names and first people are made. Each is fixed once he approves it.
 4. **The games:** a borrower here gets a name, an age, a trade, a home and a family.
