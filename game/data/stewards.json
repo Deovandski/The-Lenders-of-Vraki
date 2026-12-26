@@ -34,7 +34,7 @@
 	"ages": 0.6,
 	"works_until": 0.8,
 	"skill": {"base": 0.84, "least": 0.76, "most": 0.97, "learns": 0.002, "learns_most": 0.03},
-	"share": {"from": 0.1, "per_skill": 0.6, "least": 0.08, "most": 0.3},
+	"share": {"from": 0.1, "per_skill": 0.35, "least": 0.08, "most": 0.3},
 	"price": [1.0, 6.0],
 	"trust": {
 		"starts": 50, "moves": 0.15, "aim": 55,

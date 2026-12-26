@@ -193,7 +193,7 @@ static func _begin(g: Dictionary, seat: String, p: int, skill_: float, share_: f
 static func take_over(g: Dictionary, seat: String) -> void:
 	for id: String in towns_of(g, seat):
 		Lending.collect_all(g, id, "steward")
-		Lending.fill(g, id)
+		Lending.lend_all(g, id)
 
 
 ## You let them go.
