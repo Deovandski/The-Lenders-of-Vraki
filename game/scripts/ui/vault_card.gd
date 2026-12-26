@@ -31,7 +31,7 @@ func build() -> void:
 	if not chips.is_empty():
 		pieces.append(Chip.row(chips))
 	if Vault.open(Game.g):
-		pieces.append(_move(Words.say("Store"), "down", func() -> float: return Lending.free_money(Game.g), Vault.store))
+		pieces.append(_move(Words.say("Store"), "down", func() -> float: return float(Game.g.money), Vault.store))
 		if Vault.stored(Game.g) >= 1.0:
 			pieces.append(_move(Words.say("Take out"), "up", func() -> float: return float(Vault.of(Game.g)["in"]), Vault.take))
 		pieces.append(_by_itself(int(v.keep)))

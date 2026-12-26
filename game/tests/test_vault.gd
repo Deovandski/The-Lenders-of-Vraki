@@ -8,6 +8,7 @@ func _init() -> void:
 	_interest()
 	_thieves()
 	_forway_helps_itself()
+	_put_aside()
 	_heir()
 	_steward()
 	_old_save()
@@ -80,6 +81,19 @@ func _forway_helps_itself() -> void:
 	ok(Vault.all(g) == 9000.0, "a tenth of your money is a tenth of all of it, wherever it is")
 	Choices.apply(g, {"stolen_share": -0.5})
 	ok(Vault.all(g) == 9000.0, "but thieves only get what's in the house")
+
+
+## Money for the bill can lie with Forway: then the house keeps only the rest back.
+func _put_aside() -> void:
+	var g := _house(1000.0)
+	g.forway.aside = true
+	g.forway.base = {"gandew": 6000.0}
+	var due := Forway.due(g)
+	ok(due > 300.0 and due < 900.0 and absf(Lending.free_money(g) - (1000.0 - due)) < 1.0, "the bill is kept back in the house")
+	Vault.store(g, 200.0)
+	ok(absf(Lending.free_money(g) - (1000.0 - due)) < 1.0, "storing some of it changes nothing")
+	Vault.store(g, 800.0 - 50.0)
+	ok(absf(Lending.free_money(g) - minf(50.0, 1000.0 - due)) < 1.0, "with the bill stored, what's in the house is free")
 
 
 func _heir() -> void:

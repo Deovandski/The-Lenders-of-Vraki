@@ -46,7 +46,8 @@ static func wanted_terms(g: Dictionary, id: String) -> String:
 ## The buy that pays itself back first, while it leaves half the money. What's
 ## stored with Forway counts: it's asked for, and the buy waits for it.
 static func _buy(g: Dictionary) -> bool:
-	var purse := (Lending.free_money(g) + Vault.stored(g)) * 0.5
+	var spare := maxf(0.0, Vault.all(g) - (Forway.due(g) if g.forway.aside else 0.0))
+	var purse := spare * 0.5
 	var best := INF
 	var best_cost := 0.0
 	var what: Array = []
@@ -77,7 +78,7 @@ static func _buy(g: Dictionary) -> bool:
 	var price := Lending.clerk_cost(g, what[1]) if what[0] == "clerk" else best_cost
 	if price > Lending.free_money(g):
 		if float(Vault.of(g).out) <= 0.0:
-			Vault.take(g, price - Lending.free_money(g))
+			Vault.take(g, price - float(g.money))
 		return false
 	match what[0]:
 		"clerk":

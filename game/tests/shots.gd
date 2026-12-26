@@ -112,7 +112,8 @@ func _ready() -> void:
 	Influence.give(Game.g, "gandew")
 	Game.changed.emit()
 	_main.screen.show_tab("map")
-	_main.screen.map.look(Vector2(1700, 900), 0.4)
+	_main.screen.map._flight = {}
+	_main.screen.map.look(Vector2(2400, 900), 0.4)
 	_main.screen.map.show_overlay("influence")
 	_main.screen.refresh()
 	await _shot("map-influence")

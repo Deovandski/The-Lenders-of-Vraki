@@ -171,9 +171,10 @@ static func clerk_cost(g: Dictionary, id: String) -> float:
 	return roundf(float(o.cost) * float(o.clerk) * float(Vraki.town(id).size) / 40.0 * Mods.mult(g, "clerk", id))
 
 
-## Money that isn't put aside for Forway.
+## Money in the house that isn't put aside for Forway. What's stored with Forway
+## pays the bill too, so only the rest of the bill is kept back.
 static func free_money(g: Dictionary) -> float:
-	return maxf(0.0, float(g.money) - (Forway.due(g) if g.forway.aside else 0.0))
+	return maxf(0.0, float(g.money) - (maxf(0.0, Forway.due(g) - Vault.stored(g)) if g.forway.aside else 0.0))
 
 
 ## `what`: its name in the ledger.
