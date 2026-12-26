@@ -91,8 +91,11 @@ static func _by_age(all: People, who: Array, year: int) -> Array:
 	return out
 
 
-## Do they borrow from you, and where?
+## Do they work for you or borrow from you, and where?
 static func _yours(all: People, p: int, year: int) -> Array:
+	for seat: String in Stewards.all_of(Game.g):
+		if People.region_of(seat) == all.region and int(Game.g.stewards[seat].who) == p:
+			return [BorrowerCard.chip(Words.say("Your steward in {town}", {"town": Vraki.town_name(seat)}), Ui.GOLD, "hat")]
 	for id: String in Game.g.towns:
 		if People.region_of(id) == all.region:
 			for s: Dictionary in Game.g.towns[id].shops:

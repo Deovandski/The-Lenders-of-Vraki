@@ -67,5 +67,5 @@ So influence buys calm and safety, not money, unless somebody uses it better tha
 
 - **Rival loan sharks** ask `Influence.keeps_rivals_out()` before they move into a region.
 - **The books** ([ledger](../../game/scripts/sim/ledger.gd)) keep what was stored, its interest, thefts, gifts and the influence in each court, for the graphs.
-- **Stewards** don't buy influence. That could be something to tell one to do later.
+- **The stewards you hire** don't buy influence or store money; the one who decides for you stores it. That could be something to tell one to do later.
 - **An idea for later:** a court could ask *you* for something, such as a loan to its king.

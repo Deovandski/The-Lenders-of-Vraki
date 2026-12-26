@@ -331,6 +331,11 @@ func siblings(i: int) -> Array[int]:
 
 # ---------------------------------------------------------------- a town
 
+## Every town of the region that has people, by its id on the map.
+func towns() -> Array[String]:
+	return _towns.duplicate()
+
+
 ## Everybody who may live in a town in a year: the ones born in a time that
 ## fits, still to be looked at one by one. In order of birth.
 func about(town_: String, year: int) -> PackedInt32Array:

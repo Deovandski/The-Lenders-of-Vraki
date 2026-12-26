@@ -153,8 +153,10 @@ func _process(_delta: float) -> void:
 	for i in days:
 		if not Sim.step(g):
 			break
-		if g.steward.on and int(g.day) % 10 == 0:
-			Steward.work(g)
+		if int(g.day) % 10 == 0:
+			Stewards.work(g)
+			if g.steward.on:
+				Steward.work(g)
 	_medals()
 	day_passed.emit()
 
