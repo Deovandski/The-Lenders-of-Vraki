@@ -1,12 +1,14 @@
 # Which engine: Godot against the others (December 25, 2026)
 
-Research by Deovandski and Claude. It answers [question 5](../10-open-questions.md), which stays open until Deovandski rules on it.
+Research by Deovandski and Claude, for the question he asked:
 
 > Also, in regards to it being on Godot, that was my default choice because of the pipeline that we currently have, But do some additional research. And see if another game engine makes more sense for what we're trying to do. But from what I can tell, it seems that we can achieve what we want through this engine
 
 ## The answer
 
-**Stay with Godot (proposed).** It reaches every place the game has to run, it's free, and the game already runs in it. Its one real weakness is a heavy first download in the browser. That can be worked on without changing engines.
+**Stay with Godot (decided).** Deovandski, once he had read this: "yes, we will keep with Godot."
+
+It reaches every place the game has to run, it's free, and the game already runs in it. Its one real weakness is a heavy first download in the browser. That can be worked on without changing engines.
 
 If this game stood alone and nothing were built yet, a web framework such as Phaser would be the strongest rival, because the browser comes first.
 
