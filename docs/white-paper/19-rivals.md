@@ -77,7 +77,7 @@ When trouble sits in one of your own offices, you can pay it to go, or pay more 
 **Decided, December 26: the player can.** Deovandski: "we should allow the ability to buy up rivals". *How it works is proposed:*
 
 - **Everybody has a price, a quarter at a time.** Before, only a weak rival sold. Now the strong do too, and it costs what a strong business costs. A friend asks less, an enemy more than twice as much, and everyone asks more for each rival you already own.
-- **Each quarter pays its share of what they earn, every month.** At a fair price it takes about twelve years to come back.
+- **Each quarter pays its share of what they earn, every month.** At a fair price it takes about fifteen years to come back.
 - **From two quarters on they do nothing against you.** With all four they work for you: they buy your late loans at the full price, and no longer count as a rival. Buy everybody, and "The last lender" is yours.
 - **You can put money in.** A business that's partly yours grows a little stronger for it, for good.
 - **You can close one that's all yours,** and take over its office in every town where you have none, for less than a new one costs.

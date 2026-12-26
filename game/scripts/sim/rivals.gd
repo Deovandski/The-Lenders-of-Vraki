@@ -28,6 +28,7 @@ extends RefCounted
 ##   since    faction -> the year you began to pay for its plans
 ##   fate     faction -> {d: day, how: "broken" or "kept"}: its history ended
 ##            otherwise than the Atlas says
+##   got      what your quarters brought in: [this year, last year]
 ##   stake    shark -> {n: quarters of its business you own, paid: for all of them}
 ##   ties     "a|b" -> how far two of them moved from how they started
 
@@ -44,7 +45,7 @@ static func rules() -> Dictionary:
 
 
 static func new_state() -> Dictionary:
-	return {"past": [], "drift": {}, "gone": {}, "truce": {}, "busy": {}, "trouble": {}, "jokes": {}, "sway": {}, "ties": {}, "moved": {}, "since": {}, "fate": {}, "stake": {}}
+	return {"past": [], "drift": {}, "gone": {}, "truce": {}, "busy": {}, "trouble": {}, "jokes": {}, "sway": {}, "ties": {}, "moved": {}, "since": {}, "fate": {}, "stake": {}, "got": [0.0, 0.0]}
 
 
 static func of(g: Dictionary) -> Dictionary:
@@ -569,6 +570,7 @@ static func month(g: Dictionary) -> void:
 static func year(g: Dictionary) -> void:
 	var r := of(g)
 	var now := VrakiDate.year(int(g.day))
+	r.got = [0.0, float(r.got[0])]
 	r.past = r.past.filter(func(m: Dictionary) -> bool: return int(g.day) - int(m.d) < float(rules().memories[m.m].years) * VrakiDate.YEAR)
 	for key: String in r.busy.keys():
 		if int(r.busy[key]) <= int(g.day):
@@ -956,10 +958,16 @@ static func others(g: Dictionary) -> Array:
 
 
 ## What a whole business is worth: its loans, or more when your own house has
-## grown past it.
+## grown past it. What rivals pay you doesn't count there, or every rival you
+## own would make all of them worth more.
 static func worth(g: Dictionary, id: String) -> float:
 	var n: Dictionary = rules().shares
-	return maxf(size(g, id) * float(n.size), Choices.year_worth(g) * float(n.year) * power(g, id))
+	return maxf(size(g, id) * float(n.size), _own_year(g) * float(n.year) * power(g, id))
+
+
+static func _own_year(g: Dictionary) -> float:
+	var got: Array = of(g).got
+	return maxf(maxf(float(g.last_year) - float(got[1]), float(g.year_earned) - float(got[0])), 100.0)
 
 
 ## What your quarters of everybody are worth together.
@@ -1012,6 +1020,7 @@ static func _shares_pay(g: Dictionary) -> void:
 		var pays := share(g, id)
 		if pays > 0.0:
 			var home := Vraki.town(shark(id).home)
+			of(g).got[0] = float(of(g).got[0]) + pays
 			Ledger.add(g, "in:shares", pays)
 			Forway.earn(g, pays, str(home.region), float(home.tax))
 
