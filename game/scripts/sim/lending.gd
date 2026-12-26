@@ -9,6 +9,9 @@ extends RefCounted
 ##   o  what was owed on day b; it grows from there
 ##   d  the day something happens next
 ##   x  extensions so far, k knocks, l the day it went late, f can't pay more
+## and who, till and kin: the person behind the counter (borrowers.gd). They
+## stay when the state changes, so a shop is never written as a bare
+## Dictionary: use idle(), shut() and lend().
 
 const TERMS := ["fair", "neutral", "shark"]
 const NEVER := 99999999
@@ -132,8 +135,14 @@ static func fill(g: Dictionary, id: String) -> void:
 		while (t.shops as Array).size() < open_shops(id, int(t.level)):
 			t.shops.append({"s": "idle", "d": g.day})
 		Mods.dirty()
+		Borrowers.look_all(g, id)
 	t.next = int(g.day) + 1
 	wake(g, int(t.next))
+
+
+## A shop that isn't borrowing, with the same person in it.
+static func idle(s: Dictionary, day: int) -> Dictionary:
+	return Borrowers.stay(s, {"s": "idle", "d": day})
 
 
 static func wake(g: Dictionary, day: int) -> void:
@@ -240,7 +249,8 @@ static func lend(g: Dictionary, id: String, i: int) -> bool:
 	if not _spend(g, size, "out:lent"):
 		return false
 	Ledger.add(g, "n:lent", 1)
-	t.shops[i] = {"s": "out", "t": t.terms, "r": rate(t.terms, id), "p": size, "o": size, "b": g.day, "d": int(g.day) + int(eco().loan_days), "x": 0, "k": 0.0}
+	Borrowers.look(g, id, i)   # they may have died since the last one
+	t.shops[i] = Borrowers.stay(s, {"s": "out", "t": t.terms, "r": rate(t.terms, id), "p": size, "o": size, "b": g.day, "d": int(g.day) + int(eco().loan_days), "x": 0, "k": 0.0})
 	wake(g, int(t.shops[i].d))
 	t.next = mini(int(t.next), int(t.shops[i].d))
 	return true
@@ -322,7 +332,7 @@ static func collect(g: Dictionary, id: String, i: int, how := "hand") -> float:
 		return 0.0
 	var got := receive(g, id, s, float(s.o), how)
 	g.stats.loans_paid = int(g.stats.get("loans_paid", 0)) + 1
-	g.towns[id].shops[i] = {"s": "idle", "d": g.day}
+	g.towns[id].shops[i] = idle(s, int(g.day))
 	lend(g, id, i)
 	return got
 
@@ -364,6 +374,13 @@ static func extend(g: Dictionary, id: String, i: int, how := "hand") -> bool:
 	if roll(g) > chance:
 		s.f = true
 		return false
+	grant(g, id, i, how)
+	return true
+
+
+## The extra month itself, once they've said yes.
+static func grant(g: Dictionary, id: String, i: int, how := "hand") -> void:
+	var s: Dictionary = g.towns[id].shops[i]
 	var now := owed(s, int(g.day))
 	var price := extension_price(s, int(g.day))
 	s.x = int(s.x) + 1
@@ -382,21 +399,6 @@ static func extend(g: Dictionary, id: String, i: int, how := "hand") -> bool:
 		g.stats.longest_extension = maxi(int(g.stats.get("longest_extension", 0)), int(s.x))
 	wake(g, int(s.d))
 	g.towns[id].next = mini(int(g.towns[id].next), int(s.d))
-	return true
-
-
-## What one knock would bring in now.
-static func knock_share(g: Dictionary, s: Dictionary) -> float:
-	return minf(1.0 - float(s.k), float(eco().late.knock) + Mods.add(g, "knock"))
-
-
-static func knock_worth(g: Dictionary, id: String, s: Dictionary) -> float:
-	return owed(s, int(g.day)) * knock_share(g, s) * float(eco().late.hand_bonus) * Mods.mult(g, "hand", id)
-
-
-## What the shop would bring in now.
-static func seize_worth(g: Dictionary, s: Dictionary) -> float:
-	return owed(s, int(g.day)) * (1.0 - float(s.k)) * minf(1.2, float(eco().seize_share) + Mods.add(g, "seize"))
 
 
 ## One knock on a late borrower's door: some of the debt comes out.
@@ -405,15 +407,16 @@ static func knock(g: Dictionary, id: String, i: int) -> float:
 	if s.s != "late" or Mods.rules(g).get("no_knocking", false):
 		return 0.0
 	var late: Dictionary = eco().late
-	var got := knock_worth(g, id, s)
-	s.k = float(s.k) + knock_share(g, s)
+	var share := minf(1.0 - float(s.k), float(late.knock) + Mods.add(g, "knock"))
+	s.k = float(s.k) + share
+	var got := owed(s, int(g.day)) * share * float(late.hand_bonus) * Mods.mult(g, "hand", id)
 	receive(g, id, s, got, "hand", "in:knocks")
 	Forway.offend(g, str(Vraki.town(id).region), float(late.knock_ire))
 	g.stats.knocks = int(g.stats.get("knocks", 0)) + 1
 	_threatened(g)
 	if float(s.k) >= 0.999:
 		g.stats.loans_paid = int(g.stats.get("loans_paid", 0)) + 1
-		g.towns[id].shops[i] = {"s": "idle", "d": g.day}
+		g.towns[id].shops[i] = idle(s, int(g.day))
 		lend(g, id, i)
 	return got
 
@@ -424,23 +427,27 @@ static func seize(g: Dictionary, id: String, i: int) -> float:
 	if s.s != "late" or Mods.rules(g).get("no_seizing", false):
 		return 0.0
 	var late: Dictionary = eco().late
-	var got := seize_worth(g, s)
+	var got := owed(s, int(g.day)) * (1.0 - float(s.k)) * minf(1.2, float(eco().seize_share) + Mods.add(g, "seize"))
 	receive(g, id, s, got, "hand", "in:seized")
 	Ledger.add(g, "lost:seized", float(s.p))
 	Forway.offend(g, str(Vraki.town(id).region), float(late.seize_ire) * Mods.mult(g, "seize_ire"))
 	add_strain(g, id, float(late.seize_strain))
 	g.stats.seized = int(g.stats.get("seized", 0)) + 1
 	_threatened(g)
+	Borrowers.remember(g, id, s, "seized")
 	shut(g, id, i, int(late.shut_days))
 	return got
 
 
-static func forgive(g: Dictionary, id: String, i: int) -> void:
+## `how`: "hand", "clerk", or "all" when one answer forgives everybody at once.
+static func forgive(g: Dictionary, id: String, i: int, how := "hand") -> void:
 	var s: Dictionary = g.towns[id].shops[i]
 	if s.s != "late":
 		return
 	Ledger.add(g, "lost:forgiven", float(s.p))
-	g.towns[id].shops[i] = {"s": "idle", "d": g.day}
+	if how != "clerk":   # a clerk forgives by the rules, and nobody tells their children
+		Borrowers.remember(g, id, s, "forgiven", how == "hand")
+	g.towns[id].shops[i] = idle(s, int(g.day))
 	Forway.offend(g, str(Vraki.town(id).region), -2.0)
 	add_strain(g, id, -2.0)
 	g.towns[id].loyalty = minf(1.0, float(g.towns[id].loyalty) + 0.02)
@@ -457,7 +464,9 @@ static func _threatened(g: Dictionary) -> void:
 
 
 static func shut(g: Dictionary, id: String, i: int, days: int, state := "shut") -> void:
-	g.towns[id].shops[i] = {"s": state, "d": int(g.day) + days}
+	var s: Dictionary = g.towns[id].shops[i]
+	var next := {"s": state, "d": int(g.day) + days}
+	g.towns[id].shops[i] = Borrowers.leave(g, id, s, next) if state == "shut" else Borrowers.stay(s, next)
 
 
 # ---------------------------------------------------------------- time
@@ -487,12 +496,16 @@ static func _due(g: Dictionary, id: String, i: int, s: Dictionary) -> void:
 	var day := int(g.day)
 	match str(s.s):
 		"idle":
+			Borrowers.look(g, id, i)
 			if not ((t.clerk or _by_itself(g, id, t.terms)) and lend(g, id, i)):
 				s.d = day + 3
 		"shut", "rival":
-			t.shops[i] = {"s": "idle", "d": day + 1}
+			t.shops[i] = idle(s, day + 1)
+			if s.has("left"):
+				t.shops[i].left = s.left
+			Borrowers.look(g, id, i)
 		"out":
-			if roll(g) < pays(g, id, str(s.t)):
+			if roll(g) < Borrowers.pays(pays(g, id, str(s.t)), s):
 				s.o = owed(s, day)
 				s.s = "ready"
 				s.d = NEVER
@@ -518,7 +531,7 @@ static func _late(g: Dictionary, id: String, i: int, s: Dictionary) -> void:
 		if Mods.mult(g, "flee") <= 0.0:
 			receive(g, id, s, owed(s, day) * 0.5, "door")
 			Ledger.add(g, "lost:fled", float(s.p))
-			g.towns[id].shops[i] = {"s": "idle", "d": day + 1}
+			g.towns[id].shops[i] = idle(s, day + 1)
 			return
 		g.stats.fled = int(g.stats.get("fled", 0)) + 1
 		Ledger.add(g, "lost:fled", float(s.p))
@@ -530,7 +543,7 @@ static func _late(g: Dictionary, id: String, i: int, s: Dictionary) -> void:
 	if extend(g, id, i, "clerk"):
 		return
 	if s.t != "shark":
-		forgive(g, id, i)
+		forgive(g, id, i, "clerk")
 
 
 ## Once a month: towns climb out of debt, or don't.

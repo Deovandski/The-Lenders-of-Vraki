@@ -527,7 +527,7 @@ func _anger() -> void:
 		return {} if lines.is_empty() else {"form": "heat", "days": r.day, "every": r.every, "lines": lines, "heat": MapView.ire_color})
 	_graph("scales", Words.say("The name"), Words.say("What the house is known as: up is fair, down is a shark. It decides who will back the next heir."), func(r: Dictionary) -> Dictionary:
 		return _over_time(r, "points", [_line(Words.say("The name"), Ui.GOLD, Ledger.line(r, "standing"), true)], {"low": -100.0, "most": 100.0}))
-	_graph("handshake", Words.say("Influence"), Words.say("How much say the house has with Forway and at each court, from 0 to 100."), func(r: Dictionary) -> Dictionary:
+	_graph("flag", Words.say("Influence"), Words.say("How much say the house has with Forway and at each court, from 0 to 100."), func(r: Dictionary) -> Dictionary:
 		var courts := Ledger.starting(r, "influence:")
 		courts.sort()
 		var lines: Array = []

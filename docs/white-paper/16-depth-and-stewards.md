@@ -69,6 +69,8 @@ Today a clerk collects in one town, and the steward is all or nothing: switch it
 
 ## A steward is somebody (proposed)
 
+**Decided on December 26:** each city or kingdom has its own steward to hire, at different prices, who acts by character and trust, and whose children are next in line. [Chapter 20](20-stewards-by-name.md) works it out, and goes before this section and the table above where they differ.
+
 In Capitalism 2 the officers are people, which makes hiring one a decision. Here a steward could have:
 
 - **A name and a character,** from careful to greedy, that shows in what they do when no order fits.
@@ -92,14 +94,14 @@ Without any of them, a town's steward keeps the terms you left there and the hou
 
 What you do leaves a mark you can point at, and the world moves without you too. Two parts of it are decided:
 
-- **Borrowers have families who remember you.** *For example (proposed):* the baker you forgave has a granddaughter who asks you first. The one whose shop you took has a grandson who signs for your exile. Who these people are, with names, ages, traits and family trees, is [chapter 17](17-people-of-vraki.md)'s.
+- **Borrowers have families who remember you.** *For example (proposed):* the baker you forgave has a granddaughter who asks you first. The one whose shop you took has a grandson who signs for your exile. Who these people are, with names, ages, traits and family trees, is [chapter 17](17-people-of-vraki.md)'s. **The first part is playable** since December 26: forgiving a loan or taking a shop is remembered by the family, back to the great-grandparents. The granddaughter who asks first and the grandson who signs for your exile aren't built.
 - **The book of the house.** You can read back your house's history over 690 years. *Proposed:* it holds every office, heir, big answer and lost town, it's still there after a game over, and the heirs' portraits on the stairs show what each one is remembered for. This is Dwarf Fortress's Legends, for one family. How it makes stories worth sharing is in [chapter 18](18-stories-vices-blackmail.md).
 
 Already in the game: shops that grow, get boarded up or change hands, and factions that rise and fall by themselves. What stays fixed is decided too: the cities and kingdoms, and the state of the world at the end ([06](06-clock-endings-game-over.md)).
 
 ## More to look into, for who wants it (proposed)
 
-- **Who lives there.** Shops are already one borrower each, so tapping one could show their name, their trade, what the loan is for and what their family thinks of you.
+- **Who lives there** (playable since December 26). Every shop's borrower has a name, a trade, a family, and what that family remembers of you. What the loan is for isn't there yet.
 - **An office with a few desks.** You choose who sits there: somebody who collects, somebody who knocks, somebody who listens to rumors. It's Capitalism 2's shop floor made small. A new office comes filled in sensibly.
 
 **The guard rail:** both games are known for being hard to learn. Every deeper page is optional, comes filled in, and is one tap below the simple one. A phone never has to show all of it.
