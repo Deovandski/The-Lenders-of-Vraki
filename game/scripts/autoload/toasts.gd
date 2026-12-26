@@ -2,6 +2,7 @@ extends CanvasLayer
 ## Short messages that fade by themselves, on top of every screen.
 
 const STAY := 2.6
+const UNDER := 64.0
 
 var _box: VBoxContainer
 
@@ -12,7 +13,7 @@ func _ready() -> void:
 	_box = VBoxContainer.new()
 	_box.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_box.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
-	_box.offset_top = 64
+	under(UNDER)
 	_box.alignment = BoxContainer.ALIGNMENT_BEGIN
 	_box.add_theme_constant_override("separation", 6)
 	add_child(_box)
@@ -20,6 +21,11 @@ func _ready() -> void:
 		for a: Dictionary in Achievements.all():
 			if a.id == id:
 				say(Words.say("Achievement: {name}", {"name": Words.of(a.name)}), Ui.GOLD))
+
+
+## How far from the top they start, so they don't cover the guide.
+func under(y: float) -> void:
+	_box.offset_top = y
 
 
 func say(text: String, color := Ui.INK_LIGHT) -> void:

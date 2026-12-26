@@ -46,8 +46,12 @@ func playing() -> bool:
 
 # ---------------------------------------------------------------- opening and closing
 
+## With the guide, unless it was finished or closed once on this device.
 func start(name: String, backer: String) -> void:
-	_open(House.new_game(name, backer))
+	var state := House.new_game(name, backer)
+	if Saves.settings().get("guide", "") == "":
+		Tutorial.begin(state, true)
+	_open(state)
 
 
 ## Opens a saved game. `catch_up`: play the days since it was left (only the
@@ -112,6 +116,18 @@ func keep() -> void:
 ## The day with the part of it that has passed, for whoever is walking.
 func today() -> float:
 	return float(g.day) + (minf(_part, 1.0) if not g.is_empty() else 0.0)
+
+
+## The guide is closed, or done. It doesn't come back by itself, in this house
+## or the next.
+func leave_guide() -> void:
+	var held := Tutorial.holds(g)
+	Tutorial.leave(g)
+	if not testing():
+		Saves.set_setting("guide", "seen")
+	if held:
+		paused = false
+	changed.emit()
 
 
 func set_paused(on: bool) -> void:

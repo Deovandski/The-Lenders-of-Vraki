@@ -16,8 +16,14 @@ msgstr "ग्युट का बुरा साल"
 msgid "A bandit leader built Flatland into the biggest village of the oasis. His gang's descendants run it through guilds, and punish anyone who talks badly about them."
 msgstr "एक डाकू सरदार ने फ़्लैटलैंड को नख़लिस्तान का सबसे बड़ा गाँव बनाया। उसके गिरोह के वंशज इसे गिल्डों के ज़रिए चलाते हैं, और जो भी उनकी बुराई करे उसे सज़ा देते हैं।"
 
+msgid "A bard who sings your rates"
+msgstr "आपकी ब्याज दरें गाने वाला एक भाट"
+
 msgid "A battalion closes an office for good"
 msgstr "एक बटालियन एक दफ़्तर हमेशा के लिए बंद करती है"
+
+msgid "A bet neither of them paid"
+msgstr "एक शर्त जो किसी ने नहीं चुकाई"
 
 msgid "A better office"
 msgstr "बेहतर दफ़्तर"
@@ -25,8 +31,17 @@ msgstr "बेहतर दफ़्तर"
 msgid "A borrower's wedding"
 msgstr "एक क़र्ज़दार की शादी"
 
+msgid "A chest left the house for {rival}. They'll be heard a little more for some years."
+msgstr "घराने से एक संदूक़ {rival} के लिए निकला। कुछ सालों तक उनकी थोड़ी ज़्यादा सुनी जाएगी।"
+
 msgid "A city representative wants to limit what a lender may ask. The vote is close, and the hallway is full of lenders."
 msgstr "एक शहर प्रतिनिधि तय करना चाहता है कि साहूकार ज़्यादा से ज़्यादा कितना माँग सकता है। मुक़ाबला काँटे का है, और गलियारा साहूकारों से भरा है।"
+
+msgid "A clerk at the palace kept a list of gifts, and your name was on every page."
+msgstr "महल के एक मुंशी ने तोहफ़ों की सूची रखी थी, और हर पन्ने पर आपका नाम था।"
+
+msgid "A clerk gone"
+msgstr "एक मुंशी गया"
 
 msgid "A collector with a borrowed heart went berserk. There's no office there any more."
 msgstr "उधार के दिल वाला एक वसूलीदार पागल हो उठा। वहाँ अब कोई दफ़्तर नहीं है।"
@@ -37,11 +52,23 @@ msgstr "अनुबंध तभी टिकता है जब उसकी 
 msgid "A council begins"
 msgstr "एक परिषद शुरू होती है"
 
+msgid "A court takes one gift a month. Two would look like a bribe."
+msgstr "दरबार महीने में एक तोहफ़ा लेता है। दो रिश्वत जैसे लगेंगे।"
+
+msgid "A cup of tea every ten years"
+msgstr "हर दस साल में एक प्याला चाय"
+
 msgid "A cut of every crossing, with no loan needed."
 msgstr "हर पार जाने वाले से हिस्सा, बिना किसी क़र्ज़ के।"
 
+msgid "A day"
+msgstr "एक दिन"
+
 msgid "A deal is a deal"
 msgstr "सौदा तो सौदा है"
+
+msgid "A debt of 4 Sapphires was called in, and there are three years to pay it."
+msgstr "4 सफ़ायर का क़र्ज़ वापस माँगा गया है, और चुकाने को तीन साल हैं।"
 
 msgid "A favour was called in, in the open this time."
 msgstr "एक एहसान वसूला गया, इस बार खुलेआम।"
@@ -58,11 +85,29 @@ msgstr "फ़ॉरवे के एक मिशन ने गाँव का
 msgid "A friend at the embassy"
 msgstr "दूतावास में एक दोस्त"
 
+msgid "A friend in the right place"
+msgstr "सही जगह पर एक दोस्त"
+
+msgid "A friend is gone"
+msgstr "एक दोस्त गया"
+
+msgid "A friend of a friend is halfway a friend. A friend of an enemy isn't."
+msgstr "दोस्त का दोस्त आधा दोस्त होता है। दुश्मन का दोस्त नहीं।"
+
+msgid "A gamble"
+msgstr "एक दाँव"
+
 msgid "A gift for the right desk"
 msgstr "सही मेज़ के लिए एक तोहफ़ा"
 
 msgid "A gift for the right desk, or money to or from Forway"
 msgstr "सही मेज़ के लिए तोहफ़ा, या फ़ॉरवे को दिया या उससे लिया पैसा"
+
+msgid "A good day to lend. I checked twice."
+msgstr "क़र्ज़ देने का शुभ दिन। मैंने दो बार देखा।"
+
+msgid "A green line is a friendship, a broken red one a feud. The friend of a friend thinks better of you, and the friend of an enemy doesn't."
+msgstr "हरी रेखा दोस्ती है, टूटी लाल रेखा दुश्मनी। दोस्त का दोस्त आपको बेहतर समझता है, दुश्मन का दोस्त नहीं।"
 
 msgid "A handful of people own most of Forway. Everything is stable, and nothing moves. This is the seed of the corrosion that comes near the 2000s."
 msgstr "मुट्ठी भर लोग फ़ॉरवे के ज़्यादातर हिस्से के मालिक हैं। सब कुछ स्थिर है, और कुछ नहीं हिलता। यही उस सड़न का बीज है जो 2000 के दशक के पास आती है।"
@@ -73,6 +118,12 @@ msgstr "एक छिपा हुआ अंत।"
 msgid "A house in Flatland. They start buying babies out of the desert before the Flatland guilds can catch them."
 msgstr "फ़्लैटलैंड में एक कोठा। फ़्लैटलैंड की गिल्डें पकड़ें, उससे पहले वे रेगिस्तान से शिशुओं को ख़रीदकर निकालने लगती हैं।"
 
+msgid "A hundred adventurers within three days. Nobody has ever paid for one."
+msgstr "तीन दिन में सौ साहसी। इसका पैसा आज तक किसी ने नहीं दिया।"
+
+msgid "A kind word"
+msgstr "दो मीठे बोल"
+
 msgid "A ledger in the river"
 msgstr "नदी में एक बही"
 
@@ -82,14 +133,20 @@ msgstr "हर बाज़ार में एक साहूकार। ब�
 msgid "A letter opens"
 msgstr "एक चिट्ठी खुलती है"
 
-msgid "A loan here is {money}."
-msgstr "यहाँ एक क़र्ज़ {money} का है।"
+msgid "A loan"
+msgstr "एक क़र्ज़"
 
 msgid "A loan is late"
 msgstr "एक क़र्ज़ में देर हो गई"
 
 msgid "A loan is ready to collect"
 msgstr "एक क़र्ज़ वसूली के लिए तैयार है"
+
+msgid "A month"
+msgstr "महीने में"
+
+msgid "A name to make"
+msgstr "नाम होने वाला है"
 
 msgid "A new franchise opened its door without asking you."
 msgstr "एक नई फ़्रैंचाइज़ ने आपसे पूछे बिना अपना दरवाज़ा खोल लिया।"
@@ -103,14 +160,23 @@ msgstr "एक नया दफ़्तर खुलता है"
 msgid "A ninth section was added to the treaty: Forway now manages the goods nobody can live without. The small traders who sold them all need money, and they need it today."
 msgstr "संधि में नौवीं धारा जुड़ी: अब फ़ॉरवे उन चीज़ों को सँभालता है जिनके बिना कोई जी नहीं सकता। उन्हें बेचने वाले छोटे व्यापारियों को पैसा चाहिए, और आज ही चाहिए।"
 
+msgid "A painter who won't leave"
+msgstr "एक चित्रकार जो जाता ही नहीं"
+
 msgid "A Pharaoh of Sundeath tries them under their own law. They can't prove they are innocent."
 msgstr "सनडेथ का एक फ़ैरो उन पर उन्हीं के क़ानून से मुक़दमा चलाता है। वे साबित नहीं कर पाते कि वे बेगुनाह हैं।"
+
+msgid "A purse came from {rival}: {money}. There was no letter with it."
+msgstr "{rival} की ओर से एक थैली आई: {money}। साथ में कोई चिट्ठी नहीं थी।"
 
 msgid "A quarter fewer borrowers miss the day for five years."
 msgstr "पाँच साल तक दिन चूकने वाले क़र्ज़दार एक-चौथाई कम।"
 
 msgid "A quarter fewer borrowers miss the day."
 msgstr "दिन चूकने वाले क़र्ज़दार एक-चौथाई कम।"
+
+msgid "A quest you post costs its notice at once. Whoever brings them back gets a share of the debt, and only then."
+msgstr "मिशन लगाने पर सूचना का ख़र्च फ़ौरन लगता है। जो उन्हें वापस लाए उसे क़र्ज़ का हिस्सा मिलता है, और तभी मिलता है।"
 
 msgid "A quiet network of village markets where a fish still buys boots."
 msgstr "गाँव के बाज़ारों का एक शांत जाल, जहाँ अब भी एक मछली से जूते मिल जाते हैं।"
@@ -121,8 +187,14 @@ msgstr "क्रूरो में एक धावा बिगड़ जा�
 msgid "A rival bought a verdict against you. Two shops are theirs now, and they've closed them."
 msgstr "एक प्रतिद्वंद्वी ने आपके ख़िलाफ़ फ़ैसला ख़रीदा। दो दुकानें अब उनकी हैं, और उन्होंने वे बंद कर दी हैं।"
 
+msgid "A rounding error"
+msgstr "जोड़ की छोटी-सी भूल"
+
 msgid "A rumour about the money"
 msgstr "पैसे की एक अफ़वाह"
+
+msgid "A rumour of a curse"
+msgstr "एक श्राप की अफ़वाह"
 
 msgid "A Sapphire for every Pearl you have"
 msgstr "आपके हर पर्ल के बदले एक सफ़ायर"
@@ -139,6 +211,18 @@ msgstr "दूसरा चरम, उनकी अपनी गिनती स
 msgid "A share for everyone"
 msgstr "सबका हिस्सा"
 
+msgid "A share of all your money, at once."
+msgstr "आपके सारे पैसे का एक हिस्सा, एक ही बार में।"
+
+msgid "A share of the money in the house, at once."
+msgstr "घराने के पैसे का एक हिस्सा, फ़ौरन।"
+
+msgid "A share of what you earned last year, at once."
+msgstr "पिछले साल की आपकी कमाई का एक हिस्सा, फ़ौरन।"
+
+msgid "A shop's worth"
+msgstr "दुकान का मोल"
+
 msgid "A small bandit group on the roads between Flatland, Sundeath and Forway, flattened by adventurers."
 msgstr "फ़्लैटलैंड, सनडेथ और फ़ॉरवे के बीच की सड़कों पर डाकुओं का एक छोटा गिरोह, जिसे साहसियों ने रौंद डाला।"
 
@@ -154,11 +238,26 @@ msgstr "अभी थोड़ा मुनाफ़ा, और थोड़ी 
 msgid "A splinter group that got sick of Red Winga's BS and runs the houses itself."
 msgstr "अलग हुआ एक धड़ा, जो रेड विंगा की बकवास से तंग आ गया और कोठे ख़ुद चलाता है।"
 
+msgid "A steward does all the daily work: collecting, lending, late loans and the terms. You don't need a clerk where they work. You can still do anything yourself, and what you collect yourself has no share in it."
+msgstr "कारिंदा रोज़ का सारा काम करता है: वसूली, क़र्ज़ देना, देर वाले क़र्ज़ और शर्तें। जहाँ वह है वहाँ मुंशी नहीं चाहिए। आप अब भी कुछ भी ख़ुद कर सकते हैं, और जो आप ख़ुद वसूलते हैं उसमें उसका हिस्सा नहीं।"
+
+msgid "A steward for {town}"
+msgstr "{town} के लिए कारिंदा"
+
 msgid "A super guild of women adventurers who look out for other women and children. 273 members at their peak, 50+ now."
 msgstr "महिला साहसियों की एक महा-गिल्ड, जो दूसरी औरतों और बच्चों का ख़याल रखती है। चरम पर 273 सदस्य, अब 50+।"
 
+msgid "A table for lenders"
+msgstr "साहूकारों की मेज़"
+
 msgid "A teacher in Freeish reads the treaty out loud in a market. Few people there have heard it before."
 msgstr "फ़्रीइश में एक शिक्षक बाज़ार में संधि ज़ोर से पढ़ता है। वहाँ कम ही लोगों ने इसे पहले सुना है।"
+
+msgid "A test house. It isn't kept when you close it and earns no achievements. Your own house is as you left it."
+msgstr "परीक्षण घराना। बंद करने पर यह नहीं रहता और कोई उपलब्धि नहीं देता। आपका अपना घराना वैसा ही है जैसा आपने छोड़ा था।"
+
+msgid "A test house. Your own is kept as it was."
+msgstr "परीक्षण घराना। आपका अपना घराना जैसा था वैसा रखा है।"
 
 msgid "A Tolerideme brewery buys the name. Robbing people as a Beer Ball is now a trademark problem, and Forway takes those seriously."
 msgstr "टॉलरिडीम की एक बीयर कंपनी यह नाम ख़रीद लेती है। बीयर बॉल्स बनकर लोगों को लूटना अब ट्रेडमार्क का मामला है, और फ़ॉरवे ऐसे मामलों को गंभीरता से लेता है।"
@@ -166,14 +265,26 @@ msgstr "टॉलरिडीम की एक बीयर कंपनी य�
 msgid "A traveller asks what happened to the towns you lend in. The office is very nice, the traveller says. It's the rest."
 msgstr "एक मुसाफ़िर पूछता है कि जिन क़स्बों में आप क़र्ज़ देते हैं उन्हें क्या हुआ। दफ़्तर बहुत अच्छा है, मुसाफ़िर कहता है। बात बाक़ी सबकी है।"
 
-msgid "A usual loan"
-msgstr "आम क़र्ज़"
+msgid "A truce for five years. Everybody saw it."
+msgstr "पाँच साल की सुलह। सबने देखा।"
+
+msgid "A village follows the steward of the nearest city in its region."
+msgstr "गाँव अपने इलाक़े के सबसे नज़दीकी शहर के कारिंदे को मानता है।"
+
+msgid "A village lost"
+msgstr "एक गाँव गया"
+
+msgid "A village office"
+msgstr "गाँव का दफ़्तर"
 
 msgid "A warning, or Forway calls the debt in"
 msgstr "एक चेतावनी, या फ़ॉरवे क़र्ज़ वसूलता है"
 
 msgid "A widow brings a paper your grandfather signed. The debt was paid twice, by mistake."
 msgstr "एक विधवा एक काग़ज़ लाती है जिस पर आपके दादा के दस्तख़त हैं। वह क़र्ज़ ग़लती से दो बार चुकाया गया था।"
+
+msgid "Accountant"
+msgstr "लेखाकार"
 
 msgid "Achievement: {name}"
 msgstr "उपलब्धि: {name}"
@@ -187,6 +298,12 @@ msgstr "उपलब्धियाँ: {all} में से {n}"
 msgid "Active in the year Sinoi the Fisherman is set in."
 msgstr "उस साल सक्रिय जिसमें Sinoi the Fisherman की कहानी है।"
 
+msgid "Adventurer Hunter/Rescuer"
+msgstr "साहसी की खोज/बचाव"
+
+msgid "Adventurers"
+msgstr "साहसी"
+
 msgid "Adventurers at the door"
 msgstr "दरवाज़े पर साहसी"
 
@@ -196,14 +313,62 @@ msgstr "पुनर्जीवन शुल्क से टूटे हु�
 msgid "Adventurers flatten the village, the first big win of their trade, which would explain why they still gloat about it."
 msgstr "साहसी गाँव को रौंद डालते हैं। यह उनके पेशे की पहली बड़ी जीत थी, शायद इसीलिए वे आज भी इस पर इतराते हैं।"
 
+msgid "After all my pie. After ALL my pie."
+msgstr "मेरी इतनी पाई खाने के बाद। इतनी, सारी, पाई के बाद।"
+
+msgid "After that"
+msgstr "उसके बाद"
+
+msgid "After the day"
+msgstr "तारीख़ के बाद"
+
+msgid "Aged {n}"
+msgstr "उम्र {n}"
+
+msgid "Aged {n}, from {town}"
+msgstr "उम्र {n}, {town} से"
+
+msgid "Alistair"
+msgstr "एलिस्टेयर"
+
+msgid "All"
+msgstr "सब"
+
+msgid "All by itself"
+msgstr "अपने-आप"
+
+msgid "All correct. I checked. I'll check again."
+msgstr "सब सही है। मैंने जाँचा। फिर जाँचूँगा।"
+
+msgid "All night, under the window, in rhyme. By morning the whole street hums the interest."
+msgstr "सारी रात, खिड़की के नीचे, तुकबंदी में। सुबह तक पूरी गली ब्याज गुनगुनाती है।"
+
 msgid "All right"
 msgstr "ठीक है"
+
+msgid "Almost 80 years on the road and never revived once. Forway raised its revival fees that year."
+msgstr "क़रीब 80 साल सड़क पर और एक बार भी पुनर्जीवन नहीं। उसी साल फ़ॉरवे ने उसका शुल्क बढ़ा दिया।"
 
 msgid "Almost every loan is repaid on time, so income while you're away is the best in the game. It jumps when the sisters arrive."
 msgstr "लगभग हर क़र्ज़ वक़्त पर लौटता है, इसलिए आपके दूर रहने पर कमाई खेल में सबसे अच्छी है। बहनों के आते ही यह उछल जाती है।"
 
+msgid "ambitious"
+msgstr "महत्वाकांक्षी"
+
+msgid "Amethyst"
+msgstr "एमेथिस्ट"
+
+msgid "Amethyst adventurer"
+msgstr "एमेथिस्ट साहसी"
+
 msgid "An achievement"
 msgstr "एक उपलब्धि"
+
+msgid "An adventurer borrows for gear, walks to a quest by the roads, a circle a day, and pays when they're back at your office."
+msgstr "साहसी सामान के लिए क़र्ज़ लेता है, सड़कों से रोज़ एक गोला चलकर मिशन तक जाता है, और आपके दफ़्तर लौटने पर चुकाता है।"
+
+msgid "An adventurer took your quest and is on the road. Look for the gold figure on the map."
+msgstr "एक साहसी ने आपका मिशन लिया है और रास्ते में है। नक़्शे पर सुनहरी आकृति देखें।"
 
 msgid "An auditor with a small notebook"
 msgstr "छोटी नोटबुक वाला लेखा-जाँचकर्ता"
@@ -214,11 +379,29 @@ msgstr "एक अधिकारी ने हिफ़ूना को आप�
 msgid "An authority took its signature back. {n} left on the paper for your exile."
 msgstr "एक अधिकारी ने अपना दस्तख़त वापस लिया। आपके देश-निकाले के काग़ज़ पर अब {n} बचे।"
 
+msgid "An enemy is gone"
+msgstr "एक दुश्मन गया"
+
+msgid "An heir takes over, and there's no Sapphire for the guild's book."
+msgstr "वारिस कमान सँभालता है, और गिल्ड की बही के लिए सफ़ायर नहीं है।"
+
+msgid "An honest accountant"
+msgstr "एक ईमानदार लेखाकार"
+
+msgid "An office in every town that borrows, and a hundred thousand Sapphires."
+msgstr "क़र्ज़ लेने वाले हर क़स्बे में दफ़्तर, और एक लाख सफ़ायर।"
+
 msgid "An office in {town}"
 msgstr "{town} में एक दफ़्तर"
 
+msgid "An office lost"
+msgstr "एक दफ़्तर गया"
+
 msgid "An office opened in {town}."
 msgstr "एक दफ़्तर खुला, जगह: {town}।"
+
+msgid "An office opens by itself, in a village you aren't in yet."
+msgstr "एक दफ़्तर अपने-आप खुलता है, ऐसे गाँव में जहाँ आप अभी नहीं हैं।"
 
 msgid "An old contract"
 msgstr "एक पुराना अनुबंध"
@@ -226,8 +409,34 @@ msgstr "एक पुराना अनुबंध"
 msgid "An old name"
 msgstr "पुराना नाम"
 
+msgid "Anahi"
+msgstr "अनाई"
+
+msgid "And after everything I gave you. I have a list of what I gave you."
+msgstr "मैंने आपको इतना कुछ दिया, और यह सिला। क्या-क्या दिया, उसकी सूची है मेरे पास।"
+
+msgid "And the villages nearby"
+msgstr "और पास के गाँव भी"
+
+msgid "and {n} more"
+msgid_plural "and {n} more"
+msgstr[0] "और {n}"
+msgstr[1] "और {n}"
+
+msgid "Anger"
+msgstr "ग़ुस्सा"
+
+msgid "Angry streets"
+msgstr "नाराज़ गलियाँ"
+
+msgid "Ankhhor"
+msgstr "अंखोर"
+
 msgid "Another lender"
 msgstr "दूसरा साहूकार"
+
+msgid "Another lender bought this loan. The shop is theirs until then."
+msgstr "यह क़र्ज़ किसी और साहूकार ने ख़रीद लिया। तब तक दुकान उसकी है।"
 
 msgid "Another lender's book washed up. It lists everybody who can't say no."
 msgstr "किसी दूसरे साहूकार की बही बहकर आई। उसमें उन सबके नाम हैं जो मना नहीं कर पाते।"
@@ -238,11 +447,47 @@ msgstr "एक और महीना"
 msgid "Another page, or a card opens"
 msgstr "दूसरा पन्ना, या कोई कार्ड खुलता है"
 
+msgid "Answer it in a test house"
+msgstr "परीक्षण घराने में जवाब दें"
+
 msgid "Any button that has no sound of its own"
 msgstr "कोई भी बटन जिसकी अपनी आवाज़ नहीं"
 
+msgid "Aquamarine"
+msgstr "एक्वामरीन"
+
+msgid "Aquamarine adventurer"
+msgstr "एक्वामरीन साहसी"
+
+msgid "Archeologist Assistance"
+msgstr "पुरातत्वविद की मदद"
+
+msgid "Area Surveillance"
+msgstr "इलाक़े की निगरानी"
+
+msgid "Aristides"
+msgstr "एरिस्टिडीस"
+
+msgid "Artisan blacksmith"
+msgstr "उस्ताद लोहार"
+
+msgid "Artisan cheesemaker"
+msgstr "उस्ताद चीज़ कारीगर"
+
+msgid "Artisan tailor"
+msgstr "उस्ताद दर्ज़ी"
+
 msgid "Arukia is working inside Sanbi Castle for them."
 msgstr "अरुकिया उनके लिए सनबी क़िले के अंदर काम कर रही है।"
+
+msgid "As agreed on page forty. You did read page forty?"
+msgstr "जैसा पन्ना चालीस पर तय हुआ था। पन्ना चालीस पढ़ा था न?"
+
+msgid "Asks for more"
+msgstr "ज़्यादा की माँग"
+
+msgid "At a council, every five years"
+msgstr "परिषद में, हर पाँच साल"
 
 msgid "At every gathering, in Paulin, there's a small question for the house. It waits here until the next one."
 msgstr "हर सभा में, पॉलिन के महीने में, घराने के लिए एक छोटा सवाल होता है। वह अगली सभा तक यहीं इंतज़ार करता है।"
@@ -256,14 +501,23 @@ msgstr "सबसे ज़्यादा फैला हुआ। फ़ॉ�
 msgid "At its worst, with adventurers after its head."
 msgstr "अपने सबसे बुरे दौर में, साहसी उसके सिर के पीछे।"
 
+msgid "At the gathering, every year"
+msgstr "सभा में, हर साल"
+
 msgid "At their peak, with one runner in three coming back."
 msgstr "अपने चरम पर, जब तीन में से एक हरकारा लौटता है।"
 
 msgid "At their widest, and starting to hang the wrong people faster than the right ones."
 msgstr "सबसे ज़्यादा फैले हुए, और अब सही लोगों से जल्दी ग़लत लोगों को फाँसी देने लगे हैं।"
 
+msgid "Away"
+msgstr "बाहर"
+
 msgid "Back"
 msgstr "वापस"
+
+msgid "Back among the living. They rest, and then take the next quest to pay you."
+msgstr "ज़िंदों के बीच वापसी। थोड़ा आराम, फिर आपका पैसा चुकाने को अगला मिशन।"
 
 msgid "Back the clerks"
 msgstr "मुंशियों का साथ दें"
@@ -277,6 +531,15 @@ msgstr "शुरुआती स्क्रीन पर वापस"
 msgid "Back to work"
 msgstr "वापस काम पर"
 
+msgid "Back to {name}"
+msgstr "{name} पर वापस"
+
+msgid "Backed by {want}. Now: {have}."
+msgstr "समर्थक {want}। अभी: {have}।"
+
+msgid "Backer angry"
+msgstr "समर्थक नाराज़"
+
 msgid "Badge check"
 msgstr "बैज की जाँच"
 
@@ -286,44 +549,146 @@ msgstr "बैज कम ही दिखाए जाते हैं और �
 msgid "Bahyum Castle hits one of its biggest Furious moods, and Tolerideme goes to war with it. The oligarchy taxes alcohol to pay for the war."
 msgstr "बाह्युम क़िला अपने सबसे बड़े “आगबबूला” मूडों में से एक में आता है, और टॉलरिडीम उससे जंग छेड़ देता है। जंग के ख़र्च के लिए कुलीन-तंत्र शराब पर कर लगाता है।"
 
+msgid "Baker"
+msgstr "नानबाई"
+
+msgid "Baltazar"
+msgstr "बाल्तज़ार"
+
+msgid "Bandit camps, dangerous beasts, and rescue parties for the presumed dead."
+msgstr "डाकुओं के अड्डे, ख़तरनाक जानवर, और मृत माने गए लोगों के लिए बचाव दल।"
+
+msgid "Bandit Extermination"
+msgstr "डाकुओं का सफ़ाया"
+
+msgid "Bandit Traps"
+msgstr "डाकुओं के लिए जाल"
+
+msgid "Bard"
+msgstr "भाट"
+
 msgid "Barter is banned. Forway fines you when it finds out."
 msgstr "अदला-बदली पर पाबंदी है। पता चलने पर फ़ॉरवे आप पर जुर्माना लगाता है।"
+
+msgid "Battalion near"
+msgstr "बटालियन पास"
 
 msgid "Be counted first"
 msgstr "सबसे पहले गिनती कराएँ"
 
+msgid "Be found out buying influence."
+msgstr "असर ख़रीदते हुए पकड़े जाएँ।"
+
+msgid "Beast Hunt"
+msgstr "जानवर का शिकार"
+
+msgid "Bed maker"
+msgstr "पलंग कारीगर"
+
+msgid "Before a council"
+msgstr "परिषद से पहले"
+
+msgid "Before an heir"
+msgstr "वारिस से पहले"
+
+msgid "Before its time"
+msgstr "वक़्त से पहले"
+
+msgid "{before} to {after}"
+msgstr "{before} → {after}"
+
 msgid "Behind the house"
 msgstr "घराने के पीछे"
+
+msgid "Believes every excuse, and it costs you."
+msgstr "हर बहाने पर यक़ीन, और क़ीमत आपकी।"
+
+msgid "Benedita"
+msgstr "बेनेदिता"
 
 msgid "Better office ({level})"
 msgstr "बेहतर दफ़्तर ({level})"
 
+msgid "Better offices"
+msgstr "बेहतर दफ़्तर"
+
+msgid "Better terms for you make them likelier to run. So does what they're like: press a word to read it."
+msgstr "आपके लिए बेहतर शर्तों से भागने की संभावना बढ़ती है। स्वभाव से भी फ़र्क़ पड़ता है: पढ़ने के लिए किसी शब्द को दबाएँ।"
+
+msgid "Big house"
+msgstr "बड़ा घराना"
+
+msgid "Bigger offices"
+msgstr "बड़े दफ़्तर"
+
+msgid "Bills"
+msgstr "बिल"
+
+msgid "Blacksmith"
+msgstr "लोहार"
+
 msgid "Blood's hunters, who answer Forway with animal guts."
 msgstr "ब्लड के शिकारी, जो फ़ॉरवे को जानवरों की अंतड़ियों से जवाब देते हैं।"
 
-msgid "Boarded up. Somebody else may open here {when}."
-msgstr "तख़्तों से बंद। {when} यहाँ कोई और खोल सकता है।"
+msgid "Boarded up"
+msgstr "तख़्तों से बंद"
 
 msgid "Boarded windows"
 msgstr "तख़्तों से बंद खिड़कियाँ"
 
+msgid "Boat repairer"
+msgstr "नाव मरम्मत"
+
+msgid "Boatman"
+msgstr "नाविक"
+
+msgid "Body found"
+msgstr "शव मिला"
+
 msgid "Book"
 msgstr "बही"
 
-msgid "Borrow {money} from Forway"
-msgstr "फ़ॉरवे से {money} उधार लें"
+msgid "Borrow from Forway"
+msgstr "फ़ॉरवे से क़र्ज़ लें"
 
 msgid "Borrow {money} from Forway to pay Forway"
 msgstr "फ़ॉरवे को चुकाने के लिए फ़ॉरवे से {money} उधार लें"
 
+msgid "Borrowed from Forway"
+msgstr "फ़ॉरवे से लिया"
+
+msgid "Borrowed from six lenders for one quest and never came back. All six still have the contract."
+msgstr "एक मिशन के लिए छह साहूकारों से उधार लिया और फिर कभी वापसी नहीं। छहों के पास अनुबंध अब भी है।"
+
+msgid "Borrower"
+msgstr "क़र्ज़दार"
+
+msgid "Borrower in {town}"
+msgstr "{town} में क़र्ज़दार"
+
 msgid "Borrowers"
 msgstr "क़र्ज़दार"
+
+msgid "Borrowers in {town}"
+msgstr "{town} के क़र्ज़दार"
 
 msgid "Borrowers under their watch never flee, and their shops grow faster."
 msgstr "उनकी निगरानी वाले क़र्ज़दार कभी नहीं भागते, और उनकी दुकानें तेज़ी से बढ़ती हैं।"
 
 msgid "Borrowers with no balls can repay in goods, so few ever default."
 msgstr "जिन क़र्ज़दारों के पास गेंदें नहीं, वे सामान से चुका सकते हैं, इसलिए कम ही लोग क़र्ज़ मारते हैं।"
+
+msgid "Bought by rivals"
+msgstr "प्रतिद्वंद्वी ने लिया"
+
+msgid "Bounty Hunting"
+msgstr "इनामी शिकार"
+
+msgid "brave"
+msgstr "बहादुर"
+
+msgid "Brewer"
+msgstr "शराब बनाने का काम"
 
 msgid "Brewers begin hiding barrels from the tax."
 msgstr "शराब बनाने वाले कर से पीपे छिपाने लगते हैं।"
@@ -336,6 +701,24 @@ msgstr "तोहफ़ा लाएँ"
 
 msgid "Bring the contract"
 msgstr "अनुबंध लाएँ"
+
+msgid "Brothers and sisters"
+msgstr "भाई-बहन"
+
+msgid "Brought the house"
+msgstr "घराने को दिया"
+
+msgid "Brought the house {money} in a year, and kept {kept}."
+msgstr "एक साल में घराने को {money} दिए, और {kept} ख़ुद रखे।"
+
+msgid "Brought the raiders back out of Cruro when their last raid went wrong."
+msgstr "आख़िरी धावा बिगड़ा, तो धावा बोलने वालों को क्रूरो से वापस निकाला।"
+
+msgid "Burned more Magina farms than anybody. A year later Forway began to grow it."
+msgstr "किसी से भी ज़्यादा मजीना के खेत जलाए। एक साल बाद फ़ॉरवे उसे उगाने लगा।"
+
+msgid "Butcher"
+msgstr "क़साई"
 
 msgid "Buy a round and sing along"
 msgstr "सबको एक दौर पिलाएँ और साथ गाएँ"
@@ -352,8 +735,23 @@ msgstr "सीट ख़रीदें"
 msgid "Buy their empty shops"
 msgstr "उनकी ख़ाली दुकानें ख़रीदें"
 
+msgid "Buy them out"
+msgstr "कारोबार ख़रीद लें"
+
+msgid "by 5 years"
+msgstr "5 साल में"
+
+msgid "By itself"
+msgstr "अपने-आप"
+
 msgid "by itself"
 msgstr "अपने आप"
+
+msgid "by month"
+msgstr "महीनेवार"
+
+msgid "By nature"
+msgstr "स्वभाव से"
 
 msgid "By now a handful of people own most of Forway, and you are one of them. Its bill still comes every five years. You take it off what it owes you, and send back the change."
 msgstr "अब तक मुट्ठी भर लोग फ़ॉरवे के ज़्यादातर हिस्से के मालिक हैं, और आप उनमें से एक हैं। उसका बिल अब भी हर पाँच साल में आता है। आप उसे उसके अपने क़र्ज़ में से काट लेते हैं, और छुट्टे वापस भेज देते हैं।"
@@ -361,11 +759,38 @@ msgstr "अब तक मुट्ठी भर लोग फ़ॉरवे क
 msgid "By now at the latest, someone has known one of their crew for about twenty years in 1039."
 msgstr "देर से देर इस वक़्त तक, क्योंकि 1039 में कोई ऐसा है जो उनके दल के एक आदमी को क़रीब बीस साल से जानता है।"
 
+msgid "By region"
+msgstr "इलाक़ेवार"
+
 msgid "By sea"
 msgstr "समुद्र के रास्ते"
 
+msgid "by year"
+msgstr "सालवार"
+
 msgid "by you"
 msgstr "आपने"
+
+msgid "Calming down"
+msgstr "शांत होना"
+
+msgid "Came back empty"
+msgstr "ख़ाली हाथ वापसी"
+
+msgid "careful"
+msgstr "सावधान"
+
+msgid "Cargo Protection"
+msgstr "माल की सुरक्षा"
+
+msgid "Carriage protection, beasts and bounties out in the wild. Often takes a Pearl along."
+msgstr "खुले इलाक़े में गाड़ियों की सुरक्षा, जानवर और इनाम। अक्सर एक पर्ल को साथ ले जाते हैं।"
+
+msgid "Carried 41 bodies back to an embassy in time for a revival, most of them to Tastyleaf."
+msgstr "41 शवों को पुनर्जीवन के वक़्त के अंदर दूतावास पहुँचाया, ज़्यादातर को टेस्टीलीफ़।"
+
+msgid "Carried water into the desert when nobody could cross it, and gave it to both sides."
+msgstr "जब कोई रेगिस्तान पार नहीं कर सकता था, तब वहाँ पानी पहुँचाया, और दोनों पक्षों को दिया।"
 
 msgid "Centuries of nothing changing make one nation under Forway sound reasonable for the first time."
 msgstr "सदियों तक कुछ न बदलने से फ़ॉरवे के नीचे एक राष्ट्र की बात पहली बार समझदारी लगती है।"
@@ -373,11 +798,35 @@ msgstr "सदियों तक कुछ न बदलने से फ़ॉ
 msgid "Cheap rent"
 msgstr "सस्ता किराया"
 
+msgid "cheerful"
+msgstr "ख़ुशमिज़ाज"
+
+msgid "Cheesemaker"
+msgstr "चीज़ कारीगर"
+
+msgid "Child, aged {n}"
+msgstr "बच्चा, उम्र {n}"
+
+msgid "Children"
+msgstr "बच्चे"
+
+msgid "Chips"
+msgstr "बिल्ले"
+
 msgid "Choose"
 msgstr "चुनें"
 
 msgid "Chosen"
 msgstr "चुना गया"
+
+msgid "City"
+msgstr "शहर"
+
+msgid "City guard"
+msgstr "शहर का पहरेदार"
+
+msgid "City guard captain"
+msgstr "शहर पहरे का कप्तान"
 
 msgid "City in the {region}"
 msgstr "{region} में शहर"
@@ -385,14 +834,44 @@ msgstr "{region} में शहर"
 msgid "City in the {region}, {people} people"
 msgstr "{region} में शहर, आबादी {people}"
 
+msgid "Clarence"
+msgstr "क्लैरेंस"
+
+msgid "Classy courtesan"
+msgstr "सलीक़ेदार गणिका"
+
 msgid "Clear roads"
 msgstr "खुली सड़कें"
+
+msgid "Clerk"
+msgstr "मुंशी"
+
+msgid "Clerks cost"
+msgstr "मुंशी का ख़र्च"
 
 msgid "Clerks cost a third less, and keep less for themselves."
 msgstr "मुंशी एक-तिहाई सस्ते पड़ते हैं, और अपने लिए कम रखते हैं।"
 
+msgid "Clerks hired"
+msgstr "मुंशी रखे"
+
+msgid "Clerks' wages"
+msgstr "मुंशियों की पगार"
+
+msgid "clever"
+msgstr "होशियार"
+
 msgid "Close"
 msgstr "बंद करें"
+
+msgid "Closed the book, and nobody made them"
+msgstr "बही बंद की, और किसी ने मजबूर नहीं किया"
+
+msgid "Closer"
+msgstr "और पास"
+
+msgid "cold"
+msgstr "रूखा"
 
 msgid "Collect {n}"
 msgid_plural "Collect {n}"
@@ -410,8 +889,32 @@ msgstr "हाथ से वसूली कहीं ज़्यादा ल�
 msgid "Collectors with a stone never fail."
 msgstr "पत्थर वाले वसूलीदार कभी नाकाम नहीं होते।"
 
+msgid "Collects, lends and chooses terms"
+msgstr "वसूलता है, क़र्ज़ देता है और शर्तें चुनता है"
+
+msgid "Come outside. Bring the clerk. Bring two."
+msgstr "बाहर आओ। मुंशी को लाओ। दो लाओ।"
+
+msgid "Common courtesan"
+msgstr "आम गणिका"
+
 msgid "Congratulate the friend properly"
 msgstr "दोस्त को ढंग से बधाई दें"
+
+msgid "Construction Assistance"
+msgstr "निर्माण में मदद"
+
+msgid "Construction manager"
+msgstr "निर्माण प्रबंधक"
+
+msgid "Construction worker"
+msgstr "निर्माण मज़दूर"
+
+msgid "content"
+msgstr "संतुष्ट"
+
+msgid "Cook"
+msgstr "रसोइया"
 
 msgid "Copied"
 msgstr "कॉपी हो गया"
@@ -424,6 +927,9 @@ msgstr "यह टेक्स्ट दूसरे डिवाइस पर �
 
 msgid "Copycats also collect from your borrowers."
 msgstr "नक़लची आपके क़र्ज़दारों से भी वसूलते हैं।"
+
+msgid "Cornelia"
+msgstr "कॉर्नेलिया"
 
 msgid "Costs a fifth of last year's earnings. Loans are 15% bigger for five years."
 msgstr "पिछले साल की कमाई का पाँचवाँ हिस्सा लगता है। पाँच साल तक क़र्ज़ 15% बड़े।"
@@ -476,14 +982,26 @@ msgstr "पिछले साल की कमाई का बीसवाँ 
 msgid "Costs a twentieth of last year's earnings. Word gets around, the good kind."
 msgstr "पिछले साल की कमाई का बीसवाँ हिस्सा लगता है। बात फैलती है, अच्छी वाली।"
 
+msgid "Council"
+msgstr "परिषद"
+
 msgid "Council in {time}"
 msgstr "{time} में परिषद"
+
+msgid "Courier"
+msgstr "हरकारा"
 
 msgid "Courtesans in Forway pool their money and their clients' secrets to stop being robbed by the houses they work for."
 msgstr "फ़ॉरवे की गणिकाएँ अपना पैसा और अपने ग्राहकों के राज़ इकट्ठे करती हैं, ताकि जिन कोठों में वे काम करती हैं वे उन्हें लूटना बंद करें।"
 
 msgid "Courts begin to void contracts without near equal value. Business shrinks to one rich family."
 msgstr "अदालतें उन अनुबंधों को रद्द करने लगती हैं जिनकी क़ीमत लगभग बराबर नहीं। धंधा सिमटकर एक अमीर परिवार रह जाता है।"
+
+msgid "cowardly"
+msgstr "डरपोक"
+
+msgid "Cross her once and her grandchildren will know your grandchildren."
+msgstr "उसे एक बार नाराज़ किया, तो उसके नाती-पोते आपके नाती-पोतों को पहचानेंगे।"
 
 msgid "Cruros came up from the swamp and shut two shops that owed you."
 msgstr "क्रूरो दलदल से ऊपर आए और आपकी क़र्ज़दार दो दुकानें बंद कर दीं।"
@@ -494,14 +1012,26 @@ msgstr "क्रूरो आपसे कभी क़र्ज़ नही�
 msgid "Cruros who charge to cross their swamp."
 msgstr "क्रूरो जो अपना दलदल पार करने के पैसे लेते हैं।"
 
+msgid "Cut down the people the Bagarisa Brothers hanged by mistake, and got some of them to an embassy in time."
+msgstr "बागरीसा ब्रदर्स ने जिन्हें ग़लती से फाँसी दी थी उन्हें उतारा, और कुछ को वक़्त रहते दूतावास पहुँचाया।"
+
+msgid "Daichi"
+msgstr "दाइची"
+
 msgid "{date}. {nth} generation, {money}."
 msgstr "{date}। पीढ़ी नं. {n}, {money}।"
 
 msgid "Days a second. A normal game always runs at 1."
 msgstr "एक सेकंड में कितने दिन। सामान्य खेल हमेशा 1 पर चलता है।"
 
+msgid "Deadline"
+msgstr "समय-सीमा"
+
 msgid "Debt"
 msgstr "क़र्ज़"
+
+msgid "Debt grows"
+msgstr "क़र्ज़ बढ़ता है"
 
 msgid "Deep pockets"
 msgstr "गहरी जेबें"
@@ -521,11 +1051,44 @@ msgstr "डेल्टाक्रॉस की पगडंडियाँ, �
 msgid "Desert guides who hold the Sunpathing Towers, then try to force the Gandew region to separate from Forway."
 msgstr "रेगिस्तान के राहबर, जिनके क़ब्ज़े में सनपाथिंग मीनारें हैं। फिर वे गैंड्यू इलाक़े को ज़बरदस्ती फ़ॉरवे से अलग कराने की कोशिश करते हैं।"
 
+msgid "Dev Mode"
+msgstr "डेव मोड"
+
 msgid "Dev Mode: off"
 msgstr "डेव मोड: बंद"
 
 msgid "Dev Mode: on"
 msgstr "डेव मोड: चालू"
+
+msgid "Didn't get the raise."
+msgstr "पगार नहीं बढ़ी।"
+
+msgid "Died in {year}, aged {n}"
+msgstr "{year} में निधन, उम्र {n}"
+
+msgid "Diener"
+msgstr "डीनर"
+
+msgid "Disappeared"
+msgstr "ग़ायब हुए"
+
+msgid "discreet"
+msgstr "राज़दार"
+
+msgid "Discreet, punctual, dull. You're nearly perfect."
+msgstr "राज़दार, वक़्त के पाबंद, उबाऊ। आप लगभग बेदाग़ हैं।"
+
+msgid "Dislikes your name"
+msgstr "आपका नाम नापसंद"
+
+msgid "Does what you say, and what others say too."
+msgstr "जो आप कहें वही, और जो दूसरे कहें वह भी।"
+
+msgid "Doesn't last"
+msgstr "टिकता नहीं"
+
+msgid "Doing well"
+msgstr "ख़ुशहाल"
 
 msgid "Don't pay"
 msgstr "न चुकाएँ"
@@ -533,23 +1096,44 @@ msgstr "न चुकाएँ"
 msgid "Don't pay Forway?"
 msgstr "फ़ॉरवे को नहीं चुकाएँगे?"
 
+msgid "Dorotea"
+msgstr "डोरोटिया"
+
+msgid "Double or nothing! No? You're no fun, but you're honest."
+msgstr "दुगुना या कुछ नहीं! नहीं? तुम मज़ेदार नहीं, पर ईमानदार हो।"
+
 msgid "Down the road"
 msgstr "सड़क पर आगे"
+
+msgid "down-to-earth"
+msgstr "ज़मीन से जुड़ा"
 
 msgid "Dry it and read it"
 msgstr "सुखाकर पढ़ें"
 
+msgid "Due"
+msgstr "तारीख़"
+
 msgid "Due at the council {when} ({real}). It's a tenth of what you earn in a kingdom, a fifth in a city and 15% in a village, and more where people are angry."
 msgstr "{when} परिषद पर देना है ({real})। राज्य में यह आपकी कमाई का दसवाँ हिस्सा है, शहर में पाँचवाँ और गाँव में 15%, और जहाँ लोग नाराज़ हैं वहाँ और ज़्यादा।"
 
-msgid "Due {when}."
-msgstr "{when} देय।"
+msgid "Each admires the other's hat"
+msgstr "दोनों को एक-दूसरे की टोपी पसंद है"
 
 msgid "Each house pays you steadily and never defaults."
 msgstr "हर कोठा आपको लगातार पैसे देता है और कभी क़र्ज़ नहीं मारता।"
 
+msgid "Each knock"
+msgstr "हर दस्तक"
+
+msgid "Each knows where the other hides"
+msgstr "दोनों जानते हैं कि दूसरा कहाँ छिपता है"
+
 msgid "Each one goes berserk sooner or later, and costs you the office."
 msgstr "देर-सवेर हर एक पागल हो उठता है, और आपका दफ़्तर ले डूबता है।"
+
+msgid "Each village"
+msgstr "हर गाँव"
 
 msgid "Each village you lend in adds a small bonus to all the others. Many small loans beat a few big ones."
 msgstr "जिस भी गाँव में आप क़र्ज़ देते हैं, वह बाक़ी सब में छोटा-सा बोनस जोड़ता है। बहुत सारे छोटे क़र्ज़ कुछ बड़े क़र्ज़ों पर भारी पड़ते हैं।"
@@ -560,26 +1144,110 @@ msgstr "कमाई"
 msgid "Earned since the first book"
 msgstr "पहली बही से अब तक की कमाई"
 
+msgid "easily led"
+msgstr "बातों में आने वाला"
+
+msgid "Eat something, love. It's only two Pearls."
+msgstr "कुछ खा लो, बेटा। बस दो पर्ल की है।"
+
+msgid "Edna"
+msgstr "एडना"
+
+msgid "Egua rider"
+msgstr "एगुआ सवार"
+
+msgid "Elevator hand"
+msgstr "लिफ़्ट चलाने वाला"
+
+msgid "Embassy clerk"
+msgstr "दूतावास का मुंशी"
+
+msgid "Emergency"
+msgstr "आपातकाल"
+
+msgid "Endings and game overs"
+msgstr "अंत और गेम ओवर"
+
 msgid "Endlessfog smugglers in leaky boats."
 msgstr "रिसती नावों में एंडलेसफ़ॉग के तस्कर।"
 
 msgid "Endlessfog's boats start selling the same goods without the tax."
 msgstr "एंडलेसफ़ॉग की नावें वही सामान बिना कर के बेचने लगती हैं।"
 
+msgid "Enemy"
+msgstr "दुश्मन"
+
 msgid "Even with every loan called back, there isn't enough for that. The name ends here."
 msgstr "हर क़र्ज़ वापस बुला लें, तब भी इसके लिए पैसा काफ़ी नहीं। नाम यहीं ख़त्म होता है।"
+
+msgid "Ever"
+msgstr "अब तक"
+
+msgid "Ever earned"
+msgstr "कुल कमाई"
+
+msgid "Every day in the game is a real second. A year is a little over six minutes."
+msgstr "खेल का हर दिन असल में एक सेकंड है। एक साल छह मिनट से थोड़ा ज़्यादा।"
 
 msgid "Every five years Forway hands out who may sell what. A signature in the right place would help your borrowers."
 msgstr "हर पाँच साल में फ़ॉरवे बाँटता है कि कौन क्या बेच सकता है। सही जगह एक दस्तख़त आपके क़र्ज़दारों के काम आएगा।"
 
+msgid "Every five years the clock stops: the bill is paid, and the house answers a question."
+msgstr "हर पाँच साल में घड़ी रुकती है: बिल चुकाया जाता है, और घराना एक सवाल का जवाब देता है।"
+
+msgid "Every gift makes the next one more expensive, until an heir takes over."
+msgstr "हर तोहफ़ा अगले को महँगा करता है, जब तक कोई वारिस कमान न सँभाले।"
+
+msgid "Every head"
+msgstr "हर मुखिया"
+
+msgid "Every late loan is torn up. Nobody pays it, and nobody forgets it."
+msgstr "देर वाला हर क़र्ज़ फाड़ दिया जाता है। कोई चुकाता नहीं, और कोई भूलता नहीं।"
+
 msgid "Every loan is 15% bigger."
 msgstr "हर क़र्ज़ 15% बड़ा।"
+
+msgid "Every loan runs for thirty days, and grows every day of them."
+msgstr "हर क़र्ज़ तीस दिन चलता है, और उनमें से हर दिन बढ़ता है।"
+
+msgid "Every month"
+msgstr "हर महीने"
+
+msgid "Every month, what's more than this much of your earnings is stored with Forway by itself."
+msgstr "हर महीने, आपकी कमाई के इतने हिस्से से ऊपर का पैसा अपने-आप फ़ॉरवे के पास जमा होता है।"
 
 msgid "Every new level brings another borrower and bigger loans."
 msgstr "हर नया स्तर एक और क़र्ज़दार और बड़े क़र्ज़ लाता है।"
 
+msgid "Every office gets a little smaller when an heir takes over."
+msgstr "वारिस के कमान सँभालने पर हर दफ़्तर थोड़ा छोटा हो जाता है।"
+
+msgid "Every one of them has moods of their own. The chips under a name say where today's comes from, and old gifts and grudges fade."
+msgstr "हर एक का अपना मिज़ाज है। नाम के नीचे के बिल्ले बताते हैं कि आज का मिज़ाज कहाँ से आया, और पुराने तोहफ़े और रंजिशें धुँधला जाती हैं।"
+
+msgid "Every pearl is in the book, whatever happens between you."
+msgstr "हर पर्ल बही में, आप दोनों के बीच चाहे जो हो।"
+
+msgid "Every question"
+msgstr "हर सवाल"
+
+msgid "Every shop that borrows from the house, and how its loan stands today."
+msgstr "घराने से क़र्ज़ लेने वाली हर दुकान, और आज उसका क़र्ज़ कैसा है।"
+
+msgid "Every step up is ten times as much"
+msgstr "ऊपर का हर क़दम दस गुना है"
+
+msgid "Every thirty years an heir takes over: a part of the money, a new tradition and a new backer."
+msgstr "हर तीस साल में एक वारिस कमान सँभालता है: पैसे का एक हिस्सा, एक नई परंपरा और एक नया समर्थक।"
+
 msgid "Every time you say a number, the auditor writes down two."
 msgstr "आप जब भी एक संख्या बोलते हैं, जाँचकर्ता दो लिखता है।"
+
+msgid "Every town"
+msgstr "हर क़स्बा"
+
+msgid "Every town is a dot: to the right is more debt, up is more trust, and a bigger dot has more of your money. At half, on the right edge, Forway's battalion comes."
+msgstr "हर क़स्बा एक बिंदु है: दाईं ओर ज़्यादा क़र्ज़, ऊपर ज़्यादा भरोसा, और बड़े बिंदु में आपका ज़्यादा पैसा। आधे पर, दाएँ किनारे पर, फ़ॉरवे की बटालियन आती है।"
 
 msgid "Every village counts"
 msgstr "हर गाँव मायने रखता है"
@@ -587,8 +1255,14 @@ msgstr "हर गाँव मायने रखता है"
 msgid "Every village has balls by now. The last market is in the Ganyrami ruins."
 msgstr "अब तक हर गाँव के पास गेंदें हैं। आख़िरी बाज़ार गैनीरामी के खंडहर में है।"
 
+msgid "Every village you have an office in makes all your loans this much bigger."
+msgstr "जिस भी गाँव में आपका दफ़्तर है, वह आपके सारे क़र्ज़ इतना बड़ा करता है।"
+
 msgid "Everyone at the gathering agrees that nothing happened. They discuss it for four days."
 msgstr "सभा में सब मानते हैं कि कुछ नहीं हुआ। इस पर वे चार दिन चर्चा करते हैं।"
+
+msgid "Everyone calls her Auntie. Nobody can say whose."
+msgstr "सब उसे मौसी कहते हैं। किसकी मौसी, कोई नहीं बता सकता।"
 
 msgid "Everyone gets a share, so no house ever pays big. Raise a rate and they all leave."
 msgstr "सबको हिस्सा मिलता है, इसलिए कोई कोठा कभी मोटी रक़म नहीं देता। दर बढ़ाई तो सब चले जाते हैं।"
@@ -596,8 +1270,26 @@ msgstr "सबको हिस्सा मिलता है, इसलिए 
 msgid "Everyone owes you"
 msgstr "हर कोई आपका क़र्ज़दार"
 
+msgid "Everything a chip can stand for. Press one to read what it says."
+msgstr "एक बिल्ले का जो भी मतलब हो सकता है। पढ़ने के लिए किसी को दबाएँ।"
+
 msgid "Everything costs one pearl more than last year, and everyone has decided it's the lenders."
 msgstr "हर चीज़ पिछले साल से एक पर्ल महँगी है, और सबने तय कर लिया है कि वजह साहूकार हैं।"
+
+msgid "Everything she says is true. Read it again."
+msgstr "वह जो भी कहती है, सच है। दोबारा पढ़िए।"
+
+msgid "Everything that came in over the time shown, the most first."
+msgstr "दिखाए समय में जो भी आया, सबसे ज़्यादा पहले।"
+
+msgid "Everything that went out over the time shown, the most first."
+msgstr "दिखाए समय में जो भी गया, सबसे ज़्यादा पहले।"
+
+msgid "Everything the game can ask, to read here or to answer in a test house."
+msgstr "खेल जो कुछ भी पूछ सकता है, यहाँ पढ़ने के लिए या परीक्षण घराने में जवाब देने के लिए।"
+
+msgid "Everything the house has, less what it owes: the balls in the chest, what borrowers still have of yours, and what Forway owes back, without its next bill. A gold line is a new head of the family."
+msgstr "घराने के पास जो भी है, बकाया घटाकर: संदूक़ की गेंदें, क़र्ज़दारों के पास आपका पैसा, और जो फ़ॉरवे को लौटाना है, उसके अगले बिल के बिना। सुनहरी रेखा घराने का नया मुखिया है।"
 
 msgid "Ex-adventurers angry at Forway's revival fees. After a revival, Forway takes 50% of quest profits until the debt is paid."
 msgstr "फ़ॉरवे के पुनर्जीवन शुल्क से नाराज़ पूर्व साहसी। पुनर्जीवन के बाद, क़र्ज़ चुकने तक फ़ॉरवे मिशनों के मुनाफ़े का 50% लेता है।"
@@ -605,13 +1297,20 @@ msgstr "फ़ॉरवे के पुनर्जीवन शुल्क �
 msgid "Exile to Hifuna"
 msgstr "हिफ़ूना को देश-निकाला"
 
-msgid "Extended {n} time."
-msgid_plural "Extended {n} times."
-msgstr[0] "{n} बार मोहलत मिली।"
-msgstr[1] "{n} बार मोहलत मिली।"
+msgid "Extra months"
+msgstr "और महीने"
+
+msgid "Extra months sold"
+msgstr "बेचे महीने"
+
+msgid "Extra months, then over"
+msgstr "महीनों की हद"
 
 msgid "Factions"
 msgstr "गुट"
+
+msgid "Factions around your offices"
+msgstr "आपके दफ़्तरों के आसपास के गुट"
 
 msgid "Fair"
 msgstr "नेक"
@@ -619,17 +1318,44 @@ msgstr "नेक"
 msgid "Fair loan"
 msgstr "नेक क़र्ज़"
 
+msgid "Fair loans"
+msgstr "नेक क़र्ज़"
+
+msgid "Fair name"
+msgstr "नेक नाम"
+
 msgid "\"Fair-work and fair-pay\". The price stated is the price, and a promise is kept to the day. The three sisters transform farming around 750 to 810 A.G."
 msgstr "“नेक काम और नेक दाम।” जो दाम बताया वही दाम है, और वादा ठीक उसी दिन निभाया जाता है। क़रीब 750 से 810 A.G. के बीच तीन बहनें खेती को बदल देती हैं।"
 
 msgid "Families with no pearls left to dive for start sinking Cruro baskets."
 msgstr "जिन परिवारों के पास ग़ोता लगाने को कोई पर्ल नहीं बचा, वे क्रूरो लोगों की टोकरियाँ डुबोने लगते हैं।"
 
+msgid "Family"
+msgstr "परिवार"
+
+msgid "Family name"
+msgstr "घराने का नाम"
+
+msgid "Famous"
+msgstr "मशहूर"
+
 msgid "Famous across the four kingdoms, and honest. A fair faction for the middle centuries."
 msgstr "चारों राज्यों में मशहूर, और ईमानदार। बीच की सदियों का एक नेक गुट।"
 
+msgid "Farmer"
+msgstr "किसान"
+
 msgid "Fast start"
 msgstr "तेज़ शुरुआत"
+
+msgid "Fauna Hunting"
+msgstr "जीव शिकार"
+
+msgid "Favours"
+msgstr "एहसान"
+
+msgid "fickle"
+msgstr "ढुलमुल"
 
 msgid "Fight it"
 msgstr "मुक़दमा लड़ें"
@@ -639,6 +1365,24 @@ msgstr "फ़ाइल में डाल दें"
 
 msgid "Find the singer"
 msgstr "गाने वाले को ढूँढें"
+
+msgid "Finger cake baker"
+msgstr "फ़िंगर केक बनाने वाला"
+
+msgid "Finish a rival shark."
+msgstr "एक प्रतिद्वंद्वी सूदख़ोर का धंधा ख़त्म करें।"
+
+msgid "First through the door when Forway took Totame."
+msgstr "फ़ॉरवे ने टोटामे लिया, तो दरवाज़े से सबसे पहले अंदर।"
+
+msgid "Fish dryer"
+msgstr "मछली सुखाने का काम"
+
+msgid "Fisherman"
+msgstr "मछुआरा"
+
+msgid "Five dinners a week"
+msgstr "हफ़्ते में पाँच दावतें"
 
 msgid "Five thousand pearls"
 msgstr "पाँच हज़ार पर्ल"
@@ -655,8 +1399,17 @@ msgstr "फ़्लैटलैंड की डाकू गिल्डें
 msgid "Folded under Hidden Soreno."
 msgstr "हिडन सोरेनो के नीचे मिल गए।"
 
+msgid "FoodShare carrier"
+msgstr "खाना-बाँट वाहक"
+
+msgid "For one winter nobody else lends money anywhere. The whole trade is yours, and there's nobody left to argue with. In spring a new sign goes up across the street. You almost send flowers."
+msgstr "पूरी एक सर्दी कहीं कोई और पैसा उधार नहीं देता। सारा धंधा आपका है, और बहस करने को कोई बचा नहीं। बसंत में सड़क के पार एक नया बोर्ड लगता है। आप फूल भेजते-भेजते रह जाते हैं।"
+
 msgid "Forget about it"
 msgstr "छोड़ो, भूल जाओ"
+
+msgid "Forgive"
+msgstr "माफ़ करें"
 
 msgid "Forgive it"
 msgstr "माफ़ करें"
@@ -664,8 +1417,20 @@ msgstr "माफ़ करें"
 msgid "Forgive twenty loans."
 msgstr "बीस क़र्ज़ माफ़ करें।"
 
+msgid "Forgiven"
+msgstr "माफ़ किया"
+
 msgid "Forgiven. People will talk about it."
 msgstr "माफ़ किया। लोग इसकी बात करेंगे।"
+
+msgid "forgiving"
+msgstr "माफ़ करने वाला"
+
+msgid "Forty cousins, one question each"
+msgstr "चालीस चचेरे भाई, हर एक का एक सवाल"
+
+msgid "Forway"
+msgstr "फ़ॉरवे"
 
 msgid "Forway agrees to pay Cruro directly, and the tribes argue about the money until the toll falls apart."
 msgstr "फ़ॉरवे क्रूरो को सीधे पैसे देने को राज़ी होता है, और क़बीले पैसे पर तब तक झगड़ते हैं जब तक चुंगी बिखर नहीं जाती।"
@@ -688,14 +1453,23 @@ msgstr "फ़ॉरवे अड्डा फिर जलाता है, इ
 msgid "Forway called the debt in"
 msgstr "फ़ॉरवे ने क़र्ज़ की वसूली शुरू की"
 
+msgid "Forway called the debt in, and takes nine tenths of everything you earn until it's paid."
+msgstr "फ़ॉरवे ने क़र्ज़ वापस माँगा है, और चुकने तक आपकी हर कमाई के दस में से नौ हिस्से लेता है।"
+
 msgid "Forway calls in the debt"
 msgstr "फ़ॉरवे क़र्ज़ वसूलता है"
 
 msgid "Forway calls it in"
 msgstr "फ़ॉरवे ने वसूली कर ली"
 
+msgid "Forway came by with a list, in your handwriting."
+msgstr "फ़ॉरवे एक सूची लेकर आया था, आपकी लिखावट में।"
+
 msgid "Forway can't collect from you in Blood."
 msgstr "ब्लड में फ़ॉरवे आपसे वसूली नहीं कर सकता।"
+
+msgid "Forway can't raid your offices there."
+msgstr "फ़ॉरवे वहाँ आपके दफ़्तरों पर छापा नहीं मार सकता।"
 
 msgid "Forway counts badges this month. Somebody at the embassy asks if you'd like to be counted last."
 msgstr "इस महीने फ़ॉरवे बैज गिनता है। दूतावास में कोई पूछता है कि क्या आप सबसे आख़िर में गिने जाना चाहेंगे।"
@@ -703,11 +1477,23 @@ msgstr "इस महीने फ़ॉरवे बैज गिनता ह�
 msgid "Forway found your cellar full of boots, fish and one goat. Barter is banned, and the fine is in balls."
 msgstr "फ़ॉरवे को आपका तहख़ाना जूतों, मछलियों और एक बकरी से भरा मिला। अदला-बदली पर पाबंदी है, और जुर्माना गेंदों में है।"
 
+msgid "Forway gave them up. If they died, it's too late for a revival. If they ran, they can still be found."
+msgstr "फ़ॉरवे ने उम्मीद छोड़ दी। अगर मर गए, तो पुनर्जीवन के लिए देर हो चुकी। अगर भागे, तो अब भी मिल सकते हैं।"
+
 msgid "Forway gives up on precise killings and signs the special deal: a weaker embassy, with a room for the Lovers."
 msgstr "फ़ॉरवे चुन-चुनकर क़त्ल करना छोड़ देता है और ख़ास समझौते पर दस्तख़त करता है: एक कमज़ोर दूतावास, जिसमें लवर्स के लिए एक कमरा है।"
 
+msgid "Forway got a letter about {rival}. Nobody signed it, and everybody knows your handwriting."
+msgstr "फ़ॉरवे को {rival} के बारे में एक चिट्ठी मिली। दस्तख़त किसी के नहीं थे, और आपकी लिखावट सब पहचानते हैं।"
+
+msgid "Forway has called in more than the house has. At the council, pay what there is."
+msgstr "फ़ॉरवे ने घराने के पास जितना है उससे ज़्यादा माँगा है। परिषद में, जितना है उतना चुकाएँ।"
+
 msgid "Forway is paid"
 msgstr "फ़ॉरवे को चुकाया जाता है"
+
+msgid "Forway lists {who} as Presumed Soul Dead, and keeps the badge."
+msgstr "फ़ॉरवे ने {who} को आत्मा-मृत मान लिया, और बैज अपने पास रखा।"
 
 msgid "Forway needs money, and it would rather ask you than its citizens."
 msgstr "फ़ॉरवे को पैसा चाहिए, और वह अपने नागरिकों से माँगने के बजाय आपसे माँगना पसंद करेगा।"
@@ -718,14 +1504,23 @@ msgstr "फ़ॉरवे इन क़र्ज़ों को कभी न�
 msgid "Forway offers them their old badges back with the debt erased. Most say yes."
 msgstr "फ़ॉरवे क़र्ज़ मिटाकर उन्हें उनके पुराने बैज लौटाने की पेशकश करता है। ज़्यादातर हाँ कह देते हैं।"
 
+msgid "Forway owes the house more than its last bill, {want}. Now: {have}."
+msgstr "फ़ॉरवे पर घराने का बकाया उसके पिछले बिल {want} से ज़्यादा है। अभी: {have}।"
+
 msgid "Forway owes you"
 msgstr "फ़ॉरवे आपका क़र्ज़दार है"
+
+msgid "Forway pays {rate} a month on what you store with it, on as much as {n} years of your earnings. There is no fee and no limit, and it takes {days} days to come back."
+msgstr "फ़ॉरवे आपके जमा पैसे पर महीने का {rate} देता है, ज़्यादा से ज़्यादा आपकी {n} साल की कमाई जितने पर। न कोई शुल्क है न कोई हद, और वापस आने में {days} दिन लगते हैं।"
 
 msgid "Forway raided the office in {town}, because people in the {region} are angry with you. Contracts over {money} are gone."
 msgstr "फ़ॉरवे ने {town} के दफ़्तर पर छापा मारा, क्योंकि {region} के लोग आपसे नाराज़ हैं। {money} के अनुबंध गए।"
 
 msgid "Forway raids an office"
 msgstr "फ़ॉरवे एक दफ़्तर पर छापा मारता है"
+
+msgid "Forway raids them, and is a little kinder to you. They'll know who talked, and none of the others like a lender who does."
+msgstr "फ़ॉरवे उन पर छापा मारता है, और आपसे थोड़ा नरम पड़ता है। उन्हें पता चलेगा कि किसने बताया, और ऐसा साहूकार बाक़ियों में किसी को पसंद नहीं।"
 
 msgid "Forway raises revival fees, and another tree sprouts, this time by Tastyleaf."
 msgstr "फ़ॉरवे पुनर्जीवन शुल्क बढ़ाता है, और एक और पेड़ उगता है, इस बार टेस्टीलीफ़ के पास।"
@@ -739,14 +1534,26 @@ msgstr "फ़ॉरवे ख़ुद दवा के तौर पर मज
 msgid "Forway stops pushing and pays hunters to be adventurers instead."
 msgstr "फ़ॉरवे ज़ोर देना छोड़ देता है और इसके बजाय शिकारियों को साहसी बनने के पैसे देता है।"
 
+msgid "Forway takes it out of what you store with it. What's missing after that is called in, and any of it that's left after the next council finishes the house for good."
+msgstr "फ़ॉरवे इसे आपके जमा पैसे में से लेता है। उसके बाद जो कम पड़े, वह वापस माँगा जाता है, और अगली परिषद के बाद उसमें से कुछ भी बचा, तो घराना हमेशा के लिए ख़त्म।"
+
 msgid "Forway takes nine tenths"
 msgstr "फ़ॉरवे दस में से नौ हिस्से लेता है"
+
+msgid "Forway takes nine tenths of everything you earn until this is paid. If any is left after the next council, the house is finished."
+msgstr "यह चुकने तक फ़ॉरवे आपकी हर कमाई के दस में से नौ हिस्से लेता है। अगली परिषद के बाद कुछ भी बचा, तो घराना ख़त्म।"
 
 msgid "Forway takes over bread"
 msgstr "फ़ॉरवे ने रोटी अपने हाथ में ली"
 
+msgid "Forway takes this much of everything you earn until it's paid back."
+msgstr "चुकने तक फ़ॉरवे आपकी हर कमाई का इतना हिस्सा लेता है।"
+
 msgid "Forway takes Totame. The rest scatter."
 msgstr "फ़ॉरवे टोटामे ले लेता है। बाक़ी बिखर जाते हैं।"
+
+msgid "Forway took what it was owed out of the money you store with it."
+msgstr "फ़ॉरवे ने अपना बकाया आपके जमा पैसे में से निकाल लिया।"
 
 msgid "Forway treats you as a plotter, so your bill starts high and exile starts closer. They're gone by 735, barely more than one generation."
 msgstr "फ़ॉरवे आपको साज़िश करने वाला मानता है, इसलिए आपका बिल ऊँचा और देश-निकाला पास से शुरू होता है। वे 735 तक ख़त्म हो जाते हैं, मुश्किल से एक पीढ़ी से कुछ ज़्यादा।"
@@ -769,6 +1576,9 @@ msgstr "फ़ॉरवे का बिल चुक गया।"
 msgid "Forway's debt is paid. The embassies open their doors again."
 msgstr "फ़ॉरवे का क़र्ज़ चुक गया। दूतावास फिर अपने दरवाज़े खोलते हैं।"
 
+msgid "Forway's loan"
+msgstr "फ़ॉरवे का क़र्ज़"
+
 msgid "Forway's loan is paid back."
 msgstr "फ़ॉरवे का उधार लौटा दिया गया।"
 
@@ -781,8 +1591,20 @@ msgstr "फ़ॉरवे के अफ़सर दूतावास बन�
 msgid "Forway's own rate. Somebody has to collect it."
 msgstr "फ़ॉरवे की अपनी दर। किसी को जाकर वसूलना पड़ता है।"
 
+msgid "Forway's search party came back with nothing. It may be too well hidden, or there is none."
+msgstr "फ़ॉरवे का खोजी दल ख़ाली हाथ लौटा। शायद बहुत अच्छी तरह छिपा है, या है ही नहीं।"
+
 msgid "Forway's tax"
 msgstr "फ़ॉरवे का कर"
+
+msgid "Found"
+msgstr "मिल गए"
+
+msgid "Found again"
+msgstr "फिर मिले लोग"
+
+msgid "Found out"
+msgstr "भेद खुला"
 
 msgid "Four authorities signed. You walk north with what you can carry, and the badge is taken off you at the last lamp. The house has no name now, so nobody owes it anything."
 msgstr "चार अधिकारियों ने दस्तख़त कर दिए। जितना उठा सकते हैं उतना लेकर आप उत्तर की ओर चलते हैं, और आख़िरी चिराग़ पर आपका बैज ले लिया जाता है। घराने का अब कोई नाम नहीं, इसलिए कोई उसका क़र्ज़दार नहीं।"
@@ -793,6 +1615,9 @@ msgstr "चारों कोने"
 msgid "Four of Forway's richest families stop suing each other and start sharing agents."
 msgstr "फ़ॉरवे के चार सबसे अमीर परिवार एक-दूसरे पर मुक़दमे करना छोड़कर एजेंट साझा करने लगते हैं।"
 
+msgid "Four people share the power, and one of them counts every Pearl. Dear, but it lasts."
+msgstr "चार लोग सत्ता बाँटते हैं, और उनमें से एक हर पर्ल गिनता है। महँगा, पर टिकाऊ।"
+
 msgid "Four sharks at the Deltacross market find out they all own the same fisherman."
 msgstr "डेल्टाक्रॉस के बाज़ार में चार सूदख़ोरों को पता चलता है कि एक ही मछुआरा उन सबका है।"
 
@@ -802,7 +1627,7 @@ msgstr "चार हुए, और घराना हिफ़ूना को
 msgid "Franchise"
 msgstr "फ़्रैंचाइज़"
 
-msgid "free"
+msgid "Free"
 msgstr "मुफ़्त"
 
 msgid "Freeish outskirts and a band of woods from Freeish to Forway, half-way towards Sanbi."
@@ -814,20 +1639,56 @@ msgstr "फ़्रीइश क्षेत्र"
 msgid "Freeish village leaders"
 msgstr "फ़्रीइश के गाँव-मुखिया"
 
+msgid "Friend"
+msgstr "दोस्त"
+
+msgid "Friendly"
+msgstr "दोस्ताना"
+
 msgid "Friends at the embassy"
 msgstr "दूतावास में दोस्त"
+
+msgid "Friends pay well for your late loans and put in a word at Forway. Enemies take your borrowers and send people to sit in your office. You can do the same to them."
+msgstr "दोस्त आपके देर वाले क़र्ज़ की अच्छी क़ीमत देते हैं और फ़ॉरवे से सिफ़ारिश करते हैं। दुश्मन आपके क़र्ज़दार ले जाते हैं और आपके दफ़्तर में लोग बिठाते हैं। आप भी उनके साथ यही कर सकते हैं।"
+
+msgid "Friends with interest"
+msgstr "ब्याज वाली दोस्ती"
 
 msgid "From Deovandski's #HusbandOutWorld world. An early version: the numbers, the town pictures and the words are still being settled."
 msgstr "Deovandski की #HusbandOutWorld दुनिया से। शुरुआती संस्करण: संख्याएँ, क़स्बों की तस्वीरें और शब्द अभी तय हो रहे हैं।"
 
+msgid "From Forway"
+msgstr "फ़ॉरवे से"
+
+msgid "From friends"
+msgstr "दोस्तों से"
+
+msgid "From the backer"
+msgstr "समर्थक से"
+
 msgid "From Tolerideme into Forway, and Bahyum Castle. 5 Masters and 15+ Apprentices."
 msgstr "टॉलरिडीम से फ़ॉरवे तक, और बाह्युम क़िला। 5 उस्ताद और 15+ शागिर्द।"
+
+msgid "{from} to {to}"
+msgstr "{from}–{to}"
+
+msgid "Fruit and herb dryer"
+msgstr "फल-जड़ी सुखाने का काम"
 
 msgid "Fund the uprising"
 msgstr "बग़ावत का ख़र्च उठाएँ"
 
+msgid "Further away"
+msgstr "और दूर"
+
 msgid "Game over"
 msgstr "खेल ख़त्म"
+
+msgid "Game overs"
+msgstr "गेम ओवर"
+
+msgid "Gandew has a new king, and the old one has no tusks. The new one owes you nothing."
+msgstr "गैंड्यू में नया राजा है, और पुराने के दाँत नहीं रहे। नए पर आपका कोई एहसान नहीं।"
 
 msgid "Gandew Region"
 msgstr "गैंड्यू क्षेत्र"
@@ -835,14 +1696,56 @@ msgstr "गैंड्यू क्षेत्र"
 msgid "Ganyrami ruins"
 msgstr "गैनीरामी के खंडहर"
 
+msgid "General"
+msgstr "सामान्य"
+
+msgid "generous"
+msgstr "दरियादिल"
+
+msgid "Genivaldo"
+msgstr "जेनिवाल्दो"
+
+msgid "Genzo"
+msgstr "गेनज़ो"
+
+msgid "Gertrude"
+msgstr "गर्ट्रूड"
+
 msgid "Get your first loan paid back."
 msgstr "अपना पहला क़र्ज़ वापस पाएँ।"
+
+msgid "Gets around to it. More of your money is lost."
+msgstr "हो जाएगा, कभी न कभी। आपका ज़्यादा पैसा डूबता है।"
+
+msgid "Gifts"
+msgstr "तोहफ़े"
+
+msgid "Gifts at court"
+msgstr "दरबार के तोहफ़े"
+
+msgid "Gifts to Forway"
+msgstr "फ़ॉरवे को तोहफ़े"
+
+msgid "Give it"
+msgstr "दे दें"
 
 msgid "Give it back"
 msgstr "लौटा दें"
 
+msgid "Glassmaker"
+msgstr "काँच कारीगर"
+
+msgid "gloomy"
+msgstr "उदास"
+
 msgid "Go on"
 msgstr "आगे"
+
+msgid "Goes back to fair terms well before a town is in trouble."
+msgstr "क़स्बा मुसीबत में पड़े, उससे बहुत पहले नेक शर्तों पर वापसी।"
+
+msgid "Goes on until Forway notices."
+msgstr "जब तक फ़ॉरवे की नज़र न पड़े, जारी।"
 
 msgid "Gone as a faction. The grudge stays."
 msgstr "गुट के रूप में ख़त्म। रंजिश बाक़ी है।"
@@ -850,11 +1753,38 @@ msgstr "गुट के रूप में ख़त्म। रंजिश 
 msgid "Gone. The last of them become fishermen."
 msgstr "ख़त्म। उनमें से आख़िरी लोग मछुआरे बन जाते हैं।"
 
+msgid "Good news"
+msgstr "अच्छी ख़बर"
+
 msgid "Good paper"
 msgstr "अच्छा काग़ज़"
 
+msgid "Good with money. If some is missing, you won't hear it from them."
+msgstr "पैसे के मामले में माहिर। कुछ ग़ायब हो, तो इनसे पता नहीं चलेगा।"
+
+msgid "gossip"
+msgstr "गप्पी"
+
+msgid "Got the raise."
+msgstr "पगार बढ़ गई।"
+
+msgid "Got the women's guilds to sit at one table again. They argued about the name for ten years."
+msgstr "औरतों की गिल्डों को फिर एक मेज़ पर बिठाया। नाम पर वे दस साल बहस करती रहीं।"
+
+msgid "Grandchildren"
+msgstr "नाती-पोते"
+
+msgid "Grandparents"
+msgstr "दादा-दादी, नाना-नानी"
+
+msgid "greedy"
+msgstr "लालची"
+
 msgid "Growing, peaceful, and ignored. It fails for now."
 msgstr "बढ़ते हुए, शांतिप्रिय, और अनदेखे। फ़िलहाल नाकाम।"
+
+msgid "Guarded the crews who built the lighthouses, and turned down every bribe from the Wet Bottoms."
+msgstr "प्रकाशस्तंभ बनाने वालों की रखवाली की, और वेट बॉटम्स की हर रिश्वत ठुकराई।"
 
 msgid "Guards on the desert road end the open hunting of Wozefaries. It carries on quietly through the Sand Sea guild."
 msgstr "रेगिस्तानी सड़क के पहरेदार वोज़फ़ेरीज़ का खुला शिकार बंद कराते हैं। रेत सागर गिल्ड के ज़रिए वह चुपचाप चलता रहता है।"
@@ -865,6 +1795,12 @@ msgstr "दाम देकर दोषी"
 msgid "Guilty when late"
 msgstr "देर की तो दोषी"
 
+msgid "gullible"
+msgstr "भोला"
+
+msgid "Ha! I like you! Don't be late!"
+msgstr "हा! तुम मुझे पसंद हो! देर मत करना!"
+
 msgid "Half the bandits alive say they are Beer Balls. Forway is still counting."
 msgstr "ज़िंदा डाकुओं में से आधे कहते हैं कि वे बीयर बॉल्स हैं। फ़ॉरवे अब भी गिन रहा है।"
 
@@ -874,8 +1810,32 @@ msgstr "बही सौंप दें"
 msgid "Hand the house to an heir."
 msgstr "घराना किसी वारिस को सौंपें।"
 
+msgid "Hand to Forway"
+msgstr "फ़ॉरवे को सौंपें"
+
+msgid "Hard to win over"
+msgstr "दिल जीतना मुश्किल"
+
+msgid "Hardly ever makes a mistake with your money."
+msgstr "आपके पैसे में शायद ही कभी ग़लती।"
+
+msgid "hardworking"
+msgstr "मेहनती"
+
 msgid "Harry is summoned. This is the present of the novels."
 msgstr "हैरी को बुलाया जाता है। यही उपन्यासों का वर्तमान है।"
+
+msgid "Has enough, and asks for less."
+msgstr "पास में काफ़ी है, इसलिए माँग कम।"
+
+msgid "Has taken more Pearls along on a first quest than anybody."
+msgstr "पहले मिशन पर किसी से भी ज़्यादा पर्ल को साथ ले जाने का रिकॉर्ड।"
+
+msgid "Has {money} ready for you"
+msgstr "आपके लिए {money} तैयार"
+
+msgid "Have 50 influence in Forway and all four kingdoms at once."
+msgstr "फ़ॉरवे और चारों राज्यों में एक साथ 50 असर रखें।"
 
 msgid "Have an office in every region."
 msgstr "हर इलाक़े में एक दफ़्तर हो।"
@@ -886,14 +1846,89 @@ msgstr "क़र्ज़ लेने वाले हर क़स्बे �
 msgid "Have five offices."
 msgstr "आपके पाँच दफ़्तर हों।"
 
+msgid "Have three rival sharks for friends at once."
+msgstr "एक साथ तीन प्रतिद्वंद्वी सूदख़ोरों से दोस्ती रखें।"
+
 msgid "Have three signatures for your exile, and get one taken back."
 msgstr "आपके देश-निकाले पर तीन दस्तख़त हों, और उनमें से एक वापस हो जाए।"
 
 msgid "Have twenty offices."
 msgstr "आपके बीस दफ़्तर हों।"
 
+msgid "He agrees with whoever spoke last. Speak last."
+msgstr "जो आख़िर में बोले, वह उसी से सहमत है। आख़िर में बोलिए।"
+
+msgid "He asks the sand about every loan. The sand always wants more interest."
+msgstr "हर क़र्ज़ के बारे में वह रेत से पूछता है। रेत हमेशा ज़्यादा ब्याज चाहती है।"
+
+msgid "He bet his shop on a race. He won, so now it's worse."
+msgstr "उसने एक दौड़ पर अपनी दुकान दाँव पर लगाई। जीत गया, तो अब हाल और बुरा है।"
+
+msgid "He bit her clerk"
+msgstr "उसने उसके मुंशी को काट लिया"
+
+msgid "He closes at noon. He has everything he wants, and it annoys people."
+msgstr "वह दोपहर में बंद कर देता है। जो चाहिए सब है उसके पास, और इससे लोग चिढ़ते हैं।"
+
+msgid "He counts it, his wife counts it, and then he counts his wife's counting."
+msgstr "वह गिनता है, उसकी पत्नी गिनती है, और फिर वह पत्नी की गिनती गिनता है।"
+
+msgid "He dreams, she files it"
+msgstr "वह सपने देखता है, वह फ़ाइल करती है"
+
+msgid "He fell asleep while she spoke"
+msgstr "वह बोल रही थी और वह सो गया"
+
+msgid "He gives you a gift first. Then you owe him for the gift."
+msgstr "पहले वह आपको तोहफ़ा देता है। फिर तोहफ़ा आप पर क़र्ज़ हो जाता है।"
+
+msgid "He has a clerk for lending, a clerk for collecting and a clerk for the stairs."
+msgstr "उसके पास क़र्ज़ देने का एक मुंशी है, वसूलने का एक और सीढ़ियों का एक।"
+
+msgid "He has never lost a bet. The people who say otherwise have moved away."
+msgstr "वह कभी शर्त नहीं हारा। जो कुछ और कहते हैं, वे कहीं और जा बसे।"
+
+msgid "He kept him waiting until lunch"
+msgstr "उसने उसे दोपहर तक इंतज़ार कराया"
+
+msgid "He laughed at the portrait"
+msgstr "वह तस्वीर पर हँस पड़ा"
+
+msgid "He left without paying for the pie"
+msgstr "वह पाई के पैसे दिए बिना चला गया"
+
+msgid "He lent money to a landslide once. It paid back."
+msgstr "उसने एक बार भूस्खलन को क़र्ज़ दिया था। उसने चुका भी दिया।"
+
+msgid "He looks asleep. That's how he heard about your bill."
+msgstr "वह सोया हुआ लगता है। आपके बिल के बारे में उसने ऐसे ही सुना।"
+
+msgid "He put his feet on her table"
+msgstr "उसने उसकी मेज़ पर पैर रख दिए"
+
+msgid "He said she was right"
+msgstr "उसने कहा कि वह सही थी"
+
+msgid "He sent her flowers with an invoice"
+msgstr "उसने फूल भेजे, साथ में बिल"
+
+msgid "He signed, then he moved"
+msgstr "उसने दस्तख़त किए, फिर घर बदल लिया"
+
+msgid "He slams the door, then comes back in to laugh about it."
+msgstr "वह दरवाज़ा पटककर जाता है, फिर उसी पर हँसने वापस आता है।"
+
+msgid "He smiled once, at a foreclosure. People still talk about it."
+msgstr "वह एक बार मुस्कुराया था, एक कुर्की पर। लोग आज भी उसकी बात करते हैं।"
+
+msgid "Head of the house"
+msgstr "घराने का मुखिया"
+
 msgid "Heads of the house"
 msgstr "घराने के मुखिया"
+
+msgid "Healer"
+msgstr "उपचारक"
 
 msgid "Hear every sound"
 msgstr "हर आवाज़ सुनें"
@@ -901,8 +1936,17 @@ msgstr "हर आवाज़ सुनें"
 msgid "Heavy in Forway and Flatland, medium in Freeish and Deltacross, some in most other cities, none in Gandew, Fuhrair, Cruro or Ganyrami."
 msgstr "फ़ॉरवे और फ़्लैटलैंड में भारी, फ़्रीइश और डेल्टाक्रॉस में मध्यम, ज़्यादातर दूसरे शहरों में थोड़ी, गैंड्यू, फ़ुरेयर, क्रूरो या गैनीरामी में बिल्कुल नहीं।"
 
+msgid "Heir gets whole"
+msgstr "वारिस को पूरा"
+
 msgid "Help them apply"
 msgstr "अर्ज़ी देने में उनकी मदद करें"
+
+msgid "Helped to burn out the first den of the Blue Wozens, and had to go back before the year was over."
+msgstr "ब्लू वोज़ेन्स का पहला अड्डा जलाने में मदद की, और साल ख़त्म होने से पहले फिर जाना पड़ा।"
+
+msgid "Helpers"
+msgstr "मददगार"
 
 msgid "Hidden"
 msgstr "छिपा हुआ"
@@ -910,8 +1954,23 @@ msgstr "छिपा हुआ"
 msgid "Hidden Soreno has gone too respectable to keep bandits on the books. The old guilds take Flatland back."
 msgstr "हिडन सोरेनो अब इतने इज़्ज़तदार हो गए हैं कि बही में डाकू नहीं रख सकते। पुरानी गिल्डें फ़्लैटलैंड वापस ले लेती हैं।"
 
+msgid "High"
+msgstr "ज़्यादा"
+
+msgid "Hire"
+msgstr "काम पर रखें"
+
 msgid "Hire a clerk"
 msgstr "मुंशी रखें"
+
+msgid "Hire a steward"
+msgstr "कारिंदा रखें"
+
+msgid "His portrait hangs in his own office. It's the only thing there that's paid for."
+msgstr "उसकी तस्वीर उसके अपने दफ़्तर में टँगी है। वहाँ बस उसी के पैसे चुके हैं।"
+
+msgid "History"
+msgstr "इतिहास"
 
 msgid "Hold a hundred Sapphires."
 msgstr "आपके पास सौ सफ़ायर हों।"
@@ -921,6 +1980,15 @@ msgstr "आपके पास एक सफ़ायर हो।"
 
 msgid "Hold ten thousand Sapphires."
 msgstr "आपके पास दस हज़ार सफ़ायर हों।"
+
+msgid "Home ground"
+msgstr "अपना इलाक़ा"
+
+msgid "honest"
+msgstr "ईमानदार"
+
+msgid "Honey gatherer"
+msgstr "शहद बटोरने का काम"
 
 msgid "House"
 msgstr "घराना"
@@ -937,23 +2005,281 @@ msgstr "{house}, {date}"
 msgid "{house}, {date}. It can't be brought back."
 msgstr "{house}, {date}। इसे वापस नहीं लाया जा सकता।"
 
+msgid "How angry each region is, from 0 to 100. Raids may come from {raids} on, and at {exile} a region signs for your exile."
+msgstr "हर इलाक़ा कितना नाराज़ है, 0 से 100 तक। {raids} से छापे पड़ सकते हैं, और {exile} पर इलाक़ा आपके देश-निकाले पर दस्तख़त करता है।"
+
 msgid "How angry people are"
 msgstr "लोग कितने नाराज़ हैं"
+
+msgid "How angry people get when you take a shop."
+msgstr "दुकान लेने पर लोग कितने नाराज़ होते हैं।"
+
+msgid "How angry people in a region are, from 0 to 100. It makes Forway's bill bigger. When it's high, raids come, and then signatures for your exile."
+msgstr "किसी इलाक़े के लोग कितने नाराज़ हैं, 0 से 100 तक। इससे फ़ॉरवे का बिल बढ़ता है। ज़्यादा होने पर छापे आते हैं, और फिर आपके देश-निकाले पर दस्तख़त।"
+
+msgid "How dangerous the way is, from bandits and beasts, and how likely they are to die on it."
+msgstr "डाकुओं और जानवरों से रास्ता कितना ख़तरनाक है, और उस पर मरने की कितनी संभावना है।"
+
+msgid "How deep the town is in debt, as a share of what it earns. At half, Forway sends a battalion and your office is gone. It falls by itself, and faster on fair terms."
+msgstr "क़स्बा क़र्ज़ में कितना गहरा डूबा है, उसकी कमाई के हिस्से के रूप में। आधे पर फ़ॉरवे बटालियन भेजता है और आपका दफ़्तर गया। यह अपने-आप घटता है, और नेक शर्तों पर जल्दी।"
+
+msgid "How deep your towns are in debt, on average, as a share of what they earn. A town at half is lost."
+msgstr "आपके क़स्बे औसतन क़र्ज़ में कितने गहरे हैं, उनकी कमाई के हिस्से के रूप में। आधे पर पहुँचा क़स्बा गया।"
+
+msgid "How far the nearest of your offices is. The further it is, the more it costs to open here."
+msgstr "आपका सबसे नज़दीकी दफ़्तर कितनी दूर है। जितना दूर, यहाँ खोलना उतना महँगा।"
+
+msgid "How fast ire fades by itself."
+msgstr "ग़ुस्सा अपने-आप कितनी जल्दी उतरता है।"
+
+msgid "How fast towns come to trust you."
+msgstr "क़स्बे आप पर कितनी जल्दी भरोसा करने लगते हैं।"
+
+msgid "How fast towns sink into debt."
+msgstr "क़स्बे कितनी जल्दी क़र्ज़ में डूबते हैं।"
+
+msgid "How it works"
+msgstr "यह कैसे चलता है"
+
+msgid "How lending works"
+msgstr "क़र्ज़ कैसे चलता है"
+
+msgid "How likely they are to find out who sent it. Then they remember it for eight years."
+msgstr "भेजने वाले का पता चलने की कितनी संभावना है। फिर वे आठ साल याद रखते हैं।"
+
+msgid "How long they wait for your answer, before they ask somebody else."
+msgstr "किसी और से पूछने से पहले वे आपके जवाब का कितना इंतज़ार करेंगे।"
+
+msgid "How many adventurers have your money, and how many you can keep an eye on. More offices, more adventurers."
+msgstr "कितने साहसियों के पास आपका पैसा है, और आप कितनों पर नज़र रख सकते हैं। ज़्यादा दफ़्तर, ज़्यादा साहसी।"
+
+msgid "How many borrowers in a hundred pay on time here, on these terms."
+msgstr "इन शर्तों पर यहाँ सौ में से कितने क़र्ज़दार वक़्त पर चुकाते हैं।"
+
+msgid "How many days until they're back at your office: a day for every circle of the road, and the quest itself."
+msgstr "आपके दफ़्तर लौटने में कितने दिन हैं: रास्ते के हर गोले का एक दिन, और मिशन के अपने दिन।"
+
+msgid "How many fewer raids there are, in every region."
+msgstr "हर इलाक़े में छापे कितने कम पड़ते हैं।"
+
+msgid "How many late borrowers leave town with the money."
+msgstr "देर करने वाले कितने क़र्ज़दार पैसा लेकर क़स्बा छोड़ते हैं।"
+
+msgid "How many loans they've paid back. Each one makes them less likely to run."
+msgstr "अब तक कितने क़र्ज़ चुकाए। हर चुकता क़र्ज़ से भागने की संभावना घटती है।"
+
+msgid "How many more, or fewer, borrowers miss the day."
+msgstr "कितने ज़्यादा, या कम, क़र्ज़दार तय दिन चूकते हैं।"
+
+msgid "How many of the same family have run this city for you, one after another."
+msgstr "एक ही परिवार के कितने लोगों ने एक के बाद एक आपके लिए यह शहर सँभाला।"
+
+msgid "How many people borrow from this office, and how many the town has. Every new level brings another one."
+msgstr "इस दफ़्तर से कितने लोग क़र्ज़ लेते हैं, और क़स्बे में कुल कितने हैं। हर नया स्तर एक और लाता है।"
+
+msgid "How many people could borrow from the house."
+msgstr "कितने लोग घराने से क़र्ज़ ले सकते थे।"
+
+msgid "How many people live here."
+msgstr "यहाँ कितने लोग रहते हैं।"
+
+msgid "How many times bigger your loans are because of the family's name. It grows with every heir."
+msgstr "घराने के नाम की वजह से आपके क़र्ज़ कितने गुना बड़े हैं। यह हर वारिस के साथ बढ़ता है।"
+
+msgid "How many times this borrower has bought another month."
+msgstr "इस क़र्ज़दार ने कितनी बार एक और महीना ख़रीदा है।"
+
+msgid "How many towns Forway closed to you there. They all open again."
+msgstr "फ़ॉरवे ने वहाँ आपके लिए कितने क़स्बे बंद किए। सब फिर खुल जाते हैं।"
+
+msgid "How many towns the house had an office in. A gold line is a new head of the family."
+msgstr "कितने क़स्बों में घराने का दफ़्तर था। सुनहरी रेखा घराने का नया मुखिया है।"
+
+msgid "How many towns they run: the city, and the villages near it."
+msgstr "वे कितने क़स्बे सँभालते हैं: शहर, और उसके पास के गाँव।"
+
+msgid "How many towns you have an office in."
+msgstr "कितने क़स्बों में आपका दफ़्तर है।"
+
+msgid "How much a loan grows every day."
+msgstr "क़र्ज़ हर दिन कितना बढ़ता है।"
+
+msgid "How much bigger, or smaller, every loan is."
+msgstr "हर क़र्ज़ कितना बड़ा, या छोटा, है।"
+
+msgid "How much bigger, or smaller, Forway's bill is."
+msgstr "फ़ॉरवे का बिल कितना बड़ा, या छोटा, है।"
+
+msgid "How much bigger, or smaller, Forway's next bill gets."
+msgstr "फ़ॉरवे का अगला बिल कितना बड़ा, या छोटा, होगा।"
+
+msgid "How much money the house has."
+msgstr "घराने के पास कितना पैसा है।"
+
+msgid "How much more a shop is worth when you take it."
+msgstr "दुकान लेने पर उसका मोल कितना ज़्यादा होता है।"
+
+msgid "How much more of the debt one knock on the door brings in."
+msgstr "दरवाज़े पर एक दस्तक से कितना ज़्यादा क़र्ज़ वसूल होता है।"
+
+msgid "How much more the family name is worth to the next heir."
+msgstr "घराने का नाम अगले वारिस के लिए कितना ज़्यादा क़ीमती है।"
+
+msgid "How much more, or less, a knock on the door brings in."
+msgstr "दरवाज़े पर दस्तक से कितना ज़्यादा, या कम, मिलता है।"
+
+msgid "How much more, or less, of the money the next heir keeps."
+msgstr "अगले वारिस के पास कितना ज़्यादा, या कम, पैसा बचता है।"
+
+msgid "How much more, or less, people are angered by what you do."
+msgstr "आपके काम लोगों को कितना ज़्यादा, या कम, नाराज़ करते हैं।"
+
+msgid "How much more, or less, you earn while the game is closed."
+msgstr "खेल बंद रहने पर आप कितना ज़्यादा, या कम, कमाते हैं।"
+
+msgid "How much of the money the heir gets."
+msgstr "वारिस को कितना पैसा मिलता है।"
+
+msgid "How much of what you earn here Forway puts on its bill."
+msgstr "यहाँ की आपकी कमाई का कितना हिस्सा फ़ॉरवे अपने बिल में डालता है।"
+
+msgid "How much of what's lent out is late. The higher it is, the more of it you may never see again."
+msgstr "उधार दिए पैसे में से कितना देर में है। जितना ऊँचा, उतना ज़्यादा पैसा शायद कभी न लौटे।"
+
+msgid "How much people trust the house, on average over your towns."
+msgstr "लोग घराने पर कितना भरोसा करते हैं, आपके क़स्बों का औसत।"
+
+msgid "How much say the house has with Forway and at each court, from 0 to 100."
+msgstr "फ़ॉरवे के पास और हर दरबार में घराने की कितनी चलती है, 0 से 100 तक।"
+
+msgid "How much the town trusts you, from fair loans. The more it does, the more people borrow."
+msgstr "नेक क़र्ज़ों से क़स्बे को आप पर कितना भरोसा है। जितना ज़्यादा, उतने ज़्यादा क़र्ज़दार।"
+
+msgid "How much weaker it makes them. The same joke twice in ten years works half as well."
+msgstr "इससे वे कितने कमज़ोर होते हैं। दस साल में वही मज़ाक़ दो बार करें, तो असर आधा।"
+
+msgid "How much you have to say in Forway and in the kingdoms. An heir keeps a part of it: the court knew the parent."
+msgstr "फ़ॉरवे के पास और राज्यों में आपकी कितनी चलती है। वारिस इसका एक हिस्सा रखता है: दरबार माता-पिता को जानता था।"
+
+msgid "How rivals work"
+msgstr "प्रतिद्वंद्वी कैसे चलते हैं"
+
+msgid "How storing works"
+msgstr "जमा कैसे काम करता है"
+
+msgid "How strong they are this year, out of 3. The stronger, the more towns they lend in."
+msgstr "इस साल वे कितने मज़बूत हैं, 3 में से। जितने मज़बूत, उतने ज़्यादा क़स्बों में क़र्ज़ देते हैं।"
+
+msgid "How the bill works"
+msgstr "बिल कैसे काम करता है"
+
+msgid "How they get on with the others"
+msgstr "बाक़ियों से कैसी बनती है"
+
+msgid "Huifang"
+msgstr "हुइफ़ांग"
+
+msgid "humble"
+msgstr "विनम्र"
+
+msgid "Hunter"
+msgstr "शिकारी"
 
 msgid "{h} h {min} min"
 msgstr "{h} घं {min} मि"
 
+msgid "I bite. Ask the last one."
+msgstr "मैं काटता हूँ। पिछले वाले से पूछ लो।"
+
+msgid "I buried the matter. I know exactly where."
+msgstr "मैंने वह बात दफ़ना दी। ठीक कहाँ, यह मुझे पता है।"
+
+msgid "I can wait. Can you?"
+msgstr "मैं इंतज़ार कर सकती हूँ। आप कर सकते हैं?"
+
+msgid "I dreamed of your office. It was on fire. It was a good dream."
+msgstr "मैंने सपने में आपका दफ़्तर देखा। उसमें आग लगी थी। अच्छा सपना था।"
+
+msgid "I expected this. I expect most things."
+msgstr "मुझे यही उम्मीद थी। ज़्यादातर बातों की रहती है।"
+
+msgid "I hear nothing, dear. I hear it very well."
+msgstr "मुझे कुछ सुनाई नहीं देता, बेटा। बहुत अच्छी तरह सुनाई नहीं देता।"
+
+msgid "I keep a list. It has one page. You're on both sides of it."
+msgstr "मैं एक सूची रखता हूँ। एक ही पन्ना है। दोनों तरफ़ तुम हो।"
+
+msgid "I know something about you. I know several things."
+msgstr "तुम्हारी एक बात मुझे पता है। कई बातें पता हैं।"
+
+msgid "I said no in the spring. It's still no."
+msgstr "मैंने बसंत में मना किया था। अब भी मना है।"
+
+msgid "I said nothing. You should worry about that."
+msgstr "मैंने कुछ नहीं कहा। आपको इसी की चिंता करनी चाहिए।"
+
+msgid "I told everyone. I'd have told you, but you were the story."
+msgstr "मैंने सबको बता दिया। तुम्हें भी बताती, पर क़िस्सा तुम्हारा ही था।"
+
 msgid "I understand"
 msgstr "समझ गया"
+
+msgid "I was never here, and it was a pleasure."
+msgstr "मैं यहाँ कभी थी ही नहीं, और बड़ा मज़ा आया।"
+
+msgid "I'd ruin you myself, but it's such a long walk."
+msgstr "मैं आपको ख़ुद बर्बाद करता, पर इतना लंबा रास्ता पैदल कौन जाए।"
+
+msgid "I'd say it to your face, but I've already gone home."
+msgstr "मैं यह मुँह पर कहती, पर मैं तो घर जा चुकी हूँ।"
+
+msgid "I'll bet you're gone by spring. I've put money on it."
+msgstr "शर्त लगाता हूँ, बसंत तक तुम नहीं रहोगे। पैसा लगा चुका हूँ।"
 
 msgid "I'll do it"
 msgstr "मैं ख़ुद देखूँगा"
 
+msgid "I'll have your office. I've already picked the curtains."
+msgstr "तुम्हारा दफ़्तर मेरा होगा। परदे मैं चुन चुकी हूँ।"
+
+msgid "I'll wait until your heir is more sensible."
+msgstr "मैं तुम्हारे वारिस के समझदार होने तक रुक जाता हूँ।"
+
+msgid "I'm not angry. I'm only writing your name down."
+msgstr "मैं नाराज़ नहीं हूँ। बस तुम्हारा नाम लिख रही हूँ।"
+
+msgid "I'm not shouting! THIS is shouting!"
+msgstr "मैं चिल्ला नहीं रहा! इसे! कहते हैं! चिल्लाना!"
+
+msgid "I've been told you're laughing at me. Everybody told me."
+msgstr "सुना है आप मुझ पर हँस रहे हैं। सबने मुझे बताया।"
+
+msgid "I've outlasted worse than you, and they had better shoes."
+msgstr "तुमसे भी बुरे आए और गए, और उनके जूते बेहतर थे।"
+
+msgid "I've worked out what you'll have left. It's a short number."
+msgstr "मैंने हिसाब लगा लिया कि आपके पास क्या बचेगा। छोटी-सी संख्या है।"
+
+msgid "If 1390 came today, {house} would get: {ending}"
+msgstr "अगर आज 1390 आ जाए, तो {house} को मिलेगा: {ending}"
+
+msgid "If any of the debt is left after the next council, the house is finished, and it's a final end."
+msgstr "अगली परिषद के बाद क़र्ज़ का कुछ भी बचा, तो घराना ख़त्म, और यह सचमुच का अंत है।"
+
 msgid "Improving an office is a third cheaper for five years."
 msgstr "पाँच साल तक दफ़्तर बेहतर करना एक-तिहाई सस्ता।"
 
+msgid "In"
+msgstr "आया"
+
 msgid "In 1325 they hold the whole region hostage, and by 1335 they fail. Leave before then, or Forway counts you as a plotter."
 msgstr "1325 में वे पूरे इलाक़े को बंधक बना लेते हैं, और 1335 तक नाकाम हो जाते हैं। उससे पहले निकल लें, वरना फ़ॉरवे आपको साज़िश करने वाला गिनेगा।"
+
+msgid "In numbers"
+msgstr "आँकड़ों में"
+
+msgid "In the chest"
+msgstr "संदूक़ में"
 
 msgid "In the house"
 msgstr "घराने का पैसा"
@@ -979,11 +2305,29 @@ msgstr "आपसी लड़ाई, राजनीति और ड्रा�
 msgid "Infighting, then politics and drama, then the new name."
 msgstr "आपसी लड़ाई, फिर राजनीति और ड्रामा, फिर नया नाम।"
 
+msgid "Influence"
+msgstr "असर"
+
 msgid "Information brokers with blackmail on a lot of people, present in almost every city."
 msgstr "जानकारी के दलाल, जिनके पास बहुत-से लोगों को ब्लैकमेल करने का सामान है। लगभग हर शहर में मौजूद।"
 
+msgid "Inheritance"
+msgstr "विरासत"
+
+msgid "Ink crafter"
+msgstr "स्याही कारीगर"
+
+msgid "Innkeeper"
+msgstr "सराय का मालिक"
+
 msgid "Inside the city almost nobody defaults, and Forway can't raid or seize your offices there."
 msgstr "शहर के अंदर लगभग कोई क़र्ज़ नहीं मारता, और फ़ॉरवे वहाँ आपके दफ़्तरों पर न छापा मार सकता है, न उन्हें ज़ब्त कर सकता है।"
+
+msgid "Interest from Forway"
+msgstr "फ़ॉरवे से ब्याज"
+
+msgid "Iracema"
+msgstr "इरासेमा"
 
 msgid "Ire"
 msgstr "ग़ुस्सा"
@@ -997,11 +2341,23 @@ msgstr "ग़ुस्सा घटता है, और कोई आपको
 msgid "Ire falls, and towns breathe."
 msgstr "ग़ुस्सा घटता है, और क़स्बे साँस लेते हैं।"
 
+msgid "Ire for a shop"
+msgstr "दुकान का ग़ुस्सा"
+
 msgid "Ire goes up."
 msgstr "ग़ुस्सा बढ़ता है।"
 
+msgid "Ire grows"
+msgstr "ग़ुस्सा बढ़ता है"
+
+msgid "Ire is under {want} everywhere. The most now: {have}."
+msgstr "हर जगह ग़ुस्सा {want} से नीचे। अभी सबसे ज़्यादा: {have}।"
+
 msgid "Iron chest"
 msgstr "लोहे का संदूक़"
+
+msgid "Isn't borrowing"
+msgstr "क़र्ज़ नहीं लिया"
 
 msgid "It always ends. Adventurers wipe them out, and that generation ends with them."
 msgstr "यह हमेशा ख़त्म होता है। साहसी उनका सफ़ाया कर देते हैं, और उनके साथ वह पीढ़ी भी ख़त्म।"
@@ -1009,11 +2365,26 @@ msgstr "यह हमेशा ख़त्म होता है। साह�
 msgid "It calls the debt in at once and takes nine tenths of everything you earn. If any of it is left after the next council, the house is finished for good."
 msgstr "वह फ़ौरन क़र्ज़ की वसूली शुरू करता है और आपकी हर कमाई के दस में से नौ हिस्से लेता है। अगली परिषद के बाद भी कुछ बचा रहा, तो घराना हमेशा के लिए ख़त्म।"
 
+msgid "It came out who pays for whose dinners in the {region}. Your friends there don't know you today."
+msgstr "{region} में भेद खुल गया कि किसकी दावत का पैसा कौन देता है। वहाँ के आपके दोस्त आज आपको नहीं पहचानते।"
+
 msgid "It ends under the money. They'd got the wrong wall by one hand's width."
 msgstr "वह पैसे के ठीक नीचे ख़त्म होती है। वे बस एक हाथ की चौड़ाई से ग़लत दीवार पर पहुँचे।"
 
-msgid "It grows {rate} a day and takes {takes} of what you earn."
-msgstr "यह रोज़ {rate} बढ़ता है और आपकी कमाई का {takes} लेता है।"
+msgid "It fades by {share} every year."
+msgstr "यह हर साल {share} घटता है।"
+
+msgid "It grows by {share} every year."
+msgstr "यह हर साल {share} बढ़ता है।"
+
+msgid "It makes no difference to the work."
+msgstr "काम पर इसका कोई असर नहीं।"
+
+msgid "It may come back many times over, or not at all."
+msgstr "यह कई गुना होकर लौट सकता है, या बिल्कुल नहीं।"
+
+msgid "It may happen once a year: {chance}."
+msgstr "साल में एक बार हो सकता है: {chance}।"
 
 msgid "It owes you {money} already."
 msgstr "उस पर पहले से आपके {money} बकाया हैं।"
@@ -1027,8 +2398,35 @@ msgstr "उसमें आपके नाम का तुक ऐसे शब
 msgid "It seems to be disbanded. Some say otherwise."
 msgstr "लगता है कि वह भंग हो चुकी है। कुछ लोग कुछ और कहते हैं।"
 
+msgid "It was a beautiful friendship. Whose turn is it now?"
+msgstr "क्या ख़ूबसूरत दोस्ती थी। अब किसकी बारी है?"
+
+msgid "It worked, and {who} knows it was you."
+msgstr "काम बन गया, और {who} को पता है कि यह आपने किया।"
+
+msgid "It worked. {who} suspects everybody else."
+msgstr "काम बन गया। {who} को बाक़ी सब पर शक है।"
+
+msgid "It would do"
+msgstr "काम चल जाएगा"
+
+msgid "It's all right. It won't last, but it's all right."
+msgstr "सब ठीक है। टिकेगा नहीं, पर ठीक है।"
+
 msgid "It's free."
 msgstr "यह मुफ़्त है।"
+
+msgid "It's in their nature. It bends their mood, and what they do about it."
+msgstr "यह उनके स्वभाव में है। इससे उनका मिज़ाज बदलता है, और वे उस मिज़ाज में क्या करते हैं।"
+
+msgid "Jaciara"
+msgstr "जासियारा"
+
+msgid "Join me or get out of the way. I haven't decided which."
+msgstr "साथ आओ या रास्ते से हटो। कौन-सा, यह मैंने तय नहीं किया।"
+
+msgid "Jokichi"
+msgstr "जोकिची"
 
 msgid "Julina Forway Sucks-My-Balls dies (born 855), leaving the line that they are only called factions because they aren’t big enough to do as they please. So the word was common by now."
 msgstr "जुलीना फ़ॉरवे सक्स-माय-बॉल्स (जन्म 855) की मौत होती है, यह बात छोड़कर कि उन्हें गुट सिर्फ़ इसलिए कहते हैं क्योंकि वे इतने बड़े नहीं कि जो चाहें कर सकें। यानी तब तक यह शब्द आम था।"
@@ -1038,6 +2436,33 @@ msgstr "कात्सुकी और कात्सुमी का जन�
 
 msgid "Keep every one of them safe"
 msgstr "हर एक को सँभालकर रखें"
+
+msgid "Keep rivals out"
+msgstr "प्रतिद्वंद्वियों को बाहर रखें"
+
+msgid "Keeps"
+msgstr "रखते हैं"
+
+msgid "Kept"
+msgstr "बचा"
+
+msgid "Kept back"
+msgstr "रोका हुआ"
+
+msgid "Kept for the uprising"
+msgstr "बग़ावत को रोका"
+
+msgid "Kept for themselves"
+msgstr "अपने लिए रखा"
+
+msgid "Kept Tolerideme's new farms standing when the Wood People fought back."
+msgstr "वुड पीपल ने पलटवार किया, तो टॉलरिडीम के नए खेतों को टिकाए रखा।"
+
+msgid "Kingdom"
+msgstr "राज्य"
+
+msgid "Kingdom Alert"
+msgstr "राज्य चेतावनी"
 
 msgid "Kingdom in the {region}"
 msgstr "{region} में राज्य"
@@ -1054,6 +2479,9 @@ msgstr "सौ दरवाज़ों पर दस्तक दें।"
 msgid "Knock on the door"
 msgstr "दरवाज़े पर दस्तक दें"
 
+msgid "Knocking"
+msgstr "दस्तक देना"
+
 msgid "Knocking brings in 30% more for two years. Ire goes up."
 msgstr "दो साल तक दस्तक से 30% ज़्यादा मिलता है। ग़ुस्सा बढ़ता है।"
 
@@ -1066,8 +2494,17 @@ msgstr "एक साल तक दस्तक से डेढ़ गुना
 msgid "Knocking brings in half as much again for five years. Ire goes up."
 msgstr "पाँच साल तक दस्तक से डेढ़ गुना मिलता है। ग़ुस्सा बढ़ता है।"
 
+msgid "Knocking on doors"
+msgstr "दस्तक से वसूली"
+
 msgid "Knocking on doors brings in 30% more."
 msgstr "दरवाज़ों पर दस्तक से 30% ज़्यादा मिलता है।"
+
+msgid "Knocks"
+msgstr "दस्तकें"
+
+msgid "Known as"
+msgstr "पहचान"
 
 msgid "Known as a shark"
 msgstr "सूदख़ोर के नाम से मशहूर"
@@ -1087,14 +2524,29 @@ msgstr "एक अमीर आदमी के अनुबंध की बा
 msgid "Kozaku's lifespan is set at 350 years, which ends here if the Walking Heart stone changes nothing."
 msgstr "कोज़ाकु की उम्र 350 साल तय है, जो यहाँ ख़त्म होती है अगर वॉकिंग हार्ट पत्थर कुछ नहीं बदलता।"
 
+msgid "Kunal"
+msgstr "कुणाल"
+
 msgid "Language"
 msgstr "भाषा"
 
 msgid "Large"
 msgstr "बड़ा"
 
+msgid "Large farm owner"
+msgstr "बड़े खेत का मालिक"
+
 msgid "Larger"
 msgstr "और बड़ा"
+
+msgid "Last seen"
+msgstr "आख़िरी बार दिखे"
+
+msgid "Last year"
+msgstr "पिछले साल"
+
+msgid "Late"
+msgstr "देर"
 
 msgid "Late loans are forgiven, and towns remember it."
 msgstr "देर वाले क़र्ज़ माफ़ होते हैं, और क़स्बे यह याद रखते हैं।"
@@ -1102,17 +2554,74 @@ msgstr "देर वाले क़र्ज़ माफ़ होते ह�
 msgid "Late loans are forgiven. Towns climb out of debt."
 msgstr "देर वाले क़र्ज़ माफ़ होते हैं। क़स्बे क़र्ज़ से उबरते हैं।"
 
-msgid "Late, and owes {money}. They leave town {when}."
-msgstr "देर हो चुकी, और {money} बकाया है। वे {when} क़स्बा छोड़ देंगे।"
+msgid "Late loans by hand"
+msgstr "देर वाले ख़ुद सँभालें"
+
+msgid "Late loans forgiven"
+msgstr "देर वाले माफ़"
+
+msgid "Late money"
+msgstr "देर वाला पैसा"
+
+msgid "Late now"
+msgstr "अभी देर में"
+
+msgid "Late payers"
+msgstr "देर करने वाले"
+
+msgid "Late, and owes {money}"
+msgstr "देर, बकाया {money}"
 
 msgid "Laura takes over and opens house after house through proxies. The biggest jump of any faction in ten years."
 msgstr "लॉरा कमान सँभालती है और दूसरों के नाम पर एक के बाद एक कोठा खोलती है। दस साल में किसी भी गुट की सबसे बड़ी छलाँग।"
 
+msgid "Law Compliance"
+msgstr "क़ानून का पालन"
+
+msgid "Laying flat"
+msgstr "पड़े-पड़े"
+
+msgid "lazy"
+msgstr "आलसी"
+
 msgid "Leaky boats. Some of the money sinks on the way."
 msgstr "रिसती नावें। कुछ पैसा रास्ते में डूब जाता है।"
 
-msgid "Leave a loan late for too long, and they buy it. The shop is theirs for a year."
-msgstr "किसी क़र्ज़ में बहुत देर होने दी, तो वे उसे ख़रीद लेते हैं। दुकान एक साल तक उनकी रहती है।"
+msgid "Leans to fair terms, and forgives a late loan at once."
+msgstr "नेक शर्तों की ओर झुकाव, और देर वाला क़र्ज़ फ़ौरन माफ़।"
+
+msgid "Leans to fair terms, and keeps less."
+msgstr "नेक शर्तों की ओर झुकाव, और अपने लिए कम।"
+
+msgid "Leans to fair terms, and waits."
+msgstr "नेक शर्तों की ओर झुकाव, और इंतज़ार।"
+
+msgid "Leans to fair terms. People like them, and they like you."
+msgstr "नेक शर्तों की ओर झुकाव। लोग इन्हें पसंद करते हैं, और आपको भी।"
+
+msgid "Leans to shark terms, and takes offence."
+msgstr "सूदख़ोर शर्तों की ओर झुकाव, और जल्दी बुरा मानना।"
+
+msgid "Leans to shark terms, and takes the shop when nobody pays."
+msgstr "सूदख़ोर शर्तों की ओर झुकाव, और कोई न चुकाए तो दुकान ज़ब्त।"
+
+msgid "Leans to shark terms, and wants more for the work."
+msgstr "सूदख़ोर शर्तों की ओर झुकाव, और काम के ज़्यादा पैसे।"
+
+msgid "Leans to {terms}"
+msgstr "झुकाव: {terms}"
+
+msgid "Leaves town"
+msgstr "क़स्बा छोड़ेंगे"
+
+msgid "Led the party that flattened Broken Tip, and never spoke of it again."
+msgstr "उस दल की अगुवाई की जिसने ब्रोकन टिप को मिट्टी में मिलाया, और फिर कभी उसकी बात नहीं की।"
+
+msgid "Led the second burning of the Blue Wozens' den, and found Kozaku's chair still warm."
+msgstr "ब्लू वोज़ेन्स का अड्डा दूसरी बार जलाने में अगुवाई की, और कोज़ाकु की कुर्सी अब भी गर्म मिली।"
+
+msgid "Left to no heir"
+msgstr "बिना वारिस"
 
 msgid "Lend for buckets"
 msgstr "बाल्टियों के लिए क़र्ज़ दें"
@@ -1135,16 +2644,55 @@ msgstr "व्यापारियों को नरमी से क़र�
 msgid "Lend to them while they panic"
 msgstr "उनकी घबराहट में क़र्ज़ दें"
 
-msgid "Lend to {n}: {money} each"
-msgid_plural "Lend to {n}: {money} each"
-msgstr[0] "{n} को क़र्ज़ दें: {money}"
-msgstr[1] "{n} को क़र्ज़ दें: हर एक को {money}"
+msgid "Lend to {n}"
+msgid_plural "Lend to {n}"
+msgstr[0] "{n} को क़र्ज़ दें"
+msgstr[1] "{n} को क़र्ज़ दें"
+
+msgid "Lent"
+msgstr "दिया हुआ"
+
+msgid "Lent money the house lost for good, and why."
+msgstr "उधार दिया पैसा जो घराने ने हमेशा के लिए गँवाया, और क्यों।"
+
+msgid "Lent out"
+msgstr "उधार दिया"
+
+msgid "Lent to Forway"
+msgstr "फ़ॉरवे को दिया"
+
+msgid "Leocadia"
+msgstr "लियोकाडिया"
+
+msgid "Less likely to die on the way."
+msgstr "रास्ते में मरने की संभावना कम।"
+
+msgid "Less likely to run away."
+msgstr "भागने की संभावना कम।"
 
 msgid "Let a steward decide for you"
 msgstr "कारिंदे को अपने लिए फ़ैसले लेने दें"
 
+msgid "Let Forway pay"
+msgstr "फ़ॉरवे को देने दें"
+
 msgid "Let it pass"
 msgstr "पास होने दें"
+
+msgid "Let the steward choose"
+msgstr "कारिंदे को चुनने दें"
+
+msgid "Let the steward run it again"
+msgstr "फिर कारिंदे को सौंपें"
+
+msgid "Let them go"
+msgstr "विदा करें"
+
+msgid "Let them go?"
+msgstr "विदा करें?"
+
+msgid "Let them make offices bigger"
+msgstr "दफ़्तर बड़े करने दें"
 
 msgid "Let them off"
 msgstr "छूट दे दें"
@@ -1152,11 +2700,35 @@ msgstr "छूट दे दें"
 msgid "Light hand"
 msgstr "हल्का हाथ"
 
+msgid "Lighthouse Assistance"
+msgstr "प्रकाशस्तंभ में मदद"
+
+msgid "Lighthouse keeper"
+msgstr "प्रकाशस्तंभ का रखवाला"
+
+msgid "Likelier to die on the way."
+msgstr "रास्ते में मरने की संभावना ज़्यादा।"
+
+msgid "Likelier to run away."
+msgstr "भागने की संभावना ज़्यादा।"
+
+msgid "Likes your name"
+msgstr "आपका नाम पसंद"
+
 msgid "Listen from the street"
 msgstr "गली से सुनें"
 
+msgid "Little debt and a lot of trust. Some endings count towns like this one."
+msgstr "थोड़ा क़र्ज़ और बहुत भरोसा। कुछ अंत ऐसे क़स्बे गिनते हैं।"
+
+msgid "Lives in {place}"
+msgstr "निवास: {place}"
+
 msgid "Loan sharks who stopped competing and share one book."
 msgstr "सूदख़ोर जिन्होंने होड़ छोड़ दी और एक ही बही साझा करते हैं।"
+
+msgid "Loans"
+msgstr "क़र्ज़"
 
 msgid "Loans are 15% bigger for five years."
 msgstr "पाँच साल तक क़र्ज़ 15% बड़े।"
@@ -1182,14 +2754,32 @@ msgstr "पाँच साल तक क़र्ज़ दसवाँ हि�
 msgid "Loans are a tenth smaller for two years. Ire falls."
 msgstr "दो साल तक क़र्ज़ दसवाँ हिस्सा छोटे। ग़ुस्सा घटता है।"
 
+msgid "Loans cancelled"
+msgstr "रद्द क़र्ज़"
+
 msgid "Loans earn a little less this year. Ire falls."
 msgstr "इस साल क़र्ज़ों से थोड़ी कम कमाई। ग़ुस्सा घटता है।"
 
 msgid "Loans forgiven"
 msgstr "माफ़ किए गए क़र्ज़"
 
+msgid "Loans from Forway, and bills it called in."
+msgstr "फ़ॉरवे से लिए क़र्ज़, और उसके वापस माँगे बिल।"
+
+msgid "Loans made"
+msgstr "दिए गए क़र्ज़"
+
 msgid "Loans paid back"
 msgstr "चुकाए गए क़र्ज़"
+
+msgid "Loans that were paid on the day, and loans that weren't."
+msgstr "क़र्ज़ जो तय दिन पर चुके, और जो नहीं चुके।"
+
+msgid "Local merchant"
+msgstr "स्थानीय व्यापारी"
+
+msgid "Local Warning"
+msgstr "स्थानीय चेतावनी"
 
 msgid "Lock the door"
 msgstr "दरवाज़े पर ताला लगाएँ"
@@ -1200,20 +2790,56 @@ msgstr "लंबी याददाश्त"
 msgid "Looked after"
 msgstr "देखरेख में"
 
+msgid "Lose a page"
+msgstr "एक पन्ना खो दें"
+
 msgid "Lose a town to its debts."
 msgstr "किसी क़स्बे को उसके क़र्ज़ों के हाथों गँवाएँ।"
 
 msgid "Lose the key"
 msgstr "चाबी खो दें"
 
+msgid "Loses"
+msgstr "नुक़सान"
+
+msgid "Lost between heirs"
+msgstr "विरासत में गया"
+
+msgid "Lost by stewards"
+msgstr "कारिंदों से नुक़सान"
+
+msgid "Lost on the way"
+msgstr "रास्ते में गया"
+
+msgid "Lost to rivals"
+msgstr "प्रतिद्वंद्वी को गया"
+
 msgid "Loud"
 msgstr "तेज़"
+
+msgid "Low"
+msgstr "कम"
 
 msgid "Lower your fees for a season"
 msgstr "एक मौसम के लिए फ़ीस घटाएँ"
 
+msgid "loyal"
+msgstr "वफ़ादार"
+
 msgid "Loyal clerks"
 msgstr "वफ़ादार मुंशी"
+
+msgid "Lumberjack"
+msgstr "लकड़हारा"
+
+msgid "Made the office in {town} bigger. It's at level {n} now."
+msgstr "{town} का दफ़्तर बड़ा किया। अब वह स्तर {n} पर है।"
+
+msgid "Maid"
+msgstr "घरेलू सेवा"
+
+msgid "Make them pay"
+msgstr "चुकवाएँ"
 
 msgid "Many groups use the same name, and officials can't tell them apart."
 msgstr "कई गिरोह एक ही नाम इस्तेमाल करते हैं, और अफ़सर उनमें फ़र्क़ नहीं कर पाते।"
@@ -1221,8 +2847,29 @@ msgstr "कई गिरोह एक ही नाम इस्तेमाल 
 msgid "Map"
 msgstr "नक़्शा"
 
+msgid "Marilene"
+msgstr "मारिलेने"
+
+msgid "Martha"
+msgstr "मार्था"
+
+msgid "May make offices bigger"
+msgstr "दफ़्तर बड़े कर सकते हैं"
+
+msgid "Medium farm owner"
+msgstr "मझोले खेत का मालिक"
+
+msgid "Menial tasks in and around the towns, lighthouses, roads and watch duty, from town to town."
+msgstr "क़स्बों में और आसपास के छोटे-मोटे काम, प्रकाशस्तंभ, सड़कें और पहरेदारी, एक क़स्बे से दूसरे क़स्बे।"
+
 msgid "Menu"
 msgstr "मेनू"
+
+msgid "Message Spreader"
+msgstr "संदेश फैलाना"
+
+msgid "Miller"
+msgstr "चक्की वाला"
 
 msgid "Miners from Old Fuhrair find out what a black stone sells for in Forway."
 msgstr "ओल्ड फ़ुरेयर के खनिकों को पता चलता है कि फ़ॉरवे में एक काला पत्थर कितने में बिकता है।"
@@ -1230,17 +2877,59 @@ msgstr "ओल्ड फ़ुरेयर के खनिकों को प�
 msgid "{min} min"
 msgstr "{min} मि"
 
+msgid "Missing"
+msgstr "ग़ायब"
+
+msgid "Missing Person"
+msgstr "लापता व्यक्ति"
+
+msgid "Mm? Oh, it's you. Lovely. Carry on."
+msgstr "हम्म? अरे, आप हैं। बढ़िया। जारी रखिए।"
+
+msgid "Money"
+msgstr "पैसा"
+
+msgid "Money at the start"
+msgstr "शुरुआती पैसा"
+
 msgid "Money for the bill is put aside"
 msgstr "बिल का पैसा अलग रखा है"
 
-msgid "+{money}"
-msgstr "+{money}"
+msgid "Money in"
+msgstr "आया पैसा"
+
+msgid "Money is brought and lent again with nobody sent for it."
+msgstr "किसी को भेजे बिना पैसा आता है और फिर क़र्ज़ में जाता है।"
+
+msgid "Money kept"
+msgstr "बचा पैसा"
+
+msgid "Money out"
+msgstr "गया पैसा"
+
+msgid "Money that comes in by itself, as a share of what your borrowers could bring."
+msgstr "अपने-आप आने वाला पैसा, आपके क़र्ज़दार जितना ला सकते हैं उसके हिस्से के रूप में।"
+
+msgid "Money that is simply gone. A vice costs some, and so does a steward who doesn't trust you."
+msgstr "पैसा जो बस ग़ायब हो गया। कुछ बुरी आदत में जाता है, और कुछ ऐसे कारिंदे से जिसे आप पर भरोसा नहीं।"
+
+msgid "Money you asked back from Forway."
+msgstr "पैसा जो आपने फ़ॉरवे से वापस माँगा है।"
+
+msgid "Money you store with Forway. The bill is paid from it when the house is empty."
+msgstr "पैसा जो आप फ़ॉरवे के पास जमा करते हैं। घर ख़ाली हो, तो बिल इसी से चुकता है।"
+
+msgid "Moneylender"
+msgstr "पैसे का साहूकार"
 
 msgid "+{money} a month"
 msgstr "+{money} हर महीने"
 
 msgid "{money} lent out"
 msgstr "{money} क़र्ज़ पर दिए हुए"
+
+msgid "{money} went missing, and nobody can say why."
+msgstr "{money} ग़ायब हुए, और कोई नहीं बता सकता क्यों।"
 
 msgid "+{money}, and lent again"
 msgstr "+{money}, और फिर से क़र्ज़ दिया"
@@ -1254,6 +2943,9 @@ msgstr "{day} {month}, {year} {era}"
 msgid "More borrowers miss the day this year."
 msgstr "इस साल ज़्यादा क़र्ज़दार दिन चूकते हैं।"
 
+msgid "More money lies in the house than you use, and now and then somebody finds it. What's stored with Forway is safe."
+msgstr "घर में आपके इस्तेमाल से ज़्यादा पैसा पड़ा है, और कभी-कभी वह किसी के हाथ लग जाता है। फ़ॉरवे के पास जमा पैसा सुरक्षित है।"
+
 msgid "More than the kingdom"
 msgstr "राज्य से भी ज़्यादा"
 
@@ -1263,11 +2955,26 @@ msgstr "सहेजा खेल ले जाएँ"
 msgid "Move a save to another device"
 msgstr "सहेजा खेल दूसरे डिवाइस पर ले जाएँ"
 
+msgid "Move over. No, more. There. Now we can talk."
+msgstr "खिसको। नहीं, और। हाँ। अब बात हो सकती है।"
+
+msgid "My grandmother warned me about your family. She had notes."
+msgstr "मेरी दादी ने तुम्हारे घराने से सावधान किया था। उनके पास लिखा हुआ था।"
+
+msgid "{name} runs {town} for you now"
+msgstr "अब {town} का काम आपके लिए {name} के हाथ में है"
+
+msgid "Nari gel maker"
+msgstr "नरी जेल बनाने वाला"
+
 msgid "Near equal value"
 msgstr "लगभग बराबर क़ीमत"
 
-msgid "Nearest office"
-msgstr "सबसे पास का दफ़्तर"
+msgid "Neither of them talks"
+msgstr "दोनों में से कोई नहीं बोलता"
+
+msgid "Neither of you does anything to the other until then."
+msgstr "तब तक दोनों में से कोई दूसरे का कुछ नहीं बिगाड़ता।"
 
 msgid "Neutral"
 msgstr "तटस्थ"
@@ -1275,14 +2982,56 @@ msgstr "तटस्थ"
 msgid "Neutral loan"
 msgstr "तटस्थ क़र्ज़"
 
+msgid "Neutral loans"
+msgstr "तटस्थ क़र्ज़"
+
+msgid "Never came back"
+msgstr "कभी नहीं लौटा"
+
+msgid "Never lends in"
+msgstr "यहाँ क़र्ज़ नहीं"
+
 msgid "Never noticed"
 msgstr "किसी ने ध्यान नहीं दिया"
+
+msgid "Never paid the Sand Toll. Walked around every tower, and was three weeks late for everything."
+msgstr "सैंड टोल कभी नहीं चुकाया। हर मीनार का चक्कर काटा, और हर काम में तीन हफ़्ते की देर।"
+
+msgid "Never quite yours. Trust is hard to win."
+msgstr "पूरी तरह आपका कभी नहीं। भरोसा जीतना मुश्किल।"
+
+msgid "Never signs"
+msgstr "दस्तख़त नहीं"
+
+msgid "New debt"
+msgstr "नया क़र्ज़"
 
 msgid "New franchises every year, down to the shores by the river and half-way to Sanbi."
 msgstr "हर साल नई फ़्रैंचाइज़, नदी किनारे के तटों तक और सनबी के आधे रास्ते तक।"
 
+msgid "New ire"
+msgstr "नया ग़ुस्सा"
+
+msgid "New king"
+msgstr "नया राजा"
+
+msgid "New offices"
+msgstr "नए दफ़्तर"
+
 msgid "New towns"
 msgstr "नए क़स्बे"
+
+msgid "Next bill"
+msgstr "अगला बिल"
+
+msgid "Next council"
+msgstr "अगली परिषद"
+
+msgid "Next gift"
+msgstr "अगला तोहफ़ा"
+
+msgid "Next in line"
+msgstr "अगली बारी"
 
 msgid "Next loan due in a while"
 msgstr "अगला क़र्ज़ कुछ समय बाद देय"
@@ -1290,8 +3039,23 @@ msgstr "अगला क़र्ज़ कुछ समय बाद देय"
 msgid "Next loan due {when}"
 msgstr "अगला क़र्ज़ {when} देय"
 
+msgid "Nice day. Lend a little. Go home."
+msgstr "अच्छा दिन है। थोड़ा क़र्ज़ दो। घर जाओ।"
+
 msgid "Night candles"
 msgstr "रात की मोमबत्तियाँ"
+
+msgid "Nine locks on the door, and a tenth in case somebody counts."
+msgstr "दरवाज़े पर नौ ताले, और दसवाँ इसलिए कि कोई गिन न ले।"
+
+msgid "Nine tenths to Forway"
+msgstr "दस में से नौ फ़ॉरवे को"
+
+msgid "No body"
+msgstr "शव नहीं मिला"
+
+msgid "No clerk and no court deals with late loans. You do, or nobody does."
+msgstr "देर वाले क़र्ज़ न कोई मुंशी देखता है, न अदालत। आप देखें, वरना कोई नहीं।"
 
 msgid "No court backs you. Whatever goes unpaid has to be collected by hand, and it's lost when the generation ends."
 msgstr "कोई अदालत आपका साथ नहीं देती। जो नहीं चुकता, उसे हाथ से वसूलना पड़ता है, और पीढ़ी ख़त्म होते ही वह डूब जाता है।"
@@ -1299,17 +3063,56 @@ msgstr "कोई अदालत आपका साथ नहीं देत�
 msgid "No embassy here"
 msgstr "यहाँ कोई दूतावास नहीं"
 
+msgid "No extra months"
+msgstr "और महीने नहीं"
+
 msgid "No fear"
 msgstr "कोई डर नहीं"
 
 msgid "No haggling: you can't raise a rate or sell an extension."
 msgstr "मोल-भाव नहीं: आप न दर बढ़ा सकते हैं, न मोहलत बेच सकते हैं।"
 
+msgid "No knocking"
+msgstr "दस्तक नहीं"
+
+msgid "No more months"
+msgstr "और महीने नहीं"
+
+msgid "No other lender buys your late loans in this region."
+msgstr "इस इलाक़े में कोई दूसरा साहूकार आपके देर वाले क़र्ज़ नहीं ख़रीदता।"
+
+msgid "No question now"
+msgstr "अभी कोई सवाल नहीं"
+
+msgid "No raids"
+msgstr "छापे नहीं"
+
+msgid "No rivals"
+msgstr "प्रतिद्वंद्वी नहीं"
+
+msgid "No shark terms"
+msgstr "सूदख़ोरी नहीं"
+
+msgid "No stewards hired"
+msgstr "कोई कारिंदा नहीं"
+
+msgid "No taking shops"
+msgstr "दुकान नहीं लेंगे"
+
+msgid "No threats"
+msgstr "धमकियाँ नहीं"
+
+msgid "No traditions yet"
+msgstr "अभी कोई परंपरा नहीं"
+
 msgid "No traditions yet. Every heir adds one, for good."
 msgstr "अभी कोई परंपरा नहीं। हर वारिस एक जोड़ता है, हमेशा के लिए।"
 
 msgid "No violent collecting. Every year a Forway quest shuts some offices down."
 msgstr "मारपीट से वसूली नहीं। हर साल फ़ॉरवे का कोई मिशन कुछ दफ़्तर बंद करवा देता है।"
+
+msgid "Nobody"
+msgstr "कोई नहीं"
 
 msgid "Nobody borrows here yet. A better office brings the next one."
 msgstr "यहाँ अभी कोई क़र्ज़ नहीं लेता। बेहतर दफ़्तर अगला क़र्ज़दार लाता है।"
@@ -1320,11 +3123,41 @@ msgstr "यहाँ कोई क़र्ज़ नहीं लेता।"
 msgid "Nobody disbands it. The grandchildren just work for the embassy now."
 msgstr "इसे कोई भंग नहीं करता। बस अब नाती-पोते दूतावास के लिए काम करते हैं।"
 
+msgid "Nobody else lends money today. Enjoy it."
+msgstr "आज कोई और पैसा उधार नहीं देता। मज़े लीजिए।"
+
+msgid "Nobody has ever seen her arrive. She leaves faster."
+msgstr "उसे आते किसी ने कभी नहीं देखा। जाती वह और भी जल्दी है।"
+
+msgid "Nobody here is looking for the work this year."
+msgstr "इस साल यहाँ कोई यह काम नहीं ढूँढ रहा।"
+
+msgid "Nobody here knows their parents."
+msgstr "यहाँ कोई इनके माता-पिता को नहीं जानता।"
+
+msgid "Nobody here says their name."
+msgstr "यहाँ कोई अपना नाम नहीं बताता।"
+
+msgid "Nobody hired him. He reads the book out loud at the counter, slowly, and shakes his head."
+msgstr "उसे किसी ने नहीं रखा। वह काउंटर पर बही धीरे-धीरे ज़ोर से पढ़ता है, और सिर हिलाता है।"
+
+msgid "Nobody in the family is old enough today."
+msgstr "आज परिवार में कोई इतनी उम्र का नहीं है।"
+
+msgid "Nobody is angry with you anywhere."
+msgstr "कहीं कोई आपसे नाराज़ नहीं है।"
+
+msgid "Nobody is asking now. Adventurers walk into your offices by themselves."
+msgstr "अभी कोई माँगने नहीं आया। साहसी अपने-आप आपके दफ़्तरों में आते हैं।"
+
 msgid "Nobody left to carry the name"
 msgstr "नाम आगे बढ़ाने वाला कोई नहीं बचा"
 
 msgid "Nobody talks"
 msgstr "कोई मुँह नहीं खोलता"
+
+msgid "Nobody will run {town} and the villages that follow it until you hire somebody else. What you paid to hire them is gone."
+msgstr "जब तक आप किसी और को नहीं रखते, {town} और उसके साथ के गाँव कोई नहीं सँभालेगा। रखने में दिया पैसा गया।"
 
 msgid "Normal"
 msgstr "सामान्य"
@@ -1334,6 +3167,21 @@ msgstr "{money} के क़र्ज़ के लिए पैसा का�
 
 msgid "Not now"
 msgstr "अभी नहीं"
+
+msgid "Not paying"
+msgstr "चुकाते नहीं"
+
+msgid "Not this time"
+msgstr "इस बार नहीं"
+
+msgid "Not under the mattress"
+msgstr "गद्दे के नीचे नहीं"
+
+msgid "not yet"
+msgstr "अभी नहीं"
+
+msgid "Nothing changes"
+msgstr "कुछ नहीं बदलता"
 
 msgid "Nothing changes."
 msgstr "कुछ नहीं बदलता।"
@@ -1350,6 +3198,9 @@ msgstr "कुछ नहीं हुआ"
 msgid "Nothing left to fight. The brewers go back to work under the new Alcohol Leader."
 msgstr "लड़ने को कुछ नहीं बचा। शराब बनाने वाले नए अल्कोहल लीडर के नीचे काम पर लौट जाते हैं।"
 
+msgid "Nothing personal. It's never personal. That's the point."
+msgstr "कुछ निजी नहीं। कभी निजी नहीं होता। बात ही यही है।"
+
 msgid "Nothing saved yet. The game saves itself at every council, and you can save as often as you like."
 msgstr "अभी कुछ सहेजा नहीं गया। खेल हर परिषद पर ख़ुद सहेजता है, और आप जितनी बार चाहें सहेज सकते हैं।"
 
@@ -1359,6 +3210,15 @@ msgstr "कुछ नहीं चुकाना"
 msgid "Nothing to pay. Ire goes up."
 msgstr "कुछ नहीं देना। ग़ुस्सा बढ़ता है।"
 
+msgid "Notice posted"
+msgstr "सूचना लगी"
+
+msgid "Now and then they do something against you."
+msgstr "कभी-कभी आपके ख़िलाफ़ कुछ कर देते हैं।"
+
+msgid "Now and then they do something for you."
+msgstr "कभी-कभी आपके लिए कुछ कर देते हैं।"
+
 msgid "Nowhere. Fix the roof"
 msgstr "कहीं नहीं। छत ठीक कराओ"
 
@@ -1367,6 +3227,21 @@ msgstr "पीढ़ी नं. {n}। कहानी का अंत {when} (
 
 msgid "{nth} generation. The heir takes over {when} ({real})."
 msgstr "पीढ़ी नं. {n}। वारिस {when} कमान सँभालेगा ({real})।"
+
+msgid "{nth} of the family"
+msgstr "परिवार में नं. {n}"
+
+msgid "{nth}: {backer}"
+msgstr "नं. {n}: {backer}"
+
+msgid "+{n}"
+msgstr "+{n}"
+
+msgid "×{n}"
+msgstr "×{n}"
+
+msgid "−{n}"
+msgstr "−{n}"
 
 msgid "{n} Amethyst"
 msgid_plural "{n} Amethysts"
@@ -1383,8 +3258,16 @@ msgid_plural "{n} days"
 msgstr[0] "{n} दिन"
 msgstr[1] "{n} दिन"
 
-msgid "{n} km away"
-msgstr "{n} किमी दूर"
+msgid "{n} day before"
+msgid_plural "{n} days before"
+msgstr[0] "{n} दिन पहले"
+msgstr[1] "{n} दिन पहले"
+
+msgid "{n} each"
+msgstr "हर एक को {n}"
+
+msgid "{n} km"
+msgstr "{n} किमी"
 
 msgid "{n} month"
 msgid_plural "{n} months"
@@ -1393,9 +3276,6 @@ msgstr[1] "{n} महीने"
 
 msgid "{n} of {all}"
 msgstr "{all} में से {n}"
-
-msgid "{n} of {all} borrowers."
-msgstr "{all} में से {n} क़र्ज़दार।"
 
 msgid "{n} of {all}, across every game on this device."
 msgstr "{all} में से {n}, इस डिवाइस के हर खेल को मिलाकर।"
@@ -1418,11 +3298,17 @@ msgstr[1] "{n} साल"
 msgid "{n}B"
 msgstr "{n}B"
 
+msgid "{n}d"
+msgstr "{n} दि"
+
 msgid "{n}K"
 msgstr "{n}K"
 
 msgid "{n}M"
 msgstr "{n}M"
+
+msgid "{n}m"
+msgstr "{n} म"
 
 msgid "{n}Oc"
 msgstr "{n}Oc"
@@ -1442,6 +3328,15 @@ msgstr "{n}Sx"
 msgid "{n}T"
 msgstr "{n}T"
 
+msgid "{n}y"
+msgstr "{n} सा"
+
+msgid "Of everything that came in, the part each one took, and what was left for the house."
+msgstr "जो भी आया, उसमें से हर एक ने कितना लिया, और घराने के लिए कितना बचा।"
+
+msgid "Of what you earn"
+msgstr "आपकी कमाई से"
+
 msgid "Off"
 msgstr "बंद"
 
@@ -1454,6 +3349,9 @@ msgstr "उसके लिए क़र्ज़ की पेशकश कर�
 msgid "Offer them work"
 msgstr "उन्हें काम की पेशकश करें"
 
+msgid "Office"
+msgstr "दफ़्तर"
+
 msgid "Offices"
 msgstr "दफ़्तर"
 
@@ -1463,17 +3361,26 @@ msgstr "पाँच साल तक दफ़्तर खोलना एक-
 msgid "Offices at the end"
 msgstr "अंत में दफ़्तर"
 
+msgid "Offices closed"
+msgstr "बंद दफ़्तर"
+
 msgid "Offices in Forway, workers sent to the mines of Old Fuhrair and the baths of Flatland."
 msgstr "फ़ॉरवे में दफ़्तर, और मज़दूर ओल्ड फ़ुरेयर की खदानों और फ़्लैटलैंड के हम्मामों में भेजे जाते हैं।"
 
 msgid "Offices open by themselves and pay you a cut while you're away."
 msgstr "दफ़्तर अपने आप खुलते हैं और आपके दूर रहने पर आपको हिस्सा देते हैं।"
 
+msgid "Offices: {have} of {want}."
+msgstr "दफ़्तर: {want} में से {have}।"
+
 msgid "Officials and Sapphire adventurers who want one nation under Forway, and who research eternal life."
 msgstr "अफ़सर और सफ़ायर दर्जे के साहसी, जो फ़ॉरवे के नीचे एक ही राष्ट्र चाहते हैं और अमर जीवन पर शोध करते हैं।"
 
 msgid "OK"
 msgstr "ठीक"
+
+msgid "Old family"
+msgstr "पुराना घराना"
 
 msgid "Old money"
 msgstr "पुराना पैसा"
@@ -1484,14 +3391,38 @@ msgstr "वकीलों वाले पुराने ग़ुलाम-�
 msgid "Old soldiers with no war left settle by Flatland and rob travelers with the broken weapons the wars left behind."
 msgstr "पुराने सिपाही, जिनके लिए कोई जंग नहीं बची, फ़्लैटलैंड के पास बस जाते हैं और जंगों के छोड़े टूटे हथियारों से मुसाफ़िरों को लूटते हैं।"
 
+msgid "On its way"
+msgstr "आ रहा है"
+
+msgid "On the day"
+msgstr "तय दिन पर"
+
+msgid "On the general board and in the weekly news. A Pearl may see it."
+msgstr "आम सूचना-पट्ट पर और हफ़्तावार ख़बरों में। पर्ल भी देख सकता है।"
+
+msgid "On the quest board, and called out every Monnalow. This is what most quests are, missing people included."
+msgstr "मिशन-पट्ट पर, और हर मोनालो को पुकारकर। ज़्यादातर मिशन यही होते हैं, लापता लोगों वाले भी।"
+
+msgid "On the road"
+msgstr "रास्ते में"
+
 msgid "On the run in the Tolerideme region and Tastyleaf. 14+ members."
 msgstr "टॉलरिडीम इलाक़े और टेस्टीलीफ़ में फ़रार। 14+ सदस्य।"
 
 msgid "On the run in the year Sinoi the Fisherman is set in."
 msgstr "उस साल फ़रार जिसमें Sinoi the Fisherman की कहानी है।"
 
+msgid "On the street"
+msgstr "सड़क पर"
+
+msgid "On the way back"
+msgstr "वापसी में"
+
 msgid "Once a famous guild of Wood People killers. Later they take protection money from villages, and use Wood People to block the roads."
 msgstr "कभी वुड पीपल को मारने वाली मशहूर गिल्ड। बाद में वे गाँवों से हिफ़ाज़त का पैसा लेते हैं, और वुड पीपल से सड़कें रुकवाते हैं।"
+
+msgid "Once a year the lenders of Vraki eat together. It used to end with a fire. Now it ends with the bill, and everyone argues about letting you pay it."
+msgstr "साल में एक बार व्राकी के साहूकार साथ खाना खाते हैं। पहले यह आग पर ख़त्म होता था। अब बिल पर ख़त्म होता है, और सब इस पर झगड़ते हैं कि आपको चुकाने दें या नहीं।"
 
 msgid "Once they turn: shut rivals out of the road to Forway."
 msgstr "जब वे बिगड़ जाएँ: प्रतिद्वंद्वियों को फ़ॉरवे की सड़क से बाहर रखें।"
@@ -1502,8 +3433,20 @@ msgstr "एक अटपटी शाम, अदायगी का एक अ�
 msgid "One book"
 msgstr "एक बही"
 
+msgid "One chair less"
+msgstr "एक कुर्सी कम"
+
 msgid "One farm outside Freeish outsells every other gang by never killing anyone, so nobody hunts them hard."
 msgstr "फ़्रीइश के बाहर का एक खेत हर दूसरे गिरोह से ज़्यादा बेचता है, क्योंकि वह कभी किसी को नहीं मारता, इसलिए कोई उसके पीछे ज़ोर से नहीं पड़ता।"
+
+msgid "One gentleman knows another. I read that somewhere."
+msgstr "शरीफ़ आदमी शरीफ़ आदमी को पहचानता है। कहीं पढ़ा था।"
+
+msgid "One gives orders, the other likes them"
+msgstr "एक हुक्म देता है, दूसरे को हुक्म पसंद हैं"
+
+msgid "One knock, or one shop taken, and they turn on you."
+msgstr "एक दस्तक, या एक दुकान ली, और वे आपके ख़िलाफ़ हो जाते हैं।"
 
 msgid "One nation"
 msgstr "एक राष्ट्र"
@@ -1511,17 +3454,44 @@ msgstr "एक राष्ट्र"
 msgid "One of your best clerks is gone. The desk is clean, the tea still warm."
 msgstr "आपका एक सबसे अच्छा मुंशी ग़ायब है। मेज़ साफ़ है, चाय अब भी गर्म।"
 
+msgid "One of your clerks disappears, and the office is on its own again."
+msgstr "आपका एक मुंशी ग़ायब हो जाता है, और दफ़्तर फिर अकेला रह जाता है।"
+
+msgid "One of your offices closes, and what was lent there is gone."
+msgstr "आपका एक दफ़्तर बंद होता है, और वहाँ दिया क़र्ज़ गया।"
+
 msgid "One of your towns asks if the lender with the nicest office could help with the roof."
 msgstr "आपका एक क़स्बा पूछता है कि क्या सबसे अच्छे दफ़्तर वाला साहूकार छत में मदद कर सकता है।"
+
+msgid "One of your village offices closes, and what was lent there is gone."
+msgstr "आपका एक गाँव का दफ़्तर बंद होता है, और वहाँ दिया क़र्ज़ गया।"
+
+msgid "One office at a time, with no more than a quarter of the money you have."
+msgstr "एक बार में एक दफ़्तर, आपके पास के पैसे के चौथाई से ज़्यादा नहीं।"
+
+msgid "One office is left, in a town that is too deep in debt."
+msgstr "एक ही दफ़्तर बचा है, ऐसे क़स्बे में जो क़र्ज़ में बहुत गहरा डूबा है।"
 
 msgid "One pen away"
 msgstr "बस एक क़लम दूर"
 
+msgid "One signature from exile"
+msgstr "देश-निकाले से एक दस्तख़त दूर"
+
 msgid "One signature left"
 msgstr "एक दस्तख़त बाक़ी"
 
+msgid "One tells it, the other shouts it"
+msgstr "एक क़िस्सा सुनाता है, दूसरा चिल्लाता है"
+
 msgid "One tribe charges one pearl to cross. Nobody complains, so it charges two."
 msgstr "एक क़बीला पार जाने का एक पर्ल लेता है। कोई शिकायत नहीं करता, तो वह दो लेने लगता है।"
+
+msgid "Only fair"
+msgstr "सिर्फ़ नेक"
+
+msgid "Only shark"
+msgstr "सिर्फ़ सूदख़ोर"
 
 msgid "Open"
 msgstr "खोलें"
@@ -1531,6 +3501,12 @@ msgstr "सहेजा खेल खोलें"
 
 msgid "Open an office"
 msgstr "दफ़्तर खोलें"
+
+msgid "Open an office here first."
+msgstr "पहले यहाँ दफ़्तर खोलें।"
+
+msgid "Open Dev Mode"
+msgstr "डेव मोड खोलें"
 
 msgid "Open every drawer"
 msgstr "हर दराज़ खोल दें"
@@ -1553,20 +3529,71 @@ msgstr "तहख़ाना खोलें और उन्हें दे�
 msgid "Open the text above"
 msgstr "ऊपर का टेक्स्ट खोलें"
 
+msgid "Open this page while a house is running to see what each ending still asks of it."
+msgstr "घराना चलते समय यह पन्ना खोलें, और देखें कि हर अंत को अभी क्या चाहिए।"
+
 msgid "Opened an office in {town}, because it pays itself back first."
 msgstr "{town} में एक दफ़्तर खोला, क्योंकि वह अपना ख़र्च सबसे पहले निकाल लेता है।"
 
 msgid "Opening and improving offices costs 15% less."
 msgstr "दफ़्तर खोलना और बेहतर करना 15% सस्ता।"
 
+msgid "Ore miner"
+msgstr "खनिक"
+
+msgid "Ore smelter"
+msgstr "अयस्क गलाने वाला"
+
+msgid "Osvaldo"
+msgstr "ओसवाल्दो"
+
+msgid "Other"
+msgstr "बाक़ी"
+
+msgid "Other lenders leave your late loans alone."
+msgstr "दूसरे साहूकार आपके देर वाले क़र्ज़ नहीं छेड़ते।"
+
+msgid "Other lenders send someone. She likes the walk."
+msgstr "दूसरे साहूकार किसी को भेजते हैं। उसे पैदल चलना पसंद है।"
+
+msgid "Out"
+msgstr "गया"
+
 msgid "Over {raids}, raids may come. At {exile}, the region signs for your exile at the yearly gathering. Fair loans and forgiven ones bring it down."
 msgstr "{raids} से ऊपर छापे पड़ सकते हैं। {exile} पर इलाक़ा सालाना सभा में आपके देश-निकाले पर दस्तख़त करता है। नेक शर्तों वाले और माफ़ किए गए क़र्ज़ इसे नीचे लाते हैं।"
 
-msgid "Owes {money} now, and it grows {rate} a day."
-msgstr "अभी {money} बकाया है, और यह रोज़ {rate} बढ़ता है।"
+msgid "Owed to Forway"
+msgstr "फ़ॉरवे का बकाया"
+
+msgid "Owes"
+msgstr "बकाया"
+
+msgid "Owes another lender"
+msgstr "दूसरे साहूकार का बकाया"
+
+msgid "Owes {money}, due {when}"
+msgstr "बकाया {money}, देय {when}"
+
+msgid "Page forty-one, then."
+msgstr "तो फिर पन्ना इकतालीस।"
+
+msgid "Page one"
+msgstr "पहला पन्ना"
 
 msgid "Paid a bribe, because people were angry enough to raid us."
 msgstr "रिश्वत दी, क्योंकि लोग इतने नाराज़ थे कि हम पर छापा पड़ सकता था।"
+
+msgid "Paid a revival off to the last Pearl in the year Fallen Tree walked out over theirs."
+msgstr "पुनर्जीवन का क़र्ज़ आख़िरी पर्ल तक चुकाया, उसी साल जब फ़ॉलन ट्री अपने क़र्ज़ों पर छोड़कर चला गया।"
+
+msgid "Paid back"
+msgstr "चुकाया गया"
+
+msgid "Paid back to Forway"
+msgstr "फ़ॉरवे को चुकाया"
+
+msgid "Paid for the revivals of strangers with borrowed money, and owed half of Triangle City for it."
+msgstr "उधार के पैसे से अजनबियों को पुनर्जीवन दिलाया, और इसके लिए आधी ट्राइएंगल सिटी का क़र्ज़ चढ़ा लिया।"
 
 msgid "Paid Forway {money}, on the day."
 msgstr "फ़ॉरवे को {money} चुकाए, ठीक दिन पर।"
@@ -1574,11 +3601,26 @@ msgstr "फ़ॉरवे को {money} चुकाए, ठीक दिन �
 msgid "Paid in kind"
 msgstr "सामान में भुगतान"
 
+msgid "Paid you before"
+msgstr "पहले चुकाया"
+
 msgid "Paint the office"
 msgstr "दफ़्तर रंगवाएँ"
 
+msgid "Paper crafter"
+msgstr "काग़ज़ कारीगर"
+
+msgid "Parents"
+msgstr "माता-पिता"
+
 msgid "Part of your ire lands on the copycats."
 msgstr "आप पर आने वाले ग़ुस्से का एक हिस्सा नक़लचियों पर गिरता है।"
+
+msgid "Partner"
+msgstr "जीवनसाथी"
+
+msgid "Partner! Brother! What was your name again?"
+msgstr "साझेदार! भाई! नाम क्या था तुम्हारा?"
 
 msgid "Pass far more on to the next generation. Unlocked only after several generations."
 msgstr "अगली पीढ़ी को कहीं ज़्यादा सौंपें। कई पीढ़ियों के बाद ही खुलता है।"
@@ -1589,14 +3631,14 @@ msgstr "बही आगे बढ़ाएँ"
 msgid "Paste a save here"
 msgstr "सहेजा खेल यहाँ पेस्ट करें"
 
+msgid "patient"
+msgstr "सब्र वाला"
+
 msgid "Pause"
 msgstr "रोकें"
 
 msgid "Paused"
 msgstr "रुका हुआ"
-
-msgid "Pay back {money}"
-msgstr "{money} लौटाएँ"
 
 msgid "Pay for stones"
 msgstr "पत्थरों के पैसे दें"
@@ -1610,14 +3652,29 @@ msgstr "छत के पैसे दें"
 msgid "Pay for the rope"
 msgstr "रस्सी के पैसे दें"
 
+msgid "Pay for their plans"
+msgstr "उनकी योजना का ख़र्च दें"
+
 msgid "Pay it back"
 msgstr "पैसे लौटा दें"
+
+msgid "Pay it by then"
+msgstr "तब तक चुकाएँ"
+
+msgid "Pay on the day"
+msgstr "वक़्त पर चुकाते"
 
 msgid "Pay once and a late borrower's shop is yours."
 msgstr "एक बार पैसे दें, और देर करने वाले क़र्ज़दार की दुकान आपकी।"
 
 msgid "Pay or get lost"
 msgstr "पैसे दो या भटक जाओ"
+
+msgid "Pay the revival"
+msgstr "पुनर्जीवन का पैसा दें"
+
+msgid "Pay them to go"
+msgstr "पैसे देकर विदा करें"
 
 msgid "Pay to be last"
 msgstr "आख़िर में रहने के पैसे दें"
@@ -1628,11 +3685,26 @@ msgstr "{money} चुकाएँ"
 msgid "Pay, or find your own way. Most people pay."
 msgstr "पैसे दो, या अपना रास्ता ख़ुद ढूँढो। ज़्यादातर लोग पैसे देते हैं।"
 
+msgid "Pearl"
+msgstr "पर्ल"
+
+msgid "Pearl adventurer"
+msgstr "पर्ल साहसी"
+
 msgid "Pearls trickle in from Sanbi Bay without any loans."
 msgstr "सनबी खाड़ी से बिना किसी क़र्ज़ के पर्ल टपकते रहते हैं।"
 
+msgid "People"
+msgstr "आबादी"
+
+msgid "People all over Vraki know this adventurer."
+msgstr "पूरे व्राकी में लोग इस साहसी को जानते हैं।"
+
 msgid "People bring the money themselves, borrow more, and come to like you."
 msgstr "लोग ख़ुद पैसा लाते हैं, ज़्यादा उधार लेते हैं, और आपको पसंद करने लगते हैं।"
+
+msgid "People in the region are angry enough for Forway to raid your offices. Fair loans and forgiven ones bring the ire down."
+msgstr "इलाक़े के लोग इतने नाराज़ हैं कि फ़ॉरवे आपके दफ़्तरों पर छापा मार सकता है। नेक क़र्ज़ और माफ़ किए क़र्ज़ ग़ुस्सा घटाते हैं।"
 
 msgid "People say please"
 msgstr "लोग “मेहरबानी करके” कहते हैं"
@@ -1643,11 +3715,23 @@ msgstr "लोग कहते हैं कि आपका तहख़ान�
 msgid "People who want the treaty signed again."
 msgstr "लोग जो चाहते हैं कि संधि पर फिर से दस्तख़त हों।"
 
+msgid "People will talk about them one day, for something they haven't done yet. Until then they always come back."
+msgstr "एक दिन लोग इनकी बात करेंगे, किसी ऐसे काम के लिए जो अभी हुआ नहीं। तब तक ये हर बार लौट आते हैं।"
+
+msgid "Perfumer"
+msgstr "इत्रसाज़"
+
+msgid "Personal Protection"
+msgstr "निजी सुरक्षा"
+
 msgid "Pick what they learned and a backer"
 msgstr "चुनें कि उन्होंने क्या सीखा, और एक समर्थक"
 
 msgid "Pick who stands behind it"
 msgstr "चुनें कि इसके पीछे कौन खड़ा है"
+
+msgid "Plays safe"
+msgstr "सँभलकर"
 
 msgid "PPs (once Pussy Power)"
 msgstr "PPs (कभी पुसी पावर)"
@@ -1658,8 +3742,17 @@ msgstr "मौजूद"
 msgid "Press one to hear it, as loud as it is in the game."
 msgstr "सुनने के लिए किसी एक को दबाएँ, उतनी ही तेज़ जितनी खेल में है।"
 
+msgid "Presumed Soul Dead"
+msgstr "आत्मा-मृत माने गए"
+
 msgid "Privacy policy"
 msgstr "निजता नीति"
+
+msgid "Priya"
+msgstr "प्रिया"
+
+msgid "proud"
+msgstr "घमंडी"
 
 msgid "Put money for the bill aside"
 msgstr "बिल का पैसा अलग रखें"
@@ -1670,8 +3763,17 @@ msgstr "गिल्ड को फिर से बही में चढ़ा
 msgid "Putting the guild back in the book costs {money}. The heir gets {share} of the money, every office a little smaller, and the family name, worth {times} times the first one's now."
 msgstr "गिल्ड को फिर से बही में चढ़ाने का दाम {money} है। वारिस को पैसे का {share} मिलता है, हर दफ़्तर थोड़ा छोटा, और ख़ानदानी नाम, जिसकी क़ीमत अब पहले वाले की {times} गुना है।"
 
+msgid "Quarryman"
+msgstr "पत्थर काटने का काम"
+
 msgid "{question}: \"{answer}\". It was the careful answer."
 msgstr "{question}: “{answer}”। यही सावधानी वाला जवाब था।"
+
+msgid "Quests posted"
+msgstr "लगाए मिशन"
+
+msgid "quick-tempered"
+msgstr "ग़ुस्सैल"
 
 msgid "Quiet"
 msgstr "धीमी"
@@ -1679,8 +3781,23 @@ msgstr "धीमी"
 msgid "Quiet shoes"
 msgstr "दबे पाँव"
 
+msgid "Quiet streets"
+msgstr "शांत गलियाँ"
+
+msgid "Raids"
+msgstr "छापे"
+
 msgid "Raids into the swamps. Half of Sanbi buys them drinks and the other half pretends not to know."
 msgstr "दलदलों में धावे। आधा सनबी उन्हें पिलाता है और बाक़ी आधा अनजान बनता है।"
+
+msgid "Raids on your offices, and towns a battalion closed."
+msgstr "आपके दफ़्तरों पर छापे, और बटालियन के बंद किए क़स्बे।"
+
+msgid "Ran away"
+msgstr "भागे हुए"
+
+msgid "Raoni"
+msgstr "राओनी"
 
 msgid "{rate} a day"
 msgstr "रोज़ {rate}"
@@ -1697,8 +3814,17 @@ msgstr "हर जगह मौजूद और साफ़ रिकॉर्�
 msgid "Reach 1390 with Forway in your book."
 msgstr "फ़ॉरवे को अपनी बही में लेकर 1390 तक पहुँचें।"
 
+msgid "Reach 1390 with no rival left."
+msgstr "1390 तक पहुँचें और एक भी प्रतिद्वंद्वी न बचे।"
+
+msgid "Reach 1390 with three rivals for friends."
+msgstr "1390 तक तीन प्रतिद्वंद्वियों से दोस्ती के साथ पहुँचें।"
+
 msgid "Reach 1390 with towns that are glad of you."
 msgstr "1390 तक ऐसे क़स्बों के साथ पहुँचें जो आपके होने से ख़ुश हैं।"
+
+msgid "Reach 75 influence in one court."
+msgstr "एक दरबार में 75 असर तक पहुँचें।"
 
 msgid "Reach any coastal town early, with no road to pay for."
 msgstr "किसी भी तटीय क़स्बे तक जल्दी पहुँचें, सड़क का ख़र्च दिए बिना।"
@@ -1715,14 +3841,44 @@ msgstr "ज़ोर से पढ़ो"
 msgid "Read page two"
 msgstr "दूसरा पन्ना पढ़ें"
 
+msgid "Reads the treaty out loud to every new Pearl. Forway keeps asking for it to be done quietly."
+msgstr "हर नए पर्ल को संधि ज़ोर से पढ़कर सुनाने की आदत। फ़ॉरवे बार-बार कहता है कि यह धीरे से हो।"
+
+msgid "Ready"
+msgstr "तैयार"
+
+msgid "Ready-made houses"
+msgstr "बने-बनाए घराने"
+
+msgid "reckless"
+msgstr "बेपरवाह"
+
 msgid "Red Winga is taken down."
 msgstr "रेड विंगा गिरा दी जाती है।"
 
 msgid "Refinance"
 msgstr "नए सिरे से क़र्ज़"
 
+msgid "Region merchant"
+msgstr "इलाक़े का व्यापारी"
+
+msgid "Regions with an office: {have} of {want}."
+msgstr "दफ़्तर वाले इलाक़े: {want} में से {have}।"
+
 msgid "Remembered birthdays"
 msgstr "याद रखे गए जन्मदिन"
+
+msgid "Return a year"
+msgstr "सालाना मुनाफ़ा"
+
+msgid "Returned to {who}, with your regards"
+msgstr "{who} को वापस, आपके सलाम के साथ"
+
+msgid "Revivals"
+msgstr "पुनर्जीवन"
+
+msgid "Revived"
+msgstr "फिर ज़िंदा"
 
 msgid "Rich families marry each other. The four leaders are now one very large dinner table."
 msgstr "अमीर परिवार आपस में शादियाँ करते हैं। चारों मुखिया अब खाने की एक बहुत बड़ी मेज़ हैं।"
@@ -1730,31 +3886,130 @@ msgstr "अमीर परिवार आपस में शादिया�
 msgid "Rich people order verdicts like they order wine."
 msgstr "अमीर लोग फ़ैसले ऐसे मँगवाते हैं जैसे शराब मँगवाते हैं।"
 
+msgid "Rich, in 1039"
+msgstr "1039 में अमीर"
+
 msgid "Rival"
+msgstr "प्रतिद्वंद्वी"
+
+msgid "Rival sharks still lending: {have}. There must be none."
+msgstr "अब भी क़र्ज़ देते प्रतिद्वंद्वी सूदख़ोर: {have}। एक भी नहीं होना चाहिए।"
+
+msgid "Rival sharks who are friends: {have} of {want}."
+msgstr "दोस्त बने प्रतिद्वंद्वी सूदख़ोर: {want} में से {have}।"
+
+msgid "Rivals"
 msgstr "प्रतिद्वंद्वी"
 
 msgid "Rivals can buy a verdict against you."
 msgstr "प्रतिद्वंद्वी आपके ख़िलाफ़ फ़ैसला ख़रीद सकते हैं।"
+
+msgid "Rivals out"
+msgstr "प्रतिद्वंद्वी बाहर"
+
+msgid "{rival} and {other} had words, and then more than words. {other} came off worse."
+msgstr "{rival} और {other} में कहासुनी हुई, और फिर कहासुनी से ज़्यादा। ज़्यादा मार {other} को पड़ी।"
+
+msgid "{rival} are keeping an eye on your borrowers. For a year, more of them will pay on the day."
+msgstr "{rival} आपके क़र्ज़दारों पर नज़र रख रहे हैं। एक साल तक ज़्यादा लोग वक़्त पर चुकाएँगे।"
 
 msgid "{rival} bought a late loan of yours in {town}. That shop is theirs for a year."
 msgid_plural "{rival} bought {n} late loans of yours, one of them in {town}. Those shops are theirs for a year."
 msgstr[0] "{rival} ने {town} में आपका एक देर वाला क़र्ज़ ख़रीदा। वह दुकान एक साल तक उनकी है।"
 msgstr[1] "{rival} ने आपके {n} देर वाले क़र्ज़ ख़रीदे, उनमें से एक {town} में। वे दुकानें एक साल तक उनकी हैं।"
 
-msgid "{rival} bought this loan. The shop is theirs for another {time}."
-msgstr "{rival} ने यह क़र्ज़ ख़रीद लिया। दुकान अभी और {time} उनकी है।"
+msgid "{rival} broke the truce. It was only paper, apparently."
+msgstr "{rival} ने सुलह तोड़ दी। लगता है वह बस काग़ज़ था।"
+
+msgid "{rival} came by in {town} to talk about the windows. It cost {money}, and the windows are fine."
+msgstr "{rival} ने {town} आकर खिड़कियों की बात की। {money} लगे, और खिड़कियाँ सलामत हैं।"
+
+msgid "{rival} closed the book in {town} for the last time. The queue at your door is a little longer."
+msgstr "{rival} ने {town} में आख़िरी बार बही बंद की। आपके दरवाज़े की क़तार थोड़ी लंबी हो गई।"
+
+msgid "{rival} had tea with somebody at the embassy. Forway's next bill will be bigger."
+msgstr "{rival} ने दूतावास में किसी के साथ चाय पी। फ़ॉरवे का अगला बिल बड़ा होगा।"
+
+msgid "{rival} is finished. The sign in {town} came down before lunch."
+msgstr "{rival} का खेल ख़त्म। {town} का बोर्ड दोपहर के खाने से पहले उतर गया।"
+
+msgid "{rival} know somebody everywhere. For a year, new offices are cheaper."
+msgstr "{rival} की हर जगह जान-पहचान है। एक साल तक नए दफ़्तर सस्ते हैं।"
+
+msgid "{rival} lent {other} a hand. Nobody has said what it cost."
+msgstr "{rival} ने {other} की मदद की। क़ीमत क्या थी, किसी ने नहीं बताया।"
+
+msgid "{rival} opened a lender's office in {town}. There was a ribbon."
+msgstr "{rival} ने {town} में साहूकारी का दफ़्तर खोला। फ़ीता भी कटा।"
+
+msgid "{rival} paid a visit to a shop in {town} that owed you. It's boarded up now."
+msgstr "{rival} ने {town} की एक दुकान का दौरा किया, जिस पर आपका बकाया था। अब वह तख़्तों से बंद है।"
+
+msgid "{rival} paid off a borrower of yours in {town}, and kept them."
+msgstr "{rival} ने {town} में आपके एक क़र्ज़दार का क़र्ज़ चुकाया, और उसे अपने पास रख लिया।"
+
+msgid "{rival} put in a word for you in the {region}. People are less angry."
+msgstr "{rival} ने {region} में आपकी तारीफ़ की। लोगों का ग़ुस्सा कम हुआ।"
+
+msgid "{rival} sent people to you in {town}: \"Honest enough, for a lender.\""
+msgstr "{rival} ने {town} में लोगों को आपके पास भेजा: “साहूकार के हिसाब से काफ़ी ईमानदार।”"
+
+msgid "{rival} told stories about you all over the {region}. Some of them are true."
+msgstr "{rival} ने पूरे {region} में आपके क़िस्से सुनाए। उनमें से कुछ सच हैं।"
+
+msgid "{rival} told you which page Forway doesn't read. The next bill will be smaller."
+msgstr "{rival} ने आपको बताया कि फ़ॉरवे कौन-सा पन्ना नहीं पढ़ता। अगला बिल छोटा होगा।"
+
+msgid "Road"
+msgstr "रास्ता"
+
+msgid "Road maintainer"
+msgstr "सड़क मरम्मत"
+
+msgid "Road Maintenance Assistance"
+msgstr "सड़क मरम्मत में मदद"
 
 msgid "Roadblock"
 msgstr "रास्ता बंद"
 
+msgid "Robberies"
+msgstr "चोरियाँ"
+
+msgid "Ruined"
+msgstr "बर्बाद हुए"
+
+msgid "Run away"
+msgstr "भगोड़े"
+
 msgid "run it"
 msgstr "क़ब्ज़ा"
+
+msgid "Run it yourself"
+msgstr "ख़ुद सँभालें"
 
 msgid "Runners who bring Walking Heart stones down from Hifuna."
 msgstr "हरकारे जो हिफ़ूना से वॉकिंग हार्ट पत्थर नीचे लाते हैं।"
 
+msgid "Running"
+msgstr "चालू"
+
 msgid "Runs a franchise model in the countryside and never kills."
 msgstr "देहात में फ़्रैंचाइज़ मॉडल चलाती है और कभी किसी को नहीं मारती।"
+
+msgid "Runs {town} for you since {year}."
+msgstr "{year} से आपके लिए {town} का काम सँभाल रहे हैं।"
+
+msgid "Rupert"
+msgstr "रूपर्ट"
+
+msgid "Salt maker"
+msgstr "नमक बनाने वाला"
+
+msgid "Same side"
+msgstr "एक ही पक्ष"
+
+msgid "Same towns"
+msgstr "एक ही क़स्बे"
 
 msgid "Sanbi loyalists who want their king back."
 msgstr "सनबी के वफ़ादार जो अपने राजा को वापस चाहते हैं।"
@@ -1770,6 +4025,12 @@ msgstr "सनबी के पर्ल बटोरने वाले, जि
 
 msgid "Sanbi's villages vote for their own leaders again, and the cause runs out of angry people."
 msgstr "सनबी के गाँव फिर अपने मुखिया ख़ुद चुनते हैं, और इस मक़सद के पास नाराज़ लोग नहीं बचते।"
+
+msgid "Sapphire"
+msgstr "सफ़ायर"
+
+msgid "Sapphire adventurer"
+msgstr "सफ़ायर साहसी"
 
 msgid "Save here"
 msgstr "यहाँ सहेजें"
@@ -1789,8 +4050,20 @@ msgstr "सहेजा गया: बही बंद होती है"
 msgid "Saves"
 msgstr "सहेजे गए खेल"
 
+msgid "Say nothing"
+msgstr "कुछ न कहें"
+
 msgid "Say the ink has faded"
 msgstr "कहें कि स्याही मिट गई है"
+
+msgid "Says there was a Walking Flathead, and that running works. People only believe the running."
+msgstr "दावा: वॉकिंग फ़्लैटहेड सचमुच था, और भागना काम आता है। लोग बस भागने वाली बात मानते हैं।"
+
+msgid "Scandals"
+msgstr "बदनामी"
+
+msgid "Secret quests and official matters for Forway, after Adventurer School and years of loyal service."
+msgstr "फ़ॉरवे के गुप्त मिशन और सरकारी काम, साहसी विद्यालय और बरसों की वफ़ादार सेवा के बाद।"
 
 msgid "Section #9 is added to the treaty: Forway manages essential goods and pays subsidies."
 msgstr "संधि में धारा #9 जुड़ती है: फ़ॉरवे ज़रूरी सामान सँभालता है और सब्सिडी देता है।"
@@ -1798,20 +4071,53 @@ msgstr "संधि में धारा #9 जुड़ती है: फ़
 msgid "Section #9 is added: Forway manages essential goods."
 msgstr "धारा #9 जुड़ती है: फ़ॉरवे ज़रूरी सामान सँभालता है।"
 
+msgid "See every chip"
+msgstr "हर बिल्ला देखें"
+
+msgid "See how it went"
+msgstr "देखें यह कैसा रहा"
+
+msgid "See it"
+msgstr "देखें"
+
+msgid "See it on the map"
+msgstr "नक़्शे पर देखें"
+
+msgid "See one at once, or play the last days before it in a test house. Your own house stays as it is."
+msgstr "कोई एक फ़ौरन देखें, या परीक्षण घराने में उससे पहले के आख़िरी दिन खेलें। आपका अपना घराना वैसा ही रहता है।"
+
 msgid "See what every borrower owes anyone, and buy any of those debts."
 msgstr "देखें कि हर क़र्ज़दार पर किसका कितना बकाया है, और उनमें से कोई भी क़र्ज़ ख़रीदें।"
 
 msgid "Sell an extension."
 msgstr "एक मोहलत बेचें।"
 
+msgid "Sell more extra months than this, and the generation ends at the next council."
+msgstr "इससे ज़्यादा महीने बेचे, तो यह पीढ़ी अगली परिषद पर ख़त्म।"
+
 msgid "Sell the same borrower four extensions."
 msgstr "एक ही क़र्ज़दार को चार मोहलतें बेचें।"
+
+msgid "Send a gift"
+msgstr "तोहफ़ा भेजें"
 
 msgid "Send flowers"
 msgstr "फूल भेजें"
 
+msgid "Send the battalion home"
+msgstr "बटालियन को घर भेजें"
+
 msgid "Send the heir out to collect"
 msgstr "वारिस को वसूली पर भेजें"
+
+msgid "Send them back"
+msgstr "वापस भेजें"
+
+msgid "Send trouble"
+msgstr "मुसीबत भेजें"
+
+msgid "Send trouble twenty times."
+msgstr "बीस बार मुसीबत भेजें।"
 
 msgid "Send your regards"
 msgstr "सलाम भेजें"
@@ -1825,8 +4131,8 @@ msgstr "समझौता कर लें"
 msgid "Seven centuries. Everybody owes you something."
 msgstr "सात सदियाँ। हर कोई आपका कुछ न कुछ क़र्ज़दार है।"
 
-msgid "{share} of what you earn"
-msgstr "आपकी कमाई का {share}"
+msgid "Shake hands"
+msgstr "हाथ मिलाएँ"
 
 msgid "Shark"
 msgstr "सूदख़ोर"
@@ -1834,20 +4140,100 @@ msgstr "सूदख़ोर"
 msgid "Shark loan"
 msgstr "सूदख़ोर क़र्ज़"
 
-msgid "Shark rate here"
-msgstr "यहाँ सूदख़ोर की दर"
+msgid "Shark loans"
+msgstr "सूदख़ोर क़र्ज़"
+
+msgid "Shark name"
+msgstr "सूदख़ोर नाम"
+
+msgid "Shark's name"
+msgstr "सूदख़ोर का नाम"
+
+msgid "She asks after your mother, and she knows what your mother owes."
+msgstr "वह आपकी माँ का हाल पूछती है, और जानती है कि आपकी माँ पर कितना बकाया है।"
+
+msgid "She called her old. To her face"
+msgstr "उसने उसे बूढ़ी कहा। मुँह पर"
+
+msgid "She corrected his sum"
+msgstr "उसने उसका जोड़ ठीक किया"
+
+msgid "She does the sum in her head, and then she does you."
+msgstr "पहले वह मन में हिसाब करती है, फिर आपका हिसाब करती है।"
+
+msgid "She forgives nobody, but she always tells you so first."
+msgstr "वह किसी को माफ़ नहीं करती, पर हर बार पहले बता देती है।"
+
+msgid "She forgives your debt with a sigh you'll hear for years."
+msgstr "वह आपका क़र्ज़ ऐसी आह के साथ माफ़ करती है जो आपको सालों सुनाई देगी।"
+
+msgid "She has never raised her voice. Nobody has ever asked her to repeat herself."
+msgstr "उसने कभी आवाज़ ऊँची नहीं की। उससे किसी ने बात दोहराने को नहीं कहा।"
+
+msgid "She left before the bill"
+msgstr "वह बिल आने से पहले चली गई"
+
+msgid "She lends money so that people have a reason to come in and talk."
+msgstr "वह क़र्ज़ देती है ताकि लोगों को आकर गप मारने का बहाना मिले।"
+
+msgid "She lets the tea go cold while you explain. It always goes cold."
+msgstr "आप सफ़ाई देते रहते हैं और वह चाय ठंडी होने देती है। चाय हमेशा ठंडी होती है।"
+
+msgid "She means to own the coast by forty. She has said so for ten years."
+msgstr "वह चालीस की होने तक पूरा तट अपना करना चाहती है। दस साल से यही कह रही है।"
+
+msgid "She offered to buy the shop"
+msgstr "उसने दुकान ख़रीदने की बात कही"
+
+msgid "She reads you the whole contract out loud. Twice, if you yawn."
+msgstr "वह पूरा अनुबंध आपको ज़ोर से पढ़कर सुनाती है। जम्हाई ली, तो दो बार।"
+
+msgid "She told people who won"
+msgstr "उसने सबको बता दिया कि कौन जीता"
+
+msgid "She writes his contracts"
+msgstr "उसके अनुबंध वह लिखती है"
+
+msgid "Shizue"
+msgstr "शिज़ुए"
+
+msgid "Shops shut"
+msgstr "बंद दुकानें"
 
 msgid "Shops taken"
 msgstr "ली गई दुकानें"
 
+msgid "Shouted across the kingdom's towns to gather every adventurer who is free. It can't be taken back quietly."
+msgstr "राज्य के क़स्बों में पुकारकर हर ख़ाली साहसी को जुटाया जाता है। इसे चुपचाप वापस नहीं लिया जा सकता।"
+
+msgid "Show all {n}"
+msgid_plural "Show all {n}"
+msgstr[0] "सभी {n} दिखाएँ"
+msgstr[1] "सभी {n} दिखाएँ"
+
+msgid "Show on the map"
+msgstr "नक़्शे पर दिखाएँ"
+
+msgid "Shut"
+msgstr "बंद"
+
 msgid "Sick of the BS, they cut the chokers, walk out and keep the keys."
 msgstr "बकवास से तंग आकर वे चोकर काट देती हैं, निकल जाती हैं और चाबियाँ रख लेती हैं।"
 
-msgid "Signed for your exile"
-msgstr "आपके देश-निकाले पर दस्तख़त"
+msgid "Signed for exile"
+msgstr "निकाले पर दस्तख़त"
 
 msgid "Signed in blood"
 msgstr "ख़ून से दस्तख़त"
+
+msgid "Signed, sealed, and the sign is coming down."
+msgstr "दस्तख़त हुए, मुहर लगी, और बोर्ड उतर रहा है।"
+
+msgid "since {year}"
+msgstr "{year} से"
+
+msgid "Sit down. You look thin. How is the family?"
+msgstr "बैठो। दुबले लग रहे हो। घर में सब कैसे हैं?"
 
 msgid "Slavery ends on paper, so the slavers move to paper."
 msgstr "काग़ज़ पर ग़ुलामी ख़त्म होती है, इसलिए ग़ुलाम-व्यापारी काग़ज़ पर चले जाते हैं।"
@@ -1855,14 +4241,44 @@ msgstr "काग़ज़ पर ग़ुलामी ख़त्म हो�
 msgid "Slower, but free."
 msgstr "धीमा, पर मुफ़्त।"
 
+msgid "sly"
+msgstr "चालाक"
+
+msgid "Small farm owner"
+msgstr "छोटे खेत का मालिक"
+
 msgid "Small groups on the Deltacross trails start using the name because nobody takes it seriously."
 msgstr "डेल्टाक्रॉस की पगडंडियों के छोटे गिरोह यह नाम इस्तेमाल करने लगते हैं, क्योंकि कोई इसे गंभीरता से नहीं लेता।"
 
 msgid "Small guilds led by women start covering for each other on the Forway to Sanbi road, where the Blue Wozens have just turned up."
 msgstr "औरतों की अगुवाई वाली छोटी गिल्डें फ़ॉरवे से सनबी की सड़क पर एक-दूसरे की ढाल बनने लगती हैं, जहाँ ब्लू वोज़ेन्स अभी-अभी आए हैं।"
 
+msgid "Small house"
+msgstr "छोटा घराना"
+
+msgid "Small, old and in your way."
+msgstr "छोटा, बूढ़ा और आपके रास्ते में।"
+
+msgid "Soft heart"
+msgstr "नरम दिल"
+
+msgid "Sold everything to you"
+msgstr "सब कुछ आपको बेच दिया"
+
+msgid "Some die on the way, and some run away with a new face from a nari gel. You don't know which until somebody finds them."
+msgstr "कुछ रास्ते में मर जाते हैं, और कुछ नरी जेल से नया चेहरा लेकर भाग जाते हैं। जब तक कोई ढूँढ न ले, पता नहीं चलता कौन-सा हुआ।"
+
+msgid "Somebody"
+msgstr "कोई"
+
+msgid "Somebody at the door for you"
+msgstr "दरवाज़े पर आपके लिए कोई है"
+
 msgid "Somebody dug a tunnel"
 msgstr "किसी ने सुरंग खोदी"
+
+msgid "Somebody is looking"
+msgstr "तलाश जारी"
 
 msgid "Somebody proved you know the wrong people. An authority signed for your exile."
 msgstr "किसी ने साबित कर दिया कि आप ग़लत लोगों को जानते हैं। एक अधिकारी ने आपके देश-निकाले पर दस्तख़त कर दिए।"
@@ -1873,8 +4289,32 @@ msgstr "किसी ने “सीमा” शब्द कहा"
 msgid "Somebody signs for your exile"
 msgstr "कोई आपके देश-निकाले पर दस्तख़त करता है"
 
+msgid "Somebody was sent to sit in this office. Pay them to go, or send them back."
+msgstr "किसी को इस दफ़्तर में बैठने भेजा गया है। पैसे देकर विदा करें, या वापस भेज दें।"
+
+msgid "Somebody who borrowed from your office in town and ran away with what they owed."
+msgstr "किसी ने क़स्बे में आपके दफ़्तर से क़र्ज़ लिया और बकाया लेकर भाग निकला।"
+
+msgid "Somebody will be over to threaten you. After lunch."
+msgstr "कोई आपको धमकाने आएगा। दोपहर के खाने के बाद।"
+
+msgid "Somebody wrote this address on all the mail. They land on the roof, and they wait for an answer."
+msgstr "किसी ने सारी डाक पर यही पता लिख दिया। वे छत पर उतरते हैं, और जवाब का इंतज़ार करते हैं।"
+
+msgid "Somewhere, people are very angry with you."
+msgstr "कहीं लोग आपसे बहुत नाराज़ हैं।"
+
+msgid "Soul Energy Assist"
+msgstr "आत्मा-ऊर्जा सहायता"
+
 msgid "Sounds"
 msgstr "आवाज़ें"
+
+msgid "Stable hand"
+msgstr "अस्तबल का काम"
+
+msgid "Stable hand manager"
+msgstr "अस्तबल का मुखिया"
 
 msgid "Start a house"
 msgstr "घराना शुरू करें"
@@ -1885,11 +4325,38 @@ msgstr "नया घराना शुरू करें"
 msgid "Start with a pile of the old kingdom's money."
 msgstr "पुराने राज्य के पैसों के ढेर के साथ शुरू करें।"
 
+msgid "Stats"
+msgstr "आँकड़े"
+
 msgid "Stay out of it"
 msgstr "इससे दूर रहें"
 
+msgid "Stays with you, and trust grows easily."
+msgstr "आपके साथ टिकना, और भरोसा आसानी से बढ़ता है।"
+
+msgid "Steward"
+msgstr "कारिंदा"
+
+msgid "Steward of {town}"
+msgstr "{town} का कारिंदा"
+
+msgid "Stewards hired"
+msgstr "कारिंदे रखे"
+
+msgid "Stewards you hired"
+msgstr "आपके कारिंदे"
+
+msgid "Stewards' shares"
+msgstr "कारिंदों के हिस्से"
+
+msgid "Still a Pearl after 66 years. Turned down every promotion, and mended half the roads around Sanbi."
+msgstr "66 साल बाद भी पर्ल। हर तरक़्क़ी ठुकराई, और सनबी के आसपास की आधी सड़कें सुधारीं।"
+
 msgid "Still here"
 msgstr "अब भी यहीं"
+
+msgid "Still owed"
+msgstr "अब भी बाक़ी"
 
 msgid "Still owed from last time"
 msgstr "पिछली बार का बकाया"
@@ -1897,11 +4364,35 @@ msgstr "पिछली बार का बकाया"
 msgid "Still there, still the same size, still the same deal. The one faction that never changed."
 msgstr "अब भी वहीं, अब भी उतने ही बड़े, अब भी वही समझौता। इकलौता गुट जो कभी नहीं बदला।"
 
+msgid "Stolen"
+msgstr "चोरी गया"
+
 msgid "Stop the clock on their debts"
 msgstr "उनके क़र्ज़ों की घड़ी रोक दें"
 
+msgid "Stopped"
+msgstr "रुका हुआ"
+
+msgid "Store"
+msgstr "जमा करें"
+
+msgid "Store a hundred Sapphires with Forway."
+msgstr "फ़ॉरवे के पास सौ सफ़ायर जमा करें।"
+
+msgid "Store by itself, keep"
+msgstr "अपने-आप जमा, रखें"
+
+msgid "Stored with Forway"
+msgstr "फ़ॉरवे के पास जमा"
+
 msgid "Straight from the shell"
 msgstr "सीधे सीप से"
+
+msgid "Street cleaner"
+msgstr "सड़क सफ़ाई"
+
+msgid "Strength"
+msgstr "ताक़त"
 
 msgid "strong"
 msgstr "मज़बूत"
@@ -1909,29 +4400,92 @@ msgstr "मज़बूत"
 msgid "Strong knuckles"
 msgstr "मज़बूत मुट्ठी"
 
+msgid "stubborn"
+msgstr "ज़िद्दी"
+
 msgid "Sundeath keeps their banners the longest, since it never needed convincing."
 msgstr "सनडेथ उनके झंडे सबसे लंबे समय तक रखता है, क्योंकि उसे कभी मनाना ही नहीं पड़ा।"
 
 msgid "Sundeath's pharaoh"
 msgstr "सनडेथ का फ़ैरो"
 
+msgid "superstitious"
+msgstr "अंधविश्वासी"
+
 msgid "{s} s"
 msgstr "{s} से"
+
+msgid "Tailor"
+msgstr "दर्ज़ी"
+
+msgid "Tainara"
+msgstr "ताइनारा"
+
+msgid "Take a copy of this house to 1390"
+msgstr "इस घराने की एक नक़ल 1390 तक ले जाएँ"
+
+msgid "Take it, take it! We'll talk about it later."
+msgstr "लो, लो! इसकी बात बाद में करेंगे।"
+
+msgid "Take out"
+msgstr "निकालें"
 
 msgid "Take the shop"
 msgstr "दुकान ले लें"
 
+msgid "Take your time. I'm charging for it."
+msgstr "आराम से। मैं इसके भी पैसे ले रही हूँ।"
+
+msgid "Taken from Forway"
+msgstr "फ़ॉरवे से निकाला"
+
+msgid "Takes it badly when you set terms they don't believe in."
+msgstr "जिन शर्तों पर यक़ीन न हो, वे थोपी जाएँ तो बुरा लगता है।"
+
+msgid "Talked the hunters of Blood into taking Forway's badge, by showing them the pay."
+msgstr "पगार दिखाकर ब्लड के शिकारियों को फ़ॉरवे का बैज लेने पर राज़ी किया।"
+
+msgid "Tanner"
+msgstr "चमड़ा कारीगर"
+
 msgid "Teach the heir the book"
 msgstr "वारिस को बही सिखाएँ"
+
+msgid "Teacher"
+msgstr "शिक्षक"
 
 msgid "Tear up the worst contracts"
 msgstr "सबसे बुरे अनुबंध फाड़ दें"
 
+msgid "Tell Forway"
+msgstr "फ़ॉरवे को बताएँ"
+
+msgid "Tell Forway about {who}?"
+msgstr "फ़ॉरवे को {who} के बारे में बताएँ?"
+
+msgid "Tell them everything"
+msgstr "सब कुछ बता दें"
+
+msgid "Ten days to go, with enough money for the bill."
+msgstr "दस दिन बाक़ी, और बिल के लिए काफ़ी पैसा।"
+
+msgid "Ten days until the third head of the house picks a backer."
+msgstr "दस दिन, फिर घराने का तीसरा मुखिया समर्थक चुनेगा।"
+
 msgid "Ten portraits on the stairs"
 msgstr "सीढ़ियों पर दस तस्वीरें"
 
+msgid "Terms against their nature"
+msgstr "स्वभाव के ख़िलाफ़ शर्तें"
+
 msgid "Terms of service"
 msgstr "सेवा की शर्तें"
+
+msgid "Test house"
+msgstr "परीक्षण घराना"
+
+msgid "Test the game"
+msgstr "खेल परखें"
 
 msgid "Text size"
 msgstr "अक्षरों का आकार"
@@ -1945,6 +4499,9 @@ msgstr "वह परिवार बैरन का है, और कोज�
 msgid "That isn't a save"
 msgstr "यह सहेजा खेल नहीं है"
 
+msgid "That was the last straw. {who} closed for good."
+msgstr "बस, यह आख़िरी चोट थी। {who} का धंधा हमेशा के लिए बंद।"
+
 msgid "The adventurers came back, one short, with a chest. Your part was as good as they said."
 msgstr "साहसी लौट आए, एक कम, एक संदूक़ के साथ। आपका हिस्सा उतना ही अच्छा निकला जितना उन्होंने कहा था।"
 
@@ -1953,6 +4510,9 @@ msgstr "साहसियों की रस्सी लौट आई। ब�
 
 msgid "The angriest region is at {ire} of 100. A gift takes {n} off everywhere, and the next one costs more."
 msgstr "सबसे नाराज़ इलाक़ा 100 में से {ire} पर है। एक तोहफ़ा हर जगह {n} घटाता है, और अगला महँगा पड़ता है।"
+
+msgid "The backer's cut"
+msgstr "समर्थक का हिस्सा"
 
 msgid "The bad Wood Yabuca get in. The guild starts selling protection from the Wood People it sets loose itself."
 msgstr "बुरे वुड याबूका अंदर घुस आते हैं। गिल्ड उन्हीं वुड पीपल से हिफ़ाज़त बेचने लगती है जिन्हें वह ख़ुद छोड़ती है।"
@@ -1984,14 +4544,14 @@ msgstr "बिल नहीं चुका। फ़ॉरवे ने क़�
 msgid "The bill wasn't paid. You owe {money}. Until it's paid, Forway takes nine tenths of everything you earn. If any of it is still owed after the next council, the house is finished, and it's a final end."
 msgstr "बिल नहीं चुका। आप पर {money} बकाया है। चुकने तक फ़ॉरवे आपकी हर कमाई के दस में से नौ हिस्से लेता है। अगली परिषद के बाद भी कुछ बकाया रहा, तो घराना ख़त्म, और यह आख़िरी अंत है।"
 
-msgid "The bill: called in. You owe {money}."
-msgstr "बिल: वसूली शुरू। आप पर {money} बकाया है।"
-
 msgid "The bill: settled"
 msgstr "बिल: चुकता"
 
 msgid "The Blood and Soil groups are rivals. Lend too much to one and the other stops paying."
 msgstr "ब्लड और सॉइल गुट एक-दूसरे के प्रतिद्वंद्वी हैं। एक को ज़्यादा क़र्ज़ दिया तो दूसरा चुकाना बंद कर देता है।"
+
+msgid "The body of {who} was found near {town}. There's still time for a revival."
+msgstr "{who} का शव {town} के पास मिला। पुनर्जीवन का वक़्त अभी है।"
 
 msgid "The book"
 msgstr "बही"
@@ -2013,6 +4573,12 @@ msgstr "गाड़ियाँ आपके दो दफ़्तरों �
 
 msgid "The catch: {text}"
 msgstr "पेच: {text}"
+
+msgid "The chance that it comes out this year who you pay. Most of your influence there would be gone, and people would be angrier. It grows with your influence and with their ire."
+msgstr "इस साल यह खुल जाने की संभावना कि आप किसे पैसे देते हैं। वहाँ आपका ज़्यादातर असर चला जाएगा, और लोग और नाराज़ होंगे। यह आपके असर और उनके ग़ुस्से के साथ बढ़ती है।"
+
+msgid "The chance that the King Fest brings a new king this year. He owes you nothing, and most of your influence there is gone."
+msgstr "इस साल किंग-फ़ेस्ट में नया राजा आने की संभावना। उस पर आपका कोई एहसान नहीं, और वहाँ आपका ज़्यादातर असर गया।"
 
 msgid "The chest won't close"
 msgstr "संदूक़ बंद नहीं होता"
@@ -2041,8 +4607,17 @@ msgstr "बैरन से हुआ अनुबंध बिगड़ जा�
 msgid "The council of {year}"
 msgstr "{year} की परिषद"
 
+msgid "The day this loan has to be paid back."
+msgstr "वह दिन जब यह क़र्ज़ चुकाना है।"
+
 msgid "The desert is closed, and Forway counts you among the people who closed it. An authority signed for your exile."
 msgstr "रेगिस्तान बंद है, और फ़ॉरवे आपको उसे बंद करने वालों में गिनता है। एक अधिकारी ने आपके देश-निकाले पर दस्तख़त कर दिए।"
+
+msgid "The desk was too high for him"
+msgstr "मेज़ उसके लिए बहुत ऊँची थी"
+
+msgid "The end"
+msgstr "अंत"
 
 msgid "The end, in 1390"
 msgstr "अंत, 1390 में"
@@ -2050,11 +4625,29 @@ msgstr "अंत, 1390 में"
 msgid "The family disappears on the road. The two brothers start with the bandits nearest home."
 msgstr "परिवार सड़क पर ग़ायब हो जाता है। दोनों भाई घर के सबसे पास वाले डाकुओं से शुरू करते हैं।"
 
+msgid "The family gets a fairer name. It decides who will back the next heir."
+msgstr "घराने का नाम और नेक होता है। यही तय करता है कि अगले वारिस का समर्थन कौन करेगा।"
+
+msgid "The family gets a shark's name. It decides who will back the next heir."
+msgstr "घराने का नाम सूदख़ोर का होता जाता है। यही तय करता है कि अगले वारिस का समर्थन कौन करेगा।"
+
+msgid "The family name is at {want} or more. Now: {have}."
+msgstr "घराने का नाम {want} या ऊपर। अभी: {have}।"
+
+msgid "The family name is under {want}. Now: {have}."
+msgstr "घराने का नाम {want} से नीचे। अभी: {have}।"
+
 msgid "The family name is worth 20% more."
 msgstr "ख़ानदानी नाम की क़ीमत 20% ज़्यादा।"
 
 msgid "The family sits down with the map. There are more towns on it than chairs in the room."
 msgstr "परिवार नक़्शा लेकर बैठता है। उस पर कमरे की कुर्सियों से ज़्यादा क़स्बे हैं।"
+
+msgid "The family's own"
+msgstr "घराने का अपना"
+
+msgid "The Farm King and the Booze King don't haggle. The price stated is the price, the first time and the tenth."
+msgstr "फ़ार्म किंग और बूज़ किंग मोलभाव नहीं करते। जो दाम बताया वही दाम है, पहली बार भी और दसवीं बार भी।"
 
 msgid "The farm south of Forway is destroyed when a Hifuna beast explodes in it. The other franchises carry on."
 msgstr "फ़ॉरवे के दक्षिण वाला खेत तबाह हो जाता है जब उसमें एक हिफ़ूना दरिंदा फट पड़ता है। बाक़ी फ़्रैंचाइज़ चलती रहती हैं।"
@@ -2062,14 +4655,26 @@ msgstr "फ़ॉरवे के दक्षिण वाला खेत त�
 msgid "The few who are left move toward Fuhrair and turn to living long enough to see it happen."
 msgstr "जो थोड़े बचे हैं वे फ़ुरेयर की ओर चले जाते हैं और इतना लंबा जीने में जुट जाते हैं कि इसे होते देख सकें।"
 
+msgid "The first month isn't over yet."
+msgstr "पहला महीना अभी पूरा नहीं हुआ।"
+
 msgid "The franchise model: one chef, one herbalist and ten cultivators for each farm."
 msgstr "फ़्रैंचाइज़ मॉडल: हर खेत के लिए एक शेफ़, एक जड़ी-बूटी वाला और दस उगाने वाले।"
 
 msgid "The gang is now three generations of people working for one boss who no longer says why."
 msgstr "गिरोह अब तीन पीढ़ियों के लोग हैं, जो एक ही सरदार के लिए काम करते हैं जो अब नहीं बताता कि क्यों।"
 
+msgid "The guild's book"
+msgstr "गिल्ड की बही"
+
+msgid "The guild's Sapphire"
+msgstr "गिल्ड का सफ़ायर"
+
 msgid "The guilds take Hidden Soreno's money and protection and answer to them from here on."
 msgstr "गिल्डें हिडन सोरेनो का पैसा और हिफ़ाज़त लेती हैं और अब से उन्हीं को जवाब देती हैं।"
+
+msgid "The heir"
+msgstr "वारिस"
 
 msgid "The heir takes the chair"
 msgstr "वारिस कुर्सी पर बैठता है"
@@ -2085,6 +4690,12 @@ msgstr "घराना खड़ा है, बही खुली है, औ�
 
 msgid "The house stood for"
 msgstr "घराना टिका रहा"
+
+msgid "The house's own money at the end of each month, year or five years: in the chest, out with borrowers, and out with Forway."
+msgstr "हर महीने, साल या पाँच साल के अंत में घराने का अपना पैसा: संदूक़ में, क़र्ज़दारों के पास, और फ़ॉरवे के पास।"
+
+msgid "The king is whoever tore out the last one's tusks. Cheap, until the next King Fest."
+msgstr "राजा वही जिसने पिछले राजा के दाँत उखाड़े। सस्ता, अगले किंग-फ़ेस्ट तक।"
 
 msgid "The king's guards refuse to hand in their bows and hold the woods around Sanbi."
 msgstr "राजा के पहरेदार अपने धनुष सौंपने से इनकार करते हैं और सनबी के आसपास के जंगलों पर क़ब्ज़ा रखते हैं।"
@@ -2107,11 +4718,17 @@ msgstr "आख़िरी दल ऊपर जाता है और नीच
 msgid "The last guides go back to showing people the way, for tips."
 msgstr "आख़िरी राहबर फिर बख़्शीश के बदले लोगों को रास्ता दिखाने लगते हैं।"
 
+msgid "The last lender"
+msgstr "आख़िरी साहूकार"
+
 msgid "The last of the first Fallen Tree are caught or revived into debt."
 msgstr "पहले फ़ॉलन ट्री के आख़िरी लोग पकड़े जाते हैं या पुनर्जीवित होकर क़र्ज़ में डूब जाते हैं।"
 
 msgid "The last of them walk into Bahyum Castle on a bad mood day."
 msgstr "उनमें से आख़िरी लोग ख़राब मूड वाले दिन बाह्युम क़िले में चले जाते हैं।"
+
+msgid "The last place anybody saw them."
+msgstr "वह आख़िरी जगह जहाँ किसी ने उन्हें देखा।"
 
 msgid "The last subgroup stops pretending to be a group."
 msgstr "आख़िरी उपगुट गुट होने का दिखावा छोड़ देता है।"
@@ -2134,17 +4751,35 @@ msgstr "फ़ॉरवे का उधार पहले से कहीं 
 msgid "The most money, if you chase it. Four in ten don't pay on the day."
 msgstr "सबसे ज़्यादा पैसा, अगर आप पीछे पड़ें। दस में से चार दिन पर नहीं चुकाते।"
 
+msgid "The most now"
+msgstr "अभी सबसे ज़्यादा"
+
+msgid "The name"
+msgstr "नाम"
+
 msgid "The name moves toward the terms you lend on, and it decides who will back the next heir. It's worth {times} times the first one's: every loan is that much bigger. The next heir gets {next}."
 msgstr "नाम उन शर्तों की ओर झुकता है जिन पर आप क़र्ज़ देते हैं, और वही तय करता है कि अगले वारिस का साथ कौन देगा। इसकी क़ीमत पहले वाले की {times} गुना है: हर क़र्ज़ उतना ही बड़ा। अगले वारिस को {next} मिलता है।"
 
+msgid "The name's worth"
+msgstr "नाम का मोल"
+
 msgid "The new game ends here."
 msgstr "नया खेल यहीं ख़त्म होता है।"
+
+msgid "The next heir"
+msgstr "अगला वारिस"
 
 msgid "The next heir inherits a tenth more of everything."
 msgstr "अगले वारिस को विरासत में हर चीज़ का दसवाँ हिस्सा ज़्यादा मिलता है।"
 
 msgid "The next heir inherits a tenth more."
 msgstr "अगले वारिस को विरासत में दसवाँ हिस्सा ज़्यादा मिलता है।"
+
+msgid "The next one"
+msgstr "अगला"
+
+msgid "The office's level. Every level brings another borrower, until the town is full, and bigger loans."
+msgstr "दफ़्तर का स्तर। हर स्तर एक और क़र्ज़दार लाता है, जब तक क़स्बा भर न जाए, और क़र्ज़ भी बड़े होते हैं।"
 
 msgid "The old bandit gang is long gone after a war with its own children. The guilds that descend from it run Flatland and pick who sits in the embassy."
 msgstr "डाकुओं का पुराना गिरोह अपने ही बच्चों से जंग के बाद कब का मिट चुका है। उससे निकली गिल्डें फ़्लैटलैंड चलाती हैं और चुनती हैं कि दूतावास में कौन बैठेगा।"
@@ -2155,14 +4790,14 @@ msgstr "जो आपके बाद आएगा उसकी अपनी र
 msgid "The only heist by the original Beer Balls: fat men in Tolerideme after beer money, caught on the spot."
 msgstr "असली बीयर बॉल्स की इकलौती डकैती: टॉलरिडीम में बीयर के पैसों के पीछे मोटे आदमी, मौक़े पर ही पकड़े गए।"
 
-msgid "The other lender"
-msgstr "दूसरा साहूकार"
-
 msgid "The other lender buys a late loan"
 msgstr "दूसरा साहूकार देर वाला एक क़र्ज़ ख़रीदता है"
 
 msgid "The palace still has a bench free. Merchants on it hear things a year early."
 msgstr "महल में अब भी एक बेंच ख़ाली है। उस पर बैठने वाले व्यापारी बातें एक साल पहले सुन लेते हैं।"
+
+msgid "The palace. Somebody always knows which drawer the paper is in."
+msgstr "महल। किसी न किसी को हमेशा पता होता है कि काग़ज़ किस दराज़ में है।"
 
 msgid "The peak as Pussy Power, with dog tags and an insignia on the right arm."
 msgstr "पुसी पावर के रूप में चरम, डॉग-टैग और दाहिनी बाँह पर बिल्ले के साथ।"
@@ -2172,6 +4807,12 @@ msgstr "फ़ैरो की बात अटल है। एक फ़रम
 
 msgid "The pharaoh's word: some of your loans never existed."
 msgstr "फ़ैरो का कहना है: आपके कुछ क़र्ज़ कभी थे ही नहीं।"
+
+msgid "The pie adds up"
+msgstr "पाई का हिसाब सही बैठता है"
+
+msgid "The portrait is free. It takes three months, the sitter mustn't move, and the painter needs the good chair."
+msgstr "तस्वीर मुफ़्त है। तीन महीने लगते हैं, बैठने वाला हिल नहीं सकता, और चित्रकार को अच्छी वाली कुर्सी चाहिए।"
 
 msgid "The present day"
 msgstr "आज का दिन"
@@ -2188,11 +4829,23 @@ msgstr "जब तक कोई नए रोलर के पैसे न द�
 msgid "The Prosperity Treaty. Forway is founded, with embassies, adventurers and one currency."
 msgstr "समृद्धि संधि। फ़ॉरवे की स्थापना होती है, दूतावासों, साहसियों और एक मुद्रा के साथ।"
 
+msgid "The quest brought too little. They paid a part, rest a few days, and go again for the remainder."
+msgstr "मिशन से कम पैसा आया। कुछ हिस्सा चुका दिया, अब कुछ दिन आराम, फिर बाक़ी के लिए दोबारा रवानगी।"
+
+msgid "The quest is over, and they're walking home to your office."
+msgstr "मिशन पूरा हुआ, और वे पैदल आपके दफ़्तर लौट रहे हैं।"
+
+msgid "The quest they took at the embassy, near {town}."
+msgstr "दूतावास से लिया मिशन, {town} के पास।"
+
 msgid "The question of the year lands in the book"
 msgstr "साल का सवाल बही में आता है"
 
 msgid "The quickest money of any backer."
 msgstr "सभी समर्थकों में सबसे तेज़ पैसा।"
+
+msgid "The region is so angry that it signs for your exile at the next yearly gathering."
+msgstr "इलाक़ा इतना नाराज़ है कि अगली सालाना सभा में आपके देश-निकाले पर दस्तख़त करेगा।"
 
 msgid "The research pays off. Some of their members are far older than they should be."
 msgstr "शोध रंग लाता है। उनके कुछ सदस्य जितने होने चाहिए उससे कहीं ज़्यादा बूढ़े हैं।"
@@ -2200,17 +4853,47 @@ msgstr "शोध रंग लाता है। उनके कुछ सद
 msgid "The richest people in Forway, slow to act and extremely precise. Flatland's bandit guilds fold into them."
 msgstr "फ़ॉरवे के सबसे अमीर लोग, चलने में धीमे और बेहद सटीक। फ़्लैटलैंड की डाकू गिल्डें उनमें मिल जाती हैं।"
 
+msgid "The right desk"
+msgstr "सही मेज़"
+
 msgid "The road is mud"
 msgstr "सड़क कीचड़ है"
 
+msgid "The sand likes you. The sand has poor taste."
+msgstr "रेत को आप पसंद हैं। रेत की पसंद ख़राब है।"
+
 msgid "The shop is boarded up. The whole street saw it."
 msgstr "दुकान तख़्तों से बंद है। पूरी गली ने देखा।"
+
+msgid "The shop is empty. Somebody else may open here."
+msgstr "दुकान ख़ाली है। यहाँ कोई और खोल सकता है।"
+
+msgid "The steward chose"
+msgstr "कारिंदे की पसंद"
 
 msgid "The steward decides for you"
 msgstr "कारिंदा आपके लिए फ़ैसले लेता है"
 
 msgid "The steward holds this council in {n} s."
 msgstr "कारिंदा {n} से में यह परिषद कर लेगा।"
+
+msgid "The steward lends, collects and answers for you, and keeps a fifth of what it earns."
+msgstr "कारिंदा आपके लिए क़र्ज़ देता, वसूलता और जवाब देता है, और कमाई का पाँचवाँ हिस्सा रखता है।"
+
+msgid "The steward picks the terms here by their own nature. Pick others yourself, and yours stay."
+msgstr "यहाँ की शर्तें कारिंदा अपने स्वभाव से चुनता है। आप ख़ुद दूसरी चुनें, तो आपकी रहती हैं।"
+
+msgid "The steward's fifth"
+msgstr "कारिंदे का पाँचवाँ"
+
+msgid "The story runs from {from} to {to}."
+msgstr "कहानी {from} से {to} तक चलती है।"
+
+msgid "The terms here are yours, and the steward leaves them alone. If they go against the steward's nature, it costs you trust."
+msgstr "यहाँ की शर्तें आपकी हैं, और कारिंदा उन्हें नहीं छेड़ता। अगर वे उसके स्वभाव के ख़िलाफ़ हैं, तो भरोसा घटता है।"
+
+msgid "The terms they choose where you haven't chosen any. Before a town or Forway has had enough, they go back to fair."
+msgstr "जहाँ आपने नहीं चुनीं, वहाँ वे यही शर्तें चुनते हैं। क़स्बे या फ़ॉरवे का सब्र टूटने से पहले वे नेक शर्तों पर लौट आते हैं।"
 
 msgid "The three sisters come to Tolerideme and turn it into farmland over the next sixty years."
 msgstr "तीन बहनें टॉलरिडीम आती हैं और अगले साठ सालों में उसे खेती की ज़मीन बना देती हैं।"
@@ -2227,8 +4910,14 @@ msgstr "पेड़ आपके दो क़र्ज़दारों क�
 msgid "The triangle way"
 msgstr "ट्राइएंगल का तरीक़ा"
 
+msgid "The truce"
+msgstr "सुलह"
+
 msgid "The trusted house"
 msgstr "भरोसेमंद घराना"
+
+msgid "The uprising"
+msgstr "बग़ावत"
 
 msgid "The uprising fails. A desert nobody can cross starves the people holding it first, and Gandew and Forway take the towers back one by one."
 msgstr "बग़ावत नाकाम होती है। जिस रेगिस्तान को कोई पार नहीं कर सकता, वह सबसे पहले अपने क़ब्ज़ेदारों को भूखा मारता है, और गैंड्यू और फ़ॉरवे एक-एक करके मीनारें वापस ले लेते हैं।"
@@ -2245,6 +4934,9 @@ msgstr "बग़ावत। टॉलरिडीम को अपना फ�
 msgid "The villages became a kingdom through the treaty, as an exchange of favors. Leaders and governor keep each other in check, and Deltacross votes by the back door."
 msgstr "संधि के ज़रिए, एहसानों के लेन-देन में, ये गाँव एक राज्य बन गए। मुखिया और गवर्नर एक-दूसरे को क़ाबू में रखते हैं, और डेल्टाक्रॉस पिछले दरवाज़े से वोट देता है।"
 
+msgid "The villages of the region follow the nearest city that has a steward. You can take any of them back."
+msgstr "इलाक़े के गाँव कारिंदे वाले सबसे नज़दीकी शहर के साथ चलते हैं। आप उनमें से किसी को भी वापस ले सकते हैं।"
+
 msgid "The Walking Heart stone, then every road between Forway and Sanbi."
 msgstr "वॉकिंग हार्ट पत्थर, फिर फ़ॉरवे और सनबी के बीच की हर सड़क।"
 
@@ -2257,8 +4949,14 @@ msgstr "नक़्शे का पूरा दक्षिण, सनडे�
 msgid "The wilds between Forway and Sanbi and the Lishin Ruins. The present den is not the first."
 msgstr "फ़ॉरवे और सनबी के बीच का जंगली इलाक़ा और लिशिन खंडहर। आज का अड्डा पहला नहीं है।"
 
+msgid "The world"
+msgstr "दुनिया"
+
 msgid "The world is as it was. Only the book is different."
 msgstr "दुनिया वैसी ही है। बस बही अलग है।"
+
+msgid "The year"
+msgstr "साल"
 
 msgid "The {nth} head of {house} took the chair, with {backer} behind the house."
 msgstr "{house} का मुखिया नं. {n} कुर्सी पर बैठा। घराने के पीछे: {backer}।"
@@ -2269,17 +4967,35 @@ msgstr "उनके सबसे अच्छे साल। जो भी ख
 msgid "Their best years: Flatland, Sundeath and the roads into Forway."
 msgstr "उनके सबसे अच्छे साल: फ़्लैटलैंड, सनडेथ और फ़ॉरवे जाने वाली सड़कें।"
 
+msgid "Their cut"
+msgstr "समर्थक हिस्सा"
+
 msgid "Their grandchildren join the embassy, so the protection fades each generation."
 msgstr "उनके नाती-पोते दूतावास में भर्ती हो जाते हैं, इसलिए यह हिफ़ाज़त हर पीढ़ी के साथ घटती है।"
 
 msgid "Their insignia goes up on TOP WANTED and never comes down."
 msgstr "उनका बिल्ला “सबसे ज़्यादा वांछित” पर चढ़ता है और कभी नहीं उतरता।"
 
+msgid "Their names are still on the way. Try again in a moment."
+msgstr "उनके नाम अभी रास्ते में हैं। थोड़ी देर में फिर कोशिश करें।"
+
+msgid "Their pay: this share of the profit of every town they run. What you collect yourself has no share in it."
+msgstr "उनका मेहनताना: उनके सँभाले हर क़स्बे के मुनाफ़े का इतना हिस्सा। जो आप ख़ुद वसूलते हैं उसमें उनका हिस्सा नहीं।"
+
 msgid "Their peak: friends in every embassy, and officials in Forway's own ranks."
 msgstr "उनका चरम: हर दूतावास में दोस्त, और ख़ुद फ़ॉरवे की क़तारों में अफ़सर।"
 
+msgid "Theirs for"
+msgstr "अभी दूसरे की"
+
 msgid "Then it was time for a council, so the clock stopped and waited for you."
 msgstr "फिर परिषद का वक़्त हो गया, इसलिए घड़ी रुक गई और आपका इंतज़ार करने लगी।"
+
+msgid "Then their family"
+msgstr "फिर उनका परिवार"
+
+msgid "There and back"
+msgstr "आना-जाना"
 
 msgid "There is an office of yours in every region, and a clean page with your name on it in every embassy. Everyone owes you something. Nobody has noticed that it's everyone."
 msgstr "हर इलाक़े में आपका एक दफ़्तर है, और हर दूतावास में आपके नाम का एक साफ़ पन्ना। हर कोई आपका कुछ न कुछ क़र्ज़दार है। किसी ने ध्यान नहीं दिया कि सचमुच हर कोई है।"
@@ -2290,11 +5006,23 @@ msgstr "पैसा काफ़ी नहीं है। बाक़ी क�
 msgid "There isn't enough. You already owe from last time, so this ends the house."
 msgstr "पैसा काफ़ी नहीं है। आप पर पिछली बार का भी बकाया है, इसलिए इससे घराना ख़त्म हो जाएगा।"
 
+msgid "There's a Pearl missing. I know where you live."
+msgstr "एक पर्ल कम है। मुझे पता है आप कहाँ रहते हैं।"
+
+msgid "There's pie. The pie is on the bill."
+msgstr "पाई है। पाई बिल में है।"
+
 msgid "These would have you, going by your name in {year}."
 msgstr "{year} में आपके नाम को देखते हुए, ये लोग आपके साथ आने को तैयार हैं।"
 
 msgid "They act out of Forway, with Flatland's bandit guilds folded under them. 4 leaders and 15+ Sorenos."
 msgstr "वे फ़ॉरवे से काम करते हैं, और फ़्लैटलैंड की डाकू गिल्डें उनके नीचे हैं। 4 मुखिया और 15+ सोरेनो।"
+
+msgid "They belong to this faction, and what you do to one, the other hears about."
+msgstr "वे इस गुट के हैं, और एक के साथ जो करें, दूसरा सुन लेता है।"
+
+msgid "They bet on everything, and nobody pays"
+msgstr "हर बात पर शर्त, और पैसे कोई नहीं देता"
 
 msgid "They buy Flatland's bandit guilds instead of fighting them."
 msgstr "वे फ़्लैटलैंड की डाकू गिल्डों से लड़ने के बजाय उन्हें ख़रीद लेते हैं।"
@@ -2308,11 +5036,32 @@ msgstr "वे ऐसे एहसान वसूलते हैं जिन�
 msgid "They can't pay for another month."
 msgstr "वे एक और महीने का पैसा नहीं दे सकते।"
 
+msgid "They can't stand each other's ways."
+msgstr "दोनों को एक-दूसरे के तौर-तरीक़े बर्दाश्त नहीं।"
+
 msgid "They clear rival bandits and collect at once, across the widest area of any faction."
 msgstr "वे प्रतिद्वंद्वी डाकुओं का सफ़ाया करते हैं और फ़ौरन वसूलते हैं, हर गुट से ज़्यादा बड़े इलाक़े में।"
 
+msgid "They didn't pay on the day. What they owe keeps growing for a while, and in the end they leave town with it."
+msgstr "तय दिन पर नहीं चुकाया। बकाया कुछ समय और बढ़ता है, और आख़िर में वे उसे लेकर क़स्बा छोड़ देते हैं।"
+
 msgid "They distrust outsiders. Every office you open off the island costs much more."
 msgstr "वे बाहर वालों पर भरोसा नहीं करते। टापू से बाहर खोला हर दफ़्तर कहीं महँगा पड़ता है।"
+
+msgid "They do things against you as often as they can."
+msgstr "जब भी मौक़ा मिले, आपके ख़िलाफ़ कुछ करते हैं।"
+
+msgid "They do things for you, and pay the full price for your late loans."
+msgstr "आपके लिए काम आते हैं, और आपके देर वाले क़र्ज़ की पूरी क़ीमत देते हैं।"
+
+msgid "They don't say how they lend. They back any name."
+msgstr "वे नहीं बताते कि क़र्ज़ कैसे देते हैं। वे हर नाम का समर्थन करते हैं।"
+
+msgid "They find out"
+msgstr "उन्हें पता चले"
+
+msgid "They found out who sent it."
+msgstr "उन्हें पता चल गया कि किसने भेजी।"
 
 msgid "They have a quest, a map, and no money for rope. They offer you a part of whatever is at the end of it."
 msgstr "उनके पास एक मिशन है, एक नक़्शा है, और रस्सी के पैसे नहीं हैं। आख़िर में जो भी मिले, उसमें से वे आपको हिस्सा देने को तैयार हैं।"
@@ -2329,8 +5078,23 @@ msgstr "एंडलेसफ़ॉग, टेस्टीलीफ़ और �
 msgid "They leave Forway for good, or so everyone thinks."
 msgstr "वे फ़ॉरवे हमेशा के लिए छोड़ देते हैं, या कम से कम सब यही सोचते हैं।"
 
+msgid "They leave the offices as they are."
+msgstr "वे दफ़्तरों को जैसे हैं वैसे छोड़ते हैं।"
+
+msgid "They leave you alone, and watch."
+msgstr "आपको छेड़ते नहीं, बस देखते हैं।"
+
+msgid "They lend at Forway's own rate, and they back almost any name."
+msgstr "वे फ़ॉरवे की अपनी दर पर क़र्ज़ देते हैं, और लगभग हर नाम का समर्थन करते हैं।"
+
+msgid "They lend on fair terms, and they back houses with a fair name."
+msgstr "वे नेक शर्तों पर क़र्ज़ देते हैं, और नेक नाम वाले घरानों का समर्थन करते हैं।"
+
 msgid "They punish innocent people too, and that ire is yours."
 msgstr "वे बेगुनाहों को भी सज़ा देते हैं, और वह ग़ुस्सा आपके हिस्से आता है।"
+
+msgid "They queue politely. The question is always about the small letters. Then they go to the back of the queue."
+msgstr "वे तमीज़ से क़तार लगाते हैं। सवाल हमेशा बारीक अक्षरों के बारे में होता है। फिर वे क़तार के पीछे चले जाते हैं।"
 
 msgid "They reach Sundeath, where guilty until proven innocent is already the law, and find half a city that agrees with them."
 msgstr "वे सनडेथ पहुँचते हैं, जहाँ “बेगुनाह साबित होने तक दोषी” पहले से क़ानून है, और उन्हें आधा शहर अपने से सहमत मिलता है।"
@@ -2338,11 +5102,26 @@ msgstr "वे सनडेथ पहुँचते हैं, जहाँ “
 msgid "They register as an ordinary guild and stop being a faction."
 msgstr "वे एक आम गिल्ड के रूप में दर्ज होती हैं और गुट होना छोड़ देती हैं।"
 
+msgid "They remember a gift. It fades in a few years."
+msgstr "तोहफ़ा उन्हें याद रहता है। कुछ सालों में याद धुँधला जाती है।"
+
+msgid "They remember this one for twenty years."
+msgstr "यह बात वे बीस साल याद रखते हैं।"
+
+msgid "They rise and fall with the years by themselves. Push one down to nothing, and they're gone for good."
+msgstr "सालों के साथ वे अपने-आप चढ़ते-उतरते हैं। किसी को शून्य तक गिरा दें, तो वह हमेशा के लिए गया।"
+
 msgid "They sent a battalion"
 msgstr "उन्होंने एक बटालियन भेजी"
 
 msgid "They set the rate, and they can read your book too."
 msgstr "दर वे तय करते हैं, और वे आपकी बही भी पढ़ सकते हैं।"
+
+msgid "They stand behind you, or beside whoever does."
+msgstr "वे आपके पीछे खड़े हैं, या आपके समर्थक के बग़ल में।"
+
+msgid "They stand stronger where they already are."
+msgstr "वे जहाँ पहले से हैं, वहाँ और मज़बूत होते हैं।"
 
 msgid "They stop hiding. What they did in the dark they now do through contracts, and TOP WANTED quietly loses their insignia."
 msgstr "वे छिपना छोड़ देते हैं। जो अँधेरे में करते थे अब अनुबंधों से करते हैं, और “सबसे ज़्यादा वांछित” से उनका बिल्ला चुपचाप ग़ायब हो जाता है।"
@@ -2353,14 +5132,50 @@ msgstr "वे हर वसूली में हिस्सा लेते 
 msgid "They take over the villages on the island too, mostly by being the only ones who answer the door."
 msgstr "वे टापू के गाँव भी अपने हाथ में ले लेते हैं, ज़्यादातर इसलिए कि दरवाज़ा खटखटाने पर बस वही खोलते हैं।"
 
+msgid "They think alike."
+msgstr "दोनों की सोच मिलती है।"
+
+msgid "They told me to be angry with you. So I'm angry with you!"
+msgstr "उन्होंने कहा आपसे नाराज़ हो जाऊँ। तो मैं आपसे नाराज़ हूँ!"
+
+msgid "They trade gifts, and keep count"
+msgstr "तोहफ़े देते-लेते हैं, और गिनती रखते हैं"
+
+msgid "They want a bigger share of what they bring in. No answer by the next council means no."
+msgstr "वे अपनी लाई कमाई में बड़ा हिस्सा चाहते हैं। अगली परिषद तक जवाब न मिला, तो मतलब नहीं।"
+
+msgid "They were living there with a new face. If you don't decide, they pay what they have."
+msgstr "वे वहाँ नए चेहरे के साथ रह रहे थे। आप फ़ैसला न करें, तो जितना पास है उतना चुकाते हैं।"
+
+msgid "They worry together"
+msgstr "दोनों साथ चिंता करते हैं"
+
+msgid "They write to each other about the weather"
+msgstr "दोनों मौसम पर चिट्ठियाँ लिखते हैं"
+
 msgid "They wrote a song about you"
 msgstr "उन्होंने आप पर एक गाना लिखा"
+
+msgid "They'd hate this"
+msgstr "इससे चिढ़ जाएँगे"
+
+msgid "They'd laugh"
+msgstr "हँस देंगे"
 
 msgid "They'd never borrow from anyone your backer knows."
 msgstr "आपके समर्थक जिसे भी जानते हैं, उससे वे कभी क़र्ज़ नहीं लेंगे।"
 
+msgid "They'll remember it for a while."
+msgstr "वे इसे कुछ समय याद रखेंगे।"
+
+msgid "They're checked from the top, and the first that fits is the one."
+msgstr "इन्हें ऊपर से जाँचा जाता है, और जो पहला ठीक बैठे वही होता है।"
+
 msgid "They're ignored and have no money. Everything has to come from your own pocket."
 msgstr "उन पर कोई ध्यान नहीं देता और उनके पास पैसा नहीं। सब कुछ आपकी अपनी जेब से आना है।"
+
+msgid "They're loan sharks, and they back houses with a shark's name."
+msgstr "वे सूदख़ोर हैं, और सूदख़ोर नाम वाले घरानों का समर्थन करते हैं।"
 
 msgid "They're on Forway's kill-on-sight list, so helping them raises your Forway bill."
 msgstr "वे फ़ॉरवे की “देखते ही मार दो” सूची में हैं, इसलिए उनकी मदद करने से आपका फ़ॉरवे का बिल बढ़ता है।"
@@ -2371,20 +5186,68 @@ msgstr "वे आपके ख़िलाफ़ हो गई हैं। ब
 msgid "They've written it down, in three copies, with a very good argument on page two."
 msgstr "उन्होंने इसे लिखकर दिया है, तीन प्रतियों में, और दूसरे पन्ने पर एक बहुत अच्छी दलील है।"
 
+msgid "Thieves could take from"
+msgstr "चोरों की पहुँच में"
+
+msgid "Thieves found the chest: {money} gone. What's stored with Forway is still there."
+msgstr "चोरों को संदूक़ मिल गया: {money} गए। फ़ॉरवे के पास जमा पैसा अब भी वहीं है।"
+
+msgid "Thieves only find what's in the house. But Forway helps itself when you owe it, and the courts know what you have."
+msgstr "चोरों को वही मिलता है जो घर में है। पर आप पर फ़ॉरवे का बकाया हो तो वह ख़ुद ले लेता है, और दरबार जानते हैं कि आपके पास कितना है।"
+
 msgid "Things snowball"
 msgstr "बर्फ़ का गोला लुढ़कता है"
+
+msgid "This costs nothing and brings nothing."
+msgstr "इसमें न कुछ जाता है, न कुछ आता है।"
 
 msgid "This is final, but every save you made is still there."
 msgstr "यह आख़िरी अंत है, पर आपने जो भी सहेजा था वह अब भी मौजूद है।"
 
+msgid "This is going to be so much fun. For me."
+msgstr "इसमें बड़ा मज़ा आएगा। मुझे।"
+
+msgid "This many of your loans are gone, and what was lent is gone with them."
+msgstr "आपके इतने क़र्ज़ गए, और दिया हुआ पैसा भी उनके साथ गया।"
+
+msgid "This many shops that owed you are boarded up, and the money is gone."
+msgstr "आपकी क़र्ज़दार इतनी दुकानें तख़्तों से बंद हैं, और पैसा गया।"
+
+msgid "This much of every collection goes to the backer."
+msgstr "हर वसूली का इतना हिस्सा समर्थक को जाता है।"
+
+msgid "This much was there since the last council. It goes to the heir whole, not shared like the rest."
+msgstr "इतना पैसा पिछली परिषद से वहाँ है। यह वारिस को पूरा मिलता है, बाक़ी की तरह बँटता नहीं।"
+
+msgid "This region never signs for your exile, however angry it is."
+msgstr "यह इलाक़ा कितना भी नाराज़ हो, आपके देश-निकाले पर कभी दस्तख़त नहीं करता।"
+
 msgid "This save can't be opened"
 msgstr "यह सहेजा खेल नहीं खुल सकता"
+
+msgid "This year so far"
+msgstr "इस साल अब तक"
+
+msgid "Those before"
+msgstr "जो पहले थे"
 
 msgid "Threaten a family once and they turn on you for the rest of that generation."
 msgstr "किसी परिवार को एक बार भी धमकाया, तो बाक़ी पूरी पीढ़ी वे आपके ख़िलाफ़ हो जाती हैं।"
 
+msgid "Three floods, two fires and one battalion. The shop opened on time."
+msgstr "तीन बाढ़, दो आग और एक बटालियन। दुकान वक़्त पर खुली।"
+
 msgid "Three guilds have controlled Triangle City since the Greed Period. Forway gave up some of its power there to avoid a massacre."
 msgstr "लालच के दौर से तीन गिल्डें ट्राइएंगल सिटी पर क़ाबिज़ हैं। क़त्लेआम टालने के लिए फ़ॉरवे ने वहाँ अपनी कुछ ताक़त छोड़ दी।"
+
+msgid "Three have signed, and people are furious. The gathering brings the fourth."
+msgstr "तीन दस्तख़त हो चुके, और लोग आगबबूला हैं। चौथा सभा में आता है।"
+
+msgid "Three have signed, but nobody is angry now, so the gathering takes one back."
+msgstr "तीन दस्तख़त हो चुके, पर अभी कोई नाराज़ नहीं, इसलिए सभा एक वापस लेती है।"
+
+msgid "Three hundred wingas"
+msgstr "तीन सौ विंगा"
 
 msgid "Three nari stone caches robbed, worth tens of Sapphires. One thief bleeds on the floor and is identified."
 msgstr "नरी पत्थरों के तीन ज़ख़ीरे लूटे गए, क़ीमत दसियों सफ़ायर। एक चोर का ख़ून फ़र्श पर गिरता है और उसकी पहचान हो जाती है।"
@@ -2404,6 +5267,12 @@ msgstr "{time} बीते, और घराने ने {money} कमाए�
 msgid "{title}: {text}"
 msgstr "{title}: {text}"
 
+msgid "To Forway"
+msgstr "फ़ॉरवे को"
+
+msgid "Today"
+msgstr "आज"
+
 msgid "Tolerideme farm villages"
 msgstr "टॉलरिडीम के खेतिहर गाँव"
 
@@ -2416,11 +5285,26 @@ msgstr "टॉलरिडीम के शराब बनाने वाल�
 msgid "Tolerideme's new farms push into the trees. A guild forms to kill the Wood People that fight back, and it is good at it."
 msgstr "टॉलरिडीम के नए खेत पेड़ों के बीच घुसते हैं। पलटकर लड़ने वाले वुड पीपल को मारने के लिए एक गिल्ड बनती है, और वह इसमें माहिर है।"
 
+msgid "Too angry"
+msgstr "बहुत नाराज़"
+
+msgid "Took the last tower of the Sand Toll back, and lit its fire again."
+msgstr "सैंड टोल की आख़िरी मीनार वापस ली, और उसकी आग फिर जलाई।"
+
+msgid "Toshiro"
+msgstr "तोशिरो"
+
 msgid "Town"
 msgstr "क़स्बा"
 
+msgid "Towns"
+msgstr "क़स्बे"
+
 msgid "Towns are 10% quicker to borrow this year."
 msgstr "इस साल क़स्बे 10% जल्दी क़र्ज़ लेते हैं।"
+
+msgid "Towns closed"
+msgstr "बंद हुए क़स्बे"
 
 msgid "Towns doing well"
 msgstr "अच्छे हाल वाले क़स्बे"
@@ -2437,20 +5321,38 @@ msgstr "क़स्बे वफ़ादार होते हैं। च�
 msgid "Towns grow very loyal."
 msgstr "क़स्बे बहुत वफ़ादार होते हैं।"
 
+msgid "Towns opened"
+msgstr "क़स्बे खुले"
+
 msgid "Towns sink into debt 15% slower."
 msgstr "क़स्बे 15% धीमे क़र्ज़ में डूबते हैं।"
+
+msgid "Towns that do well: {have} of {want}."
+msgstr "ख़ुशहाल क़स्बे: {want} में से {have}।"
 
 msgid "Towns that hear them trust you, and your ire drops fast."
 msgstr "जो क़स्बे उन्हें सुनते हैं वे आप पर भरोसा करते हैं, और आप पर ग़ुस्सा तेज़ी से घटता है।"
 
+msgid "Towns they run"
+msgstr "सँभाले क़स्बे"
+
 msgid "{town} owed half of what it earns. Forway sent a battalion, and your office there is gone."
 msgstr "{town} पर अपनी कमाई के आधे जितना क़र्ज़ हो गया। फ़ॉरवे ने एक बटालियन भेजी, और वहाँ का आपका दफ़्तर ख़त्म।"
+
+msgid "{trade}, aged {n}"
+msgstr "{trade}, उम्र {n}"
 
 msgid "Traditions"
 msgstr "परंपराएँ"
 
+msgid "Training"
+msgstr "प्रशिक्षण"
+
 msgid "Translated by AI from Deovandski's original English."
 msgstr "Deovandski की मूल अंग्रेज़ी से AI ने अनुवाद किया।"
+
+msgid "Travelling merchant"
+msgstr "फेरी वाला व्यापारी"
 
 msgid "Triangle City's underbelly. 3 Trianglers and 30+ Lovers."
 msgstr "ट्राइएंगल सिटी की अँधेरी दुनिया। 3 ट्राइएंगलर्स और 30+ लवर्स।"
@@ -2458,20 +5360,86 @@ msgstr "ट्राइएंगल सिटी की अँधेरी द�
 msgid "Tried to stay out of the treaty, and kept its own ruler and its presumption of guilt. Trades at home price in both the Freeish and Gandew regions."
 msgstr "इसने संधि से बाहर रहने की कोशिश की, और अपना शासक और “पहले से दोषी” मानने का क़ायदा बनाए रखा। फ़्रीइश और गैंड्यू, दोनों इलाक़ों में घर के दाम पर व्यापार करता है।"
 
+msgid "Trouble"
+msgstr "मुसीबत"
+
+msgid "{trouble} was on the way to your office in {town}. The clerk pointed the other way."
+msgstr "{trouble}: मंज़िल {town} में आपका दफ़्तर थी। मुंशी ने दूसरी तरफ़ इशारा कर दिया।"
+
+msgid "{trouble}, at your office in {town}. {rival} sends regards."
+msgstr "{trouble}, {town} में आपके दफ़्तर पर। {rival} की ओर से सलाम।"
+
+msgid "{trouble}, back on the doorstep of {rival}. With a bow on it."
+msgstr "{trouble}, वापस {rival} की चौखट पर। ऊपर से फ़ीता बाँधकर।"
+
+msgid "{trouble}, on the way to {rival}. You have no idea how that happened."
+msgstr "{trouble}, {rival} के रास्ते पर। आपको कोई अंदाज़ा नहीं कि यह कैसे हुआ।"
+
+msgid "Truce"
+msgstr "सुलह"
+
 msgid "Trust"
 msgstr "भरोसा"
+
+msgid "Trust and debt"
+msgstr "भरोसा और क़र्ज़"
+
+msgid "Trust grows"
+msgstr "भरोसा बढ़ता है"
+
+msgid "Trust moves a little every year, toward what all of these add up to."
+msgstr "भरोसा हर साल थोड़ा खिसकता है, इन सबके जोड़ की ओर।"
+
+msgid "Trusts easily"
+msgstr "जल्दी भरोसा"
+
+msgid "Trusts you"
+msgstr "आप पर भरोसा"
+
+msgid "Turn them away"
+msgstr "मना करें"
 
 msgid "Two gates"
 msgstr "दो फाटक"
 
+msgid "Two hundred years behind the same desk. The desk gave up first."
+msgstr "दो सौ साल एक ही मेज़ के पीछे। हार पहले मेज़ ने मानी।"
+
 msgid "Two pearls, please"
 msgstr "दो पर्ल, मेहरबानी करके"
 
-msgid "up to {n}"
-msgstr "{n} तक"
+msgid "Two sides"
+msgstr "दो पक्ष"
+
+msgid "Ubirajara"
+msgstr "उबिराजारा"
+
+msgid "Unfriendly"
+msgstr "नाख़ुश"
+
+msgid "Until {date}."
+msgstr "{date} तक।"
+
+msgid "Up before the sun. Less of your money is lost."
+msgstr "सूरज से पहले उठना। आपका कम पैसा डूबता है।"
 
 msgid "Use the quiet"
 msgstr "शांति का फ़ायदा उठाएँ"
+
+msgid "{value} elsewhere"
+msgstr "बाक़ी जगह {value}"
+
+msgid "{value} in {place}"
+msgstr "{place} में {value}"
+
+msgid "{value} on the coast"
+msgstr "तट पर {value}"
+
+msgid "{value} on their ground"
+msgstr "उनके इलाक़े में {value}"
+
+msgid "vengeful"
+msgstr "बदले वाला"
 
 msgid "Version {version}. The world comes from HusbandOutWorld and Vraki Atlas."
 msgstr "संस्करण {version}। यह दुनिया HusbandOutWorld और Vraki Atlas से आती है।"
@@ -2479,44 +5447,245 @@ msgstr "संस्करण {version}। यह दुनिया HusbandOutW
 msgid "Vigilantes across the whole south. Guilty until proven innocent."
 msgstr "पूरे दक्षिण में अपने हाथ से इंसाफ़ करने वाले। बेगुनाह साबित होने तक दोषी।"
 
+msgid "Vikram"
+msgstr "विक्रम"
+
+msgid "Village"
+msgstr "गाँव"
+
+msgid "Village Checker"
+msgstr "गाँव की जाँच"
+
 msgid "Village in the {region}"
 msgstr "{region} में गाँव"
+
+msgid "Village leaders are voted in, and so is the governor. Every office you have there makes the votes cheaper."
+msgstr "गाँव के मुखिया वोट से चुने जाते हैं, और गवर्नर भी। वहाँ आपका हर दफ़्तर वोट सस्ते करता है।"
 
 msgid "Villagers who keep bartering."
 msgstr "गाँव वाले जो अब भी चीज़ों की अदला-बदली करते हैं।"
 
+msgid "Waits"
+msgstr "इंतज़ार"
+
 msgid "Walk around it"
 msgstr "घूमकर निकल जाएँ"
+
+msgid "Walked into Bahyum Castle in its Furious year, walked back out, and never went near it again."
+msgstr "बाह्युम क़िले में उसके आगबबूला साल में क़दम रखा, सही-सलामत बाहर क़दम रखा, और फिर कभी उसके पास जाने का नाम नहीं लिया।"
+
+msgid "Walked the desert road for almost 200 years, and saw the open hunting of Wozefaries end."
+msgstr "क़रीब 200 साल रेगिस्तानी रास्ते पर, और वोज़फ़ेरीज़ के खुले शिकार का अंत अपनी आँखों से देखा।"
+
+msgid "Walter"
+msgstr "वॉल्टर"
 
 msgid "War chest"
 msgstr "जंग का ख़ज़ाना"
 
+msgid "warm"
+msgstr "मिलनसार"
+
+msgid "Wary"
+msgstr "चौकन्ना"
+
+msgid "Was paid for two years to look for the Black Sapphires. Found nothing, or so the report says."
+msgstr "ब्लैक सफ़ायर्स को ढूँढने के लिए दो साल की पगार ली। कुछ नहीं मिला, रिपोर्ट तो यही कहती है।"
+
+msgid "Was there when Broken Tip was flattened, and told it in every tavern. The party got bigger each time."
+msgstr "ब्रोकन टिप के मिट्टी में मिलते वक़्त मौजूदगी, और हर शराबख़ाने में उसका क़िस्सा। दल हर बार बड़ा होता गया।"
+
 msgid "Wasn't us"
 msgstr "हम नहीं थे"
+
+msgid "Waste manager"
+msgstr "कचरा प्रबंधक"
+
+msgid "Watch out"
+msgstr "सावधान"
 
 msgid "We know things"
 msgstr "हमें सब पता है"
 
+msgid "We'll speak again in fifty years. Eat well."
+msgstr "हम पचास साल बाद फिर बात करेंगे। अच्छे से खाइए।"
+
+msgid "Went after the head of the Wood People, and got closer than anybody."
+msgstr "वुड पीपल के सरगना का पीछा किया, और किसी से भी ज़्यादा क़रीब तक।"
+
+msgid "What a clerk costs, and what they keep for themselves."
+msgstr "एक मुंशी कितने का पड़ता है, और अपने लिए कितना रखता है।"
+
+msgid "What a gift to calm everybody costs at the council."
+msgstr "परिषद में सबको शांत करने वाले तोहफ़े का ख़र्च।"
+
+msgid "What a name does"
+msgstr "नाम क्या करता है"
+
+msgid "What adventurers still have of your own money."
+msgstr "आपका अपना कितना पैसा अब भी साहसियों के पास है।"
+
+msgid "What an heir gets"
+msgstr "वारिस को क्या मिलता है"
+
+msgid "What became of the late ones, and how often you knocked."
+msgstr "देर वालों का क्या हुआ, और आपने कितनी बार दस्तक दी।"
+
+msgid "What came in"
+msgstr "क्या-क्या आया"
+
 msgid "What did the family learn?"
 msgstr "परिवार ने क्या सीखा?"
+
+msgid "What each region earned for the house."
+msgstr "हर इलाक़े ने घराने के लिए कितना कमाया।"
+
+msgid "What Forway got: its bills, and gifts to keep it friendly."
+msgstr "फ़ॉरवे को क्या मिला: उसके बिल, और दोस्ती बनाए रखने के तोहफ़े।"
+
+msgid "What Forway pays you every month for storing with it."
+msgstr "जमा रखने के लिए फ़ॉरवे आपको हर महीने क्या देता है।"
+
+msgid "What friends say"
+msgstr "दोस्तों की राय"
+
+msgid "What ire does"
+msgstr "ग़ुस्सा क्या करता है"
+
+msgid "What it costs or brings in, at once."
+msgstr "इससे फ़ौरन कितना ख़र्च होता है, या मिलता है।"
+
+msgid "What it costs to improve an office."
+msgstr "दफ़्तर बेहतर करने का ख़र्च।"
+
+msgid "What it costs to open an office."
+msgstr "दफ़्तर खोलने का ख़र्च।"
+
+msgid "What it costs to put the guild back in Forway's book under the heir's name."
+msgstr "वारिस के नाम से गिल्ड को फ़ॉरवे की बही में वापस लाने का ख़र्च।"
+
+msgid "What one borrower takes here."
+msgstr "यहाँ एक क़र्ज़दार कितना लेता है।"
+
+msgid "What people paid on top of their loans, by the terms they had, and everything else that came in. The loans themselves aren't in it."
+msgstr "लोगों ने क़र्ज़ के ऊपर जो चुकाया, उनकी शर्तों के हिसाब से, और बाक़ी जो भी आया। असल क़र्ज़ इसमें नहीं है।"
+
+msgid "What people say the family is. It decides who will back the next heir."
+msgstr "लोग घराने को क्या कहते हैं। यही तय करता है कि अगले वारिस का समर्थन कौन करेगा।"
+
+msgid "What the family name is worth: every loan is this many times the first house's."
+msgstr "घराने के नाम का मोल: हर क़र्ज़ पहले मुखिया के क़र्ज़ से इतने गुना है।"
+
+msgid "What the family name will be worth to the next heir, from everything the house has ever earned."
+msgstr "घराने का नाम अगले वारिस के लिए कितना क़ीमती होगा, घराने की अब तक की सारी कमाई से।"
+
+msgid "What the heir gets of the money stored with Forway. What was there for the whole last five years goes on whole."
+msgstr "फ़ॉरवे के पास जमा पैसे में से वारिस को क्या मिलता है। जो पूरे पिछले पाँच साल वहाँ रहा, वह पूरा आगे जाता है।"
 
 msgid "What the heir wants"
 msgstr "वारिस क्या चाहता है"
 
+msgid "What the house earned in a year for every hundred Pearls it had, lent out or in the chest. A chest full of money that nobody borrows brings it down."
+msgstr "घराने के पास के हर सौ पर्ल पर एक साल में कितनी कमाई हुई, चाहे उधार हों या संदूक़ में। ऐसे पैसे से भरा संदूक़ जिसे कोई उधार नहीं लेता, इसे घटा देता है।"
+
+msgid "What the house earned since the last council."
+msgstr "पिछली परिषद से अब तक घराने की कमाई।"
+
+msgid "What the house earned under each head of the family, the newest first. The colour is who stood behind them: fair, neutral or a shark."
+msgstr "हर मुखिया के समय घराने ने कितना कमाया, सबसे नया पहले। रंग बताता है कि पीछे कौन था: नेक, तटस्थ या सूदख़ोर।"
+
+msgid "What the house earned, after its helpers took their part."
+msgstr "मददगारों का हिस्सा निकलने के बाद घराने की कमाई।"
+
+msgid "What the house is known as: up is fair, down is a shark. It decides who will back the next heir."
+msgstr "घराना किस रूप में मशहूर है: ऊपर नेक, नीचे सूदख़ोर। यही तय करता है कि अगले वारिस का समर्थन कौन करेगा।"
+
+msgid "What the house spent, and what others took. Money lent out isn't in it: that comes back."
+msgstr "घराने ने जो ख़र्च किया, और दूसरों ने जो लिया। उधार दिया पैसा इसमें नहीं है: वह लौट आता है।"
+
+msgid "What the steward did"
+msgstr "कारिंदे ने क्या किया"
+
+msgid "What they wrote down"
+msgstr "उन्होंने क्या लिखा"
+
+msgid "What they're like. It has little to do with you."
+msgstr "वे ऐसे ही हैं। इसका आपसे ख़ास लेना-देना नहीं।"
+
+msgid "What this borrower owes today."
+msgstr "इस क़र्ज़दार पर आज कितना बकाया है।"
+
+msgid "What was there for the whole last five years goes to the heir whole."
+msgstr "जो पैसा पूरे पिछले पाँच साल वहाँ रहा, वह वारिस को पूरा मिलता है।"
+
+msgid "What went out"
+msgstr "क्या-क्या गया"
+
+msgid "What you earn in Tolerideme is kept back until the uprising, and then it's paid many times over."
+msgstr "टॉलरिडीम की आपकी कमाई बग़ावत तक रोकी जाती है, और फिर कई गुना होकर मिलती है।"
+
+msgid "What you have out on loan, in gold, and the five biggest of the other lenders."
+msgstr "आपका उधार दिया पैसा, सुनहरे रंग में, और बाक़ी साहूकारों में सबसे बड़े पाँच।"
+
 msgid "What's it called?"
 msgstr "इसका नाम क्या है?"
+
+msgid "What's left of {who} was found near {town}. It's too late for a revival."
+msgstr "{who} के अवशेष {town} के पास मिले। पुनर्जीवन के लिए बहुत देर हो चुकी।"
+
+msgid "What's lost to mistakes and bad guesses. It gets less with the years, and less again when they trust you."
+msgstr "ग़लतियों और ग़लत अंदाज़ों में गया पैसा। सालों के साथ घटता है, और आप पर भरोसा हो तो और घटता है।"
+
+msgid "What's the worst that could happen? Let's find out!"
+msgstr "ज़्यादा से ज़्यादा क्या होगा? चलो देखते हैं!"
+
+msgid "When none of the others fits."
+msgstr "जब बाक़ी में से कोई ठीक न बैठे।"
+
+msgid "When the borrower is gone, and the money with them."
+msgstr "क़र्ज़दार कब ग़ायब होता है, और पैसा भी उसके साथ।"
+
+msgid "When the next heir takes over."
+msgstr "अगला वारिस कमान कब सँभालता है।"
+
+msgid "When these backers are gone, so is this generation: the next council brings the next heir."
+msgstr "ये समर्थक गए, तो यह पीढ़ी भी गई: अगली परिषद अगला वारिस लाती है।"
+
+msgid "When they stop working, a child takes over, or else somebody close to them. The family can stay with you for centuries."
+msgstr "उनके काम छोड़ने पर कोई बच्चा काम सँभालता है, वरना कोई क़रीबी। परिवार सदियों तक आपके साथ रह सकता है।"
 
 msgid "When they win, every loan to them pays back many times over."
 msgstr "जब वे जीतते हैं, तो उन्हें दिया हर क़र्ज़ कई गुना लौटता है।"
 
+msgid "Where it goes"
+msgstr "कहाँ जाता है"
+
+msgid "Where it is"
+msgstr "पैसा कहाँ है"
+
 msgid "Where the house grows next"
 msgstr "घराना अब कहाँ बढ़े"
+
+msgid "While away"
+msgstr "दूर रहने पर"
 
 msgid "While honest: villages near Tolerideme repay faster."
 msgstr "जब तक ईमानदार हैं: टॉलरिडीम के पास के गाँव जल्दी चुकाते हैं।"
 
 msgid "While you were away"
 msgstr "जब आप दूर थे"
+
+msgid "White gloves, two pairs a day. She never says what happens to the first pair."
+msgstr "सफ़ेद दस्ताने, रोज़ दो जोड़े। पहले जोड़े का क्या होता है, वह कभी नहीं बताती।"
+
+msgid "Who borrows here"
+msgstr "यहाँ कौन क़र्ज़ लेता है"
+
+msgid "Who else lends here"
+msgstr "यहाँ और कौन क़र्ज़ देता है"
+
+msgid "Who is biggest"
+msgstr "सबसे बड़ा कौन"
 
 msgid "Who stands behind it, for the first thirty years?"
 msgstr "पहले तीस साल इसके पीछे कौन खड़ा है?"
@@ -2527,23 +5696,107 @@ msgstr "घराने के पीछे कौन खड़ा है?"
 msgid "Who's here in {year}"
 msgstr "{year} में यहाँ कौन है"
 
+msgid "Whoever pays for the revival is owed for it. If Forway pays, it takes half of what they earn, and you see only half of the debt."
+msgstr "पुनर्जीवन का पैसा जो देता है, उसी का बकाया बनता है। फ़ॉरवे दे तो वह कमाई का आधा लेता है, और आपको क़र्ज़ का आधा ही मिलता है।"
+
+msgid "Whoever signs at this desk loses a boot within a week. Two people already have. It was the same person."
+msgstr "जो भी इस मेज़ पर दस्तख़त करता है, हफ़्ते भर में उसका एक जूता खो जाता है। दो लोगों का खो चुका है। वह एक ही आदमी था।"
+
+msgid "Whoever takes a quest accepts a deadline. After it, a search party goes out for them."
+msgstr "मिशन लेने वाला एक समय-सीमा भी मानता है। उसके बाद खोजी दल निकलता है।"
+
+msgid "Whoever went looking for {who} came back alone."
+msgstr "{who} को ढूँढने जो गया था, अकेला लौटा।"
+
 msgid "Whole villages are born owing them. Hidden Soreno prefers to dine with them than to fight them."
 msgstr "पूरे के पूरे गाँव उनके क़र्ज़दार पैदा होते हैं। हिडन सोरेनो को उनसे लड़ने से ज़्यादा उनके साथ खाना पसंद है।"
+
+msgid "Whom do you send?"
+msgstr "किसे भेजेंगे?"
+
+msgid "{who} borrows from you in {town} now. You forgave {relative} in {year}, and the family knows it."
+msgstr "अब {town} में {who} का क़र्ज़ आपके पास है। आपने {year} में {relative} को माफ़ किया था, और परिवार यह जानता है।"
+
+msgid "{who} borrows from you in {town} now. You handed {relative} to Forway in {year}, and the family knows it."
+msgstr "अब {town} में {who} का क़र्ज़ आपके पास है। आपने {year} में {relative} को फ़ॉरवे के हवाले किया था, और परिवार यह जानता है।"
+
+msgid "{who} borrows from you in {town} now. You took {relative}'s shop in {year}, and the family knows it."
+msgstr "अब {town} में {who} का क़र्ज़ आपके पास है। आपने {year} में {relative} की दुकान ली थी, और परिवार यह जानता है।"
+
+msgid "{who} had enough of you and left. {town} is without a steward, and people there heard why."
+msgstr "{who} ने आपसे तंग आकर काम छोड़ दिया। {town} में कोई कारिंदा नहीं है, और वहाँ के लोगों ने वजह सुन ली।"
+
+msgid "{who} hasn't come back from a quest near {town}, with {money} of your money."
+msgstr "{town} के पास के मिशन से {who} की वापसी नहीं हुई, और आपके {money} भी साथ गए।"
+
+msgid "{who} runs {town} for you now, after {before}. They're family."
+msgstr "{before} के बाद अब {town} का काम आपके लिए {who} के हाथ में है। दोनों एक ही परिवार के हैं।"
+
+msgid "{who} runs {town} for you now."
+msgstr "अब {town} का काम आपके लिए {who} के हाथ में है।"
+
+msgid "{who} stopped working, and nobody in the family can follow. {town} is without a steward."
+msgstr "{who} ने काम छोड़ दिया, और परिवार में कोई जगह नहीं ले सकता। {town} में कोई कारिंदा नहीं है।"
+
+msgid "{who} was found in {town}, with a new face."
+msgstr "{who} का पता {town} में चला, नए चेहरे के साथ।"
+
+msgid "{who}, your steward in {town}, asks for a bigger share. No answer by the next council means no."
+msgstr "{town} में आपके कारिंदे {who} की माँग है: बड़ा हिस्सा। अगली परिषद तक जवाब न मिला, तो मतलब नहीं।"
+
+msgid "Will sign"
+msgstr "दस्तख़त करेगा"
+
+msgid "Winga tamer"
+msgstr "विंगा साधक"
+
+msgid "Winnie"
+msgstr "विनी"
 
 msgid "Wish them luck"
 msgstr "उन्हें शुभकामनाएँ दें"
 
+msgid "With a lot of trust they keep and lose less. With little, money goes missing, and in the end they leave."
+msgstr "भरोसा बहुत हो तो वे कम रखते और कम गँवाते हैं। कम हो तो पैसा ग़ायब होता है, और आख़िर में वे चले जाते हैं।"
+
+msgid "With a rival"
+msgstr "दूसरे के पास"
+
+msgid "With Forway"
+msgstr "फ़ॉरवे के पास"
+
 msgid "With the deal signed they pull back from the rest of the island and keep to the city."
 msgstr "समझौते पर दस्तख़त के बाद वे बाक़ी टापू से पीछे हटते हैं और शहर तक सीमित रहते हैं।"
+
+msgid "Without a loan"
+msgstr "बिना क़र्ज़"
 
 msgid "Without Kozaku there are no Blue Wozens."
 msgstr "कोज़ाकु के बिना कोई ब्लू वोज़ेन्स नहीं।"
 
+msgid "Wood and stone worker"
+msgstr "लकड़ी-पत्थर कारीगर"
+
 msgid "Wood People (the guild)"
 msgstr "वुड पीपल (गिल्ड)"
 
+msgid "Wooly herder"
+msgstr "वूली चरवाहा"
+
+msgid "Wooly herder manager"
+msgstr "वूली चरवाहों का मुखिया"
+
 msgid "Word is bond"
 msgstr "ज़ुबान ही अनुबंध है"
+
+msgid "“{words}”"
+msgstr "“{words}”"
+
+msgid "Works hard for you, and asks for a raise sooner than others."
+msgstr "आपके लिए मेहनत, और दूसरों से जल्दी पगार बढ़ाने की माँग।"
+
+msgid "Worth"
+msgstr "हैसियत"
 
 msgid "Wozefaries and Sorefaries whose families were hunted here learn the towers better than anyone."
 msgstr "वोज़फ़ेरीज़ और सोरफ़ेरीज़, जिनके परिवारों का यहाँ शिकार हुआ था, मीनारों को सबसे अच्छी तरह सीख लेते हैं।"
@@ -2551,8 +5804,68 @@ msgstr "वोज़फ़ेरीज़ और सोरफ़ेरीज़,
 msgid "Write by hand"
 msgstr "हाथ से लिखें"
 
+msgid "Write it off"
+msgstr "डूबा मान लें"
+
+msgid "Years together"
+msgstr "साथ के साल"
+
+msgid "Years with a clean record: {have} of {want}."
+msgstr "साफ़ रिकॉर्ड वाले साल: {want} में से {have}।"
+
+msgid "yes"
+msgstr "हाँ"
+
+msgid "You add up. Most people don't."
+msgstr "आपका जोड़ सही बैठता है। ज़्यादातर लोगों का नहीं बैठता।"
+
+msgid "You and {rival} shook hands on a truce. Both of you counted your fingers."
+msgstr "आपने और {rival} ने सुलह पर हाथ मिलाया। दोनों ने अपनी उँगलियाँ गिनीं।"
+
 msgid "You answer a letter"
 msgstr "आप एक चिट्ठी का जवाब देते हैं"
+
+msgid "You begin with this many times the usual money."
+msgstr "आप आम से इतने गुना पैसे के साथ शुरू करते हैं।"
+
+msgid "You both lend in the same towns."
+msgstr "आप दोनों एक ही क़स्बों में क़र्ज़ देते हैं।"
+
+msgid "You bought {rival} out, and the office in {town} is yours. The chair is still warm."
+msgstr "आपने {rival} का पूरा कारोबार ख़रीद लिया, और {town} का दफ़्तर अब आपका है। कुर्सी अब भी गर्म है।"
+
+msgid "You bought {rival} out. The desk was worth more than the business."
+msgstr "आपने {rival} का पूरा कारोबार ख़रीद लिया। मेज़ कारोबार से ज़्यादा क़ीमती निकली।"
+
+msgid "You broke a truce"
+msgstr "आपने सुलह तोड़ी"
+
+msgid "You broke a truce with somebody else."
+msgstr "आपने किसी और से सुलह तोड़ी।"
+
+msgid "You broke the truce with {rival}, and every lender in Vraki knows it."
+msgstr "आपने {rival} से सुलह तोड़ी, और व्राकी का हर साहूकार यह जानता है।"
+
+msgid "You came back. People do, when they've nowhere better."
+msgstr "लौट आए। लोग लौटते ही हैं, जब कहीं और ठिकाना न हो।"
+
+msgid "You came in with the left foot. That will cost you."
+msgstr "आप बायाँ पैर पहले रखकर आए। यह महँगा पड़ेगा।"
+
+msgid "You can hire a steward in every city and kingdom where you have an office. They run it for you, and the villages nearby."
+msgstr "हर उस शहर और राज्य में जहाँ आपका दफ़्तर है, आप एक कारिंदा रख सकते हैं। वह उसे और पास के गाँवों को आपके लिए सँभालता है।"
+
+msgid "You can't knock on a late borrower's door."
+msgstr "देर करने वाले क़र्ज़दार के दरवाज़े पर आप दस्तक नहीं दे सकते।"
+
+msgid "You can't sell a late borrower another month."
+msgstr "देर करने वाले क़र्ज़दार को आप एक और महीना नहीं बेच सकते।"
+
+msgid "You can't take a late borrower's shop."
+msgstr "देर करने वाले क़र्ज़दार की दुकान आप नहीं ले सकते।"
+
+msgid "You chose"
+msgstr "आपकी पसंद"
 
 msgid "You collect one loan"
 msgstr "आप एक क़र्ज़ वसूलते हैं"
@@ -2566,6 +5879,9 @@ msgstr "आप ऐसे घराने में लौटते हैं ज
 msgid "You cross the desert for free, and rivals pay or stay out."
 msgstr "आप रेगिस्तान मुफ़्त में पार करते हैं, और प्रतिद्वंद्वी पैसे दें या बाहर रहें।"
 
+msgid "You do the running. I'll do the resting."
+msgstr "दौड़ना आप करो। आराम मैं करूँगा।"
+
 msgid "You don't choose when they turn. After that, the trees sometimes flatten your own borrowers."
 msgstr "वे कब बिगड़ेंगे, यह आप तय नहीं करते। उसके बाद पेड़ कभी-कभी आपके अपने क़र्ज़दारों को कुचल देते हैं।"
 
@@ -2575,29 +5891,92 @@ msgstr "आप पर 15% कम ग़ुस्सा आता है।"
 msgid "You earn 20% more while you're away."
 msgstr "दूर रहने पर आप 20% ज़्यादा कमाते हैं।"
 
+msgid "You finished somebody they couldn't stand."
+msgstr "आपने उसका धंधा ख़त्म किया जो उन्हें फूटी आँख नहीं सुहाता था।"
+
+msgid "You finished somebody they liked."
+msgstr "आपने उसका धंधा ख़त्म किया जो उन्हें पसंद था।"
+
+msgid "You forgave their family"
+msgstr "परिवार को आपने माफ़ किया"
+
+msgid "You forgave them in {year}"
+msgstr "आपने {year} में इन्हें माफ़ किया"
+
+msgid "You forgave {name} in {year}"
+msgstr "आपने {year} में {name} को माफ़ किया"
+
+msgid "You forgave {who} in {town} what was still owed. The family will remember it."
+msgstr "आपने {town} में {who} का बाक़ी बकाया माफ़ किया। परिवार इसे याद रखेगा।"
+
 msgid "You forgive a loan"
 msgstr "आप एक क़र्ज़ माफ़ करते हैं"
 
 msgid "You got rich slowly, and people are glad you did. In most towns where you have an office, the shops are taller than it is."
 msgstr "आप धीरे-धीरे अमीर हुए, और लोग इस बात से ख़ुश हैं। जिन क़स्बों में आपका दफ़्तर है, उनमें से ज़्यादातर में दुकानें उससे ऊँची हैं।"
 
+msgid "You handed one of their family to Forway"
+msgstr "परिवार के एक सदस्य को फ़ॉरवे को सौंपा"
+
+msgid "You handed them to Forway in {year}"
+msgstr "आपने {year} में इन्हें फ़ॉरवे को सौंपा"
+
+msgid "You handed {name} to Forway in {year}"
+msgstr "आपने {year} में {name} को फ़ॉरवे को सौंपा"
+
+msgid "You handed {who} from {town} to Forway. The family will remember it, and so will anyone who thinks of running."
+msgstr "आपने {town} से {who} को फ़ॉरवे के हवाले किया। परिवार इसे याद रखेगा, और भागने की सोचने वाला हर कोई भी।"
+
+msgid "You have a steward here."
+msgstr "यहाँ आपका कारिंदा है।"
+
 msgid "You have an office here."
 msgstr "यहाँ आपका एक दफ़्तर है।"
+
+msgid "You have fifteen offices or more."
+msgstr "आपके पंद्रह या उससे ज़्यादा दफ़्तर हैं।"
+
+msgid "You have five offices or fewer."
+msgstr "आपके पाँच या उससे कम दफ़्तर हैं।"
+
+msgid "You have forty offices. When do you sit down?"
+msgstr "तुम्हारे चालीस दफ़्तर हैं। बैठते कब हो?"
 
 msgid "You hire a clerk"
 msgstr "आप एक मुंशी रखते हैं"
 
+msgid "You keep your word. Good. So do I, and it's exhausting."
+msgstr "आप अपनी बात के पक्के हैं। अच्छा है। मैं भी हूँ, और यह थका देता है।"
+
 msgid "You knock on the door"
 msgstr "आप दरवाज़े पर दस्तक देते हैं"
+
+msgid "You knock on your own doors. I respect that."
+msgstr "तुम अपने दरवाज़े ख़ुद खटखटाते हो। इसकी मैं इज़्ज़त करती हूँ।"
+
+msgid "You left a mark on my table. I'm having it removed."
+msgstr "आपने मेरी मेज़ पर निशान छोड़ा। मैं उसे हटवा रही हूँ।"
 
 msgid "You lend"
 msgstr "आप क़र्ज़ देते हैं"
 
+msgid "You lend far more to the other side of the Freeish villages, so people here pay three times as badly."
+msgstr "आप फ़्रीइश के गाँवों के दूसरे पक्ष को कहीं ज़्यादा क़र्ज़ देते हैं, इसलिए यहाँ लोग तीन गुना बुरा चुकाते हैं।"
+
+msgid "You lend well. For somebody who isn't me."
+msgstr "क़र्ज़ अच्छा देते हो। उसके हिसाब से जो मैं नहीं है।"
+
+msgid "You let {who} go. {town} is without a steward."
+msgstr "आपने {who} को विदा किया। {town} में कोई कारिंदा नहीं है।"
+
 msgid "You owe Forway"
 msgstr "आप पर फ़ॉरवे का क़र्ज़ है"
 
-msgid "You owe {money}. It takes nine tenths of everything you earn until it's paid. If any is left after the next council, the house is finished."
-msgstr "आप पर {money} बकाया है। चुकने तक वह आपकी हर कमाई के दस में से नौ हिस्से लेता है। अगली परिषद के बाद भी कुछ बचा रहा, तो घराना ख़त्म।"
+msgid "You owe Forway for a loan of its own. It grows every day, and takes a share of what you earn until it's paid."
+msgstr "आप पर फ़ॉरवे का अपना दिया एक क़र्ज़ है। वह रोज़ बढ़ता है, और चुकने तक आपकी कमाई का हिस्सा लेता है।"
+
+msgid "You paid for something they wanted."
+msgstr "आपने उनकी चाही किसी चीज़ का पैसा दिया।"
 
 msgid "You run a guild that lends money. It's the year {year}. Loans run for thirty days, and a day is a second."
 msgstr "आप एक गिल्ड चलाते हैं जो क़र्ज़ देती है। साल {year} है। क़र्ज़ तीस दिन के होते हैं, और एक दिन एक सेकंड का।"
@@ -2605,20 +5984,68 @@ msgstr "आप एक गिल्ड चलाते हैं जो क़र
 msgid "You sell another month"
 msgstr "आप एक और महीना बेचते हैं"
 
+msgid "You sent trouble"
+msgstr "आपकी मुसीबत"
+
+msgid "You shook hands on a truce. If they find out, all of them will hear of it."
+msgstr "आपने सुलह पर हाथ मिलाया था। पता चला, तो सब सुन लेंगे।"
+
+msgid "You shook hands on it."
+msgstr "आपने इस पर हाथ मिलाया था।"
+
 msgid "You signed for a loan of {money} from Forway. It takes {n}% of what you earn until it's paid."
 msgstr "आपने फ़ॉरवे से {money} के क़र्ज़ पर दस्तख़त किए। चुकने तक वह आपकी कमाई का {n}% लेता है।"
+
+msgid "You stood by me. That's worth more than the interest."
+msgstr "आप मेरे साथ खड़े रहे। यह ब्याज से ज़्यादा क़ीमती है।"
 
 msgid "You take the shop, and it's boarded up"
 msgstr "आप दुकान ले लेते हैं, और उस पर तख़्ते ठोंक दिए जाते हैं"
 
+msgid "You talk to Forway"
+msgstr "फ़ॉरवे से बातचीत"
+
 msgid "You threatened a family, and your backers heard. They've turned on you."
 msgstr "आपने एक परिवार को धमकाया, और आपकी समर्थकों ने सुन लिया। वे आपके ख़िलाफ़ हो गई हैं।"
+
+msgid "You told Forway"
+msgstr "फ़ॉरवे को बताया"
+
+msgid "You told on somebody else. Any of them could be next."
+msgstr "आपने किसी और की चुग़ली की। अगला नंबर किसी का भी हो सकता है।"
+
+msgid "You took a shop from their family"
+msgstr "परिवार की एक दुकान ली"
+
+msgid "You took the shop of {who} in {town}. The family will remember it."
+msgstr "आपने {town} में {who} की दुकान ले ली। परिवार इसे याद रखेगा।"
+
+msgid "You took their shop in {year}"
+msgstr "आपने {year} में इनकी दुकान ली"
+
+msgid "You took {name}'s shop in {year}"
+msgstr "आपने {year} में {name} की दुकान ली"
 
 msgid "You win the case and lose the room. Ire goes up."
 msgstr "आप मुक़दमा जीतते हैं और कमरे को हार जाते हैं। ग़ुस्सा बढ़ता है।"
 
+msgid "You'll never guess who's behind on his payments. Go on, guess!"
+msgstr "बताओ कौन चुकाने में पीछे है, कभी नहीं बूझोगे। चलो, बूझो!"
+
+msgid "You're efficient. I'd hate for that to become a problem."
+msgstr "आप काम में तेज़ हैं। बुरा लगेगा अगर यह मुसीबत बन जाए।"
+
 msgid "You're invited. It's not clear if that's because they like you or because they owe you."
 msgstr "आपको न्योता है। यह साफ़ नहीं कि इसलिए कि वे आपको पसंद करते हैं या इसलिए कि वे आपके क़र्ज़दार हैं।"
+
+msgid "You're right. You're so right. What did you say?"
+msgstr "आप सही हैं। बिल्कुल सही। क्या कहा था आपने?"
+
+msgid "You've been decent. I wrote down the date."
+msgstr "तुम्हारा बर्ताव शरीफ़ों वाला रहा। मैंने तारीख़ लिख ली।"
+
+msgid "Your answers"
+msgstr "आपके जवाब"
 
 msgid "Your backer only allows fair and neutral terms."
 msgstr "आपके समर्थक सिर्फ़ नेक और तटस्थ शर्तें मानते हैं।"
@@ -2638,11 +6065,14 @@ msgstr "आपके समर्थक सिर्फ़ तटस्थ श�
 msgid "Your backer only allows shark terms."
 msgstr "आपके समर्थक सिर्फ़ सूदख़ोर शर्तें मानते हैं।"
 
-msgid "Your backer's people live here, so loans are {share} bigger."
-msgstr "आपके समर्थकों के लोग यहाँ रहते हैं, इसलिए क़र्ज़ {share} बड़े हैं।"
+msgid "Your backer's people live here, so loans are bigger."
+msgstr "आपके समर्थक के लोग यहाँ रहते हैं, इसलिए क़र्ज़ बड़े हैं।"
 
 msgid "Your backers are gone, and so is your place at the table."
 msgstr "आपके समर्थक गए, और मेज़ पर आपकी जगह भी।"
+
+msgid "Your best friend until Tuesday. On Tuesday he has another best friend."
+msgstr "मंगलवार तक आपका सबसे पक्का दोस्त। मंगलवार को उसका कोई और सबसे पक्का दोस्त होता है।"
 
 msgid "Your best people sometimes disappear without a trace, and a proven link to them counts as plotting."
 msgstr "आपके सबसे अच्छे लोग कभी-कभी बिना कोई निशान छोड़े ग़ायब हो जाते हैं, और उनसे साबित हुआ रिश्ता साज़िश गिना जाता है।"
@@ -2653,5 +6083,44 @@ msgstr "आपके क़र्ज़दार अपने बच्चों
 msgid "Your friend at the embassy has a new desk, closer to the window, and to the bills."
 msgstr "दूतावास वाले आपके दोस्त को नई मेज़ मिली है, खिड़की के ज़्यादा पास, और बिलों के भी।"
 
+msgid "Your gift"
+msgstr "आपका तोहफ़ा"
+
+msgid "Your great-grandfather also came to see me. He was taller."
+msgstr "तुम्हारे परदादा भी मुझसे मिलने आए थे। वे लंबे थे।"
+
+msgid "Your house"
+msgstr "आपका घराना"
+
+msgid "Your house has had eight heads or more."
+msgstr "आपके घराने के आठ या उससे ज़्यादा मुखिया हो चुके हैं।"
+
+msgid "Your house is known for being kind. Not everybody in this trade likes that."
+msgstr "आपका घराना दयालु माना जाता है। इस धंधे में यह सबको पसंद नहीं।"
+
+msgid "Your house is known for fair loans."
+msgstr "आपका घराना नेक क़र्ज़ों के लिए मशहूर है।"
+
+msgid "Your house is known for shark loans."
+msgstr "आपका घराना सूदख़ोरी के लिए मशहूर है।"
+
+msgid "Your money"
+msgstr "आपका पैसा"
+
+msgid "Your quest hangs at the embassy, until an adventurer takes it."
+msgstr "आपका मिशन दूतावास में टँगा है, जब तक कोई साहसी उसे ले न ले।"
+
 msgid "Your Sanbi borrowers pay the toll too, so more of them fall behind."
 msgstr "सनबी के आपके क़र्ज़दार भी यह चुंगी देते हैं, इसलिए उनमें से ज़्यादा लोग पिछड़ जाते हैं।"
+
+msgid "Your steward in {town}"
+msgstr "{town} में आपका कारिंदा"
+
+msgid "Your towns, the most first. Press one to go there. The colour is its terms."
+msgstr "आपके क़स्बे, सबसे ज़्यादा पहले। वहाँ जाने के लिए किसी को दबाएँ। रंग उसकी शर्तें हैं।"
+
+msgid "Your word"
+msgstr "आपका वादा"
+
+msgid "Zuleica"
+msgstr "ज़ुलेइका"
