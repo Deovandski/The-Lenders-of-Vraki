@@ -90,7 +90,9 @@ static func apply(g: Dictionary, effects: Dictionary) -> void:
 			"money_share":
 				stake = _money(g, Vault.all(g) * float(v))
 			"stolen_share":
-				g.money = maxf(0.0, float(g.money) * (1.0 + float(v)))
+				var gone := float(g.money) * minf(1.0, -float(v))
+				g.money = float(g.money) - gone
+				Ledger.add(g, "out:robbed", gone)
 			"earn_share":
 				_money(g, year_worth(g) * float(v))
 			"due_share":

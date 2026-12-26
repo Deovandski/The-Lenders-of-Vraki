@@ -31,9 +31,9 @@ func build() -> void:
 	if not chips.is_empty():
 		pieces.append(Chip.row(chips))
 	if Vault.open(Game.g):
-		pieces.append(_move(Words.say("Store"), "down", func() -> float: return float(Game.g.money), Vault.store))
+		pieces.append(_move(Words.say("Store"), func() -> float: return float(Game.g.money), Vault.store))
 		if Vault.stored(Game.g) >= 1.0:
-			pieces.append(_move(Words.say("Take out"), "up", func() -> float: return float(Vault.of(Game.g)["in"]), Vault.take))
+			pieces.append(_move(Words.say("Take out"), func() -> float: return float(Vault.of(Game.g)["in"]), Vault.take))
 		pieces.append(_by_itself(int(v.keep)))
 	pieces.append(Fold.make("forway-vault", Words.say("How storing works"), func() -> Array:
 		var r := Vault.rules()
@@ -45,13 +45,16 @@ func build() -> void:
 
 
 ## A quarter, a half, all of it: each button says how much that is.
-func _move(words: String, icon: String, of_what: Callable, how: Callable) -> Control:
+func _move(words: String, of_what: Callable, how: Callable) -> Control:
 	var name_ := Ui.label(words, 14, Ui.DIM)
 	name_.custom_minimum_size.x = 64
 	var row := Ui.row([name_], 6)
 	for part: float in PARTS:
 		var b := Act.make(Words.percent(part) if part < 1.0 else Words.say("All"), func() -> void:
-			Sound.play("paid" if icon == "down" else "gift")
+			if how == Vault.store:
+				Sound.play("paid")
+			else:
+				Sound.play("gift")
 			Game.act(func() -> void: how.call(Game.g, float(of_what.call()) * part)))
 		live(func() -> void:
 			var n: float = float(of_what.call()) * part
