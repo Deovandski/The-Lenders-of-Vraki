@@ -39,12 +39,12 @@ func build() -> void:
 	var mine := _mine()
 	if mine.is_empty():
 		add_child(Ui.text(Words.say("You can buy a good once you have an office in a region that makes it."), 14, Ui.DIM))
-	for id: String in mine:
-		add_child(_row(id))
+	for piece: Control in _kinds(mine):
+		add_child(piece)
 	var rest: Array = Market.goods().map(func(e: Dictionary) -> String: return e.id).filter(func(id: String) -> bool: return not id in mine)
 	if not rest.is_empty():
 		# i18n: Above a list of goods from regions where you have no office
-		add_child(Fold.make("market-elsewhere", Words.say("Made elsewhere"), func() -> Array: return rest.map(_row), [Chip.of({"icon": "crate", "value": str(rest.size())})], "pin"))
+		add_child(Fold.make("market-elsewhere", Words.say("Made elsewhere"), func() -> Array: return _kinds(rest), [Chip.of({"icon": "crate", "value": str(rest.size())})], "pin"))
 	var calm: Array = Grants.all_of(g).filter(func(e: Dictionary) -> bool: return not e.missed and not Grants.can_renew(g, e))
 	if not calm.is_empty():
 		# i18n: Above a list of clients to whom Forway gave the comparative advantage in a good
@@ -54,13 +54,32 @@ func build() -> void:
 	add_child(Fold.make("market-traders", Words.say("Stewards who trade"), _traders, [], "hat"))
 	add_child(Fold.make("market-how", Words.say("How it works"), func() -> Array: return [
 		Ui.text(Words.say("You never need the market. The house does well without it, and nothing here goes wrong while you don't look."), 14),
-		Ui.text(Words.say("Prices move once a month: by the seasons, by how the towns do, by robbers on the roads, by what you do yourself, and by chance. Every good says why."), 14),
+		Ui.text(Words.say("Prices and shelves move once a month: by the seasons, by how the towns do, by robbers on the roads, by what you do yourself, and by chance. Every good says why."), 14),
+		Ui.text(Words.say("Forway keeps the prices of everyday food on a board. They stay for a hundred years, and in a bad year there is less on the shelves instead. Fill your barns while there is plenty. When it runs short, Forway pays you more than the price to bring it back."), 14),
+		Ui.text(Words.say("Everything else has a price that moves. There is more to win there, and more to lose."), 14),
 		Ui.text(Words.say("Buy what is cheaper than where it's heading, and sell it when it got there. Every deal costs a little."), 14),
 		Ui.text(Words.say("With influence, Forway gives one of your clients the comparative advantage in a good for five years. They borrow a lot for it, and pay by the price of the good."), 14),
 		Ui.text(Words.say("Teach a steward to trade, and they do all of this without you."), 14)], [], "info"))
 
 
 # ---------------------------------------------------------------- a good
+
+## Some goods, by the two kinds of prices.
+func _kinds(ids: Array) -> Array:
+	var out: Array = []
+	for steady: bool in [true, false]:
+		var some := ids.filter(func(id: String) -> bool: return Market.steady(id) == steady)
+		if some.is_empty():
+			continue
+		# While the Atlas has no steady goods there is nothing to tell apart.
+		if Market.next_board(Game.g) > 0:
+			# i18n: Two headings over lists of goods: those whose price stays, and those whose price goes up and down
+			var title := Words.say("Steady prices") if steady else Words.say("Moving prices")
+			out.append(Ui.row([Glyph.of("tower" if steady else "chart", 14.0, Ui.GOLD), Ui.label(title, 14, Ui.GOLD, "bold")], 6))
+			out.append(Ui.text(Words.say("Forway holds the price. Sell when the shelves are empty.") if steady else Words.say("The price goes up and down. Sell when it's dear."), 13, Ui.DIM))
+		out += some.map(_row)
+	return out
+
 
 ## One good on one line: its sign, its name, how its price went, and today's.
 func _row(id: String) -> Button:
@@ -93,9 +112,10 @@ func _row(id: String) -> Button:
 	b.accessibility_name = Market.name_of(id)
 	live(func() -> void:
 		var now := Market.index(Game.g, id)
-		dot.pearls = float(Market.good(id).price) * now
+		dot.pearls = Market.usual(Game.g, id) * (1.0 if Market.steady(id) else now)
 		price.text = Ui.short(dot.pearls)
-		change.text = Effects.change(now - 1.0)
+		# i18n: Under a price that stays the same
+		change.text = Words.say("Steady") if Market.steady(id) and now <= 1.0 else Effects.change(now - 1.0)
 		change.add_theme_color_override("font_color", change_color(now))
 		have.visible = Market.held(Game.g, id) > 0.0
 		(have.get_child(1) as Label).text = Ui.short(Market.value(Game.g, id))
@@ -119,9 +139,10 @@ static func change_color(index: float) -> Color:
 	return Ui.GOLD if index > 1.08 else Ui.NEUTRAL if index < 0.92 else Ui.DIM
 
 
-## The last two years, with a thin line at the usual price.
+## The last two years, with a thin line at the usual price, or at shelves with
+## enough for everybody.
 static func _spark(on: Control, id: String) -> void:
-	var past: Array = (Market.of(Game.g).past.get(id, []) as Array).slice(-24)
+	var past := Market.months(Game.g, id).slice(-24)
 	if past.size() < 2:
 		return
 	var y := func(v: float) -> float: return remap(clampf(v, 40.0, 200.0), 40.0, 200.0, on.size.y - 1.0, 1.0)
@@ -130,7 +151,7 @@ static func _spark(on: Control, id: String) -> void:
 	for i in past.size():
 		points.append(Vector2(2.0 + (on.size.x - 5.0) * i / (past.size() - 1), y.call(float(past[i]))))
 	on.draw_polyline(points, Color(Ui.INK_LIGHT, 0.6), 1.5, true)
-	on.draw_circle(points[-1], 2.4, change_color(float(past[-1]) / 100.0), true, -1.0, true)
+	on.draw_circle(points[-1], 2.4, change_color(Market.index(Game.g, id)), true, -1.0, true)
 
 
 # ---------------------------------------------------------------- grants

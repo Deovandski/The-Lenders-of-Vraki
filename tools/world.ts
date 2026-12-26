@@ -211,15 +211,17 @@ if (atlas.has('people/adventurers.json')) {
 }
 else console.warn("::warning::vraki-atlas has no people/adventurers.json yet: nobody asks for an adventurer's loan.");
 // What the regions trade, and who has the comparative advantage in it.
-interface Trade { format: number; goods: { id: string; name: string; price: number; unit: string; tier: number; holders: string[]; season?: string; makers: string[] }[]; routes: { from: string; to: string; costs: number[] }[] }
+interface Trade { format: number; goods: { id: string; name: string; price: number; unit: string; tier: number; holders: string[]; season?: string; makers: string[]; prices?: 'steady' | 'moving' }[]; routes: { from: string; to: string; costs: number[] }[]; prices?: { since: number; years: number; rise: number } }
 let goods: string[] = [];
 if (atlas.has('trade/trade.json')) {
   const trade = JSON.parse(atlas.read('trade/trade.json').toString('utf8')) as Trade;
   if (trade.format !== 1) throw new Error(`vraki-atlas's trade/trade.json is format ${trade.format}, and scripts/sim/market.gd reads format 1`);
   goods = trade.goods.map((x) => x.name);
   fs.writeFileSync(path.join(OUT, 'trade.json'), JSON.stringify({
-    goods: trade.goods.map(({ id, name, price, unit, tier, holders, season, makers }) => ({ id, name, price, unit, tier, holders, season, makers })),
+    goods: trade.goods.map(({ id, name, price, unit, tier, holders, season, makers, prices }) => ({ id, name, price, unit, tier, holders, season, makers, prices })),
     routes: trade.routes.map(({ from, to, costs }) => ({ from, to, costs })),
+    // Forway's price board: which year the prices are of, how often a new one goes up, and by how much.
+    prices: trade.prices && { since: trade.prices.since, years: trade.prices.years, rise: trade.prices.rise },
   }));
 }
 else console.warn('::warning::vraki-atlas has no trade/trade.json yet: the game has no market.');

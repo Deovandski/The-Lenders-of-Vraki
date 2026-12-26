@@ -8,6 +8,8 @@
 - **All of it is optional.** Spreadsheet nerds can go crazy with it, and nobody else has to worry about it.
 - **Stewards do it too, once you paid to train them.**
 
+**Since the same day there are two kinds of prices.** Six everyday foods have a steady one, and this chapter is about the twelve goods whose price moves. What is different for the six is in [chapter 27](27-dual-economy.md).
+
 **How each of these works is proposed,** and playable. The numbers are in [market.json](../../game/data/market.json).
 
 ## What comes from the Atlas
@@ -31,6 +33,8 @@ It moves once a month, a part of the way to where the reasons push it, and chanc
 | **Your own deals** | Buying a lot makes it dearer, selling a lot makes it cheaper, for some months |
 
 It never goes over twice the usual price, the treaty's ceiling, or under two fifths of it.
+
+**There is no weather** (decided): "Lenders of Vraki would not use weather system as the game time moved too fast". A bad harvest is an event, not a rainy month.
 
 ## Trading
 
@@ -90,14 +94,14 @@ You pay for the lessons on a steward's own page. Three levels:
 
 ## Does it hold?
 
-Eight test houses of about sixty years (680 to 740) for each row, run by stewards, with `game/tests/trade_trials.gd`. Luck moves a house's total far more than the market does, so the table says what the market itself moved.
+Eight test houses of about sixty years (680 to 740) for each row, run by stewards, with `game/tests/trade_trials.gd`. It was measured again with the two kinds of prices. Luck moves a house's total far more than the market does, so the table says what the market itself moved.
 
 | Who trades | Brought, on average | Cost | Of all the house earned |
 |---|---|---|---|
 | Nobody | nothing | nothing | 0% |
-| Stewards with lessons | 370,000 Pearls | 100,000 for the lessons | about 2% |
-| Somebody who trades by hand every month | 500,000 | nothing | about 3% |
-| Clients with the advantage, no trading | 3,500,000 | 1,960,000 for the influence | about 14%, or 6% after paying for the influence |
+| Stewards with lessons | 260,000 Pearls | 100,000 for the lessons | about 1% |
+| Somebody who trades by hand every month | 440,000 | nothing | about 2% |
+| Clients with the advantage, no trading | 2,940,000 | 1,900,000 for the influence | about 13%, or 5% after paying for the influence |
 
 So trading is a pastime, and steering who has the advantage is where the money is, once you can pay for the influence. The first version of a grant paid only by the client's own town, and a big house lost money on every one, because influence costs more the more a house earns. That's why a part of it goes by the whole house now.
 

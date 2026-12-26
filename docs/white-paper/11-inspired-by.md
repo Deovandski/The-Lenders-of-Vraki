@@ -40,3 +40,6 @@
 | **Civilization 6** | Leaders with a character of their own. Here every reason for a mood is shown | [19](19-rivals.md) |
 | **Freeciv21** | A governor with goals and minimums, who says when they can't be met | [16](16-depth-and-stewards.md) |
 | **My Empire**, **CivClicker** | The two halves the college proposal looks like | [01](01-research-analysis.md) |
+| **Japan's prices** (real life) | A price everybody expects and nobody dares to raise. Deovandski named it | [27](27-dual-economy.md) |
+| **China's granaries** (history) | Buy while there is plenty, bring it back when it runs short, and the price holds | [27](27-dual-economy.md) |
+| **Victoria 3** | A shortage is something else than a high price | [27](27-dual-economy.md) |

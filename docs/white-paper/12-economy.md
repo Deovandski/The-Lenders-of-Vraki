@@ -28,7 +28,7 @@ Drafted December 24, 2026, with the first playable version. **All proposed** unl
 
 ## The market
 
-**Goods and grants** are money beside the loans, for whoever wants it: [chapter 26](26-commodity-market.md).
+**Goods and grants** are money beside the loans, for whoever wants it: [chapter 26](26-commodity-market.md). Everyday food has a price that holds for a hundred years, and everything else has one that moves: [chapter 27](27-dual-economy.md).
 
 ## Seven centuries
 

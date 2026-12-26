@@ -10,8 +10,14 @@ extends RefCounted
 ##   Market.reasons(g, "iron")          why it goes where it goes
 ##   Market.buy(g, "iron", 0.1)         a tenth of all you may hold
 ##
+## There are two kinds of prices (white paper 27). A moving price goes where the
+## reasons push it. A steady one is on Forway's board and stays there for a
+## hundred years: the same reasons fill and empty the shelves instead, and when
+## too little is there, Forway pays whoever brings some a little on top.
+##
 ## Kept in `g.market`, from the first month it's open:
-##   p       good -> its price as a share of the usual one
+##   p       good -> its price as a share of the usual one. For a steady good,
+##           what the price would be if nobody held it: shelves() reads it
 ##   past    good -> the last months of it, in percent
 ##   hold    good -> {q: what it's worth at the usual price, c: what it cost}
 ##   push    good -> what your own deals did to the price, and fades
@@ -110,13 +116,102 @@ static func price_in(g: Dictionary, id: String, region: String) -> float:
 	var way := INF
 	for h: String in holders(g, id):
 		way = minf(way, carry(int(e.tier), h, region))
-	return float(e.price) * index(g, id) + way
+	return usual(g, id) * (1.0 if steady(id) else index(g, id)) + way
+
+
+# ---------------------------------------------------------------- steady prices
+
+## Is it on Forway's board? The Atlas says so; a good without the word moves.
+static func steady(id: String) -> bool:
+	return good(id).get("prices", "") == "steady"
+
+
+## The price on the board in a year, in Pearls. A moving good has its usual one.
+static func board(id: String, year: int) -> float:
+	var price := float(good(id).price)
+	var b: Dictionary = lore().get("prices", {})
+	if b.is_empty() or not steady(id):
+		return price
+	return maxf(1.0, roundf(price * pow(1.0 + float(b.rise), floorf((year - float(b.since)) / float(b.years)))))
+
+
+## The year whose board hangs in the markets on a day: a new one goes up at the
+## gathering in Paulin, so before it the last year's still counts.
+static func board_year(day: int) -> int:
+	return VrakiDate.first_year() + floori(float(day - VrakiDate.gathering_day()) / VrakiDate.YEAR)
+
+
+static func usual(g: Dictionary, id: String) -> float:
+	return board(id, board_year(int(g.day)))
+
+
+## The day the next board goes up, or 0 while the Atlas has none.
+static func next_board(g: Dictionary) -> int:
+	var b: Dictionary = lore().get("prices", {})
+	if b.is_empty():
+		return 0
+	var years := int(b.years)
+	var turns := floori(float(board_year(int(g.day)) - int(b.since)) / years) + 1
+	return VrakiDate.start_of(int(b.since) + turns * years) + VrakiDate.gathering_day()
+
+
+## What the next board does to a price: 1.2 is a fifth more.
+static func next_step(g: Dictionary, id: String) -> float:
+	return board(id, board_year(next_board(g))) / usual(g, id) if next_board(g) > 0 else 1.0
+
+
+## How full the shelves are with a steady good: 1.0 is enough for everybody.
+static func shelves(g: Dictionary, id: String) -> float:
+	return 1.0 / pressure(g, id)
+
+
+## What Forway pays on top of the board's price, to whoever brings some while
+## there is too little.
+static func bonus(g: Dictionary, id: String) -> float:
+	return _bonus(pressure(g, id)) if steady(id) else 0.0
+
+
+static func _bonus(at: float) -> float:
+	var s: Dictionary = rules().steady
+	return clampf((float(s.short) - 1.0 / at) * float(s.pays), 0.0, float(s.most))
+
+
+## Nobody may fill their barns with a steady good while Forway pays extra for it.
+static func can_buy(g: Dictionary, id: String) -> bool:
+	return is_open(g) and not good(id).is_empty() and bonus(g, id) <= 0.0
+
+
+## A new board goes up: what you hold and what your clients pay goes with it.
+static func _new_board(g: Dictionary) -> void:
+	var was := board_year(int(g.day) - 30)
+	var now := board_year(int(g.day))
+	var yours := false
+	for e: Dictionary in goods() if was != now else []:
+		var id := str(e.id)
+		var by := board(id, now) / board(id, was)
+		if is_equal_approx(by, 1.0):
+			continue
+		if g.market.hold.has(id):
+			g.market.hold[id].q = float(g.market.hold[id].q) * by
+			yours = true
+		for x: Dictionary in Grants.all_of(g):
+			if x.good == id:
+				x.pays = float(x.pays) * by
+				yours = true
+	if yours:
+		News.add(g, "good", "trade-board", {"year": VrakiDate.year(next_board(g))})
 
 
 # ---------------------------------------------------------------- the price
 
-## Today's price as a share of the usual one.
+## What you get for it today, as a share of the usual price.
 static func index(g: Dictionary, id: String) -> float:
+	return 1.0 + bonus(g, id) if steady(id) else pressure(g, id)
+
+
+## Where the reasons and your own deals have pushed it. For a moving good that
+## is the price.
+static func pressure(g: Dictionary, id: String) -> float:
 	return _within(float(of(g).p.get(id, 1.0)) * (1.0 + float(g.market.push.get(id, 0.0))))
 
 
@@ -124,7 +219,8 @@ static func _within(v: float) -> float:
 	return clampf(v, float(rules().price.least), float(rules().price.most))
 
 
-## Where the price is heading: 1.0, times every reason.
+## Where the price is heading: 1.0, times every reason. For a steady good, the
+## shelves are heading for one over this.
 static func heading(g: Dictionary, id: String) -> float:
 	return _heading(reasons(g, id))
 
@@ -168,6 +264,8 @@ static func reasons(g: Dictionary, id: String, state := {}) -> Array:
 	for v: Dictionary in g.market.events if g.has("market") else []:
 		if v.good == id and int(v.till) > int(g.day):
 			out.append({"id": "event", "event": v.id, "n": float(event(v.id).get("by", 0.0)), "until": int(v.till)})
+	if steady(id) and next_step(g, id) > 1.0 and next_board(g) - int(g.day) <= int(rules().steady.hoards_days):
+		out.append({"id": "board", "n": float(rules().steady.hoards), "until": next_board(g)})
 	out.append({"id": "you", "n": float(g.get("market", {}).get("push", {}).get(id, 0.0))})
 	out = out.filter(func(x: Dictionary) -> bool: return absf(x.n) >= 0.01)
 	out.sort_custom(func(a: Dictionary, b: Dictionary) -> bool: return absf(a.n) > absf(b.n))
@@ -220,6 +318,7 @@ static func month(g: Dictionary) -> void:
 		return
 	var m := of(g)
 	_turn(g)
+	_new_board(g)
 	for id: String in m.hold.keys():
 		var h: Dictionary = m.hold[id]
 		h.q = float(h.q) * (1.0 - float(rules().rots.get(id, 0.0)))
@@ -253,6 +352,12 @@ static func _turn(g: Dictionary, turn := 0) -> void:
 		past.append(roundi(index_of(m, id) * 100.0))
 		while past.size() > int(r.keeps):
 			past.pop_front()
+
+
+## The last months, in percent: of the usual price, or of full shelves.
+static func months(g: Dictionary, id: String) -> Array:
+	var past: Array = of(g).past.get(id, [])
+	return past.map(func(v: float) -> int: return roundi(10000.0 / v)) if steady(id) else past
 
 
 static func index_of(m: Dictionary, id: String) -> float:
@@ -326,7 +431,10 @@ static func _deal(g: Dictionary, id: String, q: float, buys: bool) -> float:
 	var most := room(g, id)
 	var by := float(t.moves) * (q / most if most > 0.0 else 1.0) * (1.0 if buys else -1.0)
 	var push := float(of(g).push.get(id, 0.0))
-	return q * _within(float(g.market.p[id]) * (1.0 + push + by / 2.0)) * (1.0 + (float(t.fee) if buys else -float(t.fee)))
+	var at := _within(float(g.market.p[id]) * (1.0 + push + by / 2.0))
+	if steady(id):
+		at = 1.0 if buys else 1.0 + _bonus(at)
+	return q * at * (1.0 + (float(t.fee) if buys else -float(t.fee)))
 
 
 static func _pushed(g: Dictionary, id: String, q: float, by: float) -> void:
@@ -345,7 +453,7 @@ static func brings(g: Dictionary, id: String, part: float) -> float:
 
 
 static func buy(g: Dictionary, id: String, part: float) -> bool:
-	if not is_open(g) or good(id).is_empty():
+	if not can_buy(g, id):
 		return false
 	var q := _size(g, id, part, true)
 	if q < 0.5 or not Lending._spend(g, _deal(g, id, q, true), "out:goods"):
@@ -416,11 +524,14 @@ static func can_word(g: Dictionary, id: String) -> bool:
 	return is_open(g) and Influence.of(g, court(g, id)) >= float(rules().word.cost) and not of(g).words.has(id)
 
 
-## Makes a good dearer or cheaper for a year.
+## Makes a good dearer or cheaper for a year. A steady one gets scarce or
+## plentiful instead, and people don't forgive whoever emptied the shelves.
 static func word(g: Dictionary, id: String, up: bool) -> bool:
 	if not can_word(g, id):
 		return false
 	Influence.add(g, court(g, id), -float(rules().word.cost))
+	if up and steady(id):
+		Forway.offend(g, court(g, id), float(rules().word.ire))
 	g.market.words[id] = {"by": float(rules().word.by) * (1.0 if up else -1.0), "till": int(g.day) + int(rules().word.days)}
 	return true
 
@@ -543,17 +654,28 @@ static func steward(g: Dictionary, seat: String) -> bool:
 
 ## What they would do with a good by themselves.
 static func _judges(g: Dictionary, id: String, how: Dictionary, to: float) -> String:
+	if steady(id):
+		return _judges_steady(g, id, how, to)
 	var at := index(g, id) / to
 	if held(g, id) > 0.0 and (at >= float(how.sells) or (gain(g, id) > 0.06 and at >= 0.99)):
 		return "sell"
 	return "buy" if at <= float(how.buys) else "leave"
 
 
+## A steady good is bought before it runs short, and brought to Forway once it
+## has. Where nothing is going to run short, it only rots.
+static func _judges_steady(g: Dictionary, id: String, how: Dictionary, to: float) -> String:
+	var comes := _bonus(to)
+	if held(g, id) > 0.0 and (index(g, id) >= float(how.sells) and pressure(g, id) >= to * 0.95 or comes <= 0.0 and pressure(g, id) >= to):
+		return "sell"
+	return "buy" if can_buy(g, id) and comes >= float(rules().steady.worth_it) else "leave"
+
+
 ## The share of the room they'd buy at once, or 0 where their lessons or the
 ## money don't reach further.
 static func steward_buys(g: Dictionary, seat: String, id: String) -> float:
 	var how := lesson(g.stewards[seat])
-	if how.is_empty() or room(g, id) <= 0.0:
+	if how.is_empty() or room(g, id) <= 0.0 or not can_buy(g, id):
 		return 0.0
 	var part := minf(0.1, float(how.room) - share(g, id))
 	return part if part > 0.001 and cost(g, id, part) <= purse(g) else 0.0
