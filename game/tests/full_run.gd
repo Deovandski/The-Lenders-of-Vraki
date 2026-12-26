@@ -3,7 +3,8 @@ extends Check
 ## player who knocks on doors: a measurement (a table of every 30 years) and a
 ## test that nothing breaks and the money neither stalls nor runs away.
 ##   godot --headless --path game -s res://tests/full_run.gd -- shark active
-## With "hired" it has a steward of its own in every city it can pay for.
+## With way=grow (or another strategy of data/gambits.json) every steward
+## follows its gambits. With "hired" it has a steward of its own in every city it can pay for.
 
 
 func _init() -> void:
@@ -18,6 +19,9 @@ func _init() -> void:
 	var g := House.new_game("Test", backer, 7)
 	g.steward.on = not active
 	g.steward.leaning = leaning
+	for a in args:
+		if a.begins_with("way="):
+			Gambits.choose(g, Gambits.HOUSE, a.trim_prefix("way="))
 	var until := 999999999
 	for a in args:
 		if a.begins_with("until="):
@@ -26,7 +30,7 @@ func _init() -> void:
 	var last := {"gen": 0}
 	Check.play(g, until, func(h: Dictionary) -> void:
 		var d := int(h.day)
-		if d % (30 if d < 7300 else 120) == 0:
+		if d % (30 if d < 7300 or h.has("gambits") else 120) == 0:
 			Steward.work(h)
 		if hired and d % 10 == 0:
 			Stewards.work(h)

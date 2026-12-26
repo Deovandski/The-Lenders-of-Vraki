@@ -299,7 +299,7 @@ func _growing() -> void:
 	_with(g, "sanbi", "lean")
 	Stewards.work(g)
 	ok(int(g.towns.sanbi.level) == 10, "they build nothing you didn't allow")
-	g.stewards.sanbi.grows = true
+	Gambits.edit(g, "sanbi", [Gambits.make("price-under", "level")])
 	Stewards.work(g)
 	ok(int(g.towns.sanbi.level) == 11, "and one level at a time once you do: %s" % News.steward_words(g.stewards.sanbi.report[-1]))
 

@@ -556,6 +556,10 @@ static func _late(g: Dictionary, id: String, i: int, s: Dictionary) -> void:
 	if Mods.rules(g).get("late_by_hand", false):
 		return
 	var boss := Stewards.of(g, id)
+	# Gambits go first. With the game closed nobody decides anything.
+	if not g.get("away", false) and (g.steward.on or not boss.is_empty()):
+		if Gambits.late(g, Gambits.HOUSE if boss.is_empty() else Stewards.seat_of(g, id), id, i):
+			return
 	if not boss.is_empty() and Stewards.forgives(g, id, boss):
 		forgive(g, id, i, "clerk")
 		return

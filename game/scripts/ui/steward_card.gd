@@ -10,7 +10,7 @@ static func shape(g: Dictionary, town := "") -> Array:
 	var seats: Array = Stewards.all_of(g).keys() if town == "" else [Stewards.seat_of(g, town)]
 	return seats.map(func(seat: String) -> Array:
 		var b: Dictionary = Stewards.all_of(g).get(seat, {})
-		return [seat, b.get("who", -1), b.has("asks"), roundi(float(b.get("trust", 0.0))), int(b.get("line", 1))]) + ([] if town == "" else [g.towns.get(town, {}).get("set", false), g.towns.get(town, {}).get("mine", false)])
+		return [seat, b.get("who", -1), b.has("asks"), roundi(float(b.get("trust", 0.0))), int(b.get("line", 1))]) + ([] if town == "" else [g.towns.get(town, {}).get("set", false), g.towns.get(town, {}).get("mine", false), Gambits.for_town(g, Stewards.seat_of(g, town), town) if Stewards.seat_of(g, town) != "" else -1])
 
 
 ## Their face, name, trade and age, in one piece. In a browser the names may still be on the way.
@@ -99,7 +99,8 @@ static func who_chose(town: String) -> Array:
 		return []
 	if g.towns[town].get("set", false):
 		return [Chip.make("hired-set"), Chip.of({"icon": "again", "name": Words.say("Let the steward choose"), "press": func() -> void: Game.act(func() -> void: Stewards.free_terms(Game.g, town))})]
-	return [Chip.make("hired-chose")]
+	var gambit := GambitCard.on_town(g, town)
+	return [gambit if gambit != null else Chip.make("hired-chose")]
 
 
 ## The house's page: everybody you hired, and what they brought.

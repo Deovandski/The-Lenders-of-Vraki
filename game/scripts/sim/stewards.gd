@@ -13,9 +13,10 @@ extends RefCounted
 ##   skill  share  trust  short     see data/stewards.json
 ##   earned kept lost               this year, in Pearls
 ##   last   the same three for the year before
-##   grows  true when they may spend on bigger offices
 ##   asks   the share they ask for, until the next council; `asked` the day
 ##   report what they did, like the house steward's }
+## What you tell them to do is a list of gambits (gambits.gd). Where none fits
+## they go by their nature.
 ## In a town, `set` is true where you chose the terms yourself, and `mine`
 ## where you run it without the steward.
 ##
@@ -186,7 +187,7 @@ static func _begin(g: Dictionary, seat: String, p: int, skill_: float, share_: f
 	var vice: Dictionary = rules().vices.get(all.vice(p, year), {})
 	var b := {
 		"who": p, "since": g.day, "till": VrakiDate.start_of(mini(stops(all, p), all.died(p) - 1)), "skill": skill_, "share": share_, "trust": trust,
-		"short": float(vice.get("short", 0.0)), "earned": 0.0, "kept": 0.0, "lost": 0.0, "last": [], "straight": is_(all, p, "straight"), "grows": false, "asked": g.day, "report": [],
+		"short": float(vice.get("short", 0.0)), "earned": 0.0, "kept": 0.0, "lost": 0.0, "last": [], "straight": is_(all, p, "straight"), "asked": g.day, "report": [],
 	}
 	if not g.has("stewards"):
 		g.stewards = {}
@@ -240,7 +241,7 @@ static func set_terms(g: Dictionary, town: String, terms: String) -> bool:
 ## The steward chooses again.
 static func free_terms(g: Dictionary, town: String) -> void:
 	g.towns[town].erase("set")
-	_terms(g, town, of(g, town))
+	choose_terms(g, town)
 
 
 ## You run a town yourself, or give it back.
@@ -316,38 +317,33 @@ static func work(g: Dictionary) -> void:
 		var b: Dictionary = g.stewards[seat]
 		var mine := towns_of(g, seat)
 		for id: String in mine:
-			_terms(g, id, b)
+			choose_terms(g, id)
 			Lending.lend_all(g, id)
-		if b.grows:
-			_grow(g, b, mine)
+		Gambits.spend(g, seat)
 
 
-static func _terms(g: Dictionary, id: String, b: Dictionary) -> void:
-	var all := People.of(People.region_of(id))
-	if b.is_empty() or all == null or g.towns[id].get("set", false):
+## What a gambit says, or else their nature. What you set yourself stays.
+static func choose_terms(g: Dictionary, id: String) -> void:
+	var seat := seat_of(g, id)
+	if seat == "" or g.towns[id].get("set", false):
 		return
-	var care: float = _of_traits(all, int(b.who), "care").reduce(func(x: float, y: float) -> float: return x * y, 1.0)
-	var want := Steward.wanted_terms(g, id, leaning(all, int(b.who)), care)
-	if g.towns[id].terms != want:
+	var want := Gambits.terms(g, seat, id)
+	if want == "":
+		want = by_nature(g, id)
+	if want != "" and g.towns[id].terms != want:
 		g.towns[id].terms = want
 		Lending.fill(g, id)
 
 
-## A bigger office, where it pays itself back first. One at a time.
-static func _grow(g: Dictionary, b: Dictionary, mine: Array) -> void:
-	var purse := Lending.free_money(g) * float(rules().grows)
-	var best := INF
-	var where := ""
-	for id: String in mine:
-		var level := int(g.towns[id].level)
-		if level < int(Vraki.town(id).levels):
-			var cost := Lending.level_cost(g, id)
-			var more := Lending.level_factor(level + 1) / Lending.level_factor(level) * Lending.open_shops(id, level + 1) - Lending.open_shops(id, level)
-			if cost <= purse and cost / (Lending.unit(g, id) * more) < best:
-				best = cost / (Lending.unit(g, id) * more)
-				where = id
-	if where != "" and Lending.level_up(g, where):
-		_wrote(g, b, "level", {"town": where, "n": int(g.towns[where].level)})
+## The terms their steward would choose in a town, or "" while the people are
+## still on the way.
+static func by_nature(g: Dictionary, id: String) -> String:
+	var all := People.of(People.region_of(id))
+	if all == null:
+		return ""
+	var p := int(of(g, id).who)
+	var care: float = _of_traits(all, p, "care").reduce(func(x: float, y: float) -> float: return x * y, 1.0)
+	return Steward.wanted_terms(g, id, leaning(all, p), care)
 
 
 ## Would they tear up a late loan at once? With the game closed nobody decides
@@ -409,7 +405,7 @@ static func reasons(g: Dictionary, seat: String) -> Array:
 		out.append({"id": "name-against", "n": float(r.name_against)})
 	out.append({"id": "years", "n": minf(float(r.years_most), (int(g.day) - int(b.since)) / float(VrakiDate.YEAR) * float(r.years))})
 	var mine := towns_of(g, seat)
-	var against := mine.filter(func(id: String) -> bool: return g.towns[id].get("set", false) and g.towns[id].terms != leaning(all, p)).size()
+	var against := mine.filter(func(id: String) -> bool: return _against(g, seat, id, leaning(all, p))).size()
 	if against > 0:
 		var hard: float = _of_traits(all, p, "against").reduce(func(x: float, y: float) -> float: return x * y, 1.0)
 		out.append({"id": "against", "n": float(r.against) * against / mine.size() * hard})
@@ -422,6 +418,16 @@ static func reasons(g: Dictionary, seat: String) -> Array:
 	out = out.filter(func(e: Dictionary) -> bool: return absf(e.n) >= 1.0)
 	out.sort_custom(func(x: Dictionary, y: Dictionary) -> bool: return absf(x.n) > absf(y.n))
 	return out
+
+
+## Do they lend there against their nature, because you said so? Going back to
+## fair terms where they would too doesn't count.
+static func _against(g: Dictionary, seat: String, id: String, lean: String) -> bool:
+	if g.towns[id].get("set", false):
+		return g.towns[id].terms != lean
+	var i := Gambits.for_town(g, seat, id)
+	var told := Gambits.terms(g, seat, id)
+	return i >= 0 and Gambits.of(g, seat)[i]["do"] != "keep" and told != lean and told != by_nature(g, id)
 
 
 static func aim(g: Dictionary, seat: String) -> float:
@@ -442,7 +448,6 @@ static func _follow(g: Dictionary, seat: String, all: People, now: int) -> void:
 	var starts := float(rules().trust.starts)
 	var skill_ := skill(all, next, now)
 	var new := _begin(g, seat, next, skill_, share(all, next, skill_), lerpf(starts, float(b.trust), float(rules().trust.inherits)))
-	new.grows = b.grows
 	new.line = int(b.get("line", 1)) + 1
 	g.stats.steward_line = maxi(int(g.stats.get("steward_line", 1)), int(new.line))
 	News.add(g, "family", "steward-follows", {"who": all.badge(next, now), "before": before, "town": seat})

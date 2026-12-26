@@ -506,7 +506,7 @@ static func steward(g: Dictionary) -> void:
 	for e: Dictionary in of(g).asks.duplicate():
 		if not g.towns.has(e.town):
 			continue
-		var terms := Steward.wanted_terms(g, e.town)
+		var terms := Steward.terms(g, e.town)
 		if size(g, e) <= Lending.free_money(g) * 0.15 and runs(g, e, terms) + dies(g, e) < 0.12:
 			lend(g, int(e.n), terms)
 	Quests.steward(g)
