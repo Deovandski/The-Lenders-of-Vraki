@@ -14,7 +14,7 @@ extends Control
 signal picked(town: String)
 signal shop_picked(town: String, shop: int)
 
-const OVERLAYS := ["none", "ire", "factions"]
+const OVERLAYS := ["none", "ire", "factions", "influence"]
 ## How close the map itself goes. Where a town is on the screen, it goes as
 ## close as the town's picture allows.
 const NEAREST_ZOOM := 1.6
@@ -379,6 +379,9 @@ static func zone_color(g: Dictionary, z: Dictionary, which: String) -> Color:
 		if (z.economy as Array).is_empty():
 			return Color.TRANSPARENT
 		return Color(ire_color(Forway.ire(g, z.economy[0])), 0.42)
+	if which == "influence":
+		var points := 0.0 if (z.economy as Array).is_empty() else Influence.of(g, z.economy[0])
+		return Color(CourtsCard.color(points), 0.12 + 0.45 * points / 100.0) if points >= 1.0 else Color.TRANSPARENT
 	var here := Vraki.holders(str(z.id), VrakiDate.year(int(g.day)))
 	if here.is_empty():
 		return Color.TRANSPARENT

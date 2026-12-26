@@ -80,7 +80,7 @@ func _build() -> void:
 
 func _bill(g: Dictionary, c: Dictionary) -> void:
 	if c.settled:
-		var chips: Array = [_have(g)]
+		var chips := _have(g)
 		if g.forway.called_in:
 			chips.push_front({"kind": "arrears", "pearls": float(g.forway.arrears), "value": Ui.short(float(g.forway.arrears))})
 		else:
@@ -93,27 +93,30 @@ func _bill(g: Dictionary, c: Dictionary) -> void:
 	var pieces: Array = [Ui.row([Ui.text(Words.say("Forway's bill"), 17, Ui.INK_LIGHT, "title"), Ui.label(Balls.words(due), 17, Ui.GOLD, "bold")])]
 	if float(g.forway.arrears) > 0.0:
 		pieces.append(Ui.row([Ui.text(Words.say("Still owed from last time"), 14, Ui.BAD), Ui.label(Balls.words(float(g.forway.arrears)), 15, Ui.BAD, "bold")]))
-	pieces.append(Chip.rows([_have(g)]))
-	var short := float(g.money) < all
+	pieces.append(Chip.rows(_have(g)))
+	var short := Vault.all(g) < all
 	if short:
 		pieces.append(Ui.text(Words.say("There isn't enough. You already owe from last time, so this ends the house.") if g.forway.called_in else Words.say("There isn't enough. Forway will call in the rest, and take nine tenths of what you earn until it's paid."), 14, Ui.BAD))
-		if Forway.can_borrow(g) and float(g.money) + Forway.loan_offer(g) >= all:
+		if Forway.can_borrow(g) and Vault.all(g) + Forway.loan_offer(g) >= all:
 			pieces.append(Ui.button(Words.say("Borrow {money} from Forway to pay Forway", {"money": Balls.words(Forway.loan_offer(g))}), func() -> void:
 				Sound.play("gift")
 				Game.act(func() -> void: Forway.borrow(Game.g))))
-	pieces.append(Ui.main_button(Words.say("Pay {money}", {"money": Balls.words(minf(all, float(g.money)))}) if all >= 1.0 else Words.say("Nothing to pay"), func() -> void:
-		if minf(all, float(Game.g.money)) >= 1.0:
+	pieces.append(Ui.main_button(Words.say("Pay {money}", {"money": Balls.words(minf(all, Vault.all(g)))}) if all >= 1.0 else Words.say("Nothing to pay"), func() -> void:
+		if minf(all, Vault.all(Game.g)) >= 1.0:
 			Sound.play("paid")
 		Game.act(func() -> void: House.settle(Game.g, true))))
 	if not g.forway.called_in and all >= 1.0:
 		pieces.append(Ui.button(Words.say("Don't pay"), func() -> void:
-			Modal.ask(self, Words.say("Don't pay Forway?"), Words.say("It calls the debt in at once and takes nine tenths of everything you earn. If any of it is left after the next council, the house is finished for good."), Words.say("Don't pay"), func() -> void: Game.act(func() -> void: House.settle(Game.g, false)))))
+			Modal.ask(self, Words.say("Don't pay Forway?"), Words.say("Forway takes it out of what you store with it. What's missing after that is called in, and any of it that's left after the next council finishes the house for good.") if Vault.stored(g) >= 1.0 else Words.say("It calls the debt in at once and takes nine tenths of everything you earn. If any of it is left after the next council, the house is finished for good."), Words.say("Don't pay"), func() -> void: Game.act(func() -> void: House.settle(Game.g, false)))))
 	_box.add_child(Ui.card(pieces))
 	_extras(g)
 
 
-func _have(g: Dictionary) -> Dictionary:
-	return {"kind": "in-the-house", "pearls": float(g.money), "value": Ui.short(float(g.money))}
+func _have(g: Dictionary) -> Array:
+	var out: Array = [{"kind": "in-the-house", "pearls": float(g.money), "value": Ui.short(float(g.money))}]
+	if Vault.stored(g) >= 1.0:
+		out.append({"kind": "stored", "pearls": Vault.stored(g), "value": Ui.short(Vault.stored(g))})
+	return out
 
 
 func _extras(g: Dictionary) -> void:
@@ -147,12 +150,16 @@ func _heir(g: Dictionary, c: Dictionary) -> void:
 		{"kind": "keeps", "value": share},
 		{"kind": "office-shrinks", "value": Effects.change(float(Lending.eco().inherit_levels) - 1.0)},
 		{"kind": "renown", "value": Words.say("×{n}", {"n": Ui.times(House.next_renown(g))})}]
+	if Vault.stored(g) >= 1.0:
+		chips.insert(2, {"kind": "stored-goes-on", "pearls": Vault.goes_on(g, House.inherits(g)), "value": Ui.short(Vault.goes_on(g, House.inherits(g)))})
+	if not (g.get("influence", {}) as Dictionary).is_empty():
+		chips.append({"kind": "influence", "value": Effects.change(float(Influence.rules().heir) - 1.0), "tone": "bad"})
 	if c.early:
 		chips.push_front({"icon": "warning", "name": Words.say("Before its time"), "tone": "bad", "about": Words.say("Your backers are gone, and so is your place at the table.")})
 	_box.add_child(Chip.rows(chips))
 	_box.add_child(Fold.make("heir", Words.say("What an heir gets"), func() -> Array:
 		return [Ui.text(Words.say("Putting the guild back in the book costs {money}. The heir gets {share} of the money, every office a little smaller, and the family name, worth {times} times the first one's now.", {"money": Balls.words(House.fee()), "share": share, "times": Ui.times(House.next_renown(g))}), 14)], [], "info"))
-	if float(g.money) + Lending.lent_out(g) < House.fee():
+	if Vault.all(g) + Lending.lent_out(g) < House.fee():
 		_box.add_child(Ui.text(Words.say("Even with every loan called back, there isn't enough for that. The name ends here."), 15, Ui.BAD, "bold"))
 	if not (c.offers as Array).is_empty():
 		_box.add_child(Ui.text(Words.say("What did the family learn?"), 16, Ui.INK_LIGHT, "bold"))

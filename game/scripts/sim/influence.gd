@@ -38,7 +38,9 @@ static func price(g: Dictionary, id: String) -> float:
 	var v := base * float(c.price) * pow(float(c.growth), of(g, id) / 10.0)
 	if c.has("per_office"):
 		v *= maxf(float(c.least), 1.0 - float(c.per_office) * Forway.offices_in(g, id))
-	return roundf(v)
+	# Two digits: nobody at court counts further, and it doesn't change every day.
+	var whole := pow(10.0, floorf(log(v) / log(10.0)) - 1.0)
+	return roundf(roundf(v / whole) * whole)
 
 
 ## The day a court takes the next gift.

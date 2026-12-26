@@ -231,7 +231,7 @@ func _make_over_map() -> void:
 	add_child(_over_map)
 	_over_map.add_theme_constant_override("separation", 6)
 	# i18n: Ire is how angry people are with the lender, from 0 to 100
-	for o: Array in [["ire", Words.say("Ire")], ["factions", Words.say("Factions")]]:
+	for o: Array in [["ire", Words.say("Ire")], ["factions", Words.say("Factions")], ["influence", Words.say("Influence")]]:
 		var b := Ui.button(o[1], func() -> void:
 			map.show_overlay("none" if map.overlay == o[0] else o[0])
 			refresh(), Color(Ui.NIGHT, 0.85))

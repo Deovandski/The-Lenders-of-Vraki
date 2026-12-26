@@ -63,10 +63,10 @@ func _what_it_does() -> void:
 	var town: String = Vraki.lending_towns().filter(func(t: Dictionary) -> bool: return t.region == "sanbi" and not g.towns.has(t.id))[0].id
 	var cost := Lending.open_cost(g, town)
 	_put(g, "sanbi", 25.0)
-	ok(absf(Lending.open_cost(g, town) - cost * 0.85) < 2.0, "at 25, offices there are cheaper to open")
+	ok(absf(Lending.open_cost(g, town) - cost * 0.8) < 2.0, "at 25, offices there are cheaper to open")
 	var bill := Mods.mult(g, "bill", town)
 	_put(g, "sanbi", 50.0)
-	ok(is_equal_approx(Mods.mult(g, "bill", town), bill * 0.85) and is_equal_approx(Mods.mult(g, "bill"), bill), "at 50, Forway's tax there is smaller, and nowhere else")
+	ok(is_equal_approx(Mods.mult(g, "bill", town), bill * 0.7) and is_equal_approx(Mods.mult(g, "bill"), bill), "at 50, Forway's tax there is smaller, and nowhere else")
 	g.ire = {}
 	Forway.add_ire(g, "sanbi", 10.0)
 	Forway.add_ire(g, "gandew", 10.0)
@@ -82,7 +82,7 @@ func _what_it_does() -> void:
 	ok(int(g.forway.signatures) == 2, "but another region may")
 	var bribe := Forway.bribe_cost(g)
 	_put(g, "forway", 60.0)
-	ok(absf(Forway.bribe_cost(g) - bribe * 0.75) < 2.0 and is_equal_approx(Mods.mult(g, "bill"), bill * 0.9), "friends at the palace make gifts and the whole bill cheaper")
+	ok(absf(Forway.bribe_cost(g) - bribe * 0.75) < 2.0 and is_equal_approx(Mods.mult(g, "bill"), bill * 0.8), "friends at the palace make gifts and the whole bill cheaper")
 
 
 func _favours() -> void:

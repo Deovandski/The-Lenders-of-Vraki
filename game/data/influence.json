@@ -12,9 +12,9 @@
 		"'scandal': at every yearly gathering, each court with 'from' or more may find out. The chance is 'base' plus 'ire' for every point of ire there, times the influence over 100. It leaves 'keeps' of the influence and brings 'angers' ire to the region, or half of it to every region when it is Forway's.",
 		"'heir': the share an heir keeps. They knew your mother, not you."
 	],
-	"gift": {"points": 10, "earned": 0.06, "owned": 0.01, "least": 60, "every": 30},
+	"gift": {"points": 10, "earned": 0.04, "owned": 0.01, "least": 60, "every": 30},
 	"courts": {
-		"forway": {"price": 1.5, "growth": 1.2, "fades": 0.05, "text": "The palace. Somebody always knows which drawer the paper is in."},
+		"forway": {"price": 1.3, "growth": 1.2, "fades": 0.04, "text": "The palace. Somebody always knows which drawer the paper is in."},
 		"sanbi": {"price": 1.3, "growth": 1.2, "fades": 0.02, "text": "Four people share the power, and one of them counts every Pearl. Dear, but it lasts."},
 		"tolerideme": {"price": 2.4, "growth": 1.0, "fades": 0.04, "text": "The Farm King and the Booze King don't haggle. The price stated is the price, the first time and the tenth."},
 		"freeish": {"price": 1.0, "growth": 1.2, "fades": 0.06, "per_office": 0.03, "least": 0.5, "text": "Village leaders are voted in, and so is the governor. Every office you have there makes the votes cheaper."},
@@ -22,13 +22,13 @@
 	},
 	"steps": {
 		"kingdom": [
-			{"at": 25, "does": {"open": 0.85}},
-			{"at": 50, "does": {"bill": 0.85, "ire": 0.8}},
+			{"at": 25, "does": {"open": 0.8}},
+			{"at": 50, "does": {"size": 1.12, "bill": 0.7, "ire": 0.8}},
 			{"at": 75, "does": {"shield": true}}
 		],
 		"forway": [
 			{"at": 25, "does": {"bribe": 0.75}},
-			{"at": 50, "does": {"bill": 0.9}},
+			{"at": 50, "does": {"bill": 0.8}},
 			{"at": 75, "does": {"raids": 0.5}}
 		]
 	},
