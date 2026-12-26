@@ -80,6 +80,7 @@ static func year_worth(g: Dictionary) -> float:
 
 
 static func apply(g: Dictionary, effects: Dictionary) -> void:
+	var had := float(g.money)
 	var region := str(effects.get("region", ""))
 	for key: String in effects:
 		var v: Variant = effects[key]
@@ -137,6 +138,7 @@ static func apply(g: Dictionary, effects: Dictionary) -> void:
 					News.tell(g, "good", str(v.won))
 				else:
 					News.tell(g, "bad", str(v.lost))
+	Ledger.moved(g, "choices", had)
 
 
 static func _pick(g: Dictionary, from: Array) -> Variant:
@@ -153,8 +155,10 @@ static func _hit_shops(g: Dictionary, n: int, close: bool, region: String) -> vo
 		if g.towns[id].shops[i].s in ["shut", "rival"]:
 			continue
 		if close:
+			Ledger.add(g, "lost:choices", float(g.towns[id].shops[i].get("p", 0.0)))
 			Lending.shut(g, id, i, 180)
 		else:
+			Ledger.add(g, "lost:choices", float(g.towns[id].shops[i].get("p", 0.0)))
 			g.towns[id].shops[i] = Lending.idle(g.towns[id].shops[i], int(g.day) + 5)
 		Lending.fill(g, id)
 

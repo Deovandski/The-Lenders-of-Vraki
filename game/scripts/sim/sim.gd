@@ -10,6 +10,7 @@ extends RefCounted
 static func step(g: Dictionary) -> bool:
 	if House.waiting(g):
 		return false
+	Ledger.of(g)
 	g.day = int(g.day) + 1
 	var day := int(g.day)
 	if day >= int(g.next):
@@ -26,6 +27,7 @@ static func step(g: Dictionary) -> bool:
 		_new_year(g)
 	elif of_year == VrakiDate.gathering_day():
 		_gathering(g)
+	Ledger.day(g)
 	if VrakiDate.is_council(day) and g.over == "":
 		House.start_council(g)
 	return true
@@ -50,6 +52,7 @@ static func _month(g: Dictionary) -> void:
 	var passive := Mods.add(g, "passive")
 	if passive > 0.0:
 		for id: String in g.towns:
+			Ledger.add(g, "in:passive", Lending.unit(g, id) * (g.towns[id].shops as Array).size() * passive)
 			Forway.earn(g, Lending.unit(g, id) * (g.towns[id].shops as Array).size() * passive, str(Vraki.town(id).region), float(Vraki.town(id).tax))
 	g.months.append(g.month_earned)
 	while (g.months as Array).size() > 6:
@@ -67,6 +70,7 @@ static func monthly(g: Dictionary) -> float:
 
 static func _new_year(g: Dictionary) -> void:
 	var year := VrakiDate.year(int(g.day))
+	Ledger.new_year(g)
 	g.last_year = g.year_earned
 	g.year_earned = 0.0
 	var before := (g.mods as Array).size()
@@ -79,6 +83,7 @@ static func _new_year(g: Dictionary) -> void:
 	if float(g.get("banked", 0.0)) > 0.0 and (bank.is_empty() or year >= int(bank.year)):
 		var won := not bank.is_empty()
 		if won:
+			Ledger.add(g, "in:banked", float(g.banked) * float(bank.times))
 			Forway.earn(g, float(g.banked) * float(bank.times), str(bank.region), 0.1)
 			News.add(g, "good", "uprising-won")
 		g.banked = 0.0
