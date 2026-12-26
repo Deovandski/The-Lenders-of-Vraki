@@ -8,6 +8,7 @@ extends RefCounted
 ##
 ## Each is a small picture whose foot is in the middle of its bottom row.
 
+const EDGE := Color("fffbea")
 const DARK := Color("3f2832")
 const PLANK := Color("b86f50")
 const LIT := Color("ffd978")
@@ -67,8 +68,22 @@ static func put(on: CanvasItem, what: Texture2D, foot: Vector2, dot: float, alph
 static func _once(key: Array, make: Callable) -> Texture2D:
 	var name_ := str(key)
 	if not _made.has(name_):
-		_made[name_] = ImageTexture.create_from_image(make.call())
+		_made[name_] = ImageTexture.create_from_image(make.call() if name_ == str(["lot"]) else _edged(make.call()))
 	return _made[name_]
+
+
+## A light line around it, so what's the player's stands out from the town.
+static func _edged(i: Image) -> Image:
+	var out := i.duplicate() as Image
+	for y in i.get_height():
+		for x in i.get_width():
+			if i.get_pixel(x, y).a > 0.9:
+				continue
+			for d: Vector2i in [Vector2i.LEFT, Vector2i.RIGHT, Vector2i.UP, Vector2i.DOWN]:
+				var n := Vector2i(x, y) + d
+				if Rect2i(Vector2i.ZERO, i.get_size()).has_point(n) and i.get_pixelv(n).a > 0.9:
+					out.set_pixel(x, y, EDGE)
+	return out
 
 
 static func _hall(w: int, floors: int, roof: Array, wall: Color, window: Color) -> Image:

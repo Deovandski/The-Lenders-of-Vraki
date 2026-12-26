@@ -136,13 +136,16 @@ func _inside() -> bool:
 ## The point to look at for a town: its pin from afar, its picture close up.
 func _town_at(town: String, k: float) -> Vector2:
 	var t := Vraki.town(town)
-	var pin := Vector2(t.x, t.y)
+	var point := Vector2(t.x, t.y)
 	if not _towns.has(town):
-		return pin
-	var a := _towns.area(town)
-	if not Game.g.towns.has(town) or a.size.x * k < TownLayer.OPENS.x:
-		return pin if a.size.x * k < TownLayer.OPENS.x else a.get_center()
-	return _towns.spot(town, 0)
+		return point
+	return point if _towns.area(town).size.x * k < TownLayer.OPENS.x else _towns.spot(town, 0)
+
+
+## Where a town's pin is on the map: inside the town, where the office is or
+## would be.
+func pin(t: Dictionary) -> Vector2:
+	return _towns.spot(t.id, 0) if _open(t.id) else Vector2(t.x, t.y)
 
 
 ## Glides into a town until it fills the view.
@@ -336,9 +339,9 @@ func _under(spot: Vector2) -> Array:
 	var best := REACH
 	var id := ""
 	for t: Dictionary in Vraki.towns().values():
-		if Game.g.towns.has(t.id) and _towns.open(t.id) > 0.5:
+		if Game.g.towns.has(t.id) and _open(t.id):
 			continue
-		var d := to_screen(Vector2(t.x, t.y)).distance_to(spot)
+		var d := to_screen(pin(t)).distance_to(spot)
 		# Your own offices win a close call.
 		if Game.g.towns.has(t.id):
 			d -= 8.0
@@ -400,7 +403,7 @@ func _draw_pins() -> void:
 		_draw_factions(g, view)
 	var names := _k > 0.42
 	for t: Dictionary in Vraki.towns().values():
-		var at := to_screen(Vector2(t.x, t.y))
+		var at := to_screen(pin(t))
 		if g.towns.has(t.id) or not view.has_point(at):
 			continue
 		var r := 6.5 if t.kind == "kingdom" else (5.5 if t.kind == "city" else 4.0)
@@ -422,7 +425,7 @@ func _draw_pins() -> void:
 	if chosen != "" and not Vraki.town(chosen).is_empty():
 		var t := Vraki.town(chosen)
 		if not (g.towns.has(chosen) and _open(chosen)):
-			_pins.draw_arc(to_screen(Vector2(t.x, t.y)), 17.0 + sin(_t * 4.0) * 1.5, 0, TAU, 40, Ui.GOLD, 2.5, true)
+			_pins.draw_arc(to_screen(pin(t)), 17.0 + sin(_t * 4.0) * 1.5, 0, TAU, 40, Ui.GOLD, 2.5, true)
 
 
 func _draw_pops(g: Dictionary) -> void:

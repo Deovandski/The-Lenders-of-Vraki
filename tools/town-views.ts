@@ -60,14 +60,16 @@ export function spots(view: View, shops: number): Point[] {
   function spread(pool: Point[]): Point[] {
     const out: Point[] = [pool.reduce((a, b) => (far(b, middle) < far(a, middle) ? b : a))];
     while (out.length <= shops) {
-      const worth = (p: Point): number => Math.min(46, ...out.map((o) => far(o, p))) - far(p, middle) / 40;
+      // Right over the office is where the town's name goes.
+      const under = ([x, y]: Point): number => (Math.abs(x - out[0][0]) < 44 && y < out[0][1] && y > out[0][1] - 76 ? 30 : 0);
+      const worth = (p: Point): number => Math.min(46, ...out.map((o) => far(o, p))) - far(p, middle) / 40 - under(p);
       out.push(pool.reduce((a, b) => (worth(b) > worth(a) ? b : a)));
     }
     return out;
   }
-  const gap = (all: Point[]): number => Math.min(...all.flatMap((p, i) => all.slice(i + 1).map((q) => far(p, q))));
+  const gap = (all: Point[]): number => Math.min(...all.flatMap((p, i) => all.slice(i + 1).map((q) => Math.hypot(p[0] - q[0], p[1] - q[1]))));
   // The first one where a thumb can tell the shops apart.
-  const out = pools.find((all) => gap(all) >= 24) ?? pools.sort((a, b) => gap(b) - gap(a))[0];
+  const out = pools.find((all) => gap(all) >= 22) ?? pools.sort((a, b) => gap(b) - gap(a))[0];
   if (!out) throw new Error('no room for the shops');
   return [out[0], ...out.slice(1).sort((a, b) => far(a, out[0]) - far(b, out[0]))];
 }
