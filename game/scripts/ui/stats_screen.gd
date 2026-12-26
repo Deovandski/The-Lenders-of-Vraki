@@ -340,15 +340,16 @@ func _worth() -> void:
 	_tile("coins", Words.say("Lent out"), "money", func(t: StatTile, r: Dictionary) -> void: t.show_line(Ledger.line(r, "lent")))
 	# i18n: What the house's money earns in a year, in percent of itself
 	_tile("percent", Words.say("Return a year"), "percent", func(t: StatTile, r: Dictionary) -> void: t.show_line(_brought(r)))
-	_graph("chest", Words.say("Worth"), Words.say("Everything the house has, less what it owes: the balls in the chest, what borrowers still have of yours, and what Forway owes back, without its next bill. A gold line is a new head of the family."), func(r: Dictionary) -> Dictionary:
+	_graph("chest", Words.say("Worth"), Words.say("Everything the house has, less what it owes: the balls in the chest, what borrowers still have of yours, what Forway owes back, and your part of other lenders, without Forway's next bill. A gold line is a new head of the family."), func(r: Dictionary) -> Dictionary:
 		return _over_time(r, "money", [_line(Words.say("Worth"), Ui.GOLD, Ledger.line(r, "worth"), true)], {"log": tens}), 190.0)
 	# i18n: Where the house's money is
-	_graph("pin", Words.say("Where it is"), Words.say("The house's own money at the end of each month, year or five years: in the chest, out with borrowers, and out with Forway."), func(r: Dictionary) -> Dictionary:
+	_graph("pin", Words.say("Where it is"), Words.say("The house's own money at the end of each month, year or five years: in the chest, out with borrowers, out with Forway, and in the rivals it owns a part of."), func(r: Dictionary) -> Dictionary:
 		return _columns_of(r, "money", [
 			# i18n: Money that isn't lent out
 			_line(Words.say("In the chest"), _color("d28e05"), Ledger.line(r, "money")),
 			_line(Words.say("Lent out"), _color("338ced"), Ledger.line(r, "lent")),
-			_line(Words.named("Forway"), _color("a879e6"), Ledger.sum(r, ["owed", "stash"]))], {"total": false}))
+			_line(Words.named("Forway"), _color("a879e6"), Ledger.sum(r, ["owed", "stash"])),
+			_line(Words.say("Rivals"), _color("4fae6a"), Ledger.line(r, "shares"))], {"total": false}))
 	_graph("ball", Words.say("Earned"), Words.say("What the house earned, after its helpers took their part."), func(r: Dictionary) -> Dictionary:
 		return _columns_of(r, "money", [_line(Words.say("Earned"), _color("4fae6a"), Ledger.line(r, "earned"))]))
 	_graph("weight", Words.say("Owed to Forway"), Words.say("Loans from Forway, and bills it called in."), func(r: Dictionary) -> Dictionary:

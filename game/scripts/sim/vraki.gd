@@ -6,6 +6,7 @@ extends RefCounted
 ## (data/economy.json) and which region counts for a town on a border
 ## (data/regions.json).
 
+static var _ends := {}       # faction -> its last year
 static var _towns := {}
 static var _holds := {}   # ground -> Array of {faction, years}
 
@@ -113,6 +114,23 @@ static func holders(ground: String, at: float) -> Array:
 			out.append([str(h.faction), s])
 	out.sort_custom(func(a: Array, b: Array) -> bool: return a[1] > b[1])
 	return out
+
+
+## The last year a faction stands anywhere.
+static func faction_ends(id: String) -> int:
+	if _ends.is_empty():
+		for h: Dictionary in Db.world("factions").get("holds", []):
+			_ends[str(h.faction)] = maxi(int(_ends.get(str(h.faction), 0)), int(h.years[-1][0]))
+	return int(_ends.get(id, 0))
+
+
+## How strong it is where it's strongest, 0 when it's nowhere.
+static func faction_peak(id: String, at: float) -> float:
+	var most := 0.0
+	for h: Dictionary in Db.world("factions").get("holds", []):
+		if str(h.faction) == id:
+			most = maxf(most, strength(h.years, at))
+	return most
 
 
 ## Everyone in a town: those who hold the town itself, then the land around it.

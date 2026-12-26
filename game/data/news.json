@@ -18,6 +18,16 @@
 		"rival-arrives": "{rival} opened a lender's office in {town}. There was a ribbon.",
 		"rival-leaves": "{rival} closed the book in {town} for the last time. The queue at your door is a little longer.",
 		"rival-ruined": "{rival} is finished. The sign in {town} came down before lunch.",
+		"rival-part": {
+			"one": "A quarter of {rival}'s business is yours. You both smiled when you shook hands. Neither of you meant it.",
+			"many": "{n} quarters of {rival}'s business are yours now. The biggest chair at the table has your name on it."
+		},
+		"rival-yours": "{rival} works for you now. The sign in {town} stays, and the money doesn't.",
+		"rival-hands-over": {
+			"one": "{rival} closed, and the office in {town} is yours. The chair is still warm.",
+			"many": "{rival} closed, and {n} offices are yours, the one in {town} too. The chairs are still warm."
+		},
+		"rival-pays-parts": "{rival} stopped lending, and paid you {money} for your part of it. It cost more when you bought it.",
 		"rival-bought-out": "You bought {rival} out. The desk was worth more than the business.",
 		"rival-bought-out-office": "You bought {rival} out, and the office in {town} is yours. The chair is still warm.",
 		"rivals-fight": "{rival} and {other} had words, and then more than words. {other} came off worse.",
@@ -32,6 +42,8 @@
 		"rival-page": "{rival} told you which page Forway doesn't read. The next bill will be smaller.",
 		"rival-broke-truce": "{rival} broke the truce. It was only paper, apparently.",
 		"faction-shakedown": "{rival} came by in {town} to talk about the windows. It cost {money}, and the windows are fine.",
+		"faction-broken": "{rival} are finished. Forway had a long list, in a handwriting it knows well. They won't be back.",
+		"faction-kept": "Everybody said {rival} would be gone by now. Everybody hadn't seen who pays their bills.",
 		"faction-guards": "{rival} are keeping an eye on your borrowers. For a year, more of them will pay on the day.",
 		"faction-doors": "{rival} know somebody everywhere. For a year, new offices are cheaper.",
 		"trouble-came": "{trouble}, at your office in {town}. {rival} sends regards.",
@@ -41,7 +53,7 @@
 		"truce": "You and {rival} shook hands on a truce. Both of you counted your fingers.",
 		"you-broke-truce": "You broke the truce with {rival}, and every lender in Vraki knows it.",
 		"you-told": "Forway got a letter about {rival}. Nobody signed it, and everybody knows your handwriting.",
-		"you-funded": "A chest left the house for {rival}. They'll be heard a little more for some years.",
+		"you-funded": "A chest left the house for {rival}. They'll be heard a little more from now on.",
 		"forgiven": "You forgave {who} in {town} what was still owed. The family will remember it.",
 		"seized": "You took the shop of {who} in {town}. The family will remember it.",
 		"kin-forgiven": "{who} borrows from you in {town} now. You forgave {relative} in {year}, and the family knows it.",

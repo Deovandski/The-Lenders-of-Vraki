@@ -13,4 +13,5 @@
 | 2026-12-25 | An office with a few desks to fill | Claude | Proposed | Capitalism 2's shop floor made small, for players who want detail *(inferred)* | [16](../16-depth-and-stewards.md) |
 | 2026-12-25 | The book of the house: its 690 years to read back | Claude | Decided | Dwarf Fortress's Legends for one family. Deo: "Yes on the dwarf fortress guesses" | [16](../16-depth-and-stewards.md) |
 | 2026-12-25 | The book stays readable after a game over | Claude | Proposed | A final loss leaves a story behind *(inferred)* | [16](../16-depth-and-stewards.md) |
-| 2026-12-25 | Leave out Capitalism 2's stock market and buying up rivals | Claude | Proposed | A family that lends, not a company with shares *(inferred)* | [10](../10-open-questions.md) |
+| 2026-12-25 | Leave out Capitalism 2's stock market | Claude | Proposed | A family that lends, not a company with shares *(inferred)* | [10](../10-open-questions.md) |
+| 2026-12-25 | Leave out buying up rivals, as in Capitalism 2 | Claude | Cut | Deo, on December 26: "we should allow the ability to buy up rivals" | [19](../19-rivals.md) |

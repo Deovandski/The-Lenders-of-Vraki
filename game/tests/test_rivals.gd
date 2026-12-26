@@ -9,6 +9,8 @@ func _init() -> void:
 	_player()
 	_acts()
 	_factions()
+	_buying()
+	_lasting()
 	_among_them()
 	_old_save()
 	_centuries()
@@ -91,12 +93,6 @@ func _player() -> void:
 	Rivals.tell(g, "walter")
 	ok(not Rivals.at_truce(g, "walter") and Rivals.mood(g, "walter") < mood - 50.0 and Rivals.reasons(g, "genzo").any(func(r: Dictionary) -> bool: return r.id == "liar"), "breaking one is remembered by everyone")
 	g = _house()
-	ok(not Rivals.would_sell(g, "genzo"), "a strong shark doesn't sell")
-	Rivals._drift(g, "genzo", -1.5)
-	var offices: int = g.towns.size()
-	ok(Rivals.buy_out(g, "genzo") and not "genzo" in Rivals.alive(g) and g.towns.size() == offices + 1, "a weak one does, with the office")
-	Sim.run(g, 400)
-	ok(not "genzo" in Rivals.alive(g), "and doesn't come back")
 	g = _house()
 	Rivals._drift(g, "walter", -9.0)
 	ok(Rivals._fell(g, "walter", true) and int(g.stats.rivals_out) == 1, "pushed to nothing, they close")
@@ -149,9 +145,100 @@ func _factions() -> void:
 	var after: float = Rivals.holders(g, ground).filter(func(h: Array) -> bool: return h[0] == "triangle-lovers")[0][1]
 	ok(after < before, "telling Forway on a faction sets it back (%.1f to %.1f)" % [before, after])
 	ok(Rivals.fund(g, "sand-toll") == false or Rivals.mood(g, "sand-toll") > 0.0, "money for a faction is remembered")
-	for i in 130:
+	for i in 240:
 		Rivals.month(g)
-	ok((g.rivals.sway as Dictionary).size() == 0 or absf(float(g.rivals.sway.get("triangle-lovers", 0.0))) < 0.25, "and in ten years it finds its own course again")
+	var later: float = Rivals.holders(g, ground).filter(func(h: Array) -> bool: return h[0] == "triangle-lovers")[0][1]
+	ok(is_equal_approx(later, after), "and twenty years on, it still is")
+
+
+## A quarter at a time, until they work for you.
+func _buying() -> void:
+	var g := _house()
+	g.money = 1e9
+	var worth := Ledger.worth(g)
+	var price := Rivals.part_price(g, "genzo")
+	ok(Rivals.buy_parts(g, "genzo") and Rivals.parts(g, "genzo") == 1 and is_equal_approx(float(g.money), 1e9 - price), "a quarter of a strong shark, for %s" % Balls.words(price))
+	ok(Ledger.worth(g) > worth - price, "the house still has what it's worth")
+	ok(Rivals.reasons(g, "genzo").any(func(r: Dictionary) -> bool: return r.id == "partner"), "they like a partner")
+	var had := float(g.money)
+	Rivals._shares_pay(g)
+	ok(is_equal_approx(float(g.money) - had, Rivals.share(g, "genzo")) and Rivals.share(g, "genzo") > 0.0, "it pays every month (%s)" % Balls.words(Rivals.share(g, "genzo")))
+	ok(Rivals.price(g, "fund", "genzo") > 0.0 and not Rivals.fund(g, "walter"), "only a business that's partly yours takes your money")
+	var others := Rivals.others(g).size()
+	ok(Rivals.buy_parts(g, "genzo", 9) and Rivals.owned(g, "genzo") and Rivals.stance(g, "genzo") == "yours" and Rivals.others(g).size() == others - 1, "with all four they work for you")
+	ok(not Rivals.buy_parts(g, "genzo") and Rivals.send(g, "genzo", "bard") == "" and not Rivals.tell(g, "genzo"), "and there's nothing left to buy, or to be nasty about")
+	ok(int(g.stats.rivals_bought) == 1 and int(g.stats.rivals_out) == 1 and Rivals.changes(g).any(func(c: Dictionary) -> bool: return c.who == "genzo" and c.how == "yours"), "it's written down")
+	ok(Rivals.part_price(g, "walter") > Rivals.part_price(_house(), "walter"), "the next one asks for more")
+	for i in 200:
+		Rivals._somebody_acts(g)
+	ok(not (g.news as Array).any(func(n: Dictionary) -> bool: return n.get("id", "") in ["rival-poached", "rival-visits", "trouble-came"] and n.v.rival == "genzo"), "they never act against you")
+	var free := Rivals.free_offices(g, "genzo")
+	var cost := Rivals.close_price(g, "genzo")
+	had = float(g.money)
+	ok(not free.is_empty() and Rivals.close(g, "genzo") and free.all(func(t: String) -> bool: return g.towns.has(t)) and is_equal_approx(had - float(g.money), cost), "closed, and %d offices change hands" % free.size())
+	Sim.run(g, 400)
+	ok(not "genzo" in Rivals.alive(g), "they don't come back")
+	# When they stop by themselves.
+	g = _house(750)
+	g.money = 1e9
+	Rivals.buy_parts(g, "baltazar", 4)
+	Rivals.buy_parts(g, "walter", 1)
+	Rivals.buy_parts(g, "tainara", 1)
+	var paid := float(Rivals.of(g).stake.tainara.paid)
+	ok(Rivals.stops("baltazar") > int(g.day) and Rivals.stops("osvaldo") == 0, "everybody knows when they'll stop")
+	for y in range(751, 771):
+		g.day = VrakiDate.start_of(y)
+		had = float(g.money)
+		Rivals.year(g)
+		for n: Dictionary in g.news:
+			if n.get("id", "") == "rival-pays-parts" and n.v.rival == "tainara" and int(n.d) == int(g.day):
+				ok(is_equal_approx(float(n.v.money), roundf(paid * 0.5)), "a part of somebody who stops is paid back, half of it")
+	ok(str(Rivals.of(g).gone.get("baltazar", {}).get("how", "")) == "bought" and Rivals.of(g).stake.is_empty(), "and whoever was yours leaves you the office")
+	# Ruined, the quarters are worth nothing.
+	g = _house()
+	g.money = 1e9
+	Rivals.buy_parts(g, "walter", 2)
+	Rivals._drift(g, "walter", -9.0)
+	Rivals._fell(g, "walter", true)
+	ok(Rivals.shares(g) == 0.0 and Rivals.parts(g, "walter") == 0, "a ruined business is worth nothing")
+	var back := SaveFile.from_text(SaveFile.to_text(g))
+	ok(Rivals.changes(back) == Rivals.changes(g), "a save keeps all of it")
+
+
+## What you change stays changed: factions broken, and kept past their time.
+func _lasting() -> void:
+	var g := _house()
+	Rivals._move(g, "genzo", -0.6)
+	var was := Rivals.power(g, "genzo")
+	for i in 240:
+		Rivals.month(g)
+	ok(is_equal_approx(Rivals.power(g, "genzo"), was), "what you did to a shark stays")
+	var where := func(f: String, year: int) -> Array:
+		return Db.world("factions").holds.filter(func(h: Dictionary) -> bool: return h.faction == f and Vraki.strength(h.years, year) >= 0.5)
+	# The Black Magina go broke in 1195.
+	g = _house(1150)
+	var held: Array = where.call("black-magina", 1150)
+	var told := 0
+	while not Rivals.broken(g, "black-magina") and told < 9:
+		Rivals._sway(g, "black-magina", float(Rivals.rules().sway.told))
+		told += 1
+	ok(told >= 3 and told < 7 and held.all(func(h: Dictionary) -> bool: return not Rivals.holders(g, h.ground).any(func(x: Array) -> bool: return x[0] == "black-magina")), "a faction breaks after %d letters, everywhere" % told)
+	ok(not Rivals.by_the_book(g, "black-magina", 1175) and Rivals.by_the_book(g, "pps", 1175), "its history stops there, and nobody else's does")
+	var b := Backers.get_one("black-magina")
+	ok(Backers.there(b, 1150) and not Backers.stands(g, b, 1150), "a broken faction backs nobody")
+	g = _house(1150)
+	Rivals._sway(g, "black-magina", 0.6)
+	Rivals._sway(g, "black-magina", 0.6)
+	g.day = VrakiDate.start_of(1194)
+	var grounds := held.filter(func(h: Dictionary) -> bool: return int(h.years[-1][0]) >= 1150).map(func(h: Dictionary) -> String: return h.ground)
+	g.day = VrakiDate.start_of(1195)
+	Rivals.year(g)
+	ok(Rivals.fate(g, "black-magina") == "kept" and not Rivals.by_the_book(g, "black-magina", 1195), "one you paid for twice is still there after its time")
+	g.day = VrakiDate.start_of(1380)
+	Rivals.dirty()
+	ok(not grounds.is_empty() and grounds.all(func(t: String) -> bool: return Rivals.holders(g, t).any(func(x: Array) -> bool: return x[0] == "black-magina")), "and two centuries later, on the ground it had")
+	ok(where.call("black-magina", 1380).is_empty() and Vraki.holders(grounds[0], 1380).all(func(x: Array) -> bool: return x[0] != "black-magina"), "while the Atlas's history stays as it is")
+	ok(Backers.stands(g, b, 1380), "it still backs a house")
 
 
 func _among_them() -> void:

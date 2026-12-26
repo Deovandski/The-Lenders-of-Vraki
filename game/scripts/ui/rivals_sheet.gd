@@ -17,11 +17,11 @@ func choose(id: String) -> void:
 func shape() -> Variant:
 	var g := Game.g
 	var here := Rivals.alive(g)
-	var out: Array = [who, VrakiDate.year(int(g.day)), g.towns.size(), (Rivals.of(g).trouble as Dictionary).size()]
+	var out: Array = [who, VrakiDate.year(int(g.day)), g.towns.size(), (Rivals.of(g).trouble as Dictionary).size(), Rivals.changes(g).size()]
 	for id: String in here + Rivals.factions_near(g).keys():
 		out.append([id, Rivals.stance(g, id), roundi(Rivals.power(g, id) * 2.0)])
 	if who != "":
-		out.append([Rivals.reasons(g, who).map(func(r: Dictionary) -> String: return r.id), Rivals.at_truce(g, who), Rivals.would_sell(g, who), Rivals.would_truce(g, who)])
+		out.append([Rivals.reasons(g, who).map(func(r: Dictionary) -> String: return r.id), Rivals.at_truce(g, who), Rivals.parts(g, who), Rivals.would_truce(g, who)])
 		for what in ["gift", "trouble", "tell", "fund"]:
 			out.append(Rivals.waits(g, who, what) > 0)
 	return out
@@ -45,13 +45,25 @@ func build() -> void:
 	if who != "":
 		add_child(_one(who))
 	_factions(near)
+	var changed := changes(g)
+	if not changed.is_empty():
+		add_child(Ui.card([Ui.text(Words.say("What you changed in the world"), 13, Ui.DIM), Chip.rows(changed)]))
 	_gone()
 	add_child(Fold.make("rivals-how", Words.say("How rivals work"), func() -> Array:
 		return [
 			Ui.text(Words.say("Every one of them has moods of their own. The chips under a name say where today's comes from, and old gifts and grudges fade."), 14),
 			Ui.text(Words.say("A green line is a friendship, a broken red one a feud. The friend of a friend thinks better of you, and the friend of an enemy doesn't."), 14),
 			Ui.text(Words.say("Friends pay well for your late loans and put in a word at Forway. Enemies take your borrowers and send people to sit in your office. You can do the same to them."), 14),
-			Ui.text(Words.say("They rise and fall with the years by themselves. Push one down to nothing, and they're gone for good."), 14)], [], "info"))
+			Ui.text(Words.say("Everybody has a price. Buy a rival a quarter at a time, and each quarter brings you its share every month. With all four, they work for you."), 14),
+			Ui.text(Words.say("They rise and fall with the years by themselves, and the factions do too. What you do to them on purpose stays: push one down to nothing, and it's gone for good."), 14)], [], "info"))
+
+
+## What's different in this game because of the house, as chips. The last page
+## of the game shows them too.
+static func changes(g: Dictionary) -> Array:
+	return Rivals.changes(g).map(func(c: Dictionary) -> Dictionary:
+		var kind := Effects.about_kind("changed-" + str(c.how))
+		return {"kind": "changed-" + str(c.how), "name": Rivals.name_of(c.who), "value": Words.of(kind.name)})
 
 
 # ---------------------------------------------------------------- one of them
@@ -91,6 +103,12 @@ func _facts(id: String) -> Array:
 		out.append({"icon": "person", "name": Words.of(t), "about": Words.say("It's in their nature. It bends their mood, and what they do about it.")})
 	if Rivals.is_shark(id):
 		out.append({"kind": "power", "value": Words.say("{n} of {all}", {"n": Words.number("%.1f" % Rivals.power(g, id)), "all": 3})})
+		out.append({"kind": "parts", "value": Words.say("{n} of {all}", {"n": Rivals.parts(g, id), "all": Rivals.WHOLE}), "tone": "good" if Rivals.parts(g, id) > 0 else ""})
+		if Rivals.parts(g, id) > 0:
+			out.append({"kind": "share", "pearls": Rivals.share(g, id), "value": Ui.short(Rivals.share(g, id))})
+		var stops := Rivals.stops(id)
+		if stops > 0 and stops - int(g.day) < 15 * VrakiDate.YEAR:
+			out.append({"kind": "stops", "until": stops})
 		var faction := str(Rivals.shark(id).get("faction", ""))
 		if faction != "":
 			out.append({"icon": "flag", "name": Rivals.name_of(faction), "color": Rivals.color(faction).lerp(Ui.INK_LIGHT, 0.3), "about": Words.say("They belong to this faction, and what you do to one, the other hears about.")})
@@ -164,6 +182,10 @@ func _actions(id: String) -> Control:
 		if Rivals.gift(Game.g, id):
 			Sound.play("gift")
 			Toasts.say(Words.say("They'll remember it for a while."), Ui.GOOD)))
+	if Rivals.owned(g, id):
+		all.append(_fund(id))
+		all.append(_close(id))
+		return _two_by_two(all)
 	if Rivals.is_shark(id):
 		if not Rivals.at_truce(g, id):
 			var b := _deal(id, "truce", Words.say("Shake hands"), "dove", Color("2f5a41"), func() -> void:
@@ -175,21 +197,73 @@ func _actions(id: String) -> Control:
 				b.disabled = true
 			all.append(b)
 		all.append(_deal(id, "trouble", Words.say("Send trouble"), "dice", Color("5b3b6e"), func() -> void: _pick_trouble(id), false))
-	else:
-		all.append(_deal(id, "fund", Words.say("Pay for their plans"), "chest", Color("2f5a41"), func() -> void:
-			if Rivals.fund(Game.g, id):
-				Sound.play("gift")
-				Toasts.say(Words.say("They stand stronger where they already are."), Ui.GOOD)))
+	if Rivals.can_fund(g, id):
+		all.append(_fund(id))
 	all.append(_deal(id, "tell", Words.say("Tell Forway"), "eye", Color("6b2f33"), func() -> void: _ask_tell(id), false))
-	if Rivals.would_sell(g, id):
-		all.append(_deal(id, "buyout", Words.say("Buy them out"), "key", Color("7a5a1f"), func() -> void:
-			if Rivals.buy_out(Game.g, id):
-				Sound.play("open")
-				Toasts.say(Words.say("Signed, sealed, and the sign is coming down."), Ui.GOLD)))
+	if Rivals.is_shark(id):
+		all.append(_buy(id, 1, Words.say("Buy a quarter")))
+		var rest := Rivals.WHOLE - Rivals.parts(g, id)
+		if rest > 1:
+			all.append(_buy(id, rest, Words.say("Buy all of it") if rest == Rivals.WHOLE else Words.say("Buy the rest")))
+	return _two_by_two(all)
+
+
+static func _two_by_two(all: Array) -> Control:
 	var rows := Ui.column([], 6)
 	for i in range(0, all.size(), 2):
 		rows.add_child(Ui.row(all.slice(i, i + 2), 6))
 	return rows
+
+
+func _fund(id: String) -> Act:
+	return _deal(id, "fund", Words.say("Put money in") if Rivals.is_shark(id) else Words.say("Pay for their plans"), "chest", Color("2f5a41"), func() -> void:
+		if Rivals.fund(Game.g, id):
+			Sound.play("gift")
+			Toasts.say(Words.say("They stand stronger where they already are, and it stays that way."), Ui.GOOD))
+
+
+## Buys some quarters of a business: what it costs, and what it brings a month.
+func _buy(id: String, n: int, words: String) -> Act:
+	var b := Act.make(words, func() -> void:
+		if Game.act(func() -> bool: return Rivals.buy_parts(Game.g, id, n)):
+			Sound.play("open")
+			if Rivals.owned(Game.g, id):
+				Toasts.say(Words.say("{who} works for you now.", {"who": Rivals.name_of(id)}), Ui.GOLD)
+			else:
+				Toasts.say(Words.say("Your name is in {who}'s book now, on the good side.", {"who": Rivals.name_of(id)}), Ui.GOOD)
+		rebuild(), [], Color("7a5a1f"), "key")
+	live(func() -> void:
+		var price := Rivals.part_price(Game.g, id, n)
+		var brings := Rivals.share(Game.g, id, n)
+		# i18n: Money coming in every month, on a small button. {money} is a number like 1.2K
+		b.show_marks([{"pearls": price, "value": Ui.short(price)}, {"pearls": brings, "value": Words.say("+{money} a month", {"money": Ui.short(brings)}), "tone": "good"}])
+		b.disabled = Lending.free_money(Game.g) < price
+		b.queue_redraw())
+	return b
+
+
+func _close(id: String) -> Act:
+	var b := Act.make(Words.say("Close them"), func() -> void: _ask_close(id), [], Color("6b2f33"), "boards")
+	live(func() -> void:
+		var price := Rivals.close_price(Game.g, id)
+		b.show_marks([{"icon": "office", "value": Effects.signed(Rivals.free_offices(Game.g, id).size())}, {"pearls": price, "value": Ui.short(price)}])
+		b.disabled = Lending.free_money(Game.g) < price
+		b.queue_redraw())
+	return b
+
+
+func _ask_close(id: String) -> void:
+	var free := Rivals.free_offices(Game.g, id)
+	var m := Modal.open(_over(), [Ui.title(Words.say("Close {who} for good?", {"who": Rivals.name_of(id)}), 20),
+		Ui.text(Words.say("You take over their office in every town where you have none, for less than a new one costs. They stop bringing you money, and they don't come back."), 15),
+		Chip.rows(free.map(func(t: String) -> Dictionary: return {"icon": "office", "name": Vraki.town_name(t), "tone": "good"})
+			+ [{"pearls": Rivals.close_price(Game.g, id), "name": Words.say("Price"), "value": Ui.short(Rivals.close_price(Game.g, id))}, {"kind": "share", "pearls": Rivals.share(Game.g, id), "value": Words.say("−{n}", {"n": Ui.short(Rivals.share(Game.g, id))}), "tone": "bad"}])])
+	m.body.add_child(Ui.row([Ui.button(Words.say("Let them work"), func() -> void: m.close()),
+		Ui.button(Words.say("Close them"), func() -> void:
+			m.close()
+			Sound.play("open")
+			Game.act(func() -> bool: return Rivals.close(Game.g, id))
+			rebuild(), Color("6b2f33"))]))
 
 
 ## A button with its price, or how long until it can be done again.

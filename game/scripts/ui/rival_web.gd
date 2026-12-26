@@ -66,6 +66,9 @@ func _draw() -> void:
 			if absf(t) >= least:
 				line(self, _at(_faces[i]), _at(_faces[j]), t, 1.0 if who in ["", _faces[i].id, _faces[j].id] else 0.3)
 	for f in _faces:
+		if Rivals.owned(g, f.id):   # a chain of your own
+			draw_line(middle, _at(f), Color(Ui.PAPER, 0.9 if who in ["", f.id] else 0.45), 4.0, true)
+			continue
 		var m := Rivals.mood(g, f.id)
 		line(self, middle, _at(f), m, 0.9 if who in ["", f.id] else 0.45)
 	# Your house.
