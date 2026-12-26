@@ -2,7 +2,8 @@ class_name Mods
 extends RefCounted
 ## Everything that bends a number, in one place: the family's traditions, the
 ## backer's bonus and catch, choices that last a few years, the ground the
-## backer's faction holds, and influence in a kingdom or in Forway.
+## backer's faction holds, who a rival sent to sit in an office, and
+## influence in a kingdom or in Forway.
 ##
 ## Names that multiply (`mult`): size (loans), unpaid (who misses the day),
 ## hand (knocking), ire, bill, open and level (what offices cost), away,
@@ -63,6 +64,8 @@ static func _mult(g: Dictionary, name: String, town: String) -> float:
 			v *= pow(float(t.get("mods", {}).get(name, 1.0)), rank)
 	for m: Dictionary in g.mods:
 		v *= float(m.get(name, 1.0)) if name != "inherit" else 1.0
+	if town != "":
+		v *= Rivals.trouble_times(g, name, town)
 	var r := rules(g)
 	if g.get("angry", false):
 		return v * float(r.get("angry", {}).get("mods", {}).get(name, 1.0))
@@ -160,4 +163,4 @@ static func villages(g: Dictionary) -> int:
 ## Does the backer's own faction stand in this town? Then people borrow more.
 static func on_ground(g: Dictionary, town: String) -> bool:
 	var faction := str(Backers.get_one(str(g.backer)).get("faction", ""))
-	return faction != "" and Vraki.factions_in(town, VrakiDate.year(int(g.day))).any(func(h: Array) -> bool: return h[0] == faction and h[1] >= 1.0)
+	return faction != "" and Rivals.factions_in(g, town).any(func(h: Array) -> bool: return h[0] == faction and h[1] >= 1.0)

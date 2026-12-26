@@ -106,6 +106,8 @@ static func today(g: Dictionary) -> Dictionary:
 		now["ire:" + str(r.id)] = Forway.ire(g, r.id)
 	for court: String in Influence.COURTS:
 		now["influence:" + court] = Influence.of(g, court)
+	for id: String in Rivals.alive(g):
+		now["rival:" + id] = Rivals.size(g, id)
 	return now
 
 

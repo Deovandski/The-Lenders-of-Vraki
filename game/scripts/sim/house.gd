@@ -181,6 +181,7 @@ static func succeed(g: Dictionary, backer: String, tradition: String) -> bool:
 		t.loyalty = float(t.loyalty) * 0.8
 	for r: String in g.ire:
 		g.ire[r] = float(g.ire[r]) * 0.5
+	Rivals.heir(g)
 	g.standing = float(g.standing) * 0.7
 	g.forway.bribes = 0
 	g.generation = int(g.generation) + 1
@@ -231,6 +232,10 @@ static func needs(g: Dictionary, e: Dictionary) -> Array:
 		ask.call("standing_under", float(g.standing), float(e.standing_under), float(g.standing) < float(e.standing_under))
 	if e.has("standing_over"):
 		ask.call("standing_over", float(g.standing), float(e.standing_over), float(g.standing) >= float(e.standing_over))
+	if e.get("no_rivals_left", false):
+		ask.call("no_rivals_left", Rivals.alive(g).size(), 0, Rivals.alive(g).is_empty())
+	if e.has("rival_friends"):
+		ask.call("rival_friends", Rivals.friends(g), int(e.rival_friends), Rivals.friends(g) >= int(e.rival_friends))
 	if e.has("min_towns"):
 		ask.call("min_towns", towns, int(e.min_towns), towns >= int(e.min_towns))
 	if e.has("thriving_share"):

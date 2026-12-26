@@ -53,6 +53,7 @@ static func _month(g: Dictionary) -> void:
 		return
 	Forway.month(g)
 	Vault.month(g)
+	Rivals.month(g)
 	Adventurers.month(g)
 	var passive := Mods.add(g, "passive")
 	if passive > 0.0:
@@ -85,6 +86,7 @@ static func _new_year(g: Dictionary) -> void:
 		Mods.dirty()
 	for e: Array in Vraki.events(year):
 		News.tell(g, "world", e[0])
+	Rivals.year(g)
 	var bank: Dictionary = Mods.rules(g).get("banks_until", {})
 	if float(g.get("banked", 0.0)) > 0.0 and (bank.is_empty() or year >= int(bank.year)):
 		var won := not bank.is_empty()

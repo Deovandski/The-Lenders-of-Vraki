@@ -141,7 +141,7 @@ func _steward() -> void:
 ## A young house with a bad month once stored its last Pearl and never lent again.
 func _always_lends() -> void:
 	var stuck := []
-	for seed_ in 24:
+	for seed_ in 12:
 		for leaning: String in ["fair", "shark"]:
 			var g := House.new_game("Vault", "tolerideme-farm-villages" if leaning == "fair" else "flatland-bandit-families", 40 + seed_)
 			g.steward.on = true

@@ -11,6 +11,7 @@
 | **Realm Grinder** | Pick a side, then a faction that changes how you play. Deovandski: "a very similar game to kind of what I was thinking" | [02](02-design-direction.md), [04](04-faction-backers.md) |
 | **Civilization 5** | Halfway to it: strategy, a final year, several endings. Graphs of the whole game, also at its end | [06](06-clock-endings-game-over.md), [23](23-stats-and-graphs.md) |
 | **Capitalism 2** | As much detail as you want, and stewards for the rest. Deovandski: "a very close game to what I want to make in terms of interactive, and depth" | [16](16-depth-and-stewards.md) |
+| **Constructor** (1997) | Rivals on the map, and somebody annoying to send to their door. Deovandski: "a game that I loved from my childhood" | [19](19-rivals.md) |
 | **Dwarf Fortress** | A tangible effect on a world that is dynamic too: families who remember you, and a history to read back. *Proposed:* orders with conditions, and choosing what stops the clock | [16](16-depth-and-stewards.md) |
 | **Factorio** | A stats window: what came in beside what went out, the most first, over a span you pick. Deovandski named it and Civilization | [23](23-stats-and-graphs.md) |
 | **Sinoi the Fisherman** (Deovandski's other game in this world) | The loan shark rules, the name's pattern, and the form of this paper | [02](02-design-direction.md), [03](03-plan-and-roles.md) |
@@ -35,5 +36,6 @@
 | **Crusader Kings 3** | Secrets that give you something to ask for, once or again, and that others can use on you. Named people in paid posts, good or bad at them by character | [18](18-stories-vices-blackmail.md), [20](20-stewards-by-name.md) |
 | **Patrician III** | A hired manager for each trading office, who works to the prices and amounts you set | [20](20-stewards-by-name.md) |
 | **The Medici bank** (history) | Branch managers paid by a share of the profit, with limits on what they may lend | [20](20-stewards-by-name.md) |
+| **Civilization 6** | Leaders with a character of their own. Here every reason for a mood is shown | [19](19-rivals.md) |
 | **Freeciv21** | A governor with goals and minimums, who says when they can't be met | [16](16-depth-and-stewards.md) |
 | **My Empire**, **CivClicker** | The two halves the college proposal looks like | [01](01-research-analysis.md) |

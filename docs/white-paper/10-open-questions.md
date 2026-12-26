@@ -4,7 +4,7 @@ Everything that waits for Deovandski, in one list. When he answers, the answer g
 
 ## The game's design
 
-1. **Do the four endings and the four ways to lose feel right?** ([06](06-clock-endings-game-over.md)) All of them are in the playable version, with a fifth ending for when none fits. Dev Mode shows each one, and plays up to it ([15](15-technical-architecture.md)).
+1. **Do the six endings and the four ways to lose feel right?** ([06](06-clock-endings-game-over.md)) All of them are in the playable version, with one more for when none fits. Dev Mode shows each one, and plays up to it ([15](15-technical-architecture.md)).
 2. **Is a council every five years, and a small choice every year, the right rhythm?** ([06](06-clock-endings-game-over.md)) That's how it plays now.
 3. **Should the game warn clearly before a game over?** ([06](06-clock-endings-game-over.md)) It does now, and stops the clock to do it.
 4. **Should a game started on the phone continue in the browser or on Steam?** ([02](02-design-direction.md)) For now a save can be copied as text.
@@ -18,6 +18,13 @@ Everything that waits for Deovandski, in one list. When he answers, the answer g
 13. **Should opening an office take time instead of happening at once?** ([16](16-depth-and-stewards.md)) A queue needs something to cook. The proposal is a month, 30 seconds, for a new office, and longer for bigger things.
 14. **May the player's own house act against a late borrower's family?** ([18](18-stories-vices-blackmail.md)) On December 24 that was left to rival sharks. On December 25 he asked for family trees for "taking actions against the family", without saying whose.
 15. **Do vices and blackmail work the way they should?** ([18](18-stories-vices-blackmail.md)) That both are in the game is decided. How they work, and what they cost, is proposed.
+
+## Rivals
+
+22. **Do these 34 rival sharks stay?** ([19](19-rivals.md)) Their names, homes, traits and portraits are Claude's drafts.
+23. **How far may a game drift from the Atlas's history?** ([19](19-rivals.md)) Now a rival can fall for good, and a faction moves one step at most and drifts back. December 24's ruling that every ending leaves the world in the same state still holds.
+24. **Should rival sharks be seen taking a late borrower's family?** ([19](19-rivals.md)) The game leaves that to them since December 24, and shows none of it yet.
+25. **Do rivals hit hard enough?** ([19](19-rivals.md)) Somebody does something two or three times a year at most, and a house that ignores them still gets through all 690 years.
 
 ## Stewards
 
@@ -33,7 +40,7 @@ Everything that waits for Deovandski, in one list. When he answers, the answer g
 
 ## Adventurers
 
-36. **Are the adventurers the ones already among the people of Vraki?** ([22](22-adventurers.md)) The proposal is yes. The other ways are to add famous ones by hand, or to make new ones on top.
+36. **Which of the 28 famous adventurers stay, and is what they're known for right?** ([22](22-adventurers.md)) They're on Vraki Atlas as a proposal. Then: should they come to your offices more often, or cost more?
 37. **Is one loan one quest?** ([22](22-adventurers.md)) They borrow, walk to it, come back and pay. A longer debt over many quests would be the other way.
 38. **Should the game keep quiet about whether somebody died or ran off?** ([22](22-adventurers.md)) It does now, until they're found.
 39. **Is it right that handing a runaway to Forway makes others think twice?** ([22](22-adventurers.md)) Half as many run in that region for five years, and the family holds it against you.

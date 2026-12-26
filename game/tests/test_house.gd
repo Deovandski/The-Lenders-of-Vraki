@@ -7,6 +7,7 @@ func _init() -> void:
 	_council()
 	_debt()
 	_exile()
+	_steward_calms()
 	_heirs()
 	_endings()
 	done("HOUSE")
@@ -68,6 +69,20 @@ func _exile() -> void:
 	calm.forway.signatures = 2
 	Forway.gathering(calm)
 	ok(int(calm.forway.signatures) == 1, "a calm year takes one back")
+
+
+## A steward doesn't sit still while the regions sign the house away.
+func _steward_calms() -> void:
+	var g := _at_council()
+	House.settle(g, true)
+	g.money = 1e6
+	g.ire.gandew = 90.0
+	g.forway.signatures = 1
+	Steward.work(g)
+	ok(Forway.most_ire(g) > 80.0, "after one signature the steward waits for the council")
+	g.forway.signatures = 2
+	Steward.work(g)
+	ok(Forway.most_ire(g) < 60.0 and g.steward.report.any(func(r: Dictionary) -> bool: return r.id == "bribed"), "after two they send Forway a gift")
 
 
 func _heirs() -> void:

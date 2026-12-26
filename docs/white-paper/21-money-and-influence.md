@@ -60,7 +60,7 @@ Both are on Forway's page, in chips and bars ([14](14-screens-and-art.md)), with
 
 So influence buys calm and safety, not money, unless somebody uses it better than the trial did: it bought in every court, also where the house had no office. Whether that's fun takes a person playing.
 
-**What the trials found:** a steward could store the last Pearl in a bad month and have nothing left to lend, for 30 years, until the house was lost. Now a loan for every shop always stays in the house. The test for it plays 48 houses.
+**What the trials found:** a steward could store the last Pearl in a bad month and have nothing left to lend, for 30 years, until the house was lost. Now a loan for every shop always stays in the house. The test for it plays 24 houses.
 
 
 ## With the other new parts

@@ -15,7 +15,7 @@ static func _wrote(g: Dictionary, id: String, values := {}) -> void:
 		(g.steward.report as Array).pop_front()
 
 
-## Every ten days: terms, clerks, and one good buy after another.
+## Every ten days: terms, clerks, whoever a rival sent, and one good buy after another.
 static func work(g: Dictionary) -> void:
 	for id: String in g.towns:
 		if not Stewards.of(g, id).is_empty():
@@ -26,12 +26,23 @@ static func work(g: Dictionary) -> void:
 		if g.towns[id].shops.any(func(s: Dictionary) -> bool: return s.s == "ready"):
 			Lending.collect_all(g, id)
 		Lending.lend_all(g, id)
+	Rivals.steward(g)
 	Adventurers.steward(g)
+	_calm(g)
 	for turn in 6:
 		if not _buy(g):
 			break
 	# The half it would spend stays here, so a good buy never waits for the money.
 	Vault.balance(g, float(Vault.rules().steward_keeps), _purse(g))
+
+
+## The regions sign for exile every year and a council only comes every fifth:
+## once two have signed, a gift to Forway doesn't wait for it.
+static func _calm(g: Dictionary) -> void:
+	if int(g.forway.signatures) < 2 or Forway.most_ire(g) < float(Forway.rules().signature.at) - 10.0:
+		return
+	if Forway.bribe_cost(g) < Lending.free_money(g) * 0.4 and Forway.bribe(g):
+		_wrote(g, "bribed")
 
 
 ## The leaning, held back wherever a town or a region has had enough. `care`

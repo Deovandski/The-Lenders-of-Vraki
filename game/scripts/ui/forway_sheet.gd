@@ -31,10 +31,6 @@ func build() -> void:
 	_ire()
 	_signatures()
 	_loan()
-	var rival := Backers.rival(g, VrakiDate.year(int(g.day)))
-	if not rival.is_empty():
-		add_child(Ui.card([Ui.text(Words.say("The other lender"), 13, Ui.DIM), Chip.rows([{"icon": "fin", "name": Backers.name_of(rival.id), "tone": "rival", "about": Words.of(rival.lore),
-			"more": [Words.say("Leave a loan late for too long, and they buy it. The shop is theirs for a year.")]}])]))
 
 
 func _aside() -> Act:

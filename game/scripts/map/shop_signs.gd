@@ -29,7 +29,7 @@ static func over(on: CanvasItem, at: Vector2, s: Dictionary, i: int, day: int, t
 			tag(on, at, Lending.owed(s, day), Ui.SHARK, Color.WHITE, "!")
 		"rival":
 			on.draw_line(at + Vector2(0, 10), at + Vector2(0, -8), Color("3a2a44"), 2.0, true)
-			on.draw_colored_polygon(PackedVector2Array([at + Vector2(0, -8), at + Vector2(13, -4), at + Vector2(0, 1)]), Color("9a5cc0"))
+			on.draw_colored_polygon(PackedVector2Array([at + Vector2(0, -8), at + Vector2(13, -4), at + Vector2(0, 1)]), Rivals.color(str(s.get("w", ""))) if str(s.get("w", "")) != "" else Color("9a5cc0"))
 
 
 static func _disc(on: CanvasItem, at: Vector2, fill: Color) -> void:

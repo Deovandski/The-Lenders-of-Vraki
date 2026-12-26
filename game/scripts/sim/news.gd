@@ -67,8 +67,12 @@ static func _values(kept: Dictionary) -> Dictionary:
 				out[key] = Vraki.region_name(str(v))
 			"money", "kept":
 				out[key] = Balls.words(float(v))
-			"backer", "rival":
+			"backer":
 				out[key] = Backers.name_of(str(v))
+			"rival", "other":
+				out[key] = Rivals.name_of(str(v))
+			"trouble":
+				out[key] = Words.of(Rivals.trouble(str(v)).get("name", ""))
 			"question":
 				out[key] = Words.of(Choices.event("councils", str(v)).get("title", ""))
 			"answer":   # "drought/0"

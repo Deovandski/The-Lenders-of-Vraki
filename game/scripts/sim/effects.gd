@@ -16,6 +16,14 @@ static func _signed(n: float) -> String:
 	return Words.say("+{n}", {"n": _bare(n)}) if n > 0.0 else Words.say("−{n}", {"n": _bare(-n)})
 
 
+## A number of points with its sign: "+12", "−0.3" with two digits.
+static func signed(n: float, digits := 0) -> String:
+	if digits == 0:
+		return _signed(roundf(n)) if roundf(n) != 0.0 else "0"
+	var words := Words.number("%.*f" % [digits, absf(n)])
+	return Words.say("+{n}", {"n": words}) if n > 0.0 else Words.say("−{n}", {"n": words})
+
+
 static func _bare(n: float) -> String:
 	return Words.number("%.1f" % n) if n < 10.0 and not is_equal_approx(n, roundf(n)) else str(roundi(n))
 
@@ -307,6 +315,9 @@ static func house(g: Dictionary) -> Array:
 			out.append({"kind": "rivals-out", "value": Vraki.region_short(r.id), "until": Influence.until(g, r.id, "rivals-out")})
 	if g.steward.on:
 		out.append({"kind": "steward"})
+	for id: String in g.get("rivals", {}).get("truce", {}):
+		if Rivals.at_truce(g, id):
+			out.append({"kind": "at-truce", "value": Rivals.name_of(id), "until": int(g.rivals.truce[id])})
 	return out
 
 
@@ -325,6 +336,9 @@ static func town(g: Dictionary, id: String) -> Array:
 	if t.is_empty():
 		return []
 	var out: Array = []
+	var sits := Rivals.trouble_in(g, id)
+	if not sits.is_empty():
+		out.append({"kind": "trouble-here", "until": int(sits.until)})
 	var st: Dictionary = Lending.eco().strain
 	if float(t.strain) >= float(st.worries_at):
 		out.append({"kind": "worries"})
