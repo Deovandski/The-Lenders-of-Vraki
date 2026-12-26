@@ -121,6 +121,7 @@ static func at_the_end(from: Dictionary) -> Dictionary:
 		var region := str(Vraki.town(g.towns.keys()[0]).region)
 		g.forway.base = {region: bill}
 		g.forway.base = {region: bill * bill / maxf(1.0, Forway.due(g))}
+	g.erase("ledger")   # nobody played the years in between
 	return g
 
 
@@ -145,6 +146,7 @@ static func _house(backer: String, day: int, towns: Array, before := DAYS) -> Di
 			open.append(id)
 	for id: String in open:
 		Lending.new_office(g, id, mini(10, int(Vraki.town(id).levels)))
+	g.erase("ledger")   # its books start on the day it does
 	return g
 
 

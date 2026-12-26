@@ -82,6 +82,7 @@ func _open(state: Dictionary) -> void:
 	_end_shown = false
 	_last = Time.get_unix_time_from_system()
 	Mods.dirty()
+	Ledger.of(g)
 	keep()
 	opened.emit()
 

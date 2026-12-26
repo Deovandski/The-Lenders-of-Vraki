@@ -49,6 +49,7 @@ static func checked(g: Dictionary) -> Dictionary:
 	if (g.towns as Dictionary).is_empty() and g.get("over", "") == "":
 		return {}
 	Mods.dirty()
+	Ledger.of(g)
 	return g
 
 
