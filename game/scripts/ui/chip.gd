@@ -33,6 +33,7 @@ var data := {}
 var _box := HBoxContainer.new()
 var _value: Label
 var _left: Label
+var _ball: BallDot
 
 ## The value alone, for what changes every day.
 var value := "":
@@ -118,9 +119,9 @@ func _fill() -> void:
 	_box.alignment = BoxContainer.ALIGNMENT_CENTER
 	add_child(_box)
 	if data.has("pearls"):
-		var ball := Ui.ball(15)
-		ball.pearls = absf(float(data.pearls))
-		_box.add_child(ball)
+		_ball = Ui.ball(15)
+		_ball.pearls = absf(float(data.pearls))
+		_box.add_child(_ball)
 	elif icon_id() != "":
 		_box.add_child(Glyph.of(icon_id(), 15.0, color))
 	if word() != "" and not small:
@@ -177,6 +178,12 @@ func _count() -> void:
 	_left.text = VrakiDate.brief(maxi(1, left))
 
 
+## Money that changes every day, on a chip made with `pearls`.
+func money(pearls: float) -> void:
+	_ball.pearls = pearls
+	value = Ui.short(pearls)
+
+
 ## For a chip inside something that is pressed as a whole.
 func quiet() -> Chip:
 	mouse_filter = MOUSE_FILTER_IGNORE
@@ -194,7 +201,12 @@ func _tell() -> void:
 	var pieces: Array = [sentence()] + data.get("more", [])
 	if data.has("until"):
 		pieces.append(Words.say("Until {date}.", {"date": VrakiDate.words(int(data.until))}))
-	Chip.tell(self, word(), pieces, icon_id(), tint(), value)
+	Chip.tell(self, word(), pieces, icon_id(), tint(), value if _ball == null else _money_words())
+
+
+## On the chip there's only the ball. Here there's room for its name.
+func _money_words() -> String:
+	return Balls.words(_ball.pearls) if float(data.pearls) >= 0.0 else Words.say("−{n}", {"n": Balls.words(_ball.pearls)})
 
 
 ## A small card with the whole story of one thing, over whatever screen `from`

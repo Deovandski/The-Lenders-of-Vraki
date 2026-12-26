@@ -55,6 +55,16 @@ func chip(kind: String, value: Callable, tone := "") -> Chip:
 	return c
 
 
+## A chip with money that changes every day.
+func money_chip(kind: String, amount: Callable, tone := "") -> Chip:
+	var about := {"kind": kind, "pearls": 0.0}
+	if tone != "":
+		about.tone = tone
+	var c := Chip.of(about)
+	live(func() -> void: c.money(amount.call()))
+	return c
+
+
 ## Money: the ball and the number.
 func money(amount: Callable, size := 15, color := Ui.INK_LIGHT) -> HBoxContainer:
 	var dot := Ui.ball(size)
@@ -67,11 +77,14 @@ func money(amount: Callable, size := 15, color := Ui.INK_LIGHT) -> HBoxContainer
 
 
 ## A button that costs money: grey until there's enough.
-func buy(words: Callable, cost: Callable, press: Callable, fill := Ui.RAISED) -> Button:
-	var b := Ui.button("", func() -> void: Game.act(press), fill)
+func buy(words: Callable, cost: Callable, press: Callable, fill := Ui.RAISED, icon := "") -> Act:
+	var b := Act.make("", func() -> void: Game.act(press), [], fill, icon)
 	live(func() -> void:
-		b.text = "%s\n%s" % [words.call(), Balls.words(cost.call())]
-		b.disabled = Lending.free_money(Game.g) < float(cost.call()))
+		var price: float = cost.call()
+		b.say(words.call())
+		b.show_marks([{"pearls": price, "value": Ui.short(price)}])
+		b.disabled = Lending.free_money(Game.g) < price
+		b.queue_redraw())
 	return b
 
 

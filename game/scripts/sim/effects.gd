@@ -114,6 +114,43 @@ static func of_answer(effects: Dictionary, g := {}) -> Array:
 	return out if not out.is_empty() else [{"kind": "nothing"}]
 
 
+## What dealing with a late loan does: "extend", "knock", "seize" or
+## "forgive". The ire is what one shop adds to the whole region.
+static func of_deal(g: Dictionary, id: String, i: int, what: String) -> Array:
+	var s: Dictionary = g.towns[id].shops[i]
+	var late: Dictionary = Lending.eco().late
+	var rules: Dictionary = Forway.rules().ire
+	var money := 0.0
+	var ire := 0.0
+	var debt := 0.0
+	match what:
+		"extend":
+			money = Lending.extension_price(s, int(g.day))
+			ire = float(rules.extension) * (int(s.x) + 1) if money > 0.0 else 0.0
+		"knock":
+			money = Lending.knock_worth(g, id, s)
+			ire = float(late.knock_ire)
+		"seize":
+			money = Lending.seize_worth(g, s)
+			ire = float(late.seize_ire) * Mods.mult(g, "seize_ire")
+			debt = float(late.seize_strain)
+		"forgive":
+			ire = -2.0
+			debt = -2.0
+	var out: Array = []
+	if money > 0.0:
+		out.append({"kind": "money", "pearls": money, "value": Balls.change(money), "tone": "good"})
+	ire = ire / maxf(1.0, Mods.borrowers(g, Vraki.town(id).region)) * (Mods.mult(g, "ire") if ire > 0.0 else 1.0)
+	if absf(ire) >= 0.05:
+		out.append({"kind": "ire", "value": _signed(ire), "tone": "bad" if ire > 0.0 else "good"})
+	debt = debt / float((g.towns[id].shops as Array).size()) * (Mods.mult(g, "strain", id) if debt > 0.0 else 1.0)
+	if absf(debt) >= 0.05:
+		out.append({"kind": "debt", "value": change(debt / 100.0), "tone": "bad" if debt > 0.0 else "good"})
+	if what == "forgive":
+		out.append({"kind": "trust", "value": change(0.02), "tone": "good"})
+	return out
+
+
 # ---------------------------------------------------------------- the backer
 
 ## What a backer's bonus and catch do in a year, best things first.
