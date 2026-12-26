@@ -178,6 +178,9 @@ msgstr "Một gia tộc mới có hướng dẫn, từ khoản vay đầu tiên 
 msgid "A new office opens"
 msgstr "Một văn phòng mới mở"
 
+msgid "A new price board hangs in every market, until {year}. Your steady goods and your clients who make them go by it from today."
+msgstr "Một bảng giá mới được treo ở mọi khu chợ, cho tới năm {year}. Từ hôm nay, hàng ổn định của bạn và các khách hàng làm ra chúng đều theo bảng này."
+
 msgid "A new vein"
 msgstr "Một mạch mới"
 
@@ -867,8 +870,8 @@ msgstr "Mua thứ hoàn vốn sớm nhất"
 msgid "Buyers"
 msgstr "Người mua"
 
-msgid "Buying a lot of it makes it dearer, and selling a lot makes it cheaper. That fades in a few months."
-msgstr "Mua nhiều làm nó đắt lên, và bán nhiều làm nó rẻ đi. Điều đó phai dần sau vài tháng."
+msgid "Buying a lot leaves less of it for everybody, and selling a lot leaves more. That fades in a few months."
+msgstr "Mua nhiều thì còn ít hơn cho mọi người, và bán nhiều thì còn nhiều hơn. Điều đó phai dần sau vài tháng."
 
 msgid "by 5 years"
 msgstr "theo 5 năm"
@@ -1382,6 +1385,9 @@ msgstr "Thuyền của Endlessfog bắt đầu bán đúng những hàng đó m�
 msgid "Enemy"
 msgstr "Kẻ thù"
 
+msgid "Enough"
+msgstr "Đủ"
+
 msgid "Even with every loan called back, there isn't enough for that. The name ends here."
 msgstr "Dù đòi lại hết mọi khoản vay cũng không đủ cho việc đó. Cái tên này kết thúc tại đây."
 
@@ -1408,6 +1414,9 @@ msgstr "Mỗi món quà làm món tiếp theo đắt hơn, tới khi người th
 
 msgid "Every head"
 msgstr "Mọi người đứng đầu"
+
+msgid "Every hundred years, at the gathering in Paulin, Forway hangs up new prices. This is how much this one changes."
+msgstr "Cứ một trăm năm, tại buổi họp mặt vào tháng Paulin, Forway treo giá mới. Giá này sẽ thay đổi chừng này."
 
 msgid "Every kind of decision, such as a town's terms or a late loan, is read by itself: the first gambit that fits wins, and the ones below it don't count. The colour of what it does shows the kind."
 msgstr "Mỗi loại quyết định, như điều kiện của một thị trấn hay một khoản vay trễ hạn, được đọc riêng: gambit đầu tiên khớp sẽ thắng, và những cái bên dưới không tính. Màu của việc nó làm cho biết loại."
@@ -1472,6 +1481,9 @@ msgstr "Mỗi ngôi làng bạn có văn phòng làm mọi khoản vay của b�
 msgid "Everybody has a price. Buy a rival a quarter at a time, and each quarter brings you its share every month. With all four, they work for you."
 msgstr "Ai cũng có giá. Mua một đối thủ từng phần tư một, và mỗi phần tư mang về phần của nó hằng tháng. Với cả bốn, họ làm việc cho bạn."
 
+msgid "Everybody knows that it gets dearer at the gathering, so they're stocking up."
+msgstr "Ai cũng biết nó sẽ đắt lên ở buổi họp mặt, nên họ đang tích trữ."
+
 msgid "Everybody said {rival} would be gone by now. Everybody hadn't seen who pays their bills."
 msgstr "Ai cũng nói giờ này {rival} hẳn đã biến mất. Ai cũng chưa thấy người trả hóa đơn cho họ."
 
@@ -1495,6 +1507,9 @@ msgstr "Mọi thứ một thẻ có thể biểu thị. Nhấn vào một thẻ 
 
 msgid "Everything costs one pearl more than last year, and everyone has decided it's the lenders."
 msgstr "Mọi thứ đắt hơn năm ngoái một Pearl, và ai cũng kết luận là tại các chủ nợ."
+
+msgid "Everything else has a price that moves. There is more to win there, and more to lose."
+msgstr "Mọi thứ khác đều có giá thay đổi. Ở đó có nhiều thứ để được hơn, và nhiều thứ để mất hơn."
 
 msgid "Everything she says is true. Read it again."
 msgstr "Mọi điều cô ấy nói đều đúng. Đọc lại đi."
@@ -1730,6 +1745,9 @@ msgstr "Bốn mươi anh em họ, mỗi người một câu hỏi"
 msgid "Forway"
 msgstr "Forway"
 
+msgid "Forway adds"
+msgstr "Forway trả thêm"
+
 msgid "Forway agrees to pay Cruro directly, and the tribes argue about the money until the toll falls apart."
 msgstr "Forway đồng ý trả thẳng cho Cruro, và các bộ tộc cãi nhau về tiền cho tới khi trạm thu phí tan rã."
 
@@ -1793,8 +1811,14 @@ msgstr "Forway cấp lợi thế trong năm năm. Vào năm cuối, bạn có th
 msgid "Forway has called in more than the house has. At the council, pay what there is."
 msgstr "Forway đã đòi nhiều hơn số gia tộc có. Ở hội đồng, hãy trả những gì đang có."
 
+msgid "Forway holds the price. Sell when the shelves are empty."
+msgstr "Forway giữ giá. Hãy bán khi kệ hàng trống."
+
 msgid "Forway is paid"
 msgstr "Forway được trả tiền"
+
+msgid "Forway keeps the prices of everyday food on a board. They stay for a hundred years, and in a bad year there is less on the shelves instead. Fill your barns while there is plenty. When it runs short, Forway pays you more than the price to bring it back."
+msgstr "Forway giữ giá đồ ăn hằng ngày trên một tấm bảng. Giá giữ nguyên suốt một trăm năm, còn năm xấu thì trên kệ có ít hàng hơn. Hãy chất đầy kho khi hàng còn dồi dào. Khi thiếu hàng, Forway trả bạn cao hơn giá để mang nó trở lại."
 
 msgid "Forway lets them make it for all of Vraki."
 msgstr "Forway cho họ làm ra nó cho cả Vraki."
@@ -2553,6 +2577,9 @@ msgstr "Việc bạn làm khiến người ta giận thêm, hoặc bớt, bao nh
 msgid "How much more, or less, you earn while the game is closed."
 msgstr "Bạn kiếm thêm, hoặc bớt, bao nhiêu khi trò chơi đang đóng."
 
+msgid "How much of it there is, of what people need. At 100% there is enough for everybody."
+msgstr "Có bao nhiêu, so với nhu cầu của mọi người. Ở mức 100% thì đủ cho tất cả."
+
 msgid "How much of the money the heir gets."
 msgstr "Người thừa kế nhận bao nhiêu phần tiền."
 
@@ -2570,6 +2597,9 @@ msgstr "Tiếng nói của gia tộc ở Forway và ở mỗi triều đình, t�
 
 msgid "How much the town trusts you, from fair loans. The more it does, the more people borrow."
 msgstr "Thị trấn tin bạn tới mức nào, nhờ các khoản vay công bằng. Càng tin, càng nhiều người vay."
+
+msgid "How much there was at the end of every month, of what people need. Forway pays more for it under {low}."
+msgstr "Có bao nhiêu vào cuối mỗi tháng, so với nhu cầu của mọi người. Dưới {low} thì Forway trả nhiều hơn cho nó."
 
 msgid "How much weaker it makes them. The same joke twice in ten years works half as well."
 msgstr "Nó làm họ yếu đi bao nhiêu. Cùng một trò hai lần trong mười năm chỉ hiệu quả một nửa."
@@ -2589,11 +2619,11 @@ msgstr "Năm nay họ mạnh tới đâu, trên 3. Càng mạnh, họ cho vay �
 msgid "How the bill works"
 msgstr "Hóa đơn hoạt động ra sao"
 
-msgid "How the other regions do. Where people have money, they buy more, and the price goes up."
-msgstr "Tình hình của các vùng khác. Nơi người ta có tiền, họ mua nhiều hơn, và giá tăng."
+msgid "How the other regions do. Where people have money, they buy more, and less of it is left."
+msgstr "Tình hình của các vùng khác. Nơi người ta có tiền, họ mua nhiều hơn, và hàng còn lại ít hơn."
 
-msgid "How the regions that make it do. Calm people without debt make more of it, and the price goes down."
-msgstr "Tình hình của các vùng làm ra nó. Người dân yên ổn, không nợ nần làm ra nhiều hơn, và giá giảm."
+msgid "How the regions that make it do. Calm people without debt make more of it."
+msgstr "Tình hình của các vùng làm ra nó. Người dân yên ổn, không nợ nần làm ra nhiều hơn."
 
 msgid "How they get on with the others"
 msgstr "Quan hệ của họ với những người khác"
@@ -2879,6 +2909,9 @@ msgstr "Miễn phí mà."
 
 msgid "It's in their nature. It bends their mood, and what they do about it."
 msgstr "Đó là bản tính của họ. Nó làm lệch tâm trạng họ, và cách họ hành xử."
+
+msgid "It's on Forway's price board. It costs the same in a good year and in a bad one, until the next board."
+msgstr "Nó nằm trên bảng giá của Forway. Năm tốt hay năm xấu giá vẫn như nhau, cho tới bảng giá tiếp theo."
 
 msgid "Jaciara"
 msgstr "Jaciara"
@@ -3556,6 +3589,9 @@ msgstr "Chuyển lên"
 msgid "Move over. No, more. There. Now we can talk."
 msgstr "Dịch qua. Không, nữa đi. Đó. Giờ ta nói chuyện được rồi."
 
+msgid "Moving prices"
+msgstr "Giá linh động"
+
 msgid "My grandmother warned me about your family. She had notes."
 msgstr "Bà tôi đã cảnh báo tôi về gia đình bạn. Bà có ghi chép hẳn hoi."
 
@@ -3613,6 +3649,9 @@ msgstr "Không bao giờ hẳn là người của bạn. Khó giành được ti
 msgid "Never signs"
 msgstr "Không bao giờ ký"
 
+msgid "New board soon"
+msgstr "Sắp có bảng giá mới"
+
 msgid "New debt"
 msgstr "Nợ mới"
 
@@ -3636,6 +3675,9 @@ msgstr "Thị trấn mới"
 
 msgid "Next bill"
 msgstr "Hóa đơn tới"
+
+msgid "Next board"
+msgstr "Bảng giá tới"
 
 msgid "Next council"
 msgstr "Hội đồng tới"
@@ -4462,8 +4504,8 @@ msgstr "Giá"
 msgid "Price under"
 msgstr "Giá dưới"
 
-msgid "Prices move once a month: by the seasons, by how the towns do, by robbers on the roads, by what you do yourself, and by chance. Every good says why."
-msgstr "Giá thay đổi mỗi tháng một lần: theo mùa, theo tình hình các thị trấn, theo bọn cướp trên đường, theo việc bạn làm, và theo may rủi. Mỗi mặt hàng đều nói rõ vì sao."
+msgid "Prices and shelves move once a month: by the seasons, by how the towns do, by robbers on the roads, by what you do yourself, and by chance. Every good says why."
+msgstr "Giá và kệ hàng thay đổi mỗi tháng một lần: theo mùa, theo tình hình các thị trấn, theo bọn cướp trên đường, theo việc bạn làm, và theo may rủi. Mỗi mặt hàng đều nói rõ vì sao."
 
 msgid "Privacy policy"
 msgstr "Chính sách quyền riêng tư"
@@ -4779,6 +4821,9 @@ msgstr "Thợ làm muối"
 msgid "Saltwater"
 msgstr "Saltwater"
 
+msgid "Same price"
+msgstr "Giá như cũ"
+
 msgid "Same side"
 msgstr "Cùng phe"
 
@@ -4917,6 +4962,12 @@ msgstr "Gửi quà cho Forway. Nó làm dịu mọi vùng, và mỗi lần một
 msgid "Send help"
 msgstr "Gửi giúp đỡ"
 
+msgid "Send it elsewhere"
+msgstr "Gửi đi nơi khác"
+
+msgid "Send more of it here"
+msgstr "Gửi thêm tới đây"
+
 msgid "Send the battalion home"
 msgstr "Cho tiểu đoàn về nhà"
 
@@ -5012,6 +5063,15 @@ msgstr "Bà kể cho mọi người ai đã thắng"
 
 msgid "She writes his contracts"
 msgstr "Cô viết hợp đồng cho ông"
+
+msgid "Shelves"
+msgstr "Kệ hàng"
+
+msgid "Shelves over"
+msgstr "Kệ hàng trên"
+
+msgid "Shelves under"
+msgstr "Kệ hàng dưới"
 
 msgid "Shizue"
 msgstr "Shizue"
@@ -5113,6 +5173,9 @@ msgstr "Một người trong thị trấn để cho vay, thu tiền và đòi c�
 msgid "Somebody important says something about it, and for a year people pay more for it, or less."
 msgstr "Một người quan trọng nói gì đó về nó, và suốt một năm người ta trả nhiều hơn cho nó, hoặc ít hơn."
 
+msgid "Somebody important sends it here for a year, or somewhere else. The price stays, but the shelves fill or empty. People get angry with whoever empties them."
+msgstr "Một người quan trọng gửi nó tới đây trong một năm, hoặc gửi đi nơi khác. Giá giữ nguyên, nhưng các kệ hàng đầy lên hoặc vơi đi. Người ta phẫn nộ với kẻ làm vơi kệ hàng."
+
 msgid "Somebody is looking"
 msgstr "Có người đang tìm"
 
@@ -5172,6 +5235,15 @@ msgstr "Đừng dính vào"
 
 msgid "Stays with you, and trust grows easily."
 msgstr "Ở lại với bạn, và tin cậy dễ lớn lên."
+
+msgid "Steady"
+msgstr "Ổn định"
+
+msgid "Steady price"
+msgstr "Giá ổn định"
+
+msgid "Steady prices"
+msgstr "Giá ổn định"
 
 msgid "Steward"
 msgstr "Quản gia"
@@ -5581,8 +5653,8 @@ msgstr "Băng này giờ là ba thế hệ người làm việc cho một ông t
 msgid "The good costs this much less than its usual price, or even less than that."
 msgstr "Mặt hàng rẻ hơn giá thường chừng này, hoặc còn rẻ hơn nữa."
 
-msgid "The good costs this much more than its usual price, or even more than that."
-msgstr "Mặt hàng đắt hơn giá thường chừng này, hoặc còn đắt hơn nữa."
+msgid "The good costs this much more than its usual price, or even more than that. A steady price stays, so there it's what Forway pays on top."
+msgstr "Mặt hàng đắt hơn giá thường chừng này, hoặc còn đắt hơn nữa. Giá ổn định thì giữ nguyên, nên ở đó tính theo phần Forway trả thêm."
 
 msgid "The guild's book"
 msgstr "Sổ của hội"
@@ -5757,6 +5829,9 @@ msgstr "Máy in lại kẹt"
 
 msgid "The price at the end of every month, against the usual one. The most the Prosperity Treaty allows is {most}."
 msgstr "Giá vào cuối mỗi tháng, so với giá thường. Cao nhất mà Hiệp ước Thịnh vượng cho phép là {most}."
+
+msgid "The price goes up and down. Sell when it's dear."
+msgstr "Giá lên rồi xuống. Hãy bán khi nó đắt."
 
 msgid "The price of everything"
 msgstr "Giá của mọi thứ"
@@ -5988,6 +6063,18 @@ msgstr "Đi và về"
 
 msgid "There is an office of yours in every region, and a clean page with your name on it in every embassy. Everyone owes you something. Nobody has noticed that it's everyone."
 msgstr "Vùng nào cũng có văn phòng của bạn, và đại sứ quán nào cũng có một trang sạch sẽ mang tên bạn. Ai cũng nợ bạn điều gì đó. Chẳng ai để ý rằng đó là tất cả mọi người."
+
+msgid "There is less of it than this share of what people need. Only for goods with a steady price."
+msgstr "Có ít hơn tỷ lệ này so với nhu cầu của mọi người. Chỉ dành cho hàng có giá ổn định."
+
+msgid "There is more of it than this share of what people need. Only for goods with a steady price."
+msgstr "Có nhiều hơn tỷ lệ này so với nhu cầu của mọi người. Chỉ dành cho hàng có giá ổn định."
+
+msgid "There is too little of it. The price stays, and Forway pays this much on top, out of tax money, to whoever brings some."
+msgstr "Có quá ít. Giá giữ nguyên, và Forway trả thêm chừng này, bằng tiền thuế, cho ai mang hàng đến."
+
+msgid "There isn't enough of it for everybody, so nobody may put it in their barns today."
+msgstr "Không đủ cho tất cả mọi người, nên hôm nay không ai được cất nó vào kho."
 
 msgid "There isn't enough. Forway will call in the rest, and take nine tenths of what you earn until it's paid."
 msgstr "Không đủ tiền. Forway sẽ đòi phần còn lại, và lấy chín phần mười thu nhập của bạn cho tới khi trả hết."
@@ -6355,8 +6442,8 @@ msgstr "Toname"
 msgid "Too angry"
 msgstr "Quá giận"
 
-msgid "Too little grew this year. What there is goes to whoever pays most."
-msgstr "Năm nay mọc quá ít. Có bao nhiêu thì về tay người trả cao nhất."
+msgid "Too little grew this year. There isn't enough of it for everybody."
+msgstr "Năm nay mọc quá ít. Không đủ cho tất cả mọi người."
 
 msgid "Took the last tower of the Sand Toll back, and lit its fire again."
 msgstr "Đã giành lại tòa tháp cuối cùng của Sand Toll, và thắp lại ngọn lửa của nó."
@@ -6822,6 +6909,9 @@ msgstr "Khi nào?"
 
 msgid "Where all the reasons push the price. It gets there bit by bit, and chance has a say every month."
 msgstr "Nơi mọi lý do đẩy giá tới. Giá tới đó dần dần, và tháng nào may rủi cũng góp phần."
+
+msgid "Where all the reasons push the shelves. They get there bit by bit, and chance has a say every month."
+msgstr "Nơi mọi lý do đẩy các kệ hàng tới. Chúng tới đó từng chút một, và tháng nào may rủi cũng góp phần."
 
 msgid "Where it goes"
 msgstr "Tiền đi đâu"

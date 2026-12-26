@@ -178,6 +178,9 @@ msgstr "첫 대출부터 첫 집사까지, 안내가 있는 새 가문."
 msgid "A new office opens"
 msgstr "새 사무소가 문을 연다"
 
+msgid "A new price board hangs in every market, until {year}. Your steady goods and your clients who make them go by it from today."
+msgstr "모든 시장에 {year}년까지 쓰는 새 가격표가 걸렸다. 당신의 고정 가격 물건과 그것을 만드는 고객은 오늘부터 이 가격표를 따른다."
+
 msgid "A new vein"
 msgstr "새 광맥"
 
@@ -840,8 +843,8 @@ msgstr "본전 빠른 것부터 사기"
 msgid "Buyers"
 msgstr "사는 이들"
 
-msgid "Buying a lot of it makes it dearer, and selling a lot makes it cheaper. That fades in a few months."
-msgstr "많이 사면 비싸지고, 많이 팔면 싸진다. 몇 달이면 옅어진다."
+msgid "Buying a lot leaves less of it for everybody, and selling a lot leaves more. That fades in a few months."
+msgstr "많이 사면 모두의 몫이 줄고, 많이 팔면 늘어난다. 몇 달이면 옅어진다."
 
 msgid "by 5 years"
 msgstr "5년 단위"
@@ -1334,6 +1337,9 @@ msgstr "엔들리스포그의 배들이 같은 물건을 세금 없이 팔기 �
 msgid "Enemy"
 msgstr "적"
 
+msgid "Enough"
+msgstr "충분"
+
 msgid "Even with every loan called back, there isn't enough for that. The name ends here."
 msgstr "모든 대출을 거둬들여도 그만한 돈은 안 된다. 이름은 여기서 끝난다."
 
@@ -1360,6 +1366,9 @@ msgstr "선물을 줄 때마다 다음 선물이 비싸진다. 후계자가 이�
 
 msgid "Every head"
 msgstr "역대 당주별"
+
+msgid "Every hundred years, at the gathering in Paulin, Forway hangs up new prices. This is how much this one changes."
+msgstr "100년마다 파울린의 모임에서 포웨이가 새 값을 내건다. 이 물건의 값은 이만큼 바뀐다."
 
 msgid "Every kind of decision, such as a town's terms or a late loan, is read by itself: the first gambit that fits wins, and the ones below it don't count. The colour of what it does shows the kind."
 msgstr "마을의 조건이나 연체된 대출 같은 결정은 종류별로 따로 읽는다. 처음으로 들어맞는 갬빗이 이기고, 그 아래는 치지 않는다. 하는 일의 색이 종류를 나타낸다."
@@ -1424,6 +1433,9 @@ msgstr "사무소가 있는 작은 마을 하나마다 모든 대출이 이만�
 msgid "Everybody has a price. Buy a rival a quarter at a time, and each quarter brings you its share every month. With all four, they work for you."
 msgstr "누구에게나 값이 있다. 경쟁자를 4분의 1씩 사면, 하나마다 매달 제 몫을 가져온다. 넷이면 당신을 위해 일한다."
 
+msgid "Everybody knows that it gets dearer at the gathering, so they're stocking up."
+msgstr "모임에서 값이 오른다는 걸 모두 알기에, 미리 쟁여 두고 있다."
+
 msgid "Everybody said {rival} would be gone by now. Everybody hadn't seen who pays their bills."
 msgstr "{rival}: 지금쯤 사라졌을 거라고 모두가 말했다. 누가 그 비용을 대는지는 모두가 보지 못했다."
 
@@ -1447,6 +1459,9 @@ msgstr "칩이 나타낼 수 있는 모든 것. 누르면 설명을 볼 수 있�
 
 msgid "Everything costs one pearl more than last year, and everyone has decided it's the lenders."
 msgstr "모든 게 작년보다 1펄씩 비싸고, 다들 대부업자 탓이라고 결론지었다."
+
+msgid "Everything else has a price that moves. There is more to win there, and more to lose."
+msgstr "나머지는 모두 값이 움직인다. 거기서는 더 많이 벌 수도, 더 많이 잃을 수도 있다."
 
 msgid "Everything she says is true. Read it again."
 msgstr "하는 말은 모두 사실이다. 다시 읽어 보라."
@@ -1667,6 +1682,9 @@ msgstr "사촌 마흔 명, 질문 하나씩"
 msgid "Forway"
 msgstr "포웨이"
 
+msgid "Forway adds"
+msgstr "포웨이가 얹어 줌"
+
 msgid "Forway agrees to pay Cruro directly, and the tribes argue about the money until the toll falls apart."
 msgstr "포웨이가 크루로에 직접 돈을 주기로 하고, 부족들은 통행료가 무너질 때까지 그 돈을 두고 다툰다."
 
@@ -1730,8 +1748,14 @@ msgstr "포웨이는 5년 동안 우위를 준다. 마지막 해에는 영향력
 msgid "Forway has called in more than the house has. At the council, pay what there is."
 msgstr "포웨이가 가문이 가진 것보다 많은 빚을 독촉했다. 평의회에서 있는 대로 내세요."
 
+msgid "Forway holds the price. Sell when the shelves are empty."
+msgstr "포웨이가 값을 붙잡아 둔다. 진열대가 비었을 때 팔자."
+
 msgid "Forway is paid"
 msgstr "포웨이에 돈을 낸다"
+
+msgid "Forway keeps the prices of everyday food on a board. They stay for a hundred years, and in a bad year there is less on the shelves instead. Fill your barns while there is plenty. When it runs short, Forway pays you more than the price to bring it back."
+msgstr "포웨이는 날마다 먹는 음식의 값을 가격표에 정해 둔다. 값은 100년 동안 그대로이고, 나쁜 해에는 그 대신 진열대의 물건이 줄어든다. 넉넉할 때 창고를 채워 두자. 모자라지면, 물건을 다시 가져오는 당신에게 포웨이가 값보다 더 준다."
 
 msgid "Forway lets them make it for all of Vraki."
 msgstr "포웨이가 브라키 전체의 몫을 만들게 한다."
@@ -2475,6 +2499,9 @@ msgstr "당신이 하는 일에 사람들이 얼마나 더, 또는 덜 분노하
 msgid "How much more, or less, you earn while the game is closed."
 msgstr "게임을 꺼 둔 동안 얼마나 더, 또는 덜 버는지."
 
+msgid "How much of it there is, of what people need. At 100% there is enough for everybody."
+msgstr "사람들에게 필요한 양에 견주어 얼마나 있는지. 100%면 모두에게 넉넉하다."
+
 msgid "How much of the money the heir gets."
 msgstr "후계자가 물려받는 돈의 비율."
 
@@ -2492,6 +2519,9 @@ msgstr "가문이 포웨이와 각 궁정에서 얼마나 말발이 서는지, 0
 
 msgid "How much the town trusts you, from fair loans. The more it does, the more people borrow."
 msgstr "공정한 대출로 마을이 당신을 얼마나 신뢰하는지. 신뢰가 클수록 빌리는 사람이 많다."
+
+msgid "How much there was at the end of every month, of what people need. Forway pays more for it under {low}."
+msgstr "매달 말에 얼마나 있었는지를 사람들에게 필요한 양과 견준 것. {low} 아래로 내려가면 포웨이가 돈을 더 준다."
 
 msgid "How much weaker it makes them. The same joke twice in ten years works half as well."
 msgstr "얼마나 약해지는지. 10년 안에 같은 장난을 두 번 하면 효과는 절반이다."
@@ -2511,11 +2541,11 @@ msgstr "올해 얼마나 강한지, 3이 최고다. 강할수록 더 많은 마�
 msgid "How the bill works"
 msgstr "청구서의 작동 방식"
 
-msgid "How the other regions do. Where people have money, they buy more, and the price goes up."
-msgstr "다른 지역의 형편. 돈이 있는 곳에서는 더 많이 사고, 값이 오른다."
+msgid "How the other regions do. Where people have money, they buy more, and less of it is left."
+msgstr "다른 지역의 형편. 돈이 있는 곳에서는 더 많이 사고, 남는 것이 줄어든다."
 
-msgid "How the regions that make it do. Calm people without debt make more of it, and the price goes down."
-msgstr "만드는 지역의 형편. 평온하고 빚 없는 사람들이 더 많이 만들고, 값이 내려간다."
+msgid "How the regions that make it do. Calm people without debt make more of it."
+msgstr "만드는 지역의 형편. 평온하고 빚 없는 사람들이 더 많이 만든다."
 
 msgid "How they get on with the others"
 msgstr "다른 경쟁자들과의 사이"
@@ -2801,6 +2831,9 @@ msgstr "공짜니까."
 
 msgid "It's in their nature. It bends their mood, and what they do about it."
 msgstr "타고난 성격이다. 기분과, 기분에 따라 하는 일을 좌우한다."
+
+msgid "It's on Forway's price board. It costs the same in a good year and in a bad one, until the next board."
+msgstr "포웨이의 가격표에 올라 있다. 다음 가격표가 나올 때까지, 좋은 해에도 나쁜 해에도 값이 같다."
 
 msgid "Jaciara"
 msgstr "자시아라"
@@ -3457,6 +3490,9 @@ msgstr "위로 옮기기"
 msgid "Move over. No, more. There. Now we can talk."
 msgstr "비켜 봐. 아니, 더. 됐다. 이제 얘기하세."
 
+msgid "Moving prices"
+msgstr "변동 가격"
+
 msgid "My grandmother warned me about your family. She had notes."
 msgstr "할머니가 당신네 집안을 조심하랬어요. 메모도 있었죠."
 
@@ -3514,6 +3550,9 @@ msgstr "온전히 당신 편은 아니다. 신뢰를 얻기 어렵다."
 msgid "Never signs"
 msgstr "서명 안 함"
 
+msgid "New board soon"
+msgstr "곧 새 가격표"
+
 msgid "New debt"
 msgstr "새 빚"
 
@@ -3537,6 +3576,9 @@ msgstr "새 마을로"
 
 msgid "Next bill"
 msgstr "다음 청구서"
+
+msgid "Next board"
+msgstr "다음 가격표"
 
 msgid "Next council"
 msgstr "다음 평의회"
@@ -4357,8 +4399,8 @@ msgstr "값"
 msgid "Price under"
 msgstr "값이 더 쌈:"
 
-msgid "Prices move once a month: by the seasons, by how the towns do, by robbers on the roads, by what you do yourself, and by chance. Every good says why."
-msgstr "값은 한 달에 한 번 움직인다. 계절, 마을의 형편, 길 위의 강도, 당신이 하는 일, 그리고 운에 따라. 물건마다 이유가 적혀 있다."
+msgid "Prices and shelves move once a month: by the seasons, by how the towns do, by robbers on the roads, by what you do yourself, and by chance. Every good says why."
+msgstr "값과 진열대는 한 달에 한 번 움직인다. 계절, 마을의 형편, 길 위의 강도, 당신이 하는 일, 그리고 운에 따라. 물건마다 이유가 적혀 있다."
 
 msgid "Privacy policy"
 msgstr "개인정보 처리방침"
@@ -4665,6 +4707,9 @@ msgstr "소금 제조인"
 msgid "Saltwater"
 msgstr "솔트워터"
 
+msgid "Same price"
+msgstr "값 그대로"
+
 msgid "Same side"
 msgstr "같은 편"
 
@@ -4800,6 +4845,12 @@ msgstr "포웨이에 선물을 보낸다. 모든 지역이 가라앉고, 다음 
 msgid "Send help"
 msgstr "도움 보내기"
 
+msgid "Send it elsewhere"
+msgstr "다른 곳으로 보내기"
+
+msgid "Send more of it here"
+msgstr "이곳으로 더 보내기"
+
 msgid "Send the battalion home"
 msgstr "대대 돌려보내기"
 
@@ -4895,6 +4946,15 @@ msgstr "누가 이겼는지 떠벌렸다"
 
 msgid "She writes his contracts"
 msgstr "계약서를 대신 써 준다"
+
+msgid "Shelves"
+msgstr "진열대"
+
+msgid "Shelves over"
+msgstr "진열대가 더 참:"
+
+msgid "Shelves under"
+msgstr "진열대가 더 빔:"
 
 msgid "Shizue"
 msgstr "시즈에"
@@ -4996,6 +5056,9 @@ msgstr "당신 대신 빌려주고, 거두고, 연체된 대출을 쫓아다닐 
 msgid "Somebody important says something about it, and for a year people pay more for it, or less."
 msgstr "중요한 사람이 이 물건 이야기를 하면, 1년 동안 사람들이 돈을 더 내거나 덜 낸다."
 
+msgid "Somebody important sends it here for a year, or somewhere else. The price stays, but the shelves fill or empty. People get angry with whoever empties them."
+msgstr "중요한 사람이 1년 동안 이 물건을 이곳으로, 또는 다른 곳으로 보낸다. 값은 그대로이지만 진열대가 차거나 빈다. 사람들은 진열대를 비우는 사람에게 분노한다."
+
 msgid "Somebody is looking"
 msgstr "누가 찾는 중"
 
@@ -5055,6 +5118,15 @@ msgstr "끼어들지 않기"
 
 msgid "Stays with you, and trust grows easily."
 msgstr "곁에 머물고, 신뢰도 쉽게 자란다."
+
+msgid "Steady"
+msgstr "고정"
+
+msgid "Steady price"
+msgstr "고정 가격"
+
+msgid "Steady prices"
+msgstr "고정 가격"
 
 msgid "Steward"
 msgstr "집사"
@@ -5452,8 +5524,8 @@ msgstr "패거리는 이제 삼대째다. 더는 이유를 말하지 않는 두�
 msgid "The good costs this much less than its usual price, or even less than that."
 msgstr "물건이 평소 값보다 이만큼, 또는 그보다 더 싸다."
 
-msgid "The good costs this much more than its usual price, or even more than that."
-msgstr "물건이 평소 값보다 이만큼, 또는 그보다 더 비싸다."
+msgid "The good costs this much more than its usual price, or even more than that. A steady price stays, so there it's what Forway pays on top."
+msgstr "물건이 평소 값보다 이만큼, 또는 그보다 더 비싸다. 고정 가격은 그대로이므로, 거기서는 포웨이가 얹어 주는 몫으로 따진다."
 
 msgid "The guild's book"
 msgstr "길드의 장부"
@@ -5628,6 +5700,9 @@ msgstr "인쇄기가 또 멈췄다"
 
 msgid "The price at the end of every month, against the usual one. The most the Prosperity Treaty allows is {most}."
 msgstr "매달 말의 값을 평소 값과 견준 것. 《번영 조약》이 허락하는 최고치는 {most}."
+
+msgid "The price goes up and down. Sell when it's dear."
+msgstr "값이 오르내린다. 비쌀 때 팔자."
 
 msgid "The price of everything"
 msgstr "모든 것의 값"
@@ -5859,6 +5934,18 @@ msgstr "왕복"
 
 msgid "There is an office of yours in every region, and a clean page with your name on it in every embassy. Everyone owes you something. Nobody has noticed that it's everyone."
 msgstr "모든 지역에 당신의 사무소가 있고, 모든 대사관에 당신 이름이 적힌 깨끗한 쪽이 있다. 모두가 당신에게 뭔가 빚지고 있다. 그게 정말 모두라는 걸 아무도 눈치채지 못했다."
+
+msgid "There is less of it than this share of what people need. Only for goods with a steady price."
+msgstr "사람들에게 필요한 양의 이 비율보다 적게 있다. 고정 가격 물건에만 쓴다."
+
+msgid "There is more of it than this share of what people need. Only for goods with a steady price."
+msgstr "사람들에게 필요한 양의 이 비율보다 많이 있다. 고정 가격 물건에만 쓴다."
+
+msgid "There is too little of it. The price stays, and Forway pays this much on top, out of tax money, to whoever brings some."
+msgstr "물건이 너무 적다. 값은 그대로이고, 가져오는 사람에게 포웨이가 세금으로 이만큼 더 얹어 준다."
+
+msgid "There isn't enough of it for everybody, so nobody may put it in their barns today."
+msgstr "모두에게 돌아갈 만큼 없어서, 오늘은 아무도 창고에 넣을 수 없다."
 
 msgid "There isn't enough. Forway will call in the rest, and take nine tenths of what you earn until it's paid."
 msgstr "돈이 모자란다. 포웨이가 나머지를 회수하고, 다 갚을 때까지 버는 돈의 10분의 9를 가져간다."
@@ -6226,8 +6313,8 @@ msgstr "토나메"
 msgid "Too angry"
 msgstr "너무 화남"
 
-msgid "Too little grew this year. What there is goes to whoever pays most."
-msgstr "올해는 너무 적게 자랐다. 있는 것은 가장 많이 내는 사람에게 간다."
+msgid "Too little grew this year. There isn't enough of it for everybody."
+msgstr "올해는 너무 적게 자랐다. 모두에게 돌아갈 만큼은 없다."
 
 msgid "Took the last tower of the Sand Toll back, and lit its fire again."
 msgstr "샌드 톨의 마지막 탑을 되찾고, 그 불을 다시 밝혔다."
@@ -6687,6 +6774,9 @@ msgstr "언제?"
 
 msgid "Where all the reasons push the price. It gets there bit by bit, and chance has a say every month."
 msgstr "모든 이유가 값을 밀고 가는 곳. 조금씩 다가가고, 매달 운도 끼어든다."
+
+msgid "Where all the reasons push the shelves. They get there bit by bit, and chance has a say every month."
+msgstr "모든 이유가 진열대를 밀고 가는 곳. 조금씩 그곳에 가까워지고, 달마다 운도 끼어든다."
 
 msgid "Where it goes"
 msgstr "돈이 가는 곳"

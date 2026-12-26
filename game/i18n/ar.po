@@ -178,6 +178,9 @@ msgstr "عائلة جديدة مع الدليل، من القرض الأول إ�
 msgid "A new office opens"
 msgstr "يُفتح مكتب جديد"
 
+msgid "A new price board hangs in every market, until {year}. Your steady goods and your clients who make them go by it from today."
+msgstr "لوحة أسعار جديدة معلّقة في كل سوق، حتى سنة {year}. سلعك الثابتة وزبائنك الذين يصنعونها يتبعونها من اليوم."
+
 msgid "A new vein"
 msgstr "عرق جديد"
 
@@ -841,8 +844,8 @@ msgstr "اشترِ الأسرع استردادًا"
 msgid "Buyers"
 msgstr "المشترون"
 
-msgid "Buying a lot of it makes it dearer, and selling a lot makes it cheaper. That fades in a few months."
-msgstr "شراء الكثير منها يرفع سعرها، وبيع الكثير منها يخفضه. ويزول ذلك في بضعة أشهر."
+msgid "Buying a lot leaves less of it for everybody, and selling a lot leaves more. That fades in a few months."
+msgstr "شراء الكثير منها يترك للجميع أقل، وبيع الكثير منها يترك أكثر. ويزول ذلك في بضعة أشهر."
 
 msgid "by 5 years"
 msgstr "كل 5 سنوات"
@@ -1342,6 +1345,9 @@ msgstr "تبدأ قوارب إندلس فوغ ببيع البضائع نفسها
 msgid "Enemy"
 msgstr "عدو"
 
+msgid "Enough"
+msgstr "ما يكفي"
+
 msgid "Even with every loan called back, there isn't enough for that. The name ends here."
 msgstr "حتى لو استُردّت كل القروض، فلا يكفي المال لذلك. ينتهي الاسم هنا."
 
@@ -1368,6 +1374,9 @@ msgstr "كل هدية ترفع ثمن التي تليها، حتى يتسلّم 
 
 msgid "Every head"
 msgstr "كل الرؤساء"
+
+msgid "Every hundred years, at the gathering in Paulin, Forway hangs up new prices. This is how much this one changes."
+msgstr "كل مئة سنة، في اجتماع باولين، تعلّق فورواي أسعارًا جديدة. وهذا مقدار تغيّر هذا السعر."
 
 msgid "Every kind of decision, such as a town's terms or a late loan, is read by itself: the first gambit that fits wins, and the ones below it don't count. The colour of what it does shows the kind."
 msgstr "كل نوع من القرارات، مثل شروط بلدة أو قرض متأخر، يُقرأ وحده: أول مناورة تنطبق هي التي تفوز، وما تحتها لا يُحسب. ولون ما تفعله يدل على النوع."
@@ -1432,6 +1441,9 @@ msgstr "كل قرية لك فيها مكتب تكبّر كل قروضك بهذا
 msgid "Everybody has a price. Buy a rival a quarter at a time, and each quarter brings you its share every month. With all four, they work for you."
 msgstr "لكل واحد ثمن. اشترِ منافسًا ربعًا بعد ربع، وكل ربع يجلب لك حصته كل شهر. وبالأربعة يعمل لحسابك."
 
+msgid "Everybody knows that it gets dearer at the gathering, so they're stocking up."
+msgstr "الجميع يعرف أن سعرها سيرتفع في الاجتماع، لذلك يخزّنونها."
+
 msgid "Everybody said {rival} would be gone by now. Everybody hadn't seen who pays their bills."
 msgstr "قال الجميع إن {rival} لن يبقى لهم أثر الآن. والجميع لم يروا من يدفع الفواتير."
 
@@ -1455,6 +1467,9 @@ msgstr "كل ما يمكن أن تعنيه شارة. اضغط واحدة لتق�
 
 msgid "Everything costs one pearl more than last year, and everyone has decided it's the lenders."
 msgstr "كل شيء أغلى بـ1 بيرل من العام الماضي، وقد قرر الجميع أن السبب هم المُقرضون."
+
+msgid "Everything else has a price that moves. There is more to win there, and more to lose."
+msgstr "كل ما عدا ذلك له سعر يتحرك. هناك ما تكسبه أكثر، وما تخسره أكثر."
 
 msgid "Everything she says is true. Read it again."
 msgstr "كل ما تقوله صحيح. اقرأه مرة أخرى."
@@ -1666,6 +1681,9 @@ msgstr "أربعون ابن عم، لكل واحد سؤال"
 msgid "Forway"
 msgstr "فورواي"
 
+msgid "Forway adds"
+msgstr "فورواي تضيف"
+
 msgid "Forway agrees to pay Cruro directly, and the tribes argue about the money until the toll falls apart."
 msgstr "توافق فورواي على الدفع لكرورو مباشرة، وتتجادل القبائل على المال حتى ينهار المكس."
 
@@ -1729,8 +1747,14 @@ msgstr "تمنح فورواي الأفضلية لخمس سنوات. وفي ال�
 msgid "Forway has called in more than the house has. At the council, pay what there is."
 msgstr "طالبت فورواي بأكثر مما لدى العائلة. في المجلس، ادفع ما هو موجود."
 
+msgid "Forway holds the price. Sell when the shelves are empty."
+msgstr "فورواي تثبّت السعر. بِع حين تكون الرفوف فارغة."
+
 msgid "Forway is paid"
 msgstr "يُدفع لفورواي"
+
+msgid "Forway keeps the prices of everyday food on a board. They stay for a hundred years, and in a bad year there is less on the shelves instead. Fill your barns while there is plenty. When it runs short, Forway pays you more than the price to bring it back."
+msgstr "تثبّت فورواي أسعار الطعام اليومي على لوحة. تبقى مئة سنة، وفي السنة السيئة يقل ما على الرفوف بدلًا من ذلك. املأ مخازنك ما دام هناك الكثير. وحين يشحّ الطعام، تدفع لك فورواي أكثر من السعر لتعيده."
 
 msgid "Forway lets them make it for all of Vraki."
 msgstr "تسمح لهم فورواي بصنعها لكل فراكي."
@@ -2476,6 +2500,9 @@ msgstr "كم يُغضب الناسَ ما تفعله أكثر، أو أقل."
 msgid "How much more, or less, you earn while the game is closed."
 msgstr "كم تكسب أكثر، أو أقل، حين تكون اللعبة مغلقة."
 
+msgid "How much of it there is, of what people need. At 100% there is enough for everybody."
+msgstr "كم يوجد منها، مقارنة بما يحتاجه الناس. عند 100% يوجد ما يكفي الجميع."
+
 msgid "How much of the money the heir gets."
 msgstr "كم من المال ينال الوريث."
 
@@ -2493,6 +2520,9 @@ msgstr "كم للعائلة من كلمة لدى فورواي وفي كل بلا
 
 msgid "How much the town trusts you, from fair loans. The more it does, the more people borrow."
 msgstr "مدى ثقة البلدة بك، من القروض المنصفة. كلما زادت، زاد المقترضون."
+
+msgid "How much there was at the end of every month, of what people need. Forway pays more for it under {low}."
+msgstr "كم كان يوجد منها عند نهاية كل شهر، مقارنة بما يحتاجه الناس. تدفع فورواي فيها أكثر تحت {low}."
 
 msgid "How much weaker it makes them. The same joke twice in ten years works half as well."
 msgstr "كم يضعفه ذلك. والمزحة نفسها مرتين في عشر سنوات تعمل بنصف القوة."
@@ -2512,11 +2542,11 @@ msgstr "مدى القوة هذه السنة، من 3. كلما زادت، زاد
 msgid "How the bill works"
 msgstr "كيف تعمل الفاتورة"
 
-msgid "How the other regions do. Where people have money, they buy more, and the price goes up."
-msgstr "حال المناطق الأخرى. حيث يملك الناس المال يشترون أكثر، ويرتفع السعر."
+msgid "How the other regions do. Where people have money, they buy more, and less of it is left."
+msgstr "حال المناطق الأخرى. حيث يملك الناس المال يشترون أكثر، فيبقى منها أقل."
 
-msgid "How the regions that make it do. Calm people without debt make more of it, and the price goes down."
-msgstr "حال المناطق التي تصنعها. الناس الهادئون بلا ديون يصنعون أكثر، فينخفض السعر."
+msgid "How the regions that make it do. Calm people without debt make more of it."
+msgstr "حال المناطق التي تصنعها. الناس الهادئون بلا ديون يصنعون أكثر."
 
 msgid "How they get on with the others"
 msgstr "علاقته بالآخرين"
@@ -2817,6 +2847,9 @@ msgstr "هذا مجاني."
 
 msgid "It's in their nature. It bends their mood, and what they do about it."
 msgstr "هذا في طبعه. يؤثر في مزاجه، وفيما يفعله بسببه."
+
+msgid "It's on Forway's price board. It costs the same in a good year and in a bad one, until the next board."
+msgstr "إنها على لوحة أسعار فورواي. سعرها واحد في السنة الجيدة والسنة السيئة، حتى اللوحة القادمة."
 
 msgid "Jaciara"
 msgstr "جاسيارا"
@@ -3475,6 +3508,9 @@ msgstr "ارفعها"
 msgid "Move over. No, more. There. Now we can talk."
 msgstr "تزحزح. لا، أكثر. هكذا. الآن نستطيع أن نتكلم."
 
+msgid "Moving prices"
+msgstr "الأسعار المتغيرة"
+
 msgid "My grandmother warned me about your family. She had notes."
 msgstr "جدتي حذّرتني من عائلتك. كانت لديها ملاحظات."
 
@@ -3532,6 +3568,9 @@ msgstr "ليس لك تمامًا أبدًا. كسب الثقة صعب."
 msgid "Never signs"
 msgstr "لا توقّع أبدًا"
 
+msgid "New board soon"
+msgstr "لوحة جديدة قريبًا"
+
 msgid "New debt"
 msgstr "ديون جديدة"
 
@@ -3552,6 +3591,9 @@ msgstr "بلدات جديدة"
 
 msgid "Next bill"
 msgstr "الفاتورة التالية"
+
+msgid "Next board"
+msgstr "اللوحة القادمة"
 
 msgid "Next council"
 msgstr "المجلس التالي"
@@ -4423,8 +4465,8 @@ msgstr "السعر"
 msgid "Price under"
 msgstr "السعر تحت"
 
-msgid "Prices move once a month: by the seasons, by how the towns do, by robbers on the roads, by what you do yourself, and by chance. Every good says why."
-msgstr "تتحرك الأسعار مرة في الشهر: بالمواسم، وبحال البلدات، وبقطّاع الطرق، وبما تفعله أنت، وبالحظ. وكل سلعة تقول السبب."
+msgid "Prices and shelves move once a month: by the seasons, by how the towns do, by robbers on the roads, by what you do yourself, and by chance. Every good says why."
+msgstr "تتحرك الأسعار والرفوف مرة في الشهر: بالمواسم، وبحال البلدات، وبقطّاع الطرق، وبما تفعله أنت، وبالحظ. وكل سلعة تقول السبب."
 
 msgid "Privacy policy"
 msgstr "سياسة الخصوصية"
@@ -4735,6 +4777,9 @@ msgstr "روبرت"
 msgid "Salt maker"
 msgstr "صانع ملح"
 
+msgid "Same price"
+msgstr "السعر نفسه"
+
 msgid "Same side"
 msgstr "الجانب نفسه"
 
@@ -4867,6 +4912,12 @@ msgstr "أرسل هدية إلى فورواي. تهدّئ كل المناطق، 
 msgid "Send help"
 msgstr "أرسل عونًا"
 
+msgid "Send it elsewhere"
+msgstr "أرسلها إلى مكان آخر"
+
+msgid "Send more of it here"
+msgstr "أرسل المزيد إلى هنا"
+
 msgid "Send the battalion home"
 msgstr "إعادة الكتيبة إلى ديارها"
 
@@ -4962,6 +5013,15 @@ msgstr "أخبرت الناس بمن ربح"
 
 msgid "She writes his contracts"
 msgstr "تكتب له عقوده"
+
+msgid "Shelves"
+msgstr "الرفوف"
+
+msgid "Shelves over"
+msgstr "الرفوف فوق"
+
+msgid "Shelves under"
+msgstr "الرفوف تحت"
 
 msgid "Shizue"
 msgstr "شيزوي"
@@ -5068,6 +5128,9 @@ msgstr "شخص من البلدة يُقرض ويحصّل ويلاحق القرو
 msgid "Somebody important says something about it, and for a year people pay more for it, or less."
 msgstr "شخص مهم يقول شيئًا عنها، فيدفع الناس فيها أكثر لمدة سنة، أو أقل."
 
+msgid "Somebody important sends it here for a year, or somewhere else. The price stays, but the shelves fill or empty. People get angry with whoever empties them."
+msgstr "شخص مهم يرسلها إلى هنا لمدة سنة، أو إلى مكان آخر. السعر لا يتغير، لكن الرفوف تمتلئ أو تفرغ. ويغضب الناس ممن يفرغها."
+
 msgid "Somebody is looking"
 msgstr "البحث جارٍ"
 
@@ -5127,6 +5190,15 @@ msgstr "ابقَ بعيدًا عن الأمر"
 
 msgid "Stays with you, and trust grows easily."
 msgstr "يبقى معك، والثقة تنمو بسهولة."
+
+msgid "Steady"
+msgstr "ثابت"
+
+msgid "Steady price"
+msgstr "سعر ثابت"
+
+msgid "Steady prices"
+msgstr "الأسعار الثابتة"
 
 msgid "Steward"
 msgstr "وكيل"
@@ -5524,8 +5596,8 @@ msgstr "العصابة الآن ثلاثة أجيال من الناس يعملو
 msgid "The good costs this much less than its usual price, or even less than that."
 msgstr "السلعة أرخص من سعرها المعتاد بهذا القدر، أو بأكثر منه."
 
-msgid "The good costs this much more than its usual price, or even more than that."
-msgstr "السلعة أغلى من سعرها المعتاد بهذا القدر، أو بأكثر منه."
+msgid "The good costs this much more than its usual price, or even more than that. A steady price stays, so there it's what Forway pays on top."
+msgstr "السلعة أغلى من سعرها المعتاد بهذا القدر، أو بأكثر منه. السعر الثابت لا يتغير، لذلك يُحسب هناك ما تدفعه فورواي فوقه."
 
 msgid "The guild's book"
 msgstr "دفتر النقابة"
@@ -5700,6 +5772,9 @@ msgstr "المطبعة عالقة مجددًا"
 
 msgid "The price at the end of every month, against the usual one. The most the Prosperity Treaty allows is {most}."
 msgstr "السعر عند نهاية كل شهر، مقارنة بالسعر المعتاد. أقصى ما تسمح به معاهدة الرخاء هو {most}."
+
+msgid "The price goes up and down. Sell when it's dear."
+msgstr "السعر يرتفع وينخفض. بِع حين تكون غالية."
 
 msgid "The price of everything"
 msgstr "سعر كل شيء"
@@ -5931,6 +6006,18 @@ msgstr "ذهابًا وإيابًا"
 
 msgid "There is an office of yours in every region, and a clean page with your name on it in every embassy. Everyone owes you something. Nobody has noticed that it's everyone."
 msgstr "لك مكتب في كل منطقة، وصفحة نظيفة باسمك في كل سفارة. الجميع مدينون لك بشيء. ولم يلحظ أحد أنهم الجميع حقًا."
+
+msgid "There is less of it than this share of what people need. Only for goods with a steady price."
+msgstr "الموجود منها أقل من هذه النسبة مما يحتاجه الناس. فقط للسلع ذات السعر الثابت."
+
+msgid "There is more of it than this share of what people need. Only for goods with a steady price."
+msgstr "الموجود منها أكثر من هذه النسبة مما يحتاجه الناس. فقط للسلع ذات السعر الثابت."
+
+msgid "There is too little of it. The price stays, and Forway pays this much on top, out of tax money, to whoever brings some."
+msgstr "الموجود منها قليل جدًا. السعر لا يتغير، وتدفع فورواي هذا القدر فوقه، من أموال الضرائب، لمن يجلب منها."
+
+msgid "There isn't enough of it for everybody, so nobody may put it in their barns today."
+msgstr "لا يوجد منها ما يكفي الجميع، لذلك لا يُسمح لأحد بوضعها في مخازنه اليوم."
 
 msgid "There isn't enough. Forway will call in the rest, and take nine tenths of what you earn until it's paid."
 msgstr "المال لا يكفي. ستطالب فورواي بالباقي، وتأخذ تسعة أعشار ما تكسبه حتى يُسدَّد."
@@ -6268,8 +6355,8 @@ msgstr "تتوغل مزارع توليريديمي الجديدة بين الأ�
 msgid "Too angry"
 msgstr "غاضب جدًا"
 
-msgid "Too little grew this year. What there is goes to whoever pays most."
-msgstr "نما القليل جدًا هذه السنة. والموجود يذهب إلى من يدفع أكثر."
+msgid "Too little grew this year. There isn't enough of it for everybody."
+msgstr "نما القليل جدًا هذه السنة. لا يوجد ما يكفي الجميع."
 
 msgid "Took the last tower of the Sand Toll back, and lit its fire again."
 msgstr "استعادة آخر برج لساند تول، وإشعال ناره من جديد."
@@ -6714,6 +6801,9 @@ msgstr "متى؟"
 
 msgid "Where all the reasons push the price. It gets there bit by bit, and chance has a say every month."
 msgstr "حيث تدفع كل الأسباب السعر. يصل إليه شيئًا فشيئًا، وللحظ كلمة كل شهر."
+
+msgid "Where all the reasons push the shelves. They get there bit by bit, and chance has a say every month."
+msgstr "إلى أين تدفع كل الأسباب الرفوف. تصل إلى هناك شيئًا فشيئًا، وللحظ كلمته كل شهر."
 
 msgid "Where it goes"
 msgstr "إلى أين يذهب"

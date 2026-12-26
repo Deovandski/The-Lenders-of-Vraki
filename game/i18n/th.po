@@ -178,6 +178,9 @@ msgstr "ตระกูลใหม่พร้อมคำแนะนำ ต�
 msgid "A new office opens"
 msgstr "สำนักงานใหม่เปิด"
 
+msgid "A new price board hangs in every market, until {year}. Your steady goods and your clients who make them go by it from today."
+msgstr "ป้ายราคาใหม่แขวนอยู่ในทุกตลาด จนถึงปี {year} สินค้าราคาคงที่ของคุณและลูกค้าของคุณที่ทำมันจะใช้ราคาตามป้ายนี้ตั้งแต่วันนี้"
+
 msgid "A new vein"
 msgstr "สายแร่ใหม่"
 
@@ -831,8 +834,8 @@ msgstr "ซื้อสิ่งที่คืนทุนก่อน"
 msgid "Buyers"
 msgstr "ผู้ซื้อ"
 
-msgid "Buying a lot of it makes it dearer, and selling a lot makes it cheaper. That fades in a few months."
-msgstr "ซื้อมากทำให้แพงขึ้น ขายมากทำให้ถูกลง ผลนี้จางไปในไม่กี่เดือน"
+msgid "Buying a lot leaves less of it for everybody, and selling a lot leaves more. That fades in a few months."
+msgstr "ซื้อมากทำให้เหลือน้อยลงสำหรับทุกคน ขายมากทำให้เหลือมากขึ้น ผลนี้จางไปในไม่กี่เดือน"
 
 msgid "by 5 years"
 msgstr "ทุก 5 ปี"
@@ -1322,6 +1325,9 @@ msgstr "เรือของเอนด์เลสฟอกเริ่มข
 msgid "Enemy"
 msgstr "ศัตรู"
 
+msgid "Enough"
+msgstr "พอ"
+
 msgid "Even with every loan called back, there isn't enough for that. The name ends here."
 msgstr "ต่อให้เรียกเงินกู้คืนทุกก้อน ก็ยังไม่พอ ชื่อนี้จบลงตรงนี้"
 
@@ -1348,6 +1354,9 @@ msgstr "ของขวัญทุกชิ้นทำให้ชิ้นต
 
 msgid "Every head"
 msgstr "ผู้นำทุกคน"
+
+msgid "Every hundred years, at the gathering in Paulin, Forway hangs up new prices. This is how much this one changes."
+msgstr "ทุกหนึ่งร้อยปี ในการชุมนุมเดือนเปาลิน ฟอร์เวย์จะแขวนราคาใหม่ ราคานี้จะเปลี่ยนไปเท่านี้"
 
 msgid "Every kind of decision, such as a town's terms or a late loan, is read by itself: the first gambit that fits wins, and the ones below it don't count. The colour of what it does shows the kind."
 msgstr "การตัดสินใจแต่ละชนิด เช่น เงื่อนไขของเมืองหรือเงินกู้ที่ค้างชำระ จะอ่านแยกกัน แกมบิตแรกที่เข้าเงื่อนไขชนะ และข้อที่อยู่ข้างล่างไม่นับ สีของสิ่งที่มันทำบอกชนิด"
@@ -1412,6 +1421,9 @@ msgstr "ทุกหมู่บ้านที่คุณมีสำนัก
 msgid "Everybody has a price. Buy a rival a quarter at a time, and each quarter brings you its share every month. With all four, they work for you."
 msgstr "ทุกคนมีราคา ซื้อคู่แข่งทีละหนึ่งในสี่ แล้วแต่ละส่วนจะให้ส่วนแบ่งคุณทุกเดือน ถ้าครบสี่ส่วน พวกเขาจะทำงานให้คุณ"
 
+msgid "Everybody knows that it gets dearer at the gathering, so they're stocking up."
+msgstr "ทุกคนรู้ว่ามันจะแพงขึ้นในการชุมนุม จึงพากันกักตุน"
+
 msgid "Everybody said {rival} would be gone by now. Everybody hadn't seen who pays their bills."
 msgstr "ใครๆ ก็บอกว่าป่านนี้ {rival} คงหายไปแล้ว ใครๆ ไม่ได้เห็นว่าใครจ่ายบิลให้"
 
@@ -1435,6 +1447,9 @@ msgstr "ทุกอย่างที่ป้ายหมายถึงได
 
 msgid "Everything costs one pearl more than last year, and everyone has decided it's the lenders."
 msgstr "ทุกอย่างแพงกว่าปีที่แล้วหนึ่งเพิร์ล และทุกคนสรุปแล้วว่าเป็นเพราะเจ้าหนี้"
+
+msgid "Everything else has a price that moves. There is more to win there, and more to lose."
+msgstr "อย่างอื่นทั้งหมดมีราคาที่ขยับได้ ตรงนั้นได้มากกว่า และเสียมากกว่า"
 
 msgid "Everything she says is true. Read it again."
 msgstr "ทุกอย่างที่เธอพูดเป็นความจริง อ่านอีกรอบ"
@@ -1646,6 +1661,9 @@ msgstr "ลูกพี่ลูกน้องสี่สิบคน คน�
 msgid "Forway"
 msgstr "ฟอร์เวย์"
 
+msgid "Forway adds"
+msgstr "ฟอร์เวย์จ่ายเพิ่ม"
+
 msgid "Forway agrees to pay Cruro directly, and the tribes argue about the money until the toll falls apart."
 msgstr "ฟอร์เวย์ตกลงจ่ายครูโรโดยตรง และเผ่าต่างๆ เถียงกันเรื่องเงินจนการเก็บค่าผ่านทางล่มสลาย"
 
@@ -1709,8 +1727,14 @@ msgstr "ฟอร์เวย์ให้ความได้เปรียบ
 msgid "Forway has called in more than the house has. At the council, pay what there is."
 msgstr "ฟอร์เวย์ทวงมากกว่าที่ตระกูลมี ที่สภา มีเท่าไรก็จ่ายเท่านั้น"
 
+msgid "Forway holds the price. Sell when the shelves are empty."
+msgstr "ฟอร์เวย์ตรึงราคาไว้ ขายตอนที่ชั้นวางว่าง"
+
 msgid "Forway is paid"
 msgstr "จ่ายให้ฟอร์เวย์แล้ว"
+
+msgid "Forway keeps the prices of everyday food on a board. They stay for a hundred years, and in a bad year there is less on the shelves instead. Fill your barns while there is plenty. When it runs short, Forway pays you more than the price to bring it back."
+msgstr "ฟอร์เวย์ตรึงราคาอาหารประจำวันไว้บนป้าย ราคาคงเดิมหนึ่งร้อยปี ส่วนในปีที่แย่ ของบนชั้นวางจะน้อยลงแทน เติมยุ้งของคุณตอนที่ของยังมีมาก เมื่อของขาด ฟอร์เวย์จะจ่ายให้คุณมากกว่าราคาเพื่อนำมันกลับมา"
 
 msgid "Forway lets them make it for all of Vraki."
 msgstr "ฟอร์เวย์ให้พวกเขาทำสำหรับทั้งวรากี"
@@ -2451,6 +2475,9 @@ msgstr "สิ่งที่คุณทำยั่วให้คนโกร
 msgid "How much more, or less, you earn while the game is closed."
 msgstr "หาเงินได้มากขึ้นหรือน้อยลงเท่าไรตอนปิดเกม"
 
+msgid "How much of it there is, of what people need. At 100% there is enough for everybody."
+msgstr "มีอยู่เท่าไร เทียบกับที่ผู้คนต้องการ ที่ 100% มีพอสำหรับทุกคน"
+
 msgid "How much of the money the heir gets."
 msgstr "ทายาทได้เงินเท่าไร"
 
@@ -2468,6 +2495,9 @@ msgstr "ตระกูลมีปากมีเสียงกับฟอร
 
 msgid "How much the town trusts you, from fair loans. The more it does, the more people borrow."
 msgstr "เมืองไว้ใจคุณแค่ไหน ได้จากเงินกู้ที่เป็นธรรม ยิ่งไว้ใจ คนยิ่งมากู้"
+
+msgid "How much there was at the end of every month, of what people need. Forway pays more for it under {low}."
+msgstr "มีอยู่เท่าไรตอนสิ้นเดือนของทุกเดือน เทียบกับที่ผู้คนต้องการ ฟอร์เวย์จ่ายแพงขึ้นเมื่อต่ำกว่า {low}"
 
 msgid "How much weaker it makes them. The same joke twice in ten years works half as well."
 msgstr "ทำให้เขาอ่อนแอลงเท่าไร มุกเดิมสองครั้งในสิบปีได้ผลแค่ครึ่งเดียว"
@@ -2487,11 +2517,11 @@ msgstr "ปีนี้แข็งแกร่งแค่ไหน เต็�
 msgid "How the bill works"
 msgstr "บิลทำงานอย่างไร"
 
-msgid "How the other regions do. Where people have money, they buy more, and the price goes up."
-msgstr "ภูมิภาคอื่นเป็นอย่างไร ที่ไหนผู้คนมีเงิน ก็จะซื้อมากขึ้น และราคาก็ขึ้น"
+msgid "How the other regions do. Where people have money, they buy more, and less of it is left."
+msgstr "ภูมิภาคอื่นเป็นอย่างไร ที่ไหนผู้คนมีเงิน ก็จะซื้อมากขึ้น และเหลือน้อยลง"
 
-msgid "How the regions that make it do. Calm people without debt make more of it, and the price goes down."
-msgstr "ภูมิภาคที่ทำสินค้านี้เป็นอย่างไร ผู้คนที่สงบและไม่มีหนี้ทำได้มากกว่า และราคาก็ลดลง"
+msgid "How the regions that make it do. Calm people without debt make more of it."
+msgstr "ภูมิภาคที่ทำสินค้านี้เป็นอย่างไร ผู้คนที่สงบและไม่มีหนี้ทำได้มากกว่า"
 
 msgid "How they get on with the others"
 msgstr "เข้ากับคนอื่นได้แค่ไหน"
@@ -2777,6 +2807,9 @@ msgstr "ไม่เสียเงิน"
 
 msgid "It's in their nature. It bends their mood, and what they do about it."
 msgstr "เป็นนิสัยของเขา มันส่งผลต่ออารมณ์ และสิ่งที่เขาทำตามอารมณ์"
+
+msgid "It's on Forway's price board. It costs the same in a good year and in a bad one, until the next board."
+msgstr "มันอยู่บนป้ายราคาของฟอร์เวย์ ปีดีหรือปีแย่ก็ราคาเท่าเดิม จนกว่าจะถึงป้ายราคาถัดไป"
 
 msgid "Jaciara"
 msgstr "จาเซียรา"
@@ -3430,6 +3463,9 @@ msgstr "เลื่อนขึ้น"
 msgid "Move over. No, more. There. Now we can talk."
 msgstr "ขยับไป ไม่ อีกหน่อย ตรงนั้นแหละ ทีนี้คุยกันได้"
 
+msgid "Moving prices"
+msgstr "ราคาผันแปร"
+
 msgid "My grandmother warned me about your family. She had notes."
 msgstr "ยายฉันเคยเตือนเรื่องตระกูลคุณ ยายมีจดไว้ด้วย"
 
@@ -3487,6 +3523,9 @@ msgstr "ไม่เคยเป็นคนของคุณเต็มตั
 msgid "Never signs"
 msgstr "ไม่ลงนาม"
 
+msgid "New board soon"
+msgstr "ใกล้มีป้ายราคาใหม่"
+
 msgid "New debt"
 msgstr "หนี้ใหม่"
 
@@ -3507,6 +3546,9 @@ msgstr "เมืองใหม่"
 
 msgid "Next bill"
 msgstr "บิลหน้า"
+
+msgid "Next board"
+msgstr "ป้ายราคาถัดไป"
 
 msgid "Next council"
 msgstr "สภาครั้งหน้า"
@@ -4318,8 +4360,8 @@ msgstr "ราคา"
 msgid "Price under"
 msgstr "ราคาต่ำกว่า"
 
-msgid "Prices move once a month: by the seasons, by how the towns do, by robbers on the roads, by what you do yourself, and by chance. Every good says why."
-msgstr "ราคาขยับเดือนละครั้ง ตามฤดูกาล ตามสภาพของเมือง ตามโจรบนถนน ตามสิ่งที่คุณทำเอง และตามโชค สินค้าทุกอย่างบอกเหตุผล"
+msgid "Prices and shelves move once a month: by the seasons, by how the towns do, by robbers on the roads, by what you do yourself, and by chance. Every good says why."
+msgstr "ราคาและชั้นวางขยับเดือนละครั้ง ตามฤดูกาล ตามสภาพของเมือง ตามโจรบนถนน ตามสิ่งที่คุณทำเอง และตามโชค สินค้าทุกอย่างบอกเหตุผล"
 
 msgid "Privacy policy"
 msgstr "นโยบายความเป็นส่วนตัว"
@@ -4620,6 +4662,9 @@ msgstr "รูเพิร์ต"
 msgid "Salt maker"
 msgstr "คนทำเกลือ"
 
+msgid "Same price"
+msgstr "ราคาเดิม"
+
 msgid "Same side"
 msgstr "ฝั่งเดียวกัน"
 
@@ -4752,6 +4797,12 @@ msgstr "ส่งของขวัญให้ฟอร์เวย์ ทำ�
 msgid "Send help"
 msgstr "ส่งความช่วยเหลือ"
 
+msgid "Send it elsewhere"
+msgstr "ส่งไปที่อื่น"
+
+msgid "Send more of it here"
+msgstr "ส่งมาที่นี่เพิ่ม"
+
 msgid "Send the battalion home"
 msgstr "ส่งกองพันกลับบ้าน"
 
@@ -4847,6 +4898,15 @@ msgstr "เธอเที่ยวบอกคนว่าใครชนะ"
 
 msgid "She writes his contracts"
 msgstr "เธอเขียนสัญญาให้เขา"
+
+msgid "Shelves"
+msgstr "ชั้นวาง"
+
+msgid "Shelves over"
+msgstr "ชั้นวางเกิน"
+
+msgid "Shelves under"
+msgstr "ชั้นวางต่ำกว่า"
 
 msgid "Shizue"
 msgstr "ชิซึเอะ"
@@ -4948,6 +5008,9 @@ msgstr "คนในเมืองที่จะปล่อยกู้ เ�
 msgid "Somebody important says something about it, and for a year people pay more for it, or less."
 msgstr "คนสำคัญพูดถึงมัน แล้วหนึ่งปีผู้คนจะจ่ายแพงขึ้น หรือถูกลง"
 
+msgid "Somebody important sends it here for a year, or somewhere else. The price stays, but the shelves fill or empty. People get angry with whoever empties them."
+msgstr "คนสำคัญส่งมันมาที่นี่เป็นเวลาหนึ่งปี หรือส่งไปที่อื่น ราคาคงเดิม แต่ชั้นวางจะเต็มขึ้นหรือว่างลง ผู้คนจะโกรธคนที่ทำให้ชั้นวางว่าง"
+
 msgid "Somebody is looking"
 msgstr "มีคนกำลังตามหา"
 
@@ -5007,6 +5070,15 @@ msgstr "อยู่ห่างๆ ไว้"
 
 msgid "Stays with you, and trust grows easily."
 msgstr "อยู่กับคุณไปเรื่อยๆ และไว้ใจได้ง่าย"
+
+msgid "Steady"
+msgstr "คงที่"
+
+msgid "Steady price"
+msgstr "ราคาคงที่"
+
+msgid "Steady prices"
+msgstr "ราคาคงที่"
 
 msgid "Steward"
 msgstr "ผู้ดูแล"
@@ -5404,8 +5476,8 @@ msgstr "ตอนนี้แก๊งคือคนสามรุ่นที
 msgid "The good costs this much less than its usual price, or even less than that."
 msgstr "สินค้าถูกกว่าราคาปกติเท่านี้ หรือถูกกว่านั้นอีก"
 
-msgid "The good costs this much more than its usual price, or even more than that."
-msgstr "สินค้าแพงกว่าราคาปกติเท่านี้ หรือแพงกว่านั้นอีก"
+msgid "The good costs this much more than its usual price, or even more than that. A steady price stays, so there it's what Forway pays on top."
+msgstr "สินค้าแพงกว่าราคาปกติเท่านี้ หรือแพงกว่านั้นอีก ราคาคงที่ไม่เปลี่ยน ตรงนั้นจึงนับจากที่ฟอร์เวย์จ่ายเพิ่ม"
 
 msgid "The guild's book"
 msgstr "สมุดของกิลด์"
@@ -5580,6 +5652,9 @@ msgstr "แท่นพิมพ์ติดอีกแล้ว"
 
 msgid "The price at the end of every month, against the usual one. The most the Prosperity Treaty allows is {most}."
 msgstr "ราคาตอนสิ้นเดือนของทุกเดือน เทียบกับราคาปกติ สูงสุดที่สนธิสัญญาแห่งความรุ่งเรืองอนุญาตคือ {most}"
+
+msgid "The price goes up and down. Sell when it's dear."
+msgstr "ราคาขึ้นๆ ลงๆ ขายตอนที่แพง"
 
 msgid "The price of everything"
 msgstr "ราคาของทุกอย่าง"
@@ -5811,6 +5886,18 @@ msgstr "ไปและกลับ"
 
 msgid "There is an office of yours in every region, and a clean page with your name on it in every embassy. Everyone owes you something. Nobody has noticed that it's everyone."
 msgstr "มีสำนักงานของคุณในทุกภูมิภาค และมีหน้ากระดาษสะอาดที่มีชื่อคุณในทุกสถานทูต ทุกคนติดหนี้อะไรคุณสักอย่าง ไม่มีใครสังเกตว่ามันคือทุกคนจริงๆ"
+
+msgid "There is less of it than this share of what people need. Only for goods with a steady price."
+msgstr "มีน้อยกว่าสัดส่วนนี้ของที่ผู้คนต้องการ ใช้กับสินค้าราคาคงที่เท่านั้น"
+
+msgid "There is more of it than this share of what people need. Only for goods with a steady price."
+msgstr "มีมากกว่าสัดส่วนนี้ของที่ผู้คนต้องการ ใช้กับสินค้าราคาคงที่เท่านั้น"
+
+msgid "There is too little of it. The price stays, and Forway pays this much on top, out of tax money, to whoever brings some."
+msgstr "มันมีน้อยเกินไป ราคาคงเดิม และฟอร์เวย์จ่ายเพิ่มเท่านี้จากเงินภาษี ให้ใครก็ตามที่นำมันมา"
+
+msgid "There isn't enough of it for everybody, so nobody may put it in their barns today."
+msgstr "มีไม่พอสำหรับทุกคน วันนี้จึงไม่มีใครเก็บมันเข้ายุ้งได้"
 
 msgid "There isn't enough. Forway will call in the rest, and take nine tenths of what you earn until it's paid."
 msgstr "เงินไม่พอ ฟอร์เวย์จะเรียกคืนส่วนที่เหลือ และหักเก้าในสิบของรายได้คุณจนกว่าจะจ่ายหมด"
@@ -6148,8 +6235,8 @@ msgstr "ฟาร์มใหม่ของโทเลอริดีมรุ
 msgid "Too angry"
 msgstr "โกรธเกินไป"
 
-msgid "Too little grew this year. What there is goes to whoever pays most."
-msgstr "ปีนี้โตน้อยเกินไป ของที่มีจะไปหาคนที่จ่ายมากที่สุด"
+msgid "Too little grew this year. There isn't enough of it for everybody."
+msgstr "ปีนี้โตน้อยเกินไป มีไม่พอสำหรับทุกคน"
 
 msgid "Took the last tower of the Sand Toll back, and lit its fire again."
 msgstr "ยึดหอคอยสุดท้ายของแซนด์โทลล์คืนมา และจุดไฟบนนั้นอีกครั้ง"
@@ -6594,6 +6681,9 @@ msgstr "เมื่อไร?"
 
 msgid "Where all the reasons push the price. It gets there bit by bit, and chance has a say every month."
 msgstr "ราคาที่เหตุผลทั้งหมดผลักไปหา มันไปถึงทีละนิด และทุกเดือนโชคก็มีส่วนด้วย"
+
+msgid "Where all the reasons push the shelves. They get there bit by bit, and chance has a say every month."
+msgstr "ทิศที่เหตุผลทั้งหมดผลักชั้นวางไป มันจะค่อยๆ ไปถึงทีละนิด และโชคก็มีส่วนทุกเดือน"
 
 msgid "Where it goes"
 msgstr "เงินไปไหน"

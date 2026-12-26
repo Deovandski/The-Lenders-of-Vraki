@@ -178,6 +178,9 @@ msgstr "Une nouvelle maison avec le guide, du premier prêt au premier intendant
 msgid "A new office opens"
 msgstr "Un nouveau bureau ouvre"
 
+msgid "A new price board hangs in every market, until {year}. Your steady goods and your clients who make them go by it from today."
+msgstr "Un nouveau tableau des prix est affiché dans chaque marché, jusqu’en {year}. Tes marchandises stables et tes clients qui en produisent le suivent dès aujourd’hui."
+
 msgid "A new vein"
 msgstr "Un nouveau filon"
 
@@ -851,8 +854,8 @@ msgstr "Acheter le plus vite rentable"
 msgid "Buyers"
 msgstr "Acheteurs"
 
-msgid "Buying a lot of it makes it dearer, and selling a lot makes it cheaper. That fades in a few months."
-msgstr "En acheter beaucoup le rend plus cher, et en vendre beaucoup le rend moins cher. Ça s’estompe en quelques mois."
+msgid "Buying a lot leaves less of it for everybody, and selling a lot leaves more. That fades in a few months."
+msgstr "En acheter beaucoup en laisse moins pour tout le monde, et en vendre beaucoup en laisse plus. Ça s’estompe en quelques mois."
 
 msgid "by 5 years"
 msgstr "par 5 ans"
@@ -1368,6 +1371,9 @@ msgstr "Les bateaux d’Endlessfog se mettent à vendre les mêmes biens sans la
 msgid "Enemy"
 msgstr "Ennemi"
 
+msgid "Enough"
+msgstr "Assez"
+
 msgid "Even with every loan called back, there isn't enough for that. The name ends here."
 msgstr "Même en rappelant tous les prêts, il n’y a pas assez pour ça. Le nom s’arrête ici."
 
@@ -1394,6 +1400,9 @@ msgstr "Chaque cadeau rend le suivant plus cher, jusqu’à ce qu’un héritier
 
 msgid "Every head"
 msgstr "Chaque chef"
+
+msgid "Every hundred years, at the gathering in Paulin, Forway hangs up new prices. This is how much this one changes."
+msgstr "Tous les cent ans, au rassemblement de Paulin, Forway affiche de nouveaux prix. Voici de combien celui-ci va changer."
 
 msgid "Every kind of decision, such as a town's terms or a late loan, is read by itself: the first gambit that fits wins, and the ones below it don't count. The colour of what it does shows the kind."
 msgstr "Chaque sorte de décision, comme les conditions d’une ville ou un prêt en retard, se lit à part : le premier gambit qui convient l’emporte, et ceux d’en dessous ne comptent pas. La couleur de ce qu’il fait montre la sorte."
@@ -1458,6 +1467,9 @@ msgstr "Chaque village où tu as un bureau rend tous tes prêts plus gros d’au
 msgid "Everybody has a price. Buy a rival a quarter at a time, and each quarter brings you its share every month. With all four, they work for you."
 msgstr "Tout le monde a un prix. Achète un rival quart par quart, et chaque quart te rapporte sa part chaque mois. Avec les quatre, il travaille pour toi."
 
+msgid "Everybody knows that it gets dearer at the gathering, so they're stocking up."
+msgstr "Tout le monde sait que ce sera plus cher au rassemblement, alors on fait des réserves."
+
 msgid "Everybody said {rival} would be gone by now. Everybody hadn't seen who pays their bills."
 msgstr "Tout le monde disait que {rival} aurait disparu depuis longtemps. Tout le monde n’avait pas vu qui paie les factures."
 
@@ -1481,6 +1493,9 @@ msgstr "Tout ce qu’une étiquette peut désigner. Appuie sur l’une d’elles
 
 msgid "Everything costs one pearl more than last year, and everyone has decided it's the lenders."
 msgstr "Tout coûte un Pearl de plus que l’an dernier, et tout le monde a décidé que c’était la faute des prêteurs."
+
+msgid "Everything else has a price that moves. There is more to win there, and more to lose."
+msgstr "Tout le reste a un prix qui bouge. Il y a plus à y gagner, et plus à y perdre."
 
 msgid "Everything she says is true. Read it again."
 msgstr "Tout ce qu’elle dit est vrai. Relis bien."
@@ -1713,6 +1728,9 @@ msgstr "Quarante cousins, une question chacun"
 msgid "Forway"
 msgstr "Forway"
 
+msgid "Forway adds"
+msgstr "Forway ajoute"
+
 msgid "Forway agrees to pay Cruro directly, and the tribes argue about the money until the toll falls apart."
 msgstr "Forway accepte de payer Cruro directement, et les tribus se disputent l’argent jusqu’à ce que le péage s’effondre."
 
@@ -1776,8 +1794,14 @@ msgstr "Forway accorde l’avantage pour cinq ans. La dernière année, tu peux 
 msgid "Forway has called in more than the house has. At the council, pay what there is."
 msgstr "Forway a réclamé plus que ce que la maison possède. Au conseil, paie ce qu’il y a."
 
+msgid "Forway holds the price. Sell when the shelves are empty."
+msgstr "Forway tient le prix. Vends quand les rayons sont vides."
+
 msgid "Forway is paid"
 msgstr "Forway est payée"
+
+msgid "Forway keeps the prices of everyday food on a board. They stay for a hundred years, and in a bad year there is less on the shelves instead. Fill your barns while there is plenty. When it runs short, Forway pays you more than the price to bring it back."
+msgstr "Forway tient les prix de la nourriture de tous les jours sur un tableau. Ils ne bougent pas pendant cent ans et, une mauvaise année, ce sont les rayons qui se vident. Remplis tes granges tant qu’il y en a beaucoup. Quand ça manque, Forway te paie plus que le prix pour en rapporter."
 
 msgid "Forway lets them make it for all of Vraki."
 msgstr "Forway laisse ton client en produire pour tout Vraki."
@@ -2540,6 +2564,9 @@ msgstr "À quel point ce que tu fais met les gens plus, ou moins, en colère."
 msgid "How much more, or less, you earn while the game is closed."
 msgstr "Ce que tu gagnes en plus, ou en moins, quand le jeu est fermé."
 
+msgid "How much of it there is, of what people need. At 100% there is enough for everybody."
+msgstr "Combien il y en a, par rapport à ce qu’il faut aux gens. À 100 %, il y en a assez pour tout le monde."
+
 msgid "How much of the money the heir gets."
 msgstr "Quelle part de l’argent va à l’héritier."
 
@@ -2557,6 +2584,9 @@ msgstr "Le poids de la maison auprès de Forway et de chaque cour, de 0 à 100."
 
 msgid "How much the town trusts you, from fair loans. The more it does, the more people borrow."
 msgstr "À quel point la ville te fait confiance, grâce aux prêts honnêtes. Plus elle le fait, plus les gens empruntent."
+
+msgid "How much there was at the end of every month, of what people need. Forway pays more for it under {low}."
+msgstr "Combien il y en avait à la fin de chaque mois, par rapport à ce qu’il faut aux gens. En dessous de {low}, Forway paie plus."
 
 msgid "How much weaker it makes them. The same joke twice in ten years works half as well."
 msgstr "À quel point ça les affaiblit. La même blague deux fois en dix ans marche moitié moins bien."
@@ -2576,11 +2606,11 @@ msgstr "Leur force cette année, sur 3. Plus ils sont forts, plus ils prêtent d
 msgid "How the bill works"
 msgstr "Comment marche la facture"
 
-msgid "How the other regions do. Where people have money, they buy more, and the price goes up."
-msgstr "Comment vont les autres régions. Là où les gens ont de l’argent, ils en achètent plus, et le prix monte."
+msgid "How the other regions do. Where people have money, they buy more, and less of it is left."
+msgstr "Comment vont les autres régions. Là où les gens ont de l’argent, ils en achètent plus, et il en reste moins."
 
-msgid "How the regions that make it do. Calm people without debt make more of it, and the price goes down."
-msgstr "Comment vont les régions qui en produisent. Des gens calmes et sans dettes en font plus, et le prix baisse."
+msgid "How the regions that make it do. Calm people without debt make more of it."
+msgstr "Comment vont les régions qui en produisent. Des gens calmes et sans dettes en font plus."
 
 msgid "How they get on with the others"
 msgstr "Leurs rapports avec les autres"
@@ -2869,6 +2899,9 @@ msgstr "C’est gratuit."
 
 msgid "It's in their nature. It bends their mood, and what they do about it."
 msgstr "C’est dans leur nature. Elle fait pencher leur humeur, et ce qu’ils en font."
+
+msgid "It's on Forway's price board. It costs the same in a good year and in a bad one, until the next board."
+msgstr "C’est sur le tableau des prix de Forway. Ça coûte autant une bonne année qu’une mauvaise, jusqu’au prochain tableau."
 
 msgid "Jaciara"
 msgstr "Jaciara"
@@ -3547,6 +3580,9 @@ msgstr "Monter"
 msgid "Move over. No, more. There. Now we can talk."
 msgstr "Pousse-toi. Non, encore. Voilà. Maintenant on peut parler."
 
+msgid "Moving prices"
+msgstr "Prix dynamiques"
+
 msgid "My grandmother warned me about your family. She had notes."
 msgstr "Ma grand-mère m’avait mise en garde contre ta famille. Elle avait des notes."
 
@@ -3604,6 +3640,9 @@ msgstr "Jamais tout à fait de ton côté. La confiance est dure à gagner."
 msgid "Never signs"
 msgstr "Ne signe jamais"
 
+msgid "New board soon"
+msgstr "Bientôt un nouveau tableau"
+
 msgid "New debt"
 msgstr "Nouvelles dettes"
 
@@ -3627,6 +3666,9 @@ msgstr "De nouvelles villes"
 
 msgid "Next bill"
 msgstr "Prochaine facture"
+
+msgid "Next board"
+msgstr "Prochain tableau"
 
 msgid "Next council"
 msgstr "Prochain conseil"
@@ -4465,8 +4507,8 @@ msgstr "Prix"
 msgid "Price under"
 msgstr "Prix en dessous de"
 
-msgid "Prices move once a month: by the seasons, by how the towns do, by robbers on the roads, by what you do yourself, and by chance. Every good says why."
-msgstr "Les prix bougent une fois par mois : avec les saisons, avec la santé des villes, avec les voleurs sur les routes, avec ce que tu fais, et avec le hasard. Chaque marchandise dit pourquoi."
+msgid "Prices and shelves move once a month: by the seasons, by how the towns do, by robbers on the roads, by what you do yourself, and by chance. Every good says why."
+msgstr "Les prix et les rayons bougent une fois par mois : avec les saisons, avec la santé des villes, avec les voleurs sur les routes, avec ce que tu fais, et avec le hasard. Chaque marchandise dit pourquoi."
 
 msgid "Privacy policy"
 msgstr "Politique de confidentialité"
@@ -4787,6 +4829,9 @@ msgstr "Saunier"
 msgid "Saltwater"
 msgstr "Saltwater"
 
+msgid "Same price"
+msgstr "Même prix"
+
 msgid "Same side"
 msgstr "Même camp"
 
@@ -4925,6 +4970,12 @@ msgstr "Envoyer un cadeau à Forway. Ça calme toutes les régions, et coûte pl
 msgid "Send help"
 msgstr "Envoyer de l’aide"
 
+msgid "Send it elsewhere"
+msgstr "L’envoyer ailleurs"
+
+msgid "Send more of it here"
+msgstr "En envoyer plus ici"
+
 msgid "Send the battalion home"
 msgstr "Renvoyer le bataillon"
 
@@ -5020,6 +5071,15 @@ msgstr "Elle a dit à tout le monde qui avait gagné"
 
 msgid "She writes his contracts"
 msgstr "Elle rédige ses contrats"
+
+msgid "Shelves"
+msgstr "Rayons"
+
+msgid "Shelves over"
+msgstr "Rayons au-dessus de"
+
+msgid "Shelves under"
+msgstr "Rayons en dessous de"
 
 msgid "Shizue"
 msgstr "Shizue"
@@ -5122,6 +5182,9 @@ msgstr "Quelqu’un de la ville pour prêter, encaisser et courir après les pr�
 msgid "Somebody important says something about it, and for a year people pay more for it, or less."
 msgstr "Quelqu’un d’important en dit quelque chose, et pendant un an, les gens le paient plus cher, ou moins."
 
+msgid "Somebody important sends it here for a year, or somewhere else. The price stays, but the shelves fill or empty. People get angry with whoever empties them."
+msgstr "Quelqu’un d’important en envoie ici pendant un an, ou ailleurs. Le prix ne bouge pas, mais les rayons se remplissent ou se vident. Les gens se fâchent contre qui les vide."
+
 msgid "Somebody is looking"
 msgstr "On cherche"
 
@@ -5181,6 +5244,15 @@ msgstr "Ne pas s’en mêler"
 
 msgid "Stays with you, and trust grows easily."
 msgstr "Reste avec toi, et la confiance grandit facilement."
+
+msgid "Steady"
+msgstr "Stable"
+
+msgid "Steady price"
+msgstr "Prix stable"
+
+msgid "Steady prices"
+msgstr "Prix stables"
 
 msgid "Steward"
 msgstr "Intendant"
@@ -5590,8 +5662,8 @@ msgstr "Le gang, c’est maintenant trois générations de gens qui travaillent 
 msgid "The good costs this much less than its usual price, or even less than that."
 msgstr "La marchandise coûte autant de moins que son prix habituel, ou encore moins."
 
-msgid "The good costs this much more than its usual price, or even more than that."
-msgstr "La marchandise coûte autant de plus que son prix habituel, ou encore plus."
+msgid "The good costs this much more than its usual price, or even more than that. A steady price stays, so there it's what Forway pays on top."
+msgstr "La marchandise coûte autant de plus que son prix habituel, ou encore plus. Un prix stable ne bouge pas : là, c’est ce que Forway paie en plus qui compte."
 
 msgid "The guild's book"
 msgstr "Le livre de la guilde"
@@ -5766,6 +5838,9 @@ msgstr "La presse est encore coincée"
 
 msgid "The price at the end of every month, against the usual one. The most the Prosperity Treaty allows is {most}."
 msgstr "Le prix à la fin de chaque mois, comparé au prix habituel. Le maximum permis par le Traité de la Prospérité est {most}."
+
+msgid "The price goes up and down. Sell when it's dear."
+msgstr "Le prix monte et descend. Vends quand c’est cher."
 
 msgid "The price of everything"
 msgstr "Le prix de tout"
@@ -5997,6 +6072,18 @@ msgstr "Aller-retour"
 
 msgid "There is an office of yours in every region, and a clean page with your name on it in every embassy. Everyone owes you something. Nobody has noticed that it's everyone."
 msgstr "Il y a un de tes bureaux dans chaque région, et une page propre à ton nom dans chaque ambassade. Tout le monde te doit quelque chose. Personne n’a remarqué que c’était tout le monde."
+
+msgid "There is less of it than this share of what people need. Only for goods with a steady price."
+msgstr "Il y en a moins que cette part de ce qu’il faut aux gens. Seulement pour les marchandises à prix stable."
+
+msgid "There is more of it than this share of what people need. Only for goods with a steady price."
+msgstr "Il y en a plus que cette part de ce qu’il faut aux gens. Seulement pour les marchandises à prix stable."
+
+msgid "There is too little of it. The price stays, and Forway pays this much on top, out of tax money, to whoever brings some."
+msgstr "Il y en a trop peu. Le prix ne bouge pas, et Forway paie ce supplément, avec l’argent des impôts, à qui en apporte."
+
+msgid "There isn't enough of it for everybody, so nobody may put it in their barns today."
+msgstr "Il n’y en a pas assez pour tout le monde, alors personne ne peut en mettre dans ses granges aujourd’hui."
 
 msgid "There isn't enough. Forway will call in the rest, and take nine tenths of what you earn until it's paid."
 msgstr "Il n’y a pas assez. Forway réclamera le reste, et prendra neuf dixièmes de ce que tu gagnes jusqu’à ce que ce soit payé."
@@ -6364,8 +6451,8 @@ msgstr "Toname"
 msgid "Too angry"
 msgstr "Trop en colère"
 
-msgid "Too little grew this year. What there is goes to whoever pays most."
-msgstr "Il en a trop peu poussé cette année. Ce qu’il y a va à qui paie le plus."
+msgid "Too little grew this year. There isn't enough of it for everybody."
+msgstr "Il en a trop peu poussé cette année. Il n’y en a pas assez pour tout le monde."
 
 msgid "Took the last tower of the Sand Toll back, and lit its fire again."
 msgstr "A repris la dernière tour du Sand Toll, et rallumé son feu."
@@ -6828,6 +6915,9 @@ msgstr "Quand ?"
 
 msgid "Where all the reasons push the price. It gets there bit by bit, and chance has a say every month."
 msgstr "Là où toutes les raisons poussent le prix. Il y arrive petit à petit, et le hasard a son mot à dire chaque mois."
+
+msgid "Where all the reasons push the shelves. They get there bit by bit, and chance has a say every month."
+msgstr "Où toutes les raisons poussent les rayons. Ils y arrivent petit à petit, et le hasard a son mot à dire chaque mois."
 
 msgid "Where it goes"
 msgstr "Où ça va"
