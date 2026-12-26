@@ -48,6 +48,7 @@ static func store(g: Dictionary, amount: float) -> bool:
 		return false
 	g.money = float(g.money) - amount
 	of(g)["in"] = float(of(g)["in"]) + amount
+	Ledger.add(g, "out:stash", amount)
 	return true
 
 
@@ -69,20 +70,23 @@ static func _lift(v: Dictionary, amount: float) -> void:
 
 
 ## Pays something out of the house first and out of what's stored for the rest,
-## and says how much of it was paid.
-static func pay(g: Dictionary, amount: float) -> float:
+## and says how much of it was paid. `what`: its name in the ledger.
+static func pay(g: Dictionary, amount: float, what: String) -> float:
 	var cash := minf(amount, maxf(0.0, float(g.money)))
 	g.money = float(g.money) - cash
-	return cash + seize(g, amount - cash)
+	Ledger.add(g, what, cash)
+	return cash + seize(g, amount - cash, what)
 
 
 ## Forway helps itself to what the house stored with it. How much it got.
-static func seize(g: Dictionary, amount: float) -> float:
+static func seize(g: Dictionary, amount: float, what: String) -> float:
 	var v := of(g)
 	var coming := minf(maxf(0.0, amount), float(v.out))
 	v.out = float(v.out) - coming
 	var rest := minf(maxf(0.0, amount) - coming, float(v["in"]))
 	_lift(v, rest)
+	Ledger.add(g, "in:stash", coming + rest)
+	Ledger.add(g, what, coming + rest)
 	return coming + rest
 
 
@@ -94,12 +98,16 @@ static func day(g: Dictionary) -> void:
 	var v: Dictionary = g.vault
 	if float(v.out) > 0.0 and int(g.day) >= int(v.ready):
 		g.money = float(g.money) + float(v.out)
+		Ledger.add(g, "in:stash", float(v.out))
 		v.out = 0.0
 
 
 static func month(g: Dictionary) -> void:
 	var v := of(g)
-	v["in"] = float(v["in"]) + interest(g)
+	var more := interest(g)
+	v["in"] = float(v["in"]) + more
+	Ledger.add(g, "in:deposit-interest", more)
+	Ledger.add(g, "out:stash", more)
 	_rob(g)
 	if int(v.keep) > 0 and int(g.day) >= int(rules().keep_after):
 		store(g, Lending.free_money(g) - Sim.monthly(g) * int(v.keep))
@@ -122,6 +130,7 @@ static func _rob(g: Dictionary) -> void:
 	if gone < 1.0:
 		return
 	g.money = float(g.money) - gone
+	Ledger.add(g, "out:robbed", gone)
 	g.stats.robbed = int(g.stats.get("robbed", 0)) + 1
 	News.add(g, "bad", "robbed", {"money": gone})
 

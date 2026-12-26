@@ -7,6 +7,7 @@ extends RefCounted
 ## A kingdom's court counts in its region, for the independent towns too.
 
 const COURTS := ["forway", "sanbi", "tolerideme", "freeish", "gandew"]
+const NEVER := 100000
 
 
 static func rules() -> Dictionary:
@@ -45,8 +46,6 @@ static func next_gift(g: Dictionary, id: String) -> int:
 	return int(g.get("gifted", {}).get(id, -NEVER)) + int(rules().gift.every)
 
 
-const NEVER := 100000
-
 
 static func can_give(g: Dictionary, id: String) -> bool:
 	return of(g, id) < 100.0 and int(g.day) >= next_gift(g, id) and Vault.open(g)
@@ -54,7 +53,7 @@ static func can_give(g: Dictionary, id: String) -> bool:
 
 static func give(g: Dictionary, id: String) -> bool:
 	var cost := price(g, id)
-	if not can_give(g, id) or not Lending._spend(g, cost):
+	if not can_give(g, id) or not Lending._spend(g, cost, "out:influence"):
 		return false
 	if not g.has("gifted"):
 		g.gifted = {}

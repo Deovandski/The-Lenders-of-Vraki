@@ -21,6 +21,7 @@ static func earn(g: Dictionary, profit: float, region: String, tax: float) -> vo
 		var taken := minf(float(f.arrears), profit * float(rules().called_in.takes))
 		f.arrears = float(f.arrears) - taken
 		kept -= taken
+		Ledger.add(g, "out:forway", taken)
 		if float(f.arrears) < 1.0:
 			f.called_in = false
 			f.arrears = 0.0
@@ -29,6 +30,7 @@ static func earn(g: Dictionary, profit: float, region: String, tax: float) -> vo
 		var taken := minf(float(f.loan), profit * float(rules().loan.takes))
 		f.loan = float(f.loan) - taken
 		kept -= taken
+		Ledger.add(g, "out:loan", taken)
 		if float(f.loan) < 1.0:
 			f.loan = 0.0
 			News.add(g, "good", "loan-paid")
@@ -38,6 +40,7 @@ static func earn(g: Dictionary, profit: float, region: String, tax: float) -> vo
 	g.council_earned = float(g.council_earned) + profit
 	g.year_earned = float(g.year_earned) + profit
 	g.month_earned = float(g.month_earned) + profit
+	Ledger.add(g, "earned", profit)
 
 
 ## What the bill comes to today: the tax, more where there is ire.
@@ -91,7 +94,7 @@ static func month(g: Dictionary) -> void:
 	if float(f.loan) > 0.0:
 		f.loan = float(f.loan) * pow(1.0 + float(rules().loan.rate), 30)
 		if float(f.loan) >= float(f.borrowed) * float(rules().loan.bad_at) * 4.0 and not f.called_in:
-			var missing := float(f.loan) - Vault.seize(g, float(f.loan))
+			var missing := float(f.loan) - Vault.seize(g, float(f.loan), "out:loan")
 			f.loan = 0.0
 			if missing >= 1.0:
 				call_in(g, missing, "called-in-loan")
@@ -117,6 +120,7 @@ static func _raid(g: Dictionary, region: String) -> void:
 		var s: Dictionary = t.shops[i]
 		if s.s in ["out", "ready", "late"] and Lending.roll(g) < float(rules().raid.takes):
 			lost += float(s.p)
+			Ledger.add(g, "lost:raids", float(s.p))
 			t.shops[i] = {"s": "idle", "d": int(g.day) + 5}
 	Lending.fill(g, id)
 	add_ire(g, region, -float(rules().raid.calms))
@@ -165,7 +169,7 @@ static func sign_exile(g: Dictionary, n: int) -> void:
 static func pay(g: Dictionary) -> void:
 	var f: Dictionary = g.forway
 	var bill := due(g) + float(f.arrears)
-	var paid := Vault.pay(g, bill)
+	var paid := Vault.pay(g, bill, "out:forway")
 	f.last_bill = due(g)
 	_settle(g, bill - paid)
 
@@ -174,7 +178,7 @@ static func pay(g: Dictionary) -> void:
 static func skip(g: Dictionary) -> void:
 	g.forway.last_bill = due(g)
 	var bill := due(g) + float(g.forway.arrears)
-	var taken := Vault.seize(g, bill)
+	var taken := Vault.seize(g, bill, "out:forway")
 	if taken >= 1.0:
 		News.add(g, "forway", "stash-pays")
 	_settle(g, bill - taken)
@@ -215,6 +219,7 @@ static func bribe(g: Dictionary) -> bool:
 	if float(g.money) < cost:
 		return false
 	g.money = float(g.money) - cost
+	Ledger.add(g, "out:gifts", cost)
 	g.forway.bribes = int(g.forway.bribes) + 1
 	add_ire_everywhere(g, -float(rules().bribe.calms))
 	News.add(g, "forway", "gift")
@@ -238,6 +243,7 @@ static func borrow(g: Dictionary) -> bool:
 	g.forway.loan = amount
 	g.forway.borrowed = amount
 	g.money = float(g.money) + amount
+	Ledger.add(g, "in:borrowed", amount)
 	News.add(g, "forway", "loan-signed", {"money": amount, "n": roundi(float(rules().loan.takes) * 100)})
 	return true
 
@@ -246,6 +252,7 @@ static func pay_loan(g: Dictionary) -> bool:
 	var paid := minf(float(g.forway.loan), float(g.money))
 	g.forway.loan = float(g.forway.loan) - paid
 	g.money = float(g.money) - paid
+	Ledger.add(g, "out:loan", paid)
 	return float(g.forway.loan) <= 0.0
 
 
@@ -263,6 +270,7 @@ static func lend(g: Dictionary) -> bool:
 	if not can_lend(g) or amount < 1.0:
 		return false
 	g.money = float(g.money) - amount
+	Ledger.add(g, "out:to-forway", amount)
 	g.forway.owes = float(g.forway.owes) + amount
 	add_ire_everywhere(g, -float(rules().lend.calms))
 	News.add(g, "forway", "lent-to-forway", {"money": amount})

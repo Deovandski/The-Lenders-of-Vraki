@@ -81,6 +81,7 @@ static func year_worth(g: Dictionary) -> float:
 
 
 static func apply(g: Dictionary, effects: Dictionary) -> void:
+	var had := float(g.money)
 	var region := str(effects.get("region", ""))
 	var stake := 0.0
 	for key: String in effects:
@@ -139,12 +140,15 @@ static func apply(g: Dictionary, effects: Dictionary) -> void:
 					News.tell(g, "good", str(v.won))
 				else:
 					News.tell(g, "bad", str(v.lost))
+	Ledger.moved(g, "choices", had)
 
 
 ## Money in, or a price that's paid. What was paid.
 static func _money(g: Dictionary, amount: float) -> float:
 	if amount < 0.0:
-		return Vault.pay(g, -amount)
+		var cash := minf(-amount, float(g.money))
+		g.money = float(g.money) - cash
+		return cash + Vault.seize(g, -amount - cash, "out:choices")
 	g.money = float(g.money) + amount
 	return 0.0
 
@@ -163,8 +167,10 @@ static func _hit_shops(g: Dictionary, n: int, close: bool, region: String) -> vo
 		if g.towns[id].shops[i].s in ["shut", "rival"]:
 			continue
 		if close:
+			Ledger.add(g, "lost:choices", float(g.towns[id].shops[i].get("p", 0.0)))
 			Lending.shut(g, id, i, 180)
 		else:
+			Ledger.add(g, "lost:choices", float(g.towns[id].shops[i].get("p", 0.0)))
 			g.towns[id].shops[i] = {"s": "idle", "d": int(g.day) + 5}
 		Lending.fill(g, id)
 

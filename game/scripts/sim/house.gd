@@ -17,6 +17,7 @@ static func new_game(name: String, backer: String, seed_ := 0) -> Dictionary:
 	}
 	g.money = float(Lending.eco().start_money)
 	_take_backer(g, backer)
+	g.ledger = Ledger.new_books(g)
 	News.add(g, "family", "first-book", {"house": name, "town": g.towns.keys()[0]})
 	return g
 
@@ -40,7 +41,9 @@ static func _take_backer(g: Dictionary, id: String) -> void:
 			g.towns[town].terms = allowed[0]
 	if not g.terms in allowed:
 		g.terms = allowed[0]
-	g.money = float(g.money) * float(e.get("start_money", 1.0))
+	var had := float(g.money)
+	g.money = had * float(e.get("start_money", 1.0))
+	Ledger.moved(g, "backer", had)
 	g.forway.signatures = mini(3, int(g.forway.signatures) + int(e.get("signatures", 0)))
 
 
@@ -144,22 +147,28 @@ static func succeed(g: Dictionary, backer: String, tradition: String) -> bool:
 	var c: Dictionary = g.council
 	if c.is_empty() or not c.heir or not c.settled or g.over != "":
 		return false
+	Ledger.head_leaves(g)
 	var by_hand: bool = Mods.rules(g).get("late_by_hand", false)
 	for id: String in g.towns:
 		for i in (g.towns[id].shops as Array).size():
 			var s: Dictionary = g.towns[id].shops[i]
 			if s.s in ["out", "ready"] or (s.s == "late" and not by_hand):
 				g.money = float(g.money) + float(s.p)
+				Ledger.add(g, "in:paid-back", float(s.p))
+			elif s.s == "late":
+				Ledger.add(g, "lost:heirs", float(s.p))
 			if not s.s in ["shut", "rival"]:
 				g.towns[id].shops[i] = {"s": "idle", "d": int(g.day) + 1}
 	if Vault.all(g) < fee():
 		lose(g, "no-name")
 		return false
+	Vault.pay(g, fee(), "out:guild")
+	var left := float(g.money)
 	var share := inherits(g)
-	Vault.pay(g, fee())
 	Vault.inherit(g, share)
 	Influence.inherit(g)
-	g.money = maxf(float(g.money) * share, float(Lending.eco().start_money) * float(g.renown))
+	g.money = maxf(left * share, float(Lending.eco().start_money) * float(g.renown))
+	Ledger.moved(g, "inheritance", left)
 	g.renown = next_renown(g)
 	if tradition != "":
 		g.traditions[tradition] = int(g.traditions.get(tradition, 0)) + 1
@@ -175,6 +184,7 @@ static func succeed(g: Dictionary, backer: String, tradition: String) -> bool:
 	g.forway.bribes = 0
 	g.generation = int(g.generation) + 1
 	_take_backer(g, backer)
+	Ledger.head_arrives(g)
 	for id: String in g.towns:
 		Lending.fill(g, id)
 	c.heir = false
