@@ -519,10 +519,11 @@ static func month(g: Dictionary) -> void:
 	var bought: Array = []
 	for id: String in g.towns.keys():
 		var t: Dictionary = g.towns[id]
+		var kept_out := Influence.keeps_rivals_out(g, Vraki.town(id).region)
 		t.strain = maxf(0.0, float(t.strain) - float(st.recovers) * 30.0 * (1.0 + float(t.strain) / 25.0))
 		for i in (t.shops as Array).size():
 			var s: Dictionary = t.shops[i]
-			if s.s == "late" and not rival.is_empty() and int(g.day) - int(s.l) > int(eco().late.rival_after) and roll(g) < float(eco().late.rival_chance):
+			if s.s == "late" and not rival.is_empty() and not kept_out and int(g.day) - int(s.l) > int(eco().late.rival_after) and roll(g) < float(eco().late.rival_chance):
 				g.money = float(g.money) + float(s.p) * float(eco().late.rival_pays)
 				shut(g, id, i, int(eco().late.rival_days), "rival")
 				bought.append(id)

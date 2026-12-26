@@ -11,6 +11,7 @@ static func new_game(name: String, backer: String, seed_ := 0) -> Dictionary:
 		"money": 0.0, "lifetime": 0.0, "council_earned": 0.0, "year_earned": 0.0, "month_earned": 0.0, "last_year": 0.0, "months": [],
 		"generation": 1, "backer": "", "backed_since": 0, "traditions": {}, "standing": 0.0, "renown": 1.0, "terms": "neutral",
 		"ire": {}, "forway": Forway.new_state(), "towns": {}, "closed": {}, "mods": [], "asked": {},
+		"vault": Vault.new_state(), "influence": {}, "gifted": {}, "favours": {},
 		"yearly": "", "council": {}, "notices": [], "news": [], "stats": {},
 		"steward": {"on": false, "leaning": "neutral", "report": []}, "over": "", "ending": "",
 	}
@@ -106,6 +107,7 @@ static func end_council(g: Dictionary) -> bool:
 		return false
 	g.council = {}
 	g.council_earned = 0.0
+	Vault.turn_page(g)
 	if c.last and g.over == "":
 		g.ending = which_ending(g)
 	return true
@@ -150,11 +152,14 @@ static func succeed(g: Dictionary, backer: String, tradition: String) -> bool:
 				g.money = float(g.money) + float(s.p)
 			if not s.s in ["shut", "rival"]:
 				g.towns[id].shops[i] = {"s": "idle", "d": int(g.day) + 1}
-	if float(g.money) < fee():
+	if Vault.all(g) < fee():
 		lose(g, "no-name")
 		return false
 	var share := inherits(g)
-	g.money = maxf((float(g.money) - fee()) * share, float(Lending.eco().start_money) * float(g.renown))
+	Vault.pay(g, fee())
+	Vault.inherit(g, share)
+	Influence.inherit(g)
+	g.money = maxf(float(g.money) * share, float(Lending.eco().start_money) * float(g.renown))
 	g.renown = next_renown(g)
 	if tradition != "":
 		g.traditions[tradition] = int(g.traditions.get(tradition, 0)) + 1

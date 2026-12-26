@@ -40,7 +40,7 @@
 			{"label": "Congratulate the friend properly", "note": "Costs a tenth of last year's earnings. Forway's bill is a fifth smaller for five years.", "effects": {"earn_share": -0.1, "mod": {"bill": 0.8, "years": 5}}},
 			{"label": "Send flowers", "note": "Ire falls a little.", "safe": true, "effects": {"ire": -6}}]},
 		{"id": "rumour", "title": "A rumour about the money", "text": "People say your cellar is empty. People are standing outside the office, waiting to see if people are right.", "options": [
-			{"label": "Open the cellar and let them look", "note": "Towns grow loyal. Thieves look too: a twentieth of your money goes missing.", "safe": true, "effects": {"money_share": -0.05, "loyalty": 0.1}},
+			{"label": "Open the cellar and let them look", "note": "Towns grow loyal. Thieves look too: a twentieth of your money goes missing.", "safe": true, "effects": {"stolen_share": -0.05, "loyalty": 0.1}},
 			{"label": "Lock the door", "note": "Loans are a tenth smaller for five years.", "effects": {"mod": {"size": 0.9, "years": 5}}}]}
 	]
 }

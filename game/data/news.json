@@ -26,7 +26,12 @@
 		"called-in-bill": "The bill wasn't paid. Forway called the debt in: {money}.",
 		"called-in-loan": "The loan from Forway has grown past anything it was. Forway called the debt in: {money}.",
 		"gift": "A small gift reached the right desk. People are less angry than they were this morning.",
-		"lent-to-forway": "Forway borrowed {money} from you. It asked you not to mention it."
+		"lent-to-forway": "Forway borrowed {money} from you. It asked you not to mention it.",
+		"robbed": "Thieves found the chest: {money} gone. What's stored with Forway is still there.",
+		"stash-pays": "Forway took what it was owed out of the money you store with it.",
+		"scandal": "It came out who pays for whose dinners in the {region}. Your friends there don't know you today.",
+		"scandal-forway": "A clerk at the palace kept a list of gifts, and your name was on every page.",
+		"new-king": "Gandew has a new king, and the old one has no tusks. The new one owes you nothing."
 	},
 	"warnings": {
 		"signatures": {

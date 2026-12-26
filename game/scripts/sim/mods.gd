@@ -1,8 +1,8 @@
 class_name Mods
 extends RefCounted
 ## Everything that bends a number, in one place: the family's traditions, the
-## backer's bonus and catch, choices that last a few years, and the ground the
-## backer's faction holds.
+## backer's bonus and catch, choices that last a few years, the ground the
+## backer's faction holds, and influence in a kingdom or in Forway.
 ##
 ## Names that multiply (`mult`): size (loans), unpaid (who misses the day),
 ## hand (knocking), ire, bill, open and level (what offices cost), away,
@@ -32,7 +32,7 @@ static func mult(g: Dictionary, name: String, town := "") -> float:
 	_fresh(g)
 	var key := name + "|" + town
 	if not _cache.has(key):
-		_cache[key] = _mult(g, name, town)
+		_cache[key] = _mult(g, name, town) * Influence.bends(g, name, town)
 	return _cache[key]
 
 
