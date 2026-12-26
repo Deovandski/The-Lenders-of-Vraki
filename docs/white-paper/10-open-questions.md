@@ -13,7 +13,6 @@ Everything that waits for Deovandski, in one list. When he answers, the answer g
 8. **What do your office and the borrowers' shops look like?** The towns are Vraki Atlas's pictures now. The office and the shops on them are stand-ins drawn in code. ([14](14-screens-and-art.md))
 9. **Do the sound effects fit?** Claude made them in code and can't hear them. Settings, Dev Mode, "Hear every sound" plays them one at a time. ([14](14-screens-and-art.md))
 10. **Which parts of Capitalism 2 should come along?** ([16](16-depth-and-stewards.md)) The proposals take its officers and a small version of its shop floor. Its stock market became a commodity market, which is decided ([26](26-commodity-market.md)). Buying up rivals is decided ([19](19-rivals.md)).
-11. **Should stewards follow standing orders?** ([16](16-depth-and-stewards.md)) Such as "go back to fair terms when ire passes 30". That each city or kingdom gets its own steward is decided ([20](20-stewards-by-name.md)).
 12. **How long must the clock run without stopping for the achievement?** ([16](16-depth-and-stewards.md)) The proposal is one heir's 30 years, about three hours, answering every council yourself within 30 seconds.
 13. **Should opening an office take time instead of happening at once?** ([16](16-depth-and-stewards.md)) A queue needs something to cook. The proposal is a month, 30 seconds, for a new office, and longer for bigger things.
 14. **May the player's own house act against a late borrower's family?** ([18](18-stories-vices-blackmail.md)) On December 24 that was left to rival sharks. On December 25 he asked for family trees for "taking actions against the family", without saying whose.
@@ -28,6 +27,8 @@ Everything that waits for Deovandski, in one list. When he answers, the answer g
 ## Stewards
 
 28. **Do a price to hire and a share of the profit, 10% to 30%, fit as the cost?** ([20](20-stewards-by-name.md)) It's playable that way, so the answer can come from playing.
+47. **Do the six strategies and their numbers fit?** ([25](25-gambits.md)) Their nature, Grow, Save, Calm down, Squeeze and Hold. Each one got through all 690 years in test games, and nobody has played them by hand yet.
+48. **Should new gambits be earned?** ([25](25-gambits.md)) All of them are there from the start. In Final Fantasy XII they come one by one, which would spread out the learning.
 
 ## Money with Forway, and influence
 
@@ -72,7 +73,6 @@ From the borrowers in the game:
 
 ## First steps
 
-45. **Should the first steward come within the first month?** ([24](24-first-steps.md)) It takes two to four minutes of play to pay for one, and eight with the Tolerideme farm villages. The backer could pay for part of the first one.
 46. **Do the seven quests and their words fit?** ([24](24-first-steps.md)) They're Claude's drafts.
 
 ## The commodity market

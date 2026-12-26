@@ -34,17 +34,13 @@ static func _show(m: Modal, scene: Node, seat: String) -> void:
 	m.body.add_child(Chip.row(first + (StewardCard.traits(all, p) if all != null else [])))
 	for piece: Control in StewardCard.raise(seat):
 		m.body.add_child(piece)
+	m.body.add_child(GambitCard.make(m, seat))
 	m.body.add_child(_trust(g, seat, b))
 	m.body.add_child(_money(b, all, p))
 	if Market.is_open(g):
 		m.body.add_child(MarketSheet.lessons(seat))
 	m.body.add_child(_next(scene, g, seat, all, year))
 	m.body.add_child(_towns(g, seat))
-	var grows: bool = b.grows
-	m.body.add_child(Ui.column([
-		Act.make(Words.say("May make offices bigger") if grows else Words.say("Let them make offices bigger"), func() -> void:
-			Game.act(func() -> void: Game.g.stewards[seat].grows = not grows), [], Color("2f5a41") if grows else Ui.RAISED, "up"),
-		Ui.text(Words.say("One office at a time, with no more than a quarter of the money you have.") if grows else Words.say("They leave the offices as they are."), 13, Ui.DIM)], 4))
 	var report: Array = (b.report as Array).duplicate()
 	report.reverse()
 	if not report.is_empty():

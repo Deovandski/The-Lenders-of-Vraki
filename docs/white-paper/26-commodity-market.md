@@ -71,7 +71,18 @@ You pay for the lessons on a steward's own page. Three levels:
 - They keep and lose their usual part of the profit ([20](20-stewards-by-name.md)). Their heir learned most of it at home, one level less.
 - A switch on their page keeps them out of the market.
 
-**With gambits** ([Deovandski's answer about standing orders](10-open-questions.md)) a trained steward could follow your own rules for when to buy and sell. The market is ready for it, and it isn't built yet.
+**They follow gambits too** ([25](25-gambits.md)). A trained steward reads two more kinds of decision from the same list:
+
+| Decision | What they can do | What they can look at |
+| --- | --- | --- |
+| **A good on the market** | Buy it, sell it, or leave it alone | How much cheaper or dearer than usual it is, your profit or loss on it, and the house's money |
+| **A client's grant in its last year** | Renew it, or let it run out | The same prices, the town's debt, ire, signatures and the house's money |
+
+- **Before the lessons** these show in the list of actions, but can't be picked. Goods take one lesson, grants all three. In the house's list one trained steward is enough, and the others pass over it.
+- **Where no gambit fits,** they judge by themselves, as before. "Always: Leave the good alone" at the end stops that.
+- **A gambit never goes past their lessons,** and never touches the money the shops need.
+- **The switch on their page wins** over every gambit.
+- **None of the six strategies has one of these.** Whoever doesn't trade never has to read about it.
 
 ## Optional, and how that is kept
 

@@ -1,0 +1,98 @@
+{
+	"_about": [
+		"The gambits a steward follows (white paper 25), after Final Fantasy XII: a list of 'if this, then that', read from the top. That there are gambits, that every strategy comes with its own, and that the player can use or change them is decided. Every strategy, number and sentence here is Game, and proposed.",
+		"'if': what a gambit can look at. 'for' says which kinds of decision it fits: the terms of a town, a loan that's late, money to spend, a good on the market ('trade') or a client's comparative advantage in its last year ('grant'). The last two need a steward who had the lessons (data/market.json), and the player only sees them once the market is open. With a number it has 'least', 'most', 'step' and 'n' (what a new gambit starts with), and 'percent' when it's a share. 'name' is the word on the chip, right before the number.",
+		"'do': what a gambit can do, and the kind of decision it is. For each kind the first gambit from the top that fits, and that can be done, wins. When none fits, the steward goes by their own nature.",
+		"'ways': the strategies, in the order the player sees them, each with its gambits. 'nature' has none.",
+		"'slots' is how many gambits one list can hold. 'most' is the share of the money a gambit may spend on one thing, whatever it says, and 'gift' the same for a gift to Forway.",
+		"An id is in people's saves: never rename one."
+	],
+	"slots": 12,
+	"most": 0.9,
+	"gift": 0.4,
+	"if": {
+		"always": {"icon": "again", "name": "Always", "for": ["terms", "late", "money", "trade", "grant"], "about": "Whatever happens. Nothing of the same kind below it gets a turn."},
+		"debt-over": {"icon": "weight", "name": "Debt over", "for": ["terms", "late", "grant"], "least": 2, "most": 48, "step": 2, "n": 24, "percent": true, "about": "The town owes more than this share of what it earns. At 50% Forway sends its battalion."},
+		"debt-under": {"icon": "weight", "name": "Debt under", "for": ["terms", "late", "grant"], "least": 2, "most": 48, "step": 2, "n": 8, "percent": true, "about": "The town owes less than this share of what it earns."},
+		"trust-over": {"icon": "heart", "name": "Town trust over", "for": ["terms", "late"], "least": 5, "most": 95, "step": 5, "n": 50, "percent": true, "about": "The town trusts you more than this. Trust grows on fair terms, and makes loans bigger."},
+		"trust-under": {"icon": "heart", "name": "Town trust under", "for": ["terms", "late"], "least": 5, "most": 95, "step": 5, "n": 25, "percent": true, "about": "The town trusts you less than this. Trust grows on fair terms, and makes loans bigger."},
+		"ire-over": {"icon": "flame", "name": "Ire over", "for": ["terms", "late", "money", "grant"], "least": 5, "most": 95, "step": 5, "n": 40, "about": "The region is angrier than this, from 0 to 100. For money, the angriest region counts."},
+		"ire-under": {"icon": "flame", "name": "Ire under", "for": ["terms", "late", "money", "grant"], "least": 5, "most": 95, "step": 5, "n": 20, "about": "The region is calmer than this, from 0 to 100. For money, the angriest region counts."},
+		"signed": {"icon": "pen", "name": "Signatures from", "for": ["terms", "late", "money", "grant"], "least": 1, "most": 3, "step": 1, "n": 1, "about": "This many regions, or more, have signed for your exile. At four you lose the house."},
+		"extended": {"icon": "clock", "name": "Extensions from", "for": ["late"], "least": 1, "most": 9, "step": 1, "n": 1, "about": "The borrower already got this many extra months on this loan, or more."},
+		"kin-good": {"icon": "people", "name": "Family likes you", "for": ["late"], "about": "The borrower's family remembers that you forgave one of them."},
+		"kin-bad": {"icon": "people", "name": "Family holds it against you", "for": ["late"], "about": "The borrower's family remembers a shop you took, or somebody you handed to Forway."},
+		"money-over": {"icon": "chest", "name": "Months of money over", "for": ["terms", "late", "money", "trade", "grant"], "least": 1, "most": 36, "step": 1, "n": 6, "about": "The house has more money than it earns in this many months. What's stored with Forway counts."},
+		"money-under": {"icon": "chest", "name": "Months of money under", "for": ["terms", "late", "money", "trade", "grant"], "least": 1, "most": 36, "step": 1, "n": 6, "about": "The house has less money than it earns in this many months. What's stored with Forway counts."},
+		"price-under": {"icon": "coins", "name": "Price under", "for": ["money"], "least": 5, "most": 90, "step": 5, "n": 25, "percent": true, "about": "It costs less than this share of the money you have."},
+		"good-cheap": {"icon": "down", "name": "Cheaper than usual by", "for": ["trade", "grant"], "least": 5, "most": 60, "step": 5, "n": 10, "percent": true, "about": "The good costs this much less than its usual price, or even less than that."},
+		"good-dear": {"icon": "up", "name": "Dearer than usual by", "for": ["trade", "grant"], "least": 5, "most": 100, "step": 5, "n": 10, "percent": true, "about": "The good costs this much more than its usual price, or even more than that."},
+		"good-gain": {"icon": "coins", "name": "Profit over", "for": ["trade"], "least": 5, "most": 100, "step": 5, "n": 15, "percent": true, "about": "Selling what's in your barns would bring this much more than you paid for it."},
+		"good-loss": {"icon": "coins", "name": "Loss over", "for": ["trade"], "least": 5, "most": 60, "step": 5, "n": 20, "percent": true, "about": "Selling what's in your barns would bring this much less than you paid for it."}
+	},
+	"do": {
+		"fair": {"kind": "terms", "icon": "scales", "name": "Fair terms", "about": "Lend on fair terms in that town."},
+		"neutral": {"kind": "terms", "icon": "tower", "name": "Neutral terms", "about": "Lend on neutral terms in that town."},
+		"shark": {"kind": "terms", "icon": "fin", "name": "Shark terms", "about": "Lend on shark terms in that town."},
+		"keep": {"kind": "terms", "icon": "pin", "name": "Keep the terms", "about": "Leave that town on the terms it has."},
+		"extend": {"kind": "late", "icon": "clock", "name": "Another month", "about": "Give another month: free on fair terms, and sold for a part of the debt on the others. Somebody who can't pay for it goes to the next gambit."},
+		"forgive": {"kind": "late", "icon": "dove", "name": "Forgive the loan", "about": "Tear up the loan. What was lent is gone, and the town and the region calm down a little."},
+		"seize": {"kind": "late", "icon": "boards", "name": "Take the shop", "about": "Take the shop for the debt. It brings in money and a lot of ire, and the family remembers."},
+		"wait": {"kind": "late", "icon": "person", "name": "Leave it to me", "about": "Nobody touches the loan. You deal with it yourself, before they run off."},
+		"best": {"kind": "money", "icon": "star", "name": "Buy what pays back first", "about": "Make an office bigger or open a new one, whichever pays itself back sooner. A steward you hired opens offices only in the villages near their city."},
+		"level": {"kind": "money", "icon": "up", "name": "Make an office bigger", "about": "Make one office bigger, where it pays itself back first."},
+		"open": {"kind": "money", "icon": "key", "name": "Open an office", "about": "Open one new office, where it pays itself back first. A steward you hired opens them only in the villages near their city."},
+		"gift": {"kind": "money", "icon": "tower", "name": "Gift to Forway", "about": "Send Forway a gift. It calms every region, and costs more each time until the next council. Never more than 40% of the money at once."},
+		"save": {"kind": "money", "icon": "chest", "name": "Buy nothing", "about": "Keep the money. Nothing of the money kind below it gets a turn."},
+		"buy": {"kind": "trade", "icon": "crate", "name": "Buy the good", "about": "Buy some of it, as far as their lessons go, and never with the money your shops need. Stewards trade only what their own region makes best."},
+		"sell": {"kind": "trade", "icon": "coins", "name": "Sell the good", "about": "Sell a third of what your barns can hold, every ten days."},
+		"leave": {"kind": "trade", "icon": "pin", "name": "Leave the good alone", "about": "Neither buy nor sell it. Nothing of the trade kind below it gets a turn."},
+		"renew": {"kind": "grant", "icon": "star", "name": "Renew the grant", "about": "Keep the client's comparative advantage for five more years, for half the influence. It takes all three lessons."},
+		"let-end": {"kind": "grant", "icon": "clock", "name": "Let the grant run out", "about": "Keep the influence. The loan comes back at the end."}
+	},
+	"ways": [
+		{"id": "nature", "icon": "person", "name": "Their nature", "about": "The steward decides by character. Add a gambit for what you want done your way.", "gambits": []},
+		{"id": "grow", "icon": "up", "name": "Grow", "about": "Put the money to work: bigger offices and new ones, as fast as the money allows. It backs off where people are too deep in debt.", "gambits": [
+			{"if": "debt-over", "n": 16, "do": "fair"},
+			{"if": "ire-over", "n": 35, "do": "fair"},
+			{"if": "debt-over", "n": 16, "do": "forgive"},
+			{"if": "ire-over", "n": 25, "do": "forgive"},
+			{"if": "price-under", "n": 75, "do": "best"}
+		]},
+		{"id": "save", "icon": "chest", "name": "Save", "about": "Fill the chest. Nothing is bought before a year's earnings are in it, and then only what's cheap.", "gambits": [
+			{"if": "debt-over", "n": 16, "do": "fair"},
+			{"if": "ire-over", "n": 35, "do": "fair"},
+			{"if": "debt-over", "n": 16, "do": "forgive"},
+			{"if": "ire-over", "n": 25, "do": "forgive"},
+			{"if": "money-under", "n": 12, "do": "save"},
+			{"if": "price-under", "n": 10, "do": "best"},
+			{"if": "always", "do": "save"}
+		]},
+		{"id": "calm", "icon": "dove", "name": "Calm down", "about": "Win people back: fair terms everywhere, patience with late loans, and a gift to Forway when it helps.", "gambits": [
+			{"if": "always", "do": "fair"},
+			{"if": "extended", "n": 1, "do": "forgive"},
+			{"if": "always", "do": "extend"},
+			{"if": "ire-over", "n": 40, "do": "gift"},
+			{"if": "always", "do": "save"}
+		]},
+		{"id": "squeeze", "icon": "fin", "name": "Squeeze", "about": "The most a region can take: shark terms, every extension, and the shop when nobody pays. It lets go before Forway comes.", "gambits": [
+			{"if": "signed", "n": 1, "do": "fair"},
+			{"if": "ire-over", "n": 40, "do": "fair"},
+			{"if": "debt-over", "n": 16, "do": "fair"},
+			{"if": "always", "do": "shark"},
+			{"if": "ire-over", "n": 30, "do": "forgive"},
+			{"if": "debt-over", "n": 16, "do": "forgive"},
+			{"if": "extended", "n": 3, "do": "forgive"},
+			{"if": "always", "do": "extend"},
+			{"if": "ire-under", "n": 15, "do": "seize"}
+		]},
+		{"id": "hold", "icon": "shield", "name": "Hold", "about": "Keep everything as it is. Terms only change when Forway is about to come.", "gambits": [
+			{"if": "debt-over", "n": 16, "do": "fair"},
+			{"if": "ire-over", "n": 35, "do": "fair"},
+			{"if": "debt-over", "n": 16, "do": "forgive"},
+			{"if": "ire-over", "n": 25, "do": "forgive"},
+			{"if": "always", "do": "keep"},
+			{"if": "always", "do": "save"}
+		]}
+	]
+}

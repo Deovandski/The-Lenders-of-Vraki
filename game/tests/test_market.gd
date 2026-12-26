@@ -16,6 +16,7 @@ func _init() -> void:
 	_way()
 	_word()
 	_lessons()
+	_gambits()
 	_optional()
 	done("MARKET")
 
@@ -197,6 +198,81 @@ func _lessons() -> void:
 	ok(Market.trader(g, "gandew") == "", "and you can tell them to leave the market to you")
 	g.money = 10.0
 	ok(Market.purse(g) == 0.0, "never with the money that the shops need")
+
+
+## Gambits about goods and grants, for a steward who had the lessons.
+func _gambits() -> void:
+	var g := house()
+	open(g, towns_in("gandew", 5) + ["gandew"])
+	Stewards.hire(g, "gandew", Stewards.candidates(g, "gandew")[0])
+	Market.of(g)
+	var b: Dictionary = g.stewards.gandew
+	var mine: Array = Market.goods().map(func(e: Dictionary) -> String: return e.id).filter(func(id: String) -> bool: return "gandew" in Market.holders(g, id))
+	var all := func(at: float) -> void:
+		for id: String in mine:
+			g.market.p[id] = at
+		g.market.push = {}
+	Gambits.edit(g, "gandew", [Gambits.make("always", "buy")])
+	ok(not Market.steward(g, "gandew") and Gambits.at_work(g, "gandew") == [0] and not Gambits.taught(g, "gandew", "trade"), "without lessons a gambit about goods does nothing, and the page says why")
+	b.trade = 1
+	all.call(1.3)
+	ok(Gambits.at_work(g, "gandew") == [mine.size()] and Gambits.taught(g, Gambits.HOUSE, "terms") and not Gambits.taught(g, "gandew", "grant"), "with one lesson it counts for every good of the region")
+	ok(Market.steward(g, "gandew") and Market.stock(g) > 0.0, "and they buy, dear as it is, because you said so")
+	Gambits.edit(g, "gandew", [Gambits.make("always", "leave")])
+	var had := Market.stock(g)
+	all.call(0.5)
+	ok(not Market.steward(g, "gandew") and g.market.hold.size() == mine.size() and Market.stock(g) < had, "told to leave them alone, they don't touch the cheapest goods")
+	Gambits.edit(g, "gandew", [{"if": "good-loss", "n": 20, "do": "sell"}, Gambits.make("always", "leave")])
+	ok(Market.steward(g, "gandew") and int(g.stats.goods_sold) == mine.size(), "they sell at a loss when you want out")
+	g.market.hold = {}
+	Gambits.edit(g, "gandew", [{"if": "good-cheap", "n": 20, "do": "buy"}, {"if": "good-gain", "n": 15, "do": "sell"}, Gambits.make("always", "leave")])
+	all.call(0.9)
+	ok(not Market.steward(g, "gandew"), "10% cheaper isn't 20%")
+	all.call(0.7)
+	ok(Market.steward(g, "gandew") and g.market.hold.size() == mine.size(), "30% is")
+	all.call(1.2)
+	var sold := int(g.stats.goods_sold)
+	Market.steward(g, "gandew")
+	ok(int(g.stats.goods_sold) == sold + mine.size(), "and a good profit is sold")
+	g.money = 10.0
+	g.market.hold = {}
+	Gambits.edit(g, "gandew", [Gambits.make("always", "buy")])
+	Market.steward(g, "gandew")
+	ok(Market.stock(g) == 0.0, "never with the money that the shops need, whatever a gambit says")
+	g.money = 1e9
+	Market.let_trade(g, "gandew", false)
+	ok(not Market.steward(g, "gandew") and Gambits.at_work(g, "gandew") == [0], "the switch on their page wins over the gambits")
+	Market.let_trade(g, "gandew", true)
+	_renewing(g, b)
+
+
+func _renewing(g: Dictionary, b: Dictionary) -> void:
+	for court: String in ["forway", "gandew"]:
+		Influence.add(g, court, 100.0)
+	var c := {}
+	var good := ""
+	for e: Dictionary in Market.goods():
+		for one: Dictionary in Grants.clients(g, e.id):
+			if one.region == "gandew":
+				c = one
+				good = e.id
+	# In a town they run: a client in one you run yourself is yours to renew.
+	c.town = "gandew"
+	ok(good != "" and Grants.win(g, good, c, "neutral"), "a client in the region gets a grant")
+	var x: Dictionary = Grants.all_of(g)[0]
+	var till := int(x.till)
+	g.day = till - 100
+	Gambits.edit(g, "gandew", [Gambits.make("always", "renew")])
+	Market.steward(g, "gandew")
+	ok(int(x.till) == till, "renewing it takes all three lessons")
+	b.trade = 3
+	Gambits.edit(g, "gandew", [Gambits.make("always", "let-end")])
+	ok(Gambits.at_work(g, "gandew") == [1], "in its last year a gambit decides about it")
+	Market.steward(g, "gandew")
+	ok(int(x.till) == till, "told to let it run out, they do")
+	Gambits.edit(g, "gandew", [Gambits.make("always", "renew")])
+	Market.steward(g, "gandew")
+	ok(int(x.till) > till, "told to renew it, they do")
 
 
 ## A house that never opens the market plays the same as without one.

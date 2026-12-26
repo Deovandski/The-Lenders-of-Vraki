@@ -23,10 +23,10 @@ The first version, from December 26, 2026. All numbers and texts are proposed, a
 - **Trust,** 0 to 100, with the reasons beside it. A lot makes them cheaper and better. With little, money goes missing, and in the end they leave and the town hears why.
 - **A raise.** At a council, one of them may ask for three points more.
 - **Family.** At four fifths of their life a child takes over, or else a grandchild, brother, sister, niece or nephew. It happens by itself, with a line in the book, so the clock never stops for it. You can see who is next, and let anyone go.
-- **Bigger offices,** only if you allow it.
+- **What you tell them** is a strategy with its [gambits](25-gambits.md): when to change the terms, what to do with a late loan, and what to buy. Without one they go by their character, and buy nothing.
 - **"Let a steward decide for you" stays,** for the whole house and its councils. Where you hired somebody, that person runs the town, and the house keeps no fifth there.
 
-**Not yet:** standing orders, a steward who opens a rival house, picking another child yourself, and stewards who tell you what they hear.
+**Not yet:** a steward who opens a rival house, picking another child yourself, and stewards who tell you what they hear.
 
 ## Why real people, and how hard it is
 
@@ -144,6 +144,7 @@ What chapter 16 proposes still holds: what you set by hand stays set, and one pr
 1. **The borrowers' names and families.** *Playable.* Stewards use the same reader.
 2. **One steward per city:** three to choose from, a price, a share, their own leaning, and a report. *Playable.*
 3. **Trust and children.** *Playable.*
-4. **Standing orders,** then a steward who leaves and opens a rival house.
+4. **Standing orders.** *Playable, as [gambits](25-gambits.md).*
+5. **A steward who leaves** and opens a rival house.
 
 Saves from before stay good: a house that has today's steward keeps it until you hire somebody.

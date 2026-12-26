@@ -1,6 +1,6 @@
 # 16 — Depth, stewards and a clock that won't stop
 
-Recorded December 25, 2026, from two of Deovandski's messages. They and the sources are in the research notes on [Capitalism 2 and Dwarf Fortress](research/2026-12-25-capitalism-2-and-dwarf-fortress.md) and on [queuing things up and walking away](research/2026-12-25-queue-and-walk-away.md). Nothing here is built yet, except where it says so.
+Recorded December 25, 2026, from two of Deovandski's messages. They and the sources are in the research notes on [Capitalism 2 and Dwarf Fortress](research/2026-12-25-capitalism-2-and-dwarf-fortress.md) and on [queuing things up and walking away](research/2026-12-25-queue-and-walk-away.md). Nothing here is built yet, except where it says so. **The directions and the standing orders are:** since December 26 they are [gambits](25-gambits.md), and that chapter goes before this one where they differ.
 
 ## As deep as you want (decided)
 
@@ -16,7 +16,7 @@ He added the same evening: "The idea here is to allow tons of micro and macro cu
 
 *Proposed,* how it works:
 
-**A direction is the big picture.** One word for the house or for a region, and the stewards there work toward it:
+**A direction is the big picture.** One word for the house or for a region, and the stewards there work toward it. *Playable as the strategies of [chapter 25](25-gambits.md),* for the house or a city:
 
 | Direction | What the stewards do |
 | --- | --- |
@@ -80,17 +80,11 @@ In Capitalism 2 the officers are people, which makes hiring one a decision. Here
 - **A working life.** They grow old like the head of the house, and the next heir may keep them or not.
 - **A way out.** One you treat badly can leave and open a lending house of their own, as a small rival in a town you know.
 
-## Standing orders (proposed)
+## Standing orders (decided)
 
-A steward follows a few rules you pick from a list, each one a plain sentence with a number to change. The idea is Dwarf Fortress's orders with conditions.
+**Yes, as gambits.** Deovandski, on December 26: "we can establish a gambit like system like Final Fantasy XII That allows the player to more customize the rules if they want." Every strategy comes with a list of them, to use or to change. [Chapter 25](25-gambits.md) says how they work, and they're playable.
 
-- "Go back to fair terms when ire passes **30**."
-- "Never sell a borrower more than **one** extension."
-- "Never take a shop."
-- "Keep **5 Sapphires** in the chest."
-- "Open the next office when it pays for itself within **a year**."
-
-Without any of them, a town's steward keeps the terms you left there and the house steward works as it does today, so nobody has to open this page. An order is a limit: a direction or a queue never goes past it.
+The first proposal was a few rules to pick from, such as "go back to fair terms when ire passes **30**" and "never take a shop", each a limit that a direction never goes past. In a list of gambits, a limit is a line above the others.
 
 ## A world that answers back (decided)
 

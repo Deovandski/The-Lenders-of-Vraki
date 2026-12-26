@@ -11,4 +11,5 @@
 | 2026-12-26 | A quest about a late loan comes in between when one is late | Claude | Proposed | It's the first thing that goes wrong, and nobody can say on which day *(inferred)* | [24](../24-first-steps.md) |
 | 2026-12-26 | Quests pay nothing | Claude | Proposed | Whoever presses X would lose money otherwise *(inferred)* | [24](../24-first-steps.md) |
 | 2026-12-26 | Once closed or finished, it stays away on that device, and the menu can start it again | Claude | Proposed | A second game doesn't need it, but a friend on the same phone may *(inferred)* | [24](../24-first-steps.md) |
-| 2026-12-26 | The backer pays for a part of the first steward, so it fits in the first month | Claude | Proposed | The first one takes two to eight minutes of play to pay for *(inferred)*. Not built: it changes the start of every game | [24](../24-first-steps.md) |
+| 2026-12-26 | The backer pays for a part of the first steward, so it fits in the first month | Claude | Cut | Deo picked "Keep the price" instead, on a card that asked | [24](../24-first-steps.md) |
+| 2026-12-26 | The first steward keeps its price, and the guide goes on until it's paid for | Claude | Decided | Deo picked "Keep the price". A few minutes of lending by hand teach the basics and make the steward feel earned *(inferred)* | [24](../24-first-steps.md) |

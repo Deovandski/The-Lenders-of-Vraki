@@ -492,36 +492,71 @@ static func trader(g: Dictionary, region: String) -> String:
 	return best
 
 
+## Can they do this kind of decision? "trade" from the first lesson on, "grant"
+## (renewing a client's) from the last.
+static func knows(b: Dictionary, kind: String) -> bool:
+	return level(b) > 0 and (kind == "trade" or lesson(b).get("renews", false))
+
+
+## The goods a city's steward trades today: those their own region makes best.
+static func traded_by(g: Dictionary, seat: String) -> Array:
+	var region := str(Vraki.town(seat).region)
+	if not is_open(g) or trader(g, region) != seat:
+		return []
+	return goods().map(func(e: Dictionary) -> String: return e.id).filter(func(id: String) -> bool: return region in holders(g, id))
+
+
+## The clients' grants in their last year that a city's steward looks after.
+static func renewed_by(g: Dictionary, seat: String) -> Array:
+	if not is_open(g) or not knows(g.stewards[seat], "grant") or trader(g, str(Vraki.town(seat).region)) != seat:
+		return []
+	return Grants.all_of(g).filter(func(x: Dictionary) -> bool: return Stewards.seat_of(g, x.town) == seat and Grants.runs_out(g, x))
+
+
 ## Every ten days while the game is open, like the rest of a steward's work.
-## They buy what is cheap against where its price is heading, and sell what is
-## dear, only goods their own region makes, and never with the money that the
-## shops need.
+## A gambit decides first. Where none does, they buy what is cheap against where
+## its price is heading, and sell what is dear. Only goods their own region
+## makes, and never with the money that the shops need.
 static func steward(g: Dictionary, seat: String) -> bool:
 	var b: Dictionary = g.stewards[seat]
 	_learn(g, b)
-	var region := str(Vraki.town(seat).region)
-	if not is_open(g) or level(b) == 0 or trader(g, region) != seat:
+	var mine := traded_by(g, seat)
+	if mine.is_empty():
 		return false
-	var how := lesson(b)
 	var did := false
 	var here := regions_now(g)
-	for e: Dictionary in goods():
-		var id := str(e.id)
-		if not region in holders(g, id):
-			continue
-		var to := _heading(reasons(g, id, here))
-		var at := index(g, id) / to
-		if held(g, id) > 0.0 and (at >= float(how.sells) or (gain(g, id) > 0.06 and at >= 0.99)):
-			did = sell(g, id, 0.34, b) or did
-		elif at <= float(how.buys) and share(g, id) < float(how.room):
-			var part := minf(0.1, float(how.room) - share(g, id))
-			if cost(g, id, part) <= purse(g):
-				did = buy(g, id, part) or did
-	if how.get("renews", false):
-		for x: Dictionary in Grants.all_of(g):
-			if Stewards.seat_of(g, x.town) == seat and Grants.can_renew(g, x):
-				did = Grants.renew(g, x) or did
+	for id: String in mine:
+		var what := Gambits.trade(g, seat, id)
+		if what == "":
+			what = _judges(g, id, lesson(b), _heading(reasons(g, id, here)))
+		match what:
+			"sell":
+				did = sell(g, id, 0.34, b) or did
+			"buy":
+				var part := steward_buys(g, seat, id)
+				did = (part > 0.0 and buy(g, id, part)) or did
+	for x: Dictionary in renewed_by(g, seat):
+		if Gambits.grant(g, seat, x) != "let-end":
+			did = Grants.renew(g, x) or did
 	return did
+
+
+## What they would do with a good by themselves.
+static func _judges(g: Dictionary, id: String, how: Dictionary, to: float) -> String:
+	var at := index(g, id) / to
+	if held(g, id) > 0.0 and (at >= float(how.sells) or (gain(g, id) > 0.06 and at >= 0.99)):
+		return "sell"
+	return "buy" if at <= float(how.buys) else "leave"
+
+
+## The share of the room they'd buy at once, or 0 where their lessons or the
+## money don't reach further.
+static func steward_buys(g: Dictionary, seat: String, id: String) -> float:
+	var how := lesson(g.stewards[seat])
+	if how.is_empty() or room(g, id) <= 0.0:
+		return 0.0
+	var part := minf(0.1, float(how.room) - share(g, id))
+	return part if part > 0.001 and cost(g, id, part) <= purse(g) else 0.0
 
 
 ## What a steward may spend on goods: a part of what is free once every shop

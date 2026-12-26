@@ -17,5 +17,6 @@
 | 2026-12-26 | After three renewals the region keeps the advantage, in that game | Claude | Proposed | Deo, the same day: "the word should alter and go alongside their save to whatever endpoint that goes" | [26](../26-commodity-market.md) |
 | 2026-12-26 | A word at court makes a good dearer or cheaper for a year | Claude | Proposed | A small use of influence for whoever trades *(inferred)* | [26](../26-commodity-market.md) |
 | 2026-12-26 | Three levels of lessons, and one steward who trades for each region | Claude | Proposed | Each level is something to save up for, and two stewards in one region would trade against each other *(inferred)* | [26](../26-commodity-market.md) |
+| 2026-12-26 | Gambits for goods and for grants, once a steward had the lessons | Claude | Proposed | Deo asked for gambits to customize what stewards do, and a trained one has more to decide *(inferred)* | [26](../26-commodity-market.md), [25](../25-gambits.md) |
 | 2026-12-26 | Prices change how borrowers pay | Claude | Proposed | It would tie the market to the loans, but then nobody could leave it alone *(inferred)* | [10](../10-open-questions.md) |
 | 2026-12-26 | Hifuna goods, smuggled past the treaty | Claude | Cut | The treaty forbids it, and the market should start with what the lore allows *(inferred)* | [26](../26-commodity-market.md) |

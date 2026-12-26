@@ -21,12 +21,12 @@ const years = (leaning: string, until?: number): Test => ({
   name: `${leaning} until ${until ?? 1390}`, run: ['-s', 'res://tests/full_run.gd', '--', ...leaning.split(' '), ...(until ? [`until=${until}`] : [])], says: 'FULL RUN OK', minutes: until ? 4 : 20,
 });
 const all: Test[] = [
-  ...['world', 'lending', 'house', 'saves', 'sounds', 'words', 'links', 'dev', 'borrowers', 'chips', 'vault', 'influence', 'ledger', 'market', 'grants', 'rivals', 'adventurers', 'faces', 'stewards', 'tutorial'].map(unit),
+  ...['world', 'lending', 'house', 'saves', 'sounds', 'words', 'links', 'dev', 'borrowers', 'chips', 'vault', 'influence', 'ledger', 'market', 'grants', 'rivals', 'adventurers', 'faces', 'stewards', 'gambits', 'tutorial'].map(unit),
   { name: 'smoke', run: ['res://tests/smoke.tscn'], says: 'SMOKE OK', minutes: 3 },
   { name: 'map', run: ['res://tests/map.tscn', '--fixed-fps', '60'], says: 'MAP OK', minutes: 3 },
   { name: 'screens of Dev Mode', run: ['res://tests/dev_screens.tscn'], says: 'DEV SCREENS OK', minutes: 3 },
   { name: 'guide', run: ['res://tests/guide.tscn', '--fixed-fps', '60'], says: 'GUIDE OK', minutes: 3 },
-  ...['fair', 'neutral', 'shark', 'shark hired'].map((l) => years(l, args.includes('--full') ? undefined : 760)),
+  ...['fair', 'neutral', 'shark', 'shark hired', 'shark hired way=squeeze'].map((l) => years(l, args.includes('--full') ? undefined : 760)),
 ];
 const named = args.filter((a) => !a.startsWith('--'));
 const tests = named.length ? all.filter((t) => named.some((n) => t.name.startsWith(n))) : all;

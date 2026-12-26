@@ -218,8 +218,13 @@ static func renew_costs(e: Dictionary) -> Dictionary:
 	return influence(e.region, e.new, float(rules().renews))
 
 
+## In its last year?
+static func runs_out(g: Dictionary, e: Dictionary) -> bool:
+	return int(e.till) - int(g.day) <= int(rules().renew_days)
+
+
 static func can_renew(g: Dictionary, e: Dictionary) -> bool:
-	return int(e.till) - int(g.day) <= int(rules().renew_days) and has_influence(g, renew_costs(e))
+	return runs_out(g, e) and has_influence(g, renew_costs(e))
 
 
 ## Five more years, for as much as the town is worth by now. After a few times nobody remembers that it was an

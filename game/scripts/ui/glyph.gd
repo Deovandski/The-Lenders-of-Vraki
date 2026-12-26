@@ -216,6 +216,10 @@ static func paint(on: CanvasItem, sign_: String, at: Vector2, size_: float, c: C
 		"again":
 			ring.call(0, 0, 5.4, 1.9, -PI * 0.35, PI * 1.35)
 			fill.call([-6.4, -7.2, -5.6, -1.4, -0.4, -4.4])
+		"list":
+			for y in [-5.0, 0.0, 5.0]:
+				dot.call(-5.6, y, 1.3)
+				line.call([-2.4, y, 7, y], 1.8)
 		"eye":
 			line.call([-7.4, 0, -4, -3.6, 0, -4.8, 4, -3.6, 7.4, 0, 4, 3.6, 0, 4.8, -4, 3.6, -7.4, 0, -6.8, -0.6], 1.5)
 			dot.call(0, 0, 2.2)
