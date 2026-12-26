@@ -19,7 +19,7 @@ static func open(over: Node, town: String) -> Modal:
 			continue
 		known = true
 		var p := Borrowers.who(s)
-		var c := Ui.card([BorrowerCard.name_line(all, p, year), BorrowerCard.about_line(all, p, year)] + BorrowerCard.chips(all, p, year) + [line])
+		var c := Ui.card([Face.beside(all, p, 64.0, [BorrowerCard.name_line(all, p, year), BorrowerCard.about_line(all, p, year)] + BorrowerCard.chips(all, p, year) + [line])])
 		pressed(c, func() -> void: FamilyWindow.open(scene, all, p))
 		pieces.append(c)
 	if not known:

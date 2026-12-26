@@ -9,7 +9,10 @@ func _init() -> void:
 		ok(Faces.look(People.of("sanbi"), 0, 1015).is_empty(), "and nothing breaks without them")
 		done("FACES")
 		return
-	_as_the_atlas()
+	_as_the_atlas("res://world/faces-check.json")
+	if FileAccess.file_exists("res://world/faces-check-citizens.json"):
+		_as_the_atlas("res://world/faces-check-citizens.json")
+		_dressed_for_work()
 	_who_has_one()
 	done("FACES")
 
@@ -21,8 +24,8 @@ static func _sum(bytes: PackedByteArray) -> int:
 	return h
 
 
-func _as_the_atlas() -> void:
-	var list: Array = JSON.parse_string(FileAccess.get_file_as_string("res://world/faces-check.json"))
+func _as_the_atlas(file: String) -> void:
+	var list: Array = JSON.parse_string(FileAccess.get_file_as_string(file))
 	var looks: Array = []
 	var pictures: Array = []
 	var took := 0
@@ -30,7 +33,7 @@ func _as_the_atlas() -> void:
 		var look: Dictionary = one.look
 		if one.has("who"):
 			var all := People.of(one.region)
-			look = Faces.look(all, int(one.who), int(one.year), one.rank, Adventurers.famous(one.region, int(one.who)).get("face", {}))
+			look = Faces.look(all, int(one.who), int(one.year), one.get("rank", ""), Adventurers.famous(one.region, int(one.who)).get("face", {}))
 			for k: String in one.look:
 				var same: bool = absf(float(look.get(k, -1)) - float(one.look[k])) < 1e-9 if k == "grey" else look.get(k) == one.look[k]
 				if not same:
@@ -52,6 +55,22 @@ func _who_has_one() -> void:
 	for region: String in ["sanbi", "freeish", "tolerideme", "gandew"]:
 		var all := People.of(region)
 		for p in range(0, all.count, 97):
-			if all.alive(p, 1015) and Faces.look(all, p, 1015).is_empty() == all.grown(p, 1015):
+			if all.alive(p, 1015) and all.grown(p, 1015) and Faces.look(all, p, 1015).is_empty():
 				wrong.append([region, p])
-	ok(wrong.is_empty(), "everybody grown has a face, and no child does %s" % [wrong.slice(0, 4)])
+	ok(wrong.is_empty(), "everybody grown has a face %s" % [wrong.slice(0, 4)])
+
+
+## A guard wears what the guards of their town wear, and a child has no tools.
+func _dressed_for_work() -> void:
+	var all := People.of("sanbi")
+	var guards := 0
+	var wrong: Array = []
+	for p in all.living_in("sanbi", 1015):
+		var look := Faces.look(all, p, 1015)
+		if all.trade(p, 1015) in ["City guard", "City guard captain"]:
+			guards += 1
+			if look.get("work", "") != "guard-sanbi":
+				wrong.append(p)
+		elif not look.is_empty() and not all.grown(p, 1015) and (look.has("tool") or look.has("work") or look.has("beard")):
+			wrong.append(p)
+	ok(guards > 0 and wrong.is_empty(), "%d guards in Sanbi wear its armour, and children have no tools %s" % [guards, wrong.slice(0, 4)])

@@ -91,7 +91,7 @@ A vice costs money now and then. A gambler's till comes up short.
 
 ## Trust (proposed)
 
-One number from 0 to 100, shown as a face and a word.
+One number from 0 to 100, shown as a heart and a bar. The steward's own face is beside their name ([17](17-people-of-vraki.md#their-faces-decided)).
 
 - **It rises** with every year together, when your name fits their nature, when you leave their decisions alone, and when you help their family.
 - **It falls** when you undo what they did, make them work against their nature, refuse a fair raise, or ruin somebody in their family.

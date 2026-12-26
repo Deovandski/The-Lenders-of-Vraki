@@ -25,7 +25,7 @@ static func _show(m: Modal, scene: Node, seat: String) -> void:
 	var year := VrakiDate.year(int(g.day))
 	var p := int(b.who)
 	Ui.empty(m.body)
-	for piece: Control in StewardCard.head(seat, 22):
+	for piece: Control in StewardCard.head(seat, 22, 96.0):
 		m.body.add_child(piece)
 	var first: Array = [Chip.of({"icon": "hat", "name": Vraki.town_name(seat), "value": Words.say("since {year}", {"year": VrakiDate.year(int(b.since))}), "about": Words.say("Runs {town} for you since {year}.", {"town": Vraki.town_name(seat), "year": VrakiDate.year(int(b.since))})})]
 	if int(b.get("line", 1)) > 1:
@@ -100,7 +100,7 @@ static func _next(scene: Node, g: Dictionary, seat: String, all: People, year: i
 	if next < 0:
 		pieces.append(Ui.text(Words.say("Nobody in the family is old enough today."), 14))
 	else:
-		pieces += [BorrowerCard.name_line(all, next, year), BorrowerCard.about_line(all, next, year), Chip.row(StewardCard.traits(all, next))]
+		pieces += [Face.beside(all, next, 56.0, [BorrowerCard.name_line(all, next, year), BorrowerCard.about_line(all, next, year)]), Chip.row(StewardCard.traits(all, next))]
 	var family := Ui.button(Words.say("Family"), func() -> void: FamilyWindow.open(scene, all, p))
 	family.size_flags_horizontal = Control.SIZE_SHRINK_END
 	family.size_flags_vertical = Control.SIZE_SHRINK_BEGIN

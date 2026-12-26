@@ -89,6 +89,9 @@ func _ready() -> void:
 			Lending.forgive(Game.g, id, late)
 			_main.screen._pages.town.press((Game.g.towns[id].shops as Array).find_custom(func(s: Dictionary) -> bool: return s.s == "late"))
 			await _zoomed("town-late", func(map: MapView) -> void: map.enter(id))
+			for face: Face in _main.screen._pages.town.find_children("*", "Face", true, false):
+				(_main.screen._panel.get_node("town") as ScrollContainer).ensure_control_visible(face.get_parent().get_parent().get_parent().get_parent())
+			await _shot("town-borrower")
 			var list := BorrowersList.open(self, id)
 			await _shot("borrowers")
 			list.close()

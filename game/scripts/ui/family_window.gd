@@ -19,11 +19,7 @@ static func _show(m: Modal, all: People, p: int, way: Array) -> void:
 	var year := VrakiDate.year(int(Game.g.day))
 	Ui.empty(m.body)
 	(m.body.get_parent().get_parent() as ScrollContainer).scroll_vertical = 0
-	var head := Ui.column([BorrowerCard.name_line(all, p, year, 22), BorrowerCard.about_line(all, p, year)], 2)
-	var face := Face.of(all, p, 96.0) if Adventurers.rank_in(all, p, mini(year, all.died(p) - 1)) >= 0 else null
-	if face != null:
-		head.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	m.body.add_child(head if face == null else Ui.row([face, head]))
+	m.body.add_child(Face.beside(all, p, 96.0, [BorrowerCard.name_line(all, p, year, 22), BorrowerCard.about_line(all, p, year)]))
 	if all.alive(p, year):
 		# i18n: {place} is a town, a village or a region
 		m.body.add_child(Ui.text(Words.say("Lives in {place}", {"place": Words.named(all.home_name(p, year))}), 13, Ui.DIM))
@@ -61,7 +57,11 @@ static func _show(m: Modal, all: People, p: int, way: Array) -> void:
 		pairs.columns = 2 if who.size() > 1 else 1
 		m.body.add_child(pairs)
 		for q: int in who.slice(0, MOST):
-			var c := Ui.card([BorrowerCard.name_line(all, q, year, 14, Ui.INK_LIGHT if all.alive(q, year) else Ui.DIM), BorrowerCard.about_line(all, q, year)] + _chips(_yours(all, q, year) + BorrowerCard.chips(all, q, year, true)))
+			var here := all.alive(q, year)
+			var line := Face.beside(all, q, 44.0, [BorrowerCard.name_line(all, q, year, 14, Ui.INK_LIGHT if here else Ui.DIM)])
+			if not here and line.get_child(0) is Face:
+				(line.get_child(0) as Face).modulate.a = 0.6
+			var c := Ui.card([line, BorrowerCard.about_line(all, q, year)] + _chips(_yours(all, q, year) + BorrowerCard.chips(all, q, year, true)))
 			BorrowersList.pressed(c, func() -> void: _show.call_deferred(m, all, q, way + [p]))
 			pairs.add_child(c)
 		if who.size() > MOST:
