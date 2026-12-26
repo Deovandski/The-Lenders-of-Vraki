@@ -13,14 +13,14 @@ static func shape(g: Dictionary, town := "") -> Array:
 		return [seat, b.get("who", -1), b.has("asks"), roundi(float(b.get("trust", 0.0))), int(b.get("line", 1))]) + ([] if town == "" else [g.towns.get(town, {}).get("set", false), g.towns.get(town, {}).get("mine", false)])
 
 
-## Name, trade and age. In a browser the names may still be on the way.
-static func head(seat: String, size := 15) -> Array:
+## Their face, name, trade and age, in one piece. In a browser the names may still be on the way.
+static func head(seat: String, size := 15, face := 56.0) -> Array:
 	var all := Stewards.people_of(seat)
 	if all == null:
 		return [Ui.text(Words.say("Your steward in {town}", {"town": Vraki.town_name(seat)}), size, Ui.INK_LIGHT, "bold")]
 	var p := int(Game.g.stewards[seat].who)
 	var year := VrakiDate.year(int(Game.g.day))
-	return [BorrowerCard.name_line(all, p, year, size), BorrowerCard.about_line(all, p, year)]
+	return [Face.beside(all, p, face, [BorrowerCard.name_line(all, p, year, size), BorrowerCard.about_line(all, p, year)])]
 
 
 ## What somebody is like, and what each of it means at work.

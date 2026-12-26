@@ -24,7 +24,7 @@ What a loan costs and how many disappear is this game's own.
 
 **Every adventurer has a pixel art face.** He asked for it on December 26, 2026. It is worked out from who they are, by rules on Vraki Atlas (`people/faces.json`), so it's never saved and is the same in every game: children look like their parents, hair turns grey, and the armour goes with the rank. The style is the one of the [rivals' portraits](19-rivals.md).
 
-You see them on the adventurers' page, on the map once you're close enough to read names, and on top of an adventurer's family. Somebody who ran away, borrower or adventurer, has their face on the page too. The rules give a face to anybody grown, so shopkeepers and stewards could have theirs as well. That's for him to say.
+You see them on the adventurers' page, on the map once you're close enough to read names, and on top of an adventurer's family. Somebody who ran away, borrower or adventurer, has their face on the page too. Everybody else has a face too, dressed for their work: see [chapter 17](17-people-of-vraki.md#their-faces-decided).
 
 ## The famous ones in this game (proposed)
 

@@ -16,6 +16,12 @@ The part of Deovandski's message about adventurers, word for word. The rest of i
 >
 > Once that's done, you're going to merge that in on a new PR.
 
+## 03:38 UTC
+
+After the question if shopkeepers and stewards should have faces too:
+
+> Yes, for all the stewards, also, I think we should take the time to make generic faces for citizens and stuff.... Make enough generic faces that we can use to give a little bit of spice. That we can use for people who are not explicitly given a face. I think all the stewards can be part of this generic group face.... If we make the generic group face large enough to make sense.
+
 ## How Claude read it
 
 - **"Adventures"** is adventurers, from dictation.
@@ -24,6 +30,7 @@ The part of Deovandski's message about adventurers, word for word. The rest of i
 - **"We need to create adventures"**: the people of Vraki already hold about 1,600 adventurers in any year, with ranks as their trade. He approved those people as they are. So the proposal was to use them. Asked who the adventurers are, he picked "The same, plus famous ones by hand" (02:55 UTC), over only those people, and over making new ones on top.
 - **"PR28 on the Atlas is approved"**: the [28 famous ones](https://github.com/Deovandski/vraki-atlas/pull/28) are ruled, with what they're known for.
 - **"Pixel art for the faces"**: the faces are made [on Vraki Atlas](https://github.com/Deovandski/vraki-atlas/pull/29), for every game, and this game reads them there.
+- **"Enough generic faces"**: not a pile of finished pictures, which would repeat, but parts that are put together differently for each person, so the group is as large as the people. They are [on Vraki Atlas](https://github.com/Deovandski/vraki-atlas/pull/30) too, and stewards are part of it, as he said.
 - **"Same with people as well"**: a borrower who flees from a late loan can be looked for too.
 
 ## What the lore already says

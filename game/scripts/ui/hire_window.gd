@@ -28,7 +28,7 @@ static func open(over: Control, seat: String) -> Modal:
 		family.size_flags_horizontal = Control.SIZE_SHRINK_END
 		family.autowrap_mode = TextServer.AUTOWRAP_OFF
 		m.body.add_child(Ui.card([
-			BorrowerCard.name_line(all, p, year), BorrowerCard.about_line(all, p, year),
+			Face.beside(all, p, 72.0, [BorrowerCard.name_line(all, p, year), BorrowerCard.about_line(all, p, year)]),
 			Chip.row(StewardCard.traits(all, p)),
 			Chip.row([StewardCard.keeps(c.share), StewardCard.loses(c.skill), StewardCard.leaning(all, p)] + BorrowerCard.chips(all, p, year)),
 			Ui.row([hire, family])]))

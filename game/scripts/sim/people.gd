@@ -174,8 +174,13 @@ func race(i: int) -> String:
 ## Old enough to work, marry and borrow: never before 18, and never a
 ## Sorefaries.
 func grown(i: int, year: int) -> bool:
+	return grown_at(i) > 0 and year >= born(i) + grown_at(i)
+
+
+## The age they're grown at, and 0 for a Sorefaries.
+func grown_at(i: int) -> int:
 	var from: Variant = tables.grown[_data[_at.kind + i] >> 1]
-	return from != null and int(from) > 0 and year >= born(i) + int(from)
+	return int(from) if from != null else 0
 
 
 ## What "names", "guilds", "homes" or "trades" was in a year, as a number in
@@ -303,7 +308,15 @@ func blood(i: int) -> Array[int]:
 
 ## Where somebody was born: the place's id, or the name of another region.
 func first_home(i: int) -> String:
-	var home := _value(i, "homes", int(_from.homes[i]))
+	return _home_id(_value(i, "homes", int(_from.homes[i])))
+
+
+## The same for where they live in a year.
+func home_id(i: int, year: int) -> String:
+	return _home_id(_step(i, "homes", clampi(year, born(i), died(i) - 1)))
+
+
+func _home_id(home: int) -> String:
 	var here: int = tables.places.size()
 	return str(tables.places[home].id) if home < here else str(tables.elsewhere[home - here])
 

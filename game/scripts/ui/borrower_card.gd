@@ -20,7 +20,7 @@ static func head(town: String, i: int) -> Array:
 	family.size_flags_horizontal = Control.SIZE_SHRINK_END
 	family.size_flags_vertical = Control.SIZE_SHRINK_BEGIN
 	family.autowrap_mode = TextServer.AUTOWRAP_OFF
-	return [Ui.row([Ui.column([name_line(all, p, year), about_line(all, p, year)] + chips(all, p, year), 2), family])]
+	return [Ui.row([Face.beside(all, p, 56.0, [name_line(all, p, year), about_line(all, p, year)] + chips(all, p, year)), family])]
 
 
 ## What has to change before a card is drawn again.

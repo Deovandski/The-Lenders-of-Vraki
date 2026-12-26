@@ -231,6 +231,19 @@ Deovandski said to go ahead on December 26, 2026. **That every borrower is one o
 - **Goodbye Cliff stays a secret.** The tree of somebody who was thrown says that nobody here knows their parents.
 - **Cruro has no names** (Lore), so its borrowers have none. Rich Island has two people (Lore), so an office with more borrowers has some nobody knows.
 
+## Their faces (decided)
+
+On December 26, 2026, Deovandski asked for faces "for all the stewards", and for "enough generic faces that we can use to give a little bit of spice", for whoever isn't "explicitly given a face". His words are in the [research note](research/2026-12-26-adventurers.md).
+
+**Everybody has a face, and it's the same in every game.** A fixed set of pictures would repeat: ten thousand people live in a region at a time. So a face is put together from shared parts by who somebody is, by rules on Vraki Atlas (`people/faces.json`), and never saved. Children look like their parents, and hair turns grey. Out of 79,114 people in two years, two had the face of somebody else in their town.
+
+- **Dressed for their trade (proposed):** a farmer has a straw hat, a baker a chef's hat, a miner a lamp, and many carry a tool.
+- **Guards** wear the armour of their kingdom or of Forway, after the illustration by Mitsukiven and Feiourm. Nothing says what Sundeath's and Flatland's look like, so a sash and a spear are proposed.
+- **Adventurers** have the armour of their rank ([22](22-adventurers.md)).
+- **Sorefaries have none.** Nobody asked for theirs yet.
+
+**In the game** you see them beside stewards (the ones to hire, the ones you have, and who comes next), on a shop's card, in the list of a town's borrowers, and all through a family.
+
 ## In what order
 
 1. **Rules and name lists for the Sanbi Region (decided),** for him to read. Sinoi and Itanema live there, so both games can use it first.

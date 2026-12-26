@@ -31,6 +31,18 @@ static func of(all: People, p: int, px: float) -> Face:
 	return f
 
 
+## Words beside somebody's face, or alone when they have none.
+static func beside(all: People, p: int, px: float, words: Array) -> Control:
+	var column := Ui.column(words, 2)
+	column.size_flags_horizontal = SIZE_EXPAND_FILL
+	var face := of(all, p, px)
+	if face == null:
+		return column
+	var both := Ui.row([face, column], 10)
+	both.size_flags_horizontal = SIZE_EXPAND_FILL
+	return both
+
+
 static func _rank(all: People, p: int, year: int) -> String:
 	var r := Adventurers.rank_in(all, p, year)
 	return Adventurers.ranks()[r].id if r >= 0 else ""
@@ -45,7 +57,7 @@ static func _year(all: People, p: int) -> int:
 	return mini(VrakiDate.year(int(Game.g.day)), all.died(p) - 1)
 
 
-## Their face today. null for a child, or while the Atlas's file isn't here.
+## Their face today. null for a Sorefaries, or while the Atlas's file isn't here.
 static func texture(all: People, p: int) -> Texture2D:
 	if all == null or p < 0:
 		return null
