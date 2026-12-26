@@ -26,6 +26,8 @@ func build() -> void:
 			var left := VrakiDate.next_council(int(Game.g.day)) - int(Game.g.day)
 			# i18n: {real} is the same in real time: "1 h 12 min"
 			return [Ui.text(Words.say("Due at the council {when} ({real}). It's a tenth of what you earn in a kingdom, a fifth in a city and 15% in a village, and more where people are angry.", {"when": VrakiDate.ahead(left), "real": VrakiDate.real_time(left)}), 14)], [], "info")]))
+	add_child(VaultCard.new())
+	add_child(CourtsCard.new())
 	_ire()
 	_signatures()
 	_loan()

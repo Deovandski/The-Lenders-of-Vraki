@@ -116,6 +116,29 @@ func _ready() -> void:
 			_main.screen.show_town(t.id)
 			await _shot("town-closed")
 			break
+	# Money with Forway, and friends at two courts.
+	Game.g.steward.on = false
+	Vault.store(Game.g, float(Game.g.money) * 0.5)
+	Vault.turn_page(Game.g)
+	Vault.take(Game.g, Vault.stored(Game.g) * 0.2)
+	for court: Array in [["sanbi", 62.0], ["gandew", 34.0], ["forway", 80.0]]:
+		Influence.add(Game.g, court[0], court[1] - Influence.of(Game.g, court[0]))
+	Influence.give(Game.g, "gandew")
+	Game.changed.emit()
+	_main.screen.show_tab("map")
+	_main.screen.map._flight = {}
+	_main.screen.map.look(Vector2(2400, 900), 0.4)
+	_main.screen.map.show_overlay("influence")
+	_main.screen.refresh()
+	await _shot("map-influence")
+	_main.screen.map.show_overlay("none")
+	_main.screen.show_tab("forway")
+	Fold.open_all(["court-gandew", "court-forway", "forway-vault"])
+	await _shot("forway-vault")
+	(_main.screen._pages.forway.find_children("*", "CourtsCard", true, false)[0] as Sheet).rebuild()
+	await _wait(2)
+	(_main.screen._panel.get_node("forway") as ScrollContainer).scroll_vertical = int((_main.screen._pages.forway.find_children("*", "CourtsCard", true, false)[0] as Control).position.y)
+	await _shot("forway-courts")
 	await _rivals()
 	await _adventurers()
 	for p in ["house", "forway", "book"]:

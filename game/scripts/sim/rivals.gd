@@ -160,8 +160,8 @@ static func in_town(g: Dictionary, town: String) -> Array:
 
 
 ## Is a town closed to the rivals? They ask before anything they do in one.
-static func kept_out(_g: Dictionary, _town: String) -> bool:
-	return false
+static func kept_out(g: Dictionary, town: String) -> bool:
+	return Influence.keeps_rivals_out(g, Vraki.town(town).region)
 
 
 ## The towns where both of you lend.

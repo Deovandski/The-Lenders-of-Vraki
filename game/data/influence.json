@@ -1,0 +1,44 @@
+{
+	"_about": [
+		"Influence: what the house has in Forway and in each of the four kingdoms, from 0 to 100 (white paper 21). Everything is Game and proposed, except what a line calls Lore.",
+		"'gift' is one gift: it brings 'points', and costs 'earned' (a share of last year's earnings) plus 'owned' (a share of all the money, also what is stored with Forway: the palace keeps those books). A court takes one every 'every' days.",
+		"A court's own numbers: 'price' times that cost, 'growth' for every ten points you already have there, and 'fades' the share that is lost in a year.",
+		"Sanbi (Lore): four people share the power, and the King-Maid keeps the books, frugal by trade. Dear, but it lasts.",
+		"Tolerideme (Lore): the price that is stated is the price. It never grows.",
+		"Freeish (Lore): village leaders are voted in, and so is the governor, with votes through the back door. 'per_office' off the price for every office you have in the region, never under 'least'.",
+		"Gandew (Lore): the king is whoever won the duel at the King Fest, held every Asa. The day in Asa is Game. 'new_king' is the chance a year; 'keeps' is what is left of your influence then.",
+		"'steps': what a court does for you from that much influence on. The names are those of scripts/sim/mods.gd; in a kingdom they count in its region only. 'shield' (no raids there, and the region never signs for your exile), 'bribe' (the price of a gift at the council) and 'raids' (how many come, everywhere) are read by scripts/sim/influence.gd.",
+		"'favours' are paid with influence: 'cost' points. 'in' says where: a kingdom or Forway.",
+		"'scandal': at every yearly gathering, each court with 'from' or more may find out. The chance is 'base' plus 'ire' for every point of ire there, times the influence over 100. It leaves 'keeps' of the influence and brings 'angers' ire to the region, or half of it to every region when it is Forway's.",
+		"'heir': the share an heir keeps. They knew your mother, not you."
+	],
+	"gift": {"points": 10, "earned": 0.04, "owned": 0.01, "least": 60, "every": 30},
+	"courts": {
+		"forway": {"price": 1.3, "growth": 1.2, "fades": 0.04, "text": "The palace. Somebody always knows which drawer the paper is in."},
+		"sanbi": {"price": 1.3, "growth": 1.2, "fades": 0.02, "text": "Four people share the power, and one of them counts every Pearl. Dear, but it lasts."},
+		"tolerideme": {"price": 2.4, "growth": 1.0, "fades": 0.04, "text": "The Farm King and the Booze King don't haggle. The price stated is the price, the first time and the tenth."},
+		"freeish": {"price": 1.0, "growth": 1.2, "fades": 0.06, "per_office": 0.03, "least": 0.5, "text": "Village leaders are voted in, and so is the governor. Every office you have there makes the votes cheaper."},
+		"gandew": {"price": 0.6, "growth": 1.2, "fades": 0.03, "new_king": 0.08, "fest": 40, "keeps": 0.2, "text": "The king is whoever tore out the last one's tusks. Cheap, until the next King Fest."}
+	},
+	"steps": {
+		"kingdom": [
+			{"at": 25, "does": {"open": 0.8}},
+			{"at": 50, "does": {"size": 1.12, "bill": 0.7, "ire": 0.8}},
+			{"at": 75, "does": {"shield": true}}
+		],
+		"forway": [
+			{"at": 25, "does": {"bribe": 0.75}},
+			{"at": 50, "does": {"bill": 0.8}},
+			{"at": 75, "does": {"raids": 0.5}}
+		]
+	},
+	"favours": [
+		{"id": "calm", "in": "kingdom", "cost": 20, "icon": "dove", "name": "A kind word", "ire": -30},
+		{"id": "rivals-out", "in": "kingdom", "cost": 30, "icon": "fin", "name": "Keep rivals out", "years": 5},
+		{"id": "reopen", "in": "kingdom", "cost": 40, "icon": "key", "name": "Send the battalion home"},
+		{"id": "discount", "in": "forway", "cost": 30, "icon": "bill", "name": "A rounding error", "bill": -0.25},
+		{"id": "unsign", "in": "forway", "cost": 45, "icon": "pen", "name": "Lose a page"}
+	],
+	"scandal": {"from": 25, "base": 0.02, "ire": 0.002, "keeps": 0.4, "angers": 15},
+	"heir": 0.6
+}
