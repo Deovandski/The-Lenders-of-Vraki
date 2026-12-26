@@ -24,6 +24,11 @@ Everything that waits for Deovandski, in one list. When he answers, the answer g
 26. **Are stewards real people with names, or an abstract role?** ([20](20-stewards-by-name.md)) The proposal is real people from the shared people of Vraki.
 27. **Does a city's steward also run the villages nearest to it?** ([20](20-stewards-by-name.md)) The proposal is yes. One for every village would mean somebody new about every 12 minutes, late in the game.
 28. **Do a price to hire and a share of the profit, 10% to 30%, fit as the cost?** ([20](20-stewards-by-name.md)) Today's steward keeps a fifth.
+31. **May Forway stop paying interest above two years of earnings?** ([21](21-money-and-influence.md)) The lore says there is no limit to what can be stored, and that stays. Only the interest stops growing.
+32. **May thieves steal from the house?** ([21](21-money-and-influence.md)) Without them there is little reason to store money. They never come in the first year.
+33. **Are Forway and the four kingdoms the right five courts?** ([21](21-money-and-influence.md)) The independent towns count with the kingdom of their region.
+34. **Should influence fade, and can it come out as a scandal?** ([21](21-money-and-influence.md)) Both are in the playable version.
+35. **Does the heir get the right share?** ([21](21-money-and-influence.md)) All the money stored for the last five years, and 60% of the influence.
 
 ## Before a store page
 
