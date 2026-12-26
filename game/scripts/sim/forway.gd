@@ -72,7 +72,7 @@ static func offend(g: Dictionary, region: String, points: float) -> void:
 
 
 static func add_ire(g: Dictionary, region: String, points: float) -> void:
-	g.ire[region] = clampf(ire(g, region) + points * (Mods.mult(g, "ire") if points > 0.0 else 1.0), 0.0, 100.0)
+	g.ire[region] = clampf(ire(g, region) + points * (Mods.mult(g, "ire") * Influence.ire_times(g, region) if points > 0.0 else 1.0), 0.0, 100.0)
 
 
 static func add_ire_everywhere(g: Dictionary, points: float) -> void:
@@ -94,12 +94,16 @@ static func month(g: Dictionary) -> void:
 	if float(f.loan) > 0.0:
 		f.loan = float(f.loan) * pow(1.0 + float(rules().loan.rate), 30)
 		if float(f.loan) >= float(f.borrowed) * float(rules().loan.bad_at) * 4.0 and not f.called_in:
-			call_in(g, float(f.loan), "called-in-loan")
+			var missing := float(f.loan) - Vault.seize(g, float(f.loan), "out:loan")
 			f.loan = 0.0
+			if missing >= 1.0:
+				call_in(g, missing, "called-in-loan")
+			else:
+				News.add(g, "forway", "stash-pays")
 	var raid: Dictionary = rules().raid
 	for region: String in g.ire:
 		var over := ire(g, region) - float(raid.from)
-		if over > 0.0 and Lending.roll(g) < over * float(raid.chance):
+		if over > 0.0 and not Influence.shields(g, region) and Lending.roll(g) < over * float(raid.chance) * Influence.raid_times(g):
 			_raid(g, region)
 
 
@@ -129,14 +133,19 @@ static func _raid(g: Dictionary, region: String) -> void:
 ## and a calm year takes one back.
 static func gathering(g: Dictionary) -> void:
 	var f: Dictionary = g.forway
-	var most := most_ire(g)
-	if most >= float(rules().signature.at):
+	var at := float(rules().signature.at)
+	if g.ire.keys().any(func(r: String) -> bool: return ire(g, r) >= at and not Influence.shields(g, r)):
 		sign_exile(g, 1)
-	elif most < float(rules().signature.clears) and int(f.signatures) > 0:
-		if int(f.signatures) >= 3:
-			g.stats.saved_from_exile = 1
-		f.signatures = int(f.signatures) - 1
-		News.add(g, "good", "signature-back", {"n": f.signatures})
+	elif most_ire(g) < float(rules().signature.clears) and int(f.signatures) > 0:
+		take_back(g)
+
+
+static func take_back(g: Dictionary) -> void:
+	var f: Dictionary = g.forway
+	if int(f.signatures) >= 3:
+		g.stats.saved_from_exile = 1
+	f.signatures = int(f.signatures) - 1
+	News.add(g, "good", "signature-back", {"n": f.signatures})
 
 
 static func sign_exile(g: Dictionary, n: int) -> void:
@@ -155,21 +164,24 @@ static func sign_exile(g: Dictionary, n: int) -> void:
 
 # ---------------------------------------------------------------- the bill
 
-## Pays the bill at a council, or as much of it as there is. What's missing is
-## called in.
+## Pays the bill at a council, or as much of it as there is: from the house
+## first, then from what is stored with Forway. What's missing is called in.
 static func pay(g: Dictionary) -> void:
 	var f: Dictionary = g.forway
 	var bill := due(g) + float(f.arrears)
-	var paid := minf(bill, float(g.money))
-	g.money = float(g.money) - paid
-	Ledger.add(g, "out:forway", paid)
+	var paid := Vault.pay(g, bill, "out:forway")
 	f.last_bill = due(g)
 	_settle(g, bill - paid)
 
 
+## Not paying: Forway still takes what the house stored with it (Lore).
 static func skip(g: Dictionary) -> void:
 	g.forway.last_bill = due(g)
-	_settle(g, due(g) + float(g.forway.arrears))
+	var bill := due(g) + float(g.forway.arrears)
+	var taken := Vault.seize(g, bill, "out:forway")
+	if taken >= 1.0:
+		News.add(g, "forway", "stash-pays")
+	_settle(g, bill - taken)
 
 
 static func _settle(g: Dictionary, missing: float) -> void:
@@ -199,7 +211,7 @@ static func call_in(g: Dictionary, amount: float, why: String) -> void:
 
 static func bribe_cost(g: Dictionary) -> float:
 	var b: Dictionary = rules().bribe
-	return roundf(maxf(float(b.least), float(g.council_earned) * float(b.share)) * pow(float(b.grows), int(g.forway.bribes)))
+	return roundf(maxf(float(b.least), float(g.council_earned) * float(b.share)) * pow(float(b.grows), int(g.forway.bribes)) * Influence.bribe_times(g))
 
 
 static func bribe(g: Dictionary) -> bool:

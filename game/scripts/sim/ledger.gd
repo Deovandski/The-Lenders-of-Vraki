@@ -25,7 +25,7 @@ extends RefCounted
 ## How many days a row covers, and how many rows are kept (0: all of them).
 const SCALES := {"month": [30, 60], "year": [VrakiDate.YEAR, 90], "five": [VrakiDate.YEAR * 5, 0]}
 ## Counts the game already keeps for the achievements: g.stats, and its name here.
-const COUNTED := {"loans_paid": "n:paid", "extensions": "n:extended", "knocks": "n:knocks", "seized": "n:seized", "forgiven": "n:forgiven", "fled": "n:fled", "raids": "n:raids", "bled": "n:closed"}
+const COUNTED := {"loans_paid": "n:paid", "extensions": "n:extended", "knocks": "n:knocks", "seized": "n:seized", "forgiven": "n:forgiven", "fled": "n:fled", "raids": "n:raids", "bled": "n:closed", "gifts": "n:gifts", "favours": "n:favours", "scandals": "n:scandals", "robbed": "n:robbed"}
 
 
 static func new_books(g: Dictionary) -> Dictionary:
@@ -66,10 +66,11 @@ static func moved_by(g: Dictionary, name: String, by: float) -> void:
 
 # ---------------------------------------------------------------- how things stand
 
-## Everything the house has, less what it owes: the balls in the chest, what
+## Everything the house has, less what it owes: the balls in the chest and with
+## Forway, what
 ## borrowers still have of them, and what Forway owes back.
 static func worth(g: Dictionary) -> float:
-	return float(g.money) + Lending.lent_out(g) + float(g.forway.owes) - float(g.forway.loan) - float(g.forway.arrears) - Forway.due(g)
+	return Vault.all(g) + Lending.lent_out(g) + float(g.forway.owes) - float(g.forway.loan) - float(g.forway.arrears) - Forway.due(g)
 
 
 ## Every level there is, today.
@@ -95,7 +96,7 @@ static func today(g: Dictionary) -> Dictionary:
 					late += p
 	var towns := maxf(1.0, (g.towns as Dictionary).size())
 	var now := {
-		"money": float(g.money), "lent": out, "worth": worth(g), "late": late,
+		"money": float(g.money), "stash": Vault.stored(g), "lent": out, "worth": worth(g), "late": late,
 		"debt": float(g.forway.loan) + float(g.forway.arrears), "owed": float(g.forway.owes), "bill": Forway.due(g),
 		"loans": loans, "late-loans": late_loans, "borrowers": borrowers, "offices": (g.towns as Dictionary).size(),
 		"strain": strain / towns, "trust": trust / towns * 100.0, "standing": float(g.standing), "renown": float(g.renown) * 100.0,
@@ -103,6 +104,8 @@ static func today(g: Dictionary) -> Dictionary:
 	}
 	for r: Dictionary in Vraki.regions():
 		now["ire:" + str(r.id)] = Forway.ire(g, r.id)
+	for court: String in Influence.COURTS:
+		now["influence:" + court] = Influence.of(g, court)
 	for id: String in Rivals.alive(g):
 		now["rival:" + id] = Rivals.size(g, id)
 	return now

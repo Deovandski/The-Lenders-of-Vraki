@@ -85,12 +85,12 @@ static func of_answer(effects: Dictionary, g := {}) -> Array:
 	for key: String in effects:
 		var v: Variant = effects[key]
 		match key:
-			"money_share", "earn_share":
+			"money_share", "stolen_share", "earn_share":
 				var of_what := 0.0
 				if not g.is_empty():
-					of_what = float(g.money) if key == "money_share" else Choices.year_worth(g)
+					of_what = Vault.all(g) if key == "money_share" else float(g.money) if key == "stolen_share" else Choices.year_worth(g)
 				var e := {"kind": "money", "tone": "good" if float(v) > 0.0 else "bad", "value": change(float(v)),
-					"about": Words.say("A share of the money in the house, at once.") if key == "money_share" else Words.say("A share of what you earned last year, at once.")}
+					"about": Words.say("A share of all your money, at once.") if key == "money_share" else Words.say("A share of the money in the house, at once.") if key == "stolen_share" else Words.say("A share of what you earned last year, at once.")}
 				if of_what > 0.0:
 					e.more = [change(float(v))]
 					e.pearls = of_what * float(v)
@@ -229,6 +229,35 @@ static func of_backer(id: String, year: int, backed := 0.0) -> Array:
 	return out.filter(func(e: Dictionary) -> bool: return tone_of(e) != "bad") + bad
 
 
+# ---------------------------------------------------------------- at court
+
+## What a step of influence does (data/influence.json, "does").
+static func of_court(does: Dictionary) -> Array:
+	var mods := does.duplicate()
+	for own: String in ["shield", "bribe", "raids"]:
+		mods.erase(own)
+	var out := of_mods(mods)
+	if does.get("shield", false):
+		out += [{"kind": "no-raids"}, {"kind": "never-signs"}]
+	if does.has("bribe"):
+		out.append({"kind": "bribe-price", "value": change(float(does.bribe) - 1.0)})
+	if does.has("raids"):
+		out.append({"kind": "fewer-raids", "value": change(float(does.raids) - 1.0)})
+	return out
+
+
+## What a favour does, or how long it still works.
+static func of_favour(g: Dictionary, court: String, f: Dictionary) -> Array:
+	var until := Influence.until(g, court, f.id)
+	match f.id:
+		"calm": return [{"kind": "ire", "value": _signed(float(f.ire)), "tone": "good"}]
+		"rivals-out": return [{"kind": "rivals-out", "until": until} if until > 0 else {"kind": "rivals-out", "value": VrakiDate.span(int(f.years) * VrakiDate.YEAR)}]
+		"reopen": return [{"kind": "reopen", "value": str(Influence.closed_towns(g, court).size())}]
+		"discount": return [{"kind": "bill", "value": change(float(f.bill)), "tone": "good"}.merged({"until": until} if until > 0 else {})]
+		"unsign": return [{"kind": "exile", "value": _signed(-1.0), "tone": "good"}]
+	return []
+
+
 static func tone_of(e: Dictionary) -> String:
 	return str(e.get("tone", about_kind(str(e.get("kind", ""))).get("tone", "")))
 
@@ -281,6 +310,9 @@ static func house(g: Dictionary) -> Array:
 		out.append({"kind": "forway-loan", "value": Words.percent(float(Forway.rules().loan.takes))})
 	for m: Dictionary in g.mods:
 		out += of_mods(m, {"until": int(m.until)})
+	for r: Dictionary in Vraki.regions():
+		if Influence.keeps_rivals_out(g, r.id):
+			out.append({"kind": "rivals-out", "value": Vraki.region_short(r.id), "until": Influence.until(g, r.id, "rivals-out")})
 	if g.steward.on:
 		out.append({"kind": "steward"})
 	for id: String in g.get("rivals", {}).get("truce", {}):
@@ -291,6 +323,8 @@ static func house(g: Dictionary) -> Array:
 
 static func _region(g: Dictionary, region: String, value := "") -> Array:
 	var ire := Forway.ire(g, region)
+	if Influence.shields(g, region):
+		return []
 	if ire >= float(Forway.rules().signature.at):
 		return [{"kind": "signs", "value": value}]
 	return [{"kind": "raids", "value": value}] if ire > float(Forway.rules().raid.from) else []
@@ -309,6 +343,8 @@ static func town(g: Dictionary, id: String) -> Array:
 	if float(t.strain) >= float(st.worries_at):
 		out.append({"kind": "worries"})
 	out += _region(g, Vraki.town(id).region)
+	if Influence.shields(g, Vraki.town(id).region):
+		out.append({"kind": "no-raids"})
 	if Lending._other_side_angry(g, id):
 		out.append({"kind": "unpaid-side"})
 	if House.does_well(t):

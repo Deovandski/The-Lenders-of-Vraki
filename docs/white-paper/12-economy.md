@@ -24,6 +24,7 @@ Drafted December 24, 2026, with the first playable version. **All proposed** unl
 - **The bill** is the treaty's tax on what you earned: a tenth in kingdoms, a fifth in cities, 15% in villages (Lore). Ire adds to it. It's due at every council, and the game puts the money aside unless you turn that off.
 - **Its loan to you** is 3% a day and takes 70% of what you earn until it's paid (Lore).
 - **Unpaid,** the debt is called in and Forway takes nine tenths of everything (Lore). Still owing at the next council ends the house.
+- **Money can be stored with Forway,** and influence bought there and in the kingdoms: [chapter 21](21-money-and-influence.md).
 
 ## Seven centuries
 

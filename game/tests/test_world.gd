@@ -83,7 +83,7 @@ func _factions() -> void:
 
 
 func _questions() -> void:
-	var known := ["money_share", "earn_share", "due_share", "ire", "strain", "loyalty", "standing", "signatures", "mod", "cancel_loans", "shut_shops", "region", "lose_office", "lose_village", "lose_clerk", "free_village", "forgive_late", "gamble"]
+	var known := ["money_share", "stolen_share", "earn_share", "due_share", "ire", "strain", "loyalty", "standing", "signatures", "mod", "cancel_loans", "shut_shops", "region", "lose_office", "lose_village", "lose_clerk", "free_village", "forgive_late", "gamble"]
 	var wrong: Array = []
 	for kind in ["gatherings", "councils"]:
 		for e: Dictionary in Db.data(kind).events:

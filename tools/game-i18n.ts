@@ -40,6 +40,7 @@ const FIELDS: Record<string, string[] | 'all'> = {
   'game/data/councils.json': ['title', 'text', 'label', 'note', 'won', 'lost'],
   'game/data/endings.json': ['name', 'text'],
   'game/data/gatherings.json': ['title', 'text', 'label', 'note', 'won', 'lost'],
+  'game/data/influence.json': ['name', 'text'],
   'game/data/ledger.json': ['name'],
   'game/data/news.json': 'all',
   'game/data/rivals.json': ['name', 'about'],

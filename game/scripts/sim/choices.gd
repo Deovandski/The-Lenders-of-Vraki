@@ -4,7 +4,8 @@ extends RefCounted
 ## (data/gatherings.json) and one at every council (data/councils.json), and
 ## what an answer does. Backers' yearly surprises use the same effects.
 ##
-## Effects: money_share (of the money in the house), earn_share (of last
+## Effects: money_share (of all the money, also what's stored with Forway),
+## stolen_share (of the money in the house), earn_share (of last
 ## year's earnings), due_share (of the next bill), ire, strain, loyalty,
 ## standing, signatures, mod ({name: times, years}), cancel_loans, shut_shops
 ## (with an optional region), lose_office, lose_village, lose_clerk,
@@ -82,13 +83,16 @@ static func year_worth(g: Dictionary) -> float:
 static func apply(g: Dictionary, effects: Dictionary) -> void:
 	var had := float(g.money)
 	var region := str(effects.get("region", ""))
+	var stake := 0.0
 	for key: String in effects:
 		var v: Variant = effects[key]
 		match key:
 			"money_share":
+				stake = _money(g, Vault.all(g) * float(v))
+			"stolen_share":
 				g.money = maxf(0.0, float(g.money) * (1.0 + float(v)))
 			"earn_share":
-				g.money = maxf(0.0, float(g.money) + year_worth(g) * float(v))
+				_money(g, year_worth(g) * float(v))
 			"due_share":
 				g.forway.extra = float(g.forway.extra) + float(v)
 			"ire":
@@ -132,13 +136,22 @@ static func apply(g: Dictionary, effects: Dictionary) -> void:
 				Borrowers.hear(g)
 			"gamble":
 				# The stake is what the option already took (money_share).
-				var stake := float(g.money) / 0.9 * 0.1
 				if Lending.roll(g) < float(v.chance):
 					g.money = float(g.money) + stake * float(v.earn)
 					News.tell(g, "good", str(v.won))
 				else:
 					News.tell(g, "bad", str(v.lost))
 	Ledger.moved(g, "choices", had)
+
+
+## Money in, or a price that's paid. What was paid.
+static func _money(g: Dictionary, amount: float) -> float:
+	if amount < 0.0:
+		var cash := minf(-amount, float(g.money))
+		g.money = float(g.money) - cash
+		return cash + Vault.seize(g, -amount - cash, "out:choices")
+	g.money = float(g.money) + amount
+	return 0.0
 
 
 static func _pick(g: Dictionary, from: Array) -> Variant:

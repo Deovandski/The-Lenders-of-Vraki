@@ -16,7 +16,11 @@ static func _has(g: Dictionary, w: Dictionary) -> bool:
 	if w.has("stat"):
 		return float(g.stats.get(w.stat, 0)) >= float(w.at)
 	if w.has("money"):
-		return float(g.money) >= float(w.money)
+		return Vault.all(g) >= float(w.money)
+	if w.has("stored"):
+		return Vault.stored(g) >= float(w.stored)
+	if w.has("courts"):
+		return Influence.COURTS.filter(func(id: String) -> bool: return Influence.of(g, id) >= float(w.at)).size() >= int(w.courts)
 	if w.has("towns"):
 		return (g.towns as Dictionary).size() >= int(w.towns)
 	if w.has("regions"):

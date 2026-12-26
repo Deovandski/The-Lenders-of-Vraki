@@ -13,6 +13,7 @@ static func step(g: Dictionary) -> bool:
 	Ledger.of(g)
 	g.day = int(g.day) + 1
 	var day := int(g.day)
+	Vault.day(g)
 	if day >= int(g.next):
 		g.next = Lending.NEVER
 		for id: String in g.towns:
@@ -28,6 +29,7 @@ static func step(g: Dictionary) -> bool:
 		_new_year(g)
 	elif of_year == VrakiDate.gathering_day():
 		_gathering(g)
+	Influence.fest(g)
 	Ledger.day(g)
 	if VrakiDate.is_council(day) and g.over == "":
 		House.start_council(g)
@@ -50,6 +52,7 @@ static func _month(g: Dictionary) -> void:
 	if g.over != "":
 		return
 	Forway.month(g)
+	Vault.month(g)
 	Rivals.month(g)
 	Adventurers.month(g)
 	var passive := Mods.add(g, "passive")
@@ -100,6 +103,7 @@ static func _new_year(g: Dictionary) -> void:
 
 static func _gathering(g: Dictionary) -> void:
 	Forway.gathering(g)
+	Influence.year(g)
 	if g.over != "":
 		return
 	if g.yearly != "":

@@ -32,6 +32,8 @@ static func work(g: Dictionary) -> void:
 	for turn in 6:
 		if not _buy(g):
 			break
+	# The half it would spend stays here, so a good buy never waits for the money.
+	Vault.balance(g, float(Vault.rules().steward_keeps), _purse(g))
 
 
 ## The regions sign for exile every year and a council only comes every fifth:
@@ -56,10 +58,17 @@ static func wanted_terms(g: Dictionary, id: String, leaning := "", care := 1.0) 
 	return want if want in allowed else str(allowed[0])
 
 
-## The buy that pays itself back first, while it leaves half the money.
+## Half of all the money that isn't Forway's.
+static func _purse(g: Dictionary) -> float:
+	return maxf(0.0, Vault.all(g) - (Forway.due(g) if g.forway.aside else 0.0)) * 0.5
+
+
+## The buy that pays itself back first, while it leaves half the money. What's
+## stored with Forway counts: it's asked for, and the buy waits for it.
 static func _buy(g: Dictionary) -> bool:
-	var purse := Lending.free_money(g) * 0.5
+	var purse := _purse(g)
 	var best := INF
+	var best_cost := 0.0
 	var what: Array = []
 	for id: String in g.towns:
 		var t: Dictionary = g.towns[id]
@@ -72,6 +81,7 @@ static func _buy(g: Dictionary) -> bool:
 			var more := Lending.level_factor(int(t.level) + 1) / Lending.level_factor(int(t.level)) * Lending.open_shops(id, int(t.level) + 1) - Lending.open_shops(id, int(t.level))
 			if cost <= purse and cost / (worth * more) < best:
 				best = cost / (worth * more)
+				best_cost = cost
 				what = ["level", id]
 	if what.is_empty() or what[0] != "clerk":
 		for t: Dictionary in Vraki.lending_towns():
@@ -80,8 +90,14 @@ static func _buy(g: Dictionary) -> bool:
 				var worth := float(t.size) * float(g.renown) * minf(4.0, t.borrowers)
 				if cost <= purse and cost / worth < best:
 					best = cost / worth
+					best_cost = cost
 					what = ["open", str(t.id)]
 	if what.is_empty():
+		return false
+	var price := Lending.clerk_cost(g, what[1]) if what[0] == "clerk" else best_cost
+	if price > Lending.free_money(g):
+		if float(Vault.of(g).out) <= 0.0:
+			Vault.take(g, price - float(g.money))
 		return false
 	match what[0]:
 		"clerk":
@@ -103,7 +119,7 @@ static func dares(g: Dictionary) -> bool:
 	if c.is_empty():
 		return true
 	var bill := 0.0 if c.settled else Forway.due(g) + float(g.forway.arrears)
-	return float(g.money) >= bill and (not c.heir or float(g.money) + Lending.lent_out(g) - bill >= House.fee())
+	return Vault.all(g) >= bill and (not c.heir or Vault.all(g) + Lending.lent_out(g) - bill >= House.fee())
 
 
 ## Holds the council. False when it's yours to hold.

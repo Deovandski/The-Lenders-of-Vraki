@@ -247,14 +247,19 @@ func _make_over_map() -> void:
 	add_child(_over_map)
 	_over_map.add_theme_constant_override("separation", 6)
 	# i18n: Ire is how angry people are with the lender, from 0 to 100
-	for o: Array in [["ire", Words.say("Ire")], ["factions", Words.say("Factions")], ["rivals", Words.say("Rivals")]]:
-		var b := Ui.button(o[1], func() -> void:
+	# Signs only: four words, the graphs and "Collect" don't fit next to each other on a phone. Which one is on is said when it's pressed.
+	for o: Array in [["ire", "flame", Words.say("Ire")], ["factions", "flag", Words.say("Factions")], ["rivals", "fin", Words.say("Rivals")], ["influence", "crown", Words.say("Influence")]]:
+		var b := Glyph.button(o[1], o[2], func() -> void:
 			map.show_overlay("none" if map.overlay == o[0] else o[0])
+			if map.overlay == o[0]:
+				Toasts.say(o[2])
 			refresh(), Color(Ui.NIGHT, 0.85))
-		b.autowrap_mode = TextServer.AUTOWRAP_OFF
-		b.size_flags_horizontal = SIZE_SHRINK_BEGIN
 		_over_map.add_child(b)
-		_live.append(func() -> void: Ui.paint(b, Ui.GOLD if map.overlay == o[0] else Color(Ui.NIGHT, 0.85), Ui.INK if map.overlay == o[0] else Ui.INK_LIGHT))
+		_live.append(func() -> void:
+			var on: bool = map.overlay == o[0]
+			Ui.paint(b, Ui.GOLD if on else Color(Ui.NIGHT, 0.85), Ui.INK if on else Ui.INK_LIGHT)
+			(b.get_child(0) as Glyph).color = Ui.INK if on else Ui.INK_LIGHT
+			b.get_child(0).queue_redraw())
 	# i18n: The graphs: how the house did over time
 	var stats := Glyph.button("chart", Words.say("Stats"), func() -> void: show_stats(), Color(Ui.NIGHT, 0.85))
 	_over_map.add_child(stats)

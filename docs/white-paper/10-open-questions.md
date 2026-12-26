@@ -30,6 +30,14 @@ Everything that waits for Deovandski, in one list. When he answers, the answer g
 
 28. **Do a price to hire and a share of the profit, 10% to 30%, fit as the cost?** ([20](20-stewards-by-name.md)) It's playable that way, so the answer can come from playing.
 
+## Money with Forway, and influence
+
+31. **May Forway stop paying interest above two years of earnings?** ([21](21-money-and-influence.md)) The lore says there is no limit to what can be stored, and that stays. Only the interest stops growing.
+32. **May thieves steal from the house?** ([21](21-money-and-influence.md)) Without them there is little reason to store money. They never come in the first year.
+33. **Are Forway and the four kingdoms the right five courts?** ([21](21-money-and-influence.md)) The independent towns count with the kingdom of their region.
+34. **Should influence fade, and can it come out as a scandal?** ([21](21-money-and-influence.md)) Both are in the playable version.
+35. **Does the heir get the right share?** ([21](21-money-and-influence.md)) All the money stored for the last five years, and 60% of the influence.
+
 ## Adventurers
 
 36. **How should the famous adventurers stand out?** ([22](22-adventurers.md)) Now they come when they live near an office, 3 times in 10, and always come back until the year they're known for. They could also borrow more, or bring your house a good name.
