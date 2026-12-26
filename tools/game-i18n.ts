@@ -36,6 +36,7 @@ const LANGUAGES = path.join(GAME, 'data', 'languages.json');
 const FIELDS: Record<string, string[] | 'all'> = {
   'game/data/achievements.json': ['name', 'about'],
   'game/data/backer_effects.json': ['text'],
+  'game/data/chips.json': ['name', 'about'],
   'game/data/councils.json': ['title', 'text', 'label', 'note', 'won', 'lost'],
   'game/data/endings.json': ['name', 'text'],
   'game/data/gatherings.json': ['title', 'text', 'label', 'note', 'won', 'lost'],
@@ -46,6 +47,7 @@ const FIELDS: Record<string, string[] | 'all'> = {
   'game/world/factions.json': ['text'],
 };
 const ABOUT: Record<string, string> = {
+  'game/data/chips.json': 'a chip: "name" is the word on it (as short as you can, it has to fit a phone), "about" the sentence it says when pressed',
   'game/data/news.json': 'news, a warning or the steward\'s report. {nth} is "3rd"; {n} is the plain number, for languages that don\'t say it that way',
   'game/data/sounds.json': "Dev Mode's list: when a sound plays",
   'game/world/factions.json': 'the history of the world, told in the book in the year it happens',

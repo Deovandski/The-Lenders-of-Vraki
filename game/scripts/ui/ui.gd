@@ -19,6 +19,7 @@ const BAD := Color("ef7361")
 const SHARK := Color("e0574a")
 const NEUTRAL := Color("8fa3c9")
 const FAIR := Color("77bd86")
+const RIVAL := Color("c08be0")
 
 ## Wide enough for a thumb.
 const TAP := 42.0
