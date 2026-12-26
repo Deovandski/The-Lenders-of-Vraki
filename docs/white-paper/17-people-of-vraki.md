@@ -51,7 +51,7 @@ Measured on samples of all four regions, about 400,000 people over the centuries
 | Freeish | Freeish 3,195 in its 12 villages, Blood 1,506, Deltacross 1,141, Sweetlake 502, Ganyrami 456 | 17 with 100 each | 1,500 |
 | Gandew | Gandew 3,483 (Low 1,500, Medium 1,200, High 783), Flatland 2,835, Sundeath 1,215, Old Fuhrair 664, Fuhrair 203 | 1 with 100 | 1,500 |
 
-- **Freeish and Gandew are split** the way the lore splits them, so a home there is Carbeyland or High Gandew. How many live in each part is a guess he approved with the regions. Inside Freeish, Farplace, Treetop, Crossroads and Lishies Eater hunt, and the others farm or fish. Which villages are Blood and which are Soil is [proposed below](#laying-flat-and-the-street-asked-for-by-deovandski-numbers-proposed).
+- **Freeish and Gandew are split** the way the lore splits them, so a home there is Carbeyland or High Gandew. How many live in each part is a guess he approved with the regions. Inside Freeish, the Blood villages hunt, the Soil villages farm or fish, and the two Carbeylands do both ([below](#blood-soil-and-the-carbeylands-decided)).
 - **About one in twenty came from another region.** They keep their number from home, so their family can be found there.
 - **None in Hifuna, Endlessboil and Bahyum's castle,** which have no population on the map, and none in Cruro, whose people have no names (see [the open questions](10-open-questions.md)).
 
@@ -147,18 +147,26 @@ Blackmail needs something to know. About one in ten grown people have one secret
 - **Sorefaries count as children all their lives** here. The lore gives them the mind of a 5-year-old.
 - **A child can be taken to make a family pay,** as Sinoi's story already has it, and nothing more happens to them. No game puts a child to work in a courtesans' house.
 
-## Laying flat, and the street (asked for by Deovandski, numbers proposed)
+## Laying flat, and the street (decided)
 
-Deovandski: "we should have a percentage of the population be the 'laying flat' Type. Homeless people, but also people who are just not motivated". The full proposal, with every trade and village, is [in a document of its own](https://claude.ai/artifact/AHURuZ2PU6ajrM3ELkpYoW), and the people it makes are on a [try-out page](https://claude.ai/artifact/DR5sSKTFLPfaZabNdMoABa).
+Deovandski: "we should have a percentage of the population be the 'laying flat' Type. Homeless people, but also people who are just not motivated". He picked 6 in 100 over 3 or 10, together with the 14 trades. The rules are in `people/changes.json` in Vraki Atlas.
 
-- **The people stay who they are.** He asked to "just go through and turn some into" it, so nobody is made again. Only work and vice change, never a name, an age, a family or a home.
+- **The people stay who they are.** He asked to "just go through and turn some into" it, so nobody is made again. Only work and vice changed (and traits in the Carbeylands), never a name, an age, a family or a home.
 - **Laying flat:** about 4 in 100 grown people at any time. They have a home and do as little as they can. In Wingarest it's 15, because the lore says people there are too lazy to do anything, and in Gandew 1.
 - **On the street:** about 2 in 100, most in Forway and least in Gandew. They lost their home, often after gambling, drinking or borrowing.
 - **Most go back** after 2 to 12 years, so about one person in four lays flat at some time in their life.
 - **Nobody takes a child to the street.** Only people of 21 or more, without a living partner or a child at home, lose their home.
-- **Laziness is the 13th vice (decided).** About 5 in 100 grown people would have it.
+- **Laziness is the 13th vice.** About 5 in 100 grown people have it.
 - **14 more trades:** healer, accountant, moneylender, embassy clerk, nari gel maker, perfumer, bed maker, cook, courier, baker, glassmaker, boatman, fish dryer and salt maker. The lore names a place, a guild or a product for each.
-- **Blood and Soil:** he ruled that Blood villages lie at the edge of Freeish and Soil villages in the center. The proposal is Farplace, Treetop, Crossroads and Lishies Eater for Blood, and Peaceful Life, Endland, The Mill, Sweet Siguash and Big Gyut for Soil. The two Carbeylands lie at the edge too, but are Soil, because they are known for planting Carbey. Once he says yes, it goes into the World Lore.
+
+## Blood, Soil and the Carbeylands (decided)
+
+These are lore now, and HusbandOutWorld's *Kingdoms.md* is their home.
+
+- **Blood villages lie at the edge of Freeish:** Farplace, Treetop, Crossroads and Lishies Eater.
+- **Soil villages lie in the center:** Peaceful Life, Endland, The Mill, Sweet Siguash and Big Gyut.
+- **Both Carbeylands are both.** Deovandski: they "fight so much between them", and are "very competitive with everybody else.... It's in a sense a village of people with very strong will.... Too strong. At times.."
+- **Their people show it.** About as many hunt as farm, and 9 in 10 of those who grew up there are stubborn, proud, ambitious or quick-tempered. It was 5 in 10 before. The four traits and the numbers are Claude's reading of his words (proposed).
 
 ## The family
 
@@ -213,5 +221,5 @@ Each number is people out of the 10,000 alive. What leaves one region arrives in
 1. **Rules and name lists for the Sanbi Region (decided),** for him to read. Sinoi and Itanema live there, so both games can use it first.
 2. **Its 10,000 people, with the People page (decided)** to look at them. Approved by Deovandski on December 25, 2026.
 3. **The other three regions, all at once (decided).** Approved by Deovandski the same day. They go into Vraki Atlas with the People page.
-4. **Laying flat, the street, laziness and the 14 trades (proposed),** as a change to the people who are there.
+4. **Laying flat, the street, laziness, the 14 trades and the Carbeylands (decided),** as a change to the people who are there. Made on December 25, 2026.
 5. **The games:** a borrower here gets a name, an age, a trade, a home and a family.

@@ -56,12 +56,19 @@ After reading the rules and names and trying the page. His first sentence answer
 >
 > Yes, for the 6 extra trades. If you also have additional professions, that makes sense for this world, feel free to propose... Also, we should have a percentage of the population be the " laying flat." Type. Homeless people, but also people who are just not motivated etc. Do some additional research on that, and make a proposal to tweak The population.... And since we already have several people, you can just go through and turn some into that " Lazy." Type... Making sure we have vice for laziness as well.
 
+## 01:42, December 26
+
+He picked "Yes, 6 in 100 don't work" for "Change the people so some lay flat, with the 14 new trades?", and "Yes, Carbeylands are Soil" for "Make the Blood and Soil villages official, with both Carbeylands as Soil?". A minute later he changed the second:
+
+> Actually, a quick addition. Can you have carbeylands Be part of both? The reasoning here, is that these two villages that fight so much between them, also kinda is very competitive with everybody else.... It's in a sense a village of people with very strong will.... Too strong. At times..
+
 ## How Claude read it
 
 - **"Around 5 thousand names for each city/kingdom"** was read as 5,000 people alive at any time. As 5,000 in all, over 710 years, a town would have about 470 alive. The 10,000 per region were read the same way.
 - **"Region"** was read as the four economic regions, because the games' prices, loan sharks and ire go by them.
 - **"Research"** means no population yet. The samples below were made to measure sizes, and aren't kept in this repository.
 - **"Relative traits"** was read as traits that go with a profession.
+- **"Part of both"** was read as: each Carbeyland is in both groups, not one in each.
 - **Secrets are Claude's addition,** because blackmail needs something to know about a person.
 
 ## What was measured, by region
