@@ -124,7 +124,7 @@ func _acts() -> void:
 	var town: String = g.towns.keys()[0]
 	var size := Lending.loan_size(g, town)
 	Rivals.of(g).trouble[town] = {"k": "bard", "from": "genzo", "until": int(g.day) + 300}
-	Rivals.dirty()
+	Mods.dirty()
 	ok(Lending.loan_size(g, town) < size, "a bard at the office makes loans smaller")
 	var was := Rivals.power(g, "genzo")
 	ok(Rivals.send_back(g, town) and Rivals.power(g, "genzo") < was and is_equal_approx(Lending.loan_size(g, town), size), "sent back, he sings for them")

@@ -43,9 +43,16 @@ static func of(g: Dictionary) -> Dictionary:
 	return g.rivals
 
 
-## Call when something here changed.
+## Call when a mood, a strength or a tie changed.
 static func dirty() -> void:
 	_cache.clear()
+
+
+## Call when an office earns something else because of it: somebody sits in one,
+## a faction was moved, a friend stands guard. Working all of those numbers out
+## again takes a while in a big house, so it isn't done for every mood.
+static func _bent() -> void:
+	dirty()
 	Mods.dirty()
 
 
@@ -206,7 +213,7 @@ static func _out(g: Dictionary, id: String, how: String, by_you: bool) -> void:
 	for town: String in of(g).trouble.keys():
 		if of(g).trouble[town].from == id:
 			of(g).trouble.erase(town)
-	dirty()
+	_bent()
 
 
 # ---------------------------------------------------------------- how they get on
@@ -425,7 +432,7 @@ static func factions_near(g: Dictionary) -> Dictionary:
 static func _sway(g: Dictionary, faction: String, by: float) -> void:
 	var most := float(rules().sway.most)
 	of(g).sway[faction] = clampf(float(of(g).sway.get(faction, 0.0)) + by, -most, most)
-	dirty()
+	_bent()
 
 
 # ---------------------------------------------------------------- time
@@ -436,6 +443,7 @@ static func month(g: Dictionary) -> void:
 		r.drift[id] = float(r.drift[id]) * float(rules().power.fades)
 		if absf(float(r.drift[id])) < 0.02:
 			r.drift.erase(id)
+	var bent: bool = not r.sway.is_empty()
 	for f: String in r.sway.keys():
 		r.sway[f] = float(r.sway[f]) * float(rules().sway.fades)
 		if absf(float(r.sway[f])) < 0.05:
@@ -443,7 +451,11 @@ static func month(g: Dictionary) -> void:
 	for town: String in r.trouble.keys():
 		if int(r.trouble[town].until) <= int(g.day) or not g.towns.has(town):
 			r.trouble.erase(town)
-	dirty()
+			bent = true
+	if bent:
+		_bent()
+	else:
+		dirty()
 	if (g.towns as Dictionary).is_empty():
 		return
 	if Lending.roll(g) < float(rules().month.chance):
@@ -586,6 +598,7 @@ static func act(g: Dictionary, id: String, what: String) -> bool:
 				News.add(g, "good", "trouble-stopped", {"rival": id, "trouble": k, "town": town})
 			else:
 				of(g).trouble[town] = {"k": k, "from": id, "until": int(g.day) + int(n.trouble_days)}
+				_bent()
 				News.add(g, "bad", "trouble-came", {"rival": id, "trouble": k, "town": town})
 		"shakedown":
 			var cost := minf(float(g.money) * 0.1, Choices.year_worth(g) * float(n.shakedown))
@@ -613,6 +626,7 @@ static func act(g: Dictionary, id: String, what: String) -> bool:
 		"guard", "doors":
 			var name := "unpaid" if what == "guard" else "open"
 			g.mods.append({name: float(n[what]), "until": int(g.day) + int(n.mod_years) * VrakiDate.YEAR})
+			_bent()
 			News.add(g, "good", "faction-guards" if what == "guard" else "faction-doors", {"rival": id})
 		_:
 			return false
@@ -663,7 +677,7 @@ static func pay_off(g: Dictionary, town: String) -> bool:
 	if trouble_in(g, town).is_empty() or not _pay(g, price(g, "pay_off")):
 		return false
 	of(g).trouble.erase(town)
-	dirty()
+	_bent()
 	return true
 
 
@@ -674,6 +688,7 @@ static func send_back(g: Dictionary, town: String) -> bool:
 	if t.is_empty() or not _pay(g, price(g, "send_back")):
 		return false
 	of(g).trouble.erase(town)
+	_bent()
 	News.add(g, "good", "trouble-back", {"rival": t.from, "trouble": t.k})
 	_drift(g, t.from, -float(rules().player.sent_back))
 	g.stats.pranks = int(g.stats.get("pranks", 0)) + 1
