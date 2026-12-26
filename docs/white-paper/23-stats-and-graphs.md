@@ -15,7 +15,7 @@ Everything below is how Claude did it, so it's **proposed**.
 
 | Page | What it answers | Graphs |
 | --- | --- | --- |
-| **Worth** | Is the house growing? | What it's worth, where the money is (the chest, borrowers, Forway), what it earned, what it owes Forway |
+| **Worth** | Is the house growing? | What it's worth, where the money is (the chest, borrowers, Forway, rivals), what it earned, what it owes Forway |
 | **Money** | Where does it come from, and who takes it? | Of every ball that came in, who got it; money in by terms; money out by who it went to; both as lists; what each region earned |
 | **Loans** | Is the lending any good? | How every loan stands today, the return in a year, late money, paid on the day or not, what became of the late ones, money that never came back |
 | **Towns** | Which town is worth it, and which is in danger? | Every town in order (by last year, ever, lent out, debt or trust), a map of trust and debt with a dot for each town, both over time |
@@ -36,7 +36,7 @@ Everything below is how Claude did it, so it's **proposed**.
 - **Every Pearl that moves has a name.** Interest from fair loans, a clerk's wage, a raid: about 50 names, in [game/data/ledger.json](../../game/data/ledger.json). A test plays the game and fails when money moves without one, so the graphs always add up to the money in the chest.
 - **Kept small.** The last 60 months, the last 90 years, and every five years since 700. After 690 years that is at most about 0.2 MB in a save.
 - **A save from before** starts its books on the day it's opened. What happened earlier was never written down, so it can't be shown.
-- **What Worth is:** the chest, what borrowers still have of the house's own money, and what Forway owes back; less the loan from Forway, unpaid bills and the bill that is building up. Interest that hasn't been paid isn't in it.
+- **What Worth is:** the chest, what borrowers still have of the house's own money, what Forway owes back, and its part of rivals it bought into, at what they're worth today; less the loan from Forway, unpaid bills and the bill that is building up. Interest that hasn't been paid isn't in it.
 
 ## Colours
 

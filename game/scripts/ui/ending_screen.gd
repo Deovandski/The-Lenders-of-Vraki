@@ -32,8 +32,9 @@ func _ready() -> void:
 		Ui.text(Words.say("Game over") if lost else VrakiDate.words(int(g.day)), 14, Color("8a4438") if lost else Color("6b5147"), "bold"),
 		Ui.text(Words.of(how.get("name", "")), 26, Ui.INK, "title"), Ui.text(Words.of(how.get("text", "")), 16, Ui.INK)]
 		+ facts.map(func(f: Array) -> Control: return Ui.row([Ui.text(f[0], 14, Color("6b5147")), Ui.label(f[1], 14, Ui.INK, "bold")]))
-		+ [Ui.text(Words.say("This is final, but every save you made is still there.") if lost else Words.say("The world is as it was. Only the book is different."), 13, Color("6b5147")),
-		Ui.main_button(Words.say("Back to the title") if shown.is_empty() else Words.say("Close"), func() -> void: done.emit())])
+		+ _world(g)
+		+ ([Ui.text(Words.say("This is final, but every save you made is still there."), 13, Color("6b5147"))] if lost else [])
+		+ [Ui.main_button(Words.say("Back to the title") if shown.is_empty() else Words.say("Close"), func() -> void: done.emit())])
 	if shown.is_empty():
 		# i18n: Opens the graphs of the whole game
 		var look := Ui.button(Words.say("See how it went"), _stats)
@@ -42,6 +43,22 @@ func _ready() -> void:
 		all.move_child(look, -2)
 	box.custom_minimum_size.x = minf(420.0, get_viewport_rect().size.x - 28.0)
 	card.add_child(box)
+
+
+## How this world differs from the one without you.
+func _world(g: Dictionary) -> Array:
+	var changed := RivalsSheet.changes(g)
+	if changed.is_empty():
+		return [] if g.over != "" else [Ui.text(Words.say("The world went its own way. Only the book is different."), 13, Color("6b5147"))]
+	var box := Ui.box(Ui.ROOM, 8, Ui.EDGE, 1, 8)
+	var panel := PanelContainer.new()
+	panel.add_theme_stylebox_override("panel", box)
+	var most := 8
+	var chips := changed.slice(-most)
+	if changed.size() > most:
+		chips.append({"icon": "book", "value": Words.say("+{n}", {"n": changed.size() - most})})
+	panel.add_child(Chip.rows(chips))
+	return [Ui.text(Words.say("The world isn't what it would have been without you:"), 13, Color("6b5147")), panel]
 
 
 ## All of it as graphs, over the letter.

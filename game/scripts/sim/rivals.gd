@@ -5,20 +5,30 @@ extends RefCounted
 ## they behave). The rivals of Constructor gave the idea (white paper 19).
 ##
 ## A shark has a set course, like a faction: how strong it is, 0 to 3, year by
-## year. What happens in a game moves it off that course (`drift`), and one
-## that is pushed down to nothing is gone for good, in this game.
+## year. The world lives by it as long as nobody interferes. What the sharks do
+## to each other moves one off that course for a while (`drift`). What the
+## player does on purpose stays, for sharks (`moved`) and for factions (`sway`):
+## Deovandski, 2026-12-26, "the word should alter and go alongside their save".
+## A shark pushed down to nothing, or bought and closed, is gone for good in
+## this game, and so is a faction that was broken. One that was paid for well
+## enough outlives its own history.
 ##
 ## A mood is a sum of reasons (`reasons()`), and the player sees them all.
 ##
 ## `g.rivals`, read with defaults, so an older save has none of it yet:
 ##   past     what they remember: [{w: who ("*" is everyone), m: which memory, d: day, x: times}]
-##   drift    shark -> how far off its course
+##   drift    shark -> how far off its course, for a while
+##   moved    shark -> how far you moved it, for good
 ##   gone     shark -> {d: day, how: "ruined" or "bought"}
 ##   truce    shark -> until which day
 ##   busy     "shark/gift" -> the day it can be done again
 ##   trouble  town -> {k: which, from: shark, until: day}: who sits in your office
 ##   jokes    "shark/bard" -> the day it was last sent there
-##   sway     faction -> how far you've moved it, for a while
+##   sway     faction -> how far you've moved it, for good
+##   since    faction -> the year you began to pay for its plans
+##   fate     faction -> {d: day, how: "broken" or "kept"}: its history ended
+##            otherwise than the Atlas says
+##   stake    shark -> {n: quarters of its business you own, paid: for all of them}
 ##   ties     "a|b" -> how far two of them moved from how they started
 
 static var _by_id := {}
@@ -34,12 +44,14 @@ static func rules() -> Dictionary:
 
 
 static func new_state() -> Dictionary:
-	return {"past": [], "drift": {}, "gone": {}, "truce": {}, "busy": {}, "trouble": {}, "jokes": {}, "sway": {}, "ties": {}}
+	return {"past": [], "drift": {}, "gone": {}, "truce": {}, "busy": {}, "trouble": {}, "jokes": {}, "sway": {}, "ties": {}, "moved": {}, "since": {}, "fate": {}, "stake": {}}
 
 
 static func of(g: Dictionary) -> Dictionary:
 	if not g.has("rivals"):
 		g.rivals = new_state()
+	elif not g.rivals.has("stake"):
+		(g.rivals as Dictionary).merge(new_state())
 	return g.rivals
 
 
@@ -130,7 +142,7 @@ static func power(g: Dictionary, id: String) -> float:
 	if not is_shark(id) or r.gone.has(id):
 		return 0.0
 	var set_ := course(id, VrakiDate.year(int(g.day)))
-	return clampf(set_ + float(r.drift.get(id, 0.0)), 0.0, 3.0) if set_ >= float(rules().power.here) else 0.0
+	return clampf(set_ + float(r.drift.get(id, 0.0)) + float(r.moved.get(id, 0.0)), 0.0, 3.0) if set_ >= float(rules().power.here) else 0.0
 
 
 ## Every shark lending today, the strongest first.
@@ -143,7 +155,10 @@ static func alive(g: Dictionary) -> Array:
 
 ## The towns a shark lends in: home, and the nearest of its region.
 static func towns(g: Dictionary, id: String) -> Array:
-	var p := power(g, id)
+	return _reach(id, power(g, id))
+
+
+static func _reach(id: String, p: float) -> Array:
 	if p <= 0.0:
 		return []
 	if not _near.has(id):
@@ -190,6 +205,12 @@ static func _drift(g: Dictionary, id: String, by: float) -> void:
 	dirty()
 
 
+## What you do to one of them on purpose stays that way.
+static func _move(g: Dictionary, id: String, by: float) -> void:
+	of(g).moved[id] = clampf(float(of(g).moved.get(id, 0.0)) + by, -3.0, 3.0)
+	dirty()
+
+
 ## Pushed down to nothing? Then they close, and they don't come back.
 static func _fell(g: Dictionary, id: String, by_you: bool) -> bool:
 	if course(id, VrakiDate.year(int(g.day))) < float(rules().power.here) or power(g, id) >= float(rules().power.ruined) or of(g).gone.has(id):
@@ -200,20 +221,27 @@ static func _fell(g: Dictionary, id: String, by_you: bool) -> bool:
 
 
 static func _out(g: Dictionary, id: String, how: String, by_you: bool) -> void:
-	var others := alive(g).filter(func(o: String) -> bool: return o != id)
 	if by_you:
-		for o: String in others:
-			var t := tie(g, id, o)
-			if t >= float(rules().ties.friends_from):
-				remember(g, o, "friend_out")
-			elif t <= -float(rules().ties.friends_from):
-				remember(g, o, "enemy_out")
-		g.stats.rivals_out = int(g.stats.get("rivals_out", 0)) + 1
+		_heard(g, id)
 	of(g).gone[id] = {"d": g.day, "how": how}
+	of(g).stake.erase(id)
 	for town: String in of(g).trouble.keys():
 		if of(g).trouble[town].from == id:
 			of(g).trouble.erase(town)
 	_bent()
+
+
+## You finished one of them, or bought them. Their friends and enemies hear.
+static func _heard(g: Dictionary, id: String) -> void:
+	for o: String in alive(g):
+		if o == id or owned(g, o):
+			continue
+		var t := tie(g, id, o)
+		if t >= float(rules().ties.friends_from):
+			remember(g, o, "friend_out")
+		elif t <= -float(rules().ties.friends_from):
+			remember(g, o, "enemy_out")
+	g.stats.rivals_out = int(g.stats.get("rivals_out", 0)) + 1
 
 
 # ---------------------------------------------------------------- how they get on
@@ -373,8 +401,10 @@ static func mood(g: Dictionary, id: String) -> float:
 	return _sum(reasons(g, id))
 
 
-## friend, friendly, wary, unfriendly or enemy.
+## friend, friendly, wary, unfriendly or enemy; "yours" for one you own.
 static func stance(g: Dictionary, id: String) -> String:
+	if owned(g, id):
+		return "yours"
 	var m := mood(g, id)
 	for s: Dictionary in rules().stances:
 		if m >= float(s.least):
@@ -393,29 +423,102 @@ static func heir(g: Dictionary) -> void:
 	dirty()
 
 
-# ---------------------------------------------------------------- factions, moved a little
+# ---------------------------------------------------------------- factions, and what you did to them
 
-## Who stands on a ground, with what you did about it in this game. A faction
-## you moved is stronger or weaker where it already is; it never turns up
-## anywhere new, and it goes back to its own course by itself.
+## Who stands on a ground, with what you did about it in this game. The Atlas
+## says where a faction is and when. One you moved is stronger or weaker there
+## for good; one you paid for keeps the ground it would have lost; and a broken
+## one is nowhere. It never turns up anywhere the Atlas never had it.
 static func holders(g: Dictionary, ground: String) -> Array:
-	return _swayed(g, Vraki.holders(ground, VrakiDate.year(int(g.day))))
+	var now := VrakiDate.year(int(g.day))
+	if not _changed(g):
+		return Vraki.holders(ground, now)
+	var r := of(g)
+	var best := {}
+	for h: Dictionary in Vraki._by_ground().get(ground, []):
+		var f := str(h.faction)
+		if broken(g, f):
+			continue
+		var by := float(r.sway.get(f, 0.0))
+		var s := Vraki.strength(h.years, now)
+		var stays := by >= float(rules().sway.outlives) and now >= int(h.years[0][0]) and int(h.years[-1][0]) >= int(r.since.get(f, 9999))
+		if s >= 0.5 or stays:
+			best[f] = maxf(float(best.get(f, 0.0)), clampf(s + by, 0.0, 3.0))
+	var out: Array = best.keys().filter(func(f: String) -> bool: return best[f] >= 0.5).map(func(f: String) -> Array: return [f, best[f]])
+	out.sort_custom(func(a: Array, b: Array) -> bool: return a[1] > b[1])
+	return out
 
 
 static func factions_in(g: Dictionary, town: String) -> Array:
-	return _swayed(g, Vraki.factions_in(town, VrakiDate.year(int(g.day))))
-
-
-static func _swayed(g: Dictionary, here: Array) -> Array:
-	var sway: Dictionary = g.get("rivals", {}).get("sway", {})
-	if sway.is_empty():
-		return here
-	var out: Array = []
-	for h: Array in here:
-		var s := clampf(float(h[1]) + float(sway.get(h[0], 0.0)), 0.0, 3.0)
-		if s >= 0.5:
-			out.append([h[0], s])
+	if not _changed(g):
+		return Vraki.factions_in(town, VrakiDate.year(int(g.day)))
+	var out := holders(g, "place:" + town)
+	for h: Array in holders(g, str(Vraki.town(town).zone)):
+		if not out.any(func(o: Array) -> bool: return o[0] == h[0]):
+			out.append(h)
 	out.sort_custom(func(a: Array, b: Array) -> bool: return a[1] > b[1])
+	return out
+
+
+static func _changed(g: Dictionary) -> bool:
+	var r: Dictionary = g.get("rivals", {})
+	return not (r.get("sway", {}) as Dictionary).is_empty() or not (r.get("fate", {}) as Dictionary).is_empty()
+
+
+static func fate(g: Dictionary, faction: String) -> String:
+	return str(g.get("rivals", {}).get("fate", {}).get(faction, {}).get("how", ""))
+
+
+## Gone in this game, whatever the Atlas says.
+static func broken(g: Dictionary, faction: String) -> bool:
+	return fate(g, faction) == "broken"
+
+
+## Does the Atlas's history still tell what happens to a faction? Not once it's
+## broken, and not how it ends when you keep it going.
+static func by_the_book(g: Dictionary, faction: String, year_: int) -> bool:
+	if faction == "" or not _changed(g):
+		return true
+	return not broken(g, faction) and (year_ < Vraki.faction_ends(faction) or float(of(g).sway.get(faction, 0.0)) < float(rules().sway.outlives))
+
+
+## Broken for good, or still there after its time? Once each.
+static func _settle(g: Dictionary, faction: String) -> void:
+	var r := of(g)
+	if r.fate.has(faction):
+		return
+	var now := VrakiDate.year(int(g.day))
+	var by := float(r.sway.get(faction, 0.0))
+	var most := Vraki.faction_peak(faction, now)
+	var how := ""
+	if by < 0.0 and most >= 0.5 and most + by < 0.5:
+		how = "broken"
+	elif by >= float(rules().sway.outlives) and now >= Vraki.faction_ends(faction) and now < VrakiDate.year(VrakiDate.last_day()):
+		how = "kept"
+	if how == "":
+		return
+	r.fate[faction] = {"d": g.day, "how": how}
+	g.stats["factions_" + how] = int(g.stats.get("factions_" + how, 0)) + 1
+	News.add(g, "rival", "faction-" + how, {"rival": faction})
+	_bent()
+
+
+## What's different in this game because of you: [{who, how}], for the Rivals
+## page and the last page. `how` is ruined, bought, yours, broken, kept,
+## stronger or weaker.
+static func changes(g: Dictionary) -> Array:
+	var r := of(g)
+	var out: Array = []
+	for id: String in r.gone:
+		out.append({"who": id, "how": r.gone[id].how})
+	for id: String in r.stake:
+		if owned(g, id):
+			out.append({"who": id, "how": "yours"})
+	for f: String in r.fate:
+		out.append({"who": f, "how": r.fate[f].how})
+	for f: String in r.sway:
+		if not r.fate.has(f) and absf(float(r.sway[f])) >= 0.5 and VrakiDate.year(int(g.day)) <= Vraki.faction_ends(f):
+			out.append({"who": f, "how": "stronger" if float(r.sway[f]) > 0.0 else "weaker"})
 	return out
 
 
@@ -430,9 +533,13 @@ static func factions_near(g: Dictionary) -> Dictionary:
 
 
 static func _sway(g: Dictionary, faction: String, by: float) -> void:
-	var most := float(rules().sway.most)
-	of(g).sway[faction] = clampf(float(of(g).sway.get(faction, 0.0)) + by, -most, most)
+	var r := of(g)
+	var was := float(r.sway.get(faction, 0.0))
+	r.sway[faction] = clampf(was + by, -3.0, 3.0)
+	if by > 0.0 and was <= 0.0:
+		r.since[faction] = VrakiDate.year(int(g.day))
 	_bent()
+	_settle(g, faction)
 
 
 # ---------------------------------------------------------------- time
@@ -443,11 +550,7 @@ static func month(g: Dictionary) -> void:
 		r.drift[id] = float(r.drift[id]) * float(rules().power.fades)
 		if absf(float(r.drift[id])) < 0.02:
 			r.drift.erase(id)
-	var bent: bool = not r.sway.is_empty()
-	for f: String in r.sway.keys():
-		r.sway[f] = float(r.sway[f]) * float(rules().sway.fades)
-		if absf(float(r.sway[f])) < 0.05:
-			r.sway.erase(f)
+	var bent := false
 	for town: String in r.trouble.keys():
 		if int(r.trouble[town].until) <= int(g.day) or not g.towns.has(town):
 			r.trouble.erase(town)
@@ -456,6 +559,7 @@ static func month(g: Dictionary) -> void:
 		_bent()
 	else:
 		dirty()
+	_shares_pay(g)
 	if (g.towns as Dictionary).is_empty():
 		return
 	if Lending.roll(g) < float(rules().month.chance):
@@ -486,12 +590,16 @@ static func year(g: Dictionary) -> void:
 			News.add(g, "rival", "rival-arrives", {"rival": s.id, "town": s.home})
 		elif was >= least and is_ < least:
 			News.add(g, "rival", "rival-leaves", {"rival": s.id, "town": s.home})
+			_time_up(g, s.id, was)
+	for f: String in r.sway.keys():
+		_settle(g, f)
 	# A town that trusts you borrows from you, not from them.
 	var p: Dictionary = rules().power
-	for id: String in alive(g).duplicate():
+	for id: String in alive(g).filter(func(o: String) -> bool: return not owned(g, o)):
 		var trusted := shared(g, id).filter(func(t: String) -> bool: return float(g.towns[t].loyalty) >= float(p.trust_from)).size()
 		if trusted > 0:
 			_drift(g, id, -minf(float(p.trust_most), float(p.trust_wears) * trusted))
+		if trusted > 0 or float(r.moved.get(id, 0.0)) < 0.0:
 			_fell(g, id, true)
 	_among_them(g)
 
@@ -517,11 +625,13 @@ static func _somebody_acts(g: Dictionary) -> void:
 	var calm := int(g.day) < int(n.quiet_days)
 	var who: Array = []
 	for id: String in alive(g):
+		if owned(g, id):
+			continue
 		var m := mood(g, id) / 100.0
 		var near := 1.0 if not shared(g, id).is_empty() else float(n.far)
 		if m >= 0.15:
 			who.append([id, m * trait_times(id, "kind") * power(g, id) / 2.0 * near])
-		elif m <= -0.15 and not calm:
+		elif m <= -0.15 and not calm and parts(g, id) < int(rules().shares.quiet_from):
 			var w := -m * trait_times(id, "bold") * power(g, id) / 2.0 * near
 			if at_truce(g, id):
 				w *= clampf(float(n.breaks_word) / trait_times(id, "word"), 0.0, 1.0) if trait_times(id, "word") < 1.0 else 0.0
@@ -690,7 +800,7 @@ static func send_back(g: Dictionary, town: String) -> bool:
 	of(g).trouble.erase(town)
 	_bent()
 	News.add(g, "good", "trouble-back", {"rival": t.from, "trouble": t.k})
-	_drift(g, t.from, -float(rules().player.sent_back))
+	_move(g, t.from, -float(rules().player.sent_back))
 	g.stats.pranks = int(g.stats.get("pranks", 0)) + 1
 	_fell(g, t.from, true)
 	return true
@@ -732,7 +842,7 @@ static func gift(g: Dictionary, id: String) -> bool:
 
 
 static func would_truce(g: Dictionary, id: String) -> bool:
-	return is_shark(id) and mood(g, id) >= float(rules().player.truce_from)
+	return is_shark(id) and not owned(g, id) and mood(g, id) >= float(rules().player.truce_from)
 
 
 ## Five years in which neither does anything to the other.
@@ -771,7 +881,7 @@ static func works(g: Dictionary, id: String, kind: String) -> float:
 
 ## "" when it couldn't be sent, else "seen", "unseen" or "ruined".
 static func send(g: Dictionary, id: String, kind: String) -> String:
-	if power(g, id) <= 0.0 or waits(g, id, "trouble") > 0 or not _pay(g, price(g, "trouble", id)):
+	if power(g, id) <= 0.0 or owned(g, id) or waits(g, id, "trouble") > 0 or not _pay(g, price(g, "trouble", id)):
 		return ""
 	var hit := float(rules().player.trouble) * works(g, id, kind)
 	_wait(g, id, "trouble")
@@ -782,7 +892,7 @@ static func send(g: Dictionary, id: String, kind: String) -> String:
 	if seen:
 		remember(g, id, "trouble")
 		_broke(g, id)
-	_drift(g, id, -hit)
+	_move(g, id, -hit)
 	if _fell(g, id, true):
 		return "ruined"
 	return "seen" if seen else "unseen"
@@ -790,7 +900,7 @@ static func send(g: Dictionary, id: String, kind: String) -> String:
 
 ## Forway raids them. Nobody likes a lender who talks.
 static func tell(g: Dictionary, id: String) -> bool:
-	if waits(g, id, "tell") > 0:
+	if waits(g, id, "tell") > 0 or owned(g, id):
 		return false
 	_wait(g, id, "tell")
 	remember(g, id, "told")
@@ -799,44 +909,174 @@ static func tell(g: Dictionary, id: String) -> bool:
 	Forway.add_ire_everywhere(g, float(rules().player.tell_ire))
 	if is_shark(id):
 		_broke(g, id)
-		_drift(g, id, -float(rules().player.tell))
+		_move(g, id, -float(rules().player.tell))
 		_fell(g, id, true)
 	else:
 		_sway(g, id, float(rules().sway.told))
 	return true
 
 
-## Money for a faction: it stands a little stronger where it already is.
+## Money for a faction, or for a shark who is partly yours: they stand stronger
+## where they already are, for good.
 static func fund(g: Dictionary, id: String) -> bool:
-	if is_shark(id) or waits(g, id, "fund") > 0 or not _pay(g, price(g, "fund", id), "out:factions"):
+	if not can_fund(g, id) or waits(g, id, "fund") > 0 or not _pay(g, price(g, "fund", id), "out:shares" if is_shark(id) else "out:factions"):
 		return false
 	_wait(g, id, "fund")
 	remember(g, id, "fund")
-	_sway(g, id, float(rules().sway.fund))
+	if is_shark(id):
+		_move(g, id, float(rules().shares.fund))
+	else:
+		_sway(g, id, float(rules().sway.fund))
 	News.add(g, "rival", "you-funded", {"rival": id})
 	return true
 
 
-## Would they sell? A weak one does; an enemy only when nothing's left.
-static func would_sell(g: Dictionary, id: String) -> bool:
-	var p := power(g, id)
-	return p > 0.0 and p <= float(rules().player["buyout_enemy_under" if stance(g, id) == "enemy" else "buyout_under"])
+static func can_fund(g: Dictionary, id: String) -> bool:
+	return not is_shark(id) or (parts(g, id) > 0 and power(g, id) > 0.0)
 
 
-## Buys the whole business: they're gone, and their nearest town without an
-## office of yours is now yours.
-static func buy_out(g: Dictionary, id: String) -> bool:
-	if not would_sell(g, id) or not _pay(g, price(g, "buyout", id)):
+# ---------------------------------------------------------------- buying one up
+
+## Everybody has a price. A business is sold in quarters: each brings its share
+## of what the shark earns, and with all four the shark works for you.
+const WHOLE := 4
+
+
+static func parts(g: Dictionary, id: String) -> int:
+	return int(g.get("rivals", {}).get("stake", {}).get(id, {}).get("n", 0))
+
+
+static func owned(g: Dictionary, id: String) -> bool:
+	return parts(g, id) >= WHOLE
+
+
+## Whoever lends today and doesn't work for you.
+static func others(g: Dictionary) -> Array:
+	return alive(g).filter(func(id: String) -> bool: return not owned(g, id))
+
+
+## What a whole business is worth: its loans, or more when your own house has
+## grown past it.
+static func worth(g: Dictionary, id: String) -> float:
+	var n: Dictionary = rules().shares
+	return maxf(size(g, id) * float(n.size), Choices.year_worth(g) * float(n.year) * power(g, id))
+
+
+## What your quarters of everybody are worth together.
+static func shares(g: Dictionary) -> float:
+	var sum := 0.0
+	for id: String in g.get("rivals", {}).get("stake", {}):
+		sum += worth(g, id) * parts(g, id) / WHOLE
+	return sum
+
+
+## What your quarters of one bring in a month.
+static func share(g: Dictionary, id: String, n := -1) -> float:
+	return worth(g, id) * (parts(g, id) if n < 0 else n) / WHOLE / (float(rules().shares.years) * 12.0)
+
+
+## What `n` quarters cost. A friend asks less, and everybody asks more once you
+## own a few of them.
+static func part_price(g: Dictionary, id: String, n := 1) -> float:
+	var r: Dictionary = rules().shares
+	var mine := alive(g).filter(func(o: String) -> bool: return owned(g, o)).size()
+	return roundf(worth(g, id) / WHOLE * n * float(r.stance.get(stance(g, id), 1.0)) * pow(float(r.each), mine))
+
+
+static func buy_parts(g: Dictionary, id: String, n := 1) -> bool:
+	n = mini(n, WHOLE - parts(g, id))
+	var cost := part_price(g, id, n)
+	if n <= 0 or power(g, id) <= 0.0 or not _pay(g, cost, "out:shares"):
 		return false
-	var free := towns(g, id).filter(func(t: String) -> bool: return Lending.can_open(g, t) == "")
-	_out(g, id, "bought", true)
-	g.stats.rivals_bought = int(g.stats.get("rivals_bought", 0)) + 1
+	var s: Dictionary = of(g).stake.get_or_add(id, {"n": 0, "paid": 0.0})
+	s.n = int(s.n) + n
+	s.paid = float(s.paid) + cost
+	remember(g, id, "partner")
+	if owned(g, id):
+		of(g).truce.erase(id)
+		for town: String in of(g).trouble.keys():
+			if of(g).trouble[town].from == id:
+				of(g).trouble.erase(town)
+		_heard(g, id)
+		remember(g, "*", "buyer")
+		g.stats.rivals_bought = int(g.stats.get("rivals_bought", 0)) + 1
+		News.add(g, "good", "rival-yours", {"rival": id, "town": shark(id).home})
+		_bent()
+	else:
+		News.add(g, "rival", "rival-part", {"rival": id, "n": int(s.n)})
+	return true
+
+
+static func _shares_pay(g: Dictionary) -> void:
+	for id: String in of(g).stake:
+		var pays := share(g, id)
+		if pays > 0.0:
+			var home := Vraki.town(shark(id).home)
+			Ledger.add(g, "in:shares", pays)
+			Forway.earn(g, pays, str(home.region), float(home.tax))
+
+
+## The offices you'd get by closing one of yours.
+static func free_offices(g: Dictionary, id: String) -> Array:
+	return towns(g, id).filter(func(t: String) -> bool: return Lending.can_open(g, t) == "")
+
+
+## What those offices cost: a part of the usual price, because the door, the desk
+## and the queue are there already.
+static func close_price(g: Dictionary, id: String) -> float:
+	var n: Dictionary = rules().shares
+	var sum := 0.0
+	for t: String in free_offices(g, id):
+		sum += minf(Lending.open_cost(g, t) * float(n.offices), Choices.year_worth(g) * float(n.offices_most))
+	return roundf(sum)
+
+
+## Closes a shark you own: every office of theirs in a town where you have none
+## is yours now.
+static func close(g: Dictionary, id: String) -> bool:
+	if not owned(g, id):
+		return false
+	var free := free_offices(g, id)
+	if not _pay(g, close_price(g, id), "out:offices"):
+		return false
+	_hand_over(g, id, free)
+	return true
+
+
+static func _hand_over(g: Dictionary, id: String, free: Array) -> void:
+	_out(g, id, "bought", false)
+	for t: String in free:
+		Lending.new_office(g, t)
 	if free.is_empty():
 		News.add(g, "good", "rival-bought-out", {"rival": id})
 	else:
-		Lending.new_office(g, free[0])
-		News.add(g, "good", "rival-bought-out-office", {"rival": id, "town": free[0]})
-	return true
+		News.add(g, "good", "rival-hands-over", {"rival": id, "town": free[0], "n": free.size()})
+
+
+## Their own time is over. A business that's all yours leaves you the office
+## nearest its home, and a part is paid back, less than it cost.
+static func _time_up(g: Dictionary, id: String, was: float) -> void:
+	if owned(g, id):
+		_hand_over(g, id, _reach(id, clampf(was + float(of(g).moved.get(id, 0.0)), 1.0, 3.0)).filter(func(t: String) -> bool: return Lending.can_open(g, t) == "").slice(0, 1))
+	elif parts(g, id) > 0:
+		var back := roundf(float(of(g).stake[id].paid) * float(rules().shares.back))
+		of(g).stake.erase(id)
+		g.money = float(g.money) + back
+		Ledger.add(g, "in:shares", back)
+		News.add(g, "good", "rival-pays-parts", {"rival": id, "money": back})
+
+
+## The first day of the year they stop by themselves, or 0 when they're still
+## there at the end.
+static func stops(id: String) -> int:
+	var least := float(rules().power.here)
+	var last: Array = shark(id).years[-1]
+	if float(last[1]) >= least:
+		return 0
+	var y := int(last[0])
+	while y > 0 and course(id, y - 1) < least:
+		y -= 1
+	return VrakiDate.start_of(y)
 
 
 # ---------------------------------------------------------------- the steward

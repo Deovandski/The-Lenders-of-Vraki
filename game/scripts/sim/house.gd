@@ -70,7 +70,7 @@ static func start_council(g: Dictionary) -> void:
 	var day := int(g.day)
 	var rules := Mods.rules(g)
 	var b := Backers.get_one(str(g.backer))
-	var gone := not Backers.there(b, VrakiDate.year(day))
+	var gone := not Backers.stands(g, b, VrakiDate.year(day))
 	var early: bool = (gone and rules.get("ends_with", false)) or int(g.get("extended", 0)) > int(rules.get("ends_after_extensions", 99999999))
 	g.council = {
 		"event": Choices.draw(g, "councils"), "answered": false, "settled": false,
@@ -233,7 +233,7 @@ static func needs(g: Dictionary, e: Dictionary) -> Array:
 	if e.has("standing_over"):
 		ask.call("standing_over", float(g.standing), float(e.standing_over), float(g.standing) >= float(e.standing_over))
 	if e.get("no_rivals_left", false):
-		ask.call("no_rivals_left", Rivals.alive(g).size(), 0, Rivals.alive(g).is_empty())
+		ask.call("no_rivals_left", Rivals.others(g).size(), 0, Rivals.others(g).is_empty())
 	if e.has("rival_friends"):
 		ask.call("rival_friends", Rivals.friends(g), int(e.rival_friends), Rivals.friends(g) >= int(e.rival_friends))
 	if e.has("min_towns"):

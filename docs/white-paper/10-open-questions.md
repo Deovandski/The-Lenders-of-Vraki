@@ -12,7 +12,7 @@ Everything that waits for Deovandski, in one list. When he answers, the answer g
 7. **Do the game's own words stay?** The questions, news, traditions, achievements and endings are Claude's drafts. ([13](13-events.md))
 8. **What do your office and the borrowers' shops look like?** The towns are Vraki Atlas's pictures now. The office and the shops on them are stand-ins drawn in code. ([14](14-screens-and-art.md))
 9. **Do the sound effects fit?** Claude made them in code and can't hear them. Settings, Dev Mode, "Hear every sound" plays them one at a time. ([14](14-screens-and-art.md))
-10. **Which parts of Capitalism 2 should come along?** ([16](16-depth-and-stewards.md)) The proposals take its officers and a small version of its shop floor. They leave out its stock market and buying up rivals.
+10. **Which parts of Capitalism 2 should come along?** ([16](16-depth-and-stewards.md)) The proposals take its officers and a small version of its shop floor. They leave out its stock market. Buying up rivals is decided ([19](19-rivals.md)).
 11. **Should stewards follow standing orders?** ([16](16-depth-and-stewards.md)) Such as "go back to fair terms when ire passes 30". That each city or kingdom gets its own steward is decided ([20](20-stewards-by-name.md)).
 12. **How long must the clock run without stopping for the achievement?** ([16](16-depth-and-stewards.md)) The proposal is one heir's 30 years, about three hours, answering every council yourself within 30 seconds.
 13. **Should opening an office take time instead of happening at once?** ([16](16-depth-and-stewards.md)) A queue needs something to cook. The proposal is a month, 30 seconds, for a new office, and longer for bigger things.
@@ -22,7 +22,6 @@ Everything that waits for Deovandski, in one list. When he answers, the answer g
 ## Rivals
 
 22. **Do these 34 rival sharks stay?** ([19](19-rivals.md)) Their names, homes, traits and portraits are Claude's drafts.
-23. **How far may a game drift from the Atlas's history?** ([19](19-rivals.md)) Now a rival can fall for good, and a faction moves one step at most and drifts back. December 24's ruling that every ending leaves the world in the same state still holds.
 24. **Should rival sharks be seen taking a late borrower's family?** ([19](19-rivals.md)) The game leaves that to them since December 24, and shows none of it yet.
 25. **Do rivals hit hard enough?** ([19](19-rivals.md)) Somebody does something two or three times a year at most, and a house that ignores them still gets through all 690 years.
 
