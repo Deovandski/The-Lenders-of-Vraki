@@ -60,19 +60,11 @@ static func chips(all: People, p: int, year: int, own := false) -> Array:
 		return []
 	var good: bool = why[0] == "forgiven"
 	if int(why[1]) == p:
-		return [chip(Words.say("You forgave them in {year}", {"year": why[2]}) if good else Words.say("You took their shop in {year}", {"year": why[2]}), Ui.GOOD if good else Ui.BAD)]
+		return [chip(Words.say("You forgave them in {year}", {"year": why[2]}) if good else Words.say("You took their shop in {year}", {"year": why[2]}), Ui.GOOD if good else Ui.BAD, "heart" if good else "boards")]
 	var values := {"name": all.called(int(why[1]), int(why[2])), "year": why[2]}
-	return [chip(Words.say("You forgave {name} in {year}", values) if good else Words.say("You took {name}'s shop in {year}", values), Ui.GOOD if good else Ui.BAD)]
+	return [chip(Words.say("You forgave {name} in {year}", values) if good else Words.say("You took {name}'s shop in {year}", values), Ui.GOOD if good else Ui.BAD, "heart" if good else "boards")]
 
 
-static func chip(words: String, color: Color) -> PanelContainer:
-	var c := PanelContainer.new()
-	var box := Ui.box(Color(color, 0.16), 9, Color(color, 0.7), 1, 0)
-	box.content_margin_left = 8
-	box.content_margin_right = 8
-	box.content_margin_top = 1
-	box.content_margin_bottom = 2
-	c.add_theme_stylebox_override("panel", box)
-	c.size_flags_horizontal = Control.SIZE_SHRINK_BEGIN
-	c.add_child(Ui.label(words, 13, color))
-	return c
+
+static func chip(words: String, color: Color, icon := "person") -> Chip:
+	return Chip.of({"icon": icon, "name": words, "about": words, "color": color})

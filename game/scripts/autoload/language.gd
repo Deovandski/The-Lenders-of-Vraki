@@ -62,17 +62,9 @@ func _use(id: String) -> bool:
 
 
 func _fetch(file: String) -> Font:
-	if not OS.has_feature("web"):
-		return null
-	var ask := HTTPRequest.new()
-	add_child(ask)
-	var url := str(JavaScriptBridge.eval("new URL('fonts/%s', document.baseURI).href" % file, true))
-	var answer: Array = [HTTPRequest.RESULT_CANT_CONNECT, 0, [], PackedByteArray()]
-	if ask.request(url) == OK:
-		answer = await ask.request_completed
-	ask.queue_free()
-	if answer[0] != HTTPRequest.RESULT_SUCCESS or answer[1] != 200:
+	var letters := await Beside.fetch(self, "fonts/" + file)
+	if letters.is_empty():
 		return null
 	var font := FontFile.new()
-	font.data = answer[3]
+	font.data = letters
 	return font

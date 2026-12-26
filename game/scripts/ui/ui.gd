@@ -19,6 +19,7 @@ const BAD := Color("ef7361")
 const SHARK := Color("e0574a")
 const NEUTRAL := Color("8fa3c9")
 const FAIR := Color("77bd86")
+const RIVAL := Color("c08be0")
 
 ## Wide enough for a thumb.
 const TAP := 42.0
@@ -242,6 +243,16 @@ static func bar(value: float, color: Color, height := 8.0) -> ProgressBar:
 	b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	b.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 	b.add_theme_stylebox_override("fill", box(color, 4, color, 0, 0))
+	return b
+
+
+## A bar with lines where something happens, such as raids at 60.
+static func marked_bar(marks: Array, color: Color, height := 10.0) -> ProgressBar:
+	var b := bar(0.0, color, height)
+	b.draw.connect(func() -> void:
+		for m: float in marks:
+			var x := b.size.x * (1.0 - m / 100.0 if b.is_layout_rtl() else m / 100.0)
+			b.draw_line(Vector2(x, -2), Vector2(x, b.size.y + 2), Color(INK_LIGHT, 0.7), 1.5))
 	return b
 
 

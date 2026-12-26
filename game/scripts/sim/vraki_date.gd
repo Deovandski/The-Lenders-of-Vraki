@@ -112,6 +112,18 @@ static func ahead(days: int) -> String:
 	return Words.count("in {n} day", "in {n} days", days)
 
 
+## "2y", "3m", "12d": how long is left, as short as it gets, for a chip.
+static func brief(days: int) -> String:
+	if days >= YEAR:
+		# i18n: Years left, as short as it gets: 2y
+		return Words.say("{n}y", {"n": ceili(float(days) / YEAR)})
+	if days >= 60:
+		# i18n: Months left, as short as it gets: 3m
+		return Words.say("{n}m", {"n": days / 30})
+	# i18n: Days left, as short as it gets: 12d
+	return Words.say("{n}d", {"n": days})
+
+
 ## Real time for a number of days: one second each.
 static func real_time(days: int) -> String:
 	if days >= 3600:

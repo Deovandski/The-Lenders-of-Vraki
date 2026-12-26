@@ -17,7 +17,7 @@ To run it on your computer (Node 22 or newer):
 ```
 npm ci
 node tools/godot.ts        # Godot, checked against its checksum
-node tools/world.ts        # the map, zones, factions and city layouts, from the series' repositories
+node tools/world.ts        # the map, zones, factions and town pictures, from the series' repositories
 ~/godot/godot --path game
 ```
 

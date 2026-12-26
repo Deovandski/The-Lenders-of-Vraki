@@ -1,8 +1,9 @@
 extends Node
 ## Takes a picture of every screen, to look at after a change. It never
 ## touches a real save.
-##   xvfb-run -s "-screen 0 1600x1600x24" godot --path game res://tests/shots.tscn --resolution 720x1280 -- /tmp/shots phone
+##   xvfb-run -s "-screen 0 1600x1600x24" godot --path game res://tests/shots.tscn --resolution 720x1280 --fixed-fps 60 -- /tmp/shots phone
 ## In another language, add its code: … -- /tmp/shots phone-ar ar
+## With bigger text, add the size after that: … -- /tmp/shots phone-big en larger
 ## With a made-up translation, to see what doesn't fit before anybody has
 ## translated it, make one first: node tools/game-i18n.ts pseudo --lang ar
 ## (it's used when it's in game/build/; delete it to see the real one).
@@ -26,6 +27,8 @@ func _ready() -> void:
 	if args.size() > 2:
 		await Language.choose(args[2])
 		_made_up(args[2])
+	if args.size() > 3:
+		ScreenFitter.set_text_size(args[3])
 	_main = load("res://scenes/main.tscn").instantiate()
 	add_child(_main)
 	await _shot("title")
@@ -67,15 +70,25 @@ func _ready() -> void:
 	for id: String in big.slice(0, 3) + [big[-1]]:
 		_main.screen.show_town(id)
 		await _shot("town-" + id)
+	# From the whole world into a town, step by step, and into some of the others.
+	_main.screen.show_tab("map")
+	var home: String = big[0]
+	var here := Vector2(Vraki.town(home).x, Vraki.town(home).y)
+	for k: float in [0.0, 0.55, 0.95, 1.4]:
+		await _zoomed("zoom-%.2f" % k, func(map: MapView) -> void: map.look(here, k))
+	for id: String in [home, "gandew", "sundeath", "flatland", "sanbi-east", "cruro"]:
+		await _zoomed("zoom-in-" + id, func(map: MapView) -> void: map.fly_to(id))
+	await _zoomed("zoom-sundeath-outside", func(map: MapView) -> void: map.look(map._towns.area("sundeath").get_center(), 1.05))
+	_main.screen.map.look(here, 0.55)
 	var late := -1
 	for id: String in big:
 		late = (Game.g.towns[id].shops as Array).find_custom(func(s: Dictionary) -> bool: return s.s == "late")
 		if late >= 0:
 			_main.screen.show_town(id)
-			_main.screen._pages.town._tap(late)
+			_main.screen._pages.town.press(late)
 			Lending.forgive(Game.g, id, late)
-			_main.screen._pages.town._tap((Game.g.towns[id].shops as Array).find_custom(func(s: Dictionary) -> bool: return s.s == "late"))
-			await _shot("town-late")
+			_main.screen._pages.town.press((Game.g.towns[id].shops as Array).find_custom(func(s: Dictionary) -> bool: return s.s == "late"))
+			await _zoomed("town-late", func(map: MapView) -> void: map.enter(id))
 			var list := BorrowersList.open(self, id)
 			await _shot("borrowers")
 			list.close()
@@ -83,6 +96,20 @@ func _ready() -> void:
 			await _shot("family")
 			family.close()
 			break
+	# What a chip says, and the panels that open.
+	_main.screen.show_town("flatland")
+	var chip: Chip = _main.screen._pages.town.find_children("*", "Chip", true, false).filter(func(c: Chip) -> bool: return c.data.get("kind", "") == "debt")[0]
+	chip.pressed.emit()
+	await _shot("chip-says")
+	for m in _main.find_children("*", "Modal", true, false):
+		m.close()
+	var folds := ["town-history", "town-words", "house-numbers", "house-name", "forway-bill", "forway-ire", "backer-" + str(Game.g.backer)]
+	Fold.open_all(folds)
+	_main.screen._pages.town.rebuild()
+	await _shot("town-open")
+	(_main.screen._panel.get_node("town") as ScrollContainer).scroll_vertical = 9999
+	await _shot("town-open-end")
+	Fold.forget()
 	for t: Dictionary in Vraki.lending_towns():
 		if Lending.can_open(Game.g, t.id) == "":
 			_main.screen.show_town(t.id)
@@ -91,6 +118,12 @@ func _ready() -> void:
 	for p in ["house", "forway", "book"]:
 		_main.screen.show_tab(p)
 		await _shot(p)
+		Fold.open_all(folds)
+		_main.screen._pages[p].rebuild()
+		await _shot(p + "-open")
+		(_main.screen._panel.get_node(p) as ScrollContainer).scroll_vertical = 9999
+		await _shot(p + "-end")
+		Fold.forget()
 	Check.play(Game.g, VrakiDate.start_of(745) - 1)
 	Sim.step(Game.g)
 	Game.council_began.emit()
@@ -115,7 +148,7 @@ func _ready() -> void:
 	settings.close()
 	var dev := DevMenu.open(_main.screen)
 	await _shot("dev")
-	for page: Array in [["dev-endings", DevMenu.endings], ["dev-houses", DevMenu.houses], ["dev-questions", DevMenu.questions], ["sounds", DevMenu.sounds]]:
+	for page: Array in [["dev-endings", DevMenu.endings], ["dev-houses", DevMenu.houses], ["dev-questions", DevMenu.questions], ["chips", DevMenu.chips], ["sounds", DevMenu.sounds]]:
 		var m: Modal = page[1].call(dev)
 		await _shot(page[0])
 		m.close()
@@ -149,6 +182,23 @@ func _made_up(id: String) -> void:
 		else:
 			t.add_message(item.en, item.t[0])
 	Words.show_translation(t)
+
+
+## A look at the map, once what's on it has arrived.
+func _zoomed(name_: String, look: Callable) -> void:
+	look.call(_main.screen.map)
+	await _wait(70 if _dir != "" else 3)
+	await _shot(name_)
+
+
+## Frames nobody sees aren't drawn: that's most of the work on a computer
+## without a graphics card. It needs --fixed-fps 60, and has to go if the game
+## ever gets GPU particles.
+func _wait(frames: int) -> void:
+	RenderingServer.render_loop_enabled = false
+	for i in frames:
+		await get_tree().process_frame
+	RenderingServer.render_loop_enabled = true
 
 
 ## smoke.gd's own checks.

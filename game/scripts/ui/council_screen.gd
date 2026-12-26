@@ -53,7 +53,10 @@ func _build() -> void:
 		_box.add_child(Ui.row([_told, Ui.button(Words.say("I'll do it"), func() -> void:
 			Game.steward_in = -1.0
 			_build())]))
-	_box.add_child(Ui.text(Words.say("Five years in the book, and {money} earned. The clock waits for you.", {"money": Balls.words(float(c.earned))}), 14, Ui.DIM))
+	var words := Words.say("Five years in the book, and {money} earned. The clock waits for you.", {"money": Balls.words(float(c.earned))})
+	_box.add_child(Chip.rows([
+		{"kind": "earned", "pearls": float(c.earned), "value": Balls.change(float(c.earned)), "more": [words]},
+		{"icon": "clock", "name": Words.say("Stopped"), "about": words}] + Effects.house(g).filter(func(e: Dictionary) -> bool: return Effects.tone_of(e) == "bad" and not e.has("until"))))
 	_bill(g, c)
 	if c.settled:
 		if not c.answered:
@@ -77,7 +80,12 @@ func _build() -> void:
 
 func _bill(g: Dictionary, c: Dictionary) -> void:
 	if c.settled:
-		_box.add_child(Ui.card([Ui.text(Words.say("The bill: settled") if not g.forway.called_in else Words.say("The bill: called in. You owe {money}.", {"money": Balls.words(float(g.forway.arrears))}), 15, Ui.GOOD if not g.forway.called_in else Ui.BAD, "bold"), _have(g)]))
+		var chips: Array = [_have(g)]
+		if g.forway.called_in:
+			chips.push_front({"kind": "arrears", "pearls": float(g.forway.arrears), "value": Ui.short(float(g.forway.arrears))})
+		else:
+			chips.push_front({"icon": "bill", "name": Words.say("The bill: settled"), "tone": "good", "about": Words.say("Forway's bill is paid.")})
+		_box.add_child(Chip.rows(chips))
 		_extras(g)
 		return
 	var due := Forway.due(g)
@@ -85,7 +93,7 @@ func _bill(g: Dictionary, c: Dictionary) -> void:
 	var pieces: Array = [Ui.row([Ui.text(Words.say("Forway's bill"), 17, Ui.INK_LIGHT, "title"), Ui.label(Balls.words(due), 17, Ui.GOLD, "bold")])]
 	if float(g.forway.arrears) > 0.0:
 		pieces.append(Ui.row([Ui.text(Words.say("Still owed from last time"), 14, Ui.BAD), Ui.label(Balls.words(float(g.forway.arrears)), 15, Ui.BAD, "bold")]))
-	pieces.append(_have(g))
+	pieces.append(Chip.rows([_have(g)]))
 	var short := float(g.money) < all
 	if short:
 		pieces.append(Ui.text(Words.say("There isn't enough. You already owe from last time, so this ends the house.") if g.forway.called_in else Words.say("There isn't enough. Forway will call in the rest, and take nine tenths of what you earn until it's paid."), 14, Ui.BAD))
@@ -104,19 +112,23 @@ func _bill(g: Dictionary, c: Dictionary) -> void:
 	_extras(g)
 
 
-func _have(g: Dictionary) -> Control:
-	# i18n: How much money the house has
-	return Ui.row([Ui.text(Words.say("In the house"), 14, Ui.DIM), Ui.label(Balls.words(float(g.money)), 15, Ui.INK_LIGHT, "bold")])
+func _have(g: Dictionary) -> Dictionary:
+	return {"kind": "in-the-house", "pearls": float(g.money), "value": Ui.short(float(g.money))}
 
 
 func _extras(g: Dictionary) -> void:
 	if Forway.most_ire(g) >= 10.0:
 		var cost := Forway.bribe_cost(g)
-		var b := Ui.button(Words.say("A gift for the right desk") + "\n" + Balls.words(cost), func() -> void:
+		var b := Act.make(Words.say("A gift for the right desk"), func() -> void:
 			Sound.play("gift")
-			Game.act(func() -> void: Forway.bribe(Game.g)))
+			Game.act(func() -> void: Forway.bribe(Game.g)), [{"pearls": cost, "value": Ui.short(cost)}], Ui.RAISED, "hat")
 		b.disabled = float(g.money) < cost
-		_box.add_child(Ui.card([Ui.text(Words.say("The angriest region is at {ire} of 100. A gift takes {n} off everywhere, and the next one costs more.", {"ire": roundi(Forway.most_ire(g)), "n": int(Forway.rules().bribe.calms)}), 14), b]))
+		var most := roundi(Forway.most_ire(g))
+		var words := Words.say("The angriest region is at {ire} of 100. A gift takes {n} off everywhere, and the next one costs more.", {"ire": most, "n": int(Forway.rules().bribe.calms)})
+		_box.add_child(Ui.card([b, Chip.rows([
+			{"kind": "ire", "value": Words.say("−{n}", {"n": int(Forway.rules().bribe.calms)}), "tone": "good", "more": [words]},
+			{"kind": "ire", "name": Words.say("The most now"), "value": str(most), "tone": "warn", "more": [words]},
+			{"kind": "bribe-again", "value": Words.say("+{n}", {"n": Words.percent(float(Forway.rules().bribe.grows) - 1.0)})}])]))
 	if Forway.can_lend(g) and not g.council.last and Forway.lend_offer(g) >= 1.0:
 		_box.add_child(Ui.card([Ui.text(Words.join([Words.say("Forway needs money, and it would rather ask you than its citizens."), Words.say("It owes you {money} already.", {"money": Balls.words(float(g.forway.owes))}) if float(g.forway.owes) > 0.0 else ""]), 14),
 			Ui.button(Words.say("Lend Forway {money}", {"money": Balls.words(Forway.lend_offer(g))}), func() -> void:
@@ -129,9 +141,17 @@ func _extras(g: Dictionary) -> void:
 func _heir(g: Dictionary, c: Dictionary) -> void:
 	var year := VrakiDate.year(int(g.day))
 	_box.add_child(Ui.title(Words.say("The heir takes the chair"), 21))
-	_box.add_child(Ui.text(Words.join([
-		Words.say("Your backers are gone, and so is your place at the table.") if c.early else "",
-		Words.say("Putting the guild back in the book costs {money}. The heir gets {share} of the money, every office a little smaller, and the family name, worth {times} times the first one's now.", {"money": Balls.words(House.fee()), "share": Words.percent(roundf(House.inherits(g) * 100.0) / 100.0), "times": Ui.times(House.next_renown(g))})]), 14))
+	var share := Words.percent(roundf(House.inherits(g) * 100.0) / 100.0)
+	var chips: Array = [
+		{"kind": "fee", "pearls": House.fee(), "value": Words.say("−{n}", {"n": Ui.short(House.fee())})},
+		{"kind": "keeps", "value": share},
+		{"kind": "office-shrinks", "value": Effects.change(float(Lending.eco().inherit_levels) - 1.0)},
+		{"kind": "renown", "value": Words.say("×{n}", {"n": Ui.times(House.next_renown(g))})}]
+	if c.early:
+		chips.push_front({"icon": "warning", "name": Words.say("Before its time"), "tone": "bad", "about": Words.say("Your backers are gone, and so is your place at the table.")})
+	_box.add_child(Chip.rows(chips))
+	_box.add_child(Fold.make("heir", Words.say("What an heir gets"), func() -> Array:
+		return [Ui.text(Words.say("Putting the guild back in the book costs {money}. The heir gets {share} of the money, every office a little smaller, and the family name, worth {times} times the first one's now.", {"money": Balls.words(House.fee()), "share": share, "times": Ui.times(House.next_renown(g))}), 14)], [], "info"))
 	if float(g.money) + Lending.lent_out(g) < House.fee():
 		_box.add_child(Ui.text(Words.say("Even with every loan called back, there isn't enough for that. The name ends here."), 15, Ui.BAD, "bold"))
 	if not (c.offers as Array).is_empty():
@@ -141,9 +161,10 @@ func _heir(g: Dictionary, c: Dictionary) -> void:
 		for t: Dictionary in Mods.traditions():
 			if t.id in c.offers:
 				var on: bool = t.id == _tradition
-				_box.add_child(Ui.button(Words.of(t.name) + "\n" + Words.of(t.about), func() -> void:
+				_box.add_child(Ui.card([Ui.button(Words.of(t.name), func() -> void:
 					_tradition = t.id
-					_build(), Ui.GOLD if on else Ui.RAISED, Ui.INK if on else Ui.INK_LIGHT))
+					_build(), Ui.GOLD if on else Ui.RAISED, Ui.INK if on else Ui.INK_LIGHT),
+					Chip.rows(Effects.of_tradition(t).map(func(e: Dictionary) -> Dictionary: return e.merged({"more": [Words.of(t.about)]})))], Ui.ROOM, Ui.GOLD if on else Ui.EDGE))
 	_box.add_child(Ui.text(Words.say("Who stands behind the house?"), 16, Ui.INK_LIGHT, "bold"))
 	_box.add_child(Ui.text(Words.say("These would have you, going by your name in {year}.", {"year": year}), 13, Ui.DIM))
 	for b: Dictionary in Backers.offers(g, year, int(g.generation) + 1):

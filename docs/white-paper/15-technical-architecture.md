@@ -9,10 +9,10 @@ Drafted December 24, 2026, with the first playable version. **The engine is deci
 | `data/` | The game's own numbers and words, as JSON |
 | `i18n/` | The translations, one file per language ([tools/game-i18n.ts](../../tools/game-i18n.ts) keeps them) |
 | `assets/` | The letters, the sound effects ([tools/sounds.ts](../../tools/sounds.ts) makes them) and the main menu's picture ([tools/hero_art.py](../../tools/hero_art.py) draws it) |
-| `world/` | Gathered by [tools/world.ts](../../tools/world.ts), never committed: the map, zones, towns, roads and city layouts from HusbandOutWorld; the faction history and the people of each region from Vraki Atlas; the backers from [data/backers.json](../../data/backers.json) |
+| `world/` | Gathered by [tools/world.ts](../../tools/world.ts), never committed: the map, zones, towns, roads and the towns' pictures from HusbandOutWorld; the faction history and the people of each region from Vraki Atlas; the backers from [data/backers.json](../../data/backers.json) |
 | `scripts/sim/` | The rules: functions over one Dictionary, which is also the save. They need no screen, so a test can play 690 years in about three minutes |
 | `scripts/autoload/` | The clock, saves, the screen's size, short messages, sound |
-| `scripts/map/`, `scripts/town/`, `scripts/ui/` | The screens. They read the state and ask the rules to change it |
+| `scripts/map/`, `scripts/ui/` | The screens. They read the state and ask the rules to change it |
 | `tests/` | What's checked before a merge, and pictures of every screen |
 
 ## When the map or a layout changes
@@ -25,10 +25,18 @@ The layouts take the same way to every game (December 24, 2026):
 Vraki Atlas drafts/layouts/  ->  HusbandOutWorld content/city-views/  ->  The Lenders of Vraki, Sinoi the Fisherman
 ```
 
-HusbandOutWorld looks at Vraki Atlas several times a day and keeps one pull request open with what changed. Once Deovandski merges it, this game's next build reads it. Vraki Atlas also draws each named place as a finished picture (`pixel`, and other types later) for games that show one. This game doesn't use those: it draws its towns itself, isometric, from the layouts.
+HusbandOutWorld looks at Vraki Atlas several times a day and keeps one pull request open with what changed. Once Deovandski merges it, this game's next build reads it. Vraki Atlas also draws each named place as a finished picture (`pixel`, and other types later). Since December 26, 2026 this game lays those on its world map ([14](14-screens-and-art.md)), and no longer draws the towns itself.
+
+- **Where a picture lies** and how big it is follow Vraki Atlas's Detailed View, from the layout's own frame. The picture fades at its border into the world map.
+- **Where the office and the shops stand** is worked out by [tools/town-views.ts](../../tools/town-views.ts) from what the Atlas says about the picture: near the houses, clear of water and of the places with a name.
+- **In the browser** the pictures (73 of them, 3.4 MB) aren't in the first download. Each is a file next to the game, fetched when the player comes near its town. If one can't be fetched, the shops stand on the bare map and it's asked for again later.
 - A **new town** can be lent in at once if it has people. A **removed** one closes in old saves.
-- A town **without a layout** gets a plain square, one with only streets gets its shops along them.
-- The tests name anything that no longer fits, such as a backer who starts in a town that's gone.
+- A town **without a picture** gets its office and shops on the bare map.
+- The tests name anything that no longer fits, such as a backer who starts in a town that's gone, or a town with no room for its shops.
+
+## Chips say what the rules do
+
+`scripts/sim/effects.gd` turns a bonus, a tradition or an answer into a list of effects, from the same data the rules read. A deal with a late borrower is tried on a copy of the house with the real rules, so a button never promises anything else than what happens. The screens only draw that list as chips ([14](14-screens-and-art.md)). Each kind has one line in `data/chips.json`, and `tests/test_chips.gd` fails when an effect has none.
 
 ## The clock
 
@@ -76,5 +84,6 @@ Turn it on in Settings, then press "Open Dev Mode" there or "Dev Mode" in the ga
 - **Ready-made houses:** before a council, before an heir, one signature from exile, with Forway taking nine tenths, and rich in 1039.
 - **Every question** the game can ask, to read or to answer.
 - **Every sound.**
+- **Every chip,** with its sign and what it says.
 
 A house opened from Dev Mode is a **test house**: it never replaces the player's own, isn't saved by itself and earns no achievements. The ready-made ones are built in code from today's rules (`scripts/sim/test_houses.gd`), so they always fit the save format, and `tests/test_dev.gd` checks that each reaches the ending it's named after.

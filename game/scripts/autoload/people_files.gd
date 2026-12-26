@@ -26,15 +26,9 @@ func _process(delta: float) -> void:
 
 func _fetch(region: String) -> void:
 	_busy = true
-	var ask := HTTPRequest.new()
-	add_child(ask)
-	var url := str(JavaScriptBridge.eval("new URL('people/%s.vppl', document.baseURI).href" % region, true))
-	var answer: Array = [HTTPRequest.RESULT_CANT_CONNECT, 0, [], PackedByteArray()]
-	if ask.request(url) == OK:
-		answer = await ask.request_completed
-	ask.queue_free()
+	var file := await Beside.fetch(self, "people/%s.vppl" % region)
 	_busy = false
-	if answer[0] != HTTPRequest.RESULT_SUCCESS or answer[1] != 200 or People.take(region, answer[3]) == null:
+	if file.is_empty() or People.take(region, file) == null:
 		_failed += 1
 		_wait = AGAIN * pow(2.0, mini(_failed, 5) - 1)
 		return

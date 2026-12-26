@@ -26,7 +26,9 @@ static func _show(m: Modal, all: People, p: int, way: Array) -> void:
 		m.body.add_child(Ui.text(Words.say("Lives in {place}", {"place": Words.named(all.home_name(p, year))}), 13, Ui.DIM))
 	var chips := HFlowContainer.new()
 	for t in all.traits(p):
-		chips.add_child(BorrowerCard.chip(Words.of(t), Ui.PAPER_EDGE))
+		var one := BorrowerCard.chip(Words.of(t), Ui.PAPER_EDGE, "")
+		one.quiet()
+		chips.add_child(one)
 	for c: Control in _yours(all, p, year) + BorrowerCard.chips(all, p, year):
 		chips.add_child(c)
 	m.body.add_child(chips)

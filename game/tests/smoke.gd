@@ -82,7 +82,7 @@ func _new_house(check: Callable) -> void:
 	check.call(go.disabled, "a new house can't start before somebody stands behind it")
 	title._scroll.scroll_vertical = 300
 	await _frames(2)
-	var choose := title._box.find_children("*", "Button", true, false)
+	var choose := title._box.find_children("*", "Button", true, false).filter(func(b: Button) -> bool: return b.text == Words.say("Choose"))
 	(choose[1] as Button).pressed.emit()
 	await _frames(5)
 	check.call(title._scroll.scroll_vertical == 300, "choosing a backer leaves the list where it was")

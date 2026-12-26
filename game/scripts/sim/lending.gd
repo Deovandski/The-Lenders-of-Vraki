@@ -358,6 +358,13 @@ static func extend(g: Dictionary, id: String, i: int, how := "hand") -> bool:
 	if roll(g) > chance:
 		s.f = true
 		return false
+	grant(g, id, i, how)
+	return true
+
+
+## The extra month itself, once they've said yes.
+static func grant(g: Dictionary, id: String, i: int, how := "hand") -> void:
+	var s: Dictionary = g.towns[id].shops[i]
 	var now := owed(s, int(g.day))
 	var price := extension_price(s, int(g.day))
 	s.x = int(s.x) + 1
@@ -376,7 +383,6 @@ static func extend(g: Dictionary, id: String, i: int, how := "hand") -> bool:
 		g.stats.longest_extension = maxi(int(g.stats.get("longest_extension", 0)), int(s.x))
 	wake(g, int(s.d))
 	g.towns[id].next = mini(int(g.towns[id].next), int(s.d))
-	return true
 
 
 ## One knock on a late borrower's door: some of the debt comes out.
