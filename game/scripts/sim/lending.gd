@@ -348,6 +348,13 @@ static func extend(g: Dictionary, id: String, i: int, how := "hand") -> bool:
 	if roll(g) > chance:
 		s.f = true
 		return false
+	grant(g, id, i, how)
+	return true
+
+
+## The extra month itself, once they've said yes.
+static func grant(g: Dictionary, id: String, i: int, how := "hand") -> void:
+	var s: Dictionary = g.towns[id].shops[i]
 	var now := owed(s, int(g.day))
 	var price := extension_price(s, int(g.day))
 	s.x = int(s.x) + 1
@@ -366,21 +373,6 @@ static func extend(g: Dictionary, id: String, i: int, how := "hand") -> bool:
 		g.stats.longest_extension = maxi(int(g.stats.get("longest_extension", 0)), int(s.x))
 	wake(g, int(s.d))
 	g.towns[id].next = mini(int(g.towns[id].next), int(s.d))
-	return true
-
-
-## What one knock would bring in now.
-static func knock_share(g: Dictionary, s: Dictionary) -> float:
-	return minf(1.0 - float(s.k), float(eco().late.knock) + Mods.add(g, "knock"))
-
-
-static func knock_worth(g: Dictionary, id: String, s: Dictionary) -> float:
-	return owed(s, int(g.day)) * knock_share(g, s) * float(eco().late.hand_bonus) * Mods.mult(g, "hand", id)
-
-
-## What the shop would bring in now.
-static func seize_worth(g: Dictionary, s: Dictionary) -> float:
-	return owed(s, int(g.day)) * (1.0 - float(s.k)) * minf(1.2, float(eco().seize_share) + Mods.add(g, "seize"))
 
 
 ## One knock on a late borrower's door: some of the debt comes out.
@@ -389,8 +381,9 @@ static func knock(g: Dictionary, id: String, i: int) -> float:
 	if s.s != "late" or Mods.rules(g).get("no_knocking", false):
 		return 0.0
 	var late: Dictionary = eco().late
-	var got := knock_worth(g, id, s)
-	s.k = float(s.k) + knock_share(g, s)
+	var share := minf(1.0 - float(s.k), float(late.knock) + Mods.add(g, "knock"))
+	s.k = float(s.k) + share
+	var got := owed(s, int(g.day)) * share * float(late.hand_bonus) * Mods.mult(g, "hand", id)
 	receive(g, id, s, got, "hand")
 	Forway.offend(g, str(Vraki.town(id).region), float(late.knock_ire))
 	g.stats.knocks = int(g.stats.get("knocks", 0)) + 1
@@ -408,7 +401,7 @@ static func seize(g: Dictionary, id: String, i: int) -> float:
 	if s.s != "late" or Mods.rules(g).get("no_seizing", false):
 		return 0.0
 	var late: Dictionary = eco().late
-	var got := seize_worth(g, s)
+	var got := owed(s, int(g.day)) * (1.0 - float(s.k)) * minf(1.2, float(eco().seize_share) + Mods.add(g, "seize"))
 	receive(g, id, s, got, "hand")
 	Forway.offend(g, str(Vraki.town(id).region), float(late.seize_ire) * Mods.mult(g, "seize_ire"))
 	add_strain(g, id, float(late.seize_strain))
