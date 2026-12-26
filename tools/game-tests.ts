@@ -1,7 +1,7 @@
 // Runs the game's tests (game/tests/), several at a time, and says which failed. CI runs it too.
 //
 //   node tools/game-tests.ts                the quick ones, about a minute
-//   node tools/game-tests.ts --full         also plays all 690 years with each kind of steward (about four minutes on four cores)
+//   node tools/game-tests.ts --full         also plays all 690 years with each kind of steward, and with one hired in every city (about five minutes on four cores)
 //   node tools/game-tests.ts saves house    only those
 //
 // Needs Godot (node tools/godot.ts) and the world (node tools/world.ts). GODOT names another Godot than ~/godot/godot.
@@ -18,14 +18,14 @@ const args = process.argv.slice(2);
 interface Test { name: string; run: string[]; says: string; minutes: number }
 const unit = (name: string): Test => ({ name, run: ['-s', `res://tests/test_${name}.gd`], says: `${name.toUpperCase()} OK`, minutes: 2 });
 const years = (leaning: string, until?: number): Test => ({
-  name: `${leaning} until ${until ?? 1390}`, run: ['-s', 'res://tests/full_run.gd', '--', leaning, ...(until ? [`until=${until}`] : [])], says: 'FULL RUN OK', minutes: until ? 4 : 20,
+  name: `${leaning} until ${until ?? 1390}`, run: ['-s', 'res://tests/full_run.gd', '--', ...leaning.split(' '), ...(until ? [`until=${until}`] : [])], says: 'FULL RUN OK', minutes: until ? 4 : 20,
 });
 const all: Test[] = [
-  ...['world', 'lending', 'house', 'saves', 'sounds', 'words', 'links', 'dev', 'borrowers', 'chips', 'ledger', 'adventurers'].map(unit),
+  ...['world', 'lending', 'house', 'saves', 'sounds', 'words', 'links', 'dev', 'borrowers', 'chips', 'ledger', 'adventurers', 'stewards'].map(unit),
   { name: 'smoke', run: ['res://tests/smoke.tscn'], says: 'SMOKE OK', minutes: 3 },
   { name: 'map', run: ['res://tests/map.tscn', '--fixed-fps', '60'], says: 'MAP OK', minutes: 3 },
   { name: 'screens of Dev Mode', run: ['res://tests/dev_screens.tscn'], says: 'DEV SCREENS OK', minutes: 3 },
-  ...['fair', 'neutral', 'shark'].map((l) => years(l, args.includes('--full') ? undefined : 760)),
+  ...['fair', 'neutral', 'shark', 'shark hired'].map((l) => years(l, args.includes('--full') ? undefined : 760)),
 ];
 const named = args.filter((a) => !a.startsWith('--'));
 const tests = named.length ? all.filter((t) => named.some((n) => t.name.startsWith(n))) : all;

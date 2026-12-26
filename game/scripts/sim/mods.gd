@@ -110,6 +110,28 @@ static func nearest_office(g: Dictionary, town: String) -> float:
 	return _cache[key]
 
 
+## The city whose steward a town has, or "": its own in a city or kingdom, the
+## nearest one of the region in a village. Stewards.seat() is "" where the
+## player took the town back.
+static func nearest_steward(g: Dictionary, town: String) -> String:
+	_fresh(g)
+	var key := "steward|" + town
+	if not _cache.has(key):
+		var seat := ""
+		var stewards: Dictionary = g.get("stewards", {})
+		if not stewards.is_empty():
+			if Vraki.town(town).kind != "village":
+				seat = town if stewards.has(town) else ""
+			else:
+				var nearest := INF
+				for other: String in stewards:
+					if Vraki.town(other).region == Vraki.town(town).region and Vraki.km(town, other) < nearest:
+						nearest = Vraki.km(town, other)
+						seat = other
+		_cache[key] = seat
+	return _cache[key]
+
+
 ## How many borrowers the house has, in a region or everywhere.
 static func borrowers(g: Dictionary, region := "") -> int:
 	_fresh(g)

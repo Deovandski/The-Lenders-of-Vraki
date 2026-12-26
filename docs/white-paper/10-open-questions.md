@@ -21,9 +21,7 @@ Everything that waits for Deovandski, in one list. When he answers, the answer g
 
 ## Stewards
 
-26. **Are stewards real people with names, or an abstract role?** ([20](20-stewards-by-name.md)) The proposal is real people from the shared people of Vraki.
-27. **Does a city's steward also run the villages nearest to it?** ([20](20-stewards-by-name.md)) The proposal is yes. One for every village would mean somebody new about every 12 minutes, late in the game.
-28. **Do a price to hire and a share of the profit, 10% to 30%, fit as the cost?** ([20](20-stewards-by-name.md)) Today's steward keeps a fifth.
+28. **Do a price to hire and a share of the profit, 10% to 30%, fit as the cost?** ([20](20-stewards-by-name.md)) It's playable that way, so the answer can come from playing.
 
 ## Adventurers
 

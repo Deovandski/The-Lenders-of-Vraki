@@ -65,7 +65,7 @@ static func _values(kept: Dictionary) -> Dictionary:
 				out[key] = Vraki.town_name(str(v))
 			"region":
 				out[key] = Vraki.region_name(str(v))
-			"money":
+			"money", "kept":
 				out[key] = Balls.words(float(v))
 			"backer", "rival":
 				out[key] = Backers.name_of(str(v))
