@@ -3,6 +3,7 @@ extends Node
 ## touches a real save.
 ##   xvfb-run -s "-screen 0 1600x1600x24" godot --path game res://tests/shots.tscn --resolution 720x1280 -- /tmp/shots phone
 ## In another language, add its code: … -- /tmp/shots phone-ar ar
+## With bigger text, add the size after that: … -- /tmp/shots phone-big en larger
 ## With a made-up translation, to see what doesn't fit before anybody has
 ## translated it, make one first: node tools/game-i18n.ts pseudo --lang ar
 ## (it's used when it's in game/build/; delete it to see the real one).
@@ -26,6 +27,8 @@ func _ready() -> void:
 	if args.size() > 2:
 		await Language.choose(args[2])
 		_made_up(args[2])
+	if args.size() > 3:
+		ScreenFitter.set_text_size(args[3])
 	_main = load("res://scenes/main.tscn").instantiate()
 	add_child(_main)
 	await _shot("title")
@@ -72,9 +75,9 @@ func _ready() -> void:
 		late = (Game.g.towns[id].shops as Array).find_custom(func(s: Dictionary) -> bool: return s.s == "late")
 		if late >= 0:
 			_main.screen.show_town(id)
-			_main.screen._pages.town._tap(late)
+			_main.screen._pages.town.press(late)
 			Lending.forgive(Game.g, id, late)
-			_main.screen._pages.town._tap((Game.g.towns[id].shops as Array).find_custom(func(s: Dictionary) -> bool: return s.s == "late"))
+			_main.screen._pages.town.press((Game.g.towns[id].shops as Array).find_custom(func(s: Dictionary) -> bool: return s.s == "late"))
 			await _shot("town-late")
 			var list := BorrowersList.open(self, id)
 			await _shot("borrowers")
@@ -83,6 +86,20 @@ func _ready() -> void:
 			await _shot("family")
 			family.close()
 			break
+	# What a chip says, and the panels that open.
+	_main.screen.show_town("flatland")
+	var chip: Chip = _main.screen._pages.town.find_children("*", "Chip", true, false).filter(func(c: Chip) -> bool: return c.data.get("kind", "") == "debt")[0]
+	chip.pressed.emit()
+	await _shot("chip-says")
+	for m in _main.find_children("*", "Modal", true, false):
+		m.close()
+	var folds := ["town-history", "town-words", "house-numbers", "house-name", "forway-bill", "forway-ire", "backer-" + str(Game.g.backer)]
+	Fold.open_all(folds)
+	_main.screen._pages.town.rebuild()
+	await _shot("town-open")
+	(_main.screen._panel.get_node("town") as ScrollContainer).scroll_vertical = 9999
+	await _shot("town-open-end")
+	Fold.forget()
 	for t: Dictionary in Vraki.lending_towns():
 		if Lending.can_open(Game.g, t.id) == "":
 			_main.screen.show_town(t.id)
@@ -91,6 +108,12 @@ func _ready() -> void:
 	for p in ["house", "forway", "book"]:
 		_main.screen.show_tab(p)
 		await _shot(p)
+		Fold.open_all(folds)
+		_main.screen._pages[p].rebuild()
+		await _shot(p + "-open")
+		(_main.screen._panel.get_node(p) as ScrollContainer).scroll_vertical = 9999
+		await _shot(p + "-end")
+		Fold.forget()
 	Check.play(Game.g, VrakiDate.start_of(745) - 1)
 	Sim.step(Game.g)
 	Game.council_began.emit()
@@ -115,7 +138,7 @@ func _ready() -> void:
 	settings.close()
 	var dev := DevMenu.open(_main.screen)
 	await _shot("dev")
-	for page: Array in [["dev-endings", DevMenu.endings], ["dev-houses", DevMenu.houses], ["dev-questions", DevMenu.questions], ["sounds", DevMenu.sounds]]:
+	for page: Array in [["dev-endings", DevMenu.endings], ["dev-houses", DevMenu.houses], ["dev-questions", DevMenu.questions], ["chips", DevMenu.chips], ["sounds", DevMenu.sounds]]:
 		var m: Modal = page[1].call(dev)
 		await _shot(page[0])
 		m.close()

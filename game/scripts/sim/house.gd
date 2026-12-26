@@ -181,12 +181,12 @@ static func succeed(g: Dictionary, backer: String, tradition: String) -> bool:
 
 # ---------------------------------------------------------------- the end
 
+static func does_well(t: Dictionary) -> bool:
+	return float(t.strain) < float(Lending.eco().strain.thrives_under) and float(t.loyalty) >= 0.35
+
+
 static func thriving(g: Dictionary) -> int:
-	var n := 0
-	for t: Dictionary in g.towns.values():
-		if float(t.strain) < float(Lending.eco().strain.thrives_under) and float(t.loyalty) >= 0.35:
-			n += 1
-	return n
+	return (g.towns as Dictionary).values().filter(does_well).size()
 
 
 static func which_ending(g: Dictionary) -> String:

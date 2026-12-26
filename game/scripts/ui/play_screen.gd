@@ -4,8 +4,10 @@ extends Control
 ## phone), the line of money on top and the pages' names at the bottom.
 
 const TABS := ["map", "town", "house", "forway", "book"]
+## The sign over a tab's name.
+const TAB_SIGNS := {"map": "pin", "town": "office", "house": "crown", "forway": "tower", "book": "book"}
 const TOP := 58.0
-const BOTTOM := 50.0
+const BOTTOM := 54.0
 const SIDE := 372.0
 
 var tab := "map"
@@ -15,6 +17,9 @@ var _panel := PanelContainer.new()
 var _tabs := HBoxContainer.new()
 var _top := PanelContainer.new()
 var _over_map := HBoxContainer.new()
+## What is at work on the house, over the top of the map.
+var _at_work := HFlowContainer.new()
+var _shown: Array = []
 var _ticker := Label.new()
 var _collect: Button
 var _buttons := {}
@@ -156,12 +161,23 @@ func _make_tabs() -> void:
 	add_child(_tabs)
 	_tabs.add_theme_constant_override("separation", 2)
 	for id: String in TABS:
-		var b := Ui.button(tab_name(id), func() -> void:
+		var b := Ui.button("", func() -> void:
 			Sound.play("page")
 			show_tab(id), Ui.NIGHT)
-		b.autowrap_mode = TextServer.AUTOWRAP_OFF
 		b.size_flags_vertical = SIZE_EXPAND_FILL
+		b.tooltip_text = tab_name(id)
 		_tabs.add_child(b)
+		var sign_ := Glyph.of(TAB_SIGNS[id], 19.0)
+		var name_ := Ui.label(tab_name(id), 12, Ui.INK_LIGHT, "bold")
+		name_.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		name_.clip_text = true
+		name_.resized.connect(func() -> void: Ui.fit(name_, 12, 9))
+		var both := Ui.column([sign_, name_], 1)
+		sign_.size_flags_horizontal = SIZE_SHRINK_CENTER
+		both.mouse_filter = MOUSE_FILTER_IGNORE
+		both.alignment = BoxContainer.ALIGNMENT_CENTER
+		both.set_anchors_and_offsets_preset(PRESET_FULL_RECT)
+		b.add_child(both)
 		_buttons[id] = b
 		var dot := Control.new()
 		dot.mouse_filter = MOUSE_FILTER_IGNORE
@@ -183,7 +199,23 @@ func _wants(id: String) -> bool:
 	return false
 
 
+## Built again only when something else is at work: the chips count down by
+## themselves.
+func _show_at_work() -> void:
+	var now := Effects.house(Game.g)
+	if now == _shown:
+		return
+	_shown = now
+	Ui.empty(_at_work)
+	for e: Dictionary in now.slice(0, 8):
+		# A sign and a number are enough here, except for what is urgent.
+		_at_work.add_child(Chip.of(e.merged({"small": Effects.tone_of(e) != "bad" or not e.has("kind")})))
+
+
 func _make_over_map() -> void:
+	_at_work.mouse_filter = MOUSE_FILTER_IGNORE
+	add_child(_at_work)
+	_live.append(_show_at_work)
 	add_child(_over_map)
 	_over_map.add_theme_constant_override("separation", 6)
 	# i18n: Ire is how angry people are with the lender, from 0 to 100
@@ -258,6 +290,8 @@ func _fit() -> void:
 		Ui.put(_panel, Vector2(0, TOP), Vector2(size.x, h))
 		Ui.put(_tabs, Vector2(0, size.y - BOTTOM), Vector2(size.x, BOTTOM))
 	Ui.put(_ticker, Vector2(map.position.x, map.position.y + map.size.y - 26), Vector2(map.size.x, 26))
+	# The right edge of the map stays free.
+	Ui.put(_at_work, Vector2(map.position.x + (60.0 if is_layout_rtl() else 8.0), map.position.y + 8), Vector2(map.size.x - 68, 0))
 	Ui.put(_over_map, Vector2(map.position.x + 8, _ticker.position.y - Ui.TAP - 8), Vector2(map.size.x - 16, Ui.TAP))
 
 
@@ -269,13 +303,18 @@ func show_tab(id: String) -> void:
 	_panel.visible = _wide or id != "map"
 	_over_map.visible = _wide or id == "map"
 	_ticker.visible = _over_map.visible
+	_at_work.visible = _over_map.visible
 	for p: String in _pages:
 		var page: Control = _panel.get_node(p)
 		page.visible = p == id
 		if p == id:
 			_pages[p].tick()
 	for b: String in _buttons:
-		Ui.paint(_buttons[b], Ui.RAISED if b == id else Ui.NIGHT, Ui.GOLD if b == id else Ui.INK_LIGHT)
+		Ui.paint(_buttons[b], Ui.RAISED if b == id else Ui.NIGHT)
+		var color := Ui.GOLD if b == id else Ui.INK_LIGHT
+		var both: Node = _buttons[b].get_child(0)
+		(both.get_child(0) as Glyph).color = color
+		(both.get_child(1) as Label).add_theme_color_override("font_color", color)
 	map.chosen = _pages.town.town if id == "town" else ""
 
 
@@ -322,7 +361,10 @@ func show_waiting() -> void:
 
 
 func _came_back(r: Dictionary) -> void:
-	Modal.tell(self, Words.say("While you were away"), Words.join([
-		# i18n: {time} is "40 days" or "3 months"
-		Words.say("{time} went by, and the house earned {money}.", {"time": VrakiDate.span(int(r.days)), "money": Balls.words(float(r.earned))}),
-		Words.say("Then it was time for a council, so the clock stopped and waited for you.") if r.stopped else ""]))
+	# i18n: {time} is "40 days" or "3 months"
+	var words := Words.say("{time} went by, and the house earned {money}.", {"time": VrakiDate.span(int(r.days)), "money": Balls.words(float(r.earned))})
+	var chips: Array = [{"icon": "moon", "name": VrakiDate.span(int(r.days)), "about": words}, {"kind": "earned", "pearls": float(r.earned), "value": Balls.change(float(r.earned)), "about": words}]
+	if r.stopped:
+		chips.append({"icon": "clock", "name": Words.say("Council"), "tone": "warn", "about": Words.say("Then it was time for a council, so the clock stopped and waited for you.")})
+	var m := Modal.open(self, [Ui.text(Words.say("While you were away"), 22, Ui.INK, "title"), Chip.rows(chips)], false, true, true)
+	m.body.add_child(Ui.main_button(Words.say("All right"), func() -> void: m.close()))
