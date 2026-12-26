@@ -253,6 +253,11 @@ func _adventurers() -> void:
 				m.q.since = int(g.day) - 3
 	for e: Dictionary in adv.out:
 		e.since = int(e.since) - 4
+	# One of the famous ones asks too, before and after what they're known for.
+	var known: Array = Adventurers.lore().get("famous", []).filter(func(f: Dictionary) -> bool: return People.of(f.region) != null and Adventurers.rank_in(People.of(f.region), int(f.who), VrakiDate.year(int(g.day))) >= 0)
+	for i in mini(known.size(), (adv.asks as Array).size()):
+		var all := People.of(known[i].region)
+		adv.asks[i].merge({"region": known[i].region, "who": int(known[i].who), "rank": Adventurers.ranks()[Adventurers.rank_in(all, int(known[i].who), VrakiDate.year(int(g.day)))].id}, true)
 	Game.changed.emit()
 	_main.screen.show_tab("map")
 	_main.screen.map.look(_main.screen.map._world / 2.0, 0.4)
@@ -267,6 +272,10 @@ func _adventurers() -> void:
 		(m.body.get_parent().get_parent() as ScrollContainer).scroll_vertical = 1000 * (part + 1)
 		await _shot("adventurers-%d" % (part + 2))
 	m.close()
+	if not (adv.asks as Array).is_empty():
+		var family := FamilyWindow.open(_main.screen, People.of(adv.asks[0].region), int(adv.asks[0].who))
+		await _shot("adventurers-family")
+		family.close()
 
 
 func _made_up(id: String) -> void:

@@ -6,6 +6,9 @@ extends Sheet
 ##
 ##   AdventurersSheet.open(self, func(n: int) -> void: …)     n: show them on the map
 
+## Twice the size it is drawn in would be 96: too much on a phone.
+const FACE := 64.0
+
 var _show: Callable
 var _modal: Modal
 
@@ -76,13 +79,24 @@ func _who(e: Dictionary, more: Array = []) -> Control:
 	var year := VrakiDate.year(int(Game.g.day))
 	var name_ := Ui.column([BorrowerCard.name_line(all, int(e.who), year), Ui.text(Words.say("Aged {n}, from {town}", {"n": all.age(int(e.who), year), "town": Vraki.town_name(e.town)}), 13, Ui.DIM)], 2)
 	name_.size_flags_horizontal = SIZE_EXPAND_FILL
-	return Ui.row([name_] + more + [Glyph.button("people", Words.say("Family"), func() -> void: FamilyWindow.open(Game.get_tree().current_scene, all, int(e.who)))])
+	var face := Face.of(all, int(e.who), FACE)
+	return Ui.row(([face] if face != null else []) + [name_] + more + [Glyph.button("people", Words.say("Family"), func() -> void: FamilyWindow.open(Game.get_tree().current_scene, all, int(e.who)))])
 
 
 ## Their rank, in the colour of its ball.
 static func rank_chip(id: String) -> Chip:
 	var r := Adventurers.rank(id)
 	return Chip.of({"icon": "star", "name": Words.of(r.get("name", "")), "color": Balls.COLORS.get(id, Ui.PAPER), "about": Words.of(r.get("does", ""))})
+
+
+## What a famous one is known for, or that it's still to come. [] for others.
+static func fame_chips(e: Dictionary) -> Array:
+	var f := Adventurers.famous(e.region, int(e.who))
+	if f.is_empty():
+		return []
+	if VrakiDate.year(int(Game.g.day)) < int(f.year):
+		return [Chip.make("adv-rising")]
+	return [Chip.of({"kind": "adv-famous", "about": Words.of(f.says)})]
 
 
 ## What they're like, when it matters for a loan. A vice counts too, but isn't
@@ -117,14 +131,14 @@ static func danger_chip(e: Dictionary) -> Chip:
 	var i := Adventurers.danger(e)
 	# i18n: How dangerous a road is: Low, Watch out or High
 	var level: String = [Words.say("Low"), Words.say("Watch out"), Words.say("High")][i]
-	return Chip.of({"kind": "adv-danger", "value": level, "tone": ["good", "warn", "bad"][i], "chance": Adventurers.dies(e)})
+	return Chip.of({"kind": "adv-danger", "value": level, "tone": ["good", "warn", "bad"][i], "chance": Adventurers.dies(Game.g, e)})
 
 
 # ---------------------------------------------------------------- somebody asks
 
 func _ask(e: Dictionary) -> Control:
 	var n := int(e.n)
-	var chips := Chip.row([rank_chip(e.rank), quest_chip(e), Chip.make("trip", VrakiDate.brief(Adventurers.trip_days(e))), danger_chip(e)] + nature_chips(e))
+	var chips := Chip.row([rank_chip(e.rank), quest_chip(e), Chip.make("trip", VrakiDate.brief(Adventurers.trip_days(e))), danger_chip(e)] + fame_chips(e) + nature_chips(e))
 	if Adventurers.paid_before(Game.g, e) > 0:
 		chips.add_child(Chip.make("adv-paid-before", str(Adventurers.paid_before(Game.g, e))))
 	var loan := Chip.of({"kind": "loan", "pearls": Adventurers.size(Game.g, e)})
@@ -152,7 +166,7 @@ func _lend(n: int, terms: String) -> void:
 # ---------------------------------------------------------------- on the road
 
 func _out(e: Dictionary) -> Control:
-	var chips := Chip.row([rank_chip(e.rank)])
+	var chips := Chip.row([rank_chip(e.rank)] + fame_chips(e))
 	var held := e
 	chips.add_child(money_chip("owes", func() -> float: return Adventurers.owed(held, int(Game.g.day))))
 	match str(e.s):

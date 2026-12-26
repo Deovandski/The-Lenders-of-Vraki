@@ -295,6 +295,19 @@ func thrown(i: int) -> bool:
 	return _mother[i] >= 0 and _step(_mother[i], "homes", born(i)) != _step(i, "homes", born(i))
 
 
+## The real mother and father, for what somebody looks like (Faces). A screen
+## that names parents asks parents(), which keeps the secret.
+func blood(i: int) -> Array[int]:
+	return [_mother[i], _father[i]]
+
+
+## Where somebody was born: the place's id, or the name of another region.
+func first_home(i: int) -> String:
+	var home := _value(i, "homes", int(_from.homes[i]))
+	var here: int = tables.places.size()
+	return str(tables.places[home].id) if home < here else str(tables.elsewhere[home - here])
+
+
 ## The mother and the father, as far as people know.
 func parents(i: int) -> Array[int]:
 	var out: Array[int] = []

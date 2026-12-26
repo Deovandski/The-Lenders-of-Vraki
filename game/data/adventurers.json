@@ -2,6 +2,7 @@
 	"_about": [
 		"Lending to adventurers, and looking for whoever disappears with a debt (scripts/sim/adventurers.gd and quests.gd). What's true about adventurers in every game (their ranks, the kinds of quests, what a notice at an embassy costs) comes from Vraki Atlas: world/adventurers.json, never written here. All of this is Game, and proposed.",
 		"'asks': every month there's a 'chance' that somebody walks into one of your offices, 'more' for each office, up to 'most'. An ask waits 'days', and at most 'open' wait at a time. 'from' is the day the first may come. 'out' is how many may owe you at once, and one more for every 'out_per' offices.",
+		"'famous' is the chance that whoever asks is one of the famous ones of Vraki Atlas, in a month when one lives where you have an office that is well known enough.",
 		"'sizes' is the loan by rank, in usual loans of that town. 'level' is how well known an office has to be before that rank comes in. 'share': how likely each rank is, before anybody is looked for.",
 		"'trip': a circle of the road is a day (Lore, ruled). A quest is 'near' to 'far' days away, takes 'work' days there, and the deadline is 'slack' days after they should be back. The loan stops growing at the deadline, or after 'grows' days.",
 		"'runs': the chance that they disappear with the money, by terms. 'again' is for every quest that brought nothing, 'paid' for every loan they paid back before, 'handed' where you handed somebody to Forway in the last 'handed_years'. Traits and vices are in 'nature', as [runs, dies].",
@@ -12,7 +13,7 @@
 		"'revival': what it costs if you pay it, as a share of what's owed and never less than 'least'. If Forway pays, it takes half of what they earn (Lore), so half of the debt is all you see.",
 		"'shops': how many borrowers who ran away a house keeps in mind, and for how many days."
 	],
-	"asks": {"from": 150, "chance": 0.45, "more": 0.05, "most": 0.9, "days": 45, "open": 3, "out": 3, "out_per": 4},
+	"asks": {"from": 150, "chance": 0.45, "more": 0.05, "most": 0.9, "days": 45, "open": 3, "out": 3, "out_per": 4, "famous": 0.3},
 	"sizes": {"pearl": 3, "amethyst": 8, "aquamarine": 20, "sapphire": 45},
 	"level": {"pearl": 1, "amethyst": 3, "aquamarine": 8, "sapphire": 15},
 	"share": {"pearl": 1.0, "amethyst": 0.9, "aquamarine": 0.7, "sapphire": 0.6},

@@ -34,6 +34,21 @@ static func of(g: Dictionary) -> Dictionary:
 	return g.adv
 
 
+## What every game knows about somebody: the year of it, and what it was. {}
+## for nearly everybody. They're Vraki Atlas's, and ruled by Deovandski.
+static func famous(region: String, who: int) -> Dictionary:
+	for f: Dictionary in lore().get("famous", []):
+		if f.region == region and int(f.who) == who:
+			return f
+	return {}
+
+
+## Is the thing they'll be known for still to come? Then they always come back
+## (the Atlas's limit: they're alive and free in that year).
+static func has_a_name_to_make(e: Dictionary, year: int) -> bool:
+	return year <= int(famous(e.region, int(e.who)).get("year", 0))
+
+
 static func dice(g: Dictionary, what: String, n := 0) -> float:
 	var d := RandomNumberGenerator.new()
 	d.seed = hash([g.name, int(g.day), int(g.rng), what, n])
@@ -144,7 +159,10 @@ static func ask(g: Dictionary) -> Dictionary:
 	for i in ranks().size():
 		if int(g.towns[town].level) >= int(rules().level[ranks()[i].id]) and dice(g, "rank", i) < float(rules().share[ranks()[i].id]):
 			want = i
-	var who := somebody(g, town, want, 9, "ask")
+	var known := _famous_near(g)
+	if not known.is_empty() and dice(g, "famous") < float(rules().asks.famous):
+		town = known.town
+	var who := int(known.who) if known.get("town", "") == town else somebody(g, town, want, 9, "ask")
 	if who < 0:
 		who = somebody(g, town, 0, 9, "ask")
 	if who < 0:
@@ -160,6 +178,26 @@ static func ask(g: Dictionary) -> Dictionary:
 	a.asks.append(e)
 	_wake(g, int(e.until))
 	return e
+
+
+## A famous one who lives where the house has an office that's well known enough
+## for them, and who has nothing running with it.
+static func _famous_near(g: Dictionary) -> Dictionary:
+	var year := VrakiDate.year(int(g.day))
+	var could: Array = []
+	# Only where the house is: asking for a region's people makes a browser fetch them.
+	var regions := (g.towns as Dictionary).keys().map(func(t: String) -> String: return People.region_of(t))
+	for f: Dictionary in lore().get("famous", []):
+		var all := People.of(f.region) if f.region in regions else null
+		if all == null or not all.alive(int(f.who), year + 1):
+			continue
+		var town := all.town(int(f.who), year)
+		var r := rank_in(all, int(f.who), year)
+		if r < 0 or not g.towns.has(town) or People.region_of(town) != f.region or int(g.towns[town].level) < int(rules().level[ranks()[r].id]):
+			continue
+		if not busy(g, f.region).has(int(f.who)) and not Borrowers.taken(g, town).has(int(f.who)):
+			could.append({"town": town, "who": int(f.who)})
+	return could[int(dice(g, "which") * could.size())] if not could.is_empty() else {}
 
 
 ## Gives somebody a quest: what it is, where, and how long it takes.
@@ -283,6 +321,8 @@ static func paid_before(g: Dictionary, e: Dictionary) -> int:
 
 ## How likely they are to disappear with the money, on these terms.
 static func runs(g: Dictionary, e: Dictionary, terms: String) -> float:
+	if has_a_name_to_make(e, VrakiDate.year(int(g.day))):
+		return 0.0
 	var r: Dictionary = rules().runs
 	var c := float(r[terms]) * _nature(e, 0) * pow(float(r.again), int(e.get("x", 0))) * pow(float(r.paid), mini(3, paid_before(g, e)))
 	if int(g.day) < int(of(g).handed.get(e.region, 0)):
@@ -290,7 +330,9 @@ static func runs(g: Dictionary, e: Dictionary, terms: String) -> float:
 	return minf(float(r.most), c * Mods.mult(g, "flee"))
 
 
-static func dies(e: Dictionary) -> float:
+static func dies(g: Dictionary, e: Dictionary) -> float:
+	if has_a_name_to_make(e, VrakiDate.year(int(g.day))):
+		return 0.0
 	return minf(0.5, float(rules().dies[danger(e)]) * _nature(e, 1))
 
 
@@ -376,7 +418,7 @@ static func _due(g: Dictionary, e: Dictionary) -> void:
 		"go":
 			var roll := dice(g, "fate", int(e.n))
 			var ran := runs(g, e, e.t)
-			if roll < ran + dies(e):
+			if roll < ran + dies(g, e):
 				# Nobody knows yet: they only don't come back.
 				e.s = "quiet"
 				e.h = "ran" if roll < ran else "dead"
@@ -465,6 +507,6 @@ static func steward(g: Dictionary) -> void:
 		if not g.towns.has(e.town):
 			continue
 		var terms := Steward.wanted_terms(g, e.town)
-		if size(g, e) <= Lending.free_money(g) * 0.15 and runs(g, e, terms) + dies(e) < 0.12:
+		if size(g, e) <= Lending.free_money(g) * 0.15 and runs(g, e, terms) + dies(g, e) < 0.12:
 			lend(g, int(e.n), terms)
 	Quests.steward(g)
