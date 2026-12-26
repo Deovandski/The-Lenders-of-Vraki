@@ -8,7 +8,7 @@ extends Control
 
 signal picked(id: String)
 
-## As tall as this, or a third of a low screen.
+## As tall as this, or half of a low screen.
 const HIGH := 296.0
 const LOW := 216.0
 const NAME := 13
@@ -32,7 +32,7 @@ static func make(chosen: String) -> RivalWeb:
 
 
 func _ready() -> void:
-	custom_minimum_size.y = clampf(get_viewport_rect().size.y * 0.36, LOW, HIGH)
+	custom_minimum_size.y = clampf(get_viewport_rect().size.y * 0.48, LOW, HIGH)
 
 
 ## On an oval, whoever is strongest on top.
