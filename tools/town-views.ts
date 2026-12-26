@@ -51,16 +51,24 @@ export function spots(view: View, shops: number): Point[] {
   const far = ([ax, ay]: Point, [bx, by]: Point): number => Math.hypot(ax - bx, (ay - by) * 1.2);
   const near = (c: { p: Point }): number => heart.reduce((n, p) => Math.min(n, far(c.p, p)), Infinity);
   // Among the houses. Where there are none, or hardly any (Cruro's tree houses, a village of ten huts), beside them.
-  let pool = town.filter((c) => c.ground === 'f' && free(c));
-  if (pool.length < shops * 12) pool = every.filter((c) => c.ground !== 's' && free(c) && near(c) < 26);
-  if (pool.length < shops * 4) pool = every.filter((c) => free(c) && far(c.p, middle) < 130);
-  if (pool.length <= shops) throw new Error('no room for the shops');
-  const out: Point[] = [pool.reduce((a, b) => (far(b.p, middle) < far(a.p, middle) ? b : a)).p];
-  while (out.length <= shops) {
-    // As far from the others as is useful, and then as near to the middle as it gets.
-    const worth = (p: Point): number => Math.min(46, ...out.map((o) => far(o, p))) - far(p, middle) / 40;
-    out.push(pool.reduce((a, b) => (worth(b.p) > worth(a.p) ? b : a)).p);
+  const pools = [
+    town.filter((c) => c.ground === 'f' && free(c)),
+    every.filter((c) => c.ground !== 's' && free(c) && near(c) < 26),
+    every.filter((c) => free(c) && far(c.p, middle) < 130),
+  ].filter((pool) => pool.length > shops).map((pool) => spread(pool.map((c) => c.p)));
+  // As far from the others as is useful, and then as near to the middle as it gets.
+  function spread(pool: Point[]): Point[] {
+    const out: Point[] = [pool.reduce((a, b) => (far(b, middle) < far(a, middle) ? b : a))];
+    while (out.length <= shops) {
+      const worth = (p: Point): number => Math.min(46, ...out.map((o) => far(o, p))) - far(p, middle) / 40;
+      out.push(pool.reduce((a, b) => (worth(b) > worth(a) ? b : a)));
+    }
+    return out;
   }
+  const gap = (all: Point[]): number => Math.min(...all.flatMap((p, i) => all.slice(i + 1).map((q) => far(p, q))));
+  // The first one where a thumb can tell the shops apart.
+  const out = pools.find((all) => gap(all) >= 24) ?? pools.sort((a, b) => gap(b) - gap(a))[0];
+  if (!out) throw new Error('no room for the shops');
   return [out[0], ...out.slice(1).sort((a, b) => far(a, out[0]) - far(b, out[0]))];
 }
 

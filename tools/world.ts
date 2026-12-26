@@ -11,7 +11,6 @@
 //   zones.png      which zone each spot is in: the grey of a pixel is the zone's place in world.json's list, plus one
 //   world.json     the zones, the towns (cities and villages) and the roads, cut down to what the game reads
 //   factions.json  who holds which ground and when, and what happened, from vraki-atlas's drafts/factions.json
-//   layouts.json   the city and village layouts, from HusbandOutWorld's content/city-views/layouts/ (Vraki Atlas makes them)
 //   backers.json   data/backers.json of this repository, unchanged
 //   towns/         each town's picture from above, for the map's closest zooms, from HusbandOutWorld's content/city-views/
 //                  (tools/town-views.ts works out where they lie; world.json's `views` says it)
@@ -28,8 +27,7 @@ import { townPicture, WANTED, type TownPicture } from './town-views.ts';
 type Point = [number, number];
 interface Zone { id: string; name: string; region: string; kind: string; economy: string[]; label: Point; shapes: Point[][] }
 interface Place { id: string; name: string; kind: string; x: number; y: number; pop?: number; ruins?: boolean }
-interface Shape { kind: string; points: Point[]; closed: boolean; from: number | null; to: number | null; width?: number }
-interface Layout { id: string; frame: { space: string; bounds: number[]; on_map?: number[] }; ground: Shape[]; ways: Shape[]; walls: Shape[]; districts: Shape[]; buildings: Shape[] }
+interface Layout { frame: { space: string; on_map?: number[] } }
 interface Hold { faction: string; ground: string; years: Point[] }
 interface FactionEvent { faction: string; year: number | null; basis: string; text: string }
 
@@ -44,7 +42,6 @@ const COAST = 45;
 const args = process.argv.slice(2);
 const value = (name: string): string | undefined => (args.includes(name) ? args[args.indexOf(name) + 1] : undefined);
 const git = (...words: string[]): string => execFileSync('git', words, { encoding: 'utf8' }).trim();
-const round = (n: number): number => Math.round(n * 10) / 10;
 
 export interface Source { commit: string; read: (file: string) => Buffer; has: (file: string) => boolean; done: () => void }
 
@@ -100,8 +97,6 @@ function paintZones(zones: Zone[], width: number, height: number): Buffer {
   return out;
 }
 
-const shape = (s: Shape): object => ({ kind: s.kind, points: s.points.map(([x, y]) => [round(x), round(y)]), closed: s.closed, from: s.from, to: s.to, ...(s.width ? { width: s.width } : {}) });
-
 const lore = source(LORE, value('--lore'), ['/content/world-map.json', '/content/zones.json', '/content/city-views/layouts/', ...WANTED, '/content/i18n/*/glossary.json']);
 const mapFile = lore.read('content/world-map.json'), zonesFile = lore.read('content/zones.json');
 const map = JSON.parse(mapFile.toString('utf8')) as { size: Point; scale: { km_per_px: number }; pictures: { plain: string }; places: Place[]; circles: { id: number; x: number; y: number }[]; routes: { from: string; to: string; ids: number[] }[]; economy: { id: string; name: string; color: string }[] };
@@ -153,7 +148,7 @@ function smaller(file: string, params: string[]): void {
 }
 smaller('map.webp', ['compress/mode=1', 'compress/lossy_quality=0.85']);
 
-// The faction history, then the layouts.
+// The faction history.
 const atlas = source(ATLAS, value('--atlas'), ['/drafts/factions.json']);
 /** The history's notes to us ("The heist is written; the year is approved.") aren't news anyone in Vraki would tell. */
 const spoken = (text: string): string => text.replace(/ [^.]*; the years? (?:is|are) approved\./g, '').replace(/ \(The notes [^)]*\)/g, '');
@@ -166,27 +161,16 @@ fs.writeFileSync(path.join(OUT, 'factions.json'), JSON.stringify({
   events: factions.events.filter((e) => e.year !== null && e.basis !== 'proposed' && kept.has(e.faction)).map(({ faction, year, text }) => ({ faction, year, text: spoken(text) })),
   world: factions.world.map(({ year, text }) => ({ year, text })),
 }));
-const layouts: Record<string, object> = {};
-const drawn = towns.map((town) => {
-  const file = `content/city-views/layouts/${town.id}.json`;
-  return lore.has(file) ? JSON.parse(lore.read(file).toString('utf8')) as Layout : null;
-});
-if (!drawn.some(Boolean)) throw new Error('HusbandOutWorld has no content/city-views/layouts/, so no town would have its layout.');
-for (const [i, town] of towns.entries()) {
-  const l = drawn[i];
-  if (!l) { console.warn(`::warning::${town.id} has no layout yet: the game draws a plain street.`); continue; }
-  layouts[town.id] = { bounds: l.frame.bounds, ground: l.ground.map(shape), ways: l.ways.map(shape), walls: l.walls.map(shape), buildings: l.buildings.map(shape) };
-}
-fs.writeFileSync(path.join(OUT, 'layouts.json'), JSON.stringify(layouts));
-
 // Each town from above, for the map's closest zooms.
 const { towns: { most_borrowers: MOST } } = JSON.parse(fs.readFileSync(path.join(ROOT, 'game', 'data', 'economy.json'), 'utf8')) as { towns: { most_borrowers: number } };
 const views: Record<string, TownPicture> = {};
+if (!lore.has('content/city-views/layouts')) throw new Error('HusbandOutWorld has no content/city-views/layouts/, so no town could be put on the map.');
 const villages = towns.filter((t) => t.kind === 'village').map((t): Point => [t.x, t.y]);
 fs.mkdirSync(path.join(OUT, 'towns'));
-for (const [i, town] of towns.entries()) {
-  const l = drawn[i], view = l && townPicture(lore, town, villages, l.frame, MOST);
-  if (!view) { console.warn(`::warning::${town.id} has no picture yet: the map only shows its pin.`); continue; }
+for (const town of towns) {
+  const file = `content/city-views/layouts/${town.id}.json`;
+  const view = lore.has(file) ? townPicture(lore, town, villages, (JSON.parse(lore.read(file).toString('utf8')) as Layout).frame, MOST) : null;
+  if (!view) { console.warn(`::warning::${town.id} has no picture yet: its shops stand on the bare map.`); continue; }
   views[town.id] = view.place;
   for (const [name, picture] of [[town.id, view.near], [`${town.id}-outside`, view.far]] as const) {
     if (!picture) continue;
@@ -217,4 +201,4 @@ fs.writeFileSync(path.join(OUT, 'names.json'), JSON.stringify({ all: shown, ...n
 fs.writeFileSync(path.join(OUT, 'index.json'), `${JSON.stringify({ lore: lore.commit, atlas: atlas.commit }, null, 1)}\n`);
 lore.done();
 atlas.done();
-console.log(`game/world/: HusbandOutWorld ${lore.commit.slice(0, 7)} and vraki-atlas ${atlas.commit.slice(0, 7)}: ${zones.length} zones, ${towns.length} towns, ${roads.length} roads, ${Object.keys(layouts).length} layouts, ${Object.keys(views).length} town pictures, ${kept.size} factions, ${shown.length} names in ${Object.keys(names).length} other languages.`);
+console.log(`game/world/: HusbandOutWorld ${lore.commit.slice(0, 7)} and vraki-atlas ${atlas.commit.slice(0, 7)}: ${zones.length} zones, ${towns.length} towns, ${roads.length} roads, ${Object.keys(views).length} town pictures, ${kept.size} factions, ${shown.length} names in ${Object.keys(names).length} other languages.`);

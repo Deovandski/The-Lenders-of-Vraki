@@ -6,7 +6,7 @@ extends Control
 ##
 ## The pictures are Vraki Atlas's, through HusbandOutWorld (tools/world.ts and
 ## tools/town-views.ts: where each lies and where its shops stand). A town with
-## no picture keeps its pin at every zoom.
+## no picture, or one that can't be fetched, has its shops on the bare map.
 ##
 ## This lies in the map's own units, so it moves and grows with the map.
 
@@ -14,14 +14,20 @@ extends Control
 ## picture is small on the map, so it waits until it can be made out.
 const SHOWS := {"city": Vector2(0.72, 1.1), "village": Vector2(1.2, 2.0)}
 ## How wide a picture is on the screen when its shops begin to show, and do.
-const OPENS := Vector2(330.0, 480.0)
+const OPENS := Vector2(430.0, 600.0)
 ## One dot of a picture is at most this big on the screen.
 const DOT := 2.6
+## And at least this big once one is in the town, or the shops are too close
+## together for a thumb.
+const DOT_INSIDE := 1.3
 ## So many pictures are kept; the ones not seen for longest go first.
 const KEPT := 24
 const AT_ONCE := 3
 
-var _views: Dictionary = Db.world("world").get("views", {})
+## True while the map flies over towns it isn't going to.
+var passing := false
+
+var _views: Dictionary = (Db.world("world").get("views", {}) as Dictionary).duplicate()
 var _shown := {}     # id -> {near, far: TextureRect, since: when it was last looked at}
 var _getting := {}   # picture -> true
 var _failed := {}    # picture -> when
@@ -34,6 +40,20 @@ func _ready() -> void:
 	mouse_filter = MOUSE_FILTER_IGNORE
 	_shader = ShaderMaterial.new()
 	_shader.shader = load("res://shaders/town.gdshader")
+	for t: Dictionary in Vraki.towns().values():
+		if not _views.has(t.id):
+			_views[t.id] = _bare(t)
+
+
+## Somewhere to stand for a town nobody has drawn yet: the office, and the
+## shops in rings around it.
+static func _bare(t: Dictionary) -> Dictionary:
+	var spots := [[320, 200]]
+	for i in 12:
+		var far := 60.0 if i < 5 else 120.0
+		var turn := TAU * (i / 5.0 if i < 5 else (i - 5) / 7.0)
+		spots.append([320.0 + cos(turn) * far, 200.0 + sin(turn) * far * 0.7])
+	return {"at": [t.x, t.y], "size": [44.0, 27.5], "units": [640, 400], "spots": spots, "outside": false, "bare": true}
 
 
 func has(id: String) -> bool:
@@ -71,7 +91,9 @@ func seen(id: String) -> float:
 ## 0 to 1: how much of what stands in the town there is. Nothing, until its
 ## picture has arrived.
 func open(id: String) -> float:
-	if seen(id) <= 0.0 or not _shown.has(id) or not _shown[id].has("near"):
+	if seen(id) <= 0.0:
+		return 0.0
+	if not _views[id].has("bare") and not _failed.has(id) and not (_shown.has(id) and _shown[id].has("near")):
 		return 0.0
 	return minf(seen(id), smoothstep(OPENS.x, OPENS.y, area(id).size.x * _k))
 
@@ -79,7 +101,7 @@ func open(id: String) -> float:
 ## The zoom that fills a view with the town.
 func filling(id: String, view: Vector2) -> float:
 	var a := area(id).size * 0.86
-	return minf(maxf(view.x / a.x, view.y / a.y), nearest(id))
+	return clampf(maxf(view.x / a.x, view.y / a.y), nearest(id) * DOT_INSIDE / DOT, nearest(id))
 
 
 func nearest(id: String) -> float:
@@ -132,7 +154,7 @@ func _place() -> void:
 
 func _show(id: String, which: String, picture: String, at: int, alpha: float) -> void:
 	if not _shown[id].has(which):
-		_get(id, which, picture)
+		_fetch(id, which, picture)
 		return
 	var t: TextureRect = _shown[id][which]
 	t.visible = alpha > 0.0
@@ -140,12 +162,13 @@ func _show(id: String, which: String, picture: String, at: int, alpha: float) ->
 	move_child(t, mini(get_child_count() - 1, at * 2 + (1 if which == "far" else 0)))
 
 
-func _get(id: String, which: String, picture: String) -> void:
-	if _getting.has(picture) or _getting.size() >= AT_ONCE or Time.get_ticks_msec() < int(_failed.get(picture, 0)):
+func _fetch(id: String, which: String, picture: String) -> void:
+	if passing or _views[id].has("bare") or _getting.has(picture) or _getting.size() >= AT_ONCE or Time.get_ticks_msec() < int(_failed.get(picture, 0)):
 		return
 	_getting[picture] = true
 	var image := await _picture(picture)
 	_getting.erase(picture)
+	_failed.erase(picture)
 	if not is_inside_tree():
 		return
 	if image == null:
@@ -202,7 +225,7 @@ func _forget() -> void:
 
 ## The office and the shops of one town, drawn on `on`, which has the screen's
 ## own size. `to_screen` turns a point of the map into one of the screen.
-func draw_town(on: CanvasItem, id: String, t: Dictionary, to_screen: Callable, chosen: int, time: float) -> void:
+func draw_town(on: CanvasItem, id: String, t: Dictionary, to_screen: Callable, chosen: int, day: int, time: float) -> void:
 	var alpha := open(id)
 	var big := dot(id)
 	var n: int = mini(int(Vraki.town(id).borrowers), (_views[id].spots as Array).size() - 1)
@@ -211,6 +234,10 @@ func draw_town(on: CanvasItem, id: String, t: Dictionary, to_screen: Callable, c
 	order_.sort_custom(func(a: int, b: int) -> bool: return feet[a].y < feet[b].y)
 	var worn := clampf(float(t.strain) / 50.0, 0.0, 1.0)
 	for i: int in order_:
+		# A light patch of ground, so what's the player's own stands out.
+		on.draw_set_transform(feet[i] - Vector2(0, big), 0.0, Vector2(1.0, 0.5))
+		on.draw_circle(Vector2.ZERO, (15.0 if i == 0 else 11.0) * big, Color(Ui.GOLD if i == 0 else Ui.PAPER, alpha * (0.75 if i <= (t.shops as Array).size() else 0.3)), true, -1.0, true)
+		on.draw_set_transform(Vector2.ZERO)
 		if i > 0 and i == chosen + 1:
 			on.draw_arc(feet[i] + Vector2(0, -6.0 * big), 12.0 * big, 0, TAU, 40, Color(Ui.GOLD, alpha), 2.5, true)
 		if i == 0:
@@ -220,17 +247,22 @@ func draw_town(on: CanvasItem, id: String, t: Dictionary, to_screen: Callable, c
 		elif i > (t.shops as Array).size():
 			PixelArt.put(on, PixelArt.lot(), feet[i], big, alpha * 0.8)
 		else:
-			PixelArt.put(on, PixelArt.shop(TownView.floors(t, i - 1), worn, t.shops[i - 1].s, i + id.hash() % 7), feet[i], big, alpha)
+			PixelArt.put(on, PixelArt.shop(ShopSigns.floors(t, i - 1), worn, t.shops[i - 1].s, i + id.hash() % 7), feet[i], big, alpha)
 	if alpha < 0.6:
 		return
 	for i: int in order_:
 		if i > 0 and i <= (t.shops as Array).size():
-			TownView.bubble(on, bubble_at(id, t, i - 1, to_screen), t.shops[i - 1], i - 1, time)
+			ShopSigns.over(on, bubble_at(id, t, i - 1, to_screen), t.shops[i - 1], i - 1, day, time)
 
 
 ## Where the sign over a shop's roof goes.
 func bubble_at(id: String, t: Dictionary, shop: int, to_screen: Callable) -> Vector2:
-	return to_screen.call(spot(id, shop + 1)) - Vector2(0, (10.0 + 5.0 * TownView.floors(t, shop)) * dot(id) + 9.0)
+	return to_screen.call(spot(id, shop + 1)) - Vector2(0, (10.0 + 5.0 * ShopSigns.floors(t, shop)) * dot(id) + 11.0)
+
+
+## Where the bottom of the town's name goes: over the office's flag.
+func name_at(id: String, t: Dictionary, to_screen: Callable) -> Vector2:
+	return to_screen.call(spot(id, 0)) - Vector2(0, (PixelArt.office(int(t.level)).get_height() + 8.0) * dot(id) + 3.0)
 
 
 static func _flag(on: CanvasItem, top: Vector2, big: float, color: Color, time: float) -> void:

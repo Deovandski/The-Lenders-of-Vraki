@@ -1,7 +1,7 @@
 extends Node
 ## Takes a picture of every screen, to look at after a change. It never
 ## touches a real save.
-##   xvfb-run -s "-screen 0 1600x1600x24" godot --path game res://tests/shots.tscn --resolution 720x1280 -- /tmp/shots phone
+##   xvfb-run -s "-screen 0 1600x1600x24" godot --path game res://tests/shots.tscn --resolution 720x1280 --fixed-fps 60 -- /tmp/shots phone
 ## In another language, add its code: … -- /tmp/shots phone-ar ar
 ## With a made-up translation, to see what doesn't fit before anybody has
 ## translated it, make one first: node tools/game-i18n.ts pseudo --lang ar
@@ -156,9 +156,18 @@ func _made_up(id: String) -> void:
 ## A look at the map, once what's on it has arrived.
 func _zoomed(name_: String, look: Callable) -> void:
 	look.call(_main.screen.map)
-	for i in 70 if _dir != "" else 3:
-		await get_tree().process_frame
+	await _wait(70 if _dir != "" else 3)
 	await _shot(name_)
+
+
+## Frames nobody sees aren't drawn: that's most of the work on a computer
+## without a graphics card. It needs --fixed-fps 60, and has to go if the game
+## ever gets GPU particles.
+func _wait(frames: int) -> void:
+	RenderingServer.render_loop_enabled = false
+	for i in frames:
+		await get_tree().process_frame
+	RenderingServer.render_loop_enabled = true
 
 
 ## smoke.gd's own checks.

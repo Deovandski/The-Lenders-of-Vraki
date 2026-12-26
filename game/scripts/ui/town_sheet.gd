@@ -1,15 +1,15 @@
 class_name TownSheet
 extends Sheet
-## One town: the picture of it, what people owe, and what the office can do.
+## One town: what people owe, and what the office can do. The town itself is
+## on the map, beside this page or above it (scripts/map/town_layer.gd).
 
 signal go_to(town: String)
 ## "See it on the map": the map glides into the town.
 signal on_map(town: String)
-## A number floated up from a shop: the map shows it too.
+## A number floats up from a shop on the map.
 signal popped(town: String, shop: int, text: String, color: Color)
 
 var town := ""
-var _view: TownView
 var _shop := -1
 
 
@@ -18,15 +18,8 @@ func show_town(id: String) -> void:
 		return
 	town = id
 	_shop = -1
-	_drop_view()
 	if is_node_ready():
 		rebuild()
-
-
-func _drop_view() -> void:
-	if _view != null:
-		_view.queue_free()
-		_view = null
 
 
 func shape() -> Variant:
@@ -38,18 +31,12 @@ func shape() -> Variant:
 	return [town, t.terms, t.clerk, _shop, t.shops[_shop].s if _shop >= 0 and _shop < t.shops.size() else "", int(t.level) >= int(Vraki.town(town).levels), Game.g.backer]
 
 
-func rebuild() -> void:
-	if _view != null and _view.get_parent() == self:
-		remove_child(_view)
-	super()
-
-
 func build() -> void:
 	var g := Game.g
 	var place := Vraki.town(town)
 	var open: bool = g.towns.has(town)
 	var head := Ui.row([Ui.title(Vraki.town_name(town), 24)])
-	head.add_child(Sign.button("map", Words.say("See it on the map"), func() -> void: on_map.emit(town)))
+	head.add_child(Glyph.button("pin", Words.say("See it on the map"), func() -> void: on_map.emit(town)))
 	if g.towns.size() > 1 and open:
 		for step in [-1, 1]:
 			var b := Ui.button("‹" if step < 0 else "›", _tour.bind(step))
@@ -108,12 +95,6 @@ func _not_open() -> void:
 # ---------------------------------------------------------------- your office
 
 func _office() -> void:
-	if _view == null:
-		_view = TownView.of(town)
-		_view.custom_minimum_size.y = clampf(get_viewport_rect().size.y * 0.38, 236.0, 400.0)
-		_view.tapped.connect(_tap)
-	add_child(_view)
-	_view.chosen = _shop
 	if _shop >= 0:
 		_shop_card()
 	add_child(_all_button())
@@ -238,6 +219,11 @@ func _meters() -> void:
 
 # ---------------------------------------------------------------- one shop
 
+## Which shop the page is about, or -1.
+func shop() -> int:
+	return _shop
+
+
 func _tap(i: int) -> void:
 	var t: Dictionary = Game.g.towns[town]
 	if i >= (t.shops as Array).size():
@@ -274,8 +260,6 @@ func _collect(i: int) -> float:
 
 
 func _pop(i: int, words: String, color: Color) -> void:
-	if _view != null:
-		_view.pop(i, words, color)
 	popped.emit(town, i, words, color)
 
 

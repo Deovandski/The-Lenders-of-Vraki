@@ -3,7 +3,7 @@ extends RefCounted
 ## The office and the shops as they stand on a town's pixel picture (the map's
 ## closest zooms). Drawn in code, one dot at a time, after the houses Vraki
 ## Atlas draws in those pictures (`hall` in its src/atlas/pixel/sprites.ts), so
-## they look like they belong there. Like ShopArt, placeholder art until
+## they look like they belong there. Placeholder art until
 ## Deovandski says what a shop looks like.
 ##
 ## Each is a small picture whose foot is in the middle of its bottom row.
@@ -21,7 +21,8 @@ const OFFICE := ["3a2c4a", "221a2e", "f2c14e"]
 static var _made := {}
 
 
-## A borrower's shop. `floors`, `state` as in ShopArt; `worn` 0 to 1.
+## A borrower's shop. `floors` 1 to 3, `state` as in Lending, `worn` 0
+## to 1 (how deep the town is in debt).
 static func shop(floors: int, worn: float, state: String, turn: int) -> Texture2D:
 	var tired := roundi(worn * 2.0)
 	var roof: Array = SHUT if state == "shut" else RIVAL if state == "rival" else ROOFS[posmod(turn, ROOFS.size())]
