@@ -44,7 +44,7 @@ func _files() -> void:
 		var c: Dictionary = f["if"][id]
 		if c.has("n") and not (c.n >= c.least and c.n <= c.most and int(c.n - c.least) % int(c.step) == 0):
 			bad.append(id)
-		if not (c["for"] as Array).all(func(k: String) -> bool: return k in ["terms", "late", "money"]):
+		if not (c["for"] as Array).all(func(k: String) -> bool: return k in ["terms", "late", "money", "trade", "grant"]):
 			bad.append(id)
 	for w: Dictionary in Gambits.ways():
 		if (w.gambits as Array).size() > int(f.slots):

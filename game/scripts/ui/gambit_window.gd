@@ -62,6 +62,8 @@ static func _row(m: Modal, scene: Node, seat: String, list: Array, i: int, n: in
 		chips.append(Chip.make("gambit-off"))
 	elif Gambits.never(list, i):
 		chips.append(Chip.make("gambit-never"))
+	elif not Gambits.taught(Game.g, seat, Gambits.kind(r)):
+		chips.append(Chip.make("gambit-untaught"))
 	elif n > 0:
 		chips.append(Chip.make("gambit-now", _now(Gambits.kind(r), n)))
 	for c: Chip in chips:
@@ -82,6 +84,8 @@ static func _now(kind: String, n: int) -> String:
 	match kind:
 		"terms": return Words.count("{n} town", "{n} towns", n)
 		"late": return Words.count("{n} loan", "{n} loans", n)
+		"trade": return Words.count("{n} good", "{n} goods", n)
+		"grant": return Words.count("{n} grant", "{n} grants", n)
 	return ""
 
 
@@ -95,7 +99,7 @@ static func _tools(m: Modal, scene: Node, seat: String, list: Array, i: int) -> 
 	var which := Ui.row([
 		Act.make(GambitCard.when(r), func() -> void: _pick_when(scene, Gambits.kind(r), func(id: String) -> void:
 			change.call(func(new: Array) -> void: new[i] = Gambits.make(id, r["do"]))), [], Ui.RAISED, Gambits.condition(r).icon),
-		Act.make(Words.of(Gambits.action(r).name), func() -> void: _pick_do(scene, func(id: String) -> void:
+		Act.make(Words.of(Gambits.action(r).name), func() -> void: _pick_do(scene, seat, func(id: String) -> void:
 			change.call(func(new: Array) -> void:
 				new[i]["do"] = id
 				if not Gambits.fits_kind(new[i]["if"], Gambits.kind(new[i])):
@@ -126,7 +130,7 @@ static func _tools(m: Modal, scene: Node, seat: String, list: Array, i: int) -> 
 
 ## First what to do, then when: only what fits together is offered.
 static func _add(m: Modal, scene: Node, seat: String) -> void:
-	_pick_do(scene, func(do_: String) -> void:
+	_pick_do(scene, seat, func(do_: String) -> void:
 		_pick_when(scene, str(Gambits.rules()["do"][do_].kind), func(if_: String) -> void:
 			var r := Gambits.make(if_, do_)
 			var new := Gambits.added(Gambits.of(Game.g, seat), r)
@@ -134,15 +138,21 @@ static func _add(m: Modal, scene: Node, seat: String) -> void:
 			Game.act(func() -> void: Gambits.edit(Game.g, seat, new))))
 
 
-static func _pick_do(scene: Node, then: Callable) -> void:
+## The market's kinds are there once it's open, and wait for the lessons.
+static func _pick_do(scene: Node, seat: String, then: Callable) -> void:
 	var pieces: Array = []
 	var last := ""
 	for id: String in Gambits.rules()["do"]:
 		var a: Dictionary = Gambits.rules()["do"][id]
+		if a.kind in ["trade", "grant"] and not Market.is_open(Game.g):
+			continue
+		var can := Gambits.taught(Game.g, seat, a.kind)
 		if a.kind != last:
 			last = a.kind
 			pieces.append(Ui.text(GambitCard.kind_name(last), 13, Ui.GOLD, "bold"))
-		pieces.append([id, a, GambitCard.color({"if": "always", "do": id})])
+			if not can:
+				pieces.append(Chip.row([Chip.make("gambit-untaught")]))
+		pieces.append([id, a, GambitCard.color({"if": "always", "do": id}), can])
 	_pick(scene, Words.say("What should they do?"), pieces, then)
 
 
@@ -150,7 +160,7 @@ static func _pick_when(scene: Node, kind: String, then: Callable) -> void:
 	var pieces: Array = []
 	for id: String in Gambits.rules()["if"]:
 		if Gambits.fits_kind(id, kind):
-			pieces.append([id, Gambits.rules()["if"][id], Ui.PAPER])
+			pieces.append([id, Gambits.rules()["if"][id], Ui.PAPER, true])
 	_pick(scene, Words.say("When?"), pieces, then)
 
 
@@ -161,8 +171,11 @@ static func _pick(scene: Node, title: String, pieces: Array, then: Callable) -> 
 			m.body.add_child(p)
 			continue
 		var c := Ui.card([Ui.row([Glyph.of(p[1].icon, 18.0, p[2]), Ui.text(Words.of(p[1].name), 15, Ui.INK_LIGHT, "bold")]), Ui.text(Words.of(p[1].about), 13, Ui.DIM)], Ui.RAISED)
-		BorrowersList.pressed(c, func() -> void:
-			m.close()
-			then.call(p[0]))
+		if p[3]:
+			BorrowersList.pressed(c, func() -> void:
+				m.close()
+				then.call(p[0]))
+		else:
+			c.modulate.a = 0.5
 		m.body.add_child(c)
 	m.body.add_child(Ui.button(Words.say("Not now"), m.close))

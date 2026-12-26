@@ -70,13 +70,15 @@ static func do_chip(r: Dictionary) -> Chip:
 static func color(r: Dictionary) -> Color:
 	if r["do"] in Lending.TERMS:
 		return Ui.lane_color(r["do"])
-	return {"terms": Ui.PAPER, "late": Color("a9b8f0"), "money": Ui.GOLD}[Gambits.kind(r)]
+	return {"terms": Ui.PAPER, "late": Color("a9b8f0"), "money": Ui.GOLD, "trade": Color("9fd8b0"), "grant": Color("f0c0a0")}[Gambits.kind(r)]
 
 
 static func kind_name(kind: String) -> String:
 	match kind:
 		"terms": return Words.say("The terms of a town")
 		"late": return Words.say("A late loan")
+		"trade": return Words.say("A good on the market")
+		"grant": return Words.say("A client's grant in its last year")
 	return Words.say("Money to spend")
 
 

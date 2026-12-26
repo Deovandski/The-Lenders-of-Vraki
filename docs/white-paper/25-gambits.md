@@ -30,7 +30,7 @@ Grow, Save, Squeeze and Hold all have the same safety at the top: back to fair t
 
 ## A gambit
 
-**A condition and an action,** such as "Ire over **40**: Fair terms". There are 14 conditions and 13 actions, for three kinds of decision:
+**A condition and an action,** such as "Ire over **40**: Fair terms". There are 14 conditions and 13 actions, for three kinds of decision (and more for a steward who learned to trade: [26](26-commodity-market.md)):
 
 | Decision | What a steward can do | What they can look at |
 | --- | --- | --- |

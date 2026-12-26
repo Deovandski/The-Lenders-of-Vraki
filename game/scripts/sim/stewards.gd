@@ -314,6 +314,7 @@ static func hands_over(g: Dictionary, b: Dictionary, profit: float) -> float:
 ## house steward does. What a clerk does goes on while it's closed.
 static func work(g: Dictionary) -> void:
 	for seat: String in all_of(g):
+		Market.steward(g, seat)
 		var b: Dictionary = g.stewards[seat]
 		var mine := towns_of(g, seat)
 		for id: String in mine:
@@ -449,6 +450,7 @@ static func _follow(g: Dictionary, seat: String, all: People, now: int) -> void:
 	var skill_ := skill(all, next, now)
 	var new := _begin(g, seat, next, skill_, share(all, next, skill_), lerpf(starts, float(b.trust), float(rules().trust.inherits)))
 	new.line = int(b.get("line", 1)) + 1
+	Market.follow(b, new)
 	g.stats.steward_line = maxi(int(g.stats.get("steward_line", 1)), int(new.line))
 	News.add(g, "family", "steward-follows", {"who": all.badge(next, now), "before": before, "town": seat})
 

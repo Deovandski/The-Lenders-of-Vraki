@@ -5,9 +5,11 @@ extends RefCounted
 ## comes with a list of its own, and the player can change it. The lists, the
 ## conditions and the actions are data/gambits.json.
 ##
-## There are three kinds of decision: the terms of a town, a late loan, and
-## money to spend. For each, the first gambit that fits and can be done wins.
-## When none does, the steward goes by their nature, as without gambits.
+## There are five kinds of decision: the terms of a town, a late loan, money to
+## spend, and for a steward who learned to trade (market.gd) a good, and a
+## client's grant that runs out. For each, the first gambit that fits and can be
+## done wins. When none does, the steward goes by their nature, as without
+## gambits.
 ##
 ## `g.gambits`: HOUSE or a city's id -> {
 ##   way    the strategy. A city without one follows the house's
@@ -178,13 +180,14 @@ static func added(list: Array, r: Dictionary) -> Array:
 ## extension, a shop or a buy can fail, so those let the next one try.
 static func never(list: Array, i: int) -> bool:
 	return list.slice(0, i).any(func(r: Dictionary) -> bool:
-		return r["if"] == "always" and not r.get("off", false) and kind(r) == kind(list[i]) and r["do"] in ["fair", "neutral", "shark", "keep", "forgive", "wait", "save"])
+		return r["if"] == "always" and not r.get("off", false) and kind(r) == kind(list[i]) and r["do"] in ["fair", "neutral", "shark", "keep", "forgive", "wait", "save", "leave", "let-end"])
 
 
 # ---------------------------------------------------------------- does it fit?
 
 ## `about`: what's being decided: `town`, `shop` for a late loan, `seat` and
-## `money` for what can be spent.
+## `money` for what can be spent, `seat` and `good` for the market, and `grant`
+## for a client's.
 static func _fits(g: Dictionary, r: Dictionary, about: Dictionary) -> bool:
 	var n := float(number(r))
 	match str(r["if"]):
@@ -202,6 +205,10 @@ static func _fits(g: Dictionary, r: Dictionary, about: Dictionary) -> bool:
 		"money-over": return Vault.all(g) > Sim.monthly(g) * n
 		"money-under": return Vault.all(g) < Sim.monthly(g) * n
 		"price-under": return true   # _buys() looks at the price
+		"good-cheap": return (1.0 - Market.index(g, about.good)) * 100.0 > n
+		"good-dear": return (Market.index(g, about.good) - 1.0) * 100.0 > n
+		"good-gain": return Market.held(g, about.good) > 0.0 and Market.gain(g, about.good) * 100.0 > n
+		"good-loss": return Market.held(g, about.good) > 0.0 and -Market.gain(g, about.good) * 100.0 > n
 	return false
 
 
@@ -217,6 +224,9 @@ static func _can(g: Dictionary, r: Dictionary, about: Dictionary) -> bool:
 		"seize": return not Mods.rules(g).get("no_seizing", false)
 		"best", "level", "open": return not _buys(g, r, about).is_empty()
 		"gift": return Forway.bribe_cost(g) <= _most(r, about)
+		"buy": return Market.steward_buys(g, about.seat, about.good) > 0.0
+		"sell": return Market.held(g, about.good) > 0.0
+		"renew": return Grants.can_renew(g, about.grant)
 	return true
 
 
@@ -332,6 +342,33 @@ static func _wrote(g: Dictionary, report: Array, id: String, values: Dictionary)
 		report.pop_front()
 
 
+# ---------------------------------------------------------------- the market
+
+## What a steward is told to do with a good, or "" when it's up to them.
+static func trade(g: Dictionary, seat: String, good: String) -> String:
+	return _said(g, seat, "trade", {"seat": seat, "good": good})
+
+
+## The same for a client's grant in its last year.
+static func grant(g: Dictionary, seat: String, e: Dictionary) -> String:
+	return _said(g, seat, "grant", {"seat": seat, "good": e.good, "town": e.town, "grant": e})
+
+
+static func _said(g: Dictionary, seat: String, kind_: String, about: Dictionary) -> String:
+	var i := _pick(g, seat, kind_, about)
+	return str(of(g, seat)[i]["do"]) if i >= 0 else ""
+
+
+## The hired stewards who read this list.
+static func readers(g: Dictionary, seat: String) -> Array:
+	return Stewards.all_of(g).keys().filter(func(id: String) -> bool: return id == seat if seat != HOUSE else own_way(g, id) == "")
+
+
+## Did anybody who reads this list have the lessons for this kind of decision?
+static func taught(g: Dictionary, seat: String, kind_: String) -> bool:
+	return not kind_ in ["trade", "grant"] or readers(g, seat).any(func(id: String) -> bool: return Market.knows(g.stewards[id], kind_))
+
+
 # ---------------------------------------------------------------- what they're doing now
 
 ## The towns that read this list today.
@@ -343,8 +380,8 @@ static func towns(g: Dictionary, seat: String) -> Array:
 		return own_way(g, boss) == "" if boss != "" else g.steward.on and not g.towns[id].get("mine", false))
 
 
-## For each gambit, how much it decides right now: towns, late loans, or 1 for
-## the one that has the money.
+## For each gambit, how much it decides right now: towns, late loans, goods,
+## grants, or 1 for the one that has the money.
 static func at_work(g: Dictionary, seat: String) -> Array:
 	var out: Array = []
 	out.resize(of(g, seat).size())
@@ -363,6 +400,15 @@ static func at_work(g: Dictionary, seat: String) -> Array:
 		var i := _pick(g, seat, "money", _money(g, seat))
 		if i >= 0:
 			out[i] = 1
+	for id: String in readers(g, seat):
+		for good: String in Market.traded_by(g, id):
+			var i := _pick(g, id, "trade", {"seat": id, "good": good})
+			if i >= 0:
+				out[i] += 1
+		for e: Dictionary in Market.renewed_by(g, id):
+			var i := _pick(g, id, "grant", {"seat": id, "good": e.good, "town": e.town, "grant": e})
+			if i >= 0:
+				out[i] += 1
 	return out
 
 

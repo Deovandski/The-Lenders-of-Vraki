@@ -37,6 +37,8 @@ static func _show(m: Modal, scene: Node, seat: String) -> void:
 	m.body.add_child(GambitCard.make(m, seat))
 	m.body.add_child(_trust(g, seat, b))
 	m.body.add_child(_money(b, all, p))
+	if Market.is_open(g):
+		m.body.add_child(MarketSheet.lessons(seat))
 	m.body.add_child(_next(scene, g, seat, all, year))
 	m.body.add_child(_towns(g, seat))
 	var report: Array = (b.report as Array).duplicate()

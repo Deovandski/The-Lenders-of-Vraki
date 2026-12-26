@@ -31,10 +31,11 @@ static func who(s: Dictionary) -> int:
 
 
 ## Everybody who can't be picked in a town: they have a shop there, they lost
-## one not long ago, they're an adventurer with your money, or they work for
-## you as a steward.
+## one not long ago, they're an adventurer with your money, they have a grant, or
+## they work for you as a steward.
 static func taken(g: Dictionary, id: String, gone := true) -> Dictionary:
 	var out := Adventurers.busy(g, People.region_of(id))
+	out.merge(Grants.busy(g, People.region_of(id)))
 	var t: Dictionary = g.towns[id]
 	for s: Dictionary in t.shops:
 		if s.has("who"):

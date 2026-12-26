@@ -71,6 +71,10 @@ static func _values(kept: Dictionary) -> Dictionary:
 				out[key] = Backers.name_of(str(v))
 			"rival", "other":
 				out[key] = Rivals.name_of(str(v))
+			"good":
+				out[key] = Market.name_of(str(v))
+			"event":
+				out[key] = Words.of(Market.event(str(v)).get("name", ""))
 			"trouble":
 				out[key] = Words.of(Rivals.trouble(str(v)).get("name", ""))
 			"question":
