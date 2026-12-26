@@ -43,6 +43,10 @@
   "en": "The website",
   "t": "Trang web"
  },
+ "68609740f73f": {
+  "en": "This is the privacy policy of The Lenders of Vraki, the game and its website. Both are made by Deovandski Skibinski Junior (“Deovandski”). <strong>Neither one collects anything about you.</strong> Last changed on December 26, 2026.",
+  "t": "Đây là chính sách quyền riêng tư của The Lenders of Vraki, gồm trò chơi và trang web của nó. Cả hai đều do Deovandski Skibinski Junior (“Deovandski”) làm ra. <strong>Cả hai đều không thu thập bất cứ điều gì về bạn.</strong> Thay đổi lần cuối ngày 26 tháng 12 năm 2026."
+ },
  "7ceacdcaab4c": {
   "en": "Privacy policy",
   "t": "Chính sách quyền riêng tư"
@@ -55,10 +59,6 @@
   "en": "The game",
   "t": "Trò chơi"
  },
- "98c0eee29ed5": {
-  "en": "This is the privacy policy of The Lenders of Vraki, the game and its website. Both are made by Deovandski Skibinski Junior (“Deovandski”). <strong>Neither one collects anything about you.</strong> Last changed on December 25, 2026.",
-  "t": "Đây là chính sách quyền riêng tư của The Lenders of Vraki, gồm trò chơi và trang web của nó. Cả hai đều do Deovandski Skibinski Junior (“Deovandski”) làm ra. <strong>Cả hai đều không thu thập bất cứ điều gì về bạn.</strong> Thay đổi lần cuối ngày 25 tháng 12 năm 2026."
- },
  "9a1fc1731f62": {
   "en": "Questions",
   "t": "Câu hỏi"
@@ -67,9 +67,9 @@
   "en": "Write to <a href=\"mailto:Deovandski@outlook.com\">Deovandski@outlook.com</a>, or open an <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">issue</a> on GitHub, where everybody can read it. If you write an email, Deovandski sees your address and what you wrote. He uses them only to answer you, and deletes them if you ask.",
   "t": "Hãy viết thư đến <a href=\"mailto:Deovandski@outlook.com\">Deovandski@outlook.com</a>, hoặc mở một <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">issue</a> trên GitHub, nơi mọi người đều có thể đọc. Nếu bạn viết email, Deovandski thấy địa chỉ của bạn và những gì bạn viết. Anh ấy chỉ dùng chúng để trả lời bạn, và xóa chúng nếu bạn yêu cầu."
  },
- "cce14c43696f": {
-  "en": "The game keeps your saves, your achievements and your settings (language, text size, sound volume, Dev Mode) on your device: in the browser’s storage (IndexedDB) when you play in a browser, or in the game’s own folder when it’s installed on a computer or a phone. It has no account, no ads and no analytics, and it sends nothing anywhere. In a browser, picking Chinese, Japanese, Korean, Arabic, Thai or Hindi downloads that language’s letters from this same website. “Move a save to another device” gives you your save as text to copy yourself. The Privacy policy and Terms of service buttons in the game’s Settings open this website in your browser.",
-  "t": "Trò chơi giữ các bản lưu, thành tựu và cài đặt của bạn (ngôn ngữ, cỡ chữ, âm lượng, Chế độ Dev) trên thiết bị của bạn: trong bộ nhớ của trình duyệt (IndexedDB) khi bạn chơi trong trình duyệt, hoặc trong thư mục riêng của trò chơi khi nó được cài trên máy tính hoặc điện thoại. Trò chơi không có tài khoản, không có quảng cáo, không có phân tích, và không gửi gì đi đâu cả. Trong trình duyệt, khi chọn tiếng Trung, tiếng Nhật, tiếng Hàn, tiếng Ả Rập, tiếng Thái hoặc tiếng Hindi, chữ của ngôn ngữ đó sẽ được tải về từ chính trang web này. “Chuyển bản lưu sang thiết bị khác” đưa cho bạn bản lưu dưới dạng văn bản để bạn tự sao chép. Các nút Chính sách quyền riêng tư và Điều khoản dịch vụ trong Cài đặt của trò chơi mở trang web này trong trình duyệt của bạn."
+ "d13e71795c4e": {
+  "en": "The game keeps your saves, your achievements and your settings (language, text size, sound volume, Dev Mode, and whether you closed or finished the guide for new players) on your device: in the browser’s storage (IndexedDB) when you play in a browser, or in the game’s own folder when it’s installed on a computer or a phone. It has no account, no ads and no analytics, and it sends nothing anywhere. In a browser, picking Chinese, Japanese, Korean, Arabic, Thai or Hindi downloads that language’s letters from this same website, and opening an office in a new region downloads the names of the (made-up) people who live there. “Move a save to another device” gives you your save as text to copy yourself. The Privacy policy and Terms of service buttons in the game’s Settings open this website in your browser.",
+  "t": "Trò chơi giữ các bản lưu, thành tựu và cài đặt của bạn (ngôn ngữ, cỡ chữ, âm lượng, Chế độ Dev, và việc bạn đã đóng hoặc hoàn thành hướng dẫn cho người chơi mới hay chưa) trên thiết bị của bạn: trong bộ nhớ của trình duyệt (IndexedDB) khi bạn chơi trong trình duyệt, hoặc trong thư mục riêng của trò chơi khi nó được cài trên máy tính hoặc điện thoại. Trò chơi không có tài khoản, không có quảng cáo, không có phân tích, và không gửi gì đi đâu cả. Trong trình duyệt, khi chọn tiếng Trung, tiếng Nhật, tiếng Hàn, tiếng Ả Rập, tiếng Thái hoặc tiếng Hindi, chữ của ngôn ngữ đó sẽ được tải về từ chính trang web này, và khi mở văn phòng ở một vùng mới, tên của những người (hư cấu) sống ở đó sẽ được tải về. “Chuyển bản lưu sang thiết bị khác” đưa cho bạn bản lưu dưới dạng văn bản để bạn tự sao chép. Các nút Chính sách quyền riêng tư và Điều khoản dịch vụ trong Cài đặt của trò chơi mở trang web này trong trình duyệt của bạn."
  },
  "d79f3c256bf6": {
   "en": "What The Lenders of Vraki keeps on your device, how to delete it, and who to ask. The game and its website collect nothing about you.",

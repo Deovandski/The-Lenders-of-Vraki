@@ -43,6 +43,10 @@
   "en": "The website",
   "t": "ウェブサイト"
  },
+ "68609740f73f": {
+  "en": "This is the privacy policy of The Lenders of Vraki, the game and its website. Both are made by Deovandski Skibinski Junior (“Deovandski”). <strong>Neither one collects anything about you.</strong> Last changed on December 26, 2026.",
+  "t": "これは The Lenders of Vraki のゲームとウェブサイトのプライバシーポリシーです。どちらも Deovandski Skibinski Junior（以下「Deovandski」）が制作しています。<strong>どちらも、あなたに関する情報を一切収集しません。</strong>最終変更日：2026年12月26日。"
+ },
  "7ceacdcaab4c": {
   "en": "Privacy policy",
   "t": "プライバシーポリシー"
@@ -55,10 +59,6 @@
   "en": "The game",
   "t": "ゲーム"
  },
- "98c0eee29ed5": {
-  "en": "This is the privacy policy of The Lenders of Vraki, the game and its website. Both are made by Deovandski Skibinski Junior (“Deovandski”). <strong>Neither one collects anything about you.</strong> Last changed on December 25, 2026.",
-  "t": "これは The Lenders of Vraki のゲームとウェブサイトのプライバシーポリシーです。どちらも Deovandski Skibinski Junior（以下「Deovandski」）が制作しています。<strong>どちらも、あなたに関する情報を一切収集しません。</strong>最終変更日：2026年12月25日。"
- },
  "9a1fc1731f62": {
   "en": "Questions",
   "t": "お問い合わせ"
@@ -67,9 +67,9 @@
   "en": "Write to <a href=\"mailto:Deovandski@outlook.com\">Deovandski@outlook.com</a>, or open an <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">issue</a> on GitHub, where everybody can read it. If you write an email, Deovandski sees your address and what you wrote. He uses them only to answer you, and deletes them if you ask.",
   "t": "<a href=\"mailto:Deovandski@outlook.com\">Deovandski@outlook.com</a> にメールを送るか、GitHub で <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">issue</a> を作成してください。issue は誰でも読むことができます。メールを送った場合、Deovandski にはあなたのメールアドレスと書いた内容が見えます。それらは返信のためだけに使い、ご希望があれば削除します。"
  },
- "cce14c43696f": {
-  "en": "The game keeps your saves, your achievements and your settings (language, text size, sound volume, Dev Mode) on your device: in the browser’s storage (IndexedDB) when you play in a browser, or in the game’s own folder when it’s installed on a computer or a phone. It has no account, no ads and no analytics, and it sends nothing anywhere. In a browser, picking Chinese, Japanese, Korean, Arabic, Thai or Hindi downloads that language’s letters from this same website. “Move a save to another device” gives you your save as text to copy yourself. The Privacy policy and Terms of service buttons in the game’s Settings open this website in your browser.",
-  "t": "ゲームは、セーブ、実績、設定（言語、文字サイズ、音量、開発者モード）をあなたの端末に保存します。ブラウザで遊ぶ場合はブラウザのストレージ（IndexedDB）に、パソコンやスマートフォンにインストールした場合はゲーム自身のフォルダに保存します。アカウントも広告も解析もなく、どこにも何も送信しません。ブラウザで中国語、日本語、韓国語、アラビア語、タイ語、ヒンディー語を選ぶと、その言語の文字をこのウェブサイトからダウンロードします。「セーブを別の端末に移す」を使うと、セーブが文字列として表示され、自分でコピーできます。ゲームの設定にある「プライバシーポリシー」と「利用規約」のボタンは、このウェブサイトをブラウザで開きます。"
+ "d13e71795c4e": {
+  "en": "The game keeps your saves, your achievements and your settings (language, text size, sound volume, Dev Mode, and whether you closed or finished the guide for new players) on your device: in the browser’s storage (IndexedDB) when you play in a browser, or in the game’s own folder when it’s installed on a computer or a phone. It has no account, no ads and no analytics, and it sends nothing anywhere. In a browser, picking Chinese, Japanese, Korean, Arabic, Thai or Hindi downloads that language’s letters from this same website, and opening an office in a new region downloads the names of the (made-up) people who live there. “Move a save to another device” gives you your save as text to copy yourself. The Privacy policy and Terms of service buttons in the game’s Settings open this website in your browser.",
+  "t": "ゲームは、セーブ、実績、設定（言語、文字サイズ、音量、開発者モード、新しいプレイヤー向けの案内を閉じたか終えたか）をあなたの端末に保存します。ブラウザで遊ぶ場合はブラウザのストレージ（IndexedDB）に、パソコンやスマートフォンにインストールした場合はゲーム自身のフォルダに保存します。アカウントも広告も解析もなく、どこにも何も送信しません。ブラウザで中国語、日本語、韓国語、アラビア語、タイ語、ヒンディー語を選ぶと、その言語の文字をこのウェブサイトからダウンロードします。また、新しい地域に貸付所を開くと、そこに住む（架空の）人々の名前をダウンロードします。「セーブを別の端末に移す」を使うと、セーブが文字列として表示され、自分でコピーできます。ゲームの設定にある「プライバシーポリシー」と「利用規約」のボタンは、このウェブサイトをブラウザで開きます。"
  },
  "d79f3c256bf6": {
   "en": "What The Lenders of Vraki keeps on your device, how to delete it, and who to ask. The game and its website collect nothing about you.",

@@ -43,6 +43,10 @@
   "en": "The website",
   "t": "वेबसाइट"
  },
+ "68609740f73f": {
+  "en": "This is the privacy policy of The Lenders of Vraki, the game and its website. Both are made by Deovandski Skibinski Junior (“Deovandski”). <strong>Neither one collects anything about you.</strong> Last changed on December 26, 2026.",
+  "t": "यह The Lenders of Vraki की, यानी गेम और उसकी वेबसाइट की, निजता नीति है। दोनों को Deovandski Skibinski Junior (“Deovandski”) बनाते हैं। <strong>दोनों में से कोई भी आपके बारे में कुछ भी इकट्ठा नहीं करता।</strong> आख़िरी बदलाव 26 दिसंबर 2026 को हुआ।"
+ },
  "7ceacdcaab4c": {
   "en": "Privacy policy",
   "t": "निजता नीति"
@@ -55,10 +59,6 @@
   "en": "The game",
   "t": "गेम"
  },
- "98c0eee29ed5": {
-  "en": "This is the privacy policy of The Lenders of Vraki, the game and its website. Both are made by Deovandski Skibinski Junior (“Deovandski”). <strong>Neither one collects anything about you.</strong> Last changed on December 25, 2026.",
-  "t": "यह The Lenders of Vraki की, यानी गेम और उसकी वेबसाइट की, निजता नीति है। दोनों को Deovandski Skibinski Junior (“Deovandski”) बनाते हैं। <strong>दोनों में से कोई भी आपके बारे में कुछ भी इकट्ठा नहीं करता।</strong> आख़िरी बदलाव 25 दिसंबर 2026 को हुआ।"
- },
  "9a1fc1731f62": {
   "en": "Questions",
   "t": "सवाल"
@@ -67,9 +67,9 @@
   "en": "Write to <a href=\"mailto:Deovandski@outlook.com\">Deovandski@outlook.com</a>, or open an <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">issue</a> on GitHub, where everybody can read it. If you write an email, Deovandski sees your address and what you wrote. He uses them only to answer you, and deletes them if you ask.",
   "t": "<a href=\"mailto:Deovandski@outlook.com\">Deovandski@outlook.com</a> पर लिखें, या GitHub पर एक <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">इश्यू</a> खोलें, जहाँ उसे हर कोई पढ़ सकता है। अगर आप ईमेल लिखते हैं, तो Deovandski आपका पता और आपका लिखा हुआ देखते हैं। वे इनका इस्तेमाल सिर्फ़ आपको जवाब देने के लिए करते हैं, और आपके कहने पर इन्हें मिटा देते हैं।"
  },
- "cce14c43696f": {
-  "en": "The game keeps your saves, your achievements and your settings (language, text size, sound volume, Dev Mode) on your device: in the browser’s storage (IndexedDB) when you play in a browser, or in the game’s own folder when it’s installed on a computer or a phone. It has no account, no ads and no analytics, and it sends nothing anywhere. In a browser, picking Chinese, Japanese, Korean, Arabic, Thai or Hindi downloads that language’s letters from this same website. “Move a save to another device” gives you your save as text to copy yourself. The Privacy policy and Terms of service buttons in the game’s Settings open this website in your browser.",
-  "t": "गेम आपके सेव, आपकी उपलब्धियाँ और आपकी सेटिंग्स (भाषा, अक्षरों का आकार, आवाज़ का स्तर, डेव मोड) आपके डिवाइस पर रखता है: ब्राउज़र में खेलने पर ब्राउज़र के स्टोरेज (IndexedDB) में, या कंप्यूटर या फ़ोन पर इंस्टॉल होने पर गेम के अपने फ़ोल्डर में। इसमें न खाता है, न विज्ञापन, न एनालिटिक्स, और यह कहीं कुछ नहीं भेजता। ब्राउज़र में चीनी, जापानी, कोरियाई, अरबी, थाई या हिन्दी चुनने पर उस भाषा के अक्षर इसी वेबसाइट से डाउनलोड होते हैं। “सहेजा खेल दूसरे डिवाइस पर ले जाएँ” आपको आपका सेव टेक्स्ट के रूप में देता है, जिसे आप ख़ुद कॉपी करते हैं। गेम की सेटिंग्स में “निजता नीति” और “सेवा की शर्तें” बटन यह वेबसाइट आपके ब्राउज़र में खोलते हैं।"
+ "d13e71795c4e": {
+  "en": "The game keeps your saves, your achievements and your settings (language, text size, sound volume, Dev Mode, and whether you closed or finished the guide for new players) on your device: in the browser’s storage (IndexedDB) when you play in a browser, or in the game’s own folder when it’s installed on a computer or a phone. It has no account, no ads and no analytics, and it sends nothing anywhere. In a browser, picking Chinese, Japanese, Korean, Arabic, Thai or Hindi downloads that language’s letters from this same website, and opening an office in a new region downloads the names of the (made-up) people who live there. “Move a save to another device” gives you your save as text to copy yourself. The Privacy policy and Terms of service buttons in the game’s Settings open this website in your browser.",
+  "t": "गेम आपके सेव, आपकी उपलब्धियाँ और आपकी सेटिंग्स (भाषा, अक्षरों का आकार, आवाज़ का स्तर, डेव मोड, और यह कि आपने नए खिलाड़ियों की गाइड बंद की या पूरी की) आपके डिवाइस पर रखता है: ब्राउज़र में खेलने पर ब्राउज़र के स्टोरेज (IndexedDB) में, या कंप्यूटर या फ़ोन पर इंस्टॉल होने पर गेम के अपने फ़ोल्डर में। इसमें न खाता है, न विज्ञापन, न एनालिटिक्स, और यह कहीं कुछ नहीं भेजता। ब्राउज़र में चीनी, जापानी, कोरियाई, अरबी, थाई या हिन्दी चुनने पर उस भाषा के अक्षर इसी वेबसाइट से डाउनलोड होते हैं, और किसी नए इलाक़े में दफ़्तर खोलने पर वहाँ रहने वाले (काल्पनिक) लोगों के नाम डाउनलोड होते हैं। “सहेजा खेल दूसरे डिवाइस पर ले जाएँ” आपको आपका सेव टेक्स्ट के रूप में देता है, जिसे आप ख़ुद कॉपी करते हैं। गेम की सेटिंग्स में “निजता नीति” और “सेवा की शर्तें” बटन यह वेबसाइट आपके ब्राउज़र में खोलते हैं।"
  },
  "d79f3c256bf6": {
   "en": "What The Lenders of Vraki keeps on your device, how to delete it, and who to ask. The game and its website collect nothing about you.",

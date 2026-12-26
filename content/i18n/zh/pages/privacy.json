@@ -43,6 +43,10 @@
   "en": "The website",
   "t": "网站"
  },
+ "68609740f73f": {
+  "en": "This is the privacy policy of The Lenders of Vraki, the game and its website. Both are made by Deovandski Skibinski Junior (“Deovandski”). <strong>Neither one collects anything about you.</strong> Last changed on December 26, 2026.",
+  "t": "这是 The Lenders of Vraki（游戏及其网站）的隐私政策。两者都由 Deovandski Skibinski Junior（“Deovandski”）制作。<strong>两者都不收集任何关于你的信息。</strong>最后更改于 2026 年 12 月 26 日。"
+ },
  "7ceacdcaab4c": {
   "en": "Privacy policy",
   "t": "隐私政策"
@@ -55,10 +59,6 @@
   "en": "The game",
   "t": "游戏"
  },
- "98c0eee29ed5": {
-  "en": "This is the privacy policy of The Lenders of Vraki, the game and its website. Both are made by Deovandski Skibinski Junior (“Deovandski”). <strong>Neither one collects anything about you.</strong> Last changed on December 25, 2026.",
-  "t": "这是 The Lenders of Vraki（游戏及其网站）的隐私政策。两者都由 Deovandski Skibinski Junior（“Deovandski”）制作。<strong>两者都不收集任何关于你的信息。</strong>最后更改于 2026 年 12 月 25 日。"
- },
  "9a1fc1731f62": {
   "en": "Questions",
   "t": "问题"
@@ -67,9 +67,9 @@
   "en": "Write to <a href=\"mailto:Deovandski@outlook.com\">Deovandski@outlook.com</a>, or open an <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">issue</a> on GitHub, where everybody can read it. If you write an email, Deovandski sees your address and what you wrote. He uses them only to answer you, and deletes them if you ask.",
   "t": "请写信至 <a href=\"mailto:Deovandski@outlook.com\">Deovandski@outlook.com</a>，或在 GitHub 上提交 <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">issue</a>，那里的内容所有人都能看到。如果你写电子邮件，Deovandski 会看到你的地址和你写的内容。他只会用它们来回复你，并会在你要求时删除。"
  },
- "cce14c43696f": {
-  "en": "The game keeps your saves, your achievements and your settings (language, text size, sound volume, Dev Mode) on your device: in the browser’s storage (IndexedDB) when you play in a browser, or in the game’s own folder when it’s installed on a computer or a phone. It has no account, no ads and no analytics, and it sends nothing anywhere. In a browser, picking Chinese, Japanese, Korean, Arabic, Thai or Hindi downloads that language’s letters from this same website. “Move a save to another device” gives you your save as text to copy yourself. The Privacy policy and Terms of service buttons in the game’s Settings open this website in your browser.",
-  "t": "游戏把你的存档、成就和设置（语言、文字大小、音量、开发者模式）保存在你的设备上：在浏览器里玩时，存放在浏览器的存储空间（IndexedDB）里；安装在电脑或手机上时，存放在游戏自己的文件夹里。游戏没有账号、没有广告、没有统计分析，也不会向任何地方发送任何内容。在浏览器里选择中文、日语、韩语、阿拉伯语、泰语或印地语时，会从本网站下载该语言的字体。“把存档移到另一台设备”会把你的存档以文字形式给你，由你自己复制。游戏设置里的“隐私政策”和“服务条款”按钮会在你的浏览器中打开本网站。"
+ "d13e71795c4e": {
+  "en": "The game keeps your saves, your achievements and your settings (language, text size, sound volume, Dev Mode, and whether you closed or finished the guide for new players) on your device: in the browser’s storage (IndexedDB) when you play in a browser, or in the game’s own folder when it’s installed on a computer or a phone. It has no account, no ads and no analytics, and it sends nothing anywhere. In a browser, picking Chinese, Japanese, Korean, Arabic, Thai or Hindi downloads that language’s letters from this same website, and opening an office in a new region downloads the names of the (made-up) people who live there. “Move a save to another device” gives you your save as text to copy yourself. The Privacy policy and Terms of service buttons in the game’s Settings open this website in your browser.",
+  "t": "游戏把你的存档、成就和设置（语言、文字大小、音量、开发者模式，以及你是否关闭或完成了新玩家指引）保存在你的设备上：在浏览器里玩时，存放在浏览器的存储空间（IndexedDB）里；安装在电脑或手机上时，存放在游戏自己的文件夹里。游戏没有账号、没有广告、没有统计分析，也不会向任何地方发送任何内容。在浏览器里选择中文、日语、韩语、阿拉伯语、泰语或印地语时，会从本网站下载该语言的字体；在一个新地区开设放贷所时，会下载住在那里的（虚构）居民的名字。“把存档移到另一台设备”会把你的存档以文字形式给你，由你自己复制。游戏设置里的“隐私政策”和“服务条款”按钮会在你的浏览器中打开本网站。"
  },
  "d79f3c256bf6": {
   "en": "What The Lenders of Vraki keeps on your device, how to delete it, and who to ask. The game and its website collect nothing about you.",

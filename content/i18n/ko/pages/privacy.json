@@ -43,6 +43,10 @@
   "en": "The website",
   "t": "웹사이트"
  },
+ "68609740f73f": {
+  "en": "This is the privacy policy of The Lenders of Vraki, the game and its website. Both are made by Deovandski Skibinski Junior (“Deovandski”). <strong>Neither one collects anything about you.</strong> Last changed on December 26, 2026.",
+  "t": "이 문서는 The Lenders of Vraki의 게임과 웹사이트에 대한 개인정보 처리방침입니다. 둘 다 Deovandski Skibinski Junior(“Deovandski”)가 만듭니다. <strong>둘 다 여러분에 관한 어떤 정보도 수집하지 않습니다.</strong> 마지막 변경: 2026년 12월 26일."
+ },
  "7ceacdcaab4c": {
   "en": "Privacy policy",
   "t": "개인정보 처리방침"
@@ -55,10 +59,6 @@
   "en": "The game",
   "t": "게임"
  },
- "98c0eee29ed5": {
-  "en": "This is the privacy policy of The Lenders of Vraki, the game and its website. Both are made by Deovandski Skibinski Junior (“Deovandski”). <strong>Neither one collects anything about you.</strong> Last changed on December 25, 2026.",
-  "t": "이 문서는 The Lenders of Vraki의 게임과 웹사이트에 대한 개인정보 처리방침입니다. 둘 다 Deovandski Skibinski Junior(“Deovandski”)가 만듭니다. <strong>둘 다 여러분에 관한 어떤 정보도 수집하지 않습니다.</strong> 마지막 변경: 2026년 12월 25일."
- },
  "9a1fc1731f62": {
   "en": "Questions",
   "t": "문의"
@@ -67,9 +67,9 @@
   "en": "Write to <a href=\"mailto:Deovandski@outlook.com\">Deovandski@outlook.com</a>, or open an <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">issue</a> on GitHub, where everybody can read it. If you write an email, Deovandski sees your address and what you wrote. He uses them only to answer you, and deletes them if you ask.",
   "t": "<a href=\"mailto:Deovandski@outlook.com\">Deovandski@outlook.com</a>으로 메일을 보내거나 GitHub에 <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">이슈</a>를 열어 주세요. 이슈는 누구나 읽을 수 있습니다. 이메일을 보내면 Deovandski가 여러분의 주소와 쓴 내용을 보게 됩니다. 그는 이를 답장하는 데에만 사용하며, 요청하면 삭제합니다."
  },
- "cce14c43696f": {
-  "en": "The game keeps your saves, your achievements and your settings (language, text size, sound volume, Dev Mode) on your device: in the browser’s storage (IndexedDB) when you play in a browser, or in the game’s own folder when it’s installed on a computer or a phone. It has no account, no ads and no analytics, and it sends nothing anywhere. In a browser, picking Chinese, Japanese, Korean, Arabic, Thai or Hindi downloads that language’s letters from this same website. “Move a save to another device” gives you your save as text to copy yourself. The Privacy policy and Terms of service buttons in the game’s Settings open this website in your browser.",
-  "t": "게임은 여러분의 저장, 업적, 설정(언어, 글자 크기, 소리 크기, 개발자 모드)을 여러분의 기기에 보관합니다. 브라우저에서 플레이하면 브라우저의 저장소(IndexedDB)에, 컴퓨터나 휴대전화에 설치하면 게임 자체 폴더에 보관합니다. 계정도, 광고도, 분석도 없으며 어디로도 아무것도 보내지 않습니다. 브라우저에서 중국어, 일본어, 한국어, 아랍어, 태국어, 힌디어를 고르면 그 언어의 글자를 바로 이 웹사이트에서 내려받습니다. “저장을 다른 기기로 옮기기”는 저장을 직접 복사할 수 있는 텍스트로 보여 줍니다. 게임 설정의 개인정보 처리방침 버튼과 서비스 약관 버튼은 여러분의 브라우저에서 이 웹사이트를 엽니다."
+ "d13e71795c4e": {
+  "en": "The game keeps your saves, your achievements and your settings (language, text size, sound volume, Dev Mode, and whether you closed or finished the guide for new players) on your device: in the browser’s storage (IndexedDB) when you play in a browser, or in the game’s own folder when it’s installed on a computer or a phone. It has no account, no ads and no analytics, and it sends nothing anywhere. In a browser, picking Chinese, Japanese, Korean, Arabic, Thai or Hindi downloads that language’s letters from this same website, and opening an office in a new region downloads the names of the (made-up) people who live there. “Move a save to another device” gives you your save as text to copy yourself. The Privacy policy and Terms of service buttons in the game’s Settings open this website in your browser.",
+  "t": "게임은 여러분의 저장, 업적, 설정(언어, 글자 크기, 소리 크기, 개발자 모드, 새 플레이어를 위한 안내를 닫았거나 끝냈는지 여부)을 여러분의 기기에 보관합니다. 브라우저에서 플레이하면 브라우저의 저장소(IndexedDB)에, 컴퓨터나 휴대전화에 설치하면 게임 자체 폴더에 보관합니다. 계정도, 광고도, 분석도 없으며 어디로도 아무것도 보내지 않습니다. 브라우저에서 중국어, 일본어, 한국어, 아랍어, 태국어, 힌디어를 고르면 그 언어의 글자를 바로 이 웹사이트에서 내려받고, 새 지역에 사무소를 열면 그곳에 사는 (지어낸) 사람들의 이름을 내려받습니다. “저장을 다른 기기로 옮기기”는 저장을 직접 복사할 수 있는 텍스트로 보여 줍니다. 게임 설정의 개인정보 처리방침 버튼과 서비스 약관 버튼은 여러분의 브라우저에서 이 웹사이트를 엽니다."
  },
  "d79f3c256bf6": {
   "en": "What The Lenders of Vraki keeps on your device, how to delete it, and who to ask. The game and its website collect nothing about you.",
