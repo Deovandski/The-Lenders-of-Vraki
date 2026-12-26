@@ -126,9 +126,7 @@ func _make_spans() -> void:
 	leave.tooltip_text = Words.say("Close")
 	leave.size_flags_horizontal = SIZE_SHRINK_END
 	leave.custom_minimum_size = Vector2(44, 36)
-	var cross := Glyph.of("close", 16.0)
-	cross.set_anchors_and_offsets_preset(PRESET_CENTER, PRESET_MODE_MINSIZE)
-	leave.add_child(cross)
+	Glyph.on(leave, "close")
 	_spans.add_child(leave)
 
 

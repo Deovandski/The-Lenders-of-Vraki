@@ -29,6 +29,15 @@ static func of(sign_: String, size_ := 16.0, tint := Ui.INK_LIGHT) -> Glyph:
 	return g
 
 
+## In the middle of a button that has no words.
+static func on(b: Button, sign_: String, size_ := 16.0, tint := Ui.INK_LIGHT) -> void:
+	var middle := CenterContainer.new()
+	middle.mouse_filter = MOUSE_FILTER_IGNORE
+	middle.set_anchors_preset(PRESET_FULL_RECT)
+	middle.add_child(of(sign_, size_, tint))
+	b.add_child(middle)
+
+
 func _draw() -> void:
 	paint(self, id, size / 2.0, minf(size.x, size.y), color)
 

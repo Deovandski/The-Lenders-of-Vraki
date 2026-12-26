@@ -255,9 +255,9 @@ func _years(x_of: Callable) -> void:
 	var from := VrakiDate.year(int(d[0]))
 	var to := VrakiDate.year(int(d[-1]))
 	var every := 1
-	for n: int in [1, 5, 10, 25, 50, 100, 200]:
+	for n: int in [1, 2, 5, 10, 25, 50, 100, 200]:
 		every = n
-		if (to - from) / n <= int(r.size.x / 62.0):
+		if (to - from) / n <= int(r.size.x / 48.0):
 			break
 	var year := ceili(float(from) / every) * every
 	var shown := false

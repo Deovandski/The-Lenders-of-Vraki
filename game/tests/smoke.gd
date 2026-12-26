@@ -70,6 +70,7 @@ func _after() -> void:
 	check.call(AudioServer.is_bus_mute(AudioServer.get_bus_index(Sound.BUS)) and Sound.volume() == "off", "sounds can be turned off, and it's remembered")
 	Sound.set_volume(before)
 	check.call(not AudioServer.is_bus_mute(AudioServer.get_bus_index(Sound.BUS)), "and on again")
+	await _stats(check)
 	print("SMOKE OK" if bad.is_empty() else "SMOKE FAILED (%d)" % bad.size())
 
 
@@ -94,6 +95,38 @@ func _new_house(check: Callable) -> void:
 	go.pressed.emit()
 	await _frames(2)
 	check.call(Game.playing() and _main.screen is PlayScreen, "and it starts the game")
+	Game.close()
+	await _frames(2)
+
+
+## Every page of graphs, over every span, with a finger on each graph.
+func _stats(check: Callable) -> void:
+	var g := House.new_game("Graphs", "sundeaths-pharaoh", 7)
+	g.steward.on = true
+	Check.play(g, VrakiDate.start_of(708), func(h: Dictionary) -> void:
+		if int(h.day) % 30 == 0:
+			Steward.work(h))
+	Game.paused = true
+	Game.open_save(g)
+	await _frames(2)
+	var play: PlayScreen = _main.screen
+	play.show_stats()
+	var empty: Array[String] = []
+	for span: String in ["5y", "all"]:
+		StatsScreen.span = span
+		for page: String in StatsScreen.PAGES:
+			play._stats.show_page(page)
+			await _frames(2)
+			var seen := play._stats._cards.filter(func(c: ChartCard) -> bool: return c.visible)
+			if seen.size() < 2:
+				empty.append(page + " " + span)
+			for c: ChartCard in seen:
+				c.chart._look(1)
+			await _frames(1)
+	check.call(empty.is_empty(), "every page of graphs has something to see after eight years %s" % [empty])
+	play._stats.closed.emit()
+	await _frames(2)
+	check.call(play._stats == null, "and the graphs close again")
 	Game.close()
 	await _frames(2)
 

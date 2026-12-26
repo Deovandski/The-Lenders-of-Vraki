@@ -241,9 +241,7 @@ func _make_over_map() -> void:
 	stats.tooltip_text = Words.say("Stats")
 	stats.size_flags_horizontal = SIZE_SHRINK_BEGIN
 	stats.custom_minimum_size.x = Ui.TAP
-	var graph := Glyph.of("chart", 18.0)
-	graph.set_anchors_and_offsets_preset(PRESET_CENTER, PRESET_MODE_MINSIZE)
-	stats.add_child(graph)
+	Glyph.on(stats, "chart", 20.0)
 	_over_map.add_child(stats)
 	_over_map.add_child(Ui.gap())
 	_collect = Ui.main_button("", _collect_everywhere)
