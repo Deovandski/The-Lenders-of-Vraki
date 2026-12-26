@@ -164,6 +164,13 @@ func enter(town: String) -> void:
 		_fly_on(0.0)
 
 
+## Back into sight, when the page that opened for a shop covered it.
+func bring(town: String, shop: int) -> void:
+	var at := _towns.spot(town, shop + 1)
+	if not Rect2(Vector2.ZERO, size).grow(-40.0).has_point(to_screen(at)):
+		fly(at, _k)
+
+
 ## To a place far away it goes up, over and down again.
 func fly(at: Vector2, k: float) -> void:
 	_speed = Vector2.ZERO
