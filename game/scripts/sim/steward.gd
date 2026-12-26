@@ -26,9 +26,19 @@ static func work(g: Dictionary) -> void:
 		Lending.lend_all(g, id)
 	Rivals.steward(g)
 	Adventurers.steward(g)
+	_calm(g)
 	for turn in 6:
 		if not _buy(g):
 			break
+
+
+## The regions sign for exile every year and a council only comes every fifth:
+## once two have signed, a gift to Forway doesn't wait for it.
+static func _calm(g: Dictionary) -> void:
+	if int(g.forway.signatures) < 2 or Forway.most_ire(g) < float(Forway.rules().signature.at) - 10.0:
+		return
+	if Forway.bribe_cost(g) < Lending.free_money(g) * 0.4 and Forway.bribe(g):
+		_wrote(g, "bribed")
 
 
 ## The leaning, held back wherever a town or a region has had enough.

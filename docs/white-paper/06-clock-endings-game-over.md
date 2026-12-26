@@ -36,6 +36,7 @@ At full speed, eight hours away would pass about 79 years. So:
 - **You set the leaning once,** from fair to shark, and can take the seat back at any time.
 - **The steward earns less than you would,** so your own decisions stay worth making.
 - **The steward never gambles the house.** If a choice could end the game, the clock stops and waits for you.
+- **The steward sees exile coming.** Once two of the four signatures are there and a region is close to the next one, Forway gets a gift at once, without waiting for the council.
 - **A short report** says what was decided and why.
 - **Stewards for single towns, a queue and a direction to leave running (the last two decided)** are in [chapter 16](16-depth-and-stewards.md).
 
