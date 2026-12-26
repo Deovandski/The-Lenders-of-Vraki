@@ -26,7 +26,7 @@ const all: Test[] = [
   { name: 'map', run: ['res://tests/map.tscn', '--fixed-fps', '60'], says: 'MAP OK', minutes: 3 },
   { name: 'screens of Dev Mode', run: ['res://tests/dev_screens.tscn'], says: 'DEV SCREENS OK', minutes: 3 },
   { name: 'guide', run: ['res://tests/guide.tscn', '--fixed-fps', '60'], says: 'GUIDE OK', minutes: 3 },
-  ...['fair', 'neutral', 'shark', 'shark hired'].map((l) => years(l, args.includes('--full') ? undefined : 760)),
+  ...['fair', 'neutral', 'shark', 'shark hired', 'shark hired way=squeeze'].map((l) => years(l, args.includes('--full') ? undefined : 760)),
 ];
 const named = args.filter((a) => !a.startsWith('--'));
 const tests = named.length ? all.filter((t) => named.some((n) => t.name.startsWith(n))) : all;

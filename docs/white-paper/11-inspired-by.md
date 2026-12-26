@@ -12,8 +12,9 @@
 | **Civilization 5** | Halfway to it: strategy, a final year, several endings. Graphs of the whole game, also at its end | [06](06-clock-endings-game-over.md), [23](23-stats-and-graphs.md) |
 | **Capitalism 2** | As much detail as you want, and stewards for the rest. Deovandski: "a very close game to what I want to make in terms of interactive, and depth" | [16](16-depth-and-stewards.md) |
 | **Constructor** (1997) | Rivals on the map, and somebody annoying to send to their door. Deovandski: "a game that I loved from my childhood" | [19](19-rivals.md) |
-| **Dwarf Fortress** | A tangible effect on a world that is dynamic too: families who remember you, and a history to read back. *Proposed:* orders with conditions, and choosing what stops the clock | [16](16-depth-and-stewards.md) |
+| **Dwarf Fortress** | A tangible effect on a world that is dynamic too: families who remember you, and a history to read back. *Proposed:* choosing what stops the clock | [16](16-depth-and-stewards.md) |
 | **Factorio** | A stats window: what came in beside what went out, the most first, over a span you pick. Deovandski named it and Civilization | [23](23-stats-and-graphs.md) |
+| **Final Fantasy XII** | Gambits: a list of "if this, then that", read from the top, that others follow without you. Deovandski: "a gambit like system like Final Fantasy XII" | [25](25-gambits.md) |
 | **Sinoi the Fisherman** (Deovandski's other game in this world) | The loan shark rules, the name's pattern, and the form of this paper | [02](02-design-direction.md), [03](03-plan-and-roles.md) |
 | **FastTab** (Deovandski's own websites) | A closed panel with a title and a short summary, that opens when it's pressed. Deovandski: "history panels that are like fast tab" | [14](14-screens-and-art.md) |
 | **The Elder Scrolls V: Skyrim** | Save as often as you want, and a game over that is really over | [06](06-clock-endings-game-over.md) |
