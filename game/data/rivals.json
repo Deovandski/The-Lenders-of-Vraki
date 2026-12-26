@@ -8,7 +8,7 @@
 		"'opposites' are the Atlas's pairs: people with opposite traits don't get on. 'troubles' are this world's answer to Constructor's undesirables: somebody you send to a shark's office, or they to yours. 'mods' is what it does to an office of yours while it sits there (scripts/sim/mods.gd), 'hurts' which traits it works best on, and 'dull' which ones don't mind.",
 		"'prices' are shares of what the house earned in a year.",
 		"'sway': what you do to a faction stays. 'fund' and 'told' are steps of its strength, 0 to 3. From 'outlives' on, it keeps ground it would have lost, and is still there after its own history ends.",
-		"'shares': buying a rival up, a quarter at a time. The whole is worth 'size' times what they have out on loan, or 'year' of what your own house earns in a year for each step of their strength, whichever is more. It pays itself back in 'years', before the price goes up: 'stance' is how much more they ask, and 'each' what everybody adds for each one you own already. From 'quiet_from' quarters on they do nothing against you, 'fund' is what money put into their business adds to their strength, and 'back' the share of the price you get back when they stop by themselves. 'offices' is what an office of theirs costs when you close them, as a share of opening one, and at most 'offices_most' of a year's earnings.",
+		"'shares': buying a rival up, a quarter at a time. The whole is worth 'size' times what they have out on loan, or 'year' of what your own house earns in a year for each step of their strength, whichever is more. It pays itself back in 'years', before the price goes up: 'stance' is how much more they ask, and 'each' what everybody adds for each one you own already. From 'quiet_from' quarters on they do nothing against you, 'fund' is what money put into their business adds to their strength, and 'back' the share of the price you get back when they stop by themselves. 'offices' is what an office of theirs costs when you close them, as a share of opening one.",
 		"'minds': two traits, and the tastes, of every faction. Their history stays the Atlas's."
 	],
 	"stances": [
@@ -30,8 +30,7 @@
 		"quiet_from": 2,
 		"fund": 0.3,
 		"back": 0.5,
-		"offices": 0.6,
-		"offices_most": 0.25
+		"offices": 0.6
 	},
 	"ties": {"same_trait": 12, "opposite": -18, "faction": 35, "region": -10, "friends_from": 30, "feud_from": -40, "feud": 0.22, "help": 0.12, "loses": 0.15, "wins": 0.06},
 	"month": {"chance": 0.22, "quiet_days": 730, "faction": 0.5, "far": 0.5, "breaks_word": 0.06},

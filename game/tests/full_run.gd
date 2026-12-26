@@ -4,7 +4,7 @@ extends Check
 ## test that nothing breaks and the money neither stalls nor runs away.
 ##   godot --headless --path game -s res://tests/full_run.gd -- shark active
 ## With "hired" it has a steward of its own in every city it can pay for. With
-## "buys" it buys up every rival it can afford, and with "meddles" it pays for
+## "buys" it buys up every rival it can afford, and closes them when it can, and with "meddles" it pays for
 ## the plans of one faction in two and tells Forway about the other. "seed=3"
 ## plays another game.
 
@@ -49,6 +49,9 @@ func _init() -> void:
 			for id: String in Rivals.others(h):
 				if Rivals.part_price(h, id, 4) < Lending.free_money(h) * 0.4:
 					Rivals.buy_parts(h, id, 4)
+			for id: String in Rivals.alive(h):
+				if Rivals.owned(h, id) and not Rivals.free_offices(h, id).is_empty() and Rivals.close_price(h, id) < Lending.free_money(h) * 0.4:
+					Rivals.close(h, id)
 		if meddles and d % 90 == 0:
 			for f: String in Rivals.factions_near(h):
 				if f.length() % 2 == 0:

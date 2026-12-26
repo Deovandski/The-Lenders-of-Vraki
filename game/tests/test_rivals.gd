@@ -185,6 +185,7 @@ func _buying() -> void:
 	Rivals.buy_parts(g, "walter", 1)
 	Rivals.buy_parts(g, "tainara", 1)
 	var paid := float(Rivals.of(g).stake.tainara.paid)
+	var offices: int = g.towns.size()
 	ok(Rivals.stops("baltazar") > int(g.day) and Rivals.stops("osvaldo") == 0, "everybody knows when they'll stop")
 	for y in range(751, 771):
 		g.day = VrakiDate.start_of(y)
@@ -193,7 +194,7 @@ func _buying() -> void:
 		for n: Dictionary in g.news:
 			if n.get("id", "") == "rival-pays-parts" and n.v.rival == "tainara" and int(n.d) == int(g.day):
 				ok(is_equal_approx(float(n.v.money), roundf(paid * 0.5)), "a part of somebody who stops is paid back, half of it")
-	ok(str(Rivals.of(g).gone.get("baltazar", {}).get("how", "")) == "bought" and Rivals.of(g).stake.is_empty(), "and whoever was yours leaves you the office")
+	ok(Rivals.of(g).stake.is_empty() and g.towns.size() == offices, "and nobody leaves you an office for nothing")
 	# Ruined, the quarters are worth nothing.
 	g = _house()
 	g.money = 1e9
