@@ -15,6 +15,8 @@
 //                  that the game shows (trades, traits, vices), once for all four
 //   adventurers.json  what is true about adventurers in every game (ranks, quests, notices), from vraki-atlas's
 //                  people/adventurers.json. Without that file there, nobody in the game asks for an adventurer's loan
+//   faces.vpfc.gz  the parts of the people's faces, from vraki-atlas's people/, unchanged, and faces-check.json: some
+//                  finished ones for game/tests/test_faces.gd. Without them nobody has a face
 //   backers.json   data/backers.json of this repository, unchanged
 //   towns/         each town's picture from above, for the map's closest zooms, from HusbandOutWorld's content/city-views/
 //                  (tools/town-views.ts works out where they lie; world.json's `views` says it)
@@ -162,8 +164,8 @@ function smaller(file: string, params: string[]): void {
 }
 smaller('map.webp', ['compress/mode=1', 'compress/lossy_quality=0.85']);
 
-// The faction history, then the people.
-const atlas = source(ATLAS, value('--atlas'), ['/drafts/factions.json', '/people/made/', '/people/adventurers.json']);
+// The faction history.
+const atlas = source(ATLAS, value('--atlas'), ['/drafts/factions.json', '/people/made/', '/people/adventurers.json', '/people/faces.vpfc.gz', '/people/faces-check.json']);
 /** The history's notes to us ("The heist is written; the year is approved.") aren't news anyone in Vraki would tell. */
 const spoken = (text: string): string => text.replace(/ [^.]*; the years? (?:is|are) approved\./g, '').replace(/ \(The notes [^)]*\)/g, '');
 const factions = JSON.parse(atlas.read('drafts/factions.json').toString('utf8')) as { factions: { id: string; name: string; color: string; ruling: string; about: string }[]; holds: Hold[]; events: FactionEvent[]; world: { year: number; text: string }[] };
@@ -196,8 +198,19 @@ fs.writeFileSync(path.join(OUT, 'people.json'), JSON.stringify(Object.fromEntrie
 for (const t of towns) if (t.pop && !housed.has(t.id)) console.warn(`::warning::${t.id} has nobody in vraki-atlas's people: its borrowers have no names.`);
 
 // What every game keeps to about adventurers.
-if (atlas.has('people/adventurers.json')) fs.writeFileSync(path.join(OUT, 'adventurers.json'), atlas.read('people/adventurers.json'));
+interface Famous { region: string; who: number; year: number; says: string; basis: string; face?: object }
+interface Adventurers { ranks: object[]; quests: object[]; notices: object[]; famous?: { made: Famous[] } }
+if (atlas.has('people/adventurers.json')) {
+  const { ranks, quests, notices, famous } = JSON.parse(atlas.read('people/adventurers.json').toString('utf8')) as Adventurers;
+  // Only the famous ones Deovandski approved, and only what the game reads. The ones of the lore aren't among the people:
+  // they do what the lore says, so they never borrow here.
+  const known = (famous?.made ?? []).filter((f) => f.basis !== 'proposed').map(({ region, who, year, says, face }) => ({ region, who, year, says, face }));
+  fs.writeFileSync(path.join(OUT, 'adventurers.json'), JSON.stringify({ ranks, quests, notices, famous: known }));
+}
 else console.warn("::warning::vraki-atlas has no people/adventurers.json yet: nobody asks for an adventurer's loan.");
+// Their faces.
+if (atlas.has('people/faces.vpfc.gz')) for (const file of ['faces.vpfc.gz', 'faces-check.json']) fs.writeFileSync(path.join(OUT, file), atlas.read(`people/${file}`));
+else console.warn('::warning::vraki-atlas has no people/faces.vpfc.gz yet: nobody has a face.');
 // Each town from above, for the map's closest zooms.
 const { towns: { most_borrowers: MOST } } = JSON.parse(fs.readFileSync(path.join(ROOT, 'game', 'data', 'economy.json'), 'utf8')) as { towns: { most_borrowers: number } };
 const views: Record<string, TownPicture> = {};
