@@ -9,9 +9,10 @@
 | **#HusbandOutWorld** (Deovandski's series) and its World Lore | The whole world: the map, Forway and its treaty, the factions, loan sharks and their terms, balls as money, the Vraki calendar | Every chapter |
 | **Deovandski's college game proposal** (CSCI 313) | A resource panel that ticks up beside an isometric city you watch grow | [01](01-research-analysis.md) |
 | **Realm Grinder** | Pick a side, then a faction that changes how you play. Deovandski: "a very similar game to kind of what I was thinking" | [02](02-design-direction.md), [04](04-faction-backers.md) |
-| **Civilization 5** | Halfway to it: strategy, a final year, several endings | [06](06-clock-endings-game-over.md) |
+| **Civilization 5** | Halfway to it: strategy, a final year, several endings. Graphs of the whole game, also at its end | [06](06-clock-endings-game-over.md), [23](23-stats-and-graphs.md) |
 | **Capitalism 2** | As much detail as you want, and stewards for the rest. Deovandski: "a very close game to what I want to make in terms of interactive, and depth" | [16](16-depth-and-stewards.md) |
 | **Dwarf Fortress** | A tangible effect on a world that is dynamic too: families who remember you, and a history to read back. *Proposed:* orders with conditions, and choosing what stops the clock | [16](16-depth-and-stewards.md) |
+| **Factorio** | A stats window: what came in beside what went out, the most first, over a span you pick. Deovandski named it and Civilization | [23](23-stats-and-graphs.md) |
 | **Sinoi the Fisherman** (Deovandski's other game in this world) | The loan shark rules, the name's pattern, and the form of this paper | [02](02-design-direction.md), [03](03-plan-and-roles.md) |
 | **FastTab** (Deovandski's own websites) | A closed panel with a title and a short summary, that opens when it's pressed. Deovandski: "history panels that are like fast tab" | [14](14-screens-and-art.md) |
 | **The Elder Scrolls V: Skyrim** | Save as often as you want, and a game over that is really over | [06](06-clock-endings-game-over.md) |

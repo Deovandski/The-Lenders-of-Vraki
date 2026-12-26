@@ -47,7 +47,8 @@ func show_line(values: Array, up_is_good := true, now: Variant = null, last: Var
 			from = float(old)
 			break
 	var by := ((float(last) if last != null else v) - from) / from if from > 0.0 else 0.0
-	_change.visible = absf(by) >= 0.01 and values.size() > 1 and _unit != "percent"
+	# From next to nothing to a fortune says nothing as a number.
+	_change.visible = absf(by) >= 0.01 and by < 1000.0 and values.size() > 1 and _unit != "percent"
 	_arrow.visible = _change.visible
 	if _change.visible:
 		var color := Ui.GOOD if (by > 0.0) == up_is_good else Ui.BAD

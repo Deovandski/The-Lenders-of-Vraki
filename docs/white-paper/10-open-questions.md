@@ -44,3 +44,8 @@ From the borrowers in the game:
 
 41. **Does a family's memory count for enough?** ([17](17-people-of-vraki.md)) A forgiven family misses the day 0.6 times as often, and one whose shop you took 1.5 times.
 42. **Should people's names be spelled by sound in the six other scripts?** ([15](15-technical-architecture.md)) They're in Latin letters in every language now. It would be about 4,000 first names and thousands of guild names, done once for every game.
+
+## Stats and graphs
+
+43. **Are the six pages the right ones?** ([23](23-stats-and-graphs.md)) Worth, Money, Loans, Towns, Anger and Family. Which graph is missing, and which one would you never look at?
+44. **Should the council show one graph by itself?** ([23](23-stats-and-graphs.md)) One picture and one sentence every five years, about what changed most. It isn't built.
