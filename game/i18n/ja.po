@@ -178,6 +178,9 @@ msgstr "はじめての貸付からはじめての執事まで、案内つきの
 msgid "A new office opens"
 msgstr "新しい貸付所が開く"
 
+msgid "A new price board hangs in every market, until {year}. Your steady goods and your clients who make them go by it from today."
+msgstr "どの市場にも新しい価格表が掲げられた。{year}年まで有効。あなたの安定品と、それを作る客は、今日からこれに従う。"
+
 msgid "A new vein"
 msgstr "新しい鉱脈"
 
@@ -840,8 +843,8 @@ msgstr "元が取れる順に買う"
 msgid "Buyers"
 msgstr "買い手"
 
-msgid "Buying a lot of it makes it dearer, and selling a lot makes it cheaper. That fades in a few months."
-msgstr "たくさん買えば高くなり、たくさん売れば安くなる。数か月で薄れる。"
+msgid "Buying a lot leaves less of it for everybody, and selling a lot leaves more. That fades in a few months."
+msgstr "たくさん買えばみなの分が減り、たくさん売れば増える。数か月で薄れる。"
 
 msgid "by 5 years"
 msgstr "5年ごと"
@@ -1331,6 +1334,9 @@ msgstr "エンドレスフォグの船が、同じ品を税抜きで売り始め
 msgid "Enemy"
 msgstr "敵"
 
+msgid "Enough"
+msgstr "足りる量"
+
 msgid "Even with every loan called back, there isn't enough for that. The name ends here."
 msgstr "すべての貸付を引き上げても、それには足りない。この名はここで終わる。"
 
@@ -1357,6 +1363,9 @@ msgstr "贈るたびに次が高くなる。跡継ぎが継ぐまで続く。"
 
 msgid "Every head"
 msgstr "歴代の当主"
+
+msgid "Every hundred years, at the gathering in Paulin, Forway hangs up new prices. This is how much this one changes."
+msgstr "百年ごとに、パウリンの集まりで、フォーウェイが新しい値段を掲げる。この品の値段はこれだけ変わる。"
 
 msgid "Every kind of decision, such as a town's terms or a late loan, is read by itself: the first gambit that fits wins, and the ones below it don't count. The colour of what it does shows the kind."
 msgstr "町の条件や遅れた貸付など、決めごとは種類ごとに別々に読まれる。最初に当てはまったガンビットが勝ち、その下は数えない。することの色が種類を表す。"
@@ -1421,6 +1430,9 @@ msgstr "貸付所のある村ひとつにつき、すべての貸付がこれだ
 msgid "Everybody has a price. Buy a rival a quarter at a time, and each quarter brings you its share every month. With all four, they work for you."
 msgstr "だれにでも値段がある。商売敵を四分の一ずつ買えば、そのひとつひとつが毎月の分け前をくれる。四つすべてで、あなたのために働く。"
 
+msgid "Everybody knows that it gets dearer at the gathering, so they're stocking up."
+msgstr "集まりで高くなると誰もが知っているので、買いだめしている。"
+
 msgid "Everybody said {rival} would be gone by now. Everybody hadn't seen who pays their bills."
 msgstr "{rival}はもういないはずだと、だれもが言っていた。だれが勘定を払っているか、だれも見ていなかった。"
 
@@ -1444,6 +1456,9 @@ msgstr "札が表すもののすべて。押すと説明が読める。"
 
 msgid "Everything costs one pearl more than last year, and everyone has decided it's the lenders."
 msgstr "何もかもが去年より1パール高く、みんな金貸しのせいだと決めつけている。"
+
+msgid "Everything else has a price that moves. There is more to win there, and more to lose."
+msgstr "ほかの品はどれも値段が動く。もうけも大きいが、損も大きい。"
 
 msgid "Everything she says is true. Read it again."
 msgstr "言うことはすべて本当。もう一度読むこと。"
@@ -1670,6 +1685,9 @@ msgstr "いとこ四十人、質問はひとりひとつ"
 msgid "Forway"
 msgstr "フォーウェイ"
 
+msgid "Forway adds"
+msgstr "フォーウェイの上乗せ"
+
 msgid "Forway agrees to pay Cruro directly, and the tribes argue about the money until the toll falls apart."
 msgstr "フォーウェイがクルロに直接払うと決め、部族たちは金のことでもめ続け、通行料は立ち消えになる。"
 
@@ -1733,8 +1751,14 @@ msgstr "フォーウェイは五年のあいだ優位を認める。最後の年
 msgid "Forway has called in more than the house has. At the council, pay what there is."
 msgstr "フォーウェイの取り立ては、家の持ち金より多い。評議会で、あるだけ払おう。"
 
+msgid "Forway holds the price. Sell when the shelves are empty."
+msgstr "値段はフォーウェイが保つ。棚が空のときに売ろう。"
+
 msgid "Forway is paid"
 msgstr "フォーウェイに払う"
+
+msgid "Forway keeps the prices of everyday food on a board. They stay for a hundred years, and in a bad year there is less on the shelves instead. Fill your barns while there is plenty. When it runs short, Forway pays you more than the price to bring it back."
+msgstr "フォーウェイは毎日の食べ物の値段を価格表に掲げている。値段は百年変わらず、悪い年には代わりに棚の品が減る。たっぷりあるうちに倉を満たそう。足りなくなると、品を戻す者にフォーウェイが値段より多く払う。"
 
 msgid "Forway lets them make it for all of Vraki."
 msgstr "フォーウェイが、ヴラキじゅうの分を作らせている。"
@@ -2481,6 +2505,9 @@ msgstr "あなたのすることに人々がどれだけ腹を立てるか。"
 msgid "How much more, or less, you earn while the game is closed."
 msgstr "ゲームを閉じている間の稼ぎが、どれだけ増えるか減るか。"
 
+msgid "How much of it there is, of what people need. At 100% there is enough for everybody."
+msgstr "人々に必要な量に対して、どれだけあるか。100%なら全員に行きわたる。"
+
 msgid "How much of the money the heir gets."
 msgstr "跡継ぎが受け取る金の割合。"
 
@@ -2498,6 +2525,9 @@ msgstr "フォーウェイとそれぞれの宮廷で、家の発言力がどれ
 
 msgid "How much the town trusts you, from fair loans. The more it does, the more people borrow."
 msgstr "町があなたをどれだけ信用しているか。良心的な貸付で増える。厚いほど借り手が増える。"
+
+msgid "How much there was at the end of every month, of what people need. Forway pays more for it under {low}."
+msgstr "毎月の終わりにどれだけあったかを、人々に必要な量と比べたもの。{low}を下回ると、フォーウェイが高く払う。"
 
 msgid "How much weaker it makes them. The same joke twice in ten years works half as well."
 msgstr "どれだけ弱らせるか。十年のうちに同じ冗談を二度やると、効き目は半分。"
@@ -2517,11 +2547,11 @@ msgstr "今年の勢い、3が最高。勢いがあるほど、多くの町で�
 msgid "How the bill works"
 msgstr "請求のしくみ"
 
-msgid "How the other regions do. Where people have money, they buy more, and the price goes up."
-msgstr "ほかの地域の暮らし向き。金があるところでは多く買われ、値段が上がる。"
+msgid "How the other regions do. Where people have money, they buy more, and less of it is left."
+msgstr "ほかの地域の暮らし向き。金があるところでは多く買われ、残りが少なくなる。"
 
-msgid "How the regions that make it do. Calm people without debt make more of it, and the price goes down."
-msgstr "作っている地域の暮らし向き。穏やかで借金のない人々は多く作り、値段が下がる。"
+msgid "How the regions that make it do. Calm people without debt make more of it."
+msgstr "作っている地域の暮らし向き。穏やかで借金のない人々は多く作る。"
 
 msgid "How they get on with the others"
 msgstr "ほかの人との仲"
@@ -2807,6 +2837,9 @@ msgstr "ただだから。"
 
 msgid "It's in their nature. It bends their mood, and what they do about it."
 msgstr "これは性分。機嫌と、機嫌に任せてすることを左右する。"
+
+msgid "It's on Forway's price board. It costs the same in a good year and in a bad one, until the next board."
+msgstr "フォーウェイの価格表に載っている。よい年も悪い年も、次の価格表まで同じ値段。"
 
 msgid "Jaciara"
 msgstr "ジャシアラ"
@@ -3469,6 +3502,9 @@ msgstr "上へ移す"
 msgid "Move over. No, more. There. Now we can talk."
 msgstr "どいとくれ。いや、もっと。そこだ。さあ、話ができる。"
 
+msgid "Moving prices"
+msgstr "変動価格"
+
 msgid "My grandmother warned me about your family. She had notes."
 msgstr "祖母があなたの家には気をつけろと言っていた。覚え書きもあったわ。"
 
@@ -3526,6 +3562,9 @@ msgstr "完全にはなびかない。信用を得るのは難しい。"
 msgid "Never signs"
 msgstr "署名しない"
 
+msgid "New board soon"
+msgstr "もうすぐ新しい価格表"
+
 msgid "New debt"
 msgstr "新たな借金"
 
@@ -3549,6 +3588,9 @@ msgstr "新しい町へ"
 
 msgid "Next bill"
 msgstr "次の請求"
+
+msgid "Next board"
+msgstr "次の価格表"
 
 msgid "Next council"
 msgstr "次の評議会"
@@ -4369,8 +4411,8 @@ msgstr "値段"
 msgid "Price under"
 msgstr "値段が次より安い"
 
-msgid "Prices move once a month: by the seasons, by how the towns do, by robbers on the roads, by what you do yourself, and by chance. Every good says why."
-msgstr "値段は月に一度動く。季節、町の暮らし向き、道の盗賊、あなた自身のすること、そして運で。どの品にも理由が書いてある。"
+msgid "Prices and shelves move once a month: by the seasons, by how the towns do, by robbers on the roads, by what you do yourself, and by chance. Every good says why."
+msgstr "値段と棚は月に一度動く。季節、町の暮らし向き、道の盗賊、あなた自身のすること、そして運で。どの品にも理由が書いてある。"
 
 msgid "Privacy policy"
 msgstr "プライバシーポリシー"
@@ -4677,6 +4719,9 @@ msgstr "塩職人"
 msgid "Saltwater"
 msgstr "ソルトウォーター"
 
+msgid "Same price"
+msgstr "値段は同じ"
+
 msgid "Same side"
 msgstr "同じ側"
 
@@ -4812,6 +4857,12 @@ msgstr "フォーウェイに贈り物をする。すべての地域が落ち着
 msgid "Send help"
 msgstr "手助けを送る"
 
+msgid "Send it elsewhere"
+msgstr "よそへ送る"
+
+msgid "Send more of it here"
+msgstr "ここへもっと送る"
+
 msgid "Send the battalion home"
 msgstr "大隊を帰らせる"
 
@@ -4907,6 +4958,15 @@ msgstr "どっちが勝ったか、言いふらした"
 
 msgid "She writes his contracts"
 msgstr "契約書を代わりに書いている"
+
+msgid "Shelves"
+msgstr "棚"
+
+msgid "Shelves over"
+msgstr "棚が次より多い"
+
+msgid "Shelves under"
+msgstr "棚が次より少ない"
 
 msgid "Shizue"
 msgstr "シズエ"
@@ -5008,6 +5068,9 @@ msgstr "あなたのかわりに貸し、取り立て、遅れた貸付を追う
 msgid "Somebody important says something about it, and for a year people pay more for it, or less."
 msgstr "偉い人がこの品のことを何か言い、一年のあいだ、人々は高く、または安く払う。"
 
+msgid "Somebody important sends it here for a year, or somewhere else. The price stays, but the shelves fill or empty. People get angry with whoever empties them."
+msgstr "偉い人が一年のあいだ、この品をここへ、またはよそへ送る。値段は変わらないが、棚は埋まるか空になる。人々は棚を空にした者に怒る。"
+
 msgid "Somebody is looking"
 msgstr "捜索中"
 
@@ -5067,6 +5130,15 @@ msgstr "関わらない"
 
 msgid "Stays with you, and trust grows easily."
 msgstr "そばにいてくれて、信用も育ちやすい。"
+
+msgid "Steady"
+msgstr "安定"
+
+msgid "Steady price"
+msgstr "安定価格"
+
+msgid "Steady prices"
+msgstr "安定価格"
 
 msgid "Steward"
 msgstr "執事"
@@ -5464,8 +5536,8 @@ msgstr "一味は今や三世代。もう理由を言わなくなった親分ひ
 msgid "The good costs this much less than its usual price, or even less than that."
 msgstr "品がいつもの値段よりこれだけ安い、またはもっと安い。"
 
-msgid "The good costs this much more than its usual price, or even more than that."
-msgstr "品がいつもの値段よりこれだけ高い、またはもっと高い。"
+msgid "The good costs this much more than its usual price, or even more than that. A steady price stays, so there it's what Forway pays on top."
+msgstr "品がいつもの値段よりこれだけ高い、またはもっと高い。安定価格は動かないので、その場合はフォーウェイの上乗せで見る。"
 
 msgid "The guild's book"
 msgstr "ギルドの帳簿"
@@ -5640,6 +5712,9 @@ msgstr "また印刷機が詰まった"
 
 msgid "The price at the end of every month, against the usual one. The most the Prosperity Treaty allows is {most}."
 msgstr "毎月の終わりの値段を、いつもの値段と比べたもの。繁栄条約が許す上限は{most}。"
+
+msgid "The price goes up and down. Sell when it's dear."
+msgstr "値段は上がり下がりする。高いときに売ろう。"
 
 msgid "The price of everything"
 msgstr "何もかもの値段"
@@ -5871,6 +5946,18 @@ msgstr "往復"
 
 msgid "There is an office of yours in every region, and a clean page with your name on it in every embassy. Everyone owes you something. Nobody has noticed that it's everyone."
 msgstr "どの地域にもあなたの貸付所があり、どの大使館にもあなたの名が載ったきれいなページがある。だれもがあなたに借りがある。それが本当に全員だとは、誰も気づいていない。"
+
+msgid "There is less of it than this share of what people need. Only for goods with a steady price."
+msgstr "人々に必要な量の、この割合より少ない。安定価格の品だけ。"
+
+msgid "There is more of it than this share of what people need. Only for goods with a steady price."
+msgstr "人々に必要な量の、この割合より多くある。安定価格の品だけ。"
+
+msgid "There is too little of it. The price stays, and Forway pays this much on top, out of tax money, to whoever brings some."
+msgstr "品が足りない。値段は変わらず、持ってきた者にはフォーウェイが税金からこれだけ上乗せして払う。"
+
+msgid "There isn't enough of it for everybody, so nobody may put it in their barns today."
+msgstr "全員に行きわたる量がないので、今日は誰も倉に入れられない。"
 
 msgid "There isn't enough. Forway will call in the rest, and take nine tenths of what you earn until it's paid."
 msgstr "金が足りない。フォーウェイは残りを取り立て、返し終えるまで稼ぎの十分の九を取る。"
@@ -6235,8 +6322,8 @@ msgstr "トナメ"
 msgid "Too angry"
 msgstr "怒りすぎている"
 
-msgid "Too little grew this year. What there is goes to whoever pays most."
-msgstr "今年は育ちが悪かった。あるものは、いちばん多く払う者のところへ行く。"
+msgid "Too little grew this year. There isn't enough of it for everybody."
+msgstr "今年は育ちが悪かった。全員に行きわたる量はない。"
 
 msgid "Took the last tower of the Sand Toll back, and lit its fire again."
 msgstr "サンドトールの最後の塔を取り戻し、その火をまた灯した。"
@@ -6690,6 +6777,9 @@ msgstr "いつ？"
 
 msgid "Where all the reasons push the price. It gets there bit by bit, and chance has a say every month."
 msgstr "すべての理由が値段を押していく先。少しずつ近づき、毎月、運も口をはさむ。"
+
+msgid "Where all the reasons push the shelves. They get there bit by bit, and chance has a say every month."
+msgstr "すべての理由が棚を向かわせる先。棚は少しずつそこへ近づき、毎月、運も口を出す。"
 
 msgid "Where it goes"
 msgstr "金の行き先"

@@ -178,6 +178,9 @@ msgstr "一个带指引的新家族，从第一笔贷款到第一个管家。"
 msgid "A new office opens"
 msgstr "新的放贷所开张"
 
+msgid "A new price board hangs in every market, until {year}. Your steady goods and your clients who make them go by it from today."
+msgstr "每个市场都挂出了新的价目牌，用到 {year} 年。从今天起，你的稳定货物和制作它们的客户都按它来。"
+
 msgid "A new vein"
 msgstr "新矿脉"
 
@@ -834,8 +837,8 @@ msgstr "先买回本最快的"
 msgid "Buyers"
 msgstr "买家"
 
-msgid "Buying a lot of it makes it dearer, and selling a lot makes it cheaper. That fades in a few months."
-msgstr "买得多会让它变贵，卖得多会让它变便宜。几个月后就会淡去。"
+msgid "Buying a lot leaves less of it for everybody, and selling a lot leaves more. That fades in a few months."
+msgstr "买得多，留给大家的就少；卖得多，留下的就多。几个月后就会淡去。"
 
 msgid "by 5 years"
 msgstr "按 5 年"
@@ -1325,6 +1328,9 @@ msgstr "恩德莱斯福格的船开始卖同样的货，不带税。"
 msgid "Enemy"
 msgstr "敌人"
 
+msgid "Enough"
+msgstr "足够"
+
 msgid "Even with every loan called back, there isn't enough for that. The name ends here."
 msgstr "就算收回每一笔贷款，也不够做这件事。这个名字到此为止。"
 
@@ -1351,6 +1357,9 @@ msgstr "每送一份礼，下一份就更贵，直到继承人接手。"
 
 msgid "Every head"
 msgstr "每一位当家"
+
+msgid "Every hundred years, at the gathering in Paulin, Forway hangs up new prices. This is how much this one changes."
+msgstr "每过一百年，在保林月的集会上，福威会挂出新的价格。这是这个价格的变动幅度。"
 
 msgid "Every kind of decision, such as a town's terms or a late loan, is read by itself: the first gambit that fits wins, and the ones below it don't count. The colour of what it does shows the kind."
 msgstr "每一类决定，比如一个城镇的条件或一笔逾期贷款，都单独来读：第一条符合的战策算数，下面的不算。它所做之事的颜色表示类别。"
@@ -1415,6 +1424,9 @@ msgstr "每个有你放贷所的村庄，都让你所有的贷款大这么多。
 msgid "Everybody has a price. Buy a rival a quarter at a time, and each quarter brings you its share every month. With all four, they work for you."
 msgstr "人人都有个价。一次买下对手的四分之一，每一份每个月都把它那一份带给你。四份都有了，他们就为你干活。"
 
+msgid "Everybody knows that it gets dearer at the gathering, so they're stocking up."
+msgstr "大家都知道它在集会上会涨价，所以都在囤货。"
+
 msgid "Everybody said {rival} would be gone by now. Everybody hadn't seen who pays their bills."
 msgstr "人人都说{rival}这时候早该没了。人人都没看到是谁在替他们付账。"
 
@@ -1438,6 +1450,9 @@ msgstr "标签能表示的一切。点一个就能读到它的意思。"
 
 msgid "Everything costs one pearl more than last year, and everyone has decided it's the lenders."
 msgstr "样样东西都比去年贵一个珀尔，大家一致认定是放贷人的错。"
+
+msgid "Everything else has a price that moves. There is more to win there, and more to lose."
+msgstr "其他一切的价格都会变动。那里能赚得更多，也能亏得更多。"
 
 msgid "Everything she says is true. Read it again."
 msgstr "她说的每句话都是真的。再读一遍。"
@@ -1649,6 +1664,9 @@ msgstr "四十个表亲，每人一个问题"
 msgid "Forway"
 msgstr "福威"
 
+msgid "Forway adds"
+msgstr "福威补贴"
+
 msgid "Forway agrees to pay Cruro directly, and the tribes argue about the money until the toll falls apart."
 msgstr "福威同意直接付钱给克鲁罗，各部落为钱争吵，直到过路费散了架。"
 
@@ -1712,8 +1730,14 @@ msgstr "福威授予优势，为期五年。最后一年里，你可以用影响
 msgid "Forway has called in more than the house has. At the council, pay what there is."
 msgstr "福威追讨的比家族拥有的还多。在议会上，有多少付多少。"
 
+msgid "Forway holds the price. Sell when the shelves are empty."
+msgstr "福威稳住价格。货架空了就卖。"
+
 msgid "Forway is paid"
 msgstr "付钱给福威"
+
+msgid "Forway keeps the prices of everyday food on a board. They stay for a hundred years, and in a bad year there is less on the shelves instead. Fill your barns while there is plenty. When it runs short, Forway pays you more than the price to bring it back."
+msgstr "福威把日常食物的价格写在一块牌子上。价格一百年不变，年景不好时，变少的是货架上的货。趁货多时装满你的谷仓。等到缺货时，福威会付给你高于价格的钱，让你把它运回来。"
 
 msgid "Forway lets them make it for all of Vraki."
 msgstr "福威让他们为整个弗拉基生产它。"
@@ -2454,6 +2478,9 @@ msgstr "你做的事让人多生气，或少生气，多少。"
 msgid "How much more, or less, you earn while the game is closed."
 msgstr "游戏关着的时候，你多赚或少赚多少。"
 
+msgid "How much of it there is, of what people need. At 100% there is enough for everybody."
+msgstr "它有多少，与人们所需相比。到 100% 就够所有人用。"
+
 msgid "How much of the money the heir gets."
 msgstr "有多少钱传给继承人。"
 
@@ -2471,6 +2498,9 @@ msgstr "家族在福威和每个宫廷里有多大的话语权，从 0 到 100�
 
 msgid "How much the town trusts you, from fair loans. The more it does, the more people borrow."
 msgstr "城镇有多信任你，来自公道的贷款。越信任，借钱的人越多。"
+
+msgid "How much there was at the end of every month, of what people need. Forway pays more for it under {low}."
+msgstr "每个月底有多少，与人们所需相比。低于 {low} 时，福威会为它多付钱。"
 
 msgid "How much weaker it makes them. The same joke twice in ten years works half as well."
 msgstr "这会让他们弱多少。同一个玩笑十年里用两次，效果减半。"
@@ -2490,11 +2520,11 @@ msgstr "他们今年有多强，满分 3。越强，放贷的城镇就越多。"
 msgid "How the bill works"
 msgstr "账单怎么运作"
 
-msgid "How the other regions do. Where people have money, they buy more, and the price goes up."
-msgstr "其他地区过得怎么样。人们有钱的地方就买得多，价格就上涨。"
+msgid "How the other regions do. Where people have money, they buy more, and less of it is left."
+msgstr "其他地区过得怎么样。人们有钱的地方就买得多，剩下的就更少。"
 
-msgid "How the regions that make it do. Calm people without debt make more of it, and the price goes down."
-msgstr "出产它的地区过得怎么样。平静又没有债的人做得更多，价格就下降。"
+msgid "How the regions that make it do. Calm people without debt make more of it."
+msgstr "出产它的地区过得怎么样。平静又没有债的人做得更多。"
 
 msgid "How they get on with the others"
 msgstr "他们和其他人的关系"
@@ -2780,6 +2810,9 @@ msgstr "反正免费。"
 
 msgid "It's in their nature. It bends their mood, and what they do about it."
 msgstr "这是他们的天性。它会左右他们的心情，以及他们拿心情做什么。"
+
+msgid "It's on Forway's price board. It costs the same in a good year and in a bad one, until the next board."
+msgstr "它在福威的价目牌上。不管年景好坏，价格都一样，直到下一块价目牌。"
 
 msgid "Jaciara"
 msgstr "雅西亚拉"
@@ -3433,6 +3466,9 @@ msgstr "往上移"
 msgid "Move over. No, more. There. Now we can talk."
 msgstr "往旁边挪挪。不，再挪点。好。现在可以谈了。"
 
+msgid "Moving prices"
+msgstr "动态价格"
+
 msgid "My grandmother warned me about your family. She had notes."
 msgstr "我祖母警告过我提防你们家。她还做了笔记。"
 
@@ -3490,6 +3526,9 @@ msgstr "从不完全站在你这边。信任很难赢得。"
 msgid "Never signs"
 msgstr "从不签字"
 
+msgid "New board soon"
+msgstr "新价目牌将至"
+
 msgid "New debt"
 msgstr "新债"
 
@@ -3510,6 +3549,9 @@ msgstr "新的城镇"
 
 msgid "Next bill"
 msgstr "下次账单"
+
+msgid "Next board"
+msgstr "下一块价目牌"
 
 msgid "Next council"
 msgstr "下次议会"
@@ -4324,8 +4366,8 @@ msgstr "价格"
 msgid "Price under"
 msgstr "价钱低于"
 
-msgid "Prices move once a month: by the seasons, by how the towns do, by robbers on the roads, by what you do yourself, and by chance. Every good says why."
-msgstr "价格每月变动一次：看季节，看城镇过得怎样，看路上的强盗，看你自己做了什么，也看运气。每种货物都会说明原因。"
+msgid "Prices and shelves move once a month: by the seasons, by how the towns do, by robbers on the roads, by what you do yourself, and by chance. Every good says why."
+msgstr "价格和货架每月变动一次：看季节，看城镇过得怎样，看路上的强盗，看你自己做了什么，也看运气。每种货物都会说明原因。"
 
 msgid "Privacy policy"
 msgstr "隐私政策"
@@ -4626,6 +4668,9 @@ msgstr "鲁珀特"
 msgid "Salt maker"
 msgstr "制盐工"
 
+msgid "Same price"
+msgstr "价格不变"
+
 msgid "Same side"
 msgstr "同一边"
 
@@ -4758,6 +4803,12 @@ msgstr "给福威送一份礼。它让每个地区都平静下来，而且在下
 msgid "Send help"
 msgstr "送去帮助"
 
+msgid "Send it elsewhere"
+msgstr "送到别处"
+
+msgid "Send more of it here"
+msgstr "多送些过来"
+
 msgid "Send the battalion home"
 msgstr "送营队回家"
 
@@ -4853,6 +4904,15 @@ msgstr "她到处说是谁赢了"
 
 msgid "She writes his contracts"
 msgstr "她替他写合同"
+
+msgid "Shelves"
+msgstr "货架"
+
+msgid "Shelves over"
+msgstr "货架高于"
+
+msgid "Shelves under"
+msgstr "货架低于"
 
 msgid "Shizue"
 msgstr "希祖埃"
@@ -4954,6 +5014,9 @@ msgstr "一个镇上的人，替你放贷、收钱、追逾期贷款。攒钱吧
 msgid "Somebody important says something about it, and for a year people pay more for it, or less."
 msgstr "某个大人物说了几句关于它的话，一年之内人们会为它多付钱，或少付钱。"
 
+msgid "Somebody important sends it here for a year, or somewhere else. The price stays, but the shelves fill or empty. People get angry with whoever empties them."
+msgstr "某个大人物在一年之内把它送到这里，或送到别处。价格不变，但货架会变满或变空。谁把货架弄空，人们就对谁有怨气。"
+
 msgid "Somebody is looking"
 msgstr "有人在找"
 
@@ -5013,6 +5076,15 @@ msgstr "别掺和"
 
 msgid "Stays with you, and trust grows easily."
 msgstr "会留在你身边，信任也容易增长。"
+
+msgid "Steady"
+msgstr "稳定"
+
+msgid "Steady price"
+msgstr "稳定价格"
+
+msgid "Steady prices"
+msgstr "稳定价格"
 
 msgid "Steward"
 msgstr "管家"
@@ -5410,8 +5482,8 @@ msgstr "这帮人如今是三代人，为同一个老大干活，而他已不再
 msgid "The good costs this much less than its usual price, or even less than that."
 msgstr "这种货物比平常的价格低这么多，或更低。"
 
-msgid "The good costs this much more than its usual price, or even more than that."
-msgstr "这种货物比平常的价格高这么多，或更高。"
+msgid "The good costs this much more than its usual price, or even more than that. A steady price stays, so there it's what Forway pays on top."
+msgstr "这种货物比平常的价格高这么多，或更高。稳定价格不变，所以那里看的是福威额外付的钱。"
 
 msgid "The guild's book"
 msgstr "公会的账"
@@ -5586,6 +5658,9 @@ msgstr "印刷机又卡住了"
 
 msgid "The price at the end of every month, against the usual one. The most the Prosperity Treaty allows is {most}."
 msgstr "每个月底的价格，和平常的价格相比。《繁荣条约》允许的最高价是 {most}。"
+
+msgid "The price goes up and down. Sell when it's dear."
+msgstr "价格有涨有跌。贵的时候卖。"
 
 msgid "The price of everything"
 msgstr "样样都涨价"
@@ -5817,6 +5892,18 @@ msgstr "一去一回"
 
 msgid "There is an office of yours in every region, and a clean page with your name on it in every embassy. Everyone owes you something. Nobody has noticed that it's everyone."
 msgstr "每个地区都有你的放贷所，每座大使馆里都有一页写着你名字的干净记录。人人都欠你点什么。没人注意到，那是所有人。"
+
+msgid "There is less of it than this share of what people need. Only for goods with a steady price."
+msgstr "它的数量少于人们所需的这个比例。只用于稳定价格的货物。"
+
+msgid "There is more of it than this share of what people need. Only for goods with a steady price."
+msgstr "它的数量多于人们所需的这个比例。只用于稳定价格的货物。"
+
+msgid "There is too little of it. The price stays, and Forway pays this much on top, out of tax money, to whoever brings some."
+msgstr "它太少了。价格不变，谁运来一些，福威就用税款额外付给谁这么多。"
+
+msgid "There isn't enough of it for everybody, so nobody may put it in their barns today."
+msgstr "它不够所有人用，所以今天谁也不能把它放进谷仓。"
 
 msgid "There isn't enough. Forway will call in the rest, and take nine tenths of what you earn until it's paid."
 msgstr "钱不够。福威会催收剩下的部分，并在还清之前拿走你收入的十分之九。"
@@ -6154,8 +6241,8 @@ msgstr "托勒里德梅的新农场挤进了树林。一个公会成立了，专
 msgid "Too angry"
 msgstr "太生气了"
 
-msgid "Too little grew this year. What there is goes to whoever pays most."
-msgstr "今年长得太少。剩下的都归出价最高的人。"
+msgid "Too little grew this year. There isn't enough of it for everybody."
+msgstr "今年长得太少，不够所有人用。"
 
 msgid "Took the last tower of the Sand Toll back, and lit its fire again."
 msgstr "夺回了桑德托尔的最后一座塔，重新点燃了塔火。"
@@ -6600,6 +6687,9 @@ msgstr "什么时候？"
 
 msgid "Where all the reasons push the price. It gets there bit by bit, and chance has a say every month."
 msgstr "所有原因把价格推向的地方。它一点一点地靠近，而每个月运气也要插一手。"
+
+msgid "Where all the reasons push the shelves. They get there bit by bit, and chance has a say every month."
+msgstr "所有原因把货架推向哪里。货架会一点一点地到那里，每个月运气也会插一手。"
 
 msgid "Where it goes"
 msgstr "钱去哪儿了"

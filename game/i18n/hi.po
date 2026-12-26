@@ -178,6 +178,9 @@ msgstr "गाइड के साथ एक नया घराना, पह�
 msgid "A new office opens"
 msgstr "एक नया दफ़्तर खुलता है"
 
+msgid "A new price board hangs in every market, until {year}. Your steady goods and your clients who make them go by it from today."
+msgstr "हर बाज़ार में नई भाव-सूची टँगी है, {year} तक। आपका स्थिर दाम वाला माल और उसे बनाने वाले आपके ग्राहक आज से इसी पर चलेंगे।"
+
 msgid "A new vein"
 msgstr "एक नई नस"
 
@@ -830,8 +833,8 @@ msgstr "जो जल्दी वसूल हो, ख़रीदें"
 msgid "Buyers"
 msgstr "ख़रीदार"
 
-msgid "Buying a lot of it makes it dearer, and selling a lot makes it cheaper. That fades in a few months."
-msgstr "बहुत ख़रीदने से यह महँगा होता है, और बहुत बेचने से सस्ता। कुछ महीनों में यह असर मिट जाता है।"
+msgid "Buying a lot leaves less of it for everybody, and selling a lot leaves more. That fades in a few months."
+msgstr "बहुत ख़रीदने से सबके लिए कम बचता है, और बहुत बेचने से ज़्यादा। कुछ महीनों में यह असर मिट जाता है।"
 
 msgid "by 5 years"
 msgstr "5 साल में"
@@ -1323,6 +1326,9 @@ msgstr "एंडलेसफ़ॉग की नावें वही सा�
 msgid "Enemy"
 msgstr "दुश्मन"
 
+msgid "Enough"
+msgstr "काफ़ी"
+
 msgid "Even with every loan called back, there isn't enough for that. The name ends here."
 msgstr "हर क़र्ज़ वापस बुला लें, तब भी इसके लिए पैसा काफ़ी नहीं। नाम यहीं ख़त्म होता है।"
 
@@ -1349,6 +1355,9 @@ msgstr "हर तोहफ़ा अगले को महँगा करत�
 
 msgid "Every head"
 msgstr "हर मुखिया"
+
+msgid "Every hundred years, at the gathering in Paulin, Forway hangs up new prices. This is how much this one changes."
+msgstr "हर सौ साल में, पॉलिन की सभा में, फ़ॉरवे नए दाम टाँगता है। यह दाम इतना बदलेगा।"
 
 msgid "Every kind of decision, such as a town's terms or a late loan, is read by itself: the first gambit that fits wins, and the ones below it don't count. The colour of what it does shows the kind."
 msgstr "हर तरह का फ़ैसला, जैसे क़स्बे की शर्तें या देर वाला क़र्ज़, अलग से पढ़ा जाता है: जो गैम्बिट सबसे पहले लागू हो वही जीतता है, और उसके नीचे वाले नहीं गिने जाते। वह जो करता है, उसका रंग उसकी क़िस्म बताता है।"
@@ -1413,6 +1422,9 @@ msgstr "जिस भी गाँव में आपका दफ़्तर 
 msgid "Everybody has a price. Buy a rival a quarter at a time, and each quarter brings you its share every month. With all four, they work for you."
 msgstr "हर किसी का दाम होता है। प्रतिद्वंद्वी को एक-एक चौथाई ख़रीदें, और हर चौथाई हर महीने अपना हिस्सा लाती है। चारों हों, तो वे आपके लिए काम करते हैं।"
 
+msgid "Everybody knows that it gets dearer at the gathering, so they're stocking up."
+msgstr "सब जानते हैं कि सभा में यह महँगा हो जाएगा, इसलिए वे जमा कर रहे हैं।"
+
 msgid "Everybody said {rival} would be gone by now. Everybody hadn't seen who pays their bills."
 msgstr "सब कहते थे कि {rival} अब तक जा चुके होंगे। सबने यह नहीं देखा था कि उनके बिल कौन भरता है।"
 
@@ -1436,6 +1448,9 @@ msgstr "एक बिल्ले का जो भी मतलब हो स�
 
 msgid "Everything costs one pearl more than last year, and everyone has decided it's the lenders."
 msgstr "हर चीज़ पिछले साल से एक पर्ल महँगी है, और सबने तय कर लिया है कि वजह साहूकार हैं।"
+
+msgid "Everything else has a price that moves. There is more to win there, and more to lose."
+msgstr "बाक़ी हर चीज़ का दाम बदलता रहता है। वहाँ पाने को ज़्यादा है, और खोने को भी।"
 
 msgid "Everything she says is true. Read it again."
 msgstr "वह जो भी कहती है, सच है। दोबारा पढ़िए।"
@@ -1647,6 +1662,9 @@ msgstr "चालीस चचेरे भाई, हर एक का एक �
 msgid "Forway"
 msgstr "फ़ॉरवे"
 
+msgid "Forway adds"
+msgstr "फ़ॉरवे जोड़ता है"
+
 msgid "Forway agrees to pay Cruro directly, and the tribes argue about the money until the toll falls apart."
 msgstr "फ़ॉरवे क्रूरो को सीधे पैसे देने को राज़ी होता है, और क़बीले पैसे पर तब तक झगड़ते हैं जब तक चुंगी बिखर नहीं जाती।"
 
@@ -1710,8 +1728,14 @@ msgstr "फ़ॉरवे पाँच साल के लिए बढ़त 
 msgid "Forway has called in more than the house has. At the council, pay what there is."
 msgstr "फ़ॉरवे ने घराने के पास जितना है उससे ज़्यादा माँगा है। परिषद में, जितना है उतना चुकाएँ।"
 
+msgid "Forway holds the price. Sell when the shelves are empty."
+msgstr "दाम फ़ॉरवे थामे रखता है। जब शेल्फ़ें ख़ाली हों, तब बेचें।"
+
 msgid "Forway is paid"
 msgstr "फ़ॉरवे को चुकाया जाता है"
+
+msgid "Forway keeps the prices of everyday food on a board. They stay for a hundred years, and in a bad year there is less on the shelves instead. Fill your barns while there is plenty. When it runs short, Forway pays you more than the price to bring it back."
+msgstr "फ़ॉरवे रोज़ के खाने के दाम एक भाव-सूची में लिखे रखता है। वे सौ साल तक वही रहते हैं, और बुरे साल में उसके बदले शेल्फ़ों पर माल कम हो जाता है। जब तक भरपूर है, अपने खलिहान भर लें। जब कमी पड़ती है, तो इसे वापस लाने के लिए फ़ॉरवे आपको दाम से ज़्यादा देता है।"
 
 msgid "Forway lets them make it for all of Vraki."
 msgstr "फ़ॉरवे उन्हें पूरे व्राकी के लिए बनाने देता है।"
@@ -2453,6 +2477,9 @@ msgstr "आपके काम लोगों को कितना ज़्�
 msgid "How much more, or less, you earn while the game is closed."
 msgstr "खेल बंद रहने पर आप कितना ज़्यादा, या कम, कमाते हैं।"
 
+msgid "How much of it there is, of what people need. At 100% there is enough for everybody."
+msgstr "लोगों की ज़रूरत के मुक़ाबले यह कितना है। 100% पर सबके लिए काफ़ी है।"
+
 msgid "How much of the money the heir gets."
 msgstr "वारिस को कितना पैसा मिलता है।"
 
@@ -2470,6 +2497,9 @@ msgstr "फ़ॉरवे के पास और हर दरबार मे
 
 msgid "How much the town trusts you, from fair loans. The more it does, the more people borrow."
 msgstr "नेक क़र्ज़ों से क़स्बे को आप पर कितना भरोसा है। जितना ज़्यादा, उतने ज़्यादा क़र्ज़दार।"
+
+msgid "How much there was at the end of every month, of what people need. Forway pays more for it under {low}."
+msgstr "हर महीने के अंत में लोगों की ज़रूरत के मुक़ाबले यह कितना था। {low} से कम होने पर फ़ॉरवे इसका ज़्यादा दाम देता है।"
 
 msgid "How much weaker it makes them. The same joke twice in ten years works half as well."
 msgstr "इससे वे कितने कमज़ोर होते हैं। दस साल में वही मज़ाक़ दो बार करें, तो असर आधा।"
@@ -2489,11 +2519,11 @@ msgstr "इस साल वे कितने मज़बूत हैं, 3 
 msgid "How the bill works"
 msgstr "बिल कैसे काम करता है"
 
-msgid "How the other regions do. Where people have money, they buy more, and the price goes up."
-msgstr "बाक़ी इलाक़ों का हाल। जहाँ लोगों के पास पैसा है, वहाँ वे ज़्यादा ख़रीदते हैं, और दाम चढ़ता है।"
+msgid "How the other regions do. Where people have money, they buy more, and less of it is left."
+msgstr "बाक़ी इलाक़ों का हाल। जहाँ लोगों के पास पैसा है, वहाँ वे ज़्यादा ख़रीदते हैं, और यह कम बचता है।"
 
-msgid "How the regions that make it do. Calm people without debt make more of it, and the price goes down."
-msgstr "इसे बनाने वाले इलाक़ों का हाल। शांत और बिना क़र्ज़ के लोग ज़्यादा बनाते हैं, और दाम गिरता है।"
+msgid "How the regions that make it do. Calm people without debt make more of it."
+msgstr "इसे बनाने वाले इलाक़ों का हाल। शांत और बिना क़र्ज़ के लोग ज़्यादा बनाते हैं।"
 
 msgid "How they get on with the others"
 msgstr "बाक़ियों से कैसी बनती है"
@@ -2782,6 +2812,9 @@ msgstr "यह मुफ़्त है।"
 
 msgid "It's in their nature. It bends their mood, and what they do about it."
 msgstr "यह उनके स्वभाव में है। इससे उनका मिज़ाज बदलता है, और वे उस मिज़ाज में क्या करते हैं।"
+
+msgid "It's on Forway's price board. It costs the same in a good year and in a bad one, until the next board."
+msgstr "यह फ़ॉरवे के भाव-सूची में है। अच्छे साल में भी और बुरे साल में भी इसका दाम वही रहता है, अगली भाव-सूची तक।"
 
 msgid "Jaciara"
 msgstr "जासियारा"
@@ -3436,6 +3469,9 @@ msgstr "ऊपर ले जाएँ"
 msgid "Move over. No, more. There. Now we can talk."
 msgstr "खिसको। नहीं, और। हाँ। अब बात हो सकती है।"
 
+msgid "Moving prices"
+msgstr "बदलते दाम"
+
 msgid "My grandmother warned me about your family. She had notes."
 msgstr "मेरी दादी ने तुम्हारे घराने से सावधान किया था। उनके पास लिखा हुआ था।"
 
@@ -3493,6 +3529,9 @@ msgstr "पूरी तरह आपका कभी नहीं। भरो�
 msgid "Never signs"
 msgstr "दस्तख़त नहीं"
 
+msgid "New board soon"
+msgstr "जल्द नई भाव-सूची"
+
 msgid "New debt"
 msgstr "नया क़र्ज़"
 
@@ -3513,6 +3552,9 @@ msgstr "नए क़स्बे"
 
 msgid "Next bill"
 msgstr "अगला बिल"
+
+msgid "Next board"
+msgstr "अगली भाव-सूची"
 
 msgid "Next council"
 msgstr "अगली परिषद"
@@ -4336,8 +4378,8 @@ msgstr "दाम"
 msgid "Price under"
 msgstr "दाम इससे कम:"
 
-msgid "Prices move once a month: by the seasons, by how the towns do, by robbers on the roads, by what you do yourself, and by chance. Every good says why."
-msgstr "दाम महीने में एक बार बदलते हैं: मौसम से, क़स्बों के हाल से, रास्तों के लुटेरों से, आपके अपने कामों से, और क़िस्मत से। हर माल वजह बताता है।"
+msgid "Prices and shelves move once a month: by the seasons, by how the towns do, by robbers on the roads, by what you do yourself, and by chance. Every good says why."
+msgstr "दाम और शेल्फ़ें महीने में एक बार बदलते हैं: मौसम से, क़स्बों के हाल से, रास्तों के लुटेरों से, आपके अपने कामों से, और क़िस्मत से। हर माल वजह बताता है।"
 
 msgid "Privacy policy"
 msgstr "निजता नीति"
@@ -4640,6 +4682,9 @@ msgstr "रूपर्ट"
 msgid "Salt maker"
 msgstr "नमक बनाने वाला"
 
+msgid "Same price"
+msgstr "वही दाम"
+
 msgid "Same side"
 msgstr "एक ही पक्ष"
 
@@ -4772,6 +4817,12 @@ msgstr "फ़ॉरवे को तोहफ़ा भेजें। इस�
 msgid "Send help"
 msgstr "मदद भेजें"
 
+msgid "Send it elsewhere"
+msgstr "कहीं और भिजवाएँ"
+
+msgid "Send more of it here"
+msgstr "यहाँ और भिजवाएँ"
+
 msgid "Send the battalion home"
 msgstr "बटालियन को घर भेजें"
 
@@ -4867,6 +4918,15 @@ msgstr "उसने सबको बता दिया कि कौन जी
 
 msgid "She writes his contracts"
 msgstr "उसके अनुबंध वह लिखती है"
+
+msgid "Shelves"
+msgstr "शेल्फ़ें"
+
+msgid "Shelves over"
+msgstr "शेल्फ़ें इससे ज़्यादा:"
+
+msgid "Shelves under"
+msgstr "शेल्फ़ें इससे कम:"
 
 msgid "Shizue"
 msgstr "शिज़ुए"
@@ -4969,6 +5029,9 @@ msgstr "क़स्बे का कोई, जो आपके लिए उ�
 msgid "Somebody important says something about it, and for a year people pay more for it, or less."
 msgstr "कोई बड़ा आदमी इसके बारे में कुछ कहता है, और साल भर लोग इसका ज़्यादा दाम देते हैं, या कम।"
 
+msgid "Somebody important sends it here for a year, or somewhere else. The price stays, but the shelves fill or empty. People get angry with whoever empties them."
+msgstr "कोई बड़ा आदमी इसे साल भर के लिए यहाँ भिजवाता है, या कहीं और। दाम वही रहता है, पर शेल्फ़ें भरती या ख़ाली होती हैं। जो उन्हें ख़ाली करे, लोग उस पर ग़ुस्सा होते हैं।"
+
 msgid "Somebody is looking"
 msgstr "तलाश जारी"
 
@@ -5028,6 +5091,15 @@ msgstr "इससे दूर रहें"
 
 msgid "Stays with you, and trust grows easily."
 msgstr "आपके साथ टिकना, और भरोसा आसानी से बढ़ता है।"
+
+msgid "Steady"
+msgstr "स्थिर"
+
+msgid "Steady price"
+msgstr "स्थिर दाम"
+
+msgid "Steady prices"
+msgstr "स्थिर दाम"
 
 msgid "Steward"
 msgstr "कारिंदा"
@@ -5425,8 +5497,8 @@ msgstr "गिरोह अब तीन पीढ़ियों के लो�
 msgid "The good costs this much less than its usual price, or even less than that."
 msgstr "माल अपने आम दाम से इतना सस्ता है, या उससे भी सस्ता।"
 
-msgid "The good costs this much more than its usual price, or even more than that."
-msgstr "माल अपने आम दाम से इतना महँगा है, या उससे भी महँगा।"
+msgid "The good costs this much more than its usual price, or even more than that. A steady price stays, so there it's what Forway pays on top."
+msgstr "माल अपने आम दाम से इतना महँगा है, या उससे भी महँगा। स्थिर दाम नहीं बदलता, इसलिए वहाँ वह गिना जाता है जो फ़ॉरवे ऊपर से देता है।"
 
 msgid "The guild's book"
 msgstr "गिल्ड की बही"
@@ -5601,6 +5673,9 @@ msgstr "छापाख़ाना फिर अटक गया"
 
 msgid "The price at the end of every month, against the usual one. The most the Prosperity Treaty allows is {most}."
 msgstr "हर महीने के अंत का दाम, आम दाम के मुक़ाबले। समृद्धि संधि ज़्यादा से ज़्यादा {most} की इजाज़त देती है।"
+
+msgid "The price goes up and down. Sell when it's dear."
+msgstr "दाम चढ़ता-उतरता है। जब महँगा हो, तब बेचें।"
 
 msgid "The price of everything"
 msgstr "हर चीज़ का दाम"
@@ -5832,6 +5907,18 @@ msgstr "आना-जाना"
 
 msgid "There is an office of yours in every region, and a clean page with your name on it in every embassy. Everyone owes you something. Nobody has noticed that it's everyone."
 msgstr "हर इलाक़े में आपका एक दफ़्तर है, और हर दूतावास में आपके नाम का एक साफ़ पन्ना। हर कोई आपका कुछ न कुछ क़र्ज़दार है। किसी ने ध्यान नहीं दिया कि सचमुच हर कोई है।"
+
+msgid "There is less of it than this share of what people need. Only for goods with a steady price."
+msgstr "लोगों की ज़रूरत के इस हिस्से से यह कम है। सिर्फ़ स्थिर दाम वाले माल के लिए।"
+
+msgid "There is more of it than this share of what people need. Only for goods with a steady price."
+msgstr "लोगों की ज़रूरत के इस हिस्से से यह ज़्यादा है। सिर्फ़ स्थिर दाम वाले माल के लिए।"
+
+msgid "There is too little of it. The price stays, and Forway pays this much on top, out of tax money, to whoever brings some."
+msgstr "यह बहुत कम है। दाम वही रहता है, और जो इसे लाए, उसे फ़ॉरवे कर के पैसे से ऊपर से इतना और देता है।"
+
+msgid "There isn't enough of it for everybody, so nobody may put it in their barns today."
+msgstr "यह सबके लिए काफ़ी नहीं है, इसलिए आज कोई इसे अपने खलिहानों में नहीं रख सकता।"
 
 msgid "There isn't enough. Forway will call in the rest, and take nine tenths of what you earn until it's paid."
 msgstr "पैसा काफ़ी नहीं है। बाक़ी की फ़ॉरवे वसूली करेगा, और चुकने तक आपकी कमाई के दस में से नौ हिस्से लेगा।"
@@ -6169,8 +6256,8 @@ msgstr "टॉलरिडीम के नए खेत पेड़ों क�
 msgid "Too angry"
 msgstr "बहुत नाराज़"
 
-msgid "Too little grew this year. What there is goes to whoever pays most."
-msgstr "इस साल बहुत कम उगा। जो है, वह सबसे ज़्यादा देने वाले को जाता है।"
+msgid "Too little grew this year. There isn't enough of it for everybody."
+msgstr "इस साल बहुत कम उगा। यह सबके लिए काफ़ी नहीं है।"
 
 msgid "Took the last tower of the Sand Toll back, and lit its fire again."
 msgstr "सैंड टोल की आख़िरी मीनार वापस ली, और उसकी आग फिर जलाई।"
@@ -6615,6 +6702,9 @@ msgstr "कब?"
 
 msgid "Where all the reasons push the price. It gets there bit by bit, and chance has a say every month."
 msgstr "सारी वजहें दाम को जहाँ धकेलती हैं। वह थोड़ा-थोड़ा करके वहाँ पहुँचता है, और हर महीने क़िस्मत भी दख़ल देती है।"
+
+msgid "Where all the reasons push the shelves. They get there bit by bit, and chance has a say every month."
+msgstr "सारी वजहें शेल्फ़ों को किस ओर ले जा रही हैं। वे धीरे-धीरे वहाँ पहुँचती हैं, और हर महीने क़िस्मत भी दख़ल देती है।"
 
 msgid "Where it goes"
 msgstr "कहाँ जाता है"
