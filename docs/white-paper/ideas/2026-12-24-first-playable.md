@@ -4,7 +4,7 @@
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-24 | Start building the game now, with Sinoi's structure | Deo | Decided | Deo: "Read the white paper and start building the blocks necessary. See Sinoi for structure. Take as as far as possible." | [15](../15-technical-architecture.md) |
 | 2026-12-24 | Map points and city layouts stay replaceable | Deo | Decided | Deo: "There will be more stuff to settle as well, specifically on the world map points and city/kingdom layouts" | [15](../15-technical-architecture.md) |
-| 2026-12-24 | Build it in Godot, in this repository | Claude | Proposed | Claude's reading of "See Sinoi for structure" *(inferred)*. The foundation said the game gets a project of its own | [15](../15-technical-architecture.md) |
+| 2026-12-24 | Build it in Godot, in this repository | Claude | Decided | Deo, December 25: "yes, we will keep with Godot." It began as Claude's reading of "See Sinoi for structure" *(inferred)*. The foundation said the game gets a project of its own | [15](../15-technical-architecture.md) |
 | 2026-12-24 | A town has a set number of borrowers and a loan size, both from its population | Claude | Proposed | Without a limit, one town would be enough for the whole game. Population is the one number the map already has *(inferred)* | [12](../12-economy.md) |
 | 2026-12-24 | Fair borrowers bring the money themselves; neutral and shark loans need collecting, by hand or by a clerk | Claude | Proposed | Fair is best left running, shark is best when you're clicking (chapter 02) *(inferred)* | [12](../12-economy.md) |
 | 2026-12-24 | A late loan: sell another month, knock, take the shop, or forgive it | Claude | Proposed | The lore's extensions and seizures, plus a way to be kind *(inferred)* | [12](../12-economy.md) |
