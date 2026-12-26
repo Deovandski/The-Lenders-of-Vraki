@@ -1,6 +1,6 @@
 # 17 — The people of Vraki
 
-Drafted December 25, 2026, from three of Deovandski's messages, which are in the [research note](research/2026-12-25-people-of-vraki.md) with the measurements. The same evening he chose to start with the Sanbi Region, and later that day he **approved its 10,000 people**. Then he said yes to the other three regions: each has rules, names and a first 10,000 people, which are drafts until he approves them. What he decided is marked. The rest is proposed.
+Drafted December 25, 2026, from three of Deovandski's messages, which are in the [research note](research/2026-12-25-people-of-vraki.md) with the measurements. The same evening he chose to start with the Sanbi Region, and later that day he **approved its 10,000 people**. Then he said yes to the other three regions, read their rules and names, and **approved all three**. What he decided is marked. The rest is proposed.
 
 ## What he asked for (decided)
 
@@ -36,7 +36,7 @@ Measured on samples of all four regions, about 400,000 people over the centuries
 - **It fits this game,** where ire, interest and the loan sharks go by region already.
 - **What it costs:** a city has fewer people you can meet. Sanbi has about 3,000 of the 10,000 instead of 5,000.
 
-## How many people, and where they live (proposed)
+## How many people, and where they live (decided)
 
 **10,000 alive at any time** in each of the four economic regions, 40,000 in all. Where a town lies in two regions or in none, it goes where this game already puts it.
 
@@ -51,7 +51,7 @@ Measured on samples of all four regions, about 400,000 people over the centuries
 | Freeish | Freeish 3,195 in its 12 villages, Blood 1,506, Deltacross 1,141, Sweetlake 502, Ganyrami 456 | 17 with 100 each | 1,500 |
 | Gandew | Gandew 3,483 (Low 1,500, Medium 1,200, High 783), Flatland 2,835, Sundeath 1,215, Old Fuhrair 664, Fuhrair 203 | 1 with 100 | 1,500 |
 
-- **Freeish and Gandew are split** the way the lore splits them, so a home there is Carbeyland or High Gandew. How many live in each part is a guess.
+- **Freeish and Gandew are split** the way the lore splits them, so a home there is Carbeyland or High Gandew. How many live in each part is a guess he approved with the regions. Inside Freeish, Farplace, Treetop, Crossroads and Lishies Eater hunt, and the others farm or fish. Which villages are Blood and which are Soil is [proposed below](#laying-flat-and-the-street-asked-for-by-deovandski-numbers-proposed).
 - **About one in twenty came from another region.** They keep their number from home, so their family can be found there.
 - **None in Hifuna, Endlessboil and Bahyum's castle,** which have no population on the map, and none in Cruro, whose people have no names (see [the open questions](10-open-questions.md)).
 
@@ -80,7 +80,7 @@ People have no last names. A badge says NAME PLACE GUILD, and a family shares a 
 
 **Goodbye Cliff.** Gandew launches its Wozefaries and Sorefaries babies from it, and Flatland rescues and raises many who live (Lore). In the draft that is about one a year, and each keeps their Gandew parents in the family tree, so a game can find them again.
 
-**Professions** are the 58 the lore already has, in its six tiers, and six more that its towns name but its list doesn't *(proposed)*: brewer, honey gatherer, miller, finger cake baker, elevator hand and FoodShare carrier. A child often takes a parent's trade, and children of the two lowest tiers start as apprentices instead of going to school.
+**Professions** are the 58 the lore already has, in its six tiers, and six more that its towns name but its list doesn't (decided): brewer, honey gatherer, miller, finger cake baker, elevator hand and FoodShare carrier. A child often takes a parent's trade, and children of the two lowest tiers start as apprentices instead of going to school.
 
 ## Character
 
@@ -147,6 +147,19 @@ Blackmail needs something to know. About one in ten grown people have one secret
 - **Sorefaries count as children all their lives** here. The lore gives them the mind of a 5-year-old.
 - **A child can be taken to make a family pay,** as Sinoi's story already has it, and nothing more happens to them. No game puts a child to work in a courtesans' house.
 
+## Laying flat, and the street (asked for by Deovandski, numbers proposed)
+
+Deovandski: "we should have a percentage of the population be the 'laying flat' Type. Homeless people, but also people who are just not motivated". The full proposal, with every trade and village, is [in a document of its own](https://claude.ai/artifact/AHURuZ2PU6ajrM3ELkpYoW), and the people it makes are on a [try-out page](https://claude.ai/artifact/DR5sSKTFLPfaZabNdMoABa).
+
+- **The people stay who they are.** He asked to "just go through and turn some into" it, so nobody is made again. Only work and vice change, never a name, an age, a family or a home.
+- **Laying flat:** about 4 in 100 grown people at any time. They have a home and do as little as they can. In Wingarest it's 15, because the lore says people there are too lazy to do anything, and in Gandew 1.
+- **On the street:** about 2 in 100, most in Forway and least in Gandew. They lost their home, often after gambling, drinking or borrowing.
+- **Most go back** after 2 to 12 years, so about one person in four lays flat at some time in their life.
+- **Nobody takes a child to the street.** Only people of 21 or more, without a living partner or a child at home, lose their home.
+- **Laziness is the 13th vice (decided).** About 5 in 100 grown people would have it.
+- **14 more trades:** healer, accountant, moneylender, embassy clerk, nari gel maker, perfumer, bed maker, cook, courier, baker, glassmaker, boatman, fish dryer and salt maker. The lore names a place, a guild or a product for each.
+- **Blood and Soil:** he ruled that Blood villages lie at the edge of Freeish and Soil villages in the center. The proposal is Farplace, Treetop, Crossroads and Lishies Eater for Blood, and Peaceful Life, Endland, The Mill, Sweet Siguash and Big Gyut for Soil. The two Carbeylands lie at the edge too, but are Soil, because they are known for planting Carbey. Once he says yes, it goes into the World Lore.
+
 ## The family
 
 - **Each person knows their mother, father and partner.** That is enough for the whole tree, and it costs almost nothing. The games and the website stop at four generations.
@@ -199,5 +212,6 @@ Each number is people out of the 10,000 alive. What leaves one region arrives in
 
 1. **Rules and name lists for the Sanbi Region (decided),** for him to read. Sinoi and Itanema live there, so both games can use it first.
 2. **Its 10,000 people, with the People page (decided)** to look at them. Approved by Deovandski on December 25, 2026.
-3. **The other three regions, all at once (decided).** Their rules, names and first people are made. Each is fixed once he approves it.
-4. **The games:** a borrower here gets a name, an age, a trade, a home and a family.
+3. **The other three regions, all at once (decided).** Approved by Deovandski the same day. They go into Vraki Atlas with the People page.
+4. **Laying flat, the street, laziness and the 14 trades (proposed),** as a change to the people who are there.
+5. **The games:** a borrower here gets a name, an age, a trade, a home and a family.

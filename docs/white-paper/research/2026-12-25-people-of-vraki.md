@@ -46,6 +46,16 @@ He chose to make the people of the other three regions all at once, and wrote ab
 
 > Approved on vraki people moved . Feels natural.
 
+## 01:32, December 26
+
+After reading the rules and names and trying the page. His first sentence answers the names, and "that" is which villages are Blood and which are Soil:
+
+> I'll make sense for the name rules and from the artifacts that I browsed through. I approve all three regions.
+>
+> In regards to the freeish villages, the blood ones are in the periphery of freeish, While the soil are in the center. You can tweak as needed, and then propose that again to make it official on the lore.
+>
+> Yes, for the 6 extra trades. If you also have additional professions, that makes sense for this world, feel free to propose... Also, we should have a percentage of the population be the " laying flat." Type. Homeless people, but also people who are just not motivated etc. Do some additional research on that, and make a proposal to tweak The population.... And since we already have several people, you can just go through and turn some into that " Lazy." Type... Making sure we have vice for laziness as well.
+
 ## How Claude read it
 
 - **"Around 5 thousand names for each city/kingdom"** was read as 5,000 people alive at any time. As 5,000 in all, over 710 years, a town would have about 470 alive. The 10,000 per region were read the same way.
@@ -109,6 +119,19 @@ How that became the Sanbi Region's numbers:
 5. Freeish is set above that and Gandew far below, as Deovandski asked. How far is a guess.
 
 Most of the counts are from the 1600s and later, because medieval villages kept no lists of everybody. Two more studies of Japanese villages couldn't be opened.
+
+## How many people don't work, or have no home
+
+| Where | What was counted | Source |
+| --- | --- | --- |
+| Hong Kong, 2024 | 27 in 100 of 990 students had already lain flat at some time | [The Standard](https://www.thestandard.com.hk/breaking-news/section/4/225375/Survey-reveals-over-60pc-of-students-don) |
+| The world, 2025 | One in four people aged 15 to 24 had no work and no school | [ILO](https://www.ilo.org/resource/article/measuring-what-matters-neet-vs-youth-unemployment) |
+| Japan, 2022 | About 2 in 100 people aged 15 to 64 stay home and away from others | [Inquirer](https://newsinfo.inquirer.net/1751676/1-46-million-working-age-people-socially-isolated-in-japan) |
+| Colchester, England, 1572 | 6 in 100 people lived on help from the town | [British History Online](https://www.british-history.ac.uk/vch/essex/vol9/pp88-102) |
+| Brittany, 1700s | 9 in 100 people begged | [Encyclopedia.com](https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/marginal-people) |
+| France, before 1914 | Up to 1 in 100 people were vagabonds | [Encyclopedia.com](https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/marginal-people) |
+
+"Laying flat" comes from China. In 2021 Luo Huazhong, who had left a factory job and lived on about 60 dollars a month, wrote "Lying Flat is Justice". ([Wikipedia](https://en.wikipedia.org/wiki/Tang_ping)) Four in 100 laying flat and two in 100 on the street is a guess between these counts. The count of the poor in Norwich in 1570, the best known one, couldn't be opened.
 
 ## What others do
 
