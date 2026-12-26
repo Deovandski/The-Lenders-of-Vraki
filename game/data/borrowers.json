@@ -1,0 +1,16 @@
+{
+	"_about": [
+		"Who borrows. The people themselves come from Vraki Atlas (world/people/, scripts/sim/people.gd): their names, trades, homes and families are never the game's to change. This file only says whom the game picks. All of it is Game, and proposed.",
+		"'first' are the trades with a counter, a workshop or land of their own: they're asked before anybody else. 'never' are the ones who don't borrow from you.",
+		"'stays' is how many years somebody should still be in town when they're picked, if there's a choice.",
+		"'family_opens' is the chance that a shop that was boarded up is opened again by the family of whoever lost it. When a borrower dies or moves away, the family always takes over if there is one in town.",
+		"'remembers': what a family does with what you did to one of theirs, by hand or by an answer at a gathering or council. What a clerk does by the rules isn't remembered. 'unpaid' multiplies the chance that they don't pay on the day. 'keeps' is how many such deeds the house's save holds; the oldest are forgotten first.",
+		"'gone' is how many people who fled or lost their shop a town keeps in mind, so they don't open the next one."
+	],
+	"first": ["Artisan blacksmith", "Artisan cheesemaker", "Artisan tailor", "Baker", "Bed maker", "Blacksmith", "Boat repairer", "Brewer", "Butcher", "Cheesemaker", "Cook", "Finger cake baker", "Fish dryer", "Fruit and herb dryer", "Glassmaker", "Healer", "Ink crafter", "Innkeeper", "Large farm owner", "Local merchant", "Medium farm owner", "Miller", "Nari gel maker", "Ore smelter", "Paper crafter", "Perfumer", "Region merchant", "Salt maker", "Small farm owner", "Stable hand manager", "Tailor", "Tanner", "Wood and stone worker"],
+	"never": ["Classy courtesan", "Common courtesan", "Laying flat", "Moneylender", "On the street"],
+	"stays": 8,
+	"family_opens": 0.5,
+	"remembers": {"forgiven": {"unpaid": 0.6}, "seized": {"unpaid": 1.5}, "keeps": 500},
+	"gone": 12
+}

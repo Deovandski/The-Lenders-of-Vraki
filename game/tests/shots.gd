@@ -73,7 +73,15 @@ func _ready() -> void:
 		if late >= 0:
 			_main.screen.show_town(id)
 			_main.screen._pages.town._tap(late)
+			Lending.forgive(Game.g, id, late)
+			_main.screen._pages.town._tap((Game.g.towns[id].shops as Array).find_custom(func(s: Dictionary) -> bool: return s.s == "late"))
 			await _shot("town-late")
+			var list := BorrowersList.open(self, id)
+			await _shot("borrowers")
+			list.close()
+			var family := FamilyWindow.open(self, People.of(People.region_of(id)), Borrowers.who(Game.g.towns[id].shops[late]))
+			await _shot("family")
+			family.close()
 			break
 	for t: Dictionary in Vraki.lending_towns():
 		if Lending.can_open(Game.g, t.id) == "":
