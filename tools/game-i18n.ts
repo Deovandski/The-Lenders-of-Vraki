@@ -39,6 +39,7 @@ const FIELDS: Record<string, string[] | 'all'> = {
   'game/data/chips.json': ['name', 'about'],
   'game/data/councils.json': ['title', 'text', 'label', 'note', 'won', 'lost'],
   'game/data/endings.json': ['name', 'text'],
+  'game/data/gambits.json': ['name', 'about'],
   'game/data/gatherings.json': ['title', 'text', 'label', 'note', 'won', 'lost'],
   'game/data/influence.json': ['name', 'text'],
   'game/data/ledger.json': ['name'],
@@ -56,6 +57,7 @@ const FIELDS: Record<string, string[] | 'all'> = {
 };
 const ABOUT: Record<string, string> = {
   'game/data/chips.json': 'a chip: "name" is the word on it (as short as you can, it has to fit a phone), "about" the sentence it says when pressed',
+  'game/data/gambits.json': 'a rule for a steward, "if this, then that". "name" is on a chip on a phone, as short as you can; a condition such as "Ire over" has its number right after it ("Ire over 40"). "about" says what it means',
   'game/data/ledger.json': 'a line in the graphs of money: what it came from or went to. One to three words, it stands beside a number on a phone',
   'game/data/news.json': 'news, a warning or the steward\'s report. {nth} is "3rd"; {n} is the plain number, for languages that don\'t say it that way',
   'game/data/rivals.json': 'somebody who is sent to sit in an office and annoy everyone, with a line about them',

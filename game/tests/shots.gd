@@ -239,9 +239,43 @@ func _stewards() -> void:
 	_main.screen.show_tab("house")
 	(_main.screen._panel.get_node("house") as ScrollContainer).scroll_vertical = 500
 	await _shot("steward-house")
+	await _gambits(seat)
 	Game.g = before
 	Mods.dirty()
 	Game.changed.emit()
+
+
+## The strategies, a list with every kind of gambit, one of them open, and the
+## two lists to choose from.
+func _gambits(seat: String) -> void:
+	Gambits.choose(Game.g, Gambits.HOUSE, "squeeze")
+	Gambits.choose(Game.g, seat, "save")
+	var list: Array = Gambits.of(Game.g, seat).duplicate(true)
+	list[1].off = true
+	list.append(Gambits.make("always", "level"))
+	Gambits.edit(Game.g, seat, list)
+	Game.changed.emit()
+	for card: Control in _main.screen._pages.house.find_children("*", "GridContainer", true, false):
+		(_main.screen._panel.get_node("house") as ScrollContainer).ensure_control_visible(card.get_parent().get_parent())
+	await _shot("gambits-house")
+	for whose: String in [Gambits.HOUSE, seat]:
+		var w := GambitWindow.open(_main.screen, whose)
+		await _shot("gambits-" + ("list" if whose == Gambits.HOUSE else "city"))
+		GambitWindow._open = 1
+		Game.changed.emit()
+		await _shot("gambits-open" if whose == Gambits.HOUSE else "gambits-city-open")
+		(w.body.get_parent().get_parent() as ScrollContainer).scroll_vertical = 9999
+		await _shot("gambits-end")
+		GambitWindow._add(w, self, whose)
+		await _shot("gambits-do")
+		GambitWindow._pick_when(self, "late", func(_id: String) -> void: pass)
+		await _shot("gambits-when")
+		for m in get_tree().root.find_children("*", "Modal", true, false):
+			m.close()
+		await _wait(2)
+	var page := StewardWindow.open(_main.screen, seat)
+	await _shot("gambits-steward")
+	page.close()
 
 
 ## Adventurers in every state there is: asking, on the road, missing, looked

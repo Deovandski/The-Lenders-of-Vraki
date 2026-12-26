@@ -46,7 +46,6 @@
 		"inherits": 0.5, "new_head": 0.3
 	},
 	"raise": {"more": 0.03, "years": 10, "yes": 12, "no": -10},
-	"grows": 0.25,
 	"seizes_under": 15,
 	"traits": {
 		"ambitious": {"lean": 1, "skill": 0.03, "asks": true, "work": "Works hard for you, and asks for a raise sooner than others."},

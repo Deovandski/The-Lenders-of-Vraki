@@ -109,6 +109,7 @@
 		"opened": "Opened an office in {town}, because it pays itself back first.",
 		"paid-forway": "Paid Forway {money}, on the day.",
 		"bribed": "Paid a bribe, because people were angry enough to raid us.",
+		"gift": "Sent Forway a gift of {money}, as you told me.",
 		"answered": "{question}: \"{answer}\". It was the careful answer.",
 		"heir": "The heir took the chair, with {backer} behind the house.",
 		"year": "Brought the house {money} in a year, and kept {kept}.",

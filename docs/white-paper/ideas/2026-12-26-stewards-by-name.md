@@ -13,5 +13,5 @@
 | 2026-12-26 | The family takes over by itself, with a line in the book, and you can let them go | Claude | Proposed | A question each time would stop the clock, and hiring was meant to save you work *(inferred)* | [20](../20-stewards-by-name.md) |
 | 2026-12-26 | Stewards choose terms by their own nature, and what you set by hand stays | Claude | Proposed | Otherwise their character wouldn't change anything *(inferred)* | [20](../20-stewards-by-name.md) |
 | 2026-12-26 | Trust shows its reasons beside it | Claude | Proposed | A number that moves without saying why feels unfair *(inferred)* | [20](../20-stewards-by-name.md) |
-| 2026-12-26 | Stewards make offices bigger only when you allow it | Claude | Proposed | It's your money, and Capitalism 2's officers can't build either *(inferred)* | [20](../20-stewards-by-name.md) |
+| 2026-12-26 | Stewards make offices bigger only when you allow it, since the same day with a gambit | Claude | Proposed | It's your money, and Capitalism 2's officers can't build either *(inferred)* | [20](../20-stewards-by-name.md) |
 | 2026-12-26 | A sly steward doesn't say that money is missing, but the year's numbers still show it | Claude | Proposed | It rewards a player who reads the page *(inferred)* | [20](../20-stewards-by-name.md) |
