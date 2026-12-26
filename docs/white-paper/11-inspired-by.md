@@ -13,6 +13,7 @@
 | **Capitalism 2** | As much detail as you want, and stewards for the rest. Deovandski: "a very close game to what I want to make in terms of interactive, and depth" | [16](16-depth-and-stewards.md) |
 | **Dwarf Fortress** | A tangible effect on a world that is dynamic too: families who remember you, and a history to read back. *Proposed:* orders with conditions, and choosing what stops the clock | [16](16-depth-and-stewards.md) |
 | **Sinoi the Fisherman** (Deovandski's other game in this world) | The loan shark rules, the name's pattern, and the form of this paper | [02](02-design-direction.md), [03](03-plan-and-roles.md) |
+| **FastTab** (Deovandski's own websites) | A closed panel with a title and a short summary, that opens when it's pressed. Deovandski: "history panels that are like fast tab" | [14](14-screens-and-art.md) |
 | **The Elder Scrolls V: Skyrim** | Save as often as you want, and a game over that is really over | [06](06-clock-endings-game-over.md) |
 
 ## From the research *(proposed, not ruled on)*
@@ -30,6 +31,8 @@
 | **Dungeon of the Endless** | An achievement for never pausing, and closing the way around it through the menu | [16](16-depth-and-stewards.md) |
 | **Idle Loops**, **EVE Online** | A list of actions that plays by itself, limited by how many and not by how long | [16](16-depth-and-stewards.md) |
 | **RimWorld** | Say what happened and let players work out why. A few traits and a family tie are enough for a story | [18](18-stories-vices-blackmail.md) |
-| **Crusader Kings 3** | Secrets that give you something to ask for, once or again, and that others can use on you | [18](18-stories-vices-blackmail.md) |
+| **Crusader Kings 3** | Secrets that give you something to ask for, once or again, and that others can use on you. Named people in paid posts, good or bad at them by character | [18](18-stories-vices-blackmail.md), [20](20-stewards-by-name.md) |
+| **Patrician III** | A hired manager for each trading office, who works to the prices and amounts you set | [20](20-stewards-by-name.md) |
+| **The Medici bank** (history) | Branch managers paid by a share of the profit, with limits on what they may lend | [20](20-stewards-by-name.md) |
 | **Freeciv21** | A governor with goals and minimums, who says when they can't be met | [16](16-depth-and-stewards.md) |
 | **My Empire**, **CivClicker** | The two halves the college proposal looks like | [01](01-research-analysis.md) |

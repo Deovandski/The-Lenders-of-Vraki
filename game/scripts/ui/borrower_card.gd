@@ -60,27 +60,19 @@ static func chips(all: People, p: int, year: int, own := false) -> Array:
 		return []
 	var good: bool = why[0] == "forgiven"
 	var color := Ui.GOOD if good else Ui.BAD
+	var icon := "heart" if good else ("tower" if why[0] == "handed" else "boards")
 	if int(why[1]) == p:
 		var year_ := {"year": why[2]}
 		match str(why[0]):
-			"forgiven": return [chip(Words.say("You forgave them in {year}", year_), color)]
-			"handed": return [chip(Words.say("You handed them to Forway in {year}", year_), color)]
-		return [chip(Words.say("You took their shop in {year}", year_), color)]
+			"forgiven": return [chip(Words.say("You forgave them in {year}", year_), color, icon)]
+			"handed": return [chip(Words.say("You handed them to Forway in {year}", year_), color, icon)]
+		return [chip(Words.say("You took their shop in {year}", year_), color, icon)]
 	var values := {"name": all.called(int(why[1]), int(why[2])), "year": why[2]}
 	match str(why[0]):
-		"forgiven": return [chip(Words.say("You forgave {name} in {year}", values), color)]
-		"handed": return [chip(Words.say("You handed {name} to Forway in {year}", values), color)]
-	return [chip(Words.say("You took {name}'s shop in {year}", values), color)]
+		"forgiven": return [chip(Words.say("You forgave {name} in {year}", values), color, icon)]
+		"handed": return [chip(Words.say("You handed {name} to Forway in {year}", values), color, icon)]
+	return [chip(Words.say("You took {name}'s shop in {year}", values), color, icon)]
 
 
-static func chip(words: String, color: Color) -> PanelContainer:
-	var c := PanelContainer.new()
-	var box := Ui.box(Color(color, 0.16), 9, Color(color, 0.7), 1, 0)
-	box.content_margin_left = 8
-	box.content_margin_right = 8
-	box.content_margin_top = 1
-	box.content_margin_bottom = 2
-	c.add_theme_stylebox_override("panel", box)
-	c.size_flags_horizontal = Control.SIZE_SHRINK_BEGIN
-	c.add_child(Ui.label(words, 13, color))
-	return c
+static func chip(words: String, color: Color, icon := "person") -> Chip:
+	return Chip.of({"icon": icon, "name": words, "about": words, "color": color})

@@ -9,10 +9,10 @@ Drafted December 24, 2026, with the first playable version. **The engine is deci
 | `data/` | The game's own numbers and words, as JSON |
 | `i18n/` | The translations, one file per language ([tools/game-i18n.ts](../../tools/game-i18n.ts) keeps them) |
 | `assets/` | The letters, the sound effects ([tools/sounds.ts](../../tools/sounds.ts) makes them) and the main menu's picture ([tools/hero_art.py](../../tools/hero_art.py) draws it) |
-| `world/` | Gathered by [tools/world.ts](../../tools/world.ts), never committed: the map, zones, towns, roads and city layouts from HusbandOutWorld; the faction history from Vraki Atlas; the backers from [data/backers.json](../../data/backers.json) |
+| `world/` | Gathered by [tools/world.ts](../../tools/world.ts), never committed: the map, zones, towns, roads and the towns' pictures from HusbandOutWorld; the faction history and the people of each region from Vraki Atlas; the backers from [data/backers.json](../../data/backers.json) |
 | `scripts/sim/` | The rules: functions over one Dictionary, which is also the save. They need no screen, so a test can play 690 years in about three minutes |
 | `scripts/autoload/` | The clock, saves, the screen's size, short messages, sound |
-| `scripts/map/`, `scripts/town/`, `scripts/ui/` | The screens. They read the state and ask the rules to change it |
+| `scripts/map/`, `scripts/ui/` | The screens. They read the state and ask the rules to change it |
 | `tests/` | What's checked before a merge, and pictures of every screen |
 
 ## When the map or a layout changes
@@ -25,14 +25,30 @@ The layouts take the same way to every game (December 24, 2026):
 Vraki Atlas drafts/layouts/  ->  HusbandOutWorld content/city-views/  ->  The Lenders of Vraki, Sinoi the Fisherman
 ```
 
-HusbandOutWorld looks at Vraki Atlas several times a day and keeps one pull request open with what changed. Once Deovandski merges it, this game's next build reads it. Vraki Atlas also draws each named place as a finished picture (`pixel`, and other types later) for games that show one. This game doesn't use those: it draws its towns itself, isometric, from the layouts.
+HusbandOutWorld looks at Vraki Atlas several times a day and keeps one pull request open with what changed. Once Deovandski merges it, this game's next build reads it. Vraki Atlas also draws each named place as a finished picture (`pixel`, and other types later). Since December 26, 2026 this game lays those on its world map ([14](14-screens-and-art.md)), and no longer draws the towns itself.
+
+- **Where a picture lies** and how big it is follow Vraki Atlas's Detailed View, from the layout's own frame. The picture fades at its border into the world map.
+- **Where the office and the shops stand** is worked out by [tools/town-views.ts](../../tools/town-views.ts) from what the Atlas says about the picture: near the houses, clear of water and of the places with a name.
+- **In the browser** the pictures (73 of them, 3.4 MB) aren't in the first download. Each is a file next to the game, fetched when the player comes near its town. If one can't be fetched, the shops stand on the bare map and it's asked for again later.
 - A **new town** can be lent in at once if it has people. A **removed** one closes in old saves.
-- A town **without a layout** gets a plain square, one with only streets gets its shops along them.
-- The tests name anything that no longer fits, such as a backer who starts in a town that's gone.
+- A town **without a picture** gets its office and shops on the bare map.
+- The tests name anything that no longer fits, such as a backer who starts in a town that's gone, or a town with no room for its shops.
+
+## Chips say what the rules do
+
+`scripts/sim/effects.gd` turns a bonus, a tradition or an answer into a list of effects, from the same data the rules read. A deal with a late borrower is tried on a copy of the house with the real rules, so a button never promises anything else than what happens. The screens only draw that list as chips ([14](14-screens-and-art.md)). Each kind has one line in `data/chips.json`, and `tests/test_chips.gd` fails when an effect has none.
 
 ## The clock
 
 One real second is one day. The time since the last frame is measured, so days that passed while the game was closed or in the background are played at once when it comes back, and never past the next council.
+
+## The people
+
+The borrowers are people from Vraki Atlas ([17](17-people-of-vraki.md)), about 409,000 of them over the centuries.
+- **The files come along unchanged,** one per region, about 2 MB each. A region opens in about a tenth of a second.
+- **In a browser they stay out of the game's own download.** They lie next to it, and a region's file is fetched when the first office opens there. Until it arrives its borrowers have no names, and the loans run the same.
+- **A save keeps a person's number,** and everything about them is read fresh.
+- **A version for Steam or phones** has to pack the files: add `world/people/*.vppl.gz` to its export.
 
 ## In other languages
 
@@ -40,7 +56,7 @@ The game is in the website's 14 languages, translated by the AI while its Englis
 - **The English is the key,** so there is no second copy of it. A text that isn't translated shows in English.
 - **Whole sentences,** with the number and the names filled in, because other languages put them in another order and have other plurals.
 - **The book is saved as facts, not as sentences** ([SAVE_FORMAT.md](../SAVE_FORMAT.md)), so an old house reads in a language picked later.
-- **Names** come spelled from HusbandOutWorld's glossaries. A name they don't have yet is translated here until they do.
+- **Names** come spelled from HusbandOutWorld's glossaries. A name they don't have yet is translated here until they do. **People's names** show in Latin letters everywhere for now: spelling about 4,000 first names and thousands of guild names by sound in six scripts is a job of its own, done once for every game *(proposed)*.
 - **Letters:** [tools/game_fonts.py](../../tools/game_fonts.py) cuts each script's font to what the game needs. The browser downloads the letters of Chinese, Japanese, Korean, Arabic, Thai or Hindi only when somebody picks that language (up to 1.3 MB). In Arabic the screens are mirrored, and the map isn't.
 - **Which languages show:** a language is in Settings once some of it is translated, and is picked by itself on a device in that language from 90%. Dev Mode lists them all.
 
@@ -68,5 +84,6 @@ Turn it on in Settings, then press "Open Dev Mode" there or "Dev Mode" in the ga
 - **Ready-made houses:** before a council, before an heir, one signature from exile, with Forway taking nine tenths, and rich in 1039.
 - **Every question** the game can ask, to read or to answer.
 - **Every sound.**
+- **Every chip,** with its sign and what it says.
 
 A house opened from Dev Mode is a **test house**: it never replaces the player's own, isn't saved by itself and earns no achievements. The ready-made ones are built in code from today's rules (`scripts/sim/test_houses.gd`), so they always fit the save format, and `tests/test_dev.gd` checks that each reaches the ending it's named after.

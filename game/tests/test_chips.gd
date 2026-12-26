@@ -8,6 +8,7 @@ func _init() -> void:
 	_answers()
 	_backers()
 	_at_work()
+	_deals()
 	done("CHIPS")
 
 
@@ -76,3 +77,53 @@ func _at_work() -> void:
 	ok(kinds == ["called-in", "exile", "signs", "mod-size"], "the most urgent first: %s" % [kinds])
 	g.towns.flatland.strain = 35.0
 	ok("worries" in Effects.town(g, "flatland").map(func(e: Dictionary) -> String: return e.kind), "a town close to a battalion says so")
+
+
+static func _late(terms: String) -> Dictionary:
+	return {"s": "late", "t": terms, "r": 0.01, "p": 50.0, "o": 50.0, "b": 0, "d": 30, "l": 30, "x": 0, "k": 0.0}
+
+
+## A button's chips say what then happens, whoever stands behind the house.
+func _deals() -> void:
+	var bad: Array = []
+	var tried := {}
+	for backer: String in ["flatland-bandit-families", "tolerideme-farm-villages"]:
+		for terms: String in ["neutral", "shark"]:
+			var g := House.new_game("Chips", backer, 3)
+			g.money = 100000.0
+			var id: String = g.towns.keys()[0]
+			g.towns[id].terms = terms
+			g.towns[id].strain = 20.0
+			g.towns[id].loyalty = 0.5
+			g.day = 40
+			for i in 2:
+				g.towns[id].shops[i] = _late(terms)
+				g.forway.called_in = i % 2 == 0
+				g.forway.arrears = 1000000.0 if g.forway.called_in else 0.0
+				for what: String in ["extend", "knock", "seize", "forgive"]:
+					var was := JSON.stringify(g)
+					var says := Effects.of_deal(g, id, i, what)
+					if JSON.stringify(g) != was:
+						bad.append("%s was done to the house" % what)
+					var then: Dictionary = g.duplicate(true)
+					match what:
+						"extend": Lending.grant(then, id, i)
+						"knock": Lending.knock(then, id, i)
+						"seize": Lending.seize(then, id, i)
+						"forgive": Lending.forgive(then, id, i)
+					var money: Array = says.filter(func(e: Dictionary) -> bool: return e.kind == "money")
+					var got := float(then.money) - float(g.money)
+					if not is_equal_approx(got, float(money[0].pearls) if not money.is_empty() else 0.0):
+						bad.append("%s brought %.2f" % [what, got])
+					tried[what] = true
+	ok(tried.size() == 4, "late loans to try it on: %s" % [tried.keys()])
+	ok(bad.is_empty(), "what a button promises is what happens %s" % [bad])
+	# The last knock ends the loan and lends again: that isn't a cost.
+	var g := House.new_game("Chips", "flatland-bandit-families", 3)
+	g.money = 100000.0
+	var id: String = g.towns.keys()[0]
+	g.towns[id].shops[0] = _late("shark")
+	g.towns[id].shops[0].k = 0.9
+	g.day = 40
+	var last := Effects.of_deal(g, id, 0, "knock")
+	ok(last[0].kind == "money" and last[0].pearls > 0.0, "and the last knock brings money in")

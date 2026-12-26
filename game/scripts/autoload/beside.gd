@@ -2,8 +2,8 @@ class_name Beside
 extends RefCounted
 ## Files that lie next to the game on its website and aren't part of its first
 ## download, because most players need only a few of them: the letters of some
-## languages (fonts/) and the towns' pictures (towns/). tools/web-game.ts puts
-## them there. Everywhere else they're in the game itself.
+## languages (fonts/), the towns' pictures (towns/) and the people of a region
+## (people/). tools/web-game.ts puts them there. Everywhere else they're in the game itself.
 
 
 ## Empty when it can't be had. `on` is a node that stays around until then.

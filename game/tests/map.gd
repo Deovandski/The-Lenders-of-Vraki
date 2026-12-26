@@ -46,6 +46,8 @@ func _shops(home: String) -> void:
 	shops[0].merge({"s": "late", "o": 50.0, "l": int(Game.g.day), "k": 0.0}, true)
 	await _press_shop(home)
 	_check(_screen.tab == "town" and _screen._pages.town.shop() == 0, "a late one opens on the town's page")
+	await _frames(60)
+	_check(Rect2(Vector2.ZERO, _map.size).has_point(_map.to_screen(_map._towns.spot(home, 1))), "and stays in sight beside it")
 	await _press_shop(home)
 	_check(_screen._pages.town.shop() == -1, "and closes again")
 
