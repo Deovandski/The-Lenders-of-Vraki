@@ -141,7 +141,7 @@ func _town_at(town: String, k: float) -> Vector2:
 	var point := Vector2(t.x, t.y)
 	if not _towns.has(town):
 		return point
-	return point if _towns.area(town).size.x * k < TownLayer.OPENS.x else _towns.spot(town, 0)
+	return point if _towns.wide(town, k) < TownLayer.OPENS.x else _towns.spot(town, 0)
 
 
 ## Where a town's pin is on the map: inside the town, where the office is or
@@ -209,7 +209,7 @@ func step(closer: bool) -> void:
 	var near := _nearest_town(from.at, size.length() * 0.35 / float(from.k))
 	if near == "" or k < TownLayer.SHOWS.city.y:
 		fly(from.at, minf(k, maxf(NEAREST_ZOOM, float(from.k))))
-	elif _towns.area(near).size.x * k > TownLayer.OPENS.y * 0.8 and float(from.k) < _towns.filling(near, size) * 0.95:
+	elif _towns.wide(near, k) > TownLayer.OPENS.y * 0.8 and float(from.k) < _towns.filling(near, size) * 0.95:
 		fly_to(near)
 	else:
 		k = minf(k, _towns.nearest(near))
@@ -228,7 +228,8 @@ func _nearest_town(at: Vector2, reach: float) -> String:
 			return id
 		if Game.g.towns.has(id):
 			d *= 0.6
-		if d < best:
+		# A village inside a city's picture goes before the city.
+		if d < best or (d == best and found != "" and _towns.area(id).size.x < _towns.area(found).size.x):
 			best = d
 			found = id
 	return found

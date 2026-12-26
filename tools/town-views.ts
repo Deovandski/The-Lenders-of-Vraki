@@ -7,8 +7,10 @@
 import type { Source } from './world.ts';
 
 type Point = [number, number];
-interface View { of?: string; side?: string; size: Point; frame: { space: string; from: Point; scale: number }; pictures: Record<string, { file: string }>; points: { at: Point; tall: number }[]; walk: string[] }
+interface View { of?: string; side?: string; size: Point; frame: { space: string; from: Point; scale: number }; pictures: Record<string, { file: string }>; points: { id: string; at: Point; tall: number }[]; walk: string[] }
 interface Frame { space: string; on_map?: number[] }
+export interface Layout { frame: Frame; buildings?: { kind: string; points: Point[] }[] }
+type Box = { from: Point; to: Point };
 export interface TownPicture {
   /** The picture's middle and its size on the world map, in the map's units. */
   at: Point; size: Point;
@@ -18,6 +20,9 @@ export interface TownPicture {
   spots: Point[];
   /** Has it another picture for from afar (a town inside its mountain)? */
   outside: boolean;
+  /** The city whose picture this town is in, when it has none of its own (Bahyum's village). `at`, `size` and `units` are
+   *  then its own part of that picture. */
+  in?: string;
 }
 
 const FOLDER = 'content/city-views';
@@ -28,25 +33,31 @@ export const WANTED = [`/${FOLDER}/*.json`, `/${FOLDER}/pixel/`, `/${FOLDER}/sid
 const VILLAGE = 44, CROWDED = 20;
 /** One cell of `walk` is this many of the picture's units. */
 const CELL = 4;
+/** What belongs to a village in a city's picture: its houses, and this many units around them. */
+const AROUND = 24;
 
 /** `12s3f` is twelve cells of street, then three of town ground. */
 const row = (packed: string): string => packed.replace(/(\d+)(\D)/g, (_, n: string, c: string) => c.repeat(Number(n)));
 
-/** The office in the middle of the houses, and the shops spread over the town but near it. */
-export function spots(view: View, shops: number): Point[] {
+const within = ([x, y]: Point, { from, to }: Box): boolean => x >= from[0] && x <= to[0] && y >= from[1] && y <= to[1];
+
+/** The office in the middle of the houses, and the shops spread over the town but near it. `village` is a village inside
+ *  the picture: with its houses, the spots are for the village, and without them for the rest of the town. */
+export function spots(view: View, shops: number, village?: { box: Box; houses?: Point[] }): Point[] {
   const walk = view.walk.map(row), [w, h] = view.size, at = (x: number, y: number): string => walk[y]?.[x] ?? 'x';
   const every: { p: Point; ground: string }[] = [];
   for (let y = 0; y < walk.length; y++) for (let x = 0; x < walk[y].length; x++) every.push({ p: [(x + 0.5) * CELL, (y + 1) * CELL], ground: at(x, y) });
+  const mine = (p: Point): boolean => !village || within(p, village.box) === (village.houses !== undefined);
   // A shop is about 16 units wide and 14 high: it stands on dry land, not over a named place, and inside the part of the
   // picture that doesn't fade out.
   const free = ({ p: [px, py] }: { p: Point }): boolean => {
-    if (Math.abs(px / w - 0.5) > 0.36 || Math.abs(py / h - 0.5) > 0.36) return false;
+    if (!mine([px, py]) || Math.abs(px / w - 0.5) > 0.36 || Math.abs(py / h - 0.5) > 0.36) return false;
     const x = Math.floor(px / CELL), y = Math.floor(py / CELL) - 1;
     for (let dy = -1; dy <= 0; dy++) for (let dx = -2; dx <= 2; dx++) if ('wxp'.includes(at(x + dx, y + dy))) return false;
     return !view.points.some(({ at: [qx, qy], tall }) => Math.abs(px - qx) < 20 && py > qy - tall - 2 && py < qy + 18);
   };
-  const town = every.filter((c) => c.ground === 'f' || c.ground === 's');
-  const heart = town.length > 20 ? town.map((c) => c.p) : view.points.length ? view.points.map((p) => p.at) : [[w / 2, h / 2] as Point];
+  const town = every.filter((c) => (c.ground === 'f' || c.ground === 's') && mine(c.p));
+  const heart = village?.houses ? village.houses : town.length > 20 ? town.map((c) => c.p) : view.points.length ? view.points.map((p) => p.at) : [[w / 2, h / 2] as Point];
   const middle: Point = [heart.reduce((n, p) => n + p[0], 0) / heart.length, heart.reduce((n, p) => n + p[1], 0) / heart.length];
   const far = ([ax, ay]: Point, [bx, by]: Point): number => Math.hypot(ax - bx, (ay - by) * 1.2);
   const near = (c: { p: Point }): number => heart.reduce((n, p) => Math.min(n, far(c.p, p)), Infinity);
@@ -74,7 +85,8 @@ export function spots(view: View, shops: number): Point[] {
   return [out[0], ...out.slice(1).sort((a, b) => far(a, out[0]) - far(b, out[0]))];
 }
 
-export function townPicture(lore: Source, town: { id: string; kind: string; x: number; y: number }, villages: Point[], frame: Frame, shops: number): { place: TownPicture; near: Buffer; far: Buffer | null } | null {
+export function townPicture(lore: Source, town: { id: string; kind: string; x: number; y: number }, villages: Point[], layout: Layout, shops: number, all: ReadonlySet<string>): { place: TownPicture; lodgers: Record<string, TownPicture>; near: Buffer; far: Buffer | null } | null {
+  const { frame } = layout;
   if (!lore.has(`${FOLDER}/${town.id}.json`)) return null;
   const view = JSON.parse(lore.read(`${FOLDER}/${town.id}.json`).toString('utf8')) as View;
   const picture = view.pictures.pixel?.file;
@@ -97,8 +109,32 @@ export function townPicture(lore: Source, town: { id: string; kind: string; x: n
   }
   const outside = `${FOLDER}/sides/${town.id}-outside.json`;
   const far = lore.has(outside) ? (JSON.parse(lore.read(outside).toString('utf8')) as View).pictures.pixel?.file : undefined;
+  const unit = size[0] / w, lodgers: Record<string, TownPicture> = {};
+  let village: Box | undefined;
+  for (const { id } of view.points) {
+    // A town on the map that the Atlas draws in this one's picture, and not by itself.
+    if (id === town.id || !all.has(id) || lore.has(`${FOLDER}/${id}.json`)) continue;
+    if (village) throw new Error(`${town.id}'s picture has more than one village in it, and tools/town-views.ts can't tell whose houses are whose`);
+    const houses = (layout.buildings ?? []).filter((b) => b.kind === 'house').map(({ points }): Point => {
+      const xs = points.map((p) => p[0]), ys = points.map((p) => p[1]);
+      return [((Math.min(...xs) + Math.max(...xs)) / 2 - from[0]) * scale, (Math.max(...ys) - from[1]) * scale];
+    });
+    if (!houses.length) throw new Error(`${id} is in ${town.id}'s picture, but its layout has no houses for it`);
+    const xs = houses.map((p) => p[0]), ys = houses.map((p) => p[1]);
+    village = {
+      from: [Math.max(0, Math.floor(Math.min(...xs)) - AROUND), Math.max(0, Math.floor(Math.min(...ys)) - AROUND)],
+      to: [Math.min(w, Math.ceil(Math.max(...xs)) + AROUND), Math.min(h, Math.ceil(Math.max(...ys)) + AROUND)],
+    };
+    const { from: [x, y], to } = village, units: Point = [to[0] - x, to[1] - y];
+    lodgers[id] = {
+      at: [at[0] + (x + units[0] / 2 - w / 2) * unit, at[1] + (y + units[1] / 2 - h / 2) * unit],
+      size: [units[0] * unit, units[1] * unit], units,
+      spots: spots(view, shops, { box: village, houses }).map((p): Point => [p[0] - x, p[1] - y]),
+      outside: false, in: town.id,
+    };
+  }
   return {
-    place: { at, size, units: view.size, spots: spots(view, shops), outside: far !== undefined },
+    place: { at, size, units: view.size, spots: spots(view, shops, village && { box: village }), outside: far !== undefined }, lodgers,
     near: lore.read(`${FOLDER}/${picture}`), far: far ? lore.read(`${FOLDER}/${far}`) : null,
   };
 }

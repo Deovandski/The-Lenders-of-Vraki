@@ -77,7 +77,7 @@ func _ready() -> void:
 	var here := Vector2(Vraki.town(home).x, Vraki.town(home).y)
 	for k: float in [0.0, 0.55, 0.95, 1.4]:
 		await _zoomed("zoom-%.2f" % k, func(map: MapView) -> void: map.look(here, k))
-	for id: String in [home, "gandew", "sundeath", "flatland", "sanbi-east", "cruro"]:
+	for id: String in [home, "gandew", "sundeath", "flatland", "sanbi-east", "cruro", "bahyum-village"]:
 		await _zoomed("zoom-in-" + id, func(map: MapView) -> void: map.fly_to(id))
 	await _zoomed("zoom-sundeath-outside", func(map: MapView) -> void: map.look(map._towns.area("sundeath").get_center(), 1.05))
 	_main.screen.map.look(here, 0.55)

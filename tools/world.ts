@@ -31,13 +31,12 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { gunzipSync } from 'node:zlib';
 import sharp from 'sharp';
-import { townPicture, WANTED, type TownPicture } from './town-views.ts';
+import { townPicture, WANTED, type Layout, type TownPicture } from './town-views.ts';
 
 type Point = [number, number];
 interface Zone { id: string; name: string; region: string; kind: string; economy: string[]; label: Point; shapes: Point[][]; nature: number; bandits: number }
 interface Levels { nature?: number; bandits?: number }
 interface Place { id: string; name: string; kind: string; x: number; y: number; pop?: number; ruins?: boolean }
-interface Layout { frame: { space: string; on_map?: number[] } }
 interface Hold { faction: string; ground: string; years: Point[] }
 interface FactionEvent { faction: string; year: number | null; basis: string; text: string }
 
@@ -233,18 +232,21 @@ const { towns: { most_borrowers: MOST } } = JSON.parse(fs.readFileSync(path.join
 const views: Record<string, TownPicture> = {};
 if (!lore.has('content/city-views/layouts')) throw new Error('HusbandOutWorld has no content/city-views/layouts/, so no town could be put on the map.');
 const villages = towns.filter((t) => t.kind === 'village').map((t): Point => [t.x, t.y]);
+const ids = new Set(towns.map((t) => t.id));
 fs.mkdirSync(path.join(OUT, 'towns'));
 for (const town of towns) {
   const file = `content/city-views/layouts/${town.id}.json`;
-  const view = lore.has(file) ? townPicture(lore, town, villages, (JSON.parse(lore.read(file).toString('utf8')) as Layout).frame, MOST) : null;
-  if (!view) { console.warn(`::warning::${town.id} has no picture yet: its shops stand on the bare map.`); continue; }
+  const view = lore.has(file) ? townPicture(lore, town, villages, JSON.parse(lore.read(file).toString('utf8')) as Layout, MOST, ids) : null;
+  if (!view) continue;
   views[town.id] = view.place;
+  Object.assign(views, view.lodgers);
   for (const [name, picture] of [[town.id, view.near], [`${town.id}-outside`, view.far]] as const) {
     if (!picture) continue;
     fs.writeFileSync(path.join(OUT, 'towns', `${name}.png`), picture);
     smaller(`towns/${name}.png`, ['compress/mode=0']);
   }
 }
+for (const { id } of towns) if (!views[id]) console.warn(`::warning::${id} has no picture yet: its shops stand on the bare map.`);
 fs.writeFileSync(path.join(OUT, 'world.json'), JSON.stringify({ ...world, views }));
 fs.copyFileSync(path.join(ROOT, 'data', 'backers.json'), path.join(OUT, 'backers.json'));
 
@@ -268,4 +270,4 @@ fs.writeFileSync(path.join(OUT, 'names.json'), JSON.stringify({ all: shown, ...n
 fs.writeFileSync(path.join(OUT, 'index.json'), `${JSON.stringify({ lore: lore.commit, atlas: atlas.commit }, null, 1)}\n`);
 lore.done();
 atlas.done();
-console.log(`game/world/: HusbandOutWorld ${lore.commit.slice(0, 7)} and vraki-atlas ${atlas.commit.slice(0, 7)}: ${zones.length} zones, ${towns.length} towns, ${roads.length} roads, ${Object.keys(views).length} town pictures, ${kept.size} factions, ${everybody.toLocaleString('en')} people, ${shown.length} names in ${Object.keys(names).length} other languages.`);
+console.log(`game/world/: HusbandOutWorld ${lore.commit.slice(0, 7)} and vraki-atlas ${atlas.commit.slice(0, 7)}: ${zones.length} zones, ${towns.length} towns, ${roads.length} roads, ${Object.values(views).filter((v) => !v.in).length} town pictures, ${kept.size} factions, ${everybody.toLocaleString('en')} people, ${shown.length} names in ${Object.keys(names).length} other languages.`);
