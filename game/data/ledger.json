@@ -29,6 +29,9 @@
 		"in:fair": {"icon": "scales", "name": "Fair loans", "group": "fair"},
 		"in:found": {"icon": "eye", "name": "Found again", "group": "in-other"},
 		"in:friends": {"icon": "heart", "name": "From friends", "group": "in-other"},
+		"in:goods": {"icon": "crate", "name": "Goods", "group": "in-other"},
+		"in:goods-back": {"icon": "crate", "name": "Goods sold again"},
+		"in:grants": {"icon": "star", "name": "Forway's grants", "group": "in-other"},
 		"in:inheritance": {"icon": "crown", "name": "The family's own", "group": "in-other"},
 		"in:knocks": {"icon": "door", "name": "Knocking on doors", "group": "after"},
 		"in:neutral": {"icon": "percent", "name": "Neutral loans", "group": "neutral"},
@@ -44,6 +47,7 @@
 		"lost:choices": {"icon": "scales", "name": "Your answers"},
 		"lost:fled": {"icon": "leave", "name": "Ran away"},
 		"lost:forgiven": {"icon": "dove", "name": "Forgiven"},
+		"lost:grants": {"icon": "star", "name": "Grants taken back"},
 		"lost:heirs": {"icon": "crown", "name": "Left to no heir"},
 		"lost:offices": {"icon": "ban", "name": "Offices closed"},
 		"lost:other": {"icon": "ball", "name": "Other"},
@@ -75,6 +79,9 @@
 		"out:factions": {"icon": "flag", "name": "Factions", "group": "out-other"},
 		"out:forway": {"icon": "tower", "name": "Forway's bill", "group": "forway"},
 		"out:gifts": {"icon": "heart", "name": "Gifts to Forway", "group": "forway"},
+		"out:goods": {"icon": "crate", "name": "Goods bought"},
+		"out:goods-lost": {"icon": "crate", "name": "Lost on goods", "group": "out-other"},
+		"out:grants": {"icon": "star", "name": "Help for a grant", "group": "out-other"},
 		"out:guild": {"icon": "book", "name": "The guild's Sapphire", "group": "family"},
 		"out:hired": {"icon": "person", "name": "Stewards hired", "group": "growing"},
 		"out:hired-lost": {"icon": "drop", "name": "Lost by stewards", "group": "hands"},
@@ -94,6 +101,7 @@
 		"out:stash": {"icon": "chest", "name": "Stored with Forway"},
 		"out:steward": {"icon": "key", "name": "The steward's fifth", "group": "hands"},
 		"out:to-forway": {"icon": "tower", "name": "Lent to Forway"},
+		"out:training": {"icon": "book", "name": "Stewards' lessons", "group": "growing"},
 		"out:wages": {"icon": "hat", "name": "Clerks' wages", "group": "hands"}
 	}
 }

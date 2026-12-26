@@ -168,6 +168,7 @@ static func succeed(g: Dictionary, backer: String, tradition: String) -> bool:
 	var share := inherits(g)
 	Vault.inherit(g, share)
 	Influence.inherit(g)
+	Market.inherit(g, share)
 	g.money = maxf(left * share, float(Lending.eco().start_money) * float(g.renown))
 	Ledger.moved(g, "inheritance", left)
 	g.renown = next_renown(g)

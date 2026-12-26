@@ -26,6 +26,10 @@ Drafted December 24, 2026, with the first playable version. **All proposed** unl
 - **Unpaid,** the debt is called in and Forway takes nine tenths of everything (Lore). Still owing at the next council ends the house.
 - **Money can be stored with Forway,** and influence bought there and in the kingdoms: [chapter 21](21-money-and-influence.md).
 
+## The market
+
+**Goods and grants** are money beside the loans, for whoever wants it: [chapter 26](26-commodity-market.md).
+
 ## Seven centuries
 
 - **Renown** is what the family name is worth. Each heir's loans are bigger, by the square root of everything ever earned.

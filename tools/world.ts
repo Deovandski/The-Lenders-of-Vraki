@@ -13,6 +13,8 @@
 //   factions.json  who holds which ground and when, and what happened, from vraki-atlas's drafts/factions.json
 //   people/        the people of each region from vraki-atlas's people/made/, unchanged, and people.json: the words in them
 //                  that the game shows (trades, traits, vices), once for all four
+//   trade.json     what the regions trade and who has the comparative advantage in it, from vraki-atlas's
+//                  trade/trade.json. Without that file there, the game has no market
 //   adventurers.json  what is true about adventurers in every game (ranks, quests, notices), from vraki-atlas's
 //                  people/adventurers.json. Without that file there, nobody in the game asks for an adventurer's loan
 //   faces.vpfc.gz  the parts of the people's faces, from vraki-atlas's people/, unchanged, and faces-check.json and faces-check-citizens.json: some
@@ -165,7 +167,7 @@ function smaller(file: string, params: string[]): void {
 smaller('map.webp', ['compress/mode=1', 'compress/lossy_quality=0.85']);
 
 // The faction history.
-const atlas = source(ATLAS, value('--atlas'), ['/drafts/factions.json', '/people/made/', '/people/adventurers.json', '/people/faces.vpfc.gz', '/people/faces-check.json', '/people/faces-check-citizens.json']);
+const atlas = source(ATLAS, value('--atlas'), ['/drafts/factions.json', '/people/made/', '/people/adventurers.json', '/trade/trade.json', '/people/faces.vpfc.gz', '/people/faces-check.json', '/people/faces-check-citizens.json']);
 /** The history's notes to us ("The heist is written; the year is approved.") aren't news anyone in Vraki would tell. */
 const spoken = (text: string): string => text.replace(/ [^.]*; the years? (?:is|are) approved\./g, '').replace(/ \(The notes [^)]*\)/g, '');
 const factions = JSON.parse(atlas.read('drafts/factions.json').toString('utf8')) as { factions: { id: string; name: string; color: string; ruling: string; about: string }[]; holds: Hold[]; events: FactionEvent[]; world: { year: number; text: string }[] };
@@ -208,6 +210,19 @@ if (atlas.has('people/adventurers.json')) {
   fs.writeFileSync(path.join(OUT, 'adventurers.json'), JSON.stringify({ ranks, quests, notices, famous: known }));
 }
 else console.warn("::warning::vraki-atlas has no people/adventurers.json yet: nobody asks for an adventurer's loan.");
+// What the regions trade, and who has the comparative advantage in it.
+interface Trade { format: number; goods: { id: string; name: string; price: number; unit: string; tier: number; holders: string[]; season?: string; makers: string[] }[]; routes: { from: string; to: string; costs: number[] }[] }
+let goods: string[] = [];
+if (atlas.has('trade/trade.json')) {
+  const trade = JSON.parse(atlas.read('trade/trade.json').toString('utf8')) as Trade;
+  if (trade.format !== 1) throw new Error(`vraki-atlas's trade/trade.json is format ${trade.format}, and scripts/sim/market.gd reads format 1`);
+  goods = trade.goods.map((x) => x.name);
+  fs.writeFileSync(path.join(OUT, 'trade.json'), JSON.stringify({
+    goods: trade.goods.map(({ id, name, price, unit, tier, holders, season, makers }) => ({ id, name, price, unit, tier, holders, season, makers })),
+    routes: trade.routes.map(({ from, to, costs }) => ({ from, to, costs })),
+  }));
+}
+else console.warn('::warning::vraki-atlas has no trade/trade.json yet: the game has no market.');
 // Their faces.
 if (atlas.has('people/faces.vpfc.gz')) for (const file of ['faces.vpfc.gz', 'faces-check.json', 'faces-check-citizens.json'].filter((f) => atlas.has(`people/${f}`))) fs.writeFileSync(path.join(OUT, file), atlas.read(`people/${file}`));
 else console.warn('::warning::vraki-atlas has no people/faces.vpfc.gz yet: nobody has a face.');
@@ -238,7 +253,7 @@ const { backers } = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'backers.
 const { months } = JSON.parse(fs.readFileSync(path.join(ROOT, 'game', 'data', 'calendar.json'), 'utf8')) as { months: { name: string }[] };
 const shown = [...new Set([
   'Forway', ...towns.map((t) => t.name), ...map.economy.flatMap((r) => [r.name, r.name.replace(/ Region$/, '')]), ...months.map((m) => m.name),
-  ...factions.factions.filter((f) => kept.has(f.id)).map((f) => f.name), ...backers.filter((b) => b.ruling === 'approved').map((b) => b.name),
+  ...factions.factions.filter((f) => kept.has(f.id)).map((f) => f.name), ...backers.filter((b) => b.ruling === 'approved').map((b) => b.name), ...goods,
 ])].sort();
 const names: Record<string, Record<string, string>> = {};
 for (const { id } of languages.filter((l) => l.id !== 'en')) {

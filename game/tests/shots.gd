@@ -139,6 +139,7 @@ func _ready() -> void:
 	_main.screen.show_tab("forway")
 	Fold.open_all(["court-gandew", "court-forway", "forway-vault"])
 	await _shot("forway-vault")
+	await _market()
 	(_main.screen._pages.forway.find_children("*", "CourtsCard", true, false)[0] as Sheet).rebuild()
 	await _wait(2)
 	(_main.screen._panel.get_node("forway") as ScrollContainer).scroll_vertical = int((_main.screen._pages.forway.find_children("*", "CourtsCard", true, false)[0] as Control).position.y)
@@ -434,3 +435,49 @@ func _shot(name_: String) -> void:
 	await RenderingServer.frame_post_draw
 	get_viewport().get_texture().get_image().save_png("%s/%s-%s.png" % [_dir, _tag, name_])
 	print("shot ", name_)
+
+
+## The market, a good, a client's grant, and a steward's lessons.
+func _market() -> void:
+	if not Market.is_open(Game.g):
+		return
+	Fold.forget()
+	Game.g.money = 2e8
+	for c: String in ["forway", "freeish", "gandew", "sanbi", "tolerideme"]:
+		Influence.add(Game.g, c, 60.0)
+	for id: String in ["copper", "fanchaki", "black-honey"]:
+		Market.buy(Game.g, id, 0.5)
+	for e: Dictionary in Market.goods():
+		var could := Grants.clients(Game.g, e.id)
+		if not could.is_empty() and Grants.win(Game.g, e.id, could[0], Lending.terms_allowed(Game.g)[0]):
+			break
+	for i in 8:
+		Game.g.day += 30
+		Market.month(Game.g)
+	if not Grants.all_of(Game.g).is_empty():
+		Game.g.grants[0].missed = true
+	Game.changed.emit()
+	_main.screen.show_tab("map")
+	await _shot("map-market-button")
+	Fold.open_all(["market-could", "market-traders"])
+	var m := MarketSheet.open(_main.screen)
+	await _shot("market")
+	(m.find_children("*", "ScrollContainer", true, false)[0] as ScrollContainer).scroll_vertical = 9999
+	await _shot("market-end")
+	m.close()
+	Fold.open_all(["good-regions", "good-clients", "good-court"])
+	for id: String in ["copper", "iron"]:
+		m = GoodSheet.open(_main.screen, id)
+		await _shot("good-" + id)
+		(m.find_children("*", "ScrollContainer", true, false)[0] as ScrollContainer).scroll_vertical = 9999
+		await _shot("good-%s-end" % id)
+		m.close()
+	var seat: String = Game.g.towns.keys().filter(func(id: String) -> bool: return Vraki.town(id).kind != "village")[0]
+	if Stewards.hire(Game.g, seat, Stewards.candidates(Game.g, seat)[0]):
+		Game.g.stewards[seat].trade = 1
+		m = StewardWindow.open(_main.screen, seat)
+		await _wait(2)
+		(m.find_children("*", "ScrollContainer", true, false)[0] as ScrollContainer).scroll_vertical = 9999
+		await _shot("steward-lessons")
+		m.close()
+	Fold.forget()

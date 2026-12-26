@@ -71,7 +71,7 @@ static func moved_by(g: Dictionary, name: String, by: float) -> void:
 ## borrowers still have of them, what Forway owes back, and the quarters it owns
 ## of its rivals.
 static func worth(g: Dictionary) -> float:
-	return Vault.all(g) + Lending.lent_out(g) + float(g.forway.owes) + Rivals.shares(g) - float(g.forway.loan) - float(g.forway.arrears) - Forway.due(g)
+	return Vault.all(g) + Lending.lent_out(g) + float(g.forway.owes) + Rivals.shares(g) + Market.stock(g) - float(g.forway.loan) - float(g.forway.arrears) - Forway.due(g)
 
 
 ## Every level there is, today.
@@ -101,7 +101,7 @@ static func today(g: Dictionary) -> Dictionary:
 		"debt": float(g.forway.loan) + float(g.forway.arrears), "owed": float(g.forway.owes), "shares": Rivals.shares(g), "bill": Forway.due(g),
 		"loans": loans, "late-loans": late_loans, "borrowers": borrowers, "offices": (g.towns as Dictionary).size(),
 		"strain": strain / towns, "trust": trust / towns * 100.0, "standing": float(g.standing), "renown": float(g.renown) * 100.0,
-		"head": int(g.generation),
+		"head": int(g.generation), "goods": Market.stock(g), "grants": Grants.lent_out(g),
 	}
 	for r: Dictionary in Vraki.regions():
 		now["ire:" + str(r.id)] = Forway.ire(g, r.id)

@@ -303,9 +303,20 @@ func _make_over_map() -> void:
 func _make_zoom() -> void:
 	add_child(_zoom)
 	_zoom.add_theme_constant_override("separation", 6)
+	var market := Glyph.button("crate", Words.say("Market"), func() -> void: MarketSheet.open(self), Color(Ui.NIGHT, 0.85))
+	_live.append(func() -> void: _show_market(market))
+	_zoom.add_child(market)
 	_zoom.add_child(_adventurers())
 	for closer: bool in [true, false]:
 		_zoom.add_child(Glyph.button("plus" if closer else "minus", Words.say("Closer") if closer else Words.say("Further away"), func() -> void: map.step(closer), Color(Ui.NIGHT, 0.85)))
+
+
+## The market's button is only there once the market is.
+func _show_market(b: Button) -> void:
+	var on := Game.playing() and Market.is_open(Game.g)
+	if b.visible != on:
+		b.visible = on
+		_fit()
 
 
 ## Opens the page about adventurers. The number on it is how many wait for an
@@ -409,7 +420,8 @@ func _fit() -> void:
 	# The right edge of the map stays free.
 	Ui.put(_at_work, Vector2(map.position.x + (60.0 if is_layout_rtl() else 8.0), maxf(map.position.y, _guide.foot) + 8), Vector2(map.size.x - 68, 0))
 	Ui.put(_over_map, Vector2(map.position.x + 8, _ticker.position.y - Ui.TAP - 8), Vector2(map.size.x - 16, Ui.TAP))
-	Ui.put(_zoom, Vector2(map.position.x + map.size.x - Ui.TAP - 8, _over_map.position.y - Ui.TAP * 3 - 20), Vector2(Ui.TAP, Ui.TAP * 3 + 12))
+	var buttons := _zoom.get_children().filter(func(b: Control) -> bool: return b.visible).size()
+	Ui.put(_zoom, Vector2(map.position.x + map.size.x - Ui.TAP - 8, _over_map.position.y - (Ui.TAP + 6) * buttons - 2), Vector2(Ui.TAP, (Ui.TAP + 6) * buttons - 6))
 
 
 ## The graphs, over everything but the line of money. The clock goes on.

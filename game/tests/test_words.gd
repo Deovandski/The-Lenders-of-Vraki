@@ -68,17 +68,20 @@ func _names() -> void:
 ## after a save.
 func _book() -> void:
 	var said: Dictionary = Db.data("news")
-	var values := {"town": "sanbi", "region": "sanbi", "money": 170.0, "backer": "triangle-lovers", "rival": "genzo", "other": "walter", "trouble": "bard", "n": 3, "need": 4, "house": "The {n} House", "question": "drought", "answer": "drought/0", "who": "Amie Tobame", "relative": "Tess", "before": "Tess Tobame", "kept": 20.0, "year": 1015}
+	var values := {"town": "sanbi", "region": "sanbi", "money": 170.0, "backer": "triangle-lovers", "rival": "genzo", "other": "walter", "trouble": "bard", "n": 3, "need": 4, "house": "The {n} House", "question": "drought", "answer": "drought/0", "who": "Amie Tobame", "relative": "Tess", "before": "Tess Tobame", "kept": 20.0, "year": 1015, "good": "iron", "event": "mine-shut"}
 	var g := House.new_game("The {n} House", "flatland-bandit-families", 3)
+	# The book keeps the last 80, so the first ones are read right away.
+	var first := []
 	for id: String in said.news:
 		News.add(g, "good", id, values)
+		first.append(News.words(g.news.back()))
 	for id: String in said.steward:
 		Steward._wrote(g, id, values)
 	for id: String in said.warnings:
 		House.warn(g, id, values)
 	News.tell(g, "world", "The adventurers' rope came back. That's all that did.")
 	var back := SaveFile.from_text(SaveFile.to_text(g))
-	var lines: Array = back.news.map(News.words) + back.steward.report.map(News.steward_words)
+	var lines: Array = first + back.news.map(News.words) + back.steward.report.map(News.steward_words)
 	for w: Dictionary in back.notices:
 		lines += News.warning(w)
 	var empty := RegEx.create_from_string("\\{(?!n\\} House)")
@@ -86,7 +89,8 @@ func _book() -> void:
 	ok("The 3rd head of The {n} House took the chair, with Triangle Lovers behind the house." in lines and "Contracts over 3.4 Amethysts are gone." in " ".join(lines), "with names, numbers and money")
 	ok("The wells are low: \"Stop the clock on their debts\". It was the careful answer." in lines, "and what the steward answered")
 	Words.use("ja")
-	ok(Vraki.town_name("sanbi") in News.words(back.news[1]) and Vraki.town_name("sanbi") != "Sanbi", "an old line is told in the language of today")
+	var old: Dictionary = back.news.filter(func(e: Dictionary) -> bool: return e.get("id", "") == "rival-ruined").front()
+	ok(Vraki.town_name("sanbi") in News.words(old) and Vraki.town_name("sanbi") != "Sanbi", "an old line is told in the language of today")
 	Words.use("en")
 
 

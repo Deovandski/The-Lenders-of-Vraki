@@ -12,7 +12,7 @@ Everything that waits for Deovandski, in one list. When he answers, the answer g
 7. **Do the game's own words stay?** The questions, news, traditions, achievements and endings are Claude's drafts. ([13](13-events.md))
 8. **What do your office and the borrowers' shops look like?** The towns are Vraki Atlas's pictures now. The office and the shops on them are stand-ins drawn in code. ([14](14-screens-and-art.md))
 9. **Do the sound effects fit?** Claude made them in code and can't hear them. Settings, Dev Mode, "Hear every sound" plays them one at a time. ([14](14-screens-and-art.md))
-10. **Which parts of Capitalism 2 should come along?** ([16](16-depth-and-stewards.md)) The proposals take its officers and a small version of its shop floor. They leave out its stock market. Buying up rivals is decided ([19](19-rivals.md)).
+10. **Which parts of Capitalism 2 should come along?** ([16](16-depth-and-stewards.md)) The proposals take its officers and a small version of its shop floor. Its stock market became a commodity market, which is decided ([26](26-commodity-market.md)). Buying up rivals is decided ([19](19-rivals.md)).
 11. **Should stewards follow standing orders?** ([16](16-depth-and-stewards.md)) Such as "go back to fair terms when ire passes 30". That each city or kingdom gets its own steward is decided ([20](20-stewards-by-name.md)).
 12. **How long must the clock run without stopping for the achievement?** ([16](16-depth-and-stewards.md)) The proposal is one heir's 30 years, about three hours, answering every council yourself within 30 seconds.
 13. **Should opening an office take time instead of happening at once?** ([16](16-depth-and-stewards.md)) A queue needs something to cook. The proposal is a month, 30 seconds, for a new office, and longer for bigger things.
@@ -74,3 +74,11 @@ From the borrowers in the game:
 
 45. **Should the first steward come within the first month?** ([24](24-first-steps.md)) It takes two to four minutes of play to pay for one, and eight with the Tolerideme farm villages. The backer could pay for part of the first one.
 46. **Do the seven quests and their words fit?** ([24](24-first-steps.md)) They're Claude's drafts.
+
+## The commodity market
+
+55. **Do the 18 goods and who makes them best fit?** ([26](26-commodity-market.md)) They come from the World Lore and his economy spreadsheet, and are listed on Vraki Atlas's Trade page, each marked written, ruled or proposed.
+56. **Is it worth the right amount?** ([26](26-commodity-market.md)) In test games trading adds 2 to 3% to what a house earns, and clients with an advantage about 6% after paying for the influence.
+57. **May a region keep an advantage you won for it?** ([26](26-commodity-market.md)) After three renewals it does, in that game only.
+58. **Should prices change how borrowers pay?** ([26](26-commodity-market.md)) A miner would pay late when iron is cheap. It isn't built, because then nobody could leave the market alone.
+59. **Are three lessons for a steward right, and may they sell what you bought?** ([26](26-commodity-market.md)) They may now, and a switch on their page stops them.

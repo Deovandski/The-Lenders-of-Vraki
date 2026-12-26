@@ -88,7 +88,7 @@ static func lent_out(g: Dictionary) -> float:
 	for id: String in g.towns:
 		for s: Dictionary in g.towns[id].shops:
 			sum += float(s.get("p", 0.0))
-	return sum + Adventurers.lent_out(g)
+	return sum + Adventurers.lent_out(g) + Grants.lent_out(g)
 
 
 ## Freeish's two groups: Soil lives in the middle, Blood on the outskirts
@@ -237,6 +237,7 @@ static func set_terms(g: Dictionary, id: String, terms: String) -> bool:
 static func lose_office(g: Dictionary, id: String) -> void:
 	for s: Dictionary in g.towns[id].shops:
 		Ledger.add(g, "lost:offices", float(s.get("p", 0.0)))
+	Grants.lose_town(g, id)
 	g.towns.erase(id)
 	Stewards.all_of(g).erase(id)
 	Mods.dirty()

@@ -55,6 +55,7 @@ static func _month(g: Dictionary) -> void:
 	Vault.month(g)
 	Rivals.month(g)
 	Adventurers.month(g)
+	Market.month(g)
 	var passive := Mods.add(g, "passive")
 	if passive > 0.0:
 		for id: String in g.towns:

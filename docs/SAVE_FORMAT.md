@@ -32,6 +32,8 @@ In a browser, `user://` is the browser's own storage (IndexedDB). Files are writ
 | `influence`, `gifted`, `favours` | Court id to 0 to 100; to the day of the last gift; and `<favour>:<court>` to the day it stops working |
 | `adv` | Adventurers with your money: who `asks`, who is `out`, who is `gone` and looked for (borrowers who fled too), who you have `known`, and when you `handed` somebody to Forway in a region. Read with a default, so it needed no new version |
 | `guide` | The quests for new players: which are `done`, the day it began, and a few things the rules can't see by themselves (all fields are at the top of `tutorial.gd`). A house without it has no guide, so it needed no new version |
+| `market` | The goods: `p` (each one's price against the usual one), `past` (its last 60 months), `hold` (what you have, and what it cost), `push`, `words`, `events`, `holders` and `made` (all are explained at the top of `market.gd`). A save without it gets a market the first time one is needed |
+| `grants`, `grant_n` | Clients with the comparative advantage in a good (the fields are at the top of `grants.gd`), and how many there have been. Read with a default, like `market`, so neither needed a new version |
 | `closed` | Towns Forway closed, and until which day |
 | `mods`, `asked`, `yearly`, `council`, `notices` | Choices still at work, questions asked lately, the question of the year, the council that's on, and warnings waiting to be read (see "Words" below) |
 | `ledger` | The house's books, for the graphs (see "The books" below) |
