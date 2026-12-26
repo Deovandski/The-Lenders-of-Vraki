@@ -27,7 +27,7 @@ This folder is the foundation **The Lenders of Vraki** will be built on: an idle
 | [12 — Economy](12-economy.md): a loan, a town, Forway's bill, seven centuries | Proposed, and playable, Dec 24, 2026 |
 | [13 — Events](13-events.md): the yearly question, the council, losing, the steward | Proposed, and playable, Dec 24, 2026 |
 | [14 — Screens and art](14-screens-and-art.md): the map, the town, phones and computers | Proposed, and playable, Dec 24, 2026 |
-| [15 — Technical architecture](15-technical-architecture.md): the engine, the world's data, saves, and testing it on people | Proposed, and playable, Dec 24, 2026 |
+| [15 — Technical architecture](15-technical-architecture.md): the engine, the world's data, saves, and testing it on people | Engine decided, the rest proposed, and playable, Dec 25, 2026 |
 | [16 — Depth, stewards and a clock that won't stop](16-depth-and-stewards.md): as hands-on as you want, a queue you can walk away from, stewards town by town, the no-stopping achievement | Direction decided, details proposed, Dec 25, 2026 |
 | [17 — The people of Vraki](17-people-of-vraki.md): names, trades, families, traits and vices, 10,000 people for each region, shared by all games | Asked for by Deovandski, details proposed, Dec 25, 2026 |
 | [18 — Stories, vices and blackmail](18-stories-vices-blackmail.md): stories players share, and what a lender does with what people hide | Direction decided, details proposed, Dec 25, 2026 |
