@@ -407,8 +407,9 @@ static func knock(g: Dictionary, id: String, i: int) -> float:
 	if s.s != "late" or Mods.rules(g).get("no_knocking", false):
 		return 0.0
 	var late: Dictionary = eco().late
-	var got := knock_worth(g, id, s)
-	s.k = float(s.k) + knock_share(g, s)
+	var share := minf(1.0 - float(s.k), float(late.knock) + Mods.add(g, "knock"))
+	s.k = float(s.k) + share
+	var got := owed(s, int(g.day)) * share * float(late.hand_bonus) * Mods.mult(g, "hand", id)
 	receive(g, id, s, got, "hand", "in:knocks")
 	Forway.offend(g, str(Vraki.town(id).region), float(late.knock_ire))
 	g.stats.knocks = int(g.stats.get("knocks", 0)) + 1
@@ -426,7 +427,7 @@ static func seize(g: Dictionary, id: String, i: int) -> float:
 	if s.s != "late" or Mods.rules(g).get("no_seizing", false):
 		return 0.0
 	var late: Dictionary = eco().late
-	var got := seize_worth(g, s)
+	var got := owed(s, int(g.day)) * (1.0 - float(s.k)) * minf(1.2, float(eco().seize_share) + Mods.add(g, "seize"))
 	receive(g, id, s, got, "hand", "in:seized")
 	Ledger.add(g, "lost:seized", float(s.p))
 	Forway.offend(g, str(Vraki.town(id).region), float(late.seize_ire) * Mods.mult(g, "seize_ire"))
