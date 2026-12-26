@@ -43,6 +43,10 @@
   "en": "The website",
   "t": "الموقع"
  },
+ "68609740f73f": {
+  "en": "This is the privacy policy of The Lenders of Vraki, the game and its website. Both are made by Deovandski Skibinski Junior (“Deovandski”). <strong>Neither one collects anything about you.</strong> Last changed on December 26, 2026.",
+  "t": "هذه سياسة الخصوصية الخاصة بـ The Lenders of Vraki، اللعبة وموقعها. كلاهما من صنع Deovandski Skibinski Junior («Deovandski»). <strong>لا يجمع أيٌّ منهما أي شيء عنك.</strong> آخر تغيير: 26 ديسمبر 2026."
+ },
  "7ceacdcaab4c": {
   "en": "Privacy policy",
   "t": "سياسة الخصوصية"
@@ -55,10 +59,6 @@
   "en": "The game",
   "t": "اللعبة"
  },
- "98c0eee29ed5": {
-  "en": "This is the privacy policy of The Lenders of Vraki, the game and its website. Both are made by Deovandski Skibinski Junior (“Deovandski”). <strong>Neither one collects anything about you.</strong> Last changed on December 25, 2026.",
-  "t": "هذه سياسة الخصوصية الخاصة بـ The Lenders of Vraki، اللعبة وموقعها. كلاهما من صنع Deovandski Skibinski Junior («Deovandski»). <strong>لا يجمع أيٌّ منهما أي شيء عنك.</strong> آخر تغيير: 25 ديسمبر 2026."
- },
  "9a1fc1731f62": {
   "en": "Questions",
   "t": "أسئلة"
@@ -67,9 +67,9 @@
   "en": "Write to <a href=\"mailto:Deovandski@outlook.com\">Deovandski@outlook.com</a>, or open an <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">issue</a> on GitHub, where everybody can read it. If you write an email, Deovandski sees your address and what you wrote. He uses them only to answer you, and deletes them if you ask.",
   "t": "راسل <a href=\"mailto:Deovandski@outlook.com\">Deovandski@outlook.com</a>، أو افتح <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">مشكلة (issue)</a> على GitHub، حيث يمكن للجميع قراءتها. إذا أرسلت بريدًا إلكترونيًا، يرى Deovandski عنوانك وما كتبته. ولا يستخدمهما إلا للرد عليك، ويحذفهما إذا طلبت ذلك."
  },
- "cce14c43696f": {
-  "en": "The game keeps your saves, your achievements and your settings (language, text size, sound volume, Dev Mode) on your device: in the browser’s storage (IndexedDB) when you play in a browser, or in the game’s own folder when it’s installed on a computer or a phone. It has no account, no ads and no analytics, and it sends nothing anywhere. In a browser, picking Chinese, Japanese, Korean, Arabic, Thai or Hindi downloads that language’s letters from this same website. “Move a save to another device” gives you your save as text to copy yourself. The Privacy policy and Terms of service buttons in the game’s Settings open this website in your browser.",
-  "t": "تحتفظ اللعبة بملفات حفظك وإنجازاتك وإعداداتك (اللغة، وحجم النص، ومستوى الصوت، ووضع المطوّر) على جهازك: في تخزين المتصفح (IndexedDB) عندما تلعب في متصفح، أو في مجلد اللعبة نفسها عندما تكون مثبّتة على حاسوب أو هاتف. ليس فيها حسابات ولا إعلانات ولا أدوات تحليل، ولا ترسل شيئًا إلى أي مكان. في المتصفح، يؤدي اختيار الصينية أو اليابانية أو الكورية أو العربية أو التايلاندية أو الهندية إلى تنزيل حروف تلك اللغة من هذا الموقع نفسه. ويعطيك «انقل حفظًا إلى جهاز آخر» حفظك على هيئة نص تنسخه بنفسك. أما زرّا «سياسة الخصوصية» و«شروط الخدمة» في إعدادات اللعبة فيفتحان هذا الموقع في متصفحك."
+ "d13e71795c4e": {
+  "en": "The game keeps your saves, your achievements and your settings (language, text size, sound volume, Dev Mode, and whether you closed or finished the guide for new players) on your device: in the browser’s storage (IndexedDB) when you play in a browser, or in the game’s own folder when it’s installed on a computer or a phone. It has no account, no ads and no analytics, and it sends nothing anywhere. In a browser, picking Chinese, Japanese, Korean, Arabic, Thai or Hindi downloads that language’s letters from this same website, and opening an office in a new region downloads the names of the (made-up) people who live there. “Move a save to another device” gives you your save as text to copy yourself. The Privacy policy and Terms of service buttons in the game’s Settings open this website in your browser.",
+  "t": "تحتفظ اللعبة بملفات حفظك وإنجازاتك وإعداداتك (اللغة، وحجم النص، ومستوى الصوت، ووضع المطوّر، وما إذا كنت قد أغلقت دليل اللاعبين الجدد أو أنهيته) على جهازك: في تخزين المتصفح (IndexedDB) عندما تلعب في متصفح، أو في مجلد اللعبة نفسها عندما تكون مثبّتة على حاسوب أو هاتف. ليس فيها حسابات ولا إعلانات ولا أدوات تحليل، ولا ترسل شيئًا إلى أي مكان. في المتصفح، يؤدي اختيار الصينية أو اليابانية أو الكورية أو العربية أو التايلاندية أو الهندية إلى تنزيل حروف تلك اللغة من هذا الموقع نفسه، ويؤدي فتح مكتب في منطقة جديدة إلى تنزيل أسماء الناس (الخياليين) الذين يعيشون فيها. ويعطيك «انقل حفظًا إلى جهاز آخر» حفظك على هيئة نص تنسخه بنفسك. أما زرّا «سياسة الخصوصية» و«شروط الخدمة» في إعدادات اللعبة فيفتحان هذا الموقع في متصفحك."
  },
  "d79f3c256bf6": {
   "en": "What The Lenders of Vraki keeps on your device, how to delete it, and who to ask. The game and its website collect nothing about you.",
