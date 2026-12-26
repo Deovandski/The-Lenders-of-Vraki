@@ -12,11 +12,13 @@ Drafted December 26, 2026, from one of Deovandski's messages. Its words are in t
 
 How all of it works is proposed.
 
-## Who they are (proposed)
+## Who they are (decided)
 
-**The adventurers are already there.** Among the [people of Vraki](17-people-of-vraki.md) about 1,600 have the trade in any year: Pearls, Amethysts, Aquamarines and a few Sapphires. They have a name, a home, a family, traits and vices. So nobody new is made, and nobody who was approved changes.
+**The adventurers are the ones already among the people, plus famous ones by hand.** He picked that on December 26, 2026. Among the [people of Vraki](17-people-of-vraki.md) about 1,600 have the trade in any year: Pearls, Amethysts, Aquamarines and a few Sapphires. They have a name, a home, a family, traits and vices. So nobody new is made, and nobody who was approved changes.
 
-**What's true about them in every game is on Vraki Atlas,** in `people/adventurers.json` and on its Adventurers page: the ranks, the kinds of quests, what a notice costs, how somebody disappears and what gives them away. Each line says if the lore wrote it, if Deovandski ruled it, or if it waits for him. What a loan costs and how many disappear is this game's own.
+**What's true about them in every game is on Vraki Atlas,** in `people/adventurers.json` and on its Adventurers page: the ranks, the kinds of quests, what a notice costs, how somebody disappears and what gives them away. Each line says if the lore wrote it, if Deovandski ruled it, or if it waits for him. **The famous ones** are known to every game: eight from the lore, and 28 of the people of Vraki with something they are known for. Those 28 are [proposed on Vraki Atlas](https://github.com/Deovandski/vraki-atlas/pull/28), and this game doesn't show them until he has gone through them.
+
+What a loan costs and how many disappear is this game's own.
 
 ## A loan is a quest (proposed)
 

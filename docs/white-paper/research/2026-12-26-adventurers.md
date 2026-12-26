@@ -14,8 +14,8 @@ The part of Deovandski's message about adventurers, word for word. The rest of i
 
 - **"Adventures"** is adventurers, from dictation.
 - **"Narigel"** is a nari gel. The one that fits is Fake Skin, which makes somebody look like somebody else (World Lore › Science - Nari Gels).
-- **"Coordinate with Atlas"**: what's true about adventurers in every game goes into Vraki Atlas, and this game reads it there. It is a [pull request there](https://github.com/Deovandski/vraki-atlas/pull/27), waiting for him.
-- **"We need to create adventures"**: the people of Vraki already hold about 1,600 adventurers in any year, with ranks as their trade. He approved those people as they are. So the proposal is to use them. Making new ones on top is the other choice, and he was asked.
+- **"Coordinate with Atlas"**: what's true about adventurers in every game goes into Vraki Atlas, and this game reads it there. It is [there](https://github.com/Deovandski/vraki-atlas/pull/27) since the same day.
+- **"We need to create adventures"**: the people of Vraki already hold about 1,600 adventurers in any year, with ranks as their trade. He approved those people as they are. So the proposal was to use them. Asked who the adventurers are, he picked "The same, plus famous ones by hand" (02:55 UTC), over only those people, and over making new ones on top.
 - **"Same with people as well"**: a borrower who flees from a late loan can be looked for too.
 
 ## What the lore already says

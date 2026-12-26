@@ -25,7 +25,7 @@ Everything that waits for Deovandski, in one list. When he answers, the answer g
 
 ## Adventurers
 
-36. **Are the adventurers the ones already among the people of Vraki?** ([22](22-adventurers.md)) The proposal is yes. The other ways are to add famous ones by hand, or to make new ones on top.
+36. **Which of the 28 famous adventurers stay, and is what they're known for right?** ([22](22-adventurers.md)) They're on Vraki Atlas as a proposal. Then: should they come to your offices more often, or cost more?
 37. **Is one loan one quest?** ([22](22-adventurers.md)) They borrow, walk to it, come back and pay. A longer debt over many quests would be the other way.
 38. **Should the game keep quiet about whether somebody died or ran off?** ([22](22-adventurers.md)) It does now, until they're found.
 39. **Is it right that handing a runaway to Forway makes others think twice?** ([22](22-adventurers.md)) Half as many run in that region for five years, and the family holds it against you.
