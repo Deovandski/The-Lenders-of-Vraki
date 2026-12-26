@@ -10,7 +10,7 @@ A saved game is one JSON object: the whole state the rules work on (`g` in `game
 | `user://saves/<time>-<id>.json` | A save the player made. As many as they like |
 | `user://saves/auto-<time>-<id>.json` | Made by the game at every council. The newest three are kept |
 | `user://achievements.json` | What was earned on this device, across every game |
-| `user://settings.json` | Language, text size, how loud the sounds are, and Dev Mode |
+| `user://settings.json` | Language, text size, how loud the sounds are, Dev Mode, and whether the guide for new players was closed or finished |
 
 In a browser, `user://` is the browser's own storage (IndexedDB). Files are written to a `.tmp` first and then renamed, so a crash never leaves half a save.
 
@@ -31,6 +31,7 @@ In a browser, `user://` is the browser's own storage (IndexedDB). Files are writ
 | `vault` | Money stored with Forway: `in`, `out` (on its way back) and `ready` (the day it's there), `old` (the least stored since the last council) and `keep` (months of earnings a standing order leaves in the house) |
 | `influence`, `gifted`, `favours` | Court id to 0 to 100; to the day of the last gift; and `<favour>:<court>` to the day it stops working |
 | `adv` | Adventurers with your money: who `asks`, who is `out`, who is `gone` and looked for (borrowers who fled too), who you have `known`, and when you `handed` somebody to Forway in a region. Read with a default, so it needed no new version |
+| `guide` | The quests for new players: which are `done`, the day it began, and a few things the rules can't see by themselves (all fields are at the top of `tutorial.gd`). A house without it has no guide, so it needed no new version |
 | `closed` | Towns Forway closed, and until which day |
 | `mods`, `asked`, `yearly`, `council`, `notices` | Choices still at work, questions asked lately, the question of the year, the council that's on, and warnings waiting to be read (see "Words" below) |
 | `ledger` | The house's books, for the graphs (see "The books" below) |

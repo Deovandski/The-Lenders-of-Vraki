@@ -35,6 +35,7 @@ func _ready() -> void:
 	_main.screen._start()
 	await _shot("new")
 	Game.start("The Lenders", "flatland-bandit-families")
+	Game.leave_guide()   # guide.gd is the one that looks at it
 	Game.set_paused(true)
 	Lending.lend(Game.g, "flatland", 0)
 	Game.changed.emit()

@@ -15,6 +15,8 @@ signal popped(town: String, shop: int, text: String, color: Color)
 
 var town := ""
 var _shop := -1
+## The pieces the guide points at, by its quests' names (Guide).
+var spots := {}
 
 
 func show_town(id: String) -> void:
@@ -45,6 +47,7 @@ func shape() -> Variant:
 
 
 func build() -> void:
+	spots = {}
 	var g := Game.g
 	var place := Vraki.town(town)
 	var open: bool = g.towns.has(town)
@@ -125,17 +128,19 @@ func _not_open() -> void:
 func _office() -> void:
 	if _shop >= 0:
 		_shop_card()
-	add_child(_all_button())
+	spots.lend = _all_button()
+	add_child(spots.lend)
 	var place := Vraki.town(town)
 	var row := Ui.row([])
 	if int(Game.g.towns[town].level) < int(place.levels):
-		row.add_child(buy(
+		spots.bigger = buy(
 			func() -> String: return Words.say("Better office ({level})", {"level": int(Game.g.towns[town].level) + 1}),
 			func() -> float: return Lending.level_cost(Game.g, town),
 			func() -> void:
 				if Lending.level_up(Game.g, town):
 					Sound.play("bigger"),
-			Ui.RAISED, "up"))
+			Ui.RAISED, "up")
+		row.add_child(spots.bigger)
 	if not Lending.minded(Game.g, town):
 		row.add_child(buy(func() -> String: return Words.say("Hire a clerk"), func() -> float: return Lending.clerk_cost(Game.g, town), func() -> void:
 			if Lending.hire_clerk(Game.g, town):
@@ -143,10 +148,12 @@ func _office() -> void:
 				Toasts.say(Words.say("The clerk collects and lends by itself now")), Ui.RAISED, "hat"))
 	if row.get_child_count() > 0:
 		add_child(row)
-	add_child(_terms())
+	spots.terms = _terms()
+	add_child(spots.terms)
 	_meters()
 	var steward := StewardCard.on_town(self, town)
 	if steward != null:
+		spots.steward = steward
 		add_child(steward)
 	add_child(Ui.button(Words.say("Who borrows here"), func() -> void: BorrowersList.open(self, town)))
 
@@ -205,7 +212,9 @@ func _terms() -> Control:
 	for terms: String in Lending.TERMS:
 		var on: bool = g.towns[town].terms == terms
 		var b := Act.make(BackerCard.lane_name(terms), func() -> void:
-			Game.act(func() -> void: Stewards.set_terms(Game.g, town, terms)), [{"icon": "percent", "value": Words.say("{rate} a day", {"rate": Words.percent(Lending.rate(terms, town))})}], Ui.lane_color(terms) if on else Ui.RAISED, "", Ui.INK if on else Ui.INK_LIGHT)
+			Game.act(func() -> void:
+				Tutorial.chose(Game.g)
+				Stewards.set_terms(Game.g, town, terms)), [{"icon": "percent", "value": Words.say("{rate} a day", {"rate": Words.percent(Lending.rate(terms, town))})}], Ui.lane_color(terms) if on else Ui.RAISED, "", Ui.INK if on else Ui.INK_LIGHT)
 		b.disabled = not terms in allowed
 		row.add_child(b)
 	var chips := Effects.terms(g, town, g.towns[town].terms)
@@ -375,7 +384,8 @@ func _late_card(s: Dictionary, i: int) -> void:
 		Lending.forgive(Game.g, town, i)
 		return Words.say("Forgiven. People will talk about it."), Color("2f5a41"), "dove"))
 	pieces.append(second)
-	add_child(Ui.card(pieces, Ui.RAISED, Ui.SHARK))
+	spots.late = Ui.card(pieces, Ui.RAISED, Ui.SHARK)
+	add_child(spots.late)
 
 
 ## A button that deals with a late loan, and what that does: the money, the

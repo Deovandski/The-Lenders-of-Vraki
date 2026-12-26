@@ -203,6 +203,8 @@ static func paint(on: CanvasItem, sign_: String, at: Vector2, size_: float, c: C
 		"close":
 			line.call([-5, -5, 5, 5], 2.2)
 			line.call([5, -5, -5, 5], 2.2)
+		"check":
+			line.call([-5.6, 0.4, -1.6, 4.6, 5.8, -4.8], 2.5)
 		"info":
 			ring.call(0, 0, 6.2, 1.6)
 			line.call([0, -0.8, 0, 3.4], 1.9)

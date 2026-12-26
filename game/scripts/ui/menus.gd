@@ -165,6 +165,10 @@ static func menu(over: Node) -> Modal:
 	m.body.add_child(Ui.button(Words.say("Saves"), func() -> void: saves(over)))
 	m.body.add_child(Ui.button(Words.say("Settings"), func() -> void: settings(over)))
 	m.body.add_child(Ui.button(Words.say("Achievements"), func() -> void: medals(over)))
+	# i18n: The guide for somebody new to the game, and the list of its quests
+	m.body.add_child(Ui.button(Words.say("First steps"), func() -> void:
+		m.close()
+		GuideList.open(over)))
 	if Saves.settings().get("dev", false):
 		m.body.add_child(Ui.button(Words.say("Dev Mode"), func() -> void: DevMenu.open(over)))
 	m.body.add_child(Ui.button(Words.say("Back to the title"), func() -> void:
