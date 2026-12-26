@@ -389,6 +389,7 @@ func _rivals() -> void:
 		m.close()
 	_main.screen.show_rival(Rivals.factions_near(g).keys()[0])
 	await _shot("rivals-faction")
+	await _bought(here[0], here[1])
 	_main.screen.show_town(town)
 	_main.screen._pages.town.press(0)
 	await _shot("rivals-town")
@@ -400,6 +401,41 @@ func _rivals() -> void:
 	await _zoomed("rivals-map-near", func(map: MapView) -> void: map.look(Vector2(home.x, home.y), 0.5))
 	_main.screen.map.show_overlay("none")
 	await _zoomed("rivals-map-in", func(map: MapView) -> void: map.fly_to(town))
+
+
+## A rival who's partly yours, one who's all yours, and what you changed.
+func _bought(part: String, all: String) -> void:
+	var g := Game.g
+	var had := float(g.money)
+	g.money = 1e12
+	Rivals.buy_parts(g, part, 1)
+	Rivals.buy_parts(g, all, 4)
+	var near := Rivals.factions_near(g).keys()
+	Rivals._sway(g, near[0], 1.2)
+	if near.size() > 1:
+		Rivals._sway(g, near[-1], -3.0)
+	g.money = had
+	Game.changed.emit()
+	for id: String in [part, all]:
+		_main.screen.show_rival(id)
+		var list: ScrollContainer = _main.screen._panel.get_node("rivals")
+		await _wait(2)
+		list.scroll_vertical = 460
+		await _shot("rivals-bought-" + ("part" if id == part else "all"))
+	var list: ScrollContainer = _main.screen._panel.get_node("rivals")
+	list.scroll_vertical = 900
+	await _shot("rivals-changed")
+	_main.screen._pages.rivals._ask_close(all)
+	await _shot("rivals-close")
+	for m in _main.find_children("*", "Modal", true, false):
+		m.close()
+	var last := EndingScreen.new()
+	last.shown = TestHouses.build("last-lender")
+	last.shown.ending = "last-lender"
+	Rivals.of(last.shown).fate["pearl-tax"] = {"d": 0, "how": "kept"}
+	_main.add_child(last)
+	await _shot("rivals-ending")
+	last.queue_free()
 
 
 ## A look at the map, once what's on it has arrived.

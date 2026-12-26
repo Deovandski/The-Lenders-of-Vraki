@@ -50,6 +50,15 @@ static func there(b: Dictionary, year: int) -> bool:
 	return years(b).any(func(y: Array) -> bool: return year >= int(y[0]) and year < int(y[1]))
 
 
+## The same, in this game: a faction the house broke backs nobody, and one it
+## kept going still does (Rivals).
+static func stands(g: Dictionary, b: Dictionary, year: int) -> bool:
+	match Rivals.fate(g, str(b.get("faction", ""))):
+		"broken": return false
+		"kept": return true
+	return there(b, year)
+
+
 ## The lane in a year: the Wood People start fair and turn shark.
 static func lane(b: Dictionary, year: int) -> String:
 	if b.has("lane_later") and year >= int(b.get("later_from", 9999)):
@@ -79,7 +88,7 @@ static func offers(g: Dictionary, year: int, generation: int) -> Array:
 	if generation <= 1:
 		return all().filter(func(b: Dictionary) -> bool: return b.group == "opening")
 	var here := all().filter(func(b: Dictionary) -> bool:
-		return joinable(b) and there(b, year) and generation >= int(effects(b.id).get("from_generation", 1)))
+		return joinable(b) and stands(g, b, year) and generation >= int(effects(b.id).get("from_generation", 1)))
 	var willing := here.filter(func(b: Dictionary) -> bool: return fits(g, b, year))
 	return willing if not willing.is_empty() else here
 
@@ -87,7 +96,7 @@ static func offers(g: Dictionary, year: int, generation: int) -> Array:
 ## The rival lender of a year, or "": Fine Print, then Thirty Days.
 static func rival(g: Dictionary, year: int) -> Dictionary:
 	for b: Dictionary in all():
-		if b.lane == "rival" and there(b, year) and g.backer != b.id:
+		if b.lane == "rival" and stands(g, b, year) and g.backer != b.id:
 			return b
 	return {}
 

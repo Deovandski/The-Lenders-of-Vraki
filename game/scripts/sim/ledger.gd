@@ -68,9 +68,10 @@ static func moved_by(g: Dictionary, name: String, by: float) -> void:
 
 ## Everything the house has, less what it owes: the balls in the chest and with
 ## Forway, what
-## borrowers still have of them, and what Forway owes back.
+## borrowers still have of them, what Forway owes back, and the quarters it owns
+## of its rivals.
 static func worth(g: Dictionary) -> float:
-	return Vault.all(g) + Lending.lent_out(g) + float(g.forway.owes) - float(g.forway.loan) - float(g.forway.arrears) - Forway.due(g)
+	return Vault.all(g) + Lending.lent_out(g) + float(g.forway.owes) + Rivals.shares(g) - float(g.forway.loan) - float(g.forway.arrears) - Forway.due(g)
 
 
 ## Every level there is, today.
@@ -97,7 +98,7 @@ static func today(g: Dictionary) -> Dictionary:
 	var towns := maxf(1.0, (g.towns as Dictionary).size())
 	var now := {
 		"money": float(g.money), "stash": Vault.stored(g), "lent": out, "worth": worth(g), "late": late,
-		"debt": float(g.forway.loan) + float(g.forway.arrears), "owed": float(g.forway.owes), "bill": Forway.due(g),
+		"debt": float(g.forway.loan) + float(g.forway.arrears), "owed": float(g.forway.owes), "shares": Rivals.shares(g), "bill": Forway.due(g),
 		"loans": loans, "late-loans": late_loans, "borrowers": borrowers, "offices": (g.towns as Dictionary).size(),
 		"strain": strain / towns, "trust": trust / towns * 100.0, "standing": float(g.standing), "renown": float(g.renown) * 100.0,
 		"head": int(g.generation),

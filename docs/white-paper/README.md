@@ -39,7 +39,7 @@ This folder is the foundation **The Lenders of Vraki** will be built on: an idle
 | [24 — First steps](24-first-steps.md): seven quests from the first loan to the first steward, and an X to do without | Asked for by Deovandski, details proposed, and playable, Dec 26, 2026 |
 | [25 — Gambits](25-gambits.md): six strategies for your stewards, each a list of "if this, then that" to use or to change | Direction decided, details proposed, and playable, Dec 26, 2026 |
 
-Research notes, Dec 24, 2026: [similar games](research/2026-12-24-similar-games.md) (the comparison behind chapter 01), [Deovandski's direction in his own words](research/2026-12-24-direction-in-his-own-words.md), and [his message that started the code](research/2026-12-24-start-building.md). Dec 25, 2026: [which engine](research/2026-12-25-game-engines.md). Dec 26, 2026: [adventurers](research/2026-12-26-adventurers.md), [less text, more chips](research/2026-12-26-chips-and-panels.md), [Constructor and its rivals](research/2026-12-26-constructor-and-rivals.md), [a tutorial](research/2026-12-26-first-month-tutorial.md), [gambits](research/2026-12-26-gambits.md), [stats and graphs](research/2026-12-26-stats-and-graphs.md), [money with Forway and influence](research/2026-12-26-stash-and-influence.md), [stewards with names](research/2026-12-26-stewards-by-name.md), [zooming into the towns](research/2026-12-26-zoom-into-the-towns.md).
+Research notes, Dec 24, 2026: [similar games](research/2026-12-24-similar-games.md) (the comparison behind chapter 01), [Deovandski's direction in his own words](research/2026-12-24-direction-in-his-own-words.md), and [his message that started the code](research/2026-12-24-start-building.md). Dec 25, 2026: [which engine](research/2026-12-25-game-engines.md). Dec 26, 2026: [adventurers](research/2026-12-26-adventurers.md), [less text, more chips](research/2026-12-26-chips-and-panels.md), [Constructor and its rivals](research/2026-12-26-constructor-and-rivals.md), [buying up rivals, and drift](research/2026-12-26-buying-rivals-and-drift.md), [a tutorial](research/2026-12-26-first-month-tutorial.md), [gambits](research/2026-12-26-gambits.md), [stats and graphs](research/2026-12-26-stats-and-graphs.md), [money with Forway and influence](research/2026-12-26-stash-and-influence.md), [stewards with names](research/2026-12-26-stewards-by-name.md), [zooming into the towns](research/2026-12-26-zoom-into-the-towns.md).
 
 ## Fixed requirements
 
@@ -51,12 +51,12 @@ All from Deovandski, December 24, 2026, unless a line has another date.
 - **It produces stories** that players share (December 25). Lenders can tap into people's vices, and blackmail is an option.
 - **You are a lender.** Neutral to good means slow growth. Cranking out the debt is fast, and draws ire. Forway has to be paid off.
 - **Halfway between a grinder and Civilization 5:** strategy, a real ending, and game over states.
-- **Rival loan sharks** with names and faces, who act for or against you by their character (December 26). The player can bend the story.
+- **Rival loan sharks** with names and faces, who act for or against you by their character (December 26). The player can buy them up, and can bend the story.
 - **From 700 to 1390 A.G.,** on the world map as it stands. Factions rise and fall. Cities and kingdoms don't change.
 - **One second per day,** so actual days pass. The whole run is about 70 hours.
 - **While the player is away, the game pauses at the next big decision.** A "decide for me" option, a steward who plays safe while the game is open, covers players who want autoplay.
 - **A generation is 30 years,** about three hours.
-- **A game over is final, and players can save as often as they want.** Every ending leaves the world in the same state.
+- **A game over is final, and players can save as often as they want.** What a player changes in the world stays changed in that save, up to its ending. The Atlas stays as it is.
 - **Browser and mobile first, and Steam with achievements.** Steam Deck is nice to have.
 - **No ads, timers or purchases.**
 - **The years after 1039 A.G. are official lore,** so anything set there needs his ruling first.

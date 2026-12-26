@@ -52,6 +52,7 @@ func _draw() -> void:
 
 static func stance_color(stance: String) -> Color:
 	match stance:
+		"yours": return Ui.PAPER
 		"friend": return Ui.GOOD
 		"friendly": return Ui.GOOD.lerp(Ui.DIM, 0.45)
 		"unfriendly": return Ui.GOLD
@@ -67,7 +68,7 @@ static func part(g: Dictionary, who: String, gone := false) -> Rect2:
 	var age := Rivals.age(g, who)
 	var stance := "wary" if gone else Rivals.stance(g, who)
 	var column := (0 if age < GROWN else (2 if age > OLD else 1)) * 3
-	column += 0 if stance in ["friend", "friendly"] else (2 if stance in ["unfriendly", "enemy"] else 1)
+	column += 0 if stance in ["friend", "friendly", "yours"] else (2 if stance in ["unfriendly", "enemy"] else 1)
 	return Rect2(column * CELL, int(_rows[who]) * CELL, CELL, CELL)
 
 

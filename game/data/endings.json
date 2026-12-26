@@ -1,12 +1,12 @@
 {
 	"_about": [
-		"How the game ends in 1390 A.G. (white paper 06). That there is an ending, and that every one leaves the world as it was, is decided; these six, and what they need, are proposed.",
+		"How the game ends in 1390 A.G. (white paper 06). That there is an ending is decided, and so is that the world ends up the way this game left it, whatever the Atlas says (Deovandski, 2026-12-26: \"the word should alter and go alongside their save to whatever endpoint that goes\"). These seven, and what they need, are proposed.",
 		"They are checked in this order, and the first that fits is the one. 'survived' is what is left."
 	],
 	"endings": [
 		{"id": "one-nation", "name": "One nation", "backer": "black-sapphires", "text": "The kingdoms still stand. So does the plan, and it has never been this well paid for. Nobody will write down where the money came from. You taught them that."},
 		{"id": "forway-owes-you", "name": "Forway owes you", "owes_over_bill": 1.0, "standing_under": 0, "text": "By now a handful of people own most of Forway, and you are one of them. Its bill still comes every five years. You take it off what it owes you, and send back the change."},
-		{"id": "last-lender", "name": "The last lender", "no_rivals_left": true, "min_towns": 8, "text": "For one winter nobody else lends money anywhere. The whole trade is yours, and there's nobody left to argue with. In spring a new sign goes up across the street. You almost send flowers."},
+		{"id": "last-lender", "name": "The last lender", "no_rivals_left": true, "min_towns": 8, "text": "For one winter nobody lends money anywhere without your say. The whole trade is yours, and there's nobody left to argue with. In spring a new sign goes up across the street. You almost send flowers."},
 		{"id": "the-table", "name": "A table for lenders", "rival_friends": 3, "min_towns": 8, "text": "Once a year the lenders of Vraki eat together. It used to end with a fire. Now it ends with the bill, and everyone argues about letting you pay it."},
 		{"id": "trusted-house", "name": "The trusted house", "standing_over": 25, "thriving_share": 0.6, "min_towns": 8, "text": "You got rich slowly, and people are glad you did. In most towns where you have an office, the shops are taller than it is."},
 		{"id": "never-noticed", "name": "Never noticed", "every_region": true, "ire_under": 25, "clean_years": 60, "text": "There is an office of yours in every region, and a clean page with your name on it in every embassy. Everyone owes you something. Nobody has noticed that it's everyone."},

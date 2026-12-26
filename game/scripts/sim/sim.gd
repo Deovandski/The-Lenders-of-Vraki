@@ -85,7 +85,8 @@ static func _new_year(g: Dictionary) -> void:
 	if (g.mods as Array).size() != before:
 		Mods.dirty()
 	for e: Array in Vraki.events(year):
-		News.tell(g, "world", e[0])
+		if Rivals.by_the_book(g, e[1], year):
+			News.tell(g, "world", e[0])
 	Rivals.year(g)
 	var bank: Dictionary = Mods.rules(g).get("banks_until", {})
 	if float(g.get("banked", 0.0)) > 0.0 and (bank.is_empty() or year >= int(bank.year)):
