@@ -34,6 +34,10 @@ HusbandOutWorld looks at Vraki Atlas several times a day and keeps one pull requ
 - A town **without a picture** gets its office and shops on the bare map.
 - The tests name anything that no longer fits, such as a backer who starts in a town that's gone, or a town with no room for its shops.
 
+## The books add up
+
+`scripts/sim/ledger.gd` writes down every Pearl that comes in, goes out or is lost, under a name, next to the line of the rules that moves it. At the end of a month, a year and a council it closes a row, with how things stood that day. The stats ([23](23-stats-and-graphs.md)) only read those rows. Money that moves without a name shows up as "other", and `tests/test_ledger.gd` fails on it. The graphs are drawn in code by one class, `scripts/ui/chart.gd`, with no library.
+
 ## Chips say what the rules do
 
 `scripts/sim/effects.gd` turns a bonus, a tradition or an answer into a list of effects, from the same data the rules read. A deal with a late borrower is tried on a copy of the house with the real rules, so a button never promises anything else than what happens. The screens only draw that list as chips ([14](14-screens-and-art.md)). Each kind has one line in `data/chips.json`, and `tests/test_chips.gd` fails when an effect has none.
