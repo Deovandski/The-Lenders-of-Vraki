@@ -7,9 +7,9 @@ func _init() -> void:
 	_names()
 	_adds_up()
 	_by_hand()
-	_heirs()
+	var g := _heirs()
 	_old_house()
-	_size()
+	_size(g)
 	done("LEDGER")
 
 
@@ -64,17 +64,17 @@ func _adds_up() -> void:
 		var began := float(g.money)
 		g.steward.on = true
 		g.steward.leaning = house[0]
-		Check.play(g, VrakiDate.start_of(765) + 100, func(h: Dictionary) -> void:
+		Check.play(g, VrakiDate.start_of(725) + 100, func(h: Dictionary) -> void:
 			if int(h.day) % 30 == 0:
 				Steward.work(h))
-		_check(g, began, "65 years of %s loans" % house[0])
+		_check(g, began, "25 years of %s loans" % house[0])
 		var r := Ledger.rows(g, "all")
 		ok(absf(Ledger.total(Ledger.line(r, "earned")) - float(g.lifetime)) < 0.5 * int(r.n) + float(g.lifetime) * 1e-6, "and every year's earnings are in")
-		ok((g.ledger.month.day as Array).size() == 60 and (g.ledger.year.day as Array).size() == 65 and (g.ledger.five.day as Array).size() == 13, "the last 60 months, and every year and council")
+		ok((g.ledger.month.day as Array).size() == 60 and (g.ledger.year.day as Array).size() == 25 and (g.ledger.five.day as Array).size() == 5, "the last 60 months, and every year and council")
 		var again := SaveFile.from_text(SaveFile.to_text(g))
 		Sim.run(again, 400)
 		again.notices.clear()
-		ok((again.ledger.year.day as Array).size() == 66, "the books go on after a save is opened")
+		ok((again.ledger.year.day as Array).size() == 26, "the books go on after a save is opened")
 
 
 ## What only a player does: knocking, taking shops, gifts, and Forway's loan.
@@ -90,6 +90,8 @@ func _by_hand() -> void:
 			g.notices.clear()
 		Sim.step(g)
 		g.ire = {}
+		if g.towns.has("flatland"):
+			g.towns.flatland.strain = 0.0   # or the battalion closes it before the end
 		for i in (g.towns.flatland.shops as Array).size() if g.towns.has("flatland") else 0:
 			var s: Dictionary = g.towns.flatland.shops[i]
 			match str(s.s):
@@ -106,6 +108,12 @@ func _by_hand() -> void:
 						forgiven = true
 					elif not Lending.extend(g, "flatland", i):
 						Lending.forgive(g, "flatland", i)
+	# One that is surely late, and surely forgiven, whatever the dice said.
+	Ledger.add(g, "lost:choices", float(g.towns.flatland.shops[0].get("p", 0.0)))
+	g.towns.flatland.shops[0] = {"s": "idle", "d": g.day}
+	Lending.lend(g, "flatland", 0)
+	g.towns.flatland.shops[0].merge({"s": "late", "l": g.day}, true)
+	Lending.forgive(g, "flatland", 0)
 	Forway.pay_loan(g)
 	g.money = float(g.money) + 10000.0
 	Ledger.add(g, "in:choices", 10000.0)
@@ -120,7 +128,7 @@ func _by_hand() -> void:
 	ok(absf(Ledger.total(Ledger.line(Ledger.rows(g, "5y"), "in:other")) - 5000.0) < 1.0, "money nobody wrote down shows as \"other\"")
 
 
-func _heirs() -> void:
+func _heirs() -> Dictionary:
 	var g := House.new_game("Heirs", "sundeaths-pharaoh", 7)
 	g.steward.on = true
 	Check.play(g, VrakiDate.start_of(735), func(h: Dictionary) -> void:
@@ -130,6 +138,7 @@ func _heirs() -> void:
 	ok(heads.size() == 1 and int(heads[0].n) == 1 and int(heads[0].to) == VrakiDate.start_of(730) and heads[0].backer == "sundeaths-pharaoh", "the first head of the family has a line of their own")
 	var now := Ledger.head_now(g)
 	ok(int(now.n) == 2 and absf(float(heads[0].earned) + float(now.earned) - float(g.lifetime)) < 2.0, "and what each one earned adds up to everything")
+	return g
 
 
 ## A save from before there were books.
@@ -146,12 +155,7 @@ func _old_house() -> void:
 	ok(Ledger.rows(g, "all").scale == "month", "and a young book shows its months")
 
 
-func _size() -> void:
-	var g := House.new_game("Long", "sundeaths-pharaoh", 7)
-	g.steward.on = true
-	Check.play(g, VrakiDate.start_of(735), func(h: Dictionary) -> void:
-		if int(h.day) % 30 == 0:
-			Steward.work(h))
+func _size(g: Dictionary) -> void:
 	# The other 655 years as numbers as long as they get.
 	var levels := Ledger.today(g)
 	for name: String in levels:

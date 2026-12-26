@@ -125,6 +125,17 @@ func _ready() -> void:
 		(_main.screen._panel.get_node(p) as ScrollContainer).scroll_vertical = 9999
 		await _shot(p + "-end")
 		Fold.forget()
+	_main.screen.show_stats()
+	for p: String in StatsScreen.PAGES:
+		_main.screen._stats.show_page(p)
+		await _shot("stats-" + p)
+		if p == "worth":   # what a finger on a graph shows
+			_main.screen._stats._cards[0].chart._look(20)
+			await _shot("stats-look")
+		elif p == "anger":   # who is biggest stands lower on the page
+			(_main.screen._stats.find_children("*", "ScrollContainer", true, false)[-1] as ScrollContainer).scroll_vertical = 700
+			await _shot("stats-rivals")
+	_main.screen.show_stats(false)
 	Check.play(Game.g, VrakiDate.start_of(745) - 1)
 	Sim.step(Game.g)
 	Game.council_began.emit()

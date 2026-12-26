@@ -103,6 +103,8 @@ static func today(g: Dictionary) -> Dictionary:
 	}
 	for r: Dictionary in Vraki.regions():
 		now["ire:" + str(r.id)] = Forway.ire(g, r.id)
+	for id: String in Rivals.alive(g):
+		now["rival:" + id] = Rivals.size(g, id)
 	return now
 
 
