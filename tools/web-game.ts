@@ -39,7 +39,7 @@ for (const file of fs.readdirSync(path.join(game, 'assets', 'fonts')).filter((f)
   console.log(`fonts/${file} ${(fs.statSync(path.join(letters, file)).size / 1e3).toFixed(0)} KB`);
 }
 
-// So do the pictures of the towns (3.7 MB): each is fetched when somebody comes close enough to see it
+// So do the pictures of the towns (3.4 MB): each is fetched when somebody comes close enough to see it
 // (scripts/map/town_layer.gd).
 const from = path.join(game, 'world', 'towns');
 const towns = path.join(out, 'towns');

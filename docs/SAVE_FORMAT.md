@@ -32,6 +32,7 @@ In a browser, `user://` is the browser's own storage (IndexedDB). Files are writ
 | `influence`, `gifted`, `favours` | Court id to 0 to 100; to the day of the last gift; and `<favour>:<court>` to the day it stops working |
 | `closed` | Towns Forway closed, and until which day |
 | `mods`, `asked`, `yearly`, `council`, `notices` | Choices still at work, questions asked lately, the question of the year, the council that's on, and warnings waiting to be read (see "Words" below) |
+| `ledger` | The house's books, for the graphs (see "The books" below) |
 | `news`, `stats`, `steward` | The book, the counts achievements use, and the steward with its report |
 | `over`, `ending` | How the game was lost, or how it ended |
 | `test` | Only in a house made by Dev Mode: true. It's never written to `now.json`, isn't saved at a council and earns no achievements. One the player saves by hand stays a test house |
@@ -39,6 +40,20 @@ In a browser, `user://` is the browser's own storage (IndexedDB). Files are writ
 Towns, regions and backers are saved by id. A town that is taken off the world map closes when the save is opened. Everything else about it (where it is, its people, its layout) is read fresh, so a changed map shows in old saves too.
 
 **Borrowers are saved by number.** A shop has `who`, the person's number in the file of its town's region; `till`, the day they're gone; and `kin`, what their family remembers. Vraki Atlas never changes a number once a region is approved. Their name, trade and family are read fresh. A shop without `who` (from an older save, in Cruro, or while a browser fetches the file) gets somebody as soon as there is one, so this needed no new version.
+
+## The books
+
+`ledger` is what `scripts/sim/ledger.gd` wrote down. A save without it starts its books on the day it's opened, so this needed no new version.
+
+| Key | What it is |
+| --- | --- |
+| `since` | The day the books began |
+| `month`, `year`, `five` | The closed rows: the last 60 months, the last 90 years, and every five years. `day` is a list of the days they closed; every other key is a name with a list just as long, in whole Pearls. A name starting with `in:`, `out:`, `lost:`, `n:` or `r:` (a region), and `earned`, is what happened in that time. Any other name is how things stood on that day |
+| `sum` | What happened since the last row, for each of the three |
+| `heads` | A line for each head of the family who is gone: `n`, `backer`, `from`, `to`, `earned` |
+| `money`, `lent`, `done`, `counted` | What the books last counted, to notice money that moved without a name |
+
+A town has `year`, what it earned last year, and `then`, what it had earned by the start of this one. **A name in the books is in people's saves:** never rename one.
 
 ## Words
 

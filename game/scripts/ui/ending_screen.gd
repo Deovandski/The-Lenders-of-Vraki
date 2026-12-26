@@ -34,5 +34,21 @@ func _ready() -> void:
 		+ facts.map(func(f: Array) -> Control: return Ui.row([Ui.text(f[0], 14, Color("6b5147")), Ui.label(f[1], 14, Ui.INK, "bold")]))
 		+ [Ui.text(Words.say("This is final, but every save you made is still there.") if lost else Words.say("The world is as it was. Only the book is different."), 13, Color("6b5147")),
 		Ui.main_button(Words.say("Back to the title") if shown.is_empty() else Words.say("Close"), func() -> void: done.emit())])
+	if shown.is_empty():
+		# i18n: Opens the graphs of the whole game
+		var look := Ui.button(Words.say("See how it went"), _stats)
+		var all := box.get_child(0)
+		all.add_child(look)
+		all.move_child(look, -2)
 	box.custom_minimum_size.x = minf(420.0, get_viewport_rect().size.x - 28.0)
 	card.add_child(box)
+
+
+## All of it as graphs, over the letter.
+func _stats() -> void:
+	StatsScreen.page = "worth"
+	StatsScreen.span = "all"
+	var stats := StatsScreen.new()
+	stats.closed.connect(stats.queue_free)
+	add_child(stats)
+	stats.set_anchors_and_offsets_preset(PRESET_FULL_RECT)
