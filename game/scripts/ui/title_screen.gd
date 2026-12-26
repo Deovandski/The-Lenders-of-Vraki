@@ -144,7 +144,13 @@ func _start() -> void:
 func _pick() -> void:
 	_box.alignment = BoxContainer.ALIGNMENT_BEGIN
 	_box.add_child(Ui.title(Words.say("A new house"), 26))
-	_box.add_child(Ui.text(Words.say("You run a guild that lends money. It's the year {year}. Loans run for thirty days, and a day is a second.", {"year": VrakiDate.first_year()}), 15))
+	_box.add_child(Chip.rows([
+		{"icon": "book", "name": Words.say("The year"), "value": str(VrakiDate.first_year()), "about": Words.say("The story runs from {from} to {to}.", {"from": VrakiDate.first_year(), "to": int(VrakiDate.config().end_year)})},
+		{"kind": "loan-days", "value": VrakiDate.brief(int(Lending.eco().loan_days))},
+		{"kind": "day-length", "value": VrakiDate.real_time(1)}]))
+	# Open for somebody who has never played, one line for everybody else.
+	_box.add_child(Fold.make("how-it-works", Words.say("How it works"), func() -> Array:
+		return [Ui.text(Words.say("You run a guild that lends money. It's the year {year}. Loans run for thirty days, and a day is a second.", {"year": VrakiDate.first_year()}), 15)], [], "info", Saves.list().is_empty() and Saves.medals().is_empty()))
 	var edit := LineEdit.new()
 	edit.text = _name
 	edit.max_length = 28
