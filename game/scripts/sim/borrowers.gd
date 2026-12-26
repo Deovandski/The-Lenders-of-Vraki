@@ -31,7 +31,7 @@ static func who(s: Dictionary) -> int:
 
 
 ## Everybody who can't be picked in a town: they have a shop there, or they
-## lost one not long ago.
+## lost one not long ago, or they work for you as a steward.
 static func taken(g: Dictionary, id: String, gone := true) -> Dictionary:
 	var out := {}
 	var t: Dictionary = g.towns[id]
@@ -41,6 +41,9 @@ static func taken(g: Dictionary, id: String, gone := true) -> Dictionary:
 	if gone:
 		for p: Variant in t.get("gone", []):
 			out[int(p)] = true
+	for seat: String in Stewards.all_of(g):
+		if People.region_of(seat) == People.region_of(id):
+			out[int(g.stewards[seat].who)] = true
 	return out
 
 

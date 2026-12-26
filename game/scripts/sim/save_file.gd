@@ -46,6 +46,11 @@ static func checked(g: Dictionary) -> Dictionary:
 	for id: String in (g.towns as Dictionary).keys():
 		if not Vraki.town(id).get("lends", false):
 			g.towns.erase(id)
+	# So does the post of a steward there, or of somebody the files don't know.
+	for seat: String in Stewards.all_of(g).keys():
+		var all := Stewards.people_of(seat)
+		if not g.towns.has(seat) or (all != null and int(g.stewards[seat].who) >= all.count):
+			g.stewards.erase(seat)
 	if (g.towns as Dictionary).is_empty() and g.get("over", "") == "":
 		return {}
 	Mods.dirty()

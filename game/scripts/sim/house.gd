@@ -11,7 +11,7 @@ static func new_game(name: String, backer: String, seed_ := 0) -> Dictionary:
 		"money": 0.0, "lifetime": 0.0, "council_earned": 0.0, "year_earned": 0.0, "month_earned": 0.0, "last_year": 0.0, "months": [],
 		"generation": 1, "backer": "", "backed_since": 0, "traditions": {}, "standing": 0.0, "renown": 1.0, "terms": "neutral",
 		"ire": {}, "forway": Forway.new_state(), "towns": {}, "closed": {}, "mods": [], "asked": {},
-		"yearly": "", "council": {}, "notices": [], "news": [], "stats": {},
+		"yearly": "", "council": {}, "notices": [], "news": [], "stats": {}, "stewards": {},
 		"steward": {"on": false, "leaning": "neutral", "report": []}, "over": "", "ending": "",
 	}
 	g.money = float(Lending.eco().start_money)
@@ -77,6 +77,7 @@ static func start_council(g: Dictionary) -> void:
 		g.council.answered = true
 	if g.council.heir:
 		g.council.offers = tradition_offers(g)
+	Stewards.council(g)
 
 
 static func answer(g: Dictionary, i: int) -> void:
@@ -169,6 +170,7 @@ static func succeed(g: Dictionary, backer: String, tradition: String) -> bool:
 	g.standing = float(g.standing) * 0.7
 	g.forway.bribes = 0
 	g.generation = int(g.generation) + 1
+	Stewards.new_head(g)
 	_take_backer(g, backer)
 	for id: String in g.towns:
 		Lending.fill(g, id)

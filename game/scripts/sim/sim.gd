@@ -69,6 +69,7 @@ static func _new_year(g: Dictionary) -> void:
 	var year := VrakiDate.year(int(g.day))
 	g.last_year = g.year_earned
 	g.year_earned = 0.0
+	Stewards.year(g)
 	var before := (g.mods as Array).size()
 	g.mods = g.mods.filter(func(m: Dictionary) -> bool: return int(m.until) > int(g.day))
 	if (g.mods as Array).size() != before:

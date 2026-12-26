@@ -3,12 +3,14 @@ extends Check
 ## player who knocks on doors: a measurement (a table of every 30 years) and a
 ## test that nothing breaks and the money neither stalls nor runs away.
 ##   godot --headless --path game -s res://tests/full_run.gd -- shark active
+## With "hired" it has a steward of its own in every city it can pay for.
 
 
 func _init() -> void:
 	var args := OS.get_cmdline_user_args()
 	var leaning: String = args[0] if not args.is_empty() else "neutral"
 	var active := "active" in args
+	var hired := "hired" in args
 	var backer: String = {"fair": "tolerideme-farm-villages", "neutral": "sundeaths-pharaoh", "shark": "flatland-bandit-families"}[leaning]
 	for a in args:
 		if not Backers.get_one(a).is_empty():
@@ -26,6 +28,14 @@ func _init() -> void:
 		var d := int(h.day)
 		if d % (30 if d < 7300 else 120) == 0:
 			Steward.work(h)
+		if hired and d % 10 == 0:
+			Stewards.work(h)
+			if d % 180 == 0:
+				for id: String in h.towns:
+					if Stewards.can_hire(h, id) == "":
+						for c: Dictionary in Stewards.candidates(h, id).slice(1, 2):
+							if float(c.price) < Lending.free_money(h) * 0.5:
+								Stewards.hire(h, id, c)
 		if active and d % 5 == 0 and int(h.forway.signatures) < 2:   # after two signatures anyone would stop
 			for id: String in h.towns:
 				for i in (h.towns[id].shops as Array).size():

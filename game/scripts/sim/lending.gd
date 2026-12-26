@@ -228,9 +228,11 @@ static func set_terms(g: Dictionary, id: String, terms: String) -> bool:
 	return true
 
 
-## Closes an office. What's lent there is lost with it.
+## Closes an office. What's lent there is lost with it, and a city's steward
+## has nothing left to run.
 static func lose_office(g: Dictionary, id: String) -> void:
 	g.towns.erase(id)
+	Stewards.all_of(g).erase(id)
 	Mods.dirty()
 
 
@@ -260,7 +262,8 @@ static func lend_all(g: Dictionary, id: String) -> int:
 	return n
 
 
-## Money comes back. `how`: "door" (they brought it), "clerk" or "hand".
+## Money comes back. `how`: "door" (they brought it), "clerk", "steward" or
+## "hand".
 ## What's left of the loan itself comes first, the rest is profit.
 static func receive(g: Dictionary, id: String, s: Dictionary, amount: float, how: String) -> float:
 	var t: Dictionary = g.towns[id]
@@ -271,12 +274,16 @@ static func receive(g: Dictionary, id: String, s: Dictionary, amount: float, how
 	if raw <= 0.0:
 		return 0.0
 	var profit := raw * (1.0 - clampf(Mods.add(g, "cut"), 0.0, 0.6))
-	if how == "clerk":
+	var boss := Stewards.of(g, id)
+	if how == "clerk" and boss.is_empty():
 		profit *= 1.0 - float(eco().office.clerk_wage) * Mods.mult(g, "clerk")
 	if g.get("away", false):
 		profit *= float(eco().away) * Mods.mult(g, "away")
-	if g.steward.on:
-		profit *= float(eco().steward)
+	if boss.is_empty():
+		if g.steward.on:
+			profit *= float(eco().steward)
+	elif how != "hand":   # what you do yourself, you keep
+		profit = Stewards.hands_over(g, boss, profit)
 	_weigh(g, id, str(s.t), raw / unit(g, id))
 	var bank: Dictionary = Mods.rules(g).get("banks_until", {})
 	if not bank.is_empty() and VrakiDate.year(int(g.day)) < int(bank.year) and Vraki.town(id).region == bank.region:
@@ -400,13 +407,13 @@ static func knock(g: Dictionary, id: String, i: int) -> float:
 
 
 ## Takes the shop for the debt. Belongings count at half their worth (Lore).
-static func seize(g: Dictionary, id: String, i: int) -> float:
+static func seize(g: Dictionary, id: String, i: int, how := "hand") -> float:
 	var s: Dictionary = g.towns[id].shops[i]
 	if s.s != "late" or Mods.rules(g).get("no_seizing", false):
 		return 0.0
 	var late: Dictionary = eco().late
 	var got := owed(s, int(g.day)) * (1.0 - float(s.k)) * minf(1.2, float(eco().seize_share) + Mods.add(g, "seize"))
-	receive(g, id, s, got, "hand")
+	receive(g, id, s, got, how)
 	Forway.offend(g, str(Vraki.town(id).region), float(late.seize_ire) * Mods.mult(g, "seize_ire"))
 	add_strain(g, id, float(late.seize_strain))
 	g.stats.seized = int(g.stats.get("seized", 0)) + 1
@@ -462,6 +469,11 @@ static func run(g: Dictionary, id: String) -> void:
 	t.next = next
 
 
+## Is there a clerk, or a steward who does a clerk's work?
+static func minded(g: Dictionary, id: String) -> bool:
+	return g.towns[id].clerk or not Stewards.of(g, id).is_empty()
+
+
 ## Does somebody deal with this loan when you don't?
 static func _by_itself(g: Dictionary, id: String, terms: String) -> bool:
 	return bool(eco().terms[terms].by_itself) or bool(Mods.rules(g).get("all_by_itself", false))
@@ -473,7 +485,7 @@ static func _due(g: Dictionary, id: String, i: int, s: Dictionary) -> void:
 	match str(s.s):
 		"idle":
 			Borrowers.look(g, id, i)
-			if not ((t.clerk or _by_itself(g, id, t.terms)) and lend(g, id, i)):
+			if not ((minded(g, id) or _by_itself(g, id, t.terms)) and lend(g, id, i)):
 				s.d = day + 3
 		"shut", "rival":
 			t.shops[i] = idle(s, day + 1)
@@ -487,12 +499,12 @@ static func _due(g: Dictionary, id: String, i: int, s: Dictionary) -> void:
 				s.d = NEVER
 				if _by_itself(g, id, str(s.t)):
 					collect(g, id, i, "door")
-				elif t.clerk:
+				elif minded(g, id):
 					collect(g, id, i, "clerk")
 			else:
 				s.s = "late"
 				s.l = day
-				s.d = day + (5 if t.clerk or _by_itself(g, id, str(s.t)) else int(eco().late.flees_after))
+				s.d = day + (5 if minded(g, id) or _by_itself(g, id, str(s.t)) else int(eco().late.flees_after))
 		"late":
 			_late(g, id, i, s)
 
@@ -513,9 +525,15 @@ static func _late(g: Dictionary, id: String, i: int, s: Dictionary) -> void:
 	s.d = flees
 	if Mods.rules(g).get("late_by_hand", false):
 		return
+	var boss := Stewards.of(g, id)
+	if not boss.is_empty() and Stewards.forgives(id, boss):
+		forgive(g, id, i, "clerk")
+		return
 	if extend(g, id, i, "clerk"):
 		return
-	if s.t != "shark":
+	if not boss.is_empty() and Stewards.seizes(g, id, boss):
+		seize(g, id, i, "steward")
+	elif s.t != "shark":
 		forgive(g, id, i, "clerk")
 
 
