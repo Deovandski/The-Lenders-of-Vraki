@@ -249,14 +249,8 @@ func _make_over_map() -> void:
 		b.size_flags_horizontal = SIZE_SHRINK_BEGIN
 		_over_map.add_child(b)
 		_live.append(func() -> void: Ui.paint(b, Ui.GOLD if map.overlay == o[0] else Color(Ui.NIGHT, 0.85), Ui.INK if map.overlay == o[0] else Ui.INK_LIGHT))
-	var stats := Ui.button("", func() -> void: show_stats(), Color(Ui.NIGHT, 0.85))
 	# i18n: The graphs: how the house did over time
-	stats.tooltip_text = Words.say("Stats")
-	stats.size_flags_horizontal = SIZE_SHRINK_BEGIN
-	stats.custom_minimum_size.x = Ui.TAP
-	var graph := Glyph.of("chart", 18.0)
-	graph.set_anchors_and_offsets_preset(PRESET_CENTER, PRESET_MODE_MINSIZE)
-	stats.add_child(graph)
+	var stats := Glyph.button("chart", Words.say("Stats"), func() -> void: show_stats(), Color(Ui.NIGHT, 0.85))
 	_over_map.add_child(stats)
 	_over_map.add_child(Ui.gap())
 	_collect = Ui.main_button("", _collect_everywhere)
