@@ -132,7 +132,8 @@ func _office() -> void:
 			func() -> float: return Lending.level_cost(Game.g, town),
 			func() -> void:
 				if Lending.level_up(Game.g, town):
-					Sound.play("bigger"), Ui.RAISED, "up"))
+					Sound.play("bigger"),
+			Ui.RAISED, "up"))
 	if not Game.g.towns[town].clerk:
 		row.add_child(buy(func() -> String: return Words.say("Hire a clerk"), func() -> float: return Lending.clerk_cost(Game.g, town), func() -> void:
 			if Lending.hire_clerk(Game.g, town):

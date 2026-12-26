@@ -153,17 +153,26 @@ static func of_deal(g: Dictionary, id: String, i: int, what: String) -> Array:
 
 # ---------------------------------------------------------------- the backer
 
-## What a backer's bonus and catch do in a year, best things first.
-static func of_backer(id: String, year: int) -> Array:
+## What a backer's bonus and catch do in a year, best things first. Some of
+## them change with the years they have stood behind the house (`backed`).
+static func of_backer(id: String, year: int, backed := 0.0) -> Array:
 	var r := Backers.rules(id, year)
-	var out := of_mods(r.get("mods", {})) + of_adds(r.get("add", {}))
+	var grows: Dictionary = r.get("grows", {})
+	var adds: Dictionary = r.get("add", {}).duplicate()
+	if grows.has("cut"):
+		adds.cut = float(adds.get("cut", 0.0)) + float(grows.cut) * backed
+	var out := of_mods(r.get("mods", {})) + of_adds(adds)
 	for set_: String in ["near", "beyond"]:
 		var there: Dictionary = r.get(set_, {})
-		for e: Dictionary in of_mods(there.get("mods", {})):
+		var here: Dictionary = there.get("mods", {}).duplicate()
+		if set_ == "near" and grows.has("bill_near") and here.has("bill"):
+			here.bill = minf(1.0, float(here.bill) + float(grows.bill_near) * backed)
+		for e: Dictionary in of_mods(here):
+			if e.kind == "mod-bill" and grows.has("bill_near"):
+				e.more = [Words.say("It fades by {share} every year.", {"share": Words.percent(float(grows.bill_near))})]
 			out.append(e.merged({"value": _where(there, set_ == "beyond", e.value)}, true))
 		if there.get("safe", false):
 			out.append({"kind": "no-raids", "more": [_place(there)]})
-	var grows: Dictionary = r.get("grows", {})
 	for e: Dictionary in out:
 		if e.kind == "add-cut" and grows.has("cut"):
 			e.more = [Words.say("It grows by {share} every year.", {"share": Words.percent(float(grows.cut))})]
@@ -201,6 +210,10 @@ static func of_backer(id: String, year: int) -> Array:
 
 static func tone_of(e: Dictionary) -> String:
 	return str(e.get("tone", about_kind(str(e.get("kind", ""))).get("tone", "")))
+
+
+static func icon(e: Dictionary) -> String:
+	return str(e.get("icon", about_kind(str(e.get("kind", ""))).get("icon", "")))
 
 
 ## A kind's own line in data/chips.json.

@@ -75,6 +75,18 @@ func _ready() -> void:
 			_main.screen._pages.town.press(late)
 			await _shot("town-late")
 			break
+	# What a chip says, and the panels that open.
+	_main.screen.show_town("flatland")
+	var chip: Chip = _main.screen._pages.town.find_children("*", "Chip", true, false).filter(func(c: Chip) -> bool: return c.data.get("kind", "") == "debt")[0]
+	chip.pressed.emit()
+	await _shot("chip-says")
+	for m in _main.find_children("*", "Modal", true, false):
+		m.close()
+	Fold.open_all(["town-history", "town-words", "house-numbers", "house-name", "forway-bill", "forway-ire", "backer-" + str(Game.g.backer)])
+	_main.screen._pages.town.rebuild()
+	await _shot("town-open")
+	(_main.screen._panel.get_node("town") as ScrollContainer).scroll_vertical = 9999
+	await _shot("town-open-end")
 	for t: Dictionary in Vraki.lending_towns():
 		if Lending.can_open(Game.g, t.id) == "":
 			_main.screen.show_town(t.id)
@@ -83,6 +95,8 @@ func _ready() -> void:
 	for p in ["house", "forway", "book"]:
 		_main.screen.show_tab(p)
 		await _shot(p)
+		(_main.screen._panel.get_node(p) as ScrollContainer).scroll_vertical = 9999
+		await _shot(p + "-end")
 	Check.play(Game.g, VrakiDate.start_of(745) - 1)
 	Sim.step(Game.g)
 	Game.council_began.emit()

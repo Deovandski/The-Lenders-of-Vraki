@@ -11,7 +11,7 @@ extends Button
 
 var _all := MarginContainer.new()
 var _title: Label
-var _marks := HBoxContainer.new()
+var _marks := HFlowContainer.new()
 var _shown: Array = []
 var _color := Ui.INK_LIGHT
 
@@ -32,8 +32,9 @@ func _fill(words: String, marks: Array, icon_: String) -> void:
 	_title = Ui.text("", 14, _color, "bold")
 	_title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	_title.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
-	_marks.alignment = BoxContainer.ALIGNMENT_CENTER
-	_marks.add_theme_constant_override("separation", 4)
+	_marks.alignment = FlowContainer.ALIGNMENT_CENTER
+	_marks.add_theme_constant_override("h_separation", 9)
+	_marks.add_theme_constant_override("v_separation", 0)
 	var both := Ui.column([_title, _marks], 1)
 	both.alignment = BoxContainer.ALIGNMENT_CENTER
 	var line := Ui.row([], 6)
@@ -73,15 +74,14 @@ func show_marks(marks: Array) -> void:
 	Ui.empty(_marks)
 	_marks.visible = not marks.is_empty()
 	for m: Dictionary in marks:
-		if _marks.get_child_count() > 0:
-			var gap := Control.new()
-			gap.custom_minimum_size.x = 3
-			_marks.add_child(gap)
+		var one := Ui.row([], 4)
+		one.mouse_filter = MOUSE_FILTER_IGNORE
 		if m.has("pearls"):
 			var ball := Ui.ball(14)
 			ball.pearls = absf(float(m.pearls))
-			_marks.add_child(ball)
+			one.add_child(ball)
 		else:
-			_marks.add_child(Glyph.of(str(m.get("icon", Effects.about_kind(str(m.get("kind", ""))).get("icon", ""))), 13.0, Color(_color, 0.85)))
+			one.add_child(Glyph.of(Effects.icon(m), 13.0, Color(_color, 0.85)))
 		if str(m.get("value", "")) != "":
-			_marks.add_child(Ui.label(str(m.value), 13, Color(_color, 0.9), "bold"))
+			one.add_child(Ui.label(str(m.value), 13, Color(_color, 0.9), "bold"))
+		_marks.add_child(one)

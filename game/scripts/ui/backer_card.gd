@@ -29,14 +29,14 @@ static func lane_words(lane: String) -> String:
 	return Words.say("They don't say how they lend. They back any name.")
 
 
-static func make(b: Dictionary, year: int, over := "", angry := false, press := Callable(), on := false) -> PanelContainer:
+static func make(b: Dictionary, year: int, over := "", angry := false, press := Callable(), on := false, backed := 0.0) -> PanelContainer:
 	var bonus := Backers.bonus(b, year)
 	var where := str(Backers.effects(b.id).get("start", b.get("place", "")))
 	var pieces: Array = []
 	if over != "":
 		pieces.append(Ui.text(over, 13, Ui.DIM))
 	pieces.append(Ui.row([Ui.text(Backers.name_of(b.id), 18, Ui.INK_LIGHT, "title"), Chip.of(lane_chip(Backers.lane(b, year)))]))
-	var chips: Array = [{"kind": "angry-backer"}] if angry else Effects.of_backer(b.id, year)
+	var chips: Array = [{"kind": "angry-backer"}] if angry else Effects.of_backer(b.id, year, backed)
 	if not Vraki.town(where).is_empty():
 		chips.push_front({"icon": "office", "name": Vraki.town_name(where), "about": Words.say("An office in {town}", {"town": Vraki.town_name(where)})})
 	pieces.append(Chip.rows(chips))
