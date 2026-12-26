@@ -31,6 +31,8 @@
 | **Dungeon of the Endless** | An achievement for never pausing, and closing the way around it through the menu | [16](16-depth-and-stewards.md) |
 | **Idle Loops**, **EVE Online** | A list of actions that plays by itself, limited by how many and not by how long | [16](16-depth-and-stewards.md) |
 | **RimWorld** | Say what happened and let players work out why. A few traits and a family tie are enough for a story | [18](18-stories-vices-blackmail.md) |
-| **Crusader Kings 3** | Secrets that give you something to ask for, once or again, and that others can use on you | [18](18-stories-vices-blackmail.md) |
+| **Crusader Kings 3** | Secrets that give you something to ask for, once or again, and that others can use on you. Named people in paid posts, good or bad at them by character | [18](18-stories-vices-blackmail.md), [20](20-stewards-by-name.md) |
+| **Patrician III** | A hired manager for each trading office, who works to the prices and amounts you set | [20](20-stewards-by-name.md) |
+| **The Medici bank** (history) | Branch managers paid by a share of the profit, with limits on what they may lend | [20](20-stewards-by-name.md) |
 | **Freeciv21** | A governor with goals and minimums, who says when they can't be met | [16](16-depth-and-stewards.md) |
 | **My Empire**, **CivClicker** | The two halves the college proposal looks like | [01](01-research-analysis.md) |

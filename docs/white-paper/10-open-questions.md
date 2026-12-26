@@ -13,11 +13,17 @@ Everything that waits for Deovandski, in one list. When he answers, the answer g
 8. **What does a town look like?** The buildings are stand-ins drawn in code. ([14](14-screens-and-art.md))
 9. **Do the sound effects fit?** Claude made them in code and can't hear them. Settings, Dev Mode, "Hear every sound" plays them one at a time. ([14](14-screens-and-art.md))
 10. **Which parts of Capitalism 2 should come along?** ([16](16-depth-and-stewards.md)) The proposals take its officers and a small version of its shop floor. They leave out its stock market and buying up rivals.
-11. **Should stewards take over town by town, with standing orders?** ([16](16-depth-and-stewards.md)) Today there is one steward for the whole house.
+11. **Should stewards follow standing orders?** ([16](16-depth-and-stewards.md)) Such as "go back to fair terms when ire passes 30". That each city or kingdom gets its own steward is decided ([20](20-stewards-by-name.md)).
 12. **How long must the clock run without stopping for the achievement?** ([16](16-depth-and-stewards.md)) The proposal is one heir's 30 years, about three hours, answering every council yourself within 30 seconds.
 13. **Should opening an office take time instead of happening at once?** ([16](16-depth-and-stewards.md)) A queue needs something to cook. The proposal is a month, 30 seconds, for a new office, and longer for bigger things.
 14. **May the player's own house act against a late borrower's family?** ([18](18-stories-vices-blackmail.md)) On December 24 that was left to rival sharks. On December 25 he asked for family trees for "taking actions against the family", without saying whose.
 15. **Do vices and blackmail work the way they should?** ([18](18-stories-vices-blackmail.md)) That both are in the game is decided. How they work, and what they cost, is proposed.
+
+## Stewards
+
+26. **Are stewards real people with names, or an abstract role?** ([20](20-stewards-by-name.md)) The proposal is real people from the shared people of Vraki.
+27. **Does a city's steward also run the villages nearest to it?** ([20](20-stewards-by-name.md)) The proposal is yes. One for every village would mean somebody new about every 12 minutes, late in the game.
+28. **Do a price to hire and a share of the profit, 10% to 30%, fit as the cost?** ([20](20-stewards-by-name.md)) Today's steward keeps a fifth.
 
 ## Before a store page
 

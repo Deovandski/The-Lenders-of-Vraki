@@ -31,8 +31,9 @@ This folder is the foundation **The Lenders of Vraki** will be built on: an idle
 | [16 — Depth, stewards and a clock that won't stop](16-depth-and-stewards.md): as hands-on as you want, a queue you can walk away from, stewards town by town, the no-stopping achievement | Direction decided, details proposed, Dec 25, 2026 |
 | [17 — The people of Vraki](17-people-of-vraki.md): names, trades, families, traits and vices, 10,000 people for each region, shared by all games | Asked for by Deovandski, details proposed, Dec 25, 2026 |
 | [18 — Stories, vices and blackmail](18-stories-vices-blackmail.md): stories players share, and what a lender does with what people hide | Direction decided, details proposed, Dec 25, 2026 |
+| [20 — Stewards by name](20-stewards-by-name.md): one to hire for each city or kingdom, what they cost, how they behave, and their children after them | Direction decided, details proposed, Dec 26, 2026 |
 
-Research notes, Dec 24, 2026: [similar games](research/2026-12-24-similar-games.md) (the comparison behind chapter 01), [Deovandski's direction in his own words](research/2026-12-24-direction-in-his-own-words.md), and [his message that started the code](research/2026-12-24-start-building.md). Dec 25, 2026: [which engine](research/2026-12-25-game-engines.md). Dec 26, 2026: [less text, more chips](research/2026-12-26-chips-and-panels.md).
+Research notes, Dec 24, 2026: [similar games](research/2026-12-24-similar-games.md) (the comparison behind chapter 01), [Deovandski's direction in his own words](research/2026-12-24-direction-in-his-own-words.md), and [his message that started the code](research/2026-12-24-start-building.md). Dec 25, 2026: [which engine](research/2026-12-25-game-engines.md). Dec 26, 2026: [less text, more chips](research/2026-12-26-chips-and-panels.md), [stewards with names](research/2026-12-26-stewards-by-name.md).
 
 ## Fixed requirements
 
