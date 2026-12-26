@@ -32,7 +32,7 @@ func _plans() -> void:
 		var fine := whole.intersects(layer.area(t.id)) and layer.area(t.id).grow(30.0).has_point(Vector2(t.x, t.y))
 		if layer._views[t.id].has("bare"):
 			bare.append(t.id)
-		elif not FileAccess.file_exists("res://world/towns/%s.png" % t.id):
+		elif not FileAccess.file_exists("res://world/towns/%s.png" % layer.whose(t.id)):
 			fine = false
 		var view: Dictionary = layer._views[t.id]
 		fine = fine and (view.spots as Array).size() > int(t.borrowers)

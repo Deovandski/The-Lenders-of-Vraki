@@ -14,3 +14,5 @@
 | 2026-12-26 | Two buttons, + and −, beside pinching and the wheel. + goes into the town that's nearest | Claude | Proposed | A mouse without a wheel and a single thumb can zoom too | [14](../14-screens-and-art.md) |
 | 2026-12-26 | Zoomed in with no town in sight, the map drifts back out until it's sharp | Claude | Proposed | The world map is one painting, and it's a blur that close | [14](../14-screens-and-art.md) |
 | 2026-12-26 | The browser fetches a town's picture only when the player comes near it | Claude | Proposed | All 73 are 3.4 MB, and most visits see a few | [15](../15-technical-architecture.md) |
+| 2026-12-26 | Bahyum and its village are one picture | Deo | Decided | Deo: "merge bahyum and bahyum village into a single sprite/image to make it easier" | [15](../15-technical-architecture.md) |
+| 2026-12-26 | The village's office and shops stand among its houses in that picture, and pressing the village goes there and not to the castle | Claude | Proposed | Nobody lends inside the castle, and the village's houses are in the Atlas's layout *(inferred)* | [15](../15-technical-architecture.md) |

@@ -4,6 +4,9 @@ extends Control
 ## nothing of them and the map has its pins. Closer, each town's picture comes
 ## into view under its pin. Closest, the office and the shops stand on it.
 ##
+## A village can be in a city's picture instead of having its own (Bahyum's):
+## its part of that picture is its area, and the picture is shown once.
+##
 ## The pictures are Vraki Atlas's, through HusbandOutWorld (tools/world.ts and
 ## tools/town-views.ts: where each lies and where its shops stand). A town with
 ## no picture, or one that can't be fetched, has its shops on the bare map.
@@ -67,6 +70,16 @@ func area(id: String) -> Rect2:
 	return Rect2(Vector2(v.at[0], v.at[1]) - size_ / 2.0, size_)
 
 
+## The town whose picture this one is in: itself, but for a village in a city's.
+func whose(id: String) -> String:
+	return _views[id].get("in", id)
+
+
+## How wide the whole picture a town is in would be on the screen at a zoom.
+func wide(id: String, k: float) -> float:
+	return area(whose(id)).size.x * k
+
+
 ## Where the office (0) or a shop (1 and on) stands, on the map.
 func spot(id: String, n: int) -> Vector2:
 	var v: Dictionary = _views[id]
@@ -84,7 +97,7 @@ func dot(id: String) -> float:
 func seen(id: String) -> float:
 	if not has(id):
 		return 0.0
-	var s: Vector2 = SHOWS["village" if Vraki.town(id).kind == "village" else "city"]
+	var s: Vector2 = SHOWS["village" if Vraki.town(whose(id)).kind == "village" else "city"]
 	return smoothstep(s.x, s.y, _k)
 
 
@@ -93,9 +106,10 @@ func seen(id: String) -> float:
 func open(id: String) -> float:
 	if seen(id) <= 0.0:
 		return 0.0
-	if not _views[id].has("bare") and not _failed.has(id) and not (_shown.has(id) and _shown[id].has("near")):
+	var from := whose(id)
+	if not _views[id].has("bare") and not _failed.has(from) and not (_shown.has(from) and _shown[from].has("near")):
 		return 0.0
-	return minf(seen(id), smoothstep(OPENS.x, OPENS.y, area(id).size.x * _k))
+	return minf(seen(id), smoothstep(OPENS.x, OPENS.y, wide(id, _k)))
 
 
 ## The zoom that fills a view with the town.
@@ -140,11 +154,13 @@ func _place() -> void:
 					_shown[id][t].visible = false
 	for i in _order.size():
 		var id: String = _order[i]
+		if whose(id) != id:
+			continue
 		if not _shown.has(id):
 			_shown[id] = {}
 		_shown[id].since = Time.get_ticks_msec()
 		var outside: bool = _views[id].outside
-		var opened := smoothstep(OPENS.x, OPENS.y, area(id).size.x * _k)
+		var opened := smoothstep(OPENS.x, OPENS.y, wide(id, _k))
 		if not outside or opened > 0.0:
 			_show(id, "near", id, i, seen(id) * (opened if outside else 1.0))
 		if outside:

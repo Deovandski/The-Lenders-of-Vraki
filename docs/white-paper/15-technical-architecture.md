@@ -29,7 +29,8 @@ HusbandOutWorld looks at Vraki Atlas once a day and keeps one pull request open 
 
 - **Where a picture lies** and how big it is follow Vraki Atlas's Detailed View, from the layout's own frame. The picture fades at its border into the world map.
 - **Where the office and the shops stand** is worked out by [tools/town-views.ts](../../tools/town-views.ts) from what the Atlas says about the picture: near the houses, clear of water and of the places with a name.
-- **In the browser** the pictures (73 of them, 3.4 MB) aren't in the first download. Each is a file next to the game, fetched when the player comes near its town. If one can't be fetched, the shops stand on the bare map and it's asked for again later.
+- **A village inside a city's picture** has no picture of its own. Bahyum's is the one there is (Vraki Atlas, December 26, 2026). Its office and shops stand among its own houses in the city's picture, and zooming in goes to the village.
+- **In the browser** the pictures (about 70 of them, 3.4 MB) aren't in the first download. Each is a file next to the game, fetched when the player comes near its town. If one can't be fetched, the shops stand on the bare map and it's asked for again later.
 - A **new town** can be lent in at once if it has people. A **removed** one closes in old saves.
 - A town **without a picture** gets its office and shops on the bare map.
 - The tests name anything that no longer fits, such as a backer who starts in a town that's gone, or a town with no room for its shops.

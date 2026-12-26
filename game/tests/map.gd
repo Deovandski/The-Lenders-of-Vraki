@@ -28,6 +28,7 @@ func _ready() -> void:
 	await _in_and_out(home)
 	await _wheel()
 	await _away()
+	await _lodgers()
 	await _bare()
 	_phone(home)
 	Saves.clear_now()
@@ -93,6 +94,24 @@ func _away() -> void:
 	_map.look(Vector2(700, 700), _map._k)
 	await _frames(120)
 	_check(_map._k <= MapView.NEAREST_ZOOM * 1.05, "away from the towns it comes back up")
+
+
+## A village inside a city's picture (Bahyum's) has its own shops there, and the
+## picture is shown once.
+func _lodgers() -> void:
+	for id: String in _map._towns._views:
+		var city: String = _map._towns.whose(id)
+		if city == id or not Vraki.town(id).lends:
+			continue
+		if not Game.g.towns.has(id):
+			Lending.open_office(Game.g, id)
+		_map.enter(id)
+		await _frames(30)
+		_check(_map._open(id) and _map._towns._shown.has(city) and not _map._towns._shown.has(id), "%s opens in the picture of %s" % [id, city])
+		_check(_map._nearest_town(_map._at, 50.0) == id, "and + goes into it, not into the city")
+		var shops: Array = Game.g.towns[id].shops
+		await _press_shop(id)
+		_check(shops[0].s == "out", "and its shops can be pressed")
 
 
 ## A town whose picture is missing can still be used.
