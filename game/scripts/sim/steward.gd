@@ -15,7 +15,7 @@ static func _wrote(g: Dictionary, id: String, values := {}) -> void:
 		(g.steward.report as Array).pop_front()
 
 
-## Every ten days: terms, clerks, and one good buy after another.
+## Every ten days: terms, clerks, whoever a rival sent, and one good buy after another.
 static func work(g: Dictionary) -> void:
 	for id: String in g.towns:
 		var want := wanted_terms(g, id)
@@ -24,6 +24,7 @@ static func work(g: Dictionary) -> void:
 		if g.towns[id].shops.any(func(s: Dictionary) -> bool: return s.s == "ready"):
 			Lending.collect_all(g, id)
 		Lending.lend_all(g, id)
+	Rivals.steward(g)
 	for turn in 6:
 		if not _buy(g):
 			break

@@ -9,6 +9,7 @@ extends RefCounted
 ##   o  what was owed on day b; it grows from there
 ##   d  the day something happens next
 ##   x  extensions so far, k knocks, l the day it went late, f can't pay more
+##   w  whose it is, while a rival has it
 
 const TERMS := ["fair", "neutral", "shark"]
 const NEVER := 99999999
@@ -502,21 +503,24 @@ static func _late(g: Dictionary, id: String, i: int, s: Dictionary) -> void:
 ## Once a month: towns climb out of debt, or don't.
 static func month(g: Dictionary) -> void:
 	var st: Dictionary = eco().strain
-	var rival := {} if Mods.rules(g).get("no_rivals", false) else Backers.rival(g, VrakiDate.year(int(g.day)))
-	var bought: Array = []
+	var none: bool = Mods.rules(g).get("no_rivals", false)
+	var bought := {}   # who -> [how many, the last town]
 	for id: String in g.towns.keys():
 		var t: Dictionary = g.towns[id]
 		t.strain = maxf(0.0, float(t.strain) - float(st.recovers) * 30.0 * (1.0 + float(t.strain) / 25.0))
 		for i in (t.shops as Array).size():
 			var s: Dictionary = t.shops[i]
-			if s.s == "late" and not rival.is_empty() and int(g.day) - int(s.l) > int(eco().late.rival_after) and roll(g) < float(eco().late.rival_chance):
-				g.money = float(g.money) + float(s.p) * float(eco().late.rival_pays)
-				shut(g, id, i, int(eco().late.rival_days), "rival")
-				bought.append(id)
+			if s.s != "late" or none or int(g.day) - int(s.l) <= int(eco().late.rival_after):
+				continue
+			var rival := Rivals.buyer(g, id)
+			if not rival.is_empty() and roll(g) < float(eco().late.rival_chance):
+				g.money = float(g.money) + float(s.p) * float(rival.pays)
+				Rivals.take_shop(g, id, i, int(eco().late.rival_days), rival.who)
+				bought[rival.who] = [int(bought.get(rival.who, [0])[0]) + 1, id]
 		if float(t.strain) >= float(st.most):
 			_battalion(g, id)
-	if not bought.is_empty():
-		News.add(g, "rival", "rival-bought", {"rival": rival.id, "n": bought.size(), "town": bought[-1]})
+	for who: String in bought:
+		News.add(g, "rival", "rival-bought", {"rival": who, "n": bought[who][0], "town": bought[who][1]})
 
 
 ## The treaty, Section #5: at half of what a town earns, Forway takes it back.

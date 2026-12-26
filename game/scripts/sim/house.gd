@@ -166,6 +166,7 @@ static func succeed(g: Dictionary, backer: String, tradition: String) -> bool:
 		t.loyalty = float(t.loyalty) * 0.8
 	for r: String in g.ire:
 		g.ire[r] = float(g.ire[r]) * 0.5
+	Rivals.heir(g)
 	g.standing = float(g.standing) * 0.7
 	g.forway.bribes = 0
 	g.generation = int(g.generation) + 1
