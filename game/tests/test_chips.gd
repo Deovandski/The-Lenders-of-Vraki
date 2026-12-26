@@ -58,6 +58,8 @@ func _backers() -> void:
 	ok(bad.is_empty(), "every backer says with chips what they give and take %s" % [bad])
 	var t := Effects.of_backer("tolerideme-farm-villages", 700)
 	ok(t[0].kind == "mod-unpaid" and t[0].value == "−80%" and t[0].tone == "good" and t[-1].kind in ["no-extensions"], "the good first, the catch last")
+	ok(Effects.of_backer("flatland-bandit-families", 700).any(func(e: Dictionary) -> bool: return e.kind == "add-cut" and e.value == "+8%"), "a cut at the start")
+	ok(Effects.of_backer("flatland-bandit-families", 720, 20.0).any(func(e: Dictionary) -> bool: return e.kind == "add-cut" and e.value == "+24%"), "and twenty years on")
 	for tradition: Dictionary in Mods.traditions():
 		if not Effects.of_tradition(tradition).all(func(e: Dictionary) -> bool: return _known(e) and e.tone == "good"):
 			ok(false, "%s is a good thing to learn" % tradition.id)

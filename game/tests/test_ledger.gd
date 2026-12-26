@@ -101,6 +101,12 @@ func _by_hand() -> void:
 						seized += 1
 					elif not Lending.extend(g, "flatland", i):
 						Lending.forgive(g, "flatland", i)
+	# One that is surely late, and surely forgiven, whatever the dice said.
+	Ledger.add(g, "lost:choices", float(g.towns.flatland.shops[0].get("p", 0.0)))
+	g.towns.flatland.shops[0] = {"s": "idle", "d": g.day}
+	Lending.lend(g, "flatland", 0)
+	g.towns.flatland.shops[0].merge({"s": "late", "l": g.day}, true)
+	Lending.forgive(g, "flatland", 0)
 	Forway.pay_loan(g)
 	g.money = float(g.money) + 10000.0
 	Ledger.add(g, "in:choices", 10000.0)

@@ -246,6 +246,16 @@ static func bar(value: float, color: Color, height := 8.0) -> ProgressBar:
 	return b
 
 
+## A bar with lines where something happens, such as raids at 60.
+static func marked_bar(marks: Array, color: Color, height := 10.0) -> ProgressBar:
+	var b := bar(0.0, color, height)
+	b.draw.connect(func() -> void:
+		for m: float in marks:
+			var x := b.size.x * (1.0 - m / 100.0 if b.is_layout_rtl() else m / 100.0)
+			b.draw_line(Vector2(x, -2), Vector2(x, b.size.y + 2), Color(INK_LIGHT, 0.7), 1.5))
+	return b
+
+
 ## "Two gates: Open offices in both regions."
 static func titled(name: String, words: String) -> String:
 	# i18n: A name or a year, and what's said about it

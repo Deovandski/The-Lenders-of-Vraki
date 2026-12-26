@@ -15,6 +15,7 @@ signal picked(key: String)
 var chart := Chart.new()
 var _title := ""
 var _icon := ""
+var _all: VBoxContainer
 var _head := HBoxContainer.new()
 var _value := HBoxContainer.new()
 var _names := HFlowContainer.new()
@@ -54,7 +55,8 @@ static func make(icon: String, title: String, about: String, high := 150.0) -> C
 	c._head.add_child(c._value)
 	c._names.add_theme_constant_override("h_separation", 12)
 	c._names.add_theme_constant_override("v_separation", 2)
-	c.add_child(Ui.column([c._head, c._names, c.chart], 6))
+	c._all = Ui.column([c._head, c._names, c.chart], 6)
+	c.add_child(c._all)
 	c.chart.looked.connect(func(_i: int) -> void: c._say())
 	c.chart.picked.connect(func(key: String) -> void: c.picked.emit(key))
 	return c
@@ -65,6 +67,16 @@ func show_data(data: Dictionary) -> void:
 	if chart.at >= maxi(chart.days().size(), maxi((data.get("items", []) as Array).size(), (data.get("dots", []) as Array).size())):
 		chart.at = -1
 	_say()
+
+
+## Buttons that choose what the graph shows, or show more of it.
+func over_chart(what: Control) -> void:
+	_all.add_child(what)
+	_all.move_child(what, 1)
+
+
+func under_chart(what: Control) -> void:
+	_all.add_child(what)
 
 
 ## The names, and their numbers on the day that's pointed at.
@@ -110,8 +122,8 @@ func _say() -> void:
 			v = null if values.is_empty() else values[at] if at >= 0 and at < values.size() else Ledger.total(values) if d.get("total", false) else values[-1]
 		(_numbers[i][0] as BallDot).visible = v != null and unit == "money"
 		(_numbers[i][0] as BallDot).pearls = 0.0 if v == null else absf(float(v))
-		(_numbers[i][1] as Label).text = "" if v == null or form == "strip" or form == "dots" else Chart.say(float(v), unit)
-	_when.text = ""
+		(_numbers[i][1] as Label).text = "" if v == null else Chart.say(float(v), unit)
+	_when.text = str(d.get("note", ""))
 	if at >= 0:
 		if form == "dots" and at < (d.dots as Array).size():
 			_when.text = str(d.dots[at].name)
