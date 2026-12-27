@@ -235,5 +235,9 @@ static func paint(on: CanvasItem, sign_: String, at: Vector2, size_: float, c: C
 			ring.call(0, 0, 6.2, 1.6)
 			line.call([0, -0.8, 0, 3.4], 1.9)
 			dot.call(0, -3.2, 1.2)
+		"weather-clear", "weather-cloudy", "weather-fog", "weather-rain", "weather-snow", "weather-storm":
+			# The same signs as over the towns on the map, in their own colours.
+			if Skies.sky() != null:
+				Skies.sky().sign_of(on, sign_.trim_prefix("weather-"), at, size_, c.a)
 		_:
 			dot.call(0, 0, 4.0)

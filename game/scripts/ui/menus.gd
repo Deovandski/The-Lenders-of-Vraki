@@ -121,6 +121,9 @@ static func _fill_settings(m: Modal) -> void:
 		# i18n: A button: opens the page with the rules for using the game
 		Ui.button(Words.say("Terms of service"), func() -> void: OS.shell_open(Links.page("terms")))], 6))
 	m.body.add_child(Ui.text(Words.say("Version {version}. The world comes from HusbandOutWorld and Vraki Atlas.", {"version": ProjectSettings.get_setting("application/config/version")}), 13, Ui.DIM))
+	if Skies.has_seasons():
+		# i18n: Keep the two names as they are
+		m.body.add_child(Ui.text(Words.say("Mitsukiven and Feiourm drew the original world map. On top of it, AI was used to change its layers, for the seasons and above all for the transition between them."), 13, Ui.DIM))
 	m.body.add_child(Ui.button(Words.say("Close"), func() -> void: m.close()))
 
 

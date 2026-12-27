@@ -80,6 +80,7 @@ func _ready() -> void:
 	for id: String in [home, "gandew", "sundeath", "flatland", "sanbi-east", "cruro", "bahyum-village"]:
 		await _zoomed("zoom-in-" + id, func(map: MapView) -> void: map.fly_to(id))
 	await _zoomed("zoom-sundeath-outside", func(map: MapView) -> void: map.look(map._towns.area("sundeath").get_center(), 1.05))
+	await _skies()
 	_main.screen.map.look(here, 0.55)
 	var late := -1
 	for id: String in big:
@@ -209,6 +210,28 @@ func _ready() -> void:
 	await _after()
 	Saves.clear_now()
 	get_tree().quit()
+
+
+## The map in each season, and Sanbi in the rain and in the snow. The day is
+## put back afterwards.
+func _skies() -> void:
+	var day := int(Game.g.day)
+	for at: Array in [["spring", 60], ["fall", 230], ["winter", 330]]:
+		Game.g.day = day - day % VrakiDate.YEAR + int(at[1])
+		await _zoomed("season-" + str(at[0]), func(map: MapView) -> void:
+			map._sky()
+			map.look(Vector2(1900, 900), 0.0))
+	for kind: String in ["rain", "snow"]:
+		for d in range(2, 40000, 5):
+			Skies.look(d)
+			if Skies.of("sanbi").get("kind", "") == kind:
+				Game.g.day = d
+				break
+		await _zoomed("sanbi-" + kind, func(map: MapView) -> void:
+			map._sky()
+			map.enter("sanbi"))
+	Game.g.day = day
+	_main.screen.map._sky()
 
 
 ## Hiring one, forty years later their page, and a village they run.

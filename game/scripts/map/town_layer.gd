@@ -36,13 +36,12 @@ var _getting := {}   # picture -> true
 var _failed := {}    # picture -> when
 var _order := []     # what's on the screen now, the least wide last
 var _k := 0.0
-var _shader: ShaderMaterial
+var _look := Skies.NONE
+var _seconds := 0.0   # how long it has been raining, for where the drops are
 
 
 func _ready() -> void:
 	mouse_filter = MOUSE_FILTER_IGNORE
-	_shader = ShaderMaterial.new()
-	_shader.shader = load("res://shaders/town.gdshader")
 	for t: Dictionary in Vraki.towns().values():
 		if not _views.has(t.id):
 			_views[t.id] = _bare(t)
@@ -193,7 +192,7 @@ func _fetch(id: String, which: String, picture: String) -> void:
 		return
 	var t := TextureRect.new()
 	t.texture = image
-	t.material = _shader
+	t.material = _dress(id, which, null)
 	t.texture_filter = TEXTURE_FILTER_LINEAR_WITH_MIPMAPS
 	t.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	t.stretch_mode = TextureRect.STRETCH_SCALE
@@ -207,6 +206,30 @@ func _fetch(id: String, which: String, picture: String) -> void:
 	t.self_modulate.a = 0.0
 	create_tween().tween_property(t, "self_modulate:a", 1.0, 0.25)
 	_place()
+
+
+## The season of the day, for the greens in the towns.
+func show_season(look_: Dictionary) -> void:
+	if look_ == _look:
+		return
+	_look = look_
+	for id: String in _shown:
+		for which: String in ["near", "far"]:
+			if _shown[id].has(which):
+				_dress(id, which, _shown[id][which].material)
+
+
+func _dress(id: String, which: String, m: ShaderMaterial) -> ShaderMaterial:
+	if m == null:
+		m = ShaderMaterial.new()
+		m.shader = load("res://shaders/town.gdshader")
+	# There are no seasons inside a mountain.
+	if which == "far" or not _views[id].outside:
+		var at := area(id).get_center()
+		m.set_shader_parameter("season", Skies.green(_look.from, at))
+		m.set_shader_parameter("season_next", Skies.green(_look.to, at))
+		m.set_shader_parameter("turned", _look.part)
+	return m
 
 
 func _picture(name_: String) -> Texture2D:
@@ -241,7 +264,7 @@ func _forget() -> void:
 
 ## The office and the shops of one town, drawn on `on`, which has the screen's
 ## own size. `to_screen` turns a point of the map into one of the screen.
-func draw_town(on: CanvasItem, id: String, t: Dictionary, to_screen: Callable, chosen: int, day: int, time: float) -> void:
+func draw_town(on: CanvasItem, id: String, t: Dictionary, to_screen: Callable, chosen: int, time: float) -> void:
 	var alpha := open(id)
 	var big := dot(id)
 	var n: int = mini(int(Vraki.town(id).borrowers), (_views[id].spots as Array).size() - 1)
@@ -264,11 +287,47 @@ func draw_town(on: CanvasItem, id: String, t: Dictionary, to_screen: Callable, c
 			PixelArt.put(on, PixelArt.lot(), feet[i], big, alpha * 0.8)
 		else:
 			PixelArt.put(on, PixelArt.shop(ShopSigns.floors(t, i - 1), worn, t.shops[i - 1].s, i + id.hash() % 7), feet[i], big, alpha)
-	if alpha < 0.6:
+
+
+## The signs over its shops, over whatever falls on it.
+func draw_signs(on: CanvasItem, id: String, t: Dictionary, to_screen: Callable, day: int, time: float) -> void:
+	if open(id) < 0.6:
 		return
-	for i: int in order_:
-		if i > 0 and i <= (t.shops as Array).size():
-			ShopSigns.over(on, bubble_at(id, t, i - 1, to_screen), t.shops[i - 1], i - 1, day, time)
+	var shops := range(mini((t.shops as Array).size(), mini(int(Vraki.town(id).borrowers), (_views[id].spots as Array).size() - 1)))
+	shops.sort_custom(func(a: int, b: int) -> bool: return spot(id, a + 1).y < spot(id, b + 1).y)
+	for i: int in shops:
+		ShopSigns.over(on, bubble_at(id, t, i, to_screen), t.shops[i], i, day, time)
+
+
+# ---------------------------------------------------------------- rain and snow
+
+## How much rain or snow a town's picture has at this zoom, 0 to 1. None inside
+## a mountain.
+func _wet(id: String) -> float:
+	if whose(id) != id or _views[id].outside or Skies.sky() == null:
+		return 0.0
+	return seen(id) * Skies.sky().nearness(wide(id, _k))
+
+
+## One weather turns into the next, and the drops go on.
+func rain(delta: float) -> void:
+	_seconds += delta
+	for id: String in _order:
+		if _wet(id) > 0.0:
+			Skies.sky().ease_to(id, Skies.of(id), delta)
+		elif Skies.sky() != null:
+			Skies.sky().forget(id)
+
+
+## A little rain or snow over the towns that are close, and none anywhere else.
+func draw_rain(on: CanvasItem, to_screen: Callable, view: Rect2) -> void:
+	var still := DisplayServer.accessibility_should_reduce_animation() == 1
+	for id: String in _order:
+		var much := _wet(id)
+		if much > 0.0:
+			var a := area(id)
+			var corner: Vector2 = to_screen.call(a.position)
+			Skies.sky().fall(on, id, Rect2(corner, to_screen.call(a.end) - corner), much, view, _seconds, not still)
 
 
 ## Where the sign over a shop's roof goes.

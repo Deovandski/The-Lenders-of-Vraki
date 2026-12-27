@@ -53,6 +53,16 @@ for (const file of pictures) {
 if (!pictures.length) throw new Error('No pictures of the towns. Run: node tools/world.ts');
 console.log(`towns/ ${pictures.length} pictures, ${(bytes / 1e6).toFixed(1)} MB`);
 
+// And the map in its other seasons (2 MB): fetched when a season comes (scripts/map/season_map.gd).
+const seasons = path.join(game, 'world', 'seasons');
+if (fs.existsSync(seasons)) {
+  fs.mkdirSync(path.join(out, 'seasons'), { recursive: true });
+  for (const file of fs.readdirSync(seasons).filter((f) => f.endsWith('.webp'))) {
+    fs.copyFileSync(path.join(seasons, file), path.join(out, 'seasons', file));
+    console.log(`seasons/${file} ${(fs.statSync(path.join(seasons, file)).size / 1e3).toFixed(0)} KB`);
+  }
+}
+
 // The people of each region, 2 MB each, are fetched when the first office opens there (scripts/autoload/people_files.gd).
 // Without the .gz in their names, so no server unpacks them on the way.
 const people = path.join(out, 'people');

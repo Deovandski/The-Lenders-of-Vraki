@@ -9,7 +9,7 @@ Drafted December 24, 2026, with the first playable version. **The engine is deci
 | `data/` | The game's own numbers and words, as JSON |
 | `i18n/` | The translations, one file per language ([tools/game-i18n.ts](../../tools/game-i18n.ts) keeps them) |
 | `assets/` | The letters, the sound effects ([tools/sounds.ts](../../tools/sounds.ts) makes them) and the main menu's picture ([tools/hero_art.py](../../tools/hero_art.py) draws it) |
-| `world/` | Gathered by [tools/world.ts](../../tools/world.ts), never committed: the map, zones, towns, roads and the towns' pictures from HusbandOutWorld; the faction history, the people of each region, the parts of their faces and what is true about adventurers from Vraki Atlas; the backers from [data/backers.json](../../data/backers.json) |
+| `world/` | Gathered by [tools/world.ts](../../tools/world.ts), never committed: the map, zones, towns, roads and the towns' pictures from HusbandOutWorld; the faction history, the people of each region, the parts of their faces and what is true about adventurers from Vraki Atlas; the map's seasons from HusbandOutWorld and the weather from Vraki Atlas, with their steps for Godot; the backers from [data/backers.json](../../data/backers.json) |
 | `scripts/sim/` | The rules: functions over one Dictionary, which is also the save. They need no screen, so a test can play 690 years in about three minutes |
 | `scripts/autoload/` | The clock, saves, the screen's size, short messages, sound |
 | `scripts/map/`, `scripts/ui/` | The screens. They read the state and ask the rules to change it |
@@ -30,6 +30,7 @@ HusbandOutWorld looks at Vraki Atlas once a day and keeps one pull request open 
 - **Where a picture lies** and how big it is follow Vraki Atlas's Detailed View, from the layout's own frame. The picture fades at its border into the world map.
 - **Where the office and the shops stand** is worked out by [tools/town-views.ts](../../tools/town-views.ts) from what the Atlas says about the picture: near the houses, clear of water and of the places with a name.
 - **A village inside a city's picture** has no picture of its own. Bahyum's is the one there is (Vraki Atlas, December 26, 2026). Its office and shops stand among its own houses in the city's picture, and zooming in goes to the village.
+- **The seasons and the weather** ([skies.gd](../../game/scripts/map/skies.gd)) are the shared scripts of the series, gathered with the world and run as they are. Without them the map stays in summer and has no weather. The rules never read them, so a save knows nothing about them. The map's picture ([season_map.gd](../../game/scripts/map/season_map.gd)) keeps only the season it is and the one that comes, and the browser fetches each when its time comes.
 - **In the browser** the pictures (about 70 of them, 3.4 MB) aren't in the first download. Each is a file next to the game, fetched when the player comes near its town. If one can't be fetched, the shops stand on the bare map and it's asked for again later.
 - A **new town** can be lent in at once if it has people. A **removed** one closes in old saves.
 - A town **without a picture** gets its office and shops on the bare map.

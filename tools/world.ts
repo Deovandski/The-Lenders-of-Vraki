@@ -22,6 +22,10 @@
 //   backers.json   data/backers.json of this repository, unchanged
 //   towns/         each town's picture from above, for the map's closest zooms, from HusbandOutWorld's content/city-views/
 //                  (tools/town-views.ts works out where they lie; world.json's `views` says it)
+//   seasons/       the world map in spring, fall and winter, which tree turns when, and the steps, from HusbandOutWorld's
+//                  content/seasons/, unchanged. Without them the map stays in summer
+//   weather/       the weather of every day and the light way to show it, from vraki-atlas's weather/, unchanged. Without
+//                  light.json there, the game has no weather
 //   names.json     how each language spells the names the game shows, from HusbandOutWorld's glossaries
 //   index.json     which commits all of it came from
 import { execFileSync } from 'node:child_process';
@@ -106,7 +110,7 @@ function paintZones(zones: Zone[], width: number, height: number): Buffer {
   return out;
 }
 
-const lore = source(LORE, value('--lore'), ['/content/world-map.json', '/content/zones.json', '/content/city-views/layouts/', ...WANTED, '/content/i18n/*/glossary.json']);
+const lore = source(LORE, value('--lore'), ['/content/world-map.json', '/content/zones.json', '/content/city-views/layouts/', '/content/seasons/', ...WANTED, '/content/i18n/*/glossary.json']);
 const mapFile = lore.read('content/world-map.json'), zonesFile = lore.read('content/zones.json');
 const map = JSON.parse(mapFile.toString('utf8')) as { size: Point; scale: { km_per_px: number }; pictures: { plain: string }; places: Place[]; circles: { id: number; x: number; y: number }[]; danger: { places: Record<string, Levels>; circles: Record<string, Levels> }; routes: { from: string; to: string; ids: number[] }[]; economy: { id: string; name: string; color: string }[] };
 const zones = (JSON.parse(zonesFile.toString('utf8')) as { zones: Zone[] }).zones;
@@ -160,13 +164,40 @@ const world = {
 await sharp(grid, { raw: { width: gridW, height: gridH, channels: 1 } }).png().toFile(path.join(OUT, 'zones.png'));
 await sharp(lore.read(map.pictures.plain)).flatten({ background: '#3f62a0' }).webp({ quality: 80 }).toFile(path.join(OUT, 'map.webp'));
 /** Smaller copies of a picture, so it doesn't shimmer when it's zoomed out. Godot fills in the rest of the file. */
-function smaller(file: string, params: string[]): void {
-  fs.writeFileSync(path.join(OUT, `${file}.import`), ['[remap]', '', 'importer="texture"', 'type="CompressedTexture2D"', '', '[deps]', '', `source_file="res://world/${file}"`, '', '[params]', '', ...params, 'mipmaps/generate=true', ''].join('\n'));
+function smaller(file: string, params: string[], mipmaps = true): void {
+  fs.writeFileSync(path.join(OUT, `${file}.import`), ['[remap]', '', 'importer="texture"', 'type="CompressedTexture2D"', '', '[deps]', '', `source_file="res://world/${file}"`, '', '[params]', '', ...params, `mipmaps/generate=${mipmaps}`, ''].join('\n'));
 }
 smaller('map.webp', ['compress/mode=1', 'compress/lossy_quality=0.85']);
 
+/** Copies what another repository made for every game: its data, its steps for Godot and their examples. False, with a
+ *  warning, when it isn't all there yet. `formats`: the files whose format the game has to know. */
+function shared(from: Source, folder: string, to: string, files: string[], formats: string[], without: string): boolean {
+  const gone = files.filter((f) => !from.has(`${folder}/${f}`));
+  if (gone.length) {
+    console.warn(`::warning::${folder}/ has no ${gone.join(', ')} yet: ${without}`);
+    return false;
+  }
+  for (const f of formats) {
+    const { format } = JSON.parse(from.read(`${folder}/${f}`).toString('utf8')) as { format: number };
+    if (format !== 1) throw new Error(`${folder}/${f} is format ${format}, and game/scripts/map/skies.gd reads format 1`);
+  }
+  fs.mkdirSync(path.join(OUT, to));
+  for (const f of files) fs.writeFileSync(path.join(OUT, to, f), from.read(`${folder}/${f}`));
+  return true;
+}
+
+// The seasons of the map. Its snow stays out: only the weather brings snow, and here the weather isn't on the world map.
+const SEASONS = ['spring.webp', 'fall.webp', 'winter.webp'];
+if (shared(lore, 'content/seasons', 'seasons', [...SEASONS, 'turn.webp', 'seasons.json', 'greens.json', 'examples.json', 'seasons.gd', 'season_map.gdshader'], ['seasons.json'], 'the map stays in summer.')) {
+  for (const f of SEASONS) smaller(`seasons/${f}`, ['compress/mode=1', 'compress/lossy_quality=0.85']);
+  // Every pixel of this one is a number, so nothing may smooth or squeeze it.
+  smaller('seasons/turn.webp', ['compress/mode=0', 'process/fix_alpha_border=false'], false);
+}
+
 // The faction history.
-const atlas = source(ATLAS, value('--atlas'), ['/drafts/factions.json', '/people/made/', '/people/adventurers.json', '/trade/trade.json', '/people/faces.vpfc.gz', '/people/faces-check.json', '/people/faces-check-citizens.json']);
+const atlas = source(ATLAS, value('--atlas'), ['/drafts/factions.json', '/people/made/', '/people/adventurers.json', '/trade/trade.json', '/people/faces.vpfc.gz', '/people/faces-check.json', '/people/faces-check-citizens.json', '/weather/']);
+// The weather, which every game shares.
+shared(atlas, 'weather', 'weather', ['weather.json', 'weather.gd', 'light.json', 'light_weather.gd', 'examples.json'], ['light.json'], 'the game has no weather.');
 /** The history's notes to us ("The heist is written; the year is approved.") aren't news anyone in Vraki would tell. */
 const spoken = (text: string): string => text.replace(/ [^.]*; the years? (?:is|are) approved\./g, '').replace(/ \(The notes [^)]*\)/g, '');
 const factions = JSON.parse(atlas.read('drafts/factions.json').toString('utf8')) as { factions: { id: string; name: string; color: string; ruling: string; about: string }[]; holds: Hold[]; events: FactionEvent[]; world: { year: number; text: string }[] };
