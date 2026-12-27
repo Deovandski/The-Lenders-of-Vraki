@@ -4,9 +4,11 @@ extends RefCounted
 ## years, the heir every thirty, how it ends and how it's lost.
 
 
+## With a `seed_` it is the same game every time (tests and Dev Mode's test houses): the id follows it too, because who
+## asks for a steward's job is drawn with the id. Without one, both are new.
 static func new_game(name: String, backer: String, seed_ := 0) -> Dictionary:
 	var g := {
-		"version": SaveFile.VERSION, "id": str(Time.get_unix_time_from_system()).md5_text().left(8), "name": name, "seconds": 0.0,
+		"version": SaveFile.VERSION, "id": (str(Time.get_unix_time_from_system()) if seed_ <= 0 else "seed %d" % seed_).md5_text().left(8), "name": name, "seconds": 0.0,
 		"day": 0, "next": 1, "rng": seed_ if seed_ > 0 else randi() & 0x7fffffff,
 		"money": 0.0, "lifetime": 0.0, "council_earned": 0.0, "year_earned": 0.0, "month_earned": 0.0, "last_year": 0.0, "months": [],
 		"generation": 1, "backer": "", "backed_since": 0, "traditions": {}, "standing": 0.0, "renown": 1.0, "terms": "neutral",

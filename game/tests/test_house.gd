@@ -4,6 +4,7 @@ extends Check
 
 func _init() -> void:
 	_calendar()
+	_same_seed()
 	_council()
 	_debt()
 	_exile()
@@ -18,6 +19,14 @@ func _calendar() -> void:
 	ok(VrakiDate.words(VrakiDate.gathering_day()).begins_with("Paulin 14th"), "the gathering is on Paulin 14th")
 	ok(VrakiDate.is_council(1825) and not VrakiDate.is_council(1824) and VrakiDate.is_succession(10950) and not VrakiDate.is_succession(1825), "a council every 5 years, an heir every 30")
 	ok(VrakiDate.words(VrakiDate.last_day()) == "Asa 1st, 1390 A.G.", "it ends in 1390")
+
+
+func _same_seed() -> void:
+	var one := House.new_game("Test", "flatland-bandit-families", 11)
+	var mine := House.new_game("Test", "flatland-bandit-families")
+	OS.delay_msec(20)
+	ok(House.new_game("Test", "flatland-bandit-families", 11) == one, "a seed always starts the same game, whatever the clock says")
+	ok(House.new_game("Test", "flatland-bandit-families").id != mine.id, "and a player's game always has an id of its own")
 
 
 func _at_council(backer := "flatland-bandit-families") -> Dictionary:
