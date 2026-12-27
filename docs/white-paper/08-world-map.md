@@ -4,7 +4,7 @@ Drafted by Claude, December 24, 2026. The idea of one shared zoning is Deovandsk
 
 ## Decided
 
-- **The game reuses the series' world map** for its whole timeline, with overlays on top. The map itself doesn't change between 700 and 1390 A.G.
+- **The game reuses the series' world map** for its whole timeline, with overlays on top. The map itself doesn't change between 700 and 1390 A.G. Only its season does (below).
 - **One universal zoning** sits under fauna, beasts, factions, Hash and everything else. Once it's updated in [HusbandOutWorld](https://github.com/Deovandski/HusbandOutWorld), Sinoi the Fisherman and this game take it from there.
 - **The 53 zones are the official zoning.** They're being built into HusbandOutWorld first, then Sinoi and the campaign.
 - **His rulings on the zones:**
@@ -52,5 +52,17 @@ The older layers draw 112 outlines by hand. About 10% of the land lies in two re
 - **Spreading from zone to zone.** Each zone already lists its neighbours, towns, population, dangers and factions in the draft data, which is enough for lending to spread across the map.
 - **Factions that move.** Rule 7 is the faction overlay: the same zones in 700 and 1390, held by different factions.
 - **Ire per zone or region** ([chapter 02](02-design-direction.md)).
+
+## Seasons and weather
+
+Deovandski, December 27: "Yes for the seasons. Also yes for the weather..." ([his words](research/2026-12-27-seasons-and-weather.md)). Both come from the date alone, the same as in every game of the series, and nothing about them is saved.
+
+- **The map goes through the four seasons (decided).** Leaves turn, fall and grow back tree by tree. A year is about six minutes. Mitsukiven and Feiourm drew the original world map. On top of it, AI was used to change its layers, for the seasons and above all for the transition between them.
+- **From afar the weather is a sign over each city and kingdom (decided),** and nothing moves: sun, cloud, rain, storm, fog or snow.
+- **Zoomed into a town, a light rain or snow falls over it (decided).** It's sparse and never flashes. Somebody who asked their device for less motion sees only the sign and a faint haze.
+- **A sign stays for five days (proposed),** which is five seconds, and shows noon of the middle one.
+- **Only for the eyes (proposed).** No loan, price or event depends on it.
+- **No snow lies on the world map (proposed),** because only the weather brings snow, never the winter.
+- **The odds aren't this game's.** How often it rains where is Vraki Atlas's, and most of it still waits for his ruling there. A change there is here at the next build.
 
 The faction slider was drafted on the older zones and moves to the 53. A split zone starts with its parent's history, and then each piece gets corrected.

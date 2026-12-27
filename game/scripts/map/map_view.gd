@@ -34,6 +34,7 @@ var _world: Vector2
 var _k := 0.0
 var _at := Vector2.ZERO   # the world point in the middle of the view
 var _ground := Control.new()
+var _picture := SeasonMap.new()
 var _zones := TextureRect.new()
 var _pins := Control.new()
 var _towns := TownLayer.new()
@@ -53,11 +54,8 @@ func _ready() -> void:
 	_world = Vector2(float(size_[0]), float(size_[1])) if size_ is Array else Vector2(float(size_), float(size_) / 2.0)
 	add_child(_ground)
 	_ground.mouse_filter = MOUSE_FILTER_IGNORE
-	var picture := TextureRect.new()
-	picture.texture = load("res://world/map.webp")
-	_fill(picture)
+	_fill(_picture)
 	_ground.add_child(_towns)
-	picture.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS
 	_zones.texture = load("res://world/zones.png")
 	_fill(_zones)
 	_zones.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
@@ -73,9 +71,13 @@ func _ready() -> void:
 	Game.changed.connect(refresh)
 	Game.day_passed.connect(func() -> void:
 		if VrakiDate.year(int(Game.g.day)) != _shown_year:
-			refresh())
+			refresh()
+		else:
+			_sky())
 	if _k == 0.0:
 		_at = _world / 2.0
+	if Game.playing():
+		_sky()
 
 
 func _fill(t: TextureRect) -> void:
@@ -267,6 +269,7 @@ func _process(delta: float) -> void:
 		p.t += delta
 	_pops = _pops.filter(func(p: Dictionary) -> bool: return p.t < ShopSigns.POP_TIME)
 	if is_visible_in_tree() and Game.playing():
+		_towns.rain(delta)
 		_pins.queue_redraw()
 
 
@@ -391,6 +394,7 @@ func refresh() -> void:
 	if not Game.playing():
 		return
 	_shown_year = VrakiDate.year(int(Game.g.day))
+	_sky()
 	_zones.visible = not overlay in ["none", "rivals"]
 	if _zones.visible:
 		var colors := PackedVector4Array()
@@ -401,6 +405,15 @@ func refresh() -> void:
 			colors.append(Vector4.ZERO)
 		(_zones.material as ShaderMaterial).set_shader_parameter("colors", colors)
 	_pins.queue_redraw()
+
+
+## The season on the map and in the towns, and which day's weather the signs
+## show.
+func _sky() -> void:
+	var day := int(Game.g.day)
+	_picture.show_day(day)
+	_towns.show_season(Skies.season(day))
+	Skies.look(day, 1.0 / maxf(Game.speed, 0.01))
 
 
 static func zone_color(g: Dictionary, z: Dictionary, which: String) -> Color:
@@ -452,9 +465,15 @@ func _draw_pins() -> void:
 			_office(g, id, t, at, names)
 	for id: String in _towns.order():
 		if g.towns.has(id) and _towns.open(id) > 0.0:
-			_towns.draw_town(_pins, id, g.towns[id], to_screen, chosen_shop.call() if id == chosen else -1, int(g.day), _t)
+			_towns.draw_town(_pins, id, g.towns[id], to_screen, chosen_shop.call() if id == chosen else -1, _t)
+	_towns.draw_rain(_pins, to_screen, view)
+	for id: String in _towns.order():
+		if g.towns.has(id) and _towns.open(id) > 0.0:
+			_towns.draw_signs(_pins, id, g.towns[id], to_screen, int(g.day), _t)
 			if _towns.open(id) > 0.5:
-				_plate(_towns.name_at(id, g.towns[id], to_screen), Vraki.town_name(id))
+				_plate(_towns.name_at(id, g.towns[id], to_screen), id)
+	if overlay == "none":
+		_draw_weather(g, view)
 	RivalPins.draw(self, _pins)
 	JourneyPins.draw(self, _pins, g, _k, _t)
 	_draw_pops(g)
@@ -478,7 +497,7 @@ func _office(g: Dictionary, id: String, t: Dictionary, at: Vector2, names: bool)
 			ready_ += 1
 		elif s.s == "late":
 			late += 1
-	var r := 9.0 + minf(4.0, int(town.level) / 10.0)
+	var r := _office_size(town)
 	var roof := Ui.lane_color(town.terms)
 	_pins.draw_circle(at, r + 3.0, Color(Ui.NIGHT, 0.85), true, -1.0, true)
 	_pins.draw_circle(at, r + 1.5, Ui.GOLD, true, -1.0, true)
@@ -494,6 +513,10 @@ func _office(g: Dictionary, id: String, t: Dictionary, at: Vector2, names: bool)
 		_badge(at + Vector2(-r - 1, -r - 1), late, Ui.SHARK, Color.WHITE)
 	if names or id == chosen or g.towns.size() < 6:
 		_name(at + Vector2(0, r + 14), Words.named(t.name), 13, Color.WHITE)
+
+
+static func _office_size(town: Dictionary) -> float:
+	return 9.0 + minf(4.0, int(town.level) / 10.0)
 
 
 func _badge(at: Vector2, n: int, fill: Color, ink: Color) -> void:
@@ -517,11 +540,34 @@ func _name(at: Vector2, words: String, px: int, color: Color) -> void:
 
 
 ## The name of the town one is in, over its office.
-func _plate(at: Vector2, words: String) -> void:
+func _plate(at: Vector2, town: String) -> void:
 	var f := Ui.font("bold")
+	var words := Vraki.town_name(town)
 	var w := f.get_string_size(words, HORIZONTAL_ALIGNMENT_LEFT, -1, 14).x
+	var now := Skies.of(town)
+	if not now.is_empty():
+		Skies.sky().chip(_pins, now.kind, at + Vector2(-w / 2.0 - 20.0, -10.0))
 	_pins.draw_style_box(Ui.box(Color(Ui.NIGHT, 0.88), 5, Ui.GOLD, 1, 0), Rect2(at.x - w / 2.0 - 7.0, at.y - 20.0, w + 14.0, 20.0))
 	_pins.draw_string(f, at + Vector2(-w / 2.0, -5.0), words, HORIZONTAL_ALIGNMENT_LEFT, -1, 14, Color.WHITE)
+
+
+## The weather over every city and kingdom: a sign, and nothing that moves
+## (Deovandski, 2026-12-27). A town one is in has it beside its name.
+func _draw_weather(g: Dictionary, view: Rect2) -> void:
+	if Skies.sky() == null:
+		return
+	for t: Dictionary in Vraki.towns().values():
+		if t.kind == "village" or (g.towns.has(t.id) and _open(t.id)):
+			continue
+		var at := to_screen(pin(t))
+		if not view.has_point(at):
+			continue
+		var up := float(Skies.sky().rules.chip.above)
+		if g.towns.has(t.id):
+			up = maxf(up, _office_size(g.towns[t.id]) + 16.0)
+			if Rivals.of(g).trouble.has(t.id):
+				up += 22.0
+		Skies.sky().chip(_pins, Skies.of(t.id).kind, at - Vector2(0, up))
 
 
 ## Between two offices of yours, money travels the lore's own roads. Close up

@@ -65,7 +65,7 @@ func build() -> void:
 		chips.append({"kind": "crowd", "value": Balls.number(place.pop), "small": true})
 	if open:
 		chips.append({"kind": "borrowers", "small": true, "value": Words.say("{n} of {all}", {"n": (g.towns[town].shops as Array).size(), "all": int(place.borrowers)})})
-	add_child(Chip.rows(chips + Effects.town(g, town)))
+	add_child(_weather(Chip.rows(chips + Effects.town(g, town))))
 	if open:
 		_trouble()
 		_office()
@@ -75,6 +75,26 @@ func build() -> void:
 	_who()
 	_history()
 	_words()
+
+
+## The weather, last in the row. The chip is only made again when the weather is
+## another one.
+func _weather(row: HFlowContainer) -> HFlowContainer:
+	var shown := [null, ""]
+	live(func() -> void:
+		var now := Skies.of(town)
+		if now.is_empty():
+			return
+		# i18n: How warm it is, in degrees Celsius
+		var warm := Words.say("{n} ºC", {"n": roundi(now.temp)})
+		if now.kind != shown[1]:
+			if shown[0] != null:
+				shown[0].queue_free()
+			shown[0] = Chip.of({"kind": "weather-" + str(now.kind), "small": true, "more": [Words.say("The weather comes with the date. It only changes how the towns look, never what people owe.")]})
+			shown[1] = now.kind
+			row.add_child(shown[0])
+		shown[0].value = warm)
+	return row
 
 
 static func _kind_name(kind: String) -> String:

@@ -19,7 +19,7 @@ static func _known(e: Dictionary) -> bool:
 ## The signs glyph.gd draws, read from its file.
 static func _signs() -> Array:
 	var out: Array = []
-	for m in RegEx.create_from_string("(?m)^\t\t(\"[a-z\", ]+\"):$").search_all(FileAccess.get_file_as_string("res://scripts/ui/glyph.gd")):
+	for m in RegEx.create_from_string("(?m)^\t\t(\"[a-z\", -]+\"):$").search_all(FileAccess.get_file_as_string("res://scripts/ui/glyph.gd")):
 		out += Array(m.get_string(1).replace("\"", "").split(", "))
 	return out
 

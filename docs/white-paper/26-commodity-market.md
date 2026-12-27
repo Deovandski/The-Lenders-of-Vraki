@@ -34,7 +34,7 @@ It moves once a month, a part of the way to where the reasons push it, and chanc
 
 It never goes over twice the usual price, the treaty's ceiling, or under two fifths of it.
 
-**There is no weather** (decided): "Lenders of Vraki would not use weather system as the game time moved too fast". A bad harvest is an event, not a rainy month.
+**The weather has no say in prices.** At first there was to be none: "Lenders of Vraki would not use weather system as the game time moved too fast". Since December 27 there is, but only to look at ([08](08-world-map.md)). A bad harvest is an event, not a rainy month.
 
 ## Trading
 

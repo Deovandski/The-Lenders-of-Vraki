@@ -88,3 +88,8 @@ From the borrowers in the game:
 60. **May Forway pay a trader extra while a steady good is short?** ([27](27-dual-economy.md)) Up to 35% on top of the price, out of the tax money. Without it there would be nothing to earn with the six steady foods.
 61. **Is a steady trade worth waiting for?** ([27](27-dual-economy.md)) A good chance comes about once in twenty years for each of the six, and can't lose much.
 62. **Should moving goods get dearer over the centuries too?** ([27](27-dual-economy.md)) Their usual price is the same in 700 and in 1390 now, while the steady ones go up by a tenth every hundred years.
+
+## Seasons and weather
+
+63. **Do five days for a sign, and signs only over cities and kingdoms, feel right?** ([08](08-world-map.md)) Villages could have one too when one is close.
+64. **Should the weather ever matter to a lender?** ([08](08-world-map.md)) It doesn't now. The odds would have to be settled on Vraki Atlas first.
