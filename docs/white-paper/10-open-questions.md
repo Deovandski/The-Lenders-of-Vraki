@@ -27,7 +27,7 @@ Everything that waits for Deovandski, in one list. When he answers, the answer g
 ## Stewards
 
 28. **Do a price to hire and a share of the profit, 10% to 30%, fit as the cost?** ([20](20-stewards-by-name.md)) It's playable that way, so the answer can come from playing.
-47. **Do the six strategies and their numbers fit?** ([25](25-gambits.md)) Their nature, Grow, Save, Calm down, Squeeze and Hold. Each one got through all 690 years in test games, and nobody has played them by hand yet.
+47. **Do the six strategies and their numbers fit?** ([25](25-gambits.md)) Their nature, Grow, Save, Calm down, Squeeze and Hold. Each one got through all 690 years in test games, and nobody has played them by hand yet. That Squeeze sometimes bankrupts a house is decided.
 48. **Should new gambits be earned?** ([25](25-gambits.md)) All of them are there from the start. In Final Fantasy XII they come one by one, which would spread out the learning.
 
 ## Money with Forway, and influence

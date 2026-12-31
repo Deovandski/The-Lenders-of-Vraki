@@ -8,6 +8,7 @@ Written December 26, 2026, with the version it describes, from [Deovandski's ans
 - **Every overall strategy comes with a list of its own,** ready to use. "Which means we're going to build a gambit system by default for each overall strategy."
 - **The player uses it as it is, or changes it.** "And then the user can just use that or customize to their liking."
 - **It's how a player moves between micro and macro.** "Coming back to the allowing the player to switch between micro or macro."
+- **Squeeze may bankrupt a house** (December 30, 2026). Asked whether it should sometimes do that, he said "Yes!" So it stays a gamble, and nobody makes it safe.
 
 Everything below is how Claude did it, so it's **proposed**. The strategies, the conditions, the numbers and the words are in `game/data/gambits.json`.
 
@@ -27,6 +28,8 @@ One press for the whole house, and one more to give a city a strategy of its own
 | **Hold** | Buy nothing, and keep the terms as they are |
 
 Grow, Save, Squeeze and Hold all have the same safety at the top: back to fair terms, and forgiving late loans, when a town is deep in debt or its region is angry. A player can take it out.
+
+**Squeeze can still go wrong, on purpose.** On December 27, a test played the same start 24 times, with hired stewards on Squeeze until 760, and one house went bankrupt, in 755. The other 23 reached 760. So its safety makes that rare, not impossible.
 
 ## A gambit
 
