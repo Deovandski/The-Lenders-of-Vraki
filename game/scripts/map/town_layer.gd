@@ -111,6 +111,15 @@ func open(id: String) -> float:
 	return minf(seen(id), smoothstep(OPENS.x, OPENS.y, wide(id, _k)))
 
 
+## The middle of the office and the shops together: the office can be at the
+## edge of its town.
+func middle(id: String) -> Vector2:
+	var all := Rect2(spot(id, 0), Vector2.ZERO)
+	for i in mini(int(Vraki.town(id).borrowers), (_views[id].spots as Array).size() - 1):
+		all = all.expand(spot(id, i + 1))
+	return all.get_center()
+
+
 ## The zoom that fills a view with the town.
 func filling(id: String, view: Vector2) -> float:
 	var a := area(id).size * 0.86

@@ -155,7 +155,7 @@ func _town_at(town: String, k: float) -> Vector2:
 	var point := Vector2(t.x, t.y)
 	if not _towns.has(town):
 		return point
-	return point if _towns.wide(town, k) < TownLayer.OPENS.x else _towns.spot(town, 0)
+	return point if _towns.wide(town, k) < TownLayer.OPENS.x else _towns.middle(town)
 
 
 ## Where a town's pin is on the map: inside the town, where the office is or
