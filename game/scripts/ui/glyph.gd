@@ -206,6 +206,11 @@ static func paint(on: CanvasItem, sign_: String, at: Vector2, size_: float, c: C
 			line.call([-0.6, -6.4, -6, -6.4, -6, 6.4, -0.6, 6.4], 1.7)
 			line.call([-2.4, 0, 6.6, 0], 1.9)
 			line.call([3.4, -3.4, 6.8, 0, 3.4, 3.4], 1.9)
+		"in", "out":
+			# A tray, and an arrow into it or out of it.
+			line.call([-6.6, 2, -6.6, 6.4, 6.6, 6.4, 6.6, 2], 1.8)
+			line.call([0, -6.8, 0, 2.6], 1.9)
+			line.call([-3.4, -0.6, 0, 2.8, 3.4, -0.6] if sign_ == "in" else [-3.4, -3.6, 0, -7, 3.4, -3.6], 1.9)
 		"sword":
 			line.call([6.4, -6.8, -3, 3], 2.2)
 			line.call([-5.6, 0.6, -0.4, 5.4], 1.8)

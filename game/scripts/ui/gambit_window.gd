@@ -29,7 +29,7 @@ static func _show(m: Modal, scene: Node, seat: String) -> void:
 	var way := Gambits.about_way(Gambits.way(g, seat))
 	Ui.empty(m.body)
 	m.body.add_child(Ui.title(Words.say("The house's gambits") if seat == Gambits.HOUSE else Words.say("Gambits for {town}", {"town": Vraki.town_name(seat)})))
-	var chips: Array = [Chip.of({"icon": way.icon, "name": Words.of(way.name), "about": Words.of(way.about), "tone": "warn"}), Chip.make("gambit-order")]
+	var chips: Array = [GambitCard.way_chip(way), Chip.make("gambit-order")]
 	if seat != Gambits.HOUSE and Gambits.own_way(g, seat) == "":
 		chips.append(Chip.make("gambit-house"))
 	if Gambits.changed(g, seat):
@@ -45,6 +45,9 @@ static func _show(m: Modal, scene: Node, seat: String) -> void:
 	var add := Act.make(Words.say("Add a gambit"), func() -> void: _add(m, scene, seat), [{"icon": "list", "value": Words.say("{n} of {all}", {"n": list.size(), "all": int(Gambits.rules().slots)})}], Color("2f5a41"), "plus")
 	add.disabled = list.size() >= int(Gambits.rules().slots)
 	m.body.add_child(add)
+	var export := Act.make(Words.say("Export"), func() -> void: GambitShare.export(scene, seat), [], Ui.RAISED, "out")
+	export.disabled = list.is_empty()
+	m.body.add_child(Ui.row([export, Act.make(Words.say("Import"), func() -> void: GambitShare.import(scene, seat), [], Ui.RAISED, "in")]))
 	var last := Ui.row([])
 	if Gambits.changed(g, seat):
 		last.add_child(Ui.button(Words.say("Undo my changes"), func() -> void:
@@ -55,24 +58,8 @@ static func _show(m: Modal, scene: Node, seat: String) -> void:
 
 
 static func _row(m: Modal, scene: Node, seat: String, list: Array, i: int, n: int) -> Control:
-	var r: Dictionary = list[i]
-	var on: bool = not r.get("off", false)
-	var chips: Array = [GambitCard.when_chip(r), GambitCard.do_chip(r)]
-	if not on:
-		chips.append(Chip.make("gambit-off"))
-	elif Gambits.never(list, i):
-		chips.append(Chip.make("gambit-never"))
-	elif not Gambits.taught(Game.g, seat, Gambits.kind(r)):
-		chips.append(Chip.make("gambit-untaught"))
-	elif n > 0:
-		chips.append(Chip.make("gambit-now", _now(Gambits.kind(r), n)))
-	for c: Chip in chips:
-		c.quiet()
-	var place := Ui.label(str(i + 1), 17, Ui.GOLD if on else Ui.DIM, "bold")
-	place.custom_minimum_size.x = 16
-	var head := Ui.card([Ui.row([place, Chip.row(chips)])], Ui.ROOM, Ui.GOLD if i == _open else Ui.EDGE)
-	if not on:
-		head.modulate.a = 0.6
+	var more: Array = [Chip.make("gambit-now", _now(Gambits.kind(list[i]), n))] if n > 0 else []
+	var head := GambitCard.line(Game.g, seat, list, i, more, i == _open)
 	BorrowersList.pressed(head, func() -> void:
 		_open = -1 if _open == i else i
 		_show.call_deferred(m, scene, seat))
