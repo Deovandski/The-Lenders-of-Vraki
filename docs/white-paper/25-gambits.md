@@ -9,6 +9,7 @@ Written December 26, 2026, with the version it describes, from [Deovandski's ans
 - **The player uses it as it is, or changes it.** "And then the user can just use that or customize to their liking."
 - **It's how a player moves between micro and macro.** "Coming back to the allowing the player to switch between micro or macro."
 - **Squeeze may bankrupt a house** (December 30, 2026). Asked whether it should sometimes do that, he said "Yes!" So it stays a gamble, and nobody makes it safe.
+- **Players can export their gambits and import somebody else's** (December 31, 2026). "That way people can share whatever gambit system they created" ([his words](research/2026-12-31-sharing-gambits.md)).
 
 Everything below is how Claude did it, so it's **proposed**. The strategies, the conditions, the numbers and the words are in `game/data/gambits.json`.
 
@@ -64,7 +65,25 @@ Grow, Save, Squeeze and Hold all have the same safety at the top: back to fair t
 - **Stewards buy only when a gambit says so.** This replaces the button that let them make offices bigger. In a save where it was on, they get a gambit that does the same.
 - **Only with the game open.** While you're away nobody takes a shop, spends money or changes terms, as before ([06](06-clock-endings-game-over.md)).
 
+## Sharing them
+
+![Sharing gambits on a phone: Export and Import under a list, the text to send, and what's in somebody else's text before it's used](img/gambits-share.webp)
+
+**Export** and **Import** are under every list, the house's and each city's. Export gives a text to copy, and Import takes one. The game sends nothing by itself: people pass the text on however they like.
+
+> VRAKI-GAMBITS-1 squeeze / debt-over 16 fair / always shark / extended 3 forgive / always extend / end
+
+- **It holds one list,** and the strategy it was made from. Nothing about the house, its money or its cities goes with it.
+- **A person can read it too,** and it's the same in every language. Words around it, line breaks and capitals do no harm, so a whole message can be pasted.
+- **You see what's in it first,** as the same chips as in the list. Nothing changes until you press "Use these gambits".
+- **It goes where you opened it.** On the house's page it becomes the house's list for that strategy, and on a city's page that city's. The strategy is picked along with it. If it takes the place of a list of your own, a chip says so before you use it.
+- **"Undo my changes" works on it,** and gives back the strategy's own list.
+- **Nothing in it is trusted.** What this version doesn't know is left out and counted, numbers stay inside their limits, and a text without its end is refused.
+
 ## What isn't there
+
+- **Sharing a whole house at once,** with the lists of all its cities. Every game has other cities.
+- **A name or a maker's name on a shared list,** and a place in the game to look for lists. Both would need somebody to watch over what people write.
 
 - **A strategy for a region, or for one borrower.** [Chapter 16](16-depth-and-stewards.md) proposed both. Conditions about the family cover a part of the second.
 - **Gambits you find or pay for.** In Final Fantasy XII they come one by one. Here all of them are there from the start.

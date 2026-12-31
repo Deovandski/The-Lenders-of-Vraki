@@ -113,6 +113,18 @@ static func edit(g: Dictionary, seat: String, list: Array) -> void:
 	_work_now(g)
 
 
+## Somebody else's list for a strategy (GambitText), which is picked with it.
+static func take(g: Dictionary, seat: String, id: String, list: Array) -> void:
+	_here(g, seat).way = id
+	edit(g, seat, list)
+
+
+## Would taking it throw away a list the player made for that strategy?
+static func loses(g: Dictionary, seat: String, id: String, list: Array) -> bool:
+	var lists: Dictionary = _of(g, seat).get("lists", {})
+	return lists.has(id) and not _same(lists[id], list)
+
+
 ## Back to how the strategy came.
 static func reset(g: Dictionary, seat: String) -> void:
 	_here(g, seat).get("lists", {}).erase(way(g, seat))
