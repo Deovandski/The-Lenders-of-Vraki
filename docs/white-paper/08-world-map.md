@@ -53,6 +53,15 @@ The older layers draw 112 outlines by hand. About 10% of the land lies in two re
 - **Factions that move.** Rule 7 is the faction overlay: the same zones in 700 and 1390, held by different factions.
 - **Ire per zone or region** ([chapter 02](02-design-direction.md)).
 
+## The focus shadow
+
+Deovandski, December 31: "the map seems too visually busy, we should add a shadow mask layer and then plop the items the game does on top so that it gives that "focus" sensation" ([his words](research/2026-12-31-focus-shadow.md)).
+
+- **A shadow lies over the map's pictures (decided),** the world map and the towns alike. What the game puts on them stays bright on top: offices, shops, free spots, signs, names, rivals, adventurers and roads.
+- **It's on by itself, and the player can turn it off (decided),** in Settings. The device remembers it, not the save.
+- **It's darker in a town than from afar (proposed):** 55% there and 40% out on the world map, so that the four seasons can still be told apart.
+- **The map's colours lie over the shadow (proposed):** ire, factions and influence are the game's own, so they aren't darkened.
+
 ## Seasons and weather
 
 Deovandski, December 27: "Yes for the seasons. Also yes for the weather..." ([his words](research/2026-12-27-seasons-and-weather.md)). Both come from the date alone, the same as in every game of the series, and nothing about them is saved.

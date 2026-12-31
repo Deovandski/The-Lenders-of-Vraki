@@ -14,6 +14,7 @@ func _ready() -> void:
 	Saves.medals_path = "user://map_medals.json"
 	Saves.settings_path = "user://map_settings.json"
 	Saves.clear_now()
+	Saves.set_setting("focus", true)
 	Game.start("Map", "flatland-bandit-families")
 	Game.leave_guide()   # guide.gd is the one that looks at it
 	Game.set_paused(true)
@@ -30,6 +31,7 @@ func _ready() -> void:
 	await _away()
 	await _lodgers()
 	await _bare()
+	_focus()
 	_phone(home)
 	Saves.clear_now()
 	print("MAP OK" if _bad.is_empty() else "MAP FAILED (%d)" % _bad.size())
@@ -120,6 +122,21 @@ func _bare() -> void:
 	_map._towns._views["fork-point"] = TownLayer._bare(t)
 	_map.enter("fork-point")
 	_check(_map._open("fork-point"), "a town with no picture opens too")
+
+
+## The shadow lies over the pictures and under the game's own things. It's on
+## until somebody turns it off in Settings, and the device remembers.
+func _focus() -> void:
+	var shadow := _map._shadow
+	_check(MapView.focused() and shadow.is_visible_in_tree() and shadow.modulate.a > 0.0, "the focus shadow is on by itself")
+	_check(shadow.get_index() > _map._towns.get_index() and shadow.get_index() < _map._zones.get_index() and _map._ground.get_index() < _map._pins.get_index(), "over the pictures, under the colours and the pins")
+	for on: bool in [false, true]:
+		var settings := Menus.settings(_screen)
+		var words := Words.say("Focus shadow on the map: off") if on else Words.say("Focus shadow on the map: on")
+		for b: Button in settings.body.find_children("*", "Button", true, false).filter(func(x: Button) -> bool: return x.text == words):
+			b.pressed.emit()
+		_check(shadow.visible == on and MapView.focused() == on, "Settings turns it %s" % ("on" if on else "off"))
+		settings.close()
 
 
 func _phone(home: String) -> void:

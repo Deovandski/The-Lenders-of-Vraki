@@ -79,6 +79,9 @@ func _ready() -> void:
 		await _zoomed("zoom-%.2f" % k, func(map: MapView) -> void: map.look(here, k))
 	for id: String in [home, "gandew", "sundeath", "flatland", "sanbi-east", "cruro", "bahyum-village"]:
 		await _zoomed("zoom-in-" + id, func(map: MapView) -> void: map.fly_to(id))
+	MapView.set_focus(get_tree(), false)
+	await _zoomed("zoom-in-no-shadow", func(map: MapView) -> void: map.enter(home))
+	MapView.set_focus(get_tree(), true)
 	await _zoomed("zoom-sundeath-outside", func(map: MapView) -> void: map.look(map._towns.area("sundeath").get_center(), 1.05))
 	await _skies()
 	_main.screen.map.look(here, 0.55)
