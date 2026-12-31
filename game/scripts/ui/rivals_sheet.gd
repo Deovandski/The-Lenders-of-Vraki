@@ -17,7 +17,7 @@ func choose(id: String) -> void:
 func shape() -> Variant:
 	var g := Game.g
 	var here := Rivals.alive(g)
-	var out: Array = [who, VrakiDate.year(int(g.day)), g.towns.size(), (Rivals.of(g).trouble as Dictionary).size(), Rivals.changes(g).size()]
+	var out: Array = [who, VrakiDate.year(int(g.day)), g.towns.size(), (Rivals.of(g).trouble as Dictionary).size(), Rivals.changes(g).size(), Debts.now(g).get("who", "")]
 	for id: String in here + Rivals.factions_near(g).keys():
 		out.append([id, Rivals.stance(g, id), roundi(Rivals.power(g, id) * 2.0)])
 	if who != "":
@@ -91,6 +91,9 @@ func _one(id: String) -> Control:
 		if not ties.is_empty():
 			pieces.append(Ui.column([Ui.text(Words.say("How they get on with the others"), 13, Ui.DIM), Chip.rows(ties)], 5))
 	pieces.append(_actions(id))
+	if shark and (Debts.can_borrow(g, id) or Debts.now(g).get("who", "") == id):
+		var owes: bool = not Debts.now(g).is_empty()
+		pieces.append(Fold.make("rival-lends", Words.say("What you owe them") if owes else Words.say("Borrow from them"), func() -> Array: return [BorrowCard.make(id)], [], "coins"))
 	return Ui.card(pieces, Ui.RAISED, RivalFace.stance_color(Rivals.stance(g, id)))
 
 

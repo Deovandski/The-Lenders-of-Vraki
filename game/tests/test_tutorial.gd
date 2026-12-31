@@ -16,7 +16,7 @@ func _init() -> void:
 func _words() -> void:
 	var ids := Tutorial.quests().map(func(q: Dictionary) -> String: return q.id)
 	ok(ids == ["lend", "clock", "collect", "terms", "bigger", "steward", "idle"], "the quests go from the first loan to doing nothing: %s" % [ids])
-	ok((Tutorial.quests() + [Tutorial.data().side]).all(func(q: Dictionary) -> bool: return str(q.text).length() <= 135 and str(q.get("by_itself", "")).length() <= 135), "each fits over a phone's map")
+	ok((Tutorial.quests() + Tutorial.data().side).all(func(q: Dictionary) -> bool: return str(q.text).length() <= 135 and str(q.get("by_itself", "")).length() <= 135), "each fits over a phone's map")
 
 
 ## Plays a house with no hurry: a look every five days, and only what the

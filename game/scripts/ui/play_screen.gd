@@ -143,8 +143,8 @@ func _make_top() -> void:
 		elif Lending.lent_out(g) >= 1.0:
 			month.text = Words.say("{money} lent out", {"money": Balls.words(Lending.lent_out(g))})
 		else:
-			month.text = Words.say("Lend to somebody")
-		month.add_theme_color_override("font_color", Ui.BAD if g.forway.called_in or (free <= 0.0 and Forway.due(g) > 0.0) else Ui.GOOD)
+			month.text = Words.say("Lend to somebody") if not Debts.short(g) else Words.say("Not enough for a loan")
+		month.add_theme_color_override("font_color", Ui.BAD if g.forway.called_in or Debts.dry(g) or (free <= 0.0 and Forway.due(g) > 0.0) else Ui.GOOD)
 		Ui.fit(money, 20, 13)
 		Ui.fit(month, 13, 10)
 		date.text = VrakiDate.short_words(int(g.day))

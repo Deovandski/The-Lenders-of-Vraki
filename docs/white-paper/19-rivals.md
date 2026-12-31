@@ -65,6 +65,7 @@ Two quiet years come first, and after that somebody does something two or three 
 | **Shake hands** | Five years in which neither does anything to the other. Break it, and all of them hear of it |
 | **Send trouble** | This world's answer to Constructor's undesirables: a bard who sings their rates, forty cousins with one question each, an honest accountant, three hundred wingas, a rumour of a curse, a painter who won't leave. Each works better on some people than on others, and the same joke twice in ten years works half as well |
 | **Tell Forway** | It raids them. None of the others like a lender who talks |
+| **Borrow from them** | A round of loans for thirty days, cheaper the better they like you ([28](28-borrowing.md)) |
 | **Buy a quarter of them, or all** | See "Buying them up" below |
 | **Pay for a faction's plans** | It stands a little stronger where it already is, for good |
 

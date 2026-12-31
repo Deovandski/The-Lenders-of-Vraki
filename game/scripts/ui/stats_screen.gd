@@ -355,7 +355,8 @@ func _worth() -> void:
 	_graph("ball", Words.say("Earned"), Words.say("What the house earned, after its helpers took their part."), func(r: Dictionary) -> Dictionary:
 		return _columns_of(r, "money", [_line(Words.say("Earned"), _color("4fae6a"), Ledger.line(r, "earned"))]))
 	_graph("weight", Words.say("Owed to Forway"), Words.say("Loans from Forway, and bills it called in."), func(r: Dictionary) -> Dictionary:
-		return _over_time(r, "money", [_line(Words.say("Owed to Forway"), Ui.BAD, Ledger.line(r, "debt"), true)]), 110.0)
+		return _over_time(r, "money", [_line(Words.say("Owed to Forway"), Ui.BAD, Ledger.line(r, "debt"), true)]
+			+ ([_line(Words.say("Owed to rivals"), Ui.RIVAL, Ledger.line(r, "debt-rival"))] if _some(Ledger.line(r, "debt-rival")) else [])), 110.0)
 
 
 func _money() -> void:

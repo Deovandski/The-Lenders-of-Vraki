@@ -32,6 +32,14 @@
 		"rival-bought-out-office": "You bought {rival} out, and the office in {town} is yours. The chair is still warm.",
 		"rivals-fight": "{rival} and {other} had words, and then more than words. {other} came off worse.",
 		"rivals-help": "{rival} lent {other} a hand. Nobody has said what it cost.",
+		"rival-lent": "{rival} lent you {money}. In thirty days they want {back} back. They shook your hand, and kept hold of it for a while.",
+		"rival-repaid": "You paid {rival} back: {money}. They counted it twice, and looked almost disappointed.",
+		"rival-debt-due": "Today {rival} wants {money} back, and it isn't there. They'll come for it in {days} days.",
+		"rival-debt-gone": "Nobody is left at {rival} to ask for what you borrowed. How sad.",
+		"rival-collected": {
+			"one": "{rival} came for their money. They took {money}, and a borrower of yours in {town} for a year.",
+			"many": "{rival} came for their money. They took {money}, and {n} of your borrowers for a year. {town} watched from the windows."
+		},
 		"rival-poached": "{rival} paid off a borrower of yours in {town}, and kept them.",
 		"rival-whispers": "{rival} told stories about you all over the {region}. Some of them are true.",
 		"rival-visits": "{rival} paid a visit to a shop in {town} that owed you. It's boarded up now.",
@@ -82,7 +90,7 @@
 		"signature": "An authority signed for your exile to Hifuna. That makes {n} of {need}.",
 		"bill-paid": "Forway's bill is paid.",
 		"called-in-bill": "The bill wasn't paid. Forway called the debt in: {money}.",
-		"called-in-loan": "The loan from Forway has grown past anything it was. Forway called the debt in: {money}.",
+		"called-in-loan": "The council came, and the loan from Forway wasn't paid back. Forway called it in: {money}.",
 		"grant-missed": "{who} from {town} missed Forway's quota for {good}. Once more, and Forway takes the grant back.",
 		"grant-over": "Five years are over for {who} from {town} and the {good}. The loan came back: {money}.",
 		"grant-stays": "The {region} makes {good} for all of Vraki now. Nobody remembers that it was an exception.",
@@ -107,9 +115,13 @@
 			"title": "Forway calls in the debt",
 			"text": "The bill wasn't paid. You owe {money}. Until it's paid, Forway takes nine tenths of everything you earn. If any of it is still owed after the next council, the house is finished, and it's a final end."
 		},
+		"rival-collected": {
+			"title": "They came for it",
+			"text": "{rival} wanted their loan back, and there wasn't enough. They took {money}, and borrowers of yours for what was missing. Those shops are theirs for a year. That settles it: you owe them nothing now. They won't forget it, though."
+		},
 		"called-in-loan": {
 			"title": "Forway calls in the debt",
-			"text": "The loan from Forway has grown past anything it was. You owe {money}. Until it's paid, Forway takes nine tenths of everything you earn. If any of it is still owed after the next council, the house is finished, and it's a final end."
+			"text": "The loan from Forway is more than a year old, and it isn't paid back. You owe {money}. Until it's paid, Forway takes nine tenths of everything you earn. If any of it is still owed after the next council, the house is finished, and it's a final end."
 		}
 	},
 	"steward": {

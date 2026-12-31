@@ -43,6 +43,7 @@ func _ready() -> void:
 	_main.screen.show_town("flatland")
 	Lending.lend_all(Game.g, "flatland")
 	await _shot("first-town")
+	await _borrowing()
 	# Forty years on, with a steward.
 	Game.g.steward.on = true
 	Game.g.steward.leaning = "neutral"
@@ -475,6 +476,34 @@ func _bought(part: String, all: String) -> void:
 
 
 ## A look at the map, once what's on it has arrived.
+## A house with nothing to lend, and who lends to it.
+func _borrowing() -> void:
+	var held := Game.g
+	Game.start("The Lenders", "tolerideme-farm-villages")
+	Game.g = TestHouses.build("broke")
+	Game.set_paused(true)
+	Game.changed.emit()
+	await _shot("broke-map")
+	_main.screen.show_town("tolerideme")
+	await _shot("broke-town")
+	var m := BorrowCard.open(_main)
+	await _shot("borrow")
+	Forway.borrow(Game.g)
+	Debts.borrow(Game.g, Debts.lenders(Game.g)[0])
+	Game.g.day = int(Game.g.day) + 25
+	Game.changed.emit()
+	await _shot("borrowed")
+	m.close()
+	Fold.open_all(["rival-lends"])
+	_main.screen.show_rival(Debts.now(Game.g).who)
+	(_main.screen._panel.get_node("rivals") as ScrollContainer).scroll_vertical = 900
+	await _shot("borrowed-rival")
+	Game.g = held
+	Game.leave_guide()
+	Game.changed.emit()
+	_main.screen.show_town("flatland")
+
+
 func _zoomed(name_: String, look: Callable) -> void:
 	look.call(_main.screen.map)
 	await _wait(70 if _dir != "" else 3)
