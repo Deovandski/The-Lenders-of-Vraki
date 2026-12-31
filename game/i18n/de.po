@@ -5500,7 +5500,7 @@ msgid "Talk Forway into it for one of these. They borrow for five years, and pay
 msgstr "Überrede Forway dazu, für einen von ihnen. Sie leihen für fünf Jahre und zahlen jeden Monat."
 
 msgid "Talked the hunters of Blood into taking Forway's badge, by showing them the pay."
-msgstr "Hat die Jäger von Blood überredet, Forways Abzeichen zu nehmen, indem sie den Sold zu sehen bekamen."
+msgstr "Hat die Jäger von Blood überredet, Forways Ausweis zu nehmen, indem sie den Sold zu sehen bekamen."
 
 msgid "Tamed Sayna"
 msgstr "Zahmes Sayna"
@@ -6862,7 +6862,7 @@ msgid "Waste manager"
 msgstr "Abfallmeister"
 
 msgid "Watch out"
-msgstr "Aufgepasst"
+msgstr "Vorsicht"
 
 msgid "Waterfall"
 msgstr "Waterfall"

@@ -5566,7 +5566,7 @@ msgid "Talk Forway into it for one of these. They borrow for five years, and pay
 msgstr "Convinci Forway per uno di questi. Prendono in prestito per cinque anni, e pagano ogni mese."
 
 msgid "Talked the hunters of Blood into taking Forway's badge, by showing them the pay."
-msgstr "Ha convinto i cacciatori di Blood a prendere il distintivo di Forway, mostrando loro la paga."
+msgstr "Ha convinto i cacciatori di Blood a prendere il tesserino di Forway, mostrando loro la paga."
 
 msgid "Tamed Sayna"
 msgstr "Sayna addomesticato"
@@ -5989,7 +5989,7 @@ msgid "The palace. Somebody always knows which drawer the paper is in."
 msgstr "Il palazzo. C'è sempre qualcuno che sa in quale cassetto sta il foglio."
 
 msgid "The peak as Pussy Power, with dog tags and an insignia on the right arm."
-msgstr "L'apice come Pussy Power, con piastrine e uno stemma sul braccio destro."
+msgstr "L'apice come Pussy Power, con piastrine e un'insegna sul braccio destro."
 
 msgid "The pharaoh's word is absolute. A decree can cancel a batch of your loans."
 msgstr "La parola del faraone è assoluta. Un decreto può cancellare una serie dei tuoi prestiti."
@@ -6220,7 +6220,7 @@ msgid "Their grandchildren join the embassy, so the protection fades each genera
 msgstr "I loro nipoti entrano nell'ambasciata, quindi la protezione svanisce a ogni generazione."
 
 msgid "Their insignia goes up on TOP WANTED and never comes down."
-msgstr "Il loro stemma finisce su I PIÙ RICERCATI e non ne scende più."
+msgstr "La loro insegna finisce su I PIÙ RICERCATI e non ne scende più."
 
 msgid "Their names are still on the way. Try again in a moment."
 msgstr "I loro nomi sono ancora in viaggio. Riprova tra un attimo."
@@ -6433,7 +6433,7 @@ msgid "They stand stronger where they already are, and it stays that way."
 msgstr "Sono più forti dove sono già, e resta così."
 
 msgid "They stop hiding. What they did in the dark they now do through contracts, and TOP WANTED quietly loses their insignia."
-msgstr "Smettono di nascondersi. Quello che facevano al buio ora lo fanno con i contratti, e da I PIÙ RICERCATI sparisce in silenzio il loro stemma."
+msgstr "Smettono di nascondersi. Quello che facevano al buio ora lo fanno con i contratti, e da I PIÙ RICERCATI sparisce in silenzio la loro insegna."
 
 msgid "They take a cut of every collection, and it grows with your success."
 msgstr "Si prendono una parte di ogni riscossione, e cresce insieme al tuo successo."

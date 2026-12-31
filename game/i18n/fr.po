@@ -5545,7 +5545,7 @@ msgid "Talk Forway into it for one of these. They borrow for five years, and pay
 msgstr "Convaincs Forway pour l’un d’eux. L’emprunt dure cinq ans, et rapporte chaque mois."
 
 msgid "Talked the hunters of Blood into taking Forway's badge, by showing them the pay."
-msgstr "A convaincu les chasseurs de Blood de prendre l’insigne de Forway, en leur montrant la paie."
+msgstr "A convaincu les chasseurs de Blood de prendre le badge de Forway, en leur montrant la paie."
 
 msgid "Tamed Sayna"
 msgstr "Sayna apprivoisé"
@@ -6907,7 +6907,7 @@ msgid "Waste manager"
 msgstr "Gérant des déchets"
 
 msgid "Watch out"
-msgstr "Attention"
+msgstr "Prudence"
 
 msgid "Waterfall"
 msgstr "Waterfall"

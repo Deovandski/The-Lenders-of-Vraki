@@ -5370,7 +5370,7 @@ msgid "Talk Forway into it for one of these. They borrow for five years, and pay
 msgstr "替这些人中的一个说服福威。他们借五年，每个月付钱。"
 
 msgid "Talked the hunters of Blood into taking Forway's badge, by showing them the pay."
-msgstr "给布拉德的猎人们看了看工钱，就说服他们戴上了福威的徽章。"
+msgstr "给布拉德的猎人们看了看工钱，就说服他们领了福威的身份牌。"
 
 msgid "Tamed Sayna"
 msgstr "驯养的赛纳"
@@ -6681,7 +6681,7 @@ msgid "Waste manager"
 msgstr "垃圾管理员"
 
 msgid "Watch out"
-msgstr "小心"
+msgstr "注意"
 
 msgid "We know things"
 msgstr "我们知道些事"
