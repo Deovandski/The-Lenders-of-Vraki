@@ -79,12 +79,12 @@
   "en": "This is the privacy policy of The Lenders of Vraki, the game and its website. Both are made by Deovandski Skibinski Junior (“Deovandski”). <strong>Neither one collects anything about you.</strong> Last changed on December 31, 2026.",
   "t": "Questa è l'informativa sulla privacy di The Lenders of Vraki, il gioco e il suo sito. Entrambi sono fatti da Deovandski Skibinski Junior (“Deovandski”). <strong>Nessuno dei due raccoglie niente su di te.</strong> Ultima modifica: 31 dicembre 2026."
  },
+ "e79f36dde63d": {
+  "en": "<strong>Offline copies.</strong> So the site (and the app, if you install it) opens without a connection, a service worker saves copies of the home page and of every page you open, with their styles, scripts and fonts, in your browser’s Cache Storage. If you open the game, its files are saved too (about 48 MB, and up to 17 MB more as you play), so it also starts without a connection. The website’s images and anything from other websites are never saved. The copies stay on your device and are never sent anywhere; clearing the site’s data removes them.",
+  "t": "<strong>Copie offline.</strong> Perché il sito (e l'app, se la installi) si apra senza connessione, un service worker salva copie della pagina iniziale e di ogni pagina che apri, con i loro stili, script e font, nel Cache Storage del tuo browser. Se apri il gioco, vengono salvati anche i suoi file (circa 48 MB, e fino a 17 MB in più mentre giochi), così anche il gioco si avvia senza connessione. Le immagini del sito e tutto ciò che viene da altri siti non vengono mai salvati. Le copie restano sul tuo dispositivo e non vengono mai inviate da nessuna parte; cancellare i dati del sito le elimina."
+ },
  "f8473f103076": {
   "en": "How long it’s kept, and how to delete it",
   "t": "Per quanto tempo viene conservato e come eliminarlo"
- },
- "fe47d7837aac": {
-  "en": "<strong>Offline copies.</strong> So the site (and the app, if you install it) opens without a connection, a service worker saves copies of the home page and of every page you open, with their styles, scripts and fonts, in your browser’s Cache Storage. Images and anything from other websites are never saved. The copies stay on your device and are never sent anywhere; clearing the site’s data removes them.",
-  "t": "<strong>Copie offline.</strong> Perché il sito (e l'app, se la installi) si apra senza connessione, un service worker salva copie della pagina iniziale e di ogni pagina che apri, con i loro stili, script e font, nel Cache Storage del tuo browser. Le immagini e tutto ciò che viene da altri siti non vengono mai salvati. Le copie restano sul tuo dispositivo e non vengono mai inviate da nessuna parte; cancellare i dati del sito le elimina."
  }
 }

@@ -79,12 +79,12 @@
   "en": "This is the privacy policy of The Lenders of Vraki, the game and its website. Both are made by Deovandski Skibinski Junior (“Deovandski”). <strong>Neither one collects anything about you.</strong> Last changed on December 31, 2026.",
   "t": "यह The Lenders of Vraki की, यानी गेम और उसकी वेबसाइट की, निजता नीति है। दोनों को Deovandski Skibinski Junior (“Deovandski”) बनाते हैं। <strong>दोनों में से कोई भी आपके बारे में कुछ भी इकट्ठा नहीं करता।</strong> आख़िरी बदलाव 31 दिसंबर 2026 को हुआ।"
  },
+ "e79f36dde63d": {
+  "en": "<strong>Offline copies.</strong> So the site (and the app, if you install it) opens without a connection, a service worker saves copies of the home page and of every page you open, with their styles, scripts and fonts, in your browser’s Cache Storage. If you open the game, its files are saved too (about 48 MB, and up to 17 MB more as you play), so it also starts without a connection. The website’s images and anything from other websites are never saved. The copies stay on your device and are never sent anywhere; clearing the site’s data removes them.",
+  "t": "<strong>ऑफ़लाइन कॉपी।</strong> साइट (और अगर आप इंस्टॉल करें तो ऐप) बिना इंटरनेट के खुले, इसके लिए एक सर्विस वर्कर होम पेज और आपके खोले हर पेज की कॉपी, उनकी स्टाइल, स्क्रिप्ट और फ़ॉन्ट के साथ, आपके ब्राउज़र के Cache Storage में सेव करता है। अगर आप गेम खोलते हैं, तो उसकी फ़ाइलें भी सेव होती हैं (क़रीब 48 MB, और खेलते-खेलते 17 MB तक और), ताकि गेम भी बिना इंटरनेट के शुरू हो सके। इस वेबसाइट की तस्वीरें और दूसरी वेबसाइटों की कोई भी चीज़ कभी सेव नहीं होती। कॉपी आपके डिवाइस पर रहती हैं और कभी कहीं नहीं भेजी जातीं; साइट का डेटा मिटाने से वे हट जाती हैं।"
+ },
  "f8473f103076": {
   "en": "How long it’s kept, and how to delete it",
   "t": "यह कब तक रखा जाता है, और इसे कैसे मिटाएँ"
- },
- "fe47d7837aac": {
-  "en": "<strong>Offline copies.</strong> So the site (and the app, if you install it) opens without a connection, a service worker saves copies of the home page and of every page you open, with their styles, scripts and fonts, in your browser’s Cache Storage. Images and anything from other websites are never saved. The copies stay on your device and are never sent anywhere; clearing the site’s data removes them.",
-  "t": "<strong>ऑफ़लाइन कॉपी।</strong> साइट (और अगर आप इंस्टॉल करें तो ऐप) बिना इंटरनेट के खुले, इसके लिए एक सर्विस वर्कर होम पेज और आपके खोले हर पेज की कॉपी, उनकी स्टाइल, स्क्रिप्ट और फ़ॉन्ट के साथ, आपके ब्राउज़र के Cache Storage में सेव करता है। तस्वीरें और दूसरी वेबसाइटों की कोई भी चीज़ कभी सेव नहीं होती। कॉपी आपके डिवाइस पर रहती हैं और कभी कहीं नहीं भेजी जातीं; साइट का डेटा मिटाने से वे हट जाती हैं।"
  }
 }

@@ -79,12 +79,12 @@
   "en": "This is the privacy policy of The Lenders of Vraki, the game and its website. Both are made by Deovandski Skibinski Junior (“Deovandski”). <strong>Neither one collects anything about you.</strong> Last changed on December 31, 2026.",
   "t": "นี่คือนโยบายความเป็นส่วนตัวของ The Lenders of Vraki ทั้งเกมและเว็บไซต์ของเกม ทั้งสองอย่างสร้างโดย Deovandski Skibinski Junior (“Deovandski”) <strong>ทั้งสองอย่างไม่เก็บรวบรวมข้อมูลใด ๆ เกี่ยวกับคุณ</strong> เปลี่ยนแปลงล่าสุดเมื่อ 31 ธันวาคม 2026"
  },
+ "e79f36dde63d": {
+  "en": "<strong>Offline copies.</strong> So the site (and the app, if you install it) opens without a connection, a service worker saves copies of the home page and of every page you open, with their styles, scripts and fonts, in your browser’s Cache Storage. If you open the game, its files are saved too (about 48 MB, and up to 17 MB more as you play), so it also starts without a connection. The website’s images and anything from other websites are never saved. The copies stay on your device and are never sent anywhere; clearing the site’s data removes them.",
+  "t": "<strong>สำเนาออฟไลน์</strong> เพื่อให้เว็บไซต์ (และแอป หากคุณติดตั้ง) เปิดได้แม้ไม่มีอินเทอร์เน็ต service worker จะบันทึกสำเนาของหน้าแรกและทุกหน้าที่คุณเปิด พร้อมสไตล์ สคริปต์ และฟอนต์ ไว้ใน Cache Storage ของเบราว์เซอร์ หากคุณเปิดเกม ไฟล์ของเกมจะถูกบันทึกไว้ด้วย (ประมาณ 48 MB และเพิ่มได้อีกไม่เกิน 17 MB ระหว่างที่คุณเล่น) เกมจึงเริ่มได้แม้ไม่มีอินเทอร์เน็ตเช่นกัน จะไม่บันทึกรูปภาพของเว็บไซต์นี้และสิ่งใดก็ตามจากเว็บไซต์อื่น สำเนาอยู่ในอุปกรณ์ของคุณและไม่ถูกส่งไปที่ไหน การล้างข้อมูลของเว็บไซต์จะลบสำเนาเหล่านี้"
+ },
  "f8473f103076": {
   "en": "How long it’s kept, and how to delete it",
   "t": "เก็บไว้นานเท่าใด และวิธีลบ"
- },
- "fe47d7837aac": {
-  "en": "<strong>Offline copies.</strong> So the site (and the app, if you install it) opens without a connection, a service worker saves copies of the home page and of every page you open, with their styles, scripts and fonts, in your browser’s Cache Storage. Images and anything from other websites are never saved. The copies stay on your device and are never sent anywhere; clearing the site’s data removes them.",
-  "t": "<strong>สำเนาออฟไลน์</strong> เพื่อให้เว็บไซต์ (และแอป หากคุณติดตั้ง) เปิดได้แม้ไม่มีอินเทอร์เน็ต service worker จะบันทึกสำเนาของหน้าแรกและทุกหน้าที่คุณเปิด พร้อมสไตล์ สคริปต์ และฟอนต์ ไว้ใน Cache Storage ของเบราว์เซอร์ จะไม่บันทึกรูปภาพและสิ่งใดก็ตามจากเว็บไซต์อื่น สำเนาอยู่ในอุปกรณ์ของคุณและไม่ถูกส่งไปที่ไหน การล้างข้อมูลของเว็บไซต์จะลบสำเนาเหล่านี้"
  }
 }

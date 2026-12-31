@@ -23,10 +23,6 @@
   "en": "The full series source files.",
   "t": "सीरीज़ की सारी स्रोत फ़ाइलें।"
  },
- "1fa9ea0d6b68": {
-  "en": "The house page: the second generation, backed by Gut Bucket, with a name between shark and fair",
-  "t": "घराने का पेज: दूसरी पीढ़ी, गट बकेट के सहारे, और नाम सूदख़ोर और नेक के बीच"
- },
  "22919a7e80c0": {
   "en": "The other game in this world: fish, travel and sell the catch.",
   "t": "इस दुनिया का दूसरा गेम: मछली पकड़ें, सफ़र करें और पकड़ी मछलियाँ बेचें।"
@@ -55,10 +51,6 @@
   "en": "Play in your browser",
   "t": "अपने ब्राउज़र में खेलें"
  },
- "3e15b04b14f9": {
-  "en": "A game over: Exile to Hifuna, after 45 years and 26 offices",
-  "t": "खेल ख़त्म की स्क्रीन: 45 साल और 26 दफ़्तरों के बाद हिफ़ूना को देश-निकाला"
- },
  "430c2ac429db": {
   "en": "Every five years: one bill, one bigger question.",
   "t": "हर पाँच साल में: एक बिल, एक बड़ा सवाल।"
@@ -83,17 +75,13 @@
   "en": "Neutral",
   "t": "तटस्थ"
  },
- "4df02cc740c3": {
-  "en": "To open without a connection, the site saves copies of the pages you visit, with their styles and scripts, in your browser's storage. Images are never saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.",
-  "t": "बिना इंटरनेट के खुलने के लिए, साइट आपके देखे गए पेजों की कॉपी, उनकी स्टाइल और स्क्रिप्ट के साथ, आपके ब्राउज़र के स्टोरेज में रखती है। तस्वीरें कभी नहीं सहेजी जातीं। कॉपी आपके डिवाइस पर रहती हैं और कहीं नहीं भेजी जातीं; साइट का डेटा मिटाने से वे हट जाती हैं।"
- },
  "4e2adada5919": {
   "en": "You run a guild that lends money. Loans last thirty days, a day is one second, and the guild outlives everyone in it. Open offices across the map of Vraki, collect, and decide what kind of name the family leaves behind. It has an ending, and you can lose.",
   "t": "आप क़र्ज़ देने वाली एक गिल्ड चलाते हैं। क़र्ज़ तीस दिन का होता है, एक दिन एक सेकंड का, और गिल्ड अपने हर सदस्य से ज़्यादा जीती है। व्राकी के पूरे नक़्शे पर दफ़्तर खोलें, वसूली करें, और तय करें कि परिवार कैसा नाम छोड़ जाएगा। इसका एक अंत है, और आप हार भी सकते हैं।"
  },
- "52da6ae8ffdc": {
-  "en": "Flatland from above, drawn from its real layout: the office in the middle, a shop for each borrower, and what each one owes",
-  "t": "ऊपर से दिखता फ़्लैटलैंड, अपने असली नक़्शे के हिसाब से बना: बीच में दफ़्तर, हर क़र्ज़दार की एक दुकान, और किस पर कितना क़र्ज़ है"
+ "502ae5b51f55": {
+  "en": "A late loan in Endlessfog, and who owes it: another month for a price, a knock on the door, taking the shop, or forgiving it",
+  "t": "एंडलेसफ़ॉग में एक बकाया क़र्ज़, और वह किस पर है: क़ीमत लेकर एक और महीना, दरवाज़े पर दस्तक, दुकान ले लेना, या माफ़ कर देना"
  },
  "573ea286ba55": {
   "en": "1% a day",
@@ -119,17 +107,13 @@
   "en": "Fair",
   "t": "नेक"
  },
+ "6e69c7150940": {
+  "en": "The Forway page: your influence at five courts, how angry each region is, and how many have signed for your exile",
+  "t": "फ़ॉरवे का पेज: पाँच दरबारों में आपका असर, हर इलाक़ा कितना नाराज़ है, और कितनों ने आपके देश-निकाले पर दस्तख़त किए हैं"
+ },
  "7105be944df4": {
   "en": "Host a West March campaign",
   "t": "एक West March कैंपेन चलाएँ"
- },
- "774ff662223d": {
-  "en": "The Forway page: the bill so far, how angry each region is, and how many have signed for your exile",
-  "t": "फ़ॉरवे का पेज: अब तक का बिल, हर इलाक़ा कितना नाराज़ है, और कितनों ने आपके देश-निकाले पर दस्तख़त किए हैं"
- },
- "7e1804c6a253": {
-  "en": "A late loan in Blood: another month for a price, a knock on the door, taking the shop, or forgiving it",
-  "t": "ब्लड में एक बकाया क़र्ज़: क़ीमत लेकर एक और महीना, दरवाज़े पर दस्तक, दुकान ले लेना, या माफ़ कर देना"
  },
  "7f7d1843a584": {
   "en": "It wants its share, and it counts the complaints.",
@@ -138,6 +122,14 @@
  "823bb04a84c4": {
   "en": "husbandoutworld.com",
   "t": "husbandoutworld.com"
+ },
+ "83521c0f4b64": {
+  "en": "The house page: the second generation, backed by Wet Bottoms, with a name between shark and fair",
+  "t": "घराने का पेज: दूसरी पीढ़ी, वेट बॉटम्स के सहारे, और नाम सूदख़ोर और नेक के बीच"
+ },
+ "858168b8118d": {
+  "en": "A game over: Exile to Hifuna, after 45 years and 28 offices",
+  "t": "खेल ख़त्म की स्क्रीन: 45 साल और 28 दफ़्तरों के बाद हिफ़ूना को देश-निकाला"
  },
  "85c1fab7f3ca": {
   "en": "People bring the money to your door and towns grow loyal. It works best when you leave it running, and it grows slowly.",
@@ -187,13 +179,17 @@
   "en": "An open-source project, built in the open with Claude agents under the direction of the author.",
   "t": "एक ओपन-सोर्स प्रोजेक्ट, जो लेखक के निर्देशन में Claude एजेंटों के साथ खुले में बनाया जा रहा है।"
  },
- "b2be6cbd6cb3": {
-  "en": "The world map with lending offices as pins, each with how many loans are ready and how many are late, and a button that collects 36 of them",
-  "t": "दुनिया का नक़्शा, जिस पर क़र्ज़ के दफ़्तर पिन की तरह लगे हैं, हर एक पर लिखा है कि कितने क़र्ज़ वसूली को तैयार हैं और कितने बकाया, और एक बटन जो उनमें से 36 वसूल करता है"
+ "af821e1abfb9": {
+  "en": "To open without a connection, the site saves copies of the pages you visit, with their styles and scripts, in your browser's storage. If you open the game, its files are saved too. The website's images are never saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.",
+  "t": "बिना इंटरनेट के खुलने के लिए, साइट आपके देखे गए पेजों की कॉपी, उनकी स्टाइल और स्क्रिप्ट के साथ, आपके ब्राउज़र के स्टोरेज में रखती है। अगर आप गेम खोलते हैं, तो उसकी फ़ाइलें भी सहेजी जाती हैं। वेबसाइट की तस्वीरें कभी नहीं सहेजी जातीं। कॉपी आपके डिवाइस पर रहती हैं और कहीं नहीं भेजी जातीं; साइट का डेटा मिटाने से वे हट जाती हैं।"
  },
  "b45b21f3a79a": {
   "en": "Game over",
   "t": "खेल ख़त्म"
+ },
+ "b77872ad4217": {
+  "en": "Flatland from above, drawn from its real layout: the office, a shop for each borrower, and what the late ones owe",
+  "t": "ऊपर से दिखता फ़्लैटलैंड, अपने असली नक़्शे के हिसाब से बना: दफ़्तर, हर क़र्ज़दार की एक दुकान, और देर करने वालों पर कितना क़र्ज़ है"
  },
  "bb90eb346b70": {
   "en": "Read the whole <a href=\"/privacy/\">privacy policy</a> and the <a href=\"/terms/\">terms of service</a>.",
@@ -214,6 +210,10 @@
  "c992aad4b16f": {
   "en": "Factions",
   "t": "गुट"
+ },
+ "cfa99ffd101c": {
+  "en": "The world map with lending offices as pins, each with how many loans are ready and how many are late, and a button that collects from all of them",
+  "t": "दुनिया का नक़्शा, जिस पर क़र्ज़ के दफ़्तर पिन की तरह लगे हैं, हर एक पर लिखा है कि कितने क़र्ज़ वसूली को तैयार हैं और कितने बकाया, और एक बटन जो उन सभी से वसूली करता है"
  },
  "d0cde77f1bbc": {
   "en": "Your house",
@@ -243,9 +243,9 @@
   "en": "An office in every town that will have you.",
   "t": "हर उस क़स्बे में एक दफ़्तर, जो आपको आने दे।"
  },
- "ead5592b6fc3": {
-  "en": "The council of 745: Forway's bill is settled, and a letter asks what to do with the pearls that borrowers' children send you",
-  "t": "सन 745 की परिषद: फ़ॉरवे का बिल चुक गया है, और एक चिट्ठी पूछती है कि क़र्ज़दारों के बच्चे जो पर्ल आपको भेजते हैं उनका क्या किया जाए"
+ "edcb66245a92": {
+  "en": "The council of 745: Forway's bill is settled, and a letter asks whether to back the clerks or the collectors",
+  "t": "सन 745 की परिषद: फ़ॉरवे का बिल चुक गया है, और एक चिट्ठी पूछती है कि मुंशियों का साथ दिया जाए या वसूलीदारों का"
  },
  "eed2c6b8b78b": {
   "en": "Another month, a knock on the door, or their shop.",

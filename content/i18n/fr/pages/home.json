@@ -23,10 +23,6 @@
   "en": "The full series source files.",
   "t": "Tous les fichiers sources de la série."
  },
- "1fa9ea0d6b68": {
-  "en": "The house page: the second generation, backed by Gut Bucket, with a name between shark and fair",
-  "t": "La page de la maison : la deuxième génération, soutenue par Gut Bucket, avec un nom entre usurier et honnête"
- },
  "22919a7e80c0": {
   "en": "The other game in this world: fish, travel and sell the catch.",
   "t": "L’autre jeu de ce monde : pêche, voyage et vends tes prises."
@@ -55,10 +51,6 @@
   "en": "Play in your browser",
   "t": "Jouer dans le navigateur"
  },
- "3e15b04b14f9": {
-  "en": "A game over: Exile to Hifuna, after 45 years and 26 offices",
-  "t": "Une partie terminée : l’exil à Hifuna, après 45 ans et 26 bureaux"
- },
  "430c2ac429db": {
   "en": "Every five years: one bill, one bigger question.",
   "t": "Tous les cinq ans : une facture, une question plus grande."
@@ -83,17 +75,13 @@
   "en": "Neutral",
   "t": "Neutre"
  },
- "4df02cc740c3": {
-  "en": "To open without a connection, the site saves copies of the pages you visit, with their styles and scripts, in your browser's storage. Images are never saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.",
-  "t": "Pour s’ouvrir sans connexion, le site garde des copies des pages que vous visitez, avec leurs styles et scripts, dans le stockage de votre navigateur. Les images ne sont jamais enregistrées. Les copies restent sur votre appareil et ne sont jamais envoyées ; effacer les données du site les supprime."
- },
  "4e2adada5919": {
   "en": "You run a guild that lends money. Loans last thirty days, a day is one second, and the guild outlives everyone in it. Open offices across the map of Vraki, collect, and decide what kind of name the family leaves behind. It has an ending, and you can lose.",
   "t": "Tu diriges une guilde qui prête de l’argent. Les prêts durent trente jours, un jour dure une seconde, et la guilde survit à tous ceux qui en font partie. Ouvre des bureaux partout sur la carte de Vraki, encaisse, et décide quel nom la famille laissera derrière elle. Il y a une fin, et tu peux perdre."
  },
- "52da6ae8ffdc": {
-  "en": "Flatland from above, drawn from its real layout: the office in the middle, a shop for each borrower, and what each one owes",
-  "t": "Flatland vue d’en haut, dessinée d’après son vrai plan : le bureau au milieu, une boutique par emprunteur, et ce que chacun doit"
+ "502ae5b51f55": {
+  "en": "A late loan in Endlessfog, and who owes it: another month for a price, a knock on the door, taking the shop, or forgiving it",
+  "t": "Un prêt en retard à Endlessfog, et qui le doit : un mois de plus contre paiement, un coup à la porte, prendre la boutique, ou effacer la dette"
  },
  "573ea286ba55": {
   "en": "1% a day",
@@ -119,17 +107,13 @@
   "en": "Fair",
   "t": "Honnête"
  },
+ "6e69c7150940": {
+  "en": "The Forway page: your influence at five courts, how angry each region is, and how many have signed for your exile",
+  "t": "La page de Forway : ton influence dans cinq cours, la colère de chaque région, et combien ont signé pour ton exil"
+ },
  "7105be944df4": {
   "en": "Host a West March campaign",
   "t": "Mener une campagne West March"
- },
- "774ff662223d": {
-  "en": "The Forway page: the bill so far, how angry each region is, and how many have signed for your exile",
-  "t": "La page de Forway : la facture jusqu’ici, la colère de chaque région, et combien ont signé pour ton exil"
- },
- "7e1804c6a253": {
-  "en": "A late loan in Blood: another month for a price, a knock on the door, taking the shop, or forgiving it",
-  "t": "Un prêt en retard à Blood : un mois de plus contre paiement, un coup à la porte, prendre la boutique, ou effacer la dette"
  },
  "7f7d1843a584": {
   "en": "It wants its share, and it counts the complaints.",
@@ -138,6 +122,14 @@
  "823bb04a84c4": {
   "en": "husbandoutworld.com",
   "t": "husbandoutworld.com"
+ },
+ "83521c0f4b64": {
+  "en": "The house page: the second generation, backed by Wet Bottoms, with a name between shark and fair",
+  "t": "La page de la maison : la deuxième génération, soutenue par Wet Bottoms, avec un nom entre usurier et honnête"
+ },
+ "858168b8118d": {
+  "en": "A game over: Exile to Hifuna, after 45 years and 28 offices",
+  "t": "Une partie terminée : l’exil à Hifuna, après 45 ans et 28 bureaux"
  },
  "85c1fab7f3ca": {
   "en": "People bring the money to your door and towns grow loyal. It works best when you leave it running, and it grows slowly.",
@@ -187,13 +179,17 @@
   "en": "An open-source project, built in the open with Claude agents under the direction of the author.",
   "t": "Un projet open source, construit à découvert avec des agents Claude sous la direction de l’auteur."
  },
- "b2be6cbd6cb3": {
-  "en": "The world map with lending offices as pins, each with how many loans are ready and how many are late, and a button that collects 36 of them",
-  "t": "La carte du monde avec les bureaux de prêt en épingles, chacune avec le nombre de prêts prêts à encaisser et le nombre en retard, et un bouton qui en encaisse 36"
+ "af821e1abfb9": {
+  "en": "To open without a connection, the site saves copies of the pages you visit, with their styles and scripts, in your browser's storage. If you open the game, its files are saved too. The website's images are never saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.",
+  "t": "Pour s’ouvrir sans connexion, le site garde des copies des pages que vous visitez, avec leurs styles et scripts, dans le stockage de votre navigateur. Si vous ouvrez le jeu, ses fichiers sont enregistrés aussi. Les images du site ne sont jamais enregistrées. Les copies restent sur votre appareil et ne sont jamais envoyées ; effacer les données du site les supprime."
  },
  "b45b21f3a79a": {
   "en": "Game over",
   "t": "Partie terminée"
+ },
+ "b77872ad4217": {
+  "en": "Flatland from above, drawn from its real layout: the office, a shop for each borrower, and what the late ones owe",
+  "t": "Flatland vue d’en haut, dessinée d’après son vrai plan : le bureau, une boutique par emprunteur, et ce que doivent ceux qui sont en retard"
  },
  "bb90eb346b70": {
   "en": "Read the whole <a href=\"/privacy/\">privacy policy</a> and the <a href=\"/terms/\">terms of service</a>.",
@@ -214,6 +210,10 @@
  "c992aad4b16f": {
   "en": "Factions",
   "t": "Factions"
+ },
+ "cfa99ffd101c": {
+  "en": "The world map with lending offices as pins, each with how many loans are ready and how many are late, and a button that collects from all of them",
+  "t": "La carte du monde avec les bureaux de prêt en épingles, chacune avec le nombre de prêts prêts à encaisser et le nombre en retard, et un bouton qui encaisse partout"
  },
  "d0cde77f1bbc": {
   "en": "Your house",
@@ -243,9 +243,9 @@
   "en": "An office in every town that will have you.",
   "t": "Un bureau dans chaque ville qui veut bien de toi."
  },
- "ead5592b6fc3": {
-  "en": "The council of 745: Forway's bill is settled, and a letter asks what to do with the pearls that borrowers' children send you",
-  "t": "Le conseil de 745 : la facture de Forway est réglée, et une lettre demande que faire des Pearls que t’envoient les enfants des emprunteurs"
+ "edcb66245a92": {
+  "en": "The council of 745: Forway's bill is settled, and a letter asks whether to back the clerks or the collectors",
+  "t": "Le conseil de 745 : la facture de Forway est réglée, et une lettre demande s’il faut soutenir les commis ou les encaisseurs"
  },
  "eed2c6b8b78b": {
   "en": "Another month, a knock on the door, or their shop.",
