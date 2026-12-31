@@ -120,4 +120,4 @@ From the borrowers in the game:
 ## Seasons and weather
 
 63. **Do five days for a sign, and signs only over cities and kingdoms, feel right?** ([08](08-world-map.md)) Villages could have one too when one is close. (Answer in [#76](https://github.com/Deovandski/The-Lenders-of-Vraki/issues/76).)
-64. **Should the weather ever matter to a lender?** ([08](08-world-map.md)) It doesn't now. The odds would have to be settled on Vraki Atlas first. (Answer in [#76](https://github.com/Deovandski/The-Lenders-of-Vraki/issues/76).)
+64. **Should the weather ever matter to a lender?** ([08](08-world-map.md)) It doesn't now. The weather's odds are settled on Vraki Atlas since December 27, so it could. (Answer in [#76](https://github.com/Deovandski/The-Lenders-of-Vraki/issues/76).)
