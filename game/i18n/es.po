@@ -6925,7 +6925,7 @@ msgid "Waste manager"
 msgstr "Gestor de residuos"
 
 msgid "Watch out"
-msgstr "Cuidado"
+msgstr "Atención"
 
 msgid "Waterfall"
 msgstr "Waterfall"

@@ -1668,7 +1668,7 @@ msgid "Follows the house"
 msgstr "ตามตระกูล"
 
 msgid "FoodShare carrier"
-msgstr "คนส่งอาหารแบ่งปัน"
+msgstr "คนส่งฟู้ดแชร์"
 
 msgid "for a kilo"
 msgstr "ต่อกิโล"
@@ -5364,7 +5364,7 @@ msgid "Talk Forway into it for one of these. They borrow for five years, and pay
 msgstr "เกลี้ยกล่อมฟอร์เวย์ให้คนใดคนหนึ่งในนี้ พวกเขากู้ห้าปี และจ่ายทุกเดือน"
 
 msgid "Talked the hunters of Blood into taking Forway's badge, by showing them the pay."
-msgstr "เกลี้ยกล่อมนักล่าของบลัดให้รับตราของฟอร์เวย์ ด้วยการให้ดูค่าจ้าง"
+msgstr "เกลี้ยกล่อมนักล่าของบลัดให้รับบัตรประจำตัวของฟอร์เวย์ ด้วยการให้ดูค่าจ้าง"
 
 msgid "Tamed Sayna"
 msgstr "ไซนาเชื่อง"

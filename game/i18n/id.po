@@ -444,7 +444,7 @@ msgid "An exception"
 msgstr "Pengecualian"
 
 msgid "An heir takes over, and there's no Sapphire for the guild's book."
-msgstr "Seorang pewaris mengambil alih, dan tidak ada Sapphire untuk buku serikat."
+msgstr "Seorang pewaris mengambil alih, dan tidak ada Sapphire untuk buku gilda."
 
 msgid "An honest accountant"
 msgstr "Seorang akuntan jujur"
@@ -2241,7 +2241,7 @@ msgid "Guide me"
 msgstr "Pandu aku"
 
 msgid "Guilds are buying armour for their adventurers, and it's made of this."
-msgstr "Serikat membeli zirah untuk petualang mereka, dan bahannya ini."
+msgstr "Gilda-gilda membeli zirah untuk petualang mereka, dan bahannya ini."
 
 msgid "Guilty for a price"
 msgstr "Bersalah asal dibayar"
@@ -5790,10 +5790,10 @@ msgid "The good costs this much more than its usual price, or even more than tha
 msgstr "Harga barang ini sekian lebih tinggi dari harga biasanya, atau lebih tinggi lagi. Harga stabil tidak berubah, jadi di sana yang dihitung adalah tambahan dari Forway."
 
 msgid "The guild's book"
-msgstr "Buku serikat"
+msgstr "Buku gilda"
 
 msgid "The guild's Sapphire"
-msgstr "Sapphire serikat"
+msgstr "Sapphire gilda"
 
 msgid "The guilds take Hidden Soreno's money and protection and answer to them from here on."
 msgstr "Gilda-gilda itu menerima uang dan perlindungan Hidden Soreno dan tunduk pada mereka sejak saat ini."
@@ -6879,7 +6879,7 @@ msgid "Waste manager"
 msgstr "Pengelola limbah"
 
 msgid "Watch out"
-msgstr "Hati-hati"
+msgstr "Waspada"
 
 msgid "Waterfall"
 msgstr "Waterfall"
@@ -6957,7 +6957,7 @@ msgid "What it costs to open an office."
 msgstr "Biaya membuka kantor."
 
 msgid "What it costs to put the guild back in Forway's book under the heir's name."
-msgstr "Biaya mengembalikan serikat ke buku Forway atas nama pewaris."
+msgstr "Biaya mengembalikan gilda ke buku Forway atas nama pewaris."
 
 msgid "What one borrower takes here."
 msgstr "Berapa yang diambil seorang peminjam di sini."
