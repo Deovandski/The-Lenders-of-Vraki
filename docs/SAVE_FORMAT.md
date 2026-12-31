@@ -16,6 +16,8 @@ In a browser, `user://` is the browser's own storage (IndexedDB). Files are writ
 
 **As text:** "Move a save" gives `VRAKI1:` and then the JSON, gzipped, in base64.
 
+**Shared gambits** are a text of their own, `VRAKI-GAMBITS-1 …`, with one list and nothing else from the save (`game/scripts/sim/gambit_text.gd`). People keep these texts, so a change to how they look raises `GambitText.VERSION`, and the older ones go on opening.
+
 ## What's in it
 
 | Key | What it is |

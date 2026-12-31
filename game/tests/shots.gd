@@ -298,6 +298,15 @@ func _gambits(seat: String) -> void:
 		for m in get_tree().root.find_children("*", "Modal", true, false):
 			m.close()
 		await _wait(2)
+	GambitShare.export(self, seat)
+	await _shot("gambits-export")
+	for text: String in ["", "nothing here", "Mine: VRAKI-GAMBITS-1 save / signed 1 fair / debt-over 16 fair / always shark / always neutral / kin-bad forgive / extended 3 seize off / always extend / money-over 12 best / moon 3 dance / end"]:
+		get_tree().root.find_children("*", "Modal", true, false)[-1].close()
+		await _wait(2)
+		GambitShare.import(self, seat, text)
+		await _shot("gambits-import" + ("" if text == "" else "-bad" if text.length() < 20 else "-seen"))
+	get_tree().root.find_children("*", "Modal", true, false)[-1].close()
+	await _wait(2)
 	var page := StewardWindow.open(_main.screen, seat)
 	await _shot("gambits-steward")
 	page.close()
