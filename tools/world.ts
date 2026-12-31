@@ -195,7 +195,7 @@ if (shared(lore, 'content/seasons', 'seasons', [...SEASONS, 'turn.webp', 'season
 }
 
 // The faction history.
-const atlas = source(ATLAS, value('--atlas'), ['/drafts/factions.json', '/people/made/', '/people/adventurers.json', '/trade/trade.json', '/people/faces.vpfc.gz', '/people/faces-check.json', '/people/faces-check-citizens.json', '/weather/']);
+const atlas = source(ATLAS, value('--atlas'), ['/drafts/factions.json', '/people/made/', '/people/adventurers.json', '/shops/shops.json', '/trade/trade.json', '/people/faces.vpfc.gz', '/people/faces-check.json', '/people/faces-check-citizens.json', '/weather/']);
 // The weather, which every game shares.
 shared(atlas, 'weather', 'weather', ['weather.json', 'weather.gd', 'light.json', 'light_weather.gd', 'examples.json'], ['light.json'], 'the game has no weather.');
 /** The history's notes to us ("The heist is written; the year is approved.") aren't news anyone in Vraki would tell. */
@@ -260,6 +260,14 @@ if (atlas.has('people/faces.vpfc.gz')) for (const file of ['faces.vpfc.gz', 'fac
 else console.warn('::warning::vraki-atlas has no people/faces.vpfc.gz yet: nobody has a face.');
 // Each town from above, for the map's closest zooms.
 const { towns: { most_borrowers: MOST } } = JSON.parse(fs.readFileSync(path.join(ROOT, 'game', 'data', 'economy.json'), 'utf8')) as { towns: { most_borrowers: number } };
+// The types of shop that the Atlas gives a spot in its towns, in the order of its list.
+let kinds: string[] = [];
+if (atlas.has('shops/shops.json')) {
+  const { format, types } = JSON.parse(atlas.read('shops/shops.json').toString('utf8')) as { format: number; types: { id: string }[] };
+  if (format !== 1) throw new Error(`vraki-atlas's shops/shops.json is format ${format}, and tools/world.ts reads format 1`);
+  kinds = types.map((t) => t.id);
+}
+else console.warn("::warning::vraki-atlas has no shops/shops.json: the game picks every shop's spot by itself.");
 const views: Record<string, TownPicture> = {};
 if (!lore.has('content/city-views/layouts')) throw new Error('HusbandOutWorld has no content/city-views/layouts/, so no town could be put on the map.');
 const villages = towns.filter((t) => t.kind === 'village').map((t): Point => [t.x, t.y]);
@@ -267,7 +275,7 @@ const ids = new Set(towns.map((t) => t.id));
 fs.mkdirSync(path.join(OUT, 'towns'));
 for (const town of towns) {
   const file = `content/city-views/layouts/${town.id}.json`;
-  const view = lore.has(file) ? townPicture(lore, town, villages, JSON.parse(lore.read(file).toString('utf8')) as Layout, MOST, ids) : null;
+  const view = lore.has(file) ? townPicture(lore, town, villages, JSON.parse(lore.read(file).toString('utf8')) as Layout, MOST, kinds, ids) : null;
   if (!view) continue;
   views[town.id] = view.place;
   Object.assign(views, view.lodgers);
