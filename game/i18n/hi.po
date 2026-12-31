@@ -1479,6 +1479,12 @@ msgstr "फ़ॉरवे के पुनर्जीवन शुल्क �
 msgid "Exile to Hifuna"
 msgstr "हिफ़ूना को देश-निकाला"
 
+msgid "Export"
+msgstr "एक्सपोर्ट करें"
+
+msgid "Export gambits"
+msgstr "गैम्बिट एक्सपोर्ट करें"
+
 msgid "Extensions from"
 msgstr "मोहलतें कम से कम:"
 
@@ -1953,8 +1959,14 @@ msgstr "और दूर"
 msgid "Gambit"
 msgstr "गैम्बिट"
 
+msgid "Gambits"
+msgstr "गैम्बिट"
+
 msgid "Gambits for {town}"
 msgstr "{town} के गैम्बिट"
+
+msgid "Gambits imported"
+msgstr "गैम्बिट इंपोर्ट हो गए"
 
 msgid "Game over"
 msgstr "खेल ख़त्म"
@@ -2633,6 +2645,15 @@ msgstr "अगली परिषद के बाद क़र्ज़ का 
 msgid "If you sell"
 msgstr "अगर बेचें"
 
+msgid "Import"
+msgstr "इंपोर्ट करें"
+
+msgid "Import gambits"
+msgstr "गैम्बिट इंपोर्ट करें"
+
+msgid "Import gambits for {town}"
+msgstr "{town} के लिए गैम्बिट इंपोर्ट करें"
+
 msgid "Improving an office is a third cheaper for five years."
 msgstr "पाँच साल तक दफ़्तर बेहतर करना एक-तिहाई सस्ता।"
 
@@ -3061,6 +3082,9 @@ msgstr "उस दल की अगुवाई की जिसने ब्र
 
 msgid "Led the second burning of the Blue Wozens' den, and found Kozaku's chair still warm."
 msgstr "ब्लू वोज़ेन्स का अड्डा दूसरी बार जलाने में अगुवाई की, और कोज़ाकु की कुर्सी अब भी गर्म मिली।"
+
+msgid "Left out"
+msgstr "छोड़े गए"
 
 msgid "Left to no heir"
 msgstr "बिना वारिस"
@@ -4264,8 +4288,14 @@ msgstr "बही आगे बढ़ाएँ"
 msgid "Past their time"
 msgstr "अपने वक़्त के बाद भी"
 
+msgid "Paste"
+msgstr "पेस्ट करें"
+
 msgid "Paste a save here"
 msgstr "सहेजा खेल यहाँ पेस्ट करें"
+
+msgid "Paste gambits here"
+msgstr "गैम्बिट यहाँ पेस्ट करें"
 
 msgid "patient"
 msgstr "सब्र वाला"
@@ -4545,6 +4575,9 @@ msgstr "याद रखे गए जन्मदिन"
 
 msgid "Renew the grant"
 msgstr "परवाना नया करें"
+
+msgid "Replaces your list"
+msgstr "आपकी सूची की जगह लेगी"
 
 msgid "Return a year"
 msgstr "सालाना मुनाफ़ा"
@@ -4855,6 +4888,9 @@ msgstr "वारिस को वसूली पर भेजें"
 
 msgid "Send them back"
 msgstr "वापस भेजें"
+
+msgid "Send this text to anybody. They press Import on their own page of gambits."
+msgstr "यह टेक्स्ट किसी को भी भेजें। वे गैम्बिट के अपने पेज पर “इंपोर्ट करें” दबाएँ।"
 
 msgid "Send trouble"
 msgstr "मुसीबत भेजें"
@@ -5476,6 +5512,9 @@ msgstr "मेज़ उसके लिए बहुत ऊँची थी"
 msgid "The end"
 msgstr "अंत"
 
+msgid "The end of this text is missing. Copy all of it, up to the word \"end\"."
+msgstr "इस टेक्स्ट का आख़िरी हिस्सा नहीं है। “end” शब्द तक पूरा कॉपी करें।"
+
 msgid "The end, in 1390"
 msgstr "अंत, 1390 में"
 
@@ -5944,6 +5983,9 @@ msgstr "आना-जाना"
 msgid "There are clouds here, and it stays dry."
 msgstr "यहाँ बादल हैं, पर बारिश नहीं।"
 
+msgid "There are no gambits in this text."
+msgstr "इस टेक्स्ट में कोई गैम्बिट नहीं है।"
+
 msgid "There is a storm here."
 msgstr "यहाँ तूफ़ान आया है।"
 
@@ -5979,6 +6021,9 @@ msgstr "पाई है। पाई बिल में है।"
 
 msgid "These are the house's gambits. Change one here, and this city gets a list of its own."
 msgstr "ये घराने के गैम्बिट हैं। यहाँ एक बदलें, तो इस शहर की अपनी सूची बन जाती है।"
+
+msgid "These gambits come from a newer version of the game."
+msgstr "ये गैम्बिट खेल के ज़्यादा नए संस्करण के हैं।"
 
 msgid "These regions have the comparative advantage: Forway lets them make it for all of Vraki. Everybody else pays for the way."
 msgstr "इन इलाक़ों को तुलनात्मक बढ़त है: फ़ॉरवे इन्हें पूरे व्राकी के लिए बनाने देता है। बाक़ी सब रास्ते का ख़र्च देते हैं।"
@@ -6229,6 +6274,9 @@ msgstr "यह इलाक़ा कितना भी नाराज़ ह�
 msgid "This save can't be opened"
 msgstr "यह सहेजा खेल नहीं खुल सकता"
 
+msgid "This version of the game doesn't know these gambits, or the list has no room for them."
+msgstr "खेल का यह संस्करण इन गैम्बिट को नहीं जानता, या सूची में इनके लिए जगह नहीं है।"
+
 msgid "This year so far"
 msgstr "इस साल अब तक"
 
@@ -6465,6 +6513,9 @@ msgstr "सूरज से पहले उठना। आपका कम प
 
 msgid "Use the quiet"
 msgstr "शांति का फ़ायदा उठाएँ"
+
+msgid "Use these gambits"
+msgstr "ये गैम्बिट इस्तेमाल करें"
 
 msgid "Usual"
 msgstr "आम"
@@ -6997,6 +7048,9 @@ msgstr "देर करने वाले क़र्ज़दार को �
 msgid "You can't take a late borrower's shop."
 msgstr "देर करने वाले क़र्ज़दार की दुकान आप नहीं ले सकते।"
 
+msgid "You changed the gambits of this strategy here. These take their place, and yours are gone. Export yours first if you want to keep them."
+msgstr "आपने इस रणनीति के गैम्बिट यहाँ बदले हैं। ये उनकी जगह ले लेंगे, और आपके वाले मिट जाएँगे। अपने वाले रखने हों, तो पहले उन्हें एक्सपोर्ट करें।"
+
 msgid "You changed the gambits of this strategy. The game keeps your list, also while you try another strategy."
 msgstr "आपने इस रणनीति के गैम्बिट बदले हैं। खेल आपकी सूची रखता है, तब भी जब आप दूसरी रणनीति आज़माते हैं।"
 
@@ -7131,6 +7185,9 @@ msgstr "आपने उनकी चाही किसी चीज़ का 
 
 msgid "You run a guild that lends money. It's the year {year}. Loans run for thirty days, and a day is a second."
 msgstr "आप एक गिल्ड चलाते हैं जो क़र्ज़ देती है। साल {year} है। क़र्ज़ तीस दिन के होते हैं, और एक दिन एक सेकंड का।"
+
+msgid "You see what's in it first. Nothing changes until you use it."
+msgstr "पहले आप देखते हैं कि इसमें क्या है। जब तक आप इसे इस्तेमाल न करें, कुछ नहीं बदलता।"
 
 msgid "You sell another month"
 msgstr "आप एक और महीना बेचते हैं"

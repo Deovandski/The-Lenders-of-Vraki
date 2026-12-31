@@ -1487,6 +1487,12 @@ msgstr "フォーウェイの蘇生費に怒る元冒険者たち。蘇生のあ
 msgid "Exile to Hifuna"
 msgstr "ヒフナへの追放"
 
+msgid "Export"
+msgstr "書き出す"
+
+msgid "Export gambits"
+msgstr "ガンビットを書き出す"
+
 msgid "Extensions from"
 msgstr "延長の回数が次以上"
 
@@ -1979,8 +1985,14 @@ msgstr "遠ざかる"
 msgid "Gambit"
 msgstr "ガンビット"
 
+msgid "Gambits"
+msgstr "ガンビット"
+
 msgid "Gambits for {town}"
 msgstr "{town}のガンビット"
+
+msgid "Gambits imported"
+msgstr "ガンビットを読み込んだ"
 
 msgid "Game over"
 msgstr "ゲームオーバー"
@@ -2661,6 +2673,15 @@ msgstr "次の評議会のあとに借金が少しでも残っていれば、家
 msgid "If you sell"
 msgstr "売れば"
 
+msgid "Import"
+msgstr "読み込む"
+
+msgid "Import gambits"
+msgstr "ガンビットを読み込む"
+
+msgid "Import gambits for {town}"
+msgstr "{town}のガンビットを読み込む"
+
 msgid "Improving an office is a third cheaper for five years."
 msgstr "5年間、貸付所をよくするのが3分の1安くなる。"
 
@@ -3089,6 +3110,9 @@ msgstr "ブロークン・ティップを叩き潰した隊を率い、二度と
 
 msgid "Led the second burning of the Blue Wozens' den, and found Kozaku's chair still warm."
 msgstr "ブルーウォゼンズの巣を二度目に焼いた隊を率い、まだ温かいコザクの椅子を見つけた。"
+
+msgid "Left out"
+msgstr "除外"
 
 msgid "Left to no heir"
 msgstr "跡継ぎなし"
@@ -4297,8 +4321,14 @@ msgstr "帳簿を渡す"
 msgid "Past their time"
 msgstr "とっくに過ぎた時代"
 
+msgid "Paste"
+msgstr "貼り付け"
+
 msgid "Paste a save here"
 msgstr "ここにセーブを貼り付ける"
+
+msgid "Paste gambits here"
+msgstr "ここにガンビットを貼り付ける"
 
 msgid "patient"
 msgstr "我慢強い"
@@ -4578,6 +4608,9 @@ msgstr "覚えていた誕生日"
 
 msgid "Renew the grant"
 msgstr "許可を更新する"
+
+msgid "Replaces your list"
+msgstr "一覧が置き換わる"
 
 msgid "Return a year"
 msgstr "年の利回り"
@@ -4895,6 +4928,9 @@ msgstr "跡継ぎを取り立てに出す"
 
 msgid "Send them back"
 msgstr "送り返す"
+
+msgid "Send this text to anybody. They press Import on their own page of gambits."
+msgstr "この文字列は誰にでも送れる。相手は自分のガンビットのページで「読み込む」を押す。"
 
 msgid "Send trouble"
 msgstr "厄介ごとを送る"
@@ -5515,6 +5551,9 @@ msgstr "机が高すぎた"
 msgid "The end"
 msgstr "終わり"
 
+msgid "The end of this text is missing. Copy all of it, up to the word \"end\"."
+msgstr "この文字列は終わりが欠けている。「end」という語まで、全部コピーすること。"
+
 msgid "The end, in 1390"
 msgstr "結末、1390年"
 
@@ -5983,6 +6022,9 @@ msgstr "往復"
 msgid "There are clouds here, and it stays dry."
 msgstr "ここは雲が出ているが、雨は降らない。"
 
+msgid "There are no gambits in this text."
+msgstr "この文字列にガンビットはない。"
+
 msgid "There is a storm here."
 msgstr "ここは嵐になっている。"
 
@@ -6018,6 +6060,9 @@ msgstr "パイがある。パイ代は請求に入っている。"
 
 msgid "These are the house's gambits. Change one here, and this city gets a list of its own."
 msgstr "これは家のガンビット。ここでひとつ変えると、この都市だけの一覧ができる。"
+
+msgid "These gambits come from a newer version of the game."
+msgstr "このガンビットは、もっと新しいバージョンのゲームのもの。"
 
 msgid "These regions have the comparative advantage: Forway lets them make it for all of Vraki. Everybody else pays for the way."
 msgstr "これらの地域は比較優位を持っている。フォーウェイが、ヴラキじゅうの分を作らせている。ほかはみな運び賃を払う。"
@@ -6267,6 +6312,9 @@ msgstr "この地域は、どんなに怒っていてもあなたの追放に署
 
 msgid "This save can't be opened"
 msgstr "このセーブは開けない"
+
+msgid "This version of the game doesn't know these gambits, or the list has no room for them."
+msgstr "このバージョンのゲームが知らないガンビットか、一覧に入りきらないガンビット。"
 
 msgid "This year so far"
 msgstr "今年ここまで"
@@ -6540,6 +6588,9 @@ msgstr "日の出より早く起きる。失う金が減る。"
 
 msgid "Use the quiet"
 msgstr "この静けさを生かす"
+
+msgid "Use these gambits"
+msgstr "このガンビットを使う"
 
 msgid "Usual"
 msgstr "いつも"
@@ -7075,6 +7126,9 @@ msgstr "延滞した借り手に、もうひと月を売れない。"
 msgid "You can't take a late borrower's shop."
 msgstr "延滞した借り手の店を取り上げられない。"
 
+msgid "You changed the gambits of this strategy here. These take their place, and yours are gone. Export yours first if you want to keep them."
+msgstr "この作戦のガンビットはここで変えてある。これを使うと入れ替わり、あなたのものは消える。残したいなら、先に書き出しておくこと。"
+
 msgid "You changed the gambits of this strategy. The game keeps your list, also while you try another strategy."
 msgstr "この作戦のガンビットを変えた。ほかの作戦を試しているあいだも、あなたの一覧は残る。"
 
@@ -7209,6 +7263,9 @@ msgstr "この人の望みに、あなたが金を出した。"
 
 msgid "You run a guild that lends money. It's the year {year}. Loans run for thirty days, and a day is a second."
 msgstr "あなたは金を貸すギルドを営む。今は{year}年。貸付は三十日で、一日は一秒だ。"
+
+msgid "You see what's in it first. Nothing changes until you use it."
+msgstr "まず中身を確かめられる。使うまでは何も変わらない。"
 
 msgid "You sell another month"
 msgstr "もうひと月を売る"

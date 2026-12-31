@@ -15,6 +15,10 @@
   "en": "<strong>Stats for nerds.</strong> The debug page (Settings › DEBUG, <code>/debug/</code>) shows what your browser tells the page about itself: browser and device, screen, storage use, connection, page timings. It reads this only to show it to you on that page. Nothing is saved and nothing is sent anywhere; the page only asks this website for its build file (<code>stats.json</code>) and times three small requests to it.",
   "t": "<strong>Thống kê cho dân mê kỹ thuật.</strong> Trang gỡ lỗi (Cài đặt › DEBUG, <code>/debug/</code>) cho thấy những gì trình duyệt cho trang biết về chính nó: trình duyệt và thiết bị, màn hình, dung lượng lưu trữ, kết nối, thời gian tải trang. Trang chỉ đọc chúng để hiện cho bạn xem ở đó. Không có gì được lưu và không có gì được gửi đi; trang chỉ hỏi trang web này tệp bản dựng của nó (<code>stats.json</code>) và đo thời gian ba yêu cầu nhỏ tới đó."
  },
+ "408db1132fe2": {
+  "en": "The game keeps your saves, your achievements and your settings (language, text size, sound volume, Dev Mode, and whether you closed or finished the guide for new players) on your device: in the browser’s storage (IndexedDB) when you play in a browser, or in the game’s own folder when it’s installed on a computer or a phone. It has no account, no ads and no analytics, and it sends nothing anywhere. In a browser, picking Chinese, Japanese, Korean, Arabic, Thai or Hindi downloads that language’s letters from this same website, and opening an office in a new region downloads the names of the (made-up) people who live there. “Move a save to another device” gives you your save as text to copy yourself, and “Export” under a list of gambits does the same with that list. The game reads what you copied elsewhere only when you press “Paste” there, and only to show you the gambits in it. The Privacy policy and Terms of service buttons in the game’s Settings open this website in your browser.",
+  "t": "Trò chơi giữ các bản lưu, thành tựu và cài đặt của bạn (ngôn ngữ, cỡ chữ, âm lượng, Chế độ Dev, và việc bạn đã đóng hoặc hoàn thành hướng dẫn cho người chơi mới hay chưa) trên thiết bị của bạn: trong bộ nhớ của trình duyệt (IndexedDB) khi bạn chơi trong trình duyệt, hoặc trong thư mục riêng của trò chơi khi nó được cài trên máy tính hoặc điện thoại. Trò chơi không có tài khoản, không có quảng cáo, không có phân tích, và không gửi gì đi đâu cả. Trong trình duyệt, khi chọn tiếng Trung, tiếng Nhật, tiếng Hàn, tiếng Ả Rập, tiếng Thái hoặc tiếng Hindi, chữ của ngôn ngữ đó sẽ được tải về từ chính trang web này, và khi mở văn phòng ở một vùng mới, tên của những người (hư cấu) sống ở đó sẽ được tải về. “Chuyển bản lưu sang thiết bị khác” đưa cho bạn bản lưu dưới dạng văn bản để bạn tự sao chép, và nút “Xuất” dưới một danh sách gambit cũng làm như vậy với danh sách đó. Trò chơi chỉ đọc những gì bạn đã sao chép ở nơi khác khi bạn nhấn “Dán” ở đó, và chỉ để cho bạn xem các gambit bên trong. Các nút Chính sách quyền riêng tư và Điều khoản dịch vụ trong Cài đặt của trò chơi mở trang web này trong trình duyệt của bạn."
+ },
  "47f7c5e212cb": {
   "en": "<strong>Everything, in a browser:</strong> clear this website’s data in your browser’s settings.",
   "t": "<strong>Mọi thứ, trong trình duyệt:</strong> xóa dữ liệu của trang web này trong cài đặt trình duyệt."
@@ -38,10 +42,6 @@
  "66964266c55b": {
   "en": "The website",
   "t": "Trang web"
- },
- "68609740f73f": {
-  "en": "This is the privacy policy of The Lenders of Vraki, the game and its website. Both are made by Deovandski Skibinski Junior (“Deovandski”). <strong>Neither one collects anything about you.</strong> Last changed on December 26, 2026.",
-  "t": "Đây là chính sách quyền riêng tư của The Lenders of Vraki, gồm trò chơi và trang web của nó. Cả hai đều do Deovandski Skibinski Junior (“Deovandski”) làm ra. <strong>Cả hai đều không thu thập bất cứ điều gì về bạn.</strong> Thay đổi lần cuối ngày 26 tháng 12 năm 2026."
  },
  "7b9613d7acba": {
   "en": "The <a href=\"https://lenders.husbandoutworld.com/\">website</a> has no cookies, no analytics and no ads. Everything on it runs in your browser; nothing you type is sent anywhere. The site is hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page.",
@@ -67,10 +67,6 @@
   "en": "Write to <a href=\"mailto:Deovandski@outlook.com\">Deovandski@outlook.com</a>, or open an <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">issue</a> on GitHub, where everybody can read it. If you write an email, Deovandski sees your address and what you wrote. He uses them only to answer you, and deletes them if you ask.",
   "t": "Hãy viết thư đến <a href=\"mailto:Deovandski@outlook.com\">Deovandski@outlook.com</a>, hoặc mở một <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">issue</a> trên GitHub, nơi mọi người đều có thể đọc. Nếu bạn viết email, Deovandski thấy địa chỉ của bạn và những gì bạn viết. Anh ấy chỉ dùng chúng để trả lời bạn, và xóa chúng nếu bạn yêu cầu."
  },
- "d13e71795c4e": {
-  "en": "The game keeps your saves, your achievements and your settings (language, text size, sound volume, Dev Mode, and whether you closed or finished the guide for new players) on your device: in the browser’s storage (IndexedDB) when you play in a browser, or in the game’s own folder when it’s installed on a computer or a phone. It has no account, no ads and no analytics, and it sends nothing anywhere. In a browser, picking Chinese, Japanese, Korean, Arabic, Thai or Hindi downloads that language’s letters from this same website, and opening an office in a new region downloads the names of the (made-up) people who live there. “Move a save to another device” gives you your save as text to copy yourself. The Privacy policy and Terms of service buttons in the game’s Settings open this website in your browser.",
-  "t": "Trò chơi giữ các bản lưu, thành tựu và cài đặt của bạn (ngôn ngữ, cỡ chữ, âm lượng, Chế độ Dev, và việc bạn đã đóng hoặc hoàn thành hướng dẫn cho người chơi mới hay chưa) trên thiết bị của bạn: trong bộ nhớ của trình duyệt (IndexedDB) khi bạn chơi trong trình duyệt, hoặc trong thư mục riêng của trò chơi khi nó được cài trên máy tính hoặc điện thoại. Trò chơi không có tài khoản, không có quảng cáo, không có phân tích, và không gửi gì đi đâu cả. Trong trình duyệt, khi chọn tiếng Trung, tiếng Nhật, tiếng Hàn, tiếng Ả Rập, tiếng Thái hoặc tiếng Hindi, chữ của ngôn ngữ đó sẽ được tải về từ chính trang web này, và khi mở văn phòng ở một vùng mới, tên của những người (hư cấu) sống ở đó sẽ được tải về. “Chuyển bản lưu sang thiết bị khác” đưa cho bạn bản lưu dưới dạng văn bản để bạn tự sao chép. Các nút Chính sách quyền riêng tư và Điều khoản dịch vụ trong Cài đặt của trò chơi mở trang web này trong trình duyệt của bạn."
- },
  "d79f3c256bf6": {
   "en": "What The Lenders of Vraki keeps on your device, how to delete it, and who to ask. The game and its website collect nothing about you.",
   "t": "Những gì The Lenders of Vraki lưu trên thiết bị của bạn, cách xóa chúng và hỏi ai khi cần. Trò chơi và trang web của nó không thu thập bất cứ điều gì về bạn."
@@ -78,6 +74,10 @@
  "d93b0c7975f0": {
   "en": "When this policy changes, the date at the top changes too. <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/commits/main/PRIVACY.md\">Every older version</a> stays on GitHub.",
   "t": "Khi chính sách này thay đổi, ngày ở đầu trang cũng thay đổi. <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/commits/main/PRIVACY.md\">Mọi phiên bản cũ</a> vẫn còn trên GitHub."
+ },
+ "dd8b9c465477": {
+  "en": "This is the privacy policy of The Lenders of Vraki, the game and its website. Both are made by Deovandski Skibinski Junior (“Deovandski”). <strong>Neither one collects anything about you.</strong> Last changed on December 31, 2026.",
+  "t": "Đây là chính sách quyền riêng tư của The Lenders of Vraki, gồm trò chơi và trang web của nó. Cả hai đều do Deovandski Skibinski Junior (“Deovandski”) làm ra. <strong>Cả hai đều không thu thập bất cứ điều gì về bạn.</strong> Thay đổi lần cuối ngày 31 tháng 12 năm 2026."
  },
  "f8473f103076": {
   "en": "How long it’s kept, and how to delete it",

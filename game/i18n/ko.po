@@ -1490,6 +1490,12 @@ msgstr "포웨이의 부활 비용에 분노한 전직 모험가들. 부활하�
 msgid "Exile to Hifuna"
 msgstr "히푸나로 추방"
 
+msgid "Export"
+msgstr "내보내기"
+
+msgid "Export gambits"
+msgstr "갬빗 내보내기"
+
 msgid "Extensions from"
 msgstr "연장 최소:"
 
@@ -1973,8 +1979,14 @@ msgstr "멀리"
 msgid "Gambit"
 msgstr "갬빗"
 
+msgid "Gambits"
+msgstr "갬빗"
+
 msgid "Gambits for {town}"
 msgstr "갬빗: {town}"
+
+msgid "Gambits imported"
+msgstr "갬빗을 가져왔습니다"
 
 msgid "Game over"
 msgstr "게임 오버"
@@ -2655,6 +2667,15 @@ msgstr "다음 평의회 뒤에도 빚이 남아 있으면 가문은 끝난다. 
 msgid "If you sell"
 msgstr "판다면"
 
+msgid "Import"
+msgstr "가져오기"
+
+msgid "Import gambits"
+msgstr "갬빗 가져오기"
+
+msgid "Import gambits for {town}"
+msgstr "갬빗 가져오기: {town}"
+
 msgid "Improving an office is a third cheaper for five years."
 msgstr "5년 동안 사무소를 키우는 값이 3분의 1 싸진다."
 
@@ -3083,6 +3104,9 @@ msgstr "브로큰 팁을 납작하게 만든 무리를 이끌었고, 다시는 �
 
 msgid "Led the second burning of the Blue Wozens' den, and found Kozaku's chair still warm."
 msgstr "블루 워젠스의 소굴을 두 번째로 불태울 때 앞장섰고, 아직 따뜻한 고자쿠의 의자를 찾았다."
+
+msgid "Left out"
+msgstr "제외됨"
 
 msgid "Left to no heir"
 msgstr "후계자 없음"
@@ -4285,8 +4309,14 @@ msgstr "장부 넘기기"
 msgid "Past their time"
 msgstr "제 시대를 넘어서"
 
+msgid "Paste"
+msgstr "붙여넣기"
+
 msgid "Paste a save here"
 msgstr "여기에 저장을 붙여 넣으세요"
+
+msgid "Paste gambits here"
+msgstr "여기에 갬빗을 붙여 넣으세요"
 
 msgid "patient"
 msgstr "참을성 있음"
@@ -4566,6 +4596,9 @@ msgstr "잊지 않은 생일"
 
 msgid "Renew the grant"
 msgstr "허가 갱신"
+
+msgid "Replaces your list"
+msgstr "내 목록을 대체"
 
 msgid "Return a year"
 msgstr "연 수익률"
@@ -4883,6 +4916,9 @@ msgstr "후계자를 수금하러 내보내기"
 
 msgid "Send them back"
 msgstr "되돌려 보내기"
+
+msgid "Send this text to anybody. They press Import on their own page of gambits."
+msgstr "이 텍스트를 누구에게나 보내세요. 받은 사람은 자기 갬빗 페이지에서 “가져오기”를 누르면 됩니다."
 
 msgid "Send trouble"
 msgstr "골칫거리 보내기"
@@ -5503,6 +5539,9 @@ msgstr "책상이 너무 높았다"
 msgid "The end"
 msgstr "끝"
 
+msgid "The end of this text is missing. Copy all of it, up to the word \"end\"."
+msgstr "이 텍스트의 끝부분이 없습니다. “end”라는 단어까지 전부 복사하세요."
+
 msgid "The end, in 1390"
 msgstr "끝, 1390년"
 
@@ -5971,6 +6010,9 @@ msgstr "왕복"
 msgid "There are clouds here, and it stays dry."
 msgstr "이곳에는 구름이 끼었지만 비는 오지 않는다."
 
+msgid "There are no gambits in this text."
+msgstr "이 텍스트에는 갬빗이 없습니다."
+
 msgid "There is a storm here."
 msgstr "이곳에는 폭풍이 분다."
 
@@ -6006,6 +6048,9 @@ msgstr "파이가 있다. 파이값은 청구서에 있다."
 
 msgid "These are the house's gambits. Change one here, and this city gets a list of its own."
 msgstr "가문의 갬빗이다. 여기서 하나를 바꾸면 이 도시만의 목록이 생긴다."
+
+msgid "These gambits come from a newer version of the game."
+msgstr "이 갬빗은 더 새로운 버전의 게임에서 왔습니다."
 
 msgid "These regions have the comparative advantage: Forway lets them make it for all of Vraki. Everybody else pays for the way."
 msgstr "이 지역들이 비교 우위를 갖고 있다. 포웨이가 브라키 전체의 몫을 만들게 한다. 나머지는 모두 운송비를 낸다."
@@ -6255,6 +6300,9 @@ msgstr "이 지역은 아무리 분노해도 당신의 추방에 서명하지 �
 
 msgid "This save can't be opened"
 msgstr "이 저장은 열 수 없다"
+
+msgid "This version of the game doesn't know these gambits, or the list has no room for them."
+msgstr "이 버전의 게임이 모르는 갬빗이거나, 목록에 자리가 없는 갬빗이다."
 
 msgid "This year so far"
 msgstr "올해 지금까지"
@@ -6534,6 +6582,9 @@ msgstr "해보다 먼저 일어난다. 당신의 돈을 덜 잃는다."
 
 msgid "Use the quiet"
 msgstr "조용한 틈 이용하기"
+
+msgid "Use these gambits"
+msgstr "이 갬빗 사용하기"
 
 msgid "Usual"
 msgstr "평소"
@@ -7072,6 +7123,9 @@ msgstr "연체한 채무자에게 한 달을 더 팔 수 없다."
 msgid "You can't take a late borrower's shop."
 msgstr "연체한 채무자의 가게를 빼앗을 수 없다."
 
+msgid "You changed the gambits of this strategy here. These take their place, and yours are gone. Export yours first if you want to keep them."
+msgstr "이 전략의 갬빗을 여기서 당신이 바꿨다. 이 갬빗들이 그 자리를 차지하고, 당신의 것은 사라진다. 남기고 싶다면 먼저 내보내라."
+
 msgid "You changed the gambits of this strategy. The game keeps your list, also while you try another strategy."
 msgstr "이 전략의 갬빗을 당신이 바꿨다. 다른 전략을 써 보는 동안에도 당신의 목록은 남는다."
 
@@ -7206,6 +7260,9 @@ msgstr "바라던 일에 당신이 돈을 냈다."
 
 msgid "You run a guild that lends money. It's the year {year}. Loans run for thirty days, and a day is a second."
 msgstr "당신은 돈을 빌려주는 길드를 운영한다. 때는 {year}년. 대출 기간은 30일, 하루는 1초다."
+
+msgid "You see what's in it first. Nothing changes until you use it."
+msgstr "무엇이 들어 있는지 먼저 보여 줍니다. 사용하기 전에는 아무것도 바뀌지 않습니다."
 
 msgid "You sell another month"
 msgstr "한 달을 더 판다"

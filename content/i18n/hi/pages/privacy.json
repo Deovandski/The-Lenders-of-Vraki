@@ -15,6 +15,10 @@
   "en": "<strong>Stats for nerds.</strong> The debug page (Settings › DEBUG, <code>/debug/</code>) shows what your browser tells the page about itself: browser and device, screen, storage use, connection, page timings. It reads this only to show it to you on that page. Nothing is saved and nothing is sent anywhere; the page only asks this website for its build file (<code>stats.json</code>) and times three small requests to it.",
   "t": "<strong>नर्ड्स के लिए आँकड़े।</strong> डिबग पेज (सेटिंग्स › DEBUG, <code>/debug/</code>) दिखाता है कि आपका ब्राउज़र पेज को अपने बारे में क्या बताता है: ब्राउज़र और डिवाइस, स्क्रीन, स्टोरेज का इस्तेमाल, कनेक्शन, पेज की टाइमिंग। वह इसे सिर्फ़ उसी पेज पर आपको दिखाने के लिए पढ़ता है। कुछ सेव नहीं होता और कुछ कहीं नहीं भेजा जाता; पेज इस वेबसाइट से सिर्फ़ अपनी बिल्ड फ़ाइल (<code>stats.json</code>) माँगता है और उस तक तीन छोटे अनुरोधों का समय नापता है।"
  },
+ "408db1132fe2": {
+  "en": "The game keeps your saves, your achievements and your settings (language, text size, sound volume, Dev Mode, and whether you closed or finished the guide for new players) on your device: in the browser’s storage (IndexedDB) when you play in a browser, or in the game’s own folder when it’s installed on a computer or a phone. It has no account, no ads and no analytics, and it sends nothing anywhere. In a browser, picking Chinese, Japanese, Korean, Arabic, Thai or Hindi downloads that language’s letters from this same website, and opening an office in a new region downloads the names of the (made-up) people who live there. “Move a save to another device” gives you your save as text to copy yourself, and “Export” under a list of gambits does the same with that list. The game reads what you copied elsewhere only when you press “Paste” there, and only to show you the gambits in it. The Privacy policy and Terms of service buttons in the game’s Settings open this website in your browser.",
+  "t": "गेम आपके सेव, आपकी उपलब्धियाँ और आपकी सेटिंग्स (भाषा, अक्षरों का आकार, आवाज़ का स्तर, डेव मोड, और यह कि आपने नए खिलाड़ियों की गाइड बंद की या पूरी की) आपके डिवाइस पर रखता है: ब्राउज़र में खेलने पर ब्राउज़र के स्टोरेज (IndexedDB) में, या कंप्यूटर या फ़ोन पर इंस्टॉल होने पर गेम के अपने फ़ोल्डर में। इसमें न खाता है, न विज्ञापन, न एनालिटिक्स, और यह कहीं कुछ नहीं भेजता। ब्राउज़र में चीनी, जापानी, कोरियाई, अरबी, थाई या हिन्दी चुनने पर उस भाषा के अक्षर इसी वेबसाइट से डाउनलोड होते हैं, और किसी नए इलाक़े में दफ़्तर खोलने पर वहाँ रहने वाले (काल्पनिक) लोगों के नाम डाउनलोड होते हैं। “सहेजा खेल दूसरे डिवाइस पर ले जाएँ” आपको आपका सेव टेक्स्ट के रूप में देता है, जिसे आप ख़ुद कॉपी करते हैं, और गैम्बिट की सूची के नीचे “एक्सपोर्ट करें” उस सूची के साथ यही करता है। आपने कहीं और जो कॉपी किया है, उसे गेम तभी पढ़ता है जब आप वहाँ “पेस्ट करें” दबाते हैं, और सिर्फ़ उसमें मौजूद गैम्बिट आपको दिखाने के लिए। गेम की सेटिंग्स में “निजता नीति” और “सेवा की शर्तें” बटन यह वेबसाइट आपके ब्राउज़र में खोलते हैं।"
+ },
  "47f7c5e212cb": {
   "en": "<strong>Everything, in a browser:</strong> clear this website’s data in your browser’s settings.",
   "t": "<strong>सब कुछ, ब्राउज़र में:</strong> अपने ब्राउज़र की सेटिंग्स में इस वेबसाइट का डेटा मिटाएँ।"
@@ -38,10 +42,6 @@
  "66964266c55b": {
   "en": "The website",
   "t": "वेबसाइट"
- },
- "68609740f73f": {
-  "en": "This is the privacy policy of The Lenders of Vraki, the game and its website. Both are made by Deovandski Skibinski Junior (“Deovandski”). <strong>Neither one collects anything about you.</strong> Last changed on December 26, 2026.",
-  "t": "यह The Lenders of Vraki की, यानी गेम और उसकी वेबसाइट की, निजता नीति है। दोनों को Deovandski Skibinski Junior (“Deovandski”) बनाते हैं। <strong>दोनों में से कोई भी आपके बारे में कुछ भी इकट्ठा नहीं करता।</strong> आख़िरी बदलाव 26 दिसंबर 2026 को हुआ।"
  },
  "7b9613d7acba": {
   "en": "The <a href=\"https://lenders.husbandoutworld.com/\">website</a> has no cookies, no analytics and no ads. Everything on it runs in your browser; nothing you type is sent anywhere. The site is hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page.",
@@ -67,10 +67,6 @@
   "en": "Write to <a href=\"mailto:Deovandski@outlook.com\">Deovandski@outlook.com</a>, or open an <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">issue</a> on GitHub, where everybody can read it. If you write an email, Deovandski sees your address and what you wrote. He uses them only to answer you, and deletes them if you ask.",
   "t": "<a href=\"mailto:Deovandski@outlook.com\">Deovandski@outlook.com</a> पर लिखें, या GitHub पर एक <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">इश्यू</a> खोलें, जहाँ उसे हर कोई पढ़ सकता है। अगर आप ईमेल लिखते हैं, तो Deovandski आपका पता और आपका लिखा हुआ देखते हैं। वे इनका इस्तेमाल सिर्फ़ आपको जवाब देने के लिए करते हैं, और आपके कहने पर इन्हें मिटा देते हैं।"
  },
- "d13e71795c4e": {
-  "en": "The game keeps your saves, your achievements and your settings (language, text size, sound volume, Dev Mode, and whether you closed or finished the guide for new players) on your device: in the browser’s storage (IndexedDB) when you play in a browser, or in the game’s own folder when it’s installed on a computer or a phone. It has no account, no ads and no analytics, and it sends nothing anywhere. In a browser, picking Chinese, Japanese, Korean, Arabic, Thai or Hindi downloads that language’s letters from this same website, and opening an office in a new region downloads the names of the (made-up) people who live there. “Move a save to another device” gives you your save as text to copy yourself. The Privacy policy and Terms of service buttons in the game’s Settings open this website in your browser.",
-  "t": "गेम आपके सेव, आपकी उपलब्धियाँ और आपकी सेटिंग्स (भाषा, अक्षरों का आकार, आवाज़ का स्तर, डेव मोड, और यह कि आपने नए खिलाड़ियों की गाइड बंद की या पूरी की) आपके डिवाइस पर रखता है: ब्राउज़र में खेलने पर ब्राउज़र के स्टोरेज (IndexedDB) में, या कंप्यूटर या फ़ोन पर इंस्टॉल होने पर गेम के अपने फ़ोल्डर में। इसमें न खाता है, न विज्ञापन, न एनालिटिक्स, और यह कहीं कुछ नहीं भेजता। ब्राउज़र में चीनी, जापानी, कोरियाई, अरबी, थाई या हिन्दी चुनने पर उस भाषा के अक्षर इसी वेबसाइट से डाउनलोड होते हैं, और किसी नए इलाक़े में दफ़्तर खोलने पर वहाँ रहने वाले (काल्पनिक) लोगों के नाम डाउनलोड होते हैं। “सहेजा खेल दूसरे डिवाइस पर ले जाएँ” आपको आपका सेव टेक्स्ट के रूप में देता है, जिसे आप ख़ुद कॉपी करते हैं। गेम की सेटिंग्स में “निजता नीति” और “सेवा की शर्तें” बटन यह वेबसाइट आपके ब्राउज़र में खोलते हैं।"
- },
  "d79f3c256bf6": {
   "en": "What The Lenders of Vraki keeps on your device, how to delete it, and who to ask. The game and its website collect nothing about you.",
   "t": "The Lenders of Vraki आपके डिवाइस पर क्या रखता है, उसे कैसे मिटाएँ और किससे पूछें। गेम और उसकी वेबसाइट आपके बारे में कुछ भी इकट्ठा नहीं करते।"
@@ -78,6 +74,10 @@
  "d93b0c7975f0": {
   "en": "When this policy changes, the date at the top changes too. <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/commits/main/PRIVACY.md\">Every older version</a> stays on GitHub.",
   "t": "जब यह नीति बदलती है, तो ऊपर की तारीख़ भी बदलती है। <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/commits/main/PRIVACY.md\">हर पुराना संस्करण</a> GitHub पर रहता है।"
+ },
+ "dd8b9c465477": {
+  "en": "This is the privacy policy of The Lenders of Vraki, the game and its website. Both are made by Deovandski Skibinski Junior (“Deovandski”). <strong>Neither one collects anything about you.</strong> Last changed on December 31, 2026.",
+  "t": "यह The Lenders of Vraki की, यानी गेम और उसकी वेबसाइट की, निजता नीति है। दोनों को Deovandski Skibinski Junior (“Deovandski”) बनाते हैं। <strong>दोनों में से कोई भी आपके बारे में कुछ भी इकट्ठा नहीं करता।</strong> आख़िरी बदलाव 31 दिसंबर 2026 को हुआ।"
  },
  "f8473f103076": {
   "en": "How long it’s kept, and how to delete it",
