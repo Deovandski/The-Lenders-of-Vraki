@@ -96,7 +96,7 @@ func dot(id: String) -> float:
 func seen(id: String) -> float:
 	if not has(id):
 		return 0.0
-	var s: Vector2 = SHOWS["village" if Vraki.town(whose(id)).kind == "village" else "city"]
+	var s := _shows(id)
 	return smoothstep(s.x, s.y, _k)
 
 
@@ -120,10 +120,33 @@ func middle(id: String) -> Vector2:
 	return all.get_center()
 
 
+## The ground that the office (0) and shops of a town take up, from their feet to
+## their roofs.
+func ground(id: String, which: Array) -> Rect2:
+	var unit := area(id).size.x / float(_views[id].units[0])
+	var all := Rect2(spot(id, which[0]), Vector2.ZERO)
+	for i: int in which:
+		var wide_ := 30.0 if i == 0 else 22.0
+		all = all.merge(Rect2(spot(id, i) - Vector2(wide_ / 2.0, 27.0) * unit, Vector2(wide_, 32.0) * unit))
+	return all
+
+
 ## The zoom that fills a view with the town.
 func filling(id: String, view: Vector2) -> float:
 	var a := area(id).size * 0.86
 	return clampf(maxf(view.x / a.x, view.y / a.y), nearest(id) * DOT_INSIDE / DOT, nearest(id))
+
+
+## The furthest one goes back to get a town's office and shops into sight: they
+## have to be there at that zoom.
+func least(id: String) -> float:
+	var shows := _shows(id)
+	return maxf(maxf(nearest(id) / DOT, OPENS.y / area(whose(id)).size.x), lerpf(shows.x, shows.y, 0.75))
+
+
+## The zoom at which a town's picture begins to show, and is there.
+func _shows(id: String) -> Vector2:
+	return SHOWS["village" if Vraki.town(whose(id)).kind == "village" else "city"]
 
 
 func nearest(id: String) -> float:

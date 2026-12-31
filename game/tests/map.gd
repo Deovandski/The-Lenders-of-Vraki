@@ -33,6 +33,7 @@ func _ready() -> void:
 	await _bare()
 	_focus()
 	_phone(home)
+	await _in_sight(home)
 	Saves.clear_now()
 	print("MAP OK" if _bad.is_empty() else "MAP FAILED (%d)" % _bad.size())
 	get_tree().quit(0 if _bad.is_empty() else 1)
@@ -146,6 +147,35 @@ func _phone(home: String) -> void:
 	_check(_screen.map.size.y > 250.0 and _screen._panel.position.y >= _screen.map.position.y + _screen.map.size.y - 1.0, "on a phone the town is above its page")
 	_screen.show_tab("map")
 	_check(_screen.map.size.y > 600.0 and not _screen._panel.visible, "and the map has the screen to itself")
+
+
+## On a phone, going into a town shows a young office there and its first shops,
+## and so does its page, which leaves less room for the map. A few towns are too
+## wide for that (Cruro), and which ones follows the Atlas.
+func _in_sight(home: String) -> void:
+	var cut := {"map": [], "town": []}
+	var all := 0
+	for id: String in Vraki.towns():
+		if not Vraki.town(id).lends:
+			continue
+		all += 1
+		Lending.new_office(Game.g, id)
+		_screen.show_tab("map")
+		_screen._pages.town.show_town(id)
+		_map._flight = {}
+		_map.look(Vector2(2000, 1000), 0.3)
+		_map.enter(id)
+		await _frames(2)
+		for tab: String in cut:
+			_screen._buttons[tab].pressed.emit()
+			if not _map._flight.is_empty():
+				_map._flight.t = 1000.0
+				_map._fly_on(0.0)
+			var stands := range((Game.g.towns[id].shops as Array).size() + 1)
+			if not _map._open(id) or not stands.all(func(i: int) -> bool: return Rect2(Vector2.ZERO, _map.size).grow(-8.0).has_point(_map.to_screen(_map._towns.spot(id, i)))):
+				cut[tab].append(id)
+	for tab: String in cut:
+		_check(not home in cut[tab] and (cut[tab] as Array).size() * 10 <= all, "a phone shows the office and the first shops of a town (%s), but for %s" % [tab, cut[tab]])
 
 
 ## The first shop, wherever it is by now: the map gets shorter on a phone when
