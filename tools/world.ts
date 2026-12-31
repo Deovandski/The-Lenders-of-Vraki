@@ -3,13 +3,16 @@
 //
 //   node tools/world.ts                             the newest commits on GitHub
 //   node tools/world.ts --lore ../HusbandOutWorld   a clone on this computer, as it is right now
-//   node tools/world.ts --atlas ../vraki-atlas      the same for the faction history and the people
+//   node tools/world.ts --atlas ../vraki-atlas      the same for the map's data, the faction history and the people
 //
 // This repository never keeps a second copy of the map, the zones or the city layouts (CLAUDE.md, "The white paper"),
 // so a border, a town or a layout that Deovandski changes is in the game at its next build:
 //   map.webp       the map's picture without names, from HusbandOutWorld (the original in Legacy/ is only read)
 //   zones.png      which zone each spot is in: the grey of a pixel is the zone's place in world.json's list, plus one
-//   world.json     the zones, the towns (cities and villages) and the roads, cut down to what the game reads
+//   world.json     the zones, the towns (cities and villages) and the roads, cut down to what the game reads, from
+//                  vraki-atlas's world/, the one home of the map's data (HusbandOutWorld's content/ has a copy)
+//   calendar.json  the months and their days, from vraki-atlas's world/calendar.json
+//   balls.json     what each ball is worth, from vraki-atlas's world/travel.json
 //   factions.json  who holds which ground and when, and what happened, from vraki-atlas's drafts/factions.json
 //   people/        the people of each region from vraki-atlas's people/made/, unchanged, and people.json: the words in them
 //                  that the game shows (trades, traits, vices), once for all four
@@ -110,8 +113,9 @@ function paintZones(zones: Zone[], width: number, height: number): Buffer {
   return out;
 }
 
-const lore = source(LORE, value('--lore'), ['/content/world-map.json', '/content/zones.json', '/content/city-views/layouts/', '/content/seasons/', ...WANTED, '/content/i18n/*/glossary.json']);
-const mapFile = lore.read('content/world-map.json'), zonesFile = lore.read('content/zones.json');
+const lore = source(LORE, value('--lore'), ['/content/city-views/layouts/', '/content/seasons/', ...WANTED, '/content/i18n/*/glossary.json']);
+const atlas = source(ATLAS, value('--atlas'), ['/world/world-map.json', '/world/zones.json', '/world/calendar.json', '/world/travel.json', '/drafts/factions.json', '/people/made/', '/people/adventurers.json', '/shops/shops.json', '/trade/trade.json', '/people/faces.vpfc.gz', '/people/faces-check.json', '/people/faces-check-citizens.json', '/weather/']);
+const mapFile = atlas.read('world/world-map.json'), zonesFile = atlas.read('world/zones.json');
 const map = JSON.parse(mapFile.toString('utf8')) as { size: Point; scale: { km_per_px: number }; pictures: { plain: string }; places: Place[]; circles: { id: number; x: number; y: number }[]; danger: { places: Record<string, Levels>; circles: Record<string, Levels> }; routes: { from: string; to: string; ids: number[] }[]; economy: { id: string; name: string; color: string }[] };
 const zones = (JSON.parse(zonesFile.toString('utf8')) as { zones: Zone[] }).zones;
 if (zones.length > 60) throw new Error(`${zones.length} zones: the map's shader (game/shaders/zones.gdshader) has room for 60`);
@@ -194,10 +198,21 @@ if (shared(lore, 'content/seasons', 'seasons', [...SEASONS, 'turn.webp', 'season
   smaller('seasons/turn.webp', ['compress/mode=0', 'process/fix_alpha_border=false'], false);
 }
 
-// The faction history.
-const atlas = source(ATLAS, value('--atlas'), ['/drafts/factions.json', '/people/made/', '/people/adventurers.json', '/shops/shops.json', '/trade/trade.json', '/people/faces.vpfc.gz', '/people/faces-check.json', '/people/faces-check-citizens.json', '/weather/']);
+// The calendar and the money, which every game shares. A house counts its days and its Pearls by them, so a year that isn't
+// 365 days, or a ball the game has no colour and no word for, stops here.
+interface Calendar { format: number; months: { name: string; season: string; days: number }[] }
+interface Ball { id: string; pearls: number }
+const calendar = JSON.parse(atlas.read('world/calendar.json').toString('utf8')) as Calendar;
+if (calendar.format !== 1) throw new Error(`vraki-atlas's world/calendar.json is format ${calendar.format}, and scripts/sim/vraki_date.gd reads format 1`);
+const year = calendar.months.reduce((days, m) => days + m.days, 0);
+if (year !== 365) throw new Error(`vraki-atlas's year has ${year} days, and the game and its saves count 365`);
+fs.writeFileSync(path.join(OUT, 'calendar.json'), JSON.stringify({ months: calendar.months.map(({ name, season, days }) => ({ name, season, days })) }));
+const balls = (JSON.parse(atlas.read('world/travel.json').toString('utf8')) as { balls: Ball[] }).balls.map(({ id, pearls }) => ({ id, pearls })).sort((a, b) => b.pearls - a.pearls);
+if (balls.map((b) => b.id).join() !== 'sapphire,aquamarine,amethyst,pearl' || balls[3].pearls !== 1) throw new Error(`vraki-atlas's balls are ${balls.map((b) => `${b.id} ${b.pearls}`).join(', ')}, and scripts/sim/balls.gd knows a sapphire, an aquamarine, an amethyst and a pearl worth 1`);
+fs.writeFileSync(path.join(OUT, 'balls.json'), JSON.stringify({ balls }));
 // The weather, which every game shares.
 shared(atlas, 'weather', 'weather', ['weather.json', 'weather.gd', 'light.json', 'light_weather.gd', 'examples.json'], ['light.json'], 'the game has no weather.');
+// The faction history.
 /** The history's notes to us ("The heist is written; the year is approved.") aren't news anyone in Vraki would tell. */
 const spoken = (text: string): string => text.replace(/ [^.]*; the years? (?:is|are) approved\./g, '').replace(/ \(The notes [^)]*\)/g, '');
 const factions = JSON.parse(atlas.read('drafts/factions.json').toString('utf8')) as { factions: { id: string; name: string; color: string; ruling: string; about: string }[]; holds: Hold[]; events: FactionEvent[]; world: { year: number; text: string }[] };
@@ -293,9 +308,8 @@ fs.copyFileSync(path.join(ROOT, 'data', 'backers.json'), path.join(OUT, 'backers
 // the game's own words (tools/game-i18n.ts), and the glossary wins as soon as it has it.
 const { languages } = JSON.parse(fs.readFileSync(path.join(ROOT, 'game', 'data', 'languages.json'), 'utf8')) as { languages: { id: string }[] };
 const { backers } = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'backers.json'), 'utf8')) as { backers: { name: string; ruling: string }[] };
-const { months } = JSON.parse(fs.readFileSync(path.join(ROOT, 'game', 'data', 'calendar.json'), 'utf8')) as { months: { name: string }[] };
 const shown = [...new Set([
-  'Forway', ...towns.map((t) => t.name), ...map.economy.flatMap((r) => [r.name, r.name.replace(/ Region$/, '')]), ...months.map((m) => m.name),
+  'Forway', ...towns.map((t) => t.name), ...map.economy.flatMap((r) => [r.name, r.name.replace(/ Region$/, '')]), ...calendar.months.map((m) => m.name),
   ...factions.factions.filter((f) => kept.has(f.id)).map((f) => f.name), ...backers.filter((b) => b.ruling === 'approved').map((b) => b.name), ...goods,
 ])].sort();
 const names: Record<string, Record<string, string>> = {};

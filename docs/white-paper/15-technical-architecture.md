@@ -9,7 +9,7 @@ Drafted December 24, 2026, with the first playable version. **The engine is deci
 | `data/` | The game's own numbers and words, as JSON |
 | `i18n/` | The translations, one file per language ([tools/game-i18n.ts](../../tools/game-i18n.ts) keeps them) |
 | `assets/` | The letters, the sound effects ([tools/sounds.ts](../../tools/sounds.ts) makes them) and the main menu's picture ([tools/hero_art.py](../../tools/hero_art.py) draws it) |
-| `world/` | Gathered by [tools/world.ts](../../tools/world.ts), never committed: the map, zones, towns, roads and the towns' pictures from HusbandOutWorld; the faction history, the people of each region, the parts of their faces and what is true about adventurers from Vraki Atlas; the map's seasons from HusbandOutWorld and the weather from Vraki Atlas, with their steps for Godot; the backers from [data/backers.json](../../data/backers.json) |
+| `world/` | Gathered by [tools/world.ts](../../tools/world.ts), never committed: the zones, towns, roads, the calendar and what each ball is worth from Vraki Atlas's `world/`; the map's picture, the towns' layouts and pictures from HusbandOutWorld; the faction history, the people of each region, the parts of their faces and what is true about adventurers from Vraki Atlas; the map's seasons from HusbandOutWorld and the weather from Vraki Atlas, with their steps for Godot; the backers from [data/backers.json](../../data/backers.json) |
 | `scripts/sim/` | The rules: functions over one Dictionary, which is also the save. They need no screen, so a test can play 690 years in about three minutes |
 | `scripts/autoload/` | The clock, saves, the screen's size, short messages, sound |
 | `scripts/map/`, `scripts/ui/` | The screens. They read the state and ask the rules to change it |
@@ -18,6 +18,8 @@ Drafted December 24, 2026, with the first playable version. **The engine is deci
 ## When the map or a layout changes
 
 Nothing in the game's code knows where a town is or what it looks like. Deovandski moves a point, redraws a border or finishes a layout in Vraki Atlas, and the next build has it.
+
+Points, borders, roads, the calendar and the balls are read straight from Vraki Atlas's `world/`, which became their one home on December 27, 2026. HusbandOutWorld keeps a copy, and this game doesn't wait for it. The build stops when a year isn't 365 days or a ball is missing, because every save counts in them.
 
 The layouts take the same way to every game (December 24, 2026):
 
@@ -69,6 +71,7 @@ The game is in the website's 14 languages, translated by the AI while its Englis
 ## Where it runs
 
 - **Browser:** the Website workflow exports it to `/play/`, at the address GitHub Pages has at that moment (`tools/address.ts`).
+- **Without a connection:** once somebody has opened the game in a browser, it starts again with no signal. The website's worker ([public/sw.js](../../public/sw.js)) keeps the files the game asked for, about 48 MB, and one copy of each. With a signal the newest version always comes first, however slow it is, because its files are made together. Without one, a town, a season, a region's people or a script's letters that this browser never fetched stay away until the signal is back, and the loans run the same.
 - **Steam and phones:** nothing yet. The achievements are in the game and still have to be tied to Steam.
 - **What Google Play asks for:** a terms of service page and a privacy policy page, and the policy linked inside the game too. They are [TERMS.md](../../TERMS.md) and [PRIVACY.md](../../PRIVACY.md), shown at `/terms/` and `/privacy/`, and Settings opens both in the player's language. Their addresses must not change once a store links to them. An Android version has to check the policy again: what it asks the phone for, and whether Android backs up the saves. ([trader rules](https://support.google.com/googleplay/android-developer/answer/17594752), [privacy rules](https://support.google.com/googleplay/android-developer/answer/10144311))
 - **Moving a save** works by copying it as text. Playing on across devices by itself would need a server or a store's cloud ([question 4](10-open-questions.md)).

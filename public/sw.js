@@ -5,8 +5,10 @@
 //   - when it installs: the home page and the CSS and scripts it loads, plus the manifest and icons;
 //   - the page the visitor was on when it installed (so a first visit to /ja/notes/ works offline too);
 //   - every page the visitor opens afterwards, in any language;
-//   - CSS, scripts and fonts as they load (small, and their names change with every build).
-// What it never saves: images, video, or anything from other websites, so it can't fill the phone's storage.
+//   - CSS, scripts and fonts as they load (small, and their names change with every build);
+//   - the game, once somebody has opened it: the files under play/ that it asked for (about 48 MB, one copy, and up to
+//     17 MB more for the towns, people, seasons and letters that player came across).
+// What it never saves: the website's images, video, or anything from other websites, so it can't fill the phone's storage.
 //
 // Pages come from the network every time, asked with `cache: 'no-cache'` so the browser's own cache can't hand back
 // an old page (GitHub Pages lets browsers keep pages for 10 minutes). When nothing changed, the server answers with a
@@ -26,7 +28,8 @@
 // v3: a translated page that was never saved opens its English copy (#46).
 // v4: when an address has moved, the browser follows the move by itself. A page that a worker fetched through a
 //     redirect is refused, so whoever had been here before got an error or an old copy at the old address.
-const VERSION = 'v4';
+// v5: the game opens with no signal. Before, its page and script were saved and its engine wasn't, so it never started.
+const VERSION = 'v5';
 const SCOPE = new URL(self.registration.scope);
 const PREFIX = `site${SCOPE.pathname}`;         // "site/", or "site/<repo>/" on a shared origin: one name per site
 const CACHE = `${PREFIX}${VERSION}`;
@@ -34,6 +37,7 @@ const HOME = SCOPE.href;
 const EXTRA = ['manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png',
   'icons/apple-touch-icon.png', 'icon.svg'].map((p) => new URL(p, SCOPE).href);
 const WAIT_MS = 4000;
+const GAME = new URL('play/', SCOPE).href;       // the game (tools/web-game.ts puts it there)
 const HASHED = new URL('_astro/', SCOPE).href;  // Astro's build files: a new name whenever their content changes
 
 /** A request that skips the browser's own cache, so what gets saved is what the server has now. */
@@ -128,12 +132,35 @@ async function networkFirst(request, key) {
   });
 }
 
+/** The game's files, always the server's when there's a signal, however slow: its page, script, engine and content are
+ *  made together, and an old one of them beside a new one may not start. So there's no WAIT_MS here, and the saved copy is
+ *  only for when the server can't be reached. */
+async function gameFile(event) {
+  const { request } = event;
+  const key = pageKey(new URL(request.url));
+  const cache = await caches.open(CACHE);
+  try {
+    const res = await fetch(request.url, { cache: 'no-cache', credentials: 'same-origin', redirect: request.mode === 'navigate' ? 'manual' : 'follow' });
+    // A full disk, or a tab closed halfway: the game still runs, and the copy from before stays.
+    if (res.ok) event.waitUntil(cache.put(key, res.clone()).catch(() => {}));
+    return res;
+  } catch (error) {
+    const saved = await cache.match(key);
+    if (saved) return saved;
+    throw error;
+  }
+}
+
 self.addEventListener('fetch', (event) => {
   const { request } = event;
   if (request.method !== 'GET') return;
   const url = new URL(request.url);
   if (!inScope(url)) return; // other websites, and other repos' sites on the same address: hands off
 
+  if (url.href.startsWith(GAME)) {
+    event.respondWith(gameFile(event));
+    return;
+  }
   if (request.mode === 'navigate') {
     event.respondWith(networkFirst(request, pageKey(url)));
     return;

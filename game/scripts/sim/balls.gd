@@ -1,7 +1,8 @@
 class_name Balls
 extends RefCounted
-## Money in the lore's ball currency (data/balls.json): 1 Amethyst is 50
-## Pearls, 1 Aquamarine 500, 1 Sapphire 5,000. The game counts in Pearls.
+## Money in the lore's ball currency (Vraki Atlas's, world/balls.json, the
+## biggest first): 1 Amethyst is 50 Pearls, 1 Aquamarine 500, 1 Sapphire 5,000.
+## The game counts in Pearls.
 ## From Sinoi the Fisherman's scripts/balls.gd, with short forms for the big
 ## amounts an idle game reaches.
 
@@ -12,9 +13,9 @@ const STEPS := 9
 
 ## The ball an amount is best shown in, and how many of them: ["amethyst", 3.4].
 static func unit(pearls: float) -> Array:
-	for ball: Dictionary in Db.data("balls").get("balls", []):
-		if absf(pearls) >= float(ball.pearls) * 2.0 or ball.name == "pearl":
-			return [str(ball.name), pearls / float(ball.pearls)]
+	for ball: Dictionary in Db.world("balls").get("balls", []):
+		if absf(pearls) >= float(ball.pearls) * 2.0 or ball.id == "pearl":
+			return [str(ball.id), pearls / float(ball.pearls)]
 	return ["pearl", pearls]
 
 

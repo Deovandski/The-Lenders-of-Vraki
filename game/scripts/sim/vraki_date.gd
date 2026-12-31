@@ -1,13 +1,19 @@
 class_name VrakiDate
 extends RefCounted
-## The Vraki calendar (data/calendar.json): 365 days in 4 months, 73 weeks of
-## 5. The game counts days from day 0, the first of Asa, 700 A.G.
+## The Vraki calendar: 365 days in 4 months, 73 weeks of 5. The months are
+## Vraki Atlas's (world/calendar.json), the game's own years are in
+## data/calendar.json. The game counts days from day 0, the first of Asa, 700
+## A.G.
 
 const YEAR := 365
 
 
 static func config() -> Dictionary:
 	return Db.data("calendar")
+
+
+static func months() -> Array:
+	return Db.world("calendar").months
 
 
 static func first_year() -> int:
@@ -30,7 +36,7 @@ static func last_day() -> int:
 ## [month name, day of the month], for a day of the game.
 static func month(day: int) -> Array:
 	var left := posmod(day, YEAR)
-	for m: Dictionary in config().months:
+	for m: Dictionary in months():
 		if left < int(m.days):
 			return [str(m.name), left + 1, str(m.season)]
 		left -= int(m.days)
@@ -66,7 +72,7 @@ static func _parts(day: int) -> Dictionary:
 static func gathering_day() -> int:
 	var at: Dictionary = config().gathering
 	var before := 0
-	for m: Dictionary in config().months:
+	for m: Dictionary in months():
 		if m.name == at.month:
 			return before + int(at.day) - 1
 		before += int(m.days)
