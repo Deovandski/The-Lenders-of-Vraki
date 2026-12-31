@@ -2901,7 +2901,7 @@ msgid "Jokichi"
 msgstr "जोकिची"
 
 msgid "Julina Forway Sucks-My-Balls dies (born 855), leaving the line that they are only called factions because they aren’t big enough to do as they please. So the word was common by now."
-msgstr "जुलीना फ़ॉरवे सक्स-माय-बॉल्स (जन्म 855) की मौत होती है, यह बात छोड़कर कि उन्हें गुट सिर्फ़ इसलिए कहते हैं क्योंकि वे इतने बड़े नहीं कि जो चाहें कर सकें। यानी तब तक यह शब्द आम था।"
+msgstr "जुलीना फ़ॉरवे सक्स-माई-बॉल्स (जन्म 855) की मौत होती है, यह बात छोड़कर कि उन्हें गुट सिर्फ़ इसलिए कहते हैं क्योंकि वे इतने बड़े नहीं कि जो चाहें कर सकें। यानी तब तक यह शब्द आम था।"
 
 msgid "Katsuki and Katsumi are born. Red Winga rescues them from the desert as babies, when Laura (born 1009) is about 8."
 msgstr "कात्सुकी और कात्सुमी का जन्म। रेड विंगा उन्हें शिशु अवस्था में रेगिस्तान से बचाती है, जब लॉरा (जन्म 1009) क़रीब 8 साल की है।"

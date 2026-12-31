@@ -5424,7 +5424,7 @@ msgid "Talk Forway into it for one of these. They borrow for five years, and pay
 msgstr "このうちのひとりのために、フォーウェイを説得しよう。五年のあいだ借りて、毎月払う。"
 
 msgid "Talked the hunters of Blood into taking Forway's badge, by showing them the pay."
-msgstr "給金を見せて、ブラッドの狩人たちにフォーウェイのバッジを受け取らせた。"
+msgstr "給金を見せて、ブラッドの狩人たちにフォーウェイの身分証を受け取らせた。"
 
 msgid "Tamed Sayna"
 msgstr "飼いならしたサイナ"
@@ -6771,7 +6771,7 @@ msgid "Waste manager"
 msgstr "ごみ処理係"
 
 msgid "Watch out"
-msgstr "注意"
+msgstr "要注意"
 
 msgid "We know things"
 msgstr "いろいろ知ってる"

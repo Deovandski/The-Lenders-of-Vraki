@@ -2037,7 +2037,7 @@ msgid "Gandew Region"
 msgstr "간듀 지역"
 
 msgid "Ganyrami Bay"
-msgstr "가니라미 베이"
+msgstr "가니라미 만"
 
 msgid "Ganyrami ruins"
 msgstr "가니라미 폐허"
@@ -5412,7 +5412,7 @@ msgid "Talk Forway into it for one of these. They borrow for five years, and pay
 msgstr "이 가운데 한 명을 위해 포웨이를 설득하세요. 5년 동안 빌리고 매달 갚는다."
 
 msgid "Talked the hunters of Blood into taking Forway's badge, by showing them the pay."
-msgstr "급여를 보여 주며 블러드의 사냥꾼들을 설득해 포웨이의 배지를 받게 했다."
+msgstr "급여를 보여 주며 블러드의 사냥꾼들을 설득해 포웨이의 신분패를 받게 했다."
 
 msgid "Tamed Sayna"
 msgstr "길들인 사이나"

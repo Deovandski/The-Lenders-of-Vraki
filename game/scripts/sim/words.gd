@@ -46,8 +46,8 @@ static func of(english: Variant, values := {}) -> String:
 	return say(str(english), values) if str(english) != "" else ""
 
 
-## A town, a region, a faction, a month: spelled as HusbandOutWorld's own
-## glossary spells it (world/names.json), or else as the game's translation.
+## A town, a region, a faction, a month: spelled as Vraki Atlas's glossary
+## spells it (world/names.json), or else as the game's translation.
 static func named(english: Variant) -> String:
 	return str(_names[str(english)]) if _names.has(str(english)) else of(english)
 

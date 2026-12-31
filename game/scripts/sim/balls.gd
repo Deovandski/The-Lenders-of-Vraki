@@ -66,7 +66,7 @@ static func words(pearls: float) -> String:
 	# As it's written: 1.04 is shown as "1", so it's one Pearl.
 	var n := snappedf(float(u[1]), 0.1)
 	match str(u[0]):
-		# i18n: Money. The four balls are names from the World Lore: write them as HusbandOutWorld's glossary does.
+		# i18n: Money. The four balls are names from the World Lore: write them as Vraki Atlas's glossary does.
 		"sapphire": return Words.count("{n} Sapphire", "{n} Sapphires", n, values)
 		"aquamarine": return Words.count("{n} Aquamarine", "{n} Aquamarines", n, values)
 		"amethyst": return Words.count("{n} Amethyst", "{n} Amethysts", n, values)

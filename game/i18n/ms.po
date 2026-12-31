@@ -6906,7 +6906,7 @@ msgid "Waste manager"
 msgstr "Pengurus sisa"
 
 msgid "Watch out"
-msgstr "Berjaga-jaga"
+msgstr "Berhati-hati"
 
 msgid "Waterfall"
 msgstr "Waterfall"

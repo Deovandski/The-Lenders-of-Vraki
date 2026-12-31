@@ -2987,7 +2987,7 @@ msgid "Kingdom"
 msgstr "مملكة"
 
 msgid "Kingdom Alert"
-msgstr "إنذار للمملكة"
+msgstr "تنبيه المملكة"
 
 msgid "Kingdom in the {region}"
 msgstr "مملكة في {region}"
@@ -5489,7 +5489,7 @@ msgid "Talk Forway into it for one of these. They borrow for five years, and pay
 msgstr "أقنع فورواي من أجل واحد من هؤلاء. يقترضون لخمس سنوات، ويدفعون كل شهر."
 
 msgid "Talked the hunters of Blood into taking Forway's badge, by showing them the pay."
-msgstr "إقناع صيادي بلاد بقبول شارة فورواي، بعد أن رأوا الأجر."
+msgstr "إقناع صيادي بلاد بقبول بطاقة فورواي، بعد أن رأوا الأجر."
 
 msgid "Tamed Sayna"
 msgstr "ساينا مروّض"
@@ -6491,7 +6491,7 @@ msgid "Three floods, two fires and one battalion. The shop opened on time."
 msgstr "ثلاثة فيضانات وحريقان وكتيبة. وفُتح المتجر في موعده."
 
 msgid "Three guilds have controlled Triangle City since the Greed Period. Forway gave up some of its power there to avoid a massacre."
-msgstr "ثلاث نقابات تسيطر على مدينة ترايانغل منذ فترة الجشع. تخلّت فورواي عن بعض سلطتها هناك لتتجنب مذبحة."
+msgstr "ثلاث نقابات تسيطر على مدينة ترايانغل منذ عصر الجشع. تخلّت فورواي عن بعض سلطتها هناك لتتجنب مذبحة."
 
 msgid "Three have signed, and people are furious. The gathering brings the fourth."
 msgstr "وقّعت ثلاث جهات، والناس في غضب شديد. ويأتي الاجتماع بالرابعة."
@@ -6800,7 +6800,7 @@ msgid "Waste manager"
 msgstr "مدير نفايات"
 
 msgid "Watch out"
-msgstr "انتبه"
+msgstr "احذر"
 
 msgid "We know things"
 msgstr "نحن نعرف أشياء"
