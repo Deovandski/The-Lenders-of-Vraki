@@ -23,10 +23,6 @@
   "en": "The full series source files.",
   "t": "Semua fail sumber siri ini."
  },
- "1fa9ea0d6b68": {
-  "en": "The house page: the second generation, backed by Gut Bucket, with a name between shark and fair",
-  "t": "Halaman keluarga: generasi kedua, disokong Gut Bucket, dengan nama di antara ah long dan adil"
- },
  "22919a7e80c0": {
   "en": "The other game in this world: fish, travel and sell the catch.",
   "t": "Permainan lain dalam dunia ini: memancing, mengembara dan menjual tangkapan."
@@ -55,10 +51,6 @@
   "en": "Play in your browser",
   "t": "Main dalam pelayar anda"
  },
- "3e15b04b14f9": {
-  "en": "A game over: Exile to Hifuna, after 45 years and 26 offices",
-  "t": "Permainan tamat: dibuang ke Hifuna, selepas 45 tahun dan 26 pejabat"
- },
  "430c2ac429db": {
   "en": "Every five years: one bill, one bigger question.",
   "t": "Setiap lima tahun: satu bil, satu soalan yang lebih besar."
@@ -83,17 +75,13 @@
   "en": "Neutral",
   "t": "Neutral"
  },
- "4df02cc740c3": {
-  "en": "To open without a connection, the site saves copies of the pages you visit, with their styles and scripts, in your browser's storage. Images are never saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.",
-  "t": "Supaya boleh dibuka tanpa sambungan, laman ini menyimpan salinan halaman yang anda lawati, bersama gaya dan skripnya, dalam storan pelayar anda. Imej tidak pernah disimpan. Salinan itu kekal pada peranti anda dan tidak pernah dihantar ke mana-mana; mengosongkan data laman ini akan membuangnya."
- },
  "4e2adada5919": {
   "en": "You run a guild that lends money. Loans last thirty days, a day is one second, and the guild outlives everyone in it. Open offices across the map of Vraki, collect, and decide what kind of name the family leaves behind. It has an ending, and you can lose.",
   "t": "Anda mengendalikan persatuan yang meminjamkan wang. Pinjaman berlangsung tiga puluh hari, sehari ialah satu saat, dan persatuan itu hidup lebih lama daripada semua orang di dalamnya. Buka pejabat di seluruh peta Vraki, kutip hutang, dan tentukan nama seperti apa yang ditinggalkan keluarga anda. Permainan ini ada pengakhirannya, dan anda boleh kalah."
  },
- "52da6ae8ffdc": {
-  "en": "Flatland from above, drawn from its real layout: the office in the middle, a shop for each borrower, and what each one owes",
-  "t": "Flatland dari atas, dilukis mengikut susun atur sebenarnya: pejabat di tengah, sebuah kedai bagi setiap peminjam, dan jumlah hutang masing-masing"
+ "502ae5b51f55": {
+  "en": "A late loan in Endlessfog, and who owes it: another month for a price, a knock on the door, taking the shop, or forgiving it",
+  "t": "Pinjaman lewat di Endlessfog, dan siapa yang berhutang: sebulan lagi dengan harga tertentu, ketukan di pintu, ambil kedainya, atau maafkan hutangnya"
  },
  "573ea286ba55": {
   "en": "1% a day",
@@ -119,17 +107,13 @@
   "en": "Fair",
   "t": "Adil"
  },
+ "6e69c7150940": {
+  "en": "The Forway page: your influence at five courts, how angry each region is, and how many have signed for your exile",
+  "t": "Halaman Forway: pengaruh anda di lima istana, betapa marahnya setiap wilayah, dan berapa ramai yang sudah menandatangani pembuangan anda"
+ },
  "7105be944df4": {
   "en": "Host a West March campaign",
   "t": "Anjurkan kempen West March"
- },
- "774ff662223d": {
-  "en": "The Forway page: the bill so far, how angry each region is, and how many have signed for your exile",
-  "t": "Halaman Forway: bil setakat ini, betapa marahnya setiap wilayah, dan berapa ramai yang sudah menandatangani pembuangan anda"
- },
- "7e1804c6a253": {
-  "en": "A late loan in Blood: another month for a price, a knock on the door, taking the shop, or forgiving it",
-  "t": "Pinjaman lewat di Blood: sebulan lagi dengan harga tertentu, ketukan di pintu, ambil kedainya, atau maafkan hutangnya"
  },
  "7f7d1843a584": {
   "en": "It wants its share, and it counts the complaints.",
@@ -138,6 +122,14 @@
  "823bb04a84c4": {
   "en": "husbandoutworld.com",
   "t": "husbandoutworld.com"
+ },
+ "83521c0f4b64": {
+  "en": "The house page: the second generation, backed by Wet Bottoms, with a name between shark and fair",
+  "t": "Halaman keluarga: generasi kedua, disokong Wet Bottoms, dengan nama di antara ah long dan adil"
+ },
+ "858168b8118d": {
+  "en": "A game over: Exile to Hifuna, after 45 years and 28 offices",
+  "t": "Permainan tamat: dibuang ke Hifuna, selepas 45 tahun dan 28 pejabat"
  },
  "85c1fab7f3ca": {
   "en": "People bring the money to your door and towns grow loyal. It works best when you leave it running, and it grows slowly.",
@@ -187,13 +179,17 @@
   "en": "An open-source project, built in the open with Claude agents under the direction of the author.",
   "t": "Projek sumber terbuka, dibina secara terbuka dengan ejen Claude di bawah arahan pengarang."
  },
- "b2be6cbd6cb3": {
-  "en": "The world map with lending offices as pins, each with how many loans are ready and how many are late, and a button that collects 36 of them",
-  "t": "Peta dunia dengan pejabat pinjaman sebagai pin, setiap satu menunjukkan berapa pinjaman yang sedia dan berapa yang lewat, serta butang yang mengutip 36 daripadanya"
+ "af821e1abfb9": {
+  "en": "To open without a connection, the site saves copies of the pages you visit, with their styles and scripts, in your browser's storage. If you open the game, its files are saved too. The website's images are never saved. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.",
+  "t": "Supaya boleh dibuka tanpa sambungan, laman ini menyimpan salinan halaman yang anda lawati, bersama gaya dan skripnya, dalam storan pelayar anda. Jika anda membuka permainan, failnya turut disimpan. Imej laman web ini tidak pernah disimpan. Salinan itu kekal pada peranti anda dan tidak pernah dihantar ke mana-mana; mengosongkan data laman ini akan membuangnya."
  },
  "b45b21f3a79a": {
   "en": "Game over",
   "t": "Permainan tamat"
+ },
+ "b77872ad4217": {
+  "en": "Flatland from above, drawn from its real layout: the office, a shop for each borrower, and what the late ones owe",
+  "t": "Flatland dari atas, dilukis mengikut susun atur sebenarnya: pejabat, sebuah kedai bagi setiap peminjam, dan jumlah hutang mereka yang lewat"
  },
  "bb90eb346b70": {
   "en": "Read the whole <a href=\"/privacy/\">privacy policy</a> and the <a href=\"/terms/\">terms of service</a>.",
@@ -214,6 +210,10 @@
  "c992aad4b16f": {
   "en": "Factions",
   "t": "Puak"
+ },
+ "cfa99ffd101c": {
+  "en": "The world map with lending offices as pins, each with how many loans are ready and how many are late, and a button that collects from all of them",
+  "t": "Peta dunia dengan pejabat pinjaman sebagai pin, setiap satu menunjukkan berapa pinjaman yang sedia dan berapa yang lewat, serta butang yang mengutip daripada kesemuanya"
  },
  "d0cde77f1bbc": {
   "en": "Your house",
@@ -243,9 +243,9 @@
   "en": "An office in every town that will have you.",
   "t": "Sebuah pejabat di setiap pekan yang sudi menerima anda."
  },
- "ead5592b6fc3": {
-  "en": "The council of 745: Forway's bill is settled, and a letter asks what to do with the pearls that borrowers' children send you",
-  "t": "Majlis tahun 745: bil Forway sudah dijelaskan, dan sepucuk surat bertanya apa yang patut dibuat dengan Pearl yang dihantar anak-anak peminjam kepada anda"
+ "edcb66245a92": {
+  "en": "The council of 745: Forway's bill is settled, and a letter asks whether to back the clerks or the collectors",
+  "t": "Majlis tahun 745: bil Forway sudah dijelaskan, dan sepucuk surat bertanya sama ada mahu menyokong para kerani atau para pengutip"
  },
  "eed2c6b8b78b": {
   "en": "Another month, a knock on the door, or their shop.",

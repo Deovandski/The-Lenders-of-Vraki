@@ -79,12 +79,12 @@
   "en": "This is the privacy policy of The Lenders of Vraki, the game and its website. Both are made by Deovandski Skibinski Junior (“Deovandski”). <strong>Neither one collects anything about you.</strong> Last changed on December 31, 2026.",
   "t": "这是 The Lenders of Vraki（游戏及其网站）的隐私政策。两者都由 Deovandski Skibinski Junior（“Deovandski”）制作。<strong>两者都不收集任何关于你的信息。</strong>最后更改于 2026 年 12 月 31 日。"
  },
+ "e79f36dde63d": {
+  "en": "<strong>Offline copies.</strong> So the site (and the app, if you install it) opens without a connection, a service worker saves copies of the home page and of every page you open, with their styles, scripts and fonts, in your browser’s Cache Storage. If you open the game, its files are saved too (about 48 MB, and up to 17 MB more as you play), so it also starts without a connection. The website’s images and anything from other websites are never saved. The copies stay on your device and are never sent anywhere; clearing the site’s data removes them.",
+  "t": "<strong>离线副本。</strong>为了让网站（以及你安装的应用）在没有网络时也能打开，一个 Service Worker 会把主页和你打开过的每个页面，连同它们的样式、脚本和字体，保存在浏览器的缓存存储（Cache Storage）里。如果你打开游戏，它的文件也会保存下来（约 48 MB，游玩过程中最多再加 17 MB），这样游戏在没有网络时也能启动。网站的图片以及来自其他网站的任何内容从不保存。这些副本留在你的设备上，不会发送到任何地方；清除网站数据就会删除它们。"
+ },
  "f8473f103076": {
   "en": "How long it’s kept, and how to delete it",
   "t": "保存多久，以及如何删除"
- },
- "fe47d7837aac": {
-  "en": "<strong>Offline copies.</strong> So the site (and the app, if you install it) opens without a connection, a service worker saves copies of the home page and of every page you open, with their styles, scripts and fonts, in your browser’s Cache Storage. Images and anything from other websites are never saved. The copies stay on your device and are never sent anywhere; clearing the site’s data removes them.",
-  "t": "<strong>离线副本。</strong>为了让网站（以及你安装的应用）在没有网络时也能打开，一个 Service Worker 会把主页和你打开过的每个页面，连同它们的样式、脚本和字体，保存在浏览器的缓存存储（Cache Storage）里。图片以及来自其他网站的任何内容从不保存。这些副本留在你的设备上，不会发送到任何地方；清除网站数据就会删除它们。"
  }
 }

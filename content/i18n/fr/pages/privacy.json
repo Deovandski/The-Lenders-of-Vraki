@@ -79,12 +79,12 @@
   "en": "This is the privacy policy of The Lenders of Vraki, the game and its website. Both are made by Deovandski Skibinski Junior (“Deovandski”). <strong>Neither one collects anything about you.</strong> Last changed on December 31, 2026.",
   "t": "Voici la politique de confidentialité de The Lenders of Vraki, le jeu et son site. Les deux sont faits par Deovandski Skibinski Junior (« Deovandski »). <strong>Ni l’un ni l’autre ne collecte quoi que ce soit sur vous.</strong> Dernière modification le 31 décembre 2026."
  },
+ "e79f36dde63d": {
+  "en": "<strong>Offline copies.</strong> So the site (and the app, if you install it) opens without a connection, a service worker saves copies of the home page and of every page you open, with their styles, scripts and fonts, in your browser’s Cache Storage. If you open the game, its files are saved too (about 48 MB, and up to 17 MB more as you play), so it also starts without a connection. The website’s images and anything from other websites are never saved. The copies stay on your device and are never sent anywhere; clearing the site’s data removes them.",
+  "t": "<strong>Copies hors ligne.</strong> Pour que le site (et l’application, si vous l’installez) s’ouvre sans connexion, un service worker enregistre des copies de la page d’accueil et de chaque page que vous ouvrez, avec leurs styles, scripts et polices, dans le Cache Storage de votre navigateur. Si vous ouvrez le jeu, ses fichiers sont enregistrés aussi (environ 48 Mo, et jusqu’à 17 Mo de plus au fil de la partie), pour qu’il démarre lui aussi sans connexion. Les images du site et tout ce qui vient d’autres sites ne sont jamais enregistrés. Les copies restent sur votre appareil et ne sont jamais envoyées où que ce soit ; effacer les données du site les supprime."
+ },
  "f8473f103076": {
   "en": "How long it’s kept, and how to delete it",
   "t": "Combien de temps c’est gardé, et comment le supprimer"
- },
- "fe47d7837aac": {
-  "en": "<strong>Offline copies.</strong> So the site (and the app, if you install it) opens without a connection, a service worker saves copies of the home page and of every page you open, with their styles, scripts and fonts, in your browser’s Cache Storage. Images and anything from other websites are never saved. The copies stay on your device and are never sent anywhere; clearing the site’s data removes them.",
-  "t": "<strong>Copies hors ligne.</strong> Pour que le site (et l’application, si vous l’installez) s’ouvre sans connexion, un service worker enregistre des copies de la page d’accueil et de chaque page que vous ouvrez, avec leurs styles, scripts et polices, dans le Cache Storage de votre navigateur. Les images et tout ce qui vient d’autres sites ne sont jamais enregistrés. Les copies restent sur votre appareil et ne sont jamais envoyées où que ce soit ; effacer les données du site les supprime."
  }
 }

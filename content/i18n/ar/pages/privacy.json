@@ -79,12 +79,12 @@
   "en": "This is the privacy policy of The Lenders of Vraki, the game and its website. Both are made by Deovandski Skibinski Junior (“Deovandski”). <strong>Neither one collects anything about you.</strong> Last changed on December 31, 2026.",
   "t": "هذه سياسة الخصوصية الخاصة بـ The Lenders of Vraki، اللعبة وموقعها. كلاهما من صنع Deovandski Skibinski Junior («Deovandski»). <strong>لا يجمع أيٌّ منهما أي شيء عنك.</strong> آخر تغيير: 31 ديسمبر 2026."
  },
+ "e79f36dde63d": {
+  "en": "<strong>Offline copies.</strong> So the site (and the app, if you install it) opens without a connection, a service worker saves copies of the home page and of every page you open, with their styles, scripts and fonts, in your browser’s Cache Storage. If you open the game, its files are saved too (about 48 MB, and up to 17 MB more as you play), so it also starts without a connection. The website’s images and anything from other websites are never saved. The copies stay on your device and are never sent anywhere; clearing the site’s data removes them.",
+  "t": "<strong>نسخ للعمل دون اتصال.</strong> كي يفتح الموقع (والتطبيق إذا ثبّتّه) دون اتصال، يحفظ عامل خدمة (service worker) نسخًا من الصفحة الرئيسية ومن كل صفحة تفتحها، مع أنماطها ونصوصها البرمجية وخطوطها، في ذاكرة التخزين المؤقت لمتصفحك (Cache Storage). وإذا فتحت اللعبة، تُحفظ ملفاتها أيضًا (نحو 48 ميغابايت، وما يصل إلى 17 ميغابايت إضافية أثناء اللعب)، كي تبدأ هي أيضًا دون اتصال. لا تُحفظ صور الموقع ولا أي شيء من مواقع أخرى أبدًا. تبقى النسخ على جهازك ولا تُرسل إلى أي مكان، ومسح بيانات الموقع يحذفها."
+ },
  "f8473f103076": {
   "en": "How long it’s kept, and how to delete it",
   "t": "مدة الاحتفاظ به، وكيف تحذفه"
- },
- "fe47d7837aac": {
-  "en": "<strong>Offline copies.</strong> So the site (and the app, if you install it) opens without a connection, a service worker saves copies of the home page and of every page you open, with their styles, scripts and fonts, in your browser’s Cache Storage. Images and anything from other websites are never saved. The copies stay on your device and are never sent anywhere; clearing the site’s data removes them.",
-  "t": "<strong>نسخ للعمل دون اتصال.</strong> كي يفتح الموقع (والتطبيق إذا ثبّتّه) دون اتصال، يحفظ عامل خدمة (service worker) نسخًا من الصفحة الرئيسية ومن كل صفحة تفتحها، مع أنماطها ونصوصها البرمجية وخطوطها، في ذاكرة التخزين المؤقت لمتصفحك (Cache Storage). لا تُحفظ الصور ولا أي شيء من مواقع أخرى أبدًا. تبقى النسخ على جهازك ولا تُرسل إلى أي مكان، ومسح بيانات الموقع يحذفها."
  }
 }
