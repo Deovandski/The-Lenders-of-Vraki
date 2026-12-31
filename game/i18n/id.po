@@ -987,6 +987,9 @@ msgstr "Clarence"
 msgid "Classy courtesan"
 msgstr "Pelacur Berkelas"
 
+msgid "Clear"
+msgstr "Cerah"
+
 msgid "Clear roads"
 msgstr "Jalan lancar"
 
@@ -1028,6 +1031,9 @@ msgstr "Menutup buku, dan tidak ada yang memaksa"
 
 msgid "Closer"
 msgstr "Lebih dekat"
+
+msgid "Cloudy"
+msgstr "Berawan"
 
 msgid "Cocona Island"
 msgstr "Cocona Island"
@@ -1678,6 +1684,9 @@ msgstr "Keluarga-keluarga bandit Flatland"
 
 msgid "Flatland's bandit guilds"
 msgstr "Gilda-gilda bandit Flatland"
+
+msgid "Fog"
+msgstr "Kabut"
 
 msgid "Foggy Point"
 msgstr "Foggy Point"
@@ -2868,11 +2877,17 @@ msgstr "Forway sudah berutang {money} padamu."
 msgid "It plays safer than you would and keeps a fifth of what it earns. It only works while the game is open."
 msgstr "Ia bermain lebih aman darimu dan menyimpan seperlima dari hasilnya. Ia hanya bekerja selama game terbuka."
 
+msgid "It rains here."
+msgstr "Di sini hujan."
+
 msgid "It rhymes your name with something you'd rather not repeat. Every tavern on the road knows it."
 msgstr "Lagu itu merimakan namamu dengan sesuatu yang lebih baik tidak kamu ulang. Setiap kedai di sepanjang jalan hafal lagunya."
 
 msgid "It seems to be disbanded. Some say otherwise."
 msgstr "Kelihatannya sudah bubar. Ada yang bilang tidak."
+
+msgid "It snows here."
+msgstr "Di sini turun salju."
 
 msgid "It takes months to dig it out again."
 msgstr "Butuh berbulan-bulan untuk menggalinya lagi."
@@ -3472,6 +3487,9 @@ msgstr "Hilang"
 msgid "Missing Person"
 msgstr "Orang hilang"
 
+msgid "Mitsukiven and Feiourm drew the original world map. On top of it, AI was used to change its layers, for the seasons and above all for the transition between them."
+msgstr "Mitsukiven dan Feiourm menggambar peta dunia yang asli. Di atasnya, AI dipakai untuk mengubah lapisan-lapisannya, untuk musim dan terutama untuk peralihan di antaranya."
+
 msgid "Mm? Oh, it's you. Lovely. Carry on."
 msgstr "Hm? Oh, kamu. Bagus. Lanjutkan."
 
@@ -3981,6 +3999,9 @@ msgstr[0] "{n} kota"
 msgid "{n} year"
 msgid_plural "{n} years"
 msgstr[0] "{n} tahun"
+
+msgid "{n} ºC"
+msgstr "{n} ºC"
 
 msgid "{n}B"
 msgstr "{n}B"
@@ -4555,6 +4576,9 @@ msgstr "Serbuan ke rawa-rawa. Separuh Sanbi mentraktir mereka minum dan separuh 
 msgid "Raids on your offices, and towns a battalion closed."
 msgstr "Penggerebekan kantormu, dan kota yang ditutup batalion."
 
+msgid "Rain"
+msgstr "Hujan"
+
 msgid "Ran away"
 msgstr "Kabur"
 
@@ -5125,6 +5149,9 @@ msgstr "Keluarga kecil"
 msgid "Small, old and in your way."
 msgstr "Kecil, tua, dan menghalangi jalanmu."
 
+msgid "Snow"
+msgstr "Salju"
+
 msgid "Soft heart"
 msgstr "Hati lembut"
 
@@ -5286,6 +5313,9 @@ msgstr "Simpan otomatis, sisakan"
 
 msgid "Stored with Forway"
 msgstr "Disimpan di Forway"
+
+msgid "Storm"
+msgstr "Badai"
 
 msgid "Straight from the shell"
 msgstr "Langsung dari cangkangnya"
@@ -5875,6 +5905,9 @@ msgstr "Tokonya kosong. Orang lain bisa membuka di sini."
 msgid "The sign over their door says one name. The book says yours."
 msgstr "Papan di atas pintu menyebut satu nama. Bukunya menyebut namamu."
 
+msgid "The sky is clear here."
+msgstr "Langit di sini cerah."
+
 msgid "The steward chose"
 msgstr "Pilihan pengurus"
 
@@ -5968,6 +6001,9 @@ msgstr "Desa-desa di wilayah itu mengikuti kota terdekat yang punya pengurus. Ka
 msgid "The Walking Heart stone, then every road between Forway and Sanbi."
 msgstr "Batu Walking Heart, lalu setiap jalan antara Forway dan Sanbi."
 
+msgid "The weather comes with the date. It only changes how the towns look, never what people owe."
+msgstr "Cuaca mengikuti tanggal. Cuaca hanya mengubah tampilan kota, tidak pernah mengubah utang orang."
+
 msgid "The wells are low"
 msgstr "Sumur-sumur menyusut"
 
@@ -6040,8 +6076,17 @@ msgstr "Lalu dia membeli dan menjual barang wilayahnya untukmu."
 msgid "There and back"
 msgstr "Pergi pulang"
 
+msgid "There are clouds here, and it stays dry."
+msgstr "Di sini berawan, tapi tidak hujan."
+
+msgid "There is a storm here."
+msgstr "Di sini ada badai."
+
 msgid "There is an office of yours in every region, and a clean page with your name on it in every embassy. Everyone owes you something. Nobody has noticed that it's everyone."
 msgstr "Ada kantormu di setiap wilayah, dan halaman bersih bertuliskan namamu di setiap kedutaan. Semua orang berutang sesuatu padamu. Tidak ada yang sadar bahwa itu benar-benar semua orang."
+
+msgid "There is fog here."
+msgstr "Di sini berkabut."
 
 msgid "There is less of it than this share of what people need. Only for goods with a steady price."
 msgstr "Jumlahnya kurang dari bagian ini dari kebutuhan orang. Hanya untuk barang dengan harga stabil."

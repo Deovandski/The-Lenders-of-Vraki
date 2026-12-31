@@ -961,6 +961,9 @@ msgstr "كلارنس"
 msgid "Classy courtesan"
 msgstr "من المحظيات الراقيات"
 
+msgid "Clear"
+msgstr "صحو"
+
 msgid "Clear roads"
 msgstr "طرق سالكة"
 
@@ -999,6 +1002,9 @@ msgstr "أغلقوا الدفتر، ولم يجبرهم أحد"
 
 msgid "Closer"
 msgstr "أقرب"
+
+msgid "Cloudy"
+msgstr "غائم"
 
 msgid "cold"
 msgstr "بارد"
@@ -1632,6 +1638,9 @@ msgstr "عائلات اللصوص في فلاتلاند"
 
 msgid "Flatland's bandit guilds"
 msgstr "نقابات اللصوص في فلاتلاند"
+
+msgid "Fog"
+msgstr "ضباب"
 
 msgid "Folded under Hidden Soreno."
 msgstr "انضوت تحت هيدن سورينو."
@@ -2818,11 +2827,17 @@ msgstr "هي مدينة لك بالفعل بـ{money}."
 msgid "It plays safer than you would and keeps a fifth of what it earns. It only works while the game is open."
 msgstr "يلعب بحذر أكثر منك ويحتفظ بخُمس ما يكسبه. لا يعمل إلا واللعبة مفتوحة."
 
+msgid "It rains here."
+msgstr "تمطر هنا."
+
 msgid "It rhymes your name with something you'd rather not repeat. Every tavern on the road knows it."
 msgstr "تجعل اسمك على قافية كلمة لا تودّ تكرارها. كل حانة على الطريق تحفظها."
 
 msgid "It seems to be disbanded. Some say otherwise."
 msgstr "يبدو أنها حُلّت. وبعضهم يقول غير ذلك."
+
+msgid "It snows here."
+msgstr "تثلج هنا."
 
 msgid "It takes months to dig it out again."
 msgstr "يستغرق حفره من جديد شهورًا."
@@ -3409,6 +3424,9 @@ msgstr "مفقود"
 msgid "Missing Person"
 msgstr "شخص مفقود"
 
+msgid "Mitsukiven and Feiourm drew the original world map. On top of it, AI was used to change its layers, for the seasons and above all for the transition between them."
+msgstr "رسم Mitsukiven وFeiourm خريطة العالم الأصلية. وفوقها استُخدم الذكاء الاصطناعي لتغيير طبقاتها، من أجل الفصول، وقبل كل شيء من أجل الانتقال بينها."
+
 msgid "Mm? Oh, it's you. Lovely. Carry on."
 msgstr "همم؟ آه، هذا أنت. جميل. تابع."
 
@@ -3970,6 +3988,9 @@ msgstr[3] "{n} سنوات"
 msgstr[4] "{n} سنة"
 msgstr[5] "{n} سنة"
 
+msgid "{n} ºC"
+msgstr "⁦{n} ºC⁩"
+
 msgid "{n}B"
 msgstr "{n}B"
 
@@ -4527,6 +4548,9 @@ msgstr "غارات على المستنقعات. نصف سانبي يشتري ل�
 
 msgid "Raids on your offices, and towns a battalion closed."
 msgstr "مداهمات على مكاتبك، وبلدات أغلقتها كتيبة."
+
+msgid "Rain"
+msgstr "مطر"
 
 msgid "Ran away"
 msgstr "هاربون"
@@ -5098,6 +5122,9 @@ msgstr "عائلة صغيرة"
 msgid "Small, old and in your way."
 msgstr "صغير وعجوز وفي طريقك."
 
+msgid "Snow"
+msgstr "ثلج"
+
 msgid "Soft heart"
 msgstr "قلب رقيق"
 
@@ -5259,6 +5286,9 @@ msgstr "إيداع تلقائي، مع إبقاء"
 
 msgid "Stored with Forway"
 msgstr "مودع لدى فورواي"
+
+msgid "Storm"
+msgstr "عاصفة"
 
 msgid "Straight from the shell"
 msgstr "من الصدفة مباشرة"
@@ -5839,6 +5869,9 @@ msgstr "المتجر فارغ. قد يفتح هنا شخص آخر."
 msgid "The sign over their door says one name. The book says yours."
 msgstr "اللافتة فوق الباب تقول اسمًا. والدفتر يقول اسمك."
 
+msgid "The sky is clear here."
+msgstr "السماء صافية هنا."
+
 msgid "The steward chose"
 msgstr "اختيار الوكيل"
 
@@ -5932,6 +5965,9 @@ msgstr "تتبع قرى المنطقة أقرب مدينة فيها وكيل. و
 msgid "The Walking Heart stone, then every road between Forway and Sanbi."
 msgstr "حجر الووكينغ هارت، ثم كل طريق بين فورواي وسانبي."
 
+msgid "The weather comes with the date. It only changes how the towns look, never what people owe."
+msgstr "يأتي الطقس مع التاريخ. إنه يغيّر شكل البلدات فقط، ولا يغيّر أبدًا ما يدين به الناس."
+
 msgid "The wells are low"
 msgstr "الآبار منخفضة"
 
@@ -6004,8 +6040,17 @@ msgstr "عندها يبيع ويشتري لك سلع منطقته."
 msgid "There and back"
 msgstr "ذهابًا وإيابًا"
 
+msgid "There are clouds here, and it stays dry."
+msgstr "توجد غيوم هنا، لكن لا مطر."
+
+msgid "There is a storm here."
+msgstr "توجد عاصفة هنا."
+
 msgid "There is an office of yours in every region, and a clean page with your name on it in every embassy. Everyone owes you something. Nobody has noticed that it's everyone."
 msgstr "لك مكتب في كل منطقة، وصفحة نظيفة باسمك في كل سفارة. الجميع مدينون لك بشيء. ولم يلحظ أحد أنهم الجميع حقًا."
+
+msgid "There is fog here."
+msgstr "يوجد ضباب هنا."
 
 msgid "There is less of it than this share of what people need. Only for goods with a steady price."
 msgstr "الموجود منها أقل من هذه النسبة مما يحتاجه الناس. فقط للسلع ذات السعر الثابت."

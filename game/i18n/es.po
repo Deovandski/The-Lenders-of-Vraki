@@ -989,6 +989,9 @@ msgstr "Clarence"
 msgid "Classy courtesan"
 msgstr "Cortesana con clase"
 
+msgid "Clear"
+msgstr "Despejado"
+
 msgid "Clear roads"
 msgstr "Caminos despejados"
 
@@ -1030,6 +1033,9 @@ msgstr "Cerró el libro, y nadie le obligó"
 
 msgid "Closer"
 msgstr "Más cerca"
+
+msgid "Cloudy"
+msgstr "Nublado"
 
 msgid "Cocona Island"
 msgstr "Cocona Island"
@@ -1694,6 +1700,9 @@ msgstr "Familias de bandidos de Flatland"
 
 msgid "Flatland's bandit guilds"
 msgstr "Gremios de bandidos de Flatland"
+
+msgid "Fog"
+msgstr "Niebla"
 
 msgid "Foggy Point"
 msgstr "Foggy Point"
@@ -2888,11 +2897,17 @@ msgstr "Ya te debe {money}."
 msgid "It plays safer than you would and keeps a fifth of what it earns. It only works while the game is open."
 msgstr "Juega con más prudencia que tú y se queda un quinto de lo que gana. Solo funciona mientras el juego está abierto."
 
+msgid "It rains here."
+msgstr "Aquí llueve."
+
 msgid "It rhymes your name with something you'd rather not repeat. Every tavern on the road knows it."
 msgstr "Rima tu nombre con algo que mejor no repetir. Se la saben en todas las tabernas del camino."
 
 msgid "It seems to be disbanded. Some say otherwise."
 msgstr "Parece que se ha disuelto. Hay quien dice lo contrario."
+
+msgid "It snows here."
+msgstr "Aquí nieva."
 
 msgid "It takes months to dig it out again."
 msgstr "Se tarda meses en volver a abrirla."
@@ -3493,6 +3508,9 @@ msgstr "Falta"
 msgid "Missing Person"
 msgstr "Persona desaparecida"
 
+msgid "Mitsukiven and Feiourm drew the original world map. On top of it, AI was used to change its layers, for the seasons and above all for the transition between them."
+msgstr "Mitsukiven y Feiourm dibujaron el mapa del mundo original. Sobre él se usó IA para cambiar sus capas, para las estaciones y, sobre todo, para la transición entre ellas."
+
 msgid "Mm? Oh, it's you. Lovely. Carry on."
 msgstr "¿Eh? Ah, eres tú. Qué bien. Sigue, sigue."
 
@@ -4014,6 +4032,9 @@ msgid "{n} year"
 msgid_plural "{n} years"
 msgstr[0] "{n} año"
 msgstr[1] "{n} años"
+
+msgid "{n} ºC"
+msgstr "{n} ºC"
 
 msgid "{n}B"
 msgstr "{n}B"
@@ -4587,6 +4608,9 @@ msgstr "Asaltos a los pantanos. Medio Sanbi los invita a beber y el otro medio h
 
 msgid "Raids on your offices, and towns a battalion closed."
 msgstr "Asaltos a tus oficinas, y pueblos que cerró un batallón."
+
+msgid "Rain"
+msgstr "Lluvia"
 
 msgid "Ran away"
 msgstr "Huyeron"
@@ -5167,6 +5191,9 @@ msgstr "Casa pequeña"
 msgid "Small, old and in your way."
 msgstr "Pequeño, viejo y en medio."
 
+msgid "Snow"
+msgstr "Nieve"
+
 msgid "Soft heart"
 msgstr "Corazón blando"
 
@@ -5328,6 +5355,9 @@ msgstr "Guardado automático, dejar"
 
 msgid "Stored with Forway"
 msgstr "Guardado en Forway"
+
+msgid "Storm"
+msgstr "Tormenta"
 
 msgid "Straight from the shell"
 msgstr "Directo de la concha"
@@ -5920,6 +5950,9 @@ msgstr "La tienda está vacía. Otra persona puede abrir aquí."
 msgid "The sign over their door says one name. The book says yours."
 msgstr "El cartel de la puerta lleva un nombre. El libro lleva el tuyo."
 
+msgid "The sky is clear here."
+msgstr "Aquí el cielo está despejado."
+
 msgid "The steward chose"
 msgstr "Lo eligió el administrador"
 
@@ -6013,6 +6046,9 @@ msgstr "Las aldeas de la región siguen a la ciudad más cercana que tenga admin
 msgid "The Walking Heart stone, then every road between Forway and Sanbi."
 msgstr "La piedra Walking Heart, y después todos los caminos entre Forway y Sanbi."
 
+msgid "The weather comes with the date. It only changes how the towns look, never what people owe."
+msgstr "El tiempo viene con la fecha. Solo cambia el aspecto de los pueblos, nunca lo que la gente debe."
+
 msgid "The wells are low"
 msgstr "Los pozos están bajos"
 
@@ -6085,8 +6121,17 @@ msgstr "Entonces compra y vende por ti las mercancías de su región."
 msgid "There and back"
 msgstr "Ida y vuelta"
 
+msgid "There are clouds here, and it stays dry."
+msgstr "Aquí hay nubes, pero no llueve."
+
+msgid "There is a storm here."
+msgstr "Aquí hay tormenta."
+
 msgid "There is an office of yours in every region, and a clean page with your name on it in every embassy. Everyone owes you something. Nobody has noticed that it's everyone."
 msgstr "Hay una oficina tuya en cada región, y una página limpia con tu nombre en cada embajada. Todo el mundo te debe algo. Nadie se ha dado cuenta de que es todo el mundo."
+
+msgid "There is fog here."
+msgstr "Aquí hay niebla."
 
 msgid "There is less of it than this share of what people need. Only for goods with a steady price."
 msgstr "Hay menos que esta parte de lo que la gente necesita. Solo para mercancías de precio estable."

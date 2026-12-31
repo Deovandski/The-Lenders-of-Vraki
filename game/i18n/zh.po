@@ -954,6 +954,9 @@ msgstr "克拉伦斯"
 msgid "Classy courtesan"
 msgstr "高级交际花"
 
+msgid "Clear"
+msgstr "晴"
+
 msgid "Clear roads"
 msgstr "道路畅通"
 
@@ -992,6 +995,9 @@ msgstr "合上了账本，没人逼他们"
 
 msgid "Closer"
 msgstr "放大"
+
+msgid "Cloudy"
+msgstr "多云"
 
 msgid "cold"
 msgstr "冷淡"
@@ -1615,6 +1621,9 @@ msgstr "弗拉特兰的强盗家族"
 
 msgid "Flatland's bandit guilds"
 msgstr "弗拉特兰的强盗公会"
+
+msgid "Fog"
+msgstr "雾"
 
 msgid "Folded under Hidden Soreno."
 msgstr "并入希登索雷诺麾下。"
@@ -2781,11 +2790,17 @@ msgstr "它已经欠你 {money}。"
 msgid "It plays safer than you would and keeps a fifth of what it earns. It only works while the game is open."
 msgstr "管家比你更求稳，并留下所赚的五分之一。只在游戏打开时工作。"
 
+msgid "It rains here."
+msgstr "这里在下雨。"
+
 msgid "It rhymes your name with something you'd rather not repeat. Every tavern on the road knows it."
 msgstr "它拿你的名字跟某个你不想重复的词押韵。沿路每家酒馆都会唱。"
 
 msgid "It seems to be disbanded. Some say otherwise."
 msgstr "它似乎解散了。有人不这么说。"
+
+msgid "It snows here."
+msgstr "这里在下雪。"
 
 msgid "It takes months to dig it out again."
 msgstr "要花好几个月才能重新挖开。"
@@ -3367,6 +3382,9 @@ msgstr "不见了"
 msgid "Missing Person"
 msgstr "失踪人口"
 
+msgid "Mitsukiven and Feiourm drew the original world map. On top of it, AI was used to change its layers, for the seasons and above all for the transition between them."
+msgstr "Mitsukiven 和 Feiourm 绘制了原版世界地图。在此基础上，使用了 AI 来修改它的图层，为的是季节，尤其是季节之间的过渡。"
+
 msgid "Mm? Oh, it's you. Lovely. Carry on."
 msgstr "嗯？哦，是你。很好。继续。"
 
@@ -3867,6 +3885,9 @@ msgstr[0] "{n} 个城镇"
 msgid "{n} year"
 msgid_plural "{n} years"
 msgstr[0] "{n} 年"
+
+msgid "{n} ºC"
+msgstr "{n}ºC"
 
 msgid "{n}B"
 msgstr "{n}B"
@@ -4429,6 +4450,9 @@ msgstr "突袭沼泽。桑比一半的人请他们喝酒，另一半假装不知
 msgid "Raids on your offices, and towns a battalion closed."
 msgstr "对你放贷所的突袭，以及被军营关掉的城镇。"
 
+msgid "Rain"
+msgstr "雨"
+
 msgid "Ran away"
 msgstr "跑掉的"
 
@@ -4984,6 +5008,9 @@ msgstr "小家族"
 msgid "Small, old and in your way."
 msgstr "又小又老，还挡着你的路。"
 
+msgid "Snow"
+msgstr "雪"
+
 msgid "Soft heart"
 msgstr "心软"
 
@@ -5145,6 +5172,9 @@ msgstr "自动存入，留下"
 
 msgid "Stored with Forway"
 msgstr "存在福威"
+
+msgid "Storm"
+msgstr "风暴"
 
 msgid "Straight from the shell"
 msgstr "刚出壳的"
@@ -5725,6 +5755,9 @@ msgstr "店铺空着。别人可以在这里开张。"
 msgid "The sign over their door says one name. The book says yours."
 msgstr "门上的招牌写着一个名字。账本上写的是你的。"
 
+msgid "The sky is clear here."
+msgstr "这里天气晴朗。"
+
 msgid "The steward chose"
 msgstr "管家选的"
 
@@ -5818,6 +5851,9 @@ msgstr "地区里的村庄跟随最近的有管家的城市。你可以把任何
 msgid "The Walking Heart stone, then every road between Forway and Sanbi."
 msgstr "先是沃金哈特石，然后是福威和桑比之间的每条路。"
 
+msgid "The weather comes with the date. It only changes how the towns look, never what people owe."
+msgstr "天气随日期而来。它只改变城镇的样子，从不改变人们欠的钱。"
+
 msgid "The wells are low"
 msgstr "井水浅了"
 
@@ -5890,8 +5926,17 @@ msgstr "之后他们会替你买卖自己地区的货物。"
 msgid "There and back"
 msgstr "一去一回"
 
+msgid "There are clouds here, and it stays dry."
+msgstr "这里有云，但不下雨。"
+
+msgid "There is a storm here."
+msgstr "这里有风暴。"
+
 msgid "There is an office of yours in every region, and a clean page with your name on it in every embassy. Everyone owes you something. Nobody has noticed that it's everyone."
 msgstr "每个地区都有你的放贷所，每座大使馆里都有一页写着你名字的干净记录。人人都欠你点什么。没人注意到，那是所有人。"
+
+msgid "There is fog here."
+msgstr "这里有雾。"
 
 msgid "There is less of it than this share of what people need. Only for goods with a steady price."
 msgstr "它的数量少于人们所需的这个比例。只用于稳定价格的货物。"

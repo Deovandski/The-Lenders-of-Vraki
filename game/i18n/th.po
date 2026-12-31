@@ -951,6 +951,9 @@ msgstr "แคลเรนซ์"
 msgid "Classy courtesan"
 msgstr "หญิงคณิกาชั้นดี"
 
+msgid "Clear"
+msgstr "แจ่มใส"
+
 msgid "Clear roads"
 msgstr "ถนนโล่ง"
 
@@ -989,6 +992,9 @@ msgstr "ปิดสมุดเอง โดยไม่มีใครบั�
 
 msgid "Closer"
 msgstr "ใกล้ขึ้น"
+
+msgid "Cloudy"
+msgstr "มีเมฆมาก"
 
 msgid "cold"
 msgstr "เย็นชา"
@@ -1612,6 +1618,9 @@ msgstr "ตระกูลโจรแห่งแฟลตแลนด์"
 
 msgid "Flatland's bandit guilds"
 msgstr "กิลด์โจรของแฟลตแลนด์"
+
+msgid "Fog"
+msgstr "หมอก"
 
 msgid "Folded under Hidden Soreno."
 msgstr "เข้าไปอยู่ใต้ฮิดเดนโซเรโน"
@@ -2778,11 +2787,17 @@ msgstr "มันเป็นหนี้คุณอยู่แล้ว {mone
 msgid "It plays safer than you would and keeps a fifth of what it earns. It only works while the game is open."
 msgstr "ผู้ดูแลเล่นปลอดภัยกว่าคุณและเก็บหนึ่งในห้าของที่หาได้ ทำงานเฉพาะตอนเปิดเกมอยู่"
 
+msgid "It rains here."
+msgstr "ที่นี่ฝนตก"
+
 msgid "It rhymes your name with something you'd rather not repeat. Every tavern on the road knows it."
 msgstr "เพลงเอาชื่อคุณไปคล้องจองกับคำที่คุณไม่อยากพูดซ้ำ ทุกโรงเหล้าบนถนนร้องได้หมด"
 
 msgid "It seems to be disbanded. Some say otherwise."
 msgstr "ดูเหมือนจะยุบไปแล้ว บางคนบอกว่าไม่จริง"
+
+msgid "It snows here."
+msgstr "ที่นี่หิมะตก"
 
 msgid "It takes months to dig it out again."
 msgstr "ต้องใช้เวลาหลายเดือนกว่าจะขุดออกมาใหม่"
@@ -3364,6 +3379,9 @@ msgstr "เงินหาย"
 msgid "Missing Person"
 msgstr "คนหาย"
 
+msgid "Mitsukiven and Feiourm drew the original world map. On top of it, AI was used to change its layers, for the seasons and above all for the transition between them."
+msgstr "Mitsukiven และ Feiourm วาดแผนที่โลกต้นฉบับ จากนั้นใช้ AI ปรับเปลี่ยนเลเยอร์บนแผนที่นั้น เพื่อฤดูกาล และเหนือสิ่งอื่นใดเพื่อการเปลี่ยนผ่านระหว่างฤดู"
+
 msgid "Mm? Oh, it's you. Lovely. Carry on."
 msgstr "หืม? อ้อ คุณเองเหรอ ดี ดี ตามสบาย"
 
@@ -3864,6 +3882,9 @@ msgstr[0] "{n} เมือง"
 msgid "{n} year"
 msgid_plural "{n} years"
 msgstr[0] "{n} ปี"
+
+msgid "{n} ºC"
+msgstr "{n} ºC"
 
 msgid "{n}B"
 msgstr "{n}B"
@@ -4423,6 +4444,9 @@ msgstr "บุกปล้นเข้าไปในหนองน้ำ ค�
 msgid "Raids on your offices, and towns a battalion closed."
 msgstr "การบุกสำนักงานของคุณ และเมืองที่กองพันปิด"
 
+msgid "Rain"
+msgstr "ฝน"
+
 msgid "Ran away"
 msgstr "หนีไป"
 
@@ -4978,6 +5002,9 @@ msgstr "ตระกูลเล็ก"
 msgid "Small, old and in your way."
 msgstr "ตัวเล็ก แก่ และขวางทางคุณ"
 
+msgid "Snow"
+msgstr "หิมะ"
+
 msgid "Soft heart"
 msgstr "ใจอ่อน"
 
@@ -5139,6 +5166,9 @@ msgstr "ฝากอัตโนมัติ เหลือไว้"
 
 msgid "Stored with Forway"
 msgstr "ฝากไว้กับฟอร์เวย์"
+
+msgid "Storm"
+msgstr "พายุ"
 
 msgid "Straight from the shell"
 msgstr "สดจากเปลือก"
@@ -5719,6 +5749,9 @@ msgstr "ร้านว่าง อาจมีคนอื่นมาเป�
 msgid "The sign over their door says one name. The book says yours."
 msgstr "ป้ายเหนือประตูเขียนชื่อหนึ่ง ส่วนในสมุดเขียนชื่อคุณ"
 
+msgid "The sky is clear here."
+msgstr "ที่นี่ท้องฟ้าแจ่มใส"
+
 msgid "The steward chose"
 msgstr "ผู้ดูแลเลือก"
 
@@ -5812,6 +5845,9 @@ msgstr "หมู่บ้านในภูมิภาคทำตามเม
 msgid "The Walking Heart stone, then every road between Forway and Sanbi."
 msgstr "หินวอล์กกิงฮาร์ต แล้วก็ถนนทุกสายระหว่างฟอร์เวย์กับซันบี"
 
+msgid "The weather comes with the date. It only changes how the towns look, never what people owe."
+msgstr "อากาศมาพร้อมกับวันที่ มันเปลี่ยนแค่หน้าตาของเมือง ไม่เคยเปลี่ยนหนี้ของผู้คน"
+
 msgid "The wells are low"
 msgstr "น้ำในบ่อเหลือน้อย"
 
@@ -5884,8 +5920,17 @@ msgstr "แล้วเขาจะซื้อขายสินค้าขอ
 msgid "There and back"
 msgstr "ไปและกลับ"
 
+msgid "There are clouds here, and it stays dry."
+msgstr "ที่นี่มีเมฆ แต่ฝนไม่ตก"
+
+msgid "There is a storm here."
+msgstr "ที่นี่มีพายุ"
+
 msgid "There is an office of yours in every region, and a clean page with your name on it in every embassy. Everyone owes you something. Nobody has noticed that it's everyone."
 msgstr "มีสำนักงานของคุณในทุกภูมิภาค และมีหน้ากระดาษสะอาดที่มีชื่อคุณในทุกสถานทูต ทุกคนติดหนี้อะไรคุณสักอย่าง ไม่มีใครสังเกตว่ามันคือทุกคนจริงๆ"
+
+msgid "There is fog here."
+msgstr "ที่นี่มีหมอก"
 
 msgid "There is less of it than this share of what people need. Only for goods with a steady price."
 msgstr "มีน้อยกว่าสัดส่วนนี้ของที่ผู้คนต้องการ ใช้กับสินค้าราคาคงที่เท่านั้น"
