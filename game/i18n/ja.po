@@ -960,6 +960,9 @@ msgstr "クラレンス"
 msgid "Classy courtesan"
 msgstr "上品な娼婦"
 
+msgid "Clear"
+msgstr "晴れ"
+
 msgid "Clear roads"
 msgstr "通れる道"
 
@@ -998,6 +1001,9 @@ msgstr "帳簿を閉じた。誰に強いられたわけでもない"
 
 msgid "Closer"
 msgstr "近づく"
+
+msgid "Cloudy"
+msgstr "くもり"
 
 msgid "cold"
 msgstr "冷たい"
@@ -1630,6 +1636,9 @@ msgstr "フラットランドの盗賊一族"
 
 msgid "Flatland's bandit guilds"
 msgstr "フラットランドの盗賊ギルド"
+
+msgid "Fog"
+msgstr "霧"
 
 msgid "Foggy Point"
 msgstr "フォギー・ポイント"
@@ -2808,11 +2817,17 @@ msgstr "すでにあなたから{money}借りている。"
 msgid "It plays safer than you would and keeps a fifth of what it earns. It only works while the game is open."
 msgstr "あなたより安全に動き、稼ぎの5分の1を受け取る。ゲームを開いている間だけ働く。"
 
+msgid "It rains here."
+msgstr "ここは雨が降っている。"
+
 msgid "It rhymes your name with something you'd rather not repeat. Every tavern on the road knows it."
 msgstr "あなたの名前と、口にしたくない言葉とで韻を踏んでいる。街道の酒場はどこもこの歌を知っている。"
 
 msgid "It seems to be disbanded. Some say otherwise."
 msgstr "解散したらしい。違うと言う者もいる。"
+
+msgid "It snows here."
+msgstr "ここは雪が降っている。"
 
 msgid "It takes months to dig it out again."
 msgstr "掘り返すのに何か月もかかる。"
@@ -3403,6 +3418,9 @@ msgstr "行方不明"
 msgid "Missing Person"
 msgstr "行方不明者"
 
+msgid "Mitsukiven and Feiourm drew the original world map. On top of it, AI was used to change its layers, for the seasons and above all for the transition between them."
+msgstr "元の世界地図はMitsukivenとFeiourmが描いた。その上で、季節のため、とりわけ季節の移り変わりのために、AIを使ってレイヤーに手を加えた。"
+
 msgid "Mm? Oh, it's you. Lovely. Carry on."
 msgstr "ん？ああ、あなたか。結構。続けて。"
 
@@ -3909,6 +3927,9 @@ msgstr[0] "{n}つの町"
 msgid "{n} year"
 msgid_plural "{n} years"
 msgstr[0] "{n}年"
+
+msgid "{n} ºC"
+msgstr "{n}ºC"
 
 msgid "{n}B"
 msgstr "{n}B"
@@ -4474,6 +4495,9 @@ msgstr "沼への襲撃。サンビの半分は酒をおごり、もう半分は
 msgid "Raids on your offices, and towns a battalion closed."
 msgstr "貸付所への手入れと、大隊に閉じられた町。"
 
+msgid "Rain"
+msgstr "雨"
+
 msgid "Ran away"
 msgstr "夜逃げ"
 
@@ -5038,6 +5062,9 @@ msgstr "小さな家"
 msgid "Small, old and in your way."
 msgstr "小さくて、年寄りで、邪魔なところにいる。"
 
+msgid "Snow"
+msgstr "雪"
+
 msgid "Soft heart"
 msgstr "情け深い"
 
@@ -5199,6 +5226,9 @@ msgstr "自動で預ける、残すのは"
 
 msgid "Stored with Forway"
 msgstr "フォーウェイに預けた金"
+
+msgid "Storm"
+msgstr "嵐"
 
 msgid "Straight from the shell"
 msgstr "殻から取れたて"
@@ -5779,6 +5809,9 @@ msgstr "店は空いている。別の誰かがここで開くかもしれない
 msgid "The sign over their door says one name. The book says yours."
 msgstr "扉の上の看板にはひとつの名前。帳簿にはあなたの名前。"
 
+msgid "The sky is clear here."
+msgstr "ここは晴れている。"
+
 msgid "The steward chose"
 msgstr "執事が選択"
 
@@ -5872,6 +5905,9 @@ msgstr "地域の村は、執事のいる一番近い都市に従う。どの村
 msgid "The Walking Heart stone, then every road between Forway and Sanbi."
 msgstr "まずウォーキングハートの石、それからフォーウェイとサンビの間のすべての道。"
 
+msgid "The weather comes with the date. It only changes how the towns look, never what people owe."
+msgstr "天気は日付で決まる。変わるのは町の見た目だけで、人々の借金は決して変わらない。"
+
 msgid "The wells are low"
 msgstr "井戸が浅い"
 
@@ -5944,8 +5980,17 @@ msgstr "そうすれば、自分の地域の品をあなたのために売り買
 msgid "There and back"
 msgstr "往復"
 
+msgid "There are clouds here, and it stays dry."
+msgstr "ここは雲が出ているが、雨は降らない。"
+
+msgid "There is a storm here."
+msgstr "ここは嵐になっている。"
+
 msgid "There is an office of yours in every region, and a clean page with your name on it in every embassy. Everyone owes you something. Nobody has noticed that it's everyone."
 msgstr "どの地域にもあなたの貸付所があり、どの大使館にもあなたの名が載ったきれいなページがある。だれもがあなたに借りがある。それが本当に全員だとは、誰も気づいていない。"
+
+msgid "There is fog here."
+msgstr "ここは霧が出ている。"
 
 msgid "There is less of it than this share of what people need. Only for goods with a steady price."
 msgstr "人々に必要な量の、この割合より少ない。安定価格の品だけ。"

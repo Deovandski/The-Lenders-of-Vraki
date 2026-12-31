@@ -960,6 +960,9 @@ msgstr "클래런스"
 msgid "Classy courtesan"
 msgstr "고급 창부"
 
+msgid "Clear"
+msgstr "맑음"
+
 msgid "Clear roads"
 msgstr "뚫린 길"
 
@@ -998,6 +1001,9 @@ msgstr "장부를 덮었다. 아무도 시키지 않았다"
 
 msgid "Closer"
 msgstr "가까이"
+
+msgid "Cloudy"
+msgstr "흐림"
 
 msgid "Cocona Island"
 msgstr "코코나 아일랜드"
@@ -1627,6 +1633,9 @@ msgstr "플랫랜드의 산적 가문들"
 
 msgid "Flatland's bandit guilds"
 msgstr "플랫랜드의 산적 길드들"
+
+msgid "Fog"
+msgstr "안개"
 
 msgid "Foggy Point"
 msgstr "포기 포인트"
@@ -2802,11 +2811,17 @@ msgstr "포웨이가 이미 당신에게 진 빚은 {money}."
 msgid "It plays safer than you would and keeps a fifth of what it earns. It only works while the game is open."
 msgstr "당신보다 안전하게 굴고, 버는 돈의 5분의 1을 챙긴다. 게임이 열려 있을 때만 일한다."
 
+msgid "It rains here."
+msgstr "이곳에는 비가 온다."
+
 msgid "It rhymes your name with something you'd rather not repeat. Every tavern on the road knows it."
 msgstr "당신 이름과, 차마 옮기고 싶지 않은 낱말로 운을 맞췄다. 길가의 모든 선술집이 이 노래를 안다."
 
 msgid "It seems to be disbanded. Some say otherwise."
 msgstr "해체된 듯하다. 아니라고 하는 사람도 있다."
+
+msgid "It snows here."
+msgstr "이곳에는 눈이 온다."
 
 msgid "It takes months to dig it out again."
 msgstr "다시 파내려면 몇 달이 걸린다."
@@ -3391,6 +3406,9 @@ msgstr "없어진 돈"
 msgid "Missing Person"
 msgstr "실종자"
 
+msgid "Mitsukiven and Feiourm drew the original world map. On top of it, AI was used to change its layers, for the seasons and above all for the transition between them."
+msgstr "원래 세계 지도는 Mitsukiven과 Feiourm이 그렸다. 그 위에 계절을 위해, 무엇보다 계절이 바뀌는 과정을 위해 AI로 레이어를 바꾸었다."
+
 msgid "Mm? Oh, it's you. Lovely. Carry on."
 msgstr "음? 아, 자네군. 좋아. 계속하게."
 
@@ -3897,6 +3915,9 @@ msgstr[0] "마을 {n}곳"
 msgid "{n} year"
 msgid_plural "{n} years"
 msgstr[0] "{n}년"
+
+msgid "{n} ºC"
+msgstr "{n}ºC"
 
 msgid "{n}B"
 msgstr "{n}B"
@@ -4462,6 +4483,9 @@ msgstr "늪으로 쳐들어가는 습격. 산비의 절반은 술을 사 주고,
 msgid "Raids on your offices, and towns a battalion closed."
 msgstr "당신의 사무소에 온 급습과, 대대가 닫은 마을."
 
+msgid "Rain"
+msgstr "비"
+
 msgid "Ran away"
 msgstr "달아남"
 
@@ -5026,6 +5050,9 @@ msgstr "작은 가문"
 msgid "Small, old and in your way."
 msgstr "작고, 늙었고, 당신 앞을 막고 있다."
 
+msgid "Snow"
+msgstr "눈"
+
 msgid "Soft heart"
 msgstr "여린 마음"
 
@@ -5187,6 +5214,9 @@ msgstr "자동으로 맡기기, 남길 돈"
 
 msgid "Stored with Forway"
 msgstr "포웨이에 맡긴 돈"
+
+msgid "Storm"
+msgstr "폭풍"
 
 msgid "Straight from the shell"
 msgstr "껍데기에서 갓 꺼낸"
@@ -5767,6 +5797,9 @@ msgstr "가게가 비었다. 다른 사람이 여기에 열 수도 있다."
 msgid "The sign over their door says one name. The book says yours."
 msgstr "문 위의 간판에는 한 이름이 적혀 있다. 장부에는 당신 이름이 적혀 있다."
 
+msgid "The sky is clear here."
+msgstr "이곳은 하늘이 맑다."
+
 msgid "The steward chose"
 msgstr "집사의 선택"
 
@@ -5860,6 +5893,9 @@ msgstr "지역의 작은 마을들은 집사가 있는 가장 가까운 도시�
 msgid "The Walking Heart stone, then every road between Forway and Sanbi."
 msgstr "먼저 워킹 하트 돌, 그다음은 포웨이와 산비 사이의 모든 길."
 
+msgid "The weather comes with the date. It only changes how the towns look, never what people owe."
+msgstr "날씨는 날짜를 따라온다. 마을의 모습만 바꿀 뿐, 사람들이 진 빚은 절대 바꾸지 않는다."
+
 msgid "The wells are low"
 msgstr "우물이 말라 간다"
 
@@ -5932,8 +5968,17 @@ msgstr "그러면 자기 지역의 물건을 당신을 위해 사고판다."
 msgid "There and back"
 msgstr "왕복"
 
+msgid "There are clouds here, and it stays dry."
+msgstr "이곳에는 구름이 끼었지만 비는 오지 않는다."
+
+msgid "There is a storm here."
+msgstr "이곳에는 폭풍이 분다."
+
 msgid "There is an office of yours in every region, and a clean page with your name on it in every embassy. Everyone owes you something. Nobody has noticed that it's everyone."
 msgstr "모든 지역에 당신의 사무소가 있고, 모든 대사관에 당신 이름이 적힌 깨끗한 쪽이 있다. 모두가 당신에게 뭔가 빚지고 있다. 그게 정말 모두라는 걸 아무도 눈치채지 못했다."
+
+msgid "There is fog here."
+msgstr "이곳에는 안개가 끼었다."
 
 msgid "There is less of it than this share of what people need. Only for goods with a steady price."
 msgstr "사람들에게 필요한 양의 이 비율보다 적게 있다. 고정 가격 물건에만 쓴다."

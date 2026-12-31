@@ -950,6 +950,9 @@ msgstr "क्लैरेंस"
 msgid "Classy courtesan"
 msgstr "सलीक़ेदार गणिका"
 
+msgid "Clear"
+msgstr "साफ़"
+
 msgid "Clear roads"
 msgstr "खुली सड़कें"
 
@@ -988,6 +991,9 @@ msgstr "बही बंद की, और किसी ने मजबूर �
 
 msgid "Closer"
 msgstr "और पास"
+
+msgid "Cloudy"
+msgstr "बादल"
 
 msgid "cold"
 msgstr "रूखा"
@@ -1613,6 +1619,9 @@ msgstr "फ़्लैटलैंड के डाकू परिवार"
 
 msgid "Flatland's bandit guilds"
 msgstr "फ़्लैटलैंड की डाकू गिल्डें"
+
+msgid "Fog"
+msgstr "कोहरा"
 
 msgid "Folded under Hidden Soreno."
 msgstr "हिडन सोरेनो के नीचे मिल गए।"
@@ -2783,11 +2792,17 @@ msgstr "उस पर पहले से आपके {money} बकाया �
 msgid "It plays safer than you would and keeps a fifth of what it earns. It only works while the game is open."
 msgstr "वह आपसे ज़्यादा सँभलकर खेलता है और अपनी कमाई का पाँचवाँ हिस्सा रखता है। वह तभी काम करता है जब खेल खुला हो।"
 
+msgid "It rains here."
+msgstr "यहाँ बारिश हो रही है।"
+
 msgid "It rhymes your name with something you'd rather not repeat. Every tavern on the road knows it."
 msgstr "उसमें आपके नाम का तुक ऐसे शब्द से मिलता है जिसे आप दोहराना नहीं चाहेंगे। सड़क का हर शराबख़ाना उसे जानता है।"
 
 msgid "It seems to be disbanded. Some say otherwise."
 msgstr "लगता है कि वह भंग हो चुकी है। कुछ लोग कुछ और कहते हैं।"
+
+msgid "It snows here."
+msgstr "यहाँ बर्फ़ गिर रही है।"
 
 msgid "It takes months to dig it out again."
 msgstr "उसे फिर से खोदने में महीनों लगते हैं।"
@@ -3370,6 +3385,9 @@ msgstr "ग़ायब"
 msgid "Missing Person"
 msgstr "लापता व्यक्ति"
 
+msgid "Mitsukiven and Feiourm drew the original world map. On top of it, AI was used to change its layers, for the seasons and above all for the transition between them."
+msgstr "दुनिया का मूल नक़्शा Mitsukiven और Feiourm ने बनाया। उसके ऊपर, मौसमों के लिए और सबसे बढ़कर उनके बीच के बदलाव के लिए, AI से उसकी परतें बदली गईं।"
+
 msgid "Mm? Oh, it's you. Lovely. Carry on."
 msgstr "हम्म? अरे, आप हैं। बढ़िया। जारी रखिए।"
 
@@ -3882,6 +3900,9 @@ msgid "{n} year"
 msgid_plural "{n} years"
 msgstr[0] "{n} साल"
 msgstr[1] "{n} साल"
+
+msgid "{n} ºC"
+msgstr "{n}ºC"
 
 msgid "{n}B"
 msgstr "{n}B"
@@ -4441,6 +4462,9 @@ msgstr "दलदलों में धावे। आधा सनबी उ�
 msgid "Raids on your offices, and towns a battalion closed."
 msgstr "आपके दफ़्तरों पर छापे, और बटालियन के बंद किए क़स्बे।"
 
+msgid "Rain"
+msgstr "बारिश"
+
 msgid "Ran away"
 msgstr "भागे हुए"
 
@@ -4999,6 +5023,9 @@ msgstr "छोटा घराना"
 msgid "Small, old and in your way."
 msgstr "छोटा, बूढ़ा और आपके रास्ते में।"
 
+msgid "Snow"
+msgstr "बर्फ़"
+
 msgid "Soft heart"
 msgstr "नरम दिल"
 
@@ -5160,6 +5187,9 @@ msgstr "अपने-आप जमा, रखें"
 
 msgid "Stored with Forway"
 msgstr "फ़ॉरवे के पास जमा"
+
+msgid "Storm"
+msgstr "तूफ़ान"
 
 msgid "Straight from the shell"
 msgstr "सीधे सीप से"
@@ -5740,6 +5770,9 @@ msgstr "दुकान ख़ाली है। यहाँ कोई और 
 msgid "The sign over their door says one name. The book says yours."
 msgstr "दरवाज़े के ऊपर का बोर्ड एक नाम बताता है। बही में आपका नाम है।"
 
+msgid "The sky is clear here."
+msgstr "यहाँ आसमान साफ़ है।"
+
 msgid "The steward chose"
 msgstr "कारिंदे की पसंद"
 
@@ -5833,6 +5866,9 @@ msgstr "इलाक़े के गाँव कारिंदे वाल�
 msgid "The Walking Heart stone, then every road between Forway and Sanbi."
 msgstr "वॉकिंग हार्ट पत्थर, फिर फ़ॉरवे और सनबी के बीच की हर सड़क।"
 
+msgid "The weather comes with the date. It only changes how the towns look, never what people owe."
+msgstr "मौसम तारीख़ के साथ आता है। यह सिर्फ़ क़स्बों का रूप बदलता है, लोगों का क़र्ज़ कभी नहीं।"
+
 msgid "The wells are low"
 msgstr "कुओं में पानी कम है"
 
@@ -5905,8 +5941,17 @@ msgstr "फिर वह आपके लिए अपने इलाक़े 
 msgid "There and back"
 msgstr "आना-जाना"
 
+msgid "There are clouds here, and it stays dry."
+msgstr "यहाँ बादल हैं, पर बारिश नहीं।"
+
+msgid "There is a storm here."
+msgstr "यहाँ तूफ़ान आया है।"
+
 msgid "There is an office of yours in every region, and a clean page with your name on it in every embassy. Everyone owes you something. Nobody has noticed that it's everyone."
 msgstr "हर इलाक़े में आपका एक दफ़्तर है, और हर दूतावास में आपके नाम का एक साफ़ पन्ना। हर कोई आपका कुछ न कुछ क़र्ज़दार है। किसी ने ध्यान नहीं दिया कि सचमुच हर कोई है।"
+
+msgid "There is fog here."
+msgstr "यहाँ कोहरा है।"
 
 msgid "There is less of it than this share of what people need. Only for goods with a steady price."
 msgstr "लोगों की ज़रूरत के इस हिस्से से यह कम है। सिर्फ़ स्थिर दाम वाले माल के लिए।"

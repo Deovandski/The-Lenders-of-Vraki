@@ -987,6 +987,9 @@ msgstr "Clarence"
 msgid "Classy courtesan"
 msgstr "Kỹ nữ sang trọng"
 
+msgid "Clear"
+msgstr "Quang đãng"
+
 msgid "Clear roads"
 msgstr "Đường thông thoáng"
 
@@ -1028,6 +1031,9 @@ msgstr "Đóng sổ, mà chẳng ai ép"
 
 msgid "Closer"
 msgstr "Gần hơn"
+
+msgid "Cloudy"
+msgstr "Nhiều mây"
 
 msgid "Cocona Island"
 msgstr "Cocona Island"
@@ -1690,6 +1696,9 @@ msgstr "Các gia đình cướp Flatland"
 
 msgid "Flatland's bandit guilds"
 msgstr "Các hội cướp của Flatland"
+
+msgid "Fog"
+msgstr "Sương mù"
 
 msgid "Foggy Point"
 msgstr "Foggy Point"
@@ -2880,11 +2889,17 @@ msgstr "Nó đã nợ bạn {money} rồi."
 msgid "It plays safer than you would and keeps a fifth of what it earns. It only works while the game is open."
 msgstr "Quản gia chơi an toàn hơn bạn và giữ một phần năm số kiếm được. Chỉ làm việc khi trò chơi đang mở."
 
+msgid "It rains here."
+msgstr "Ở đây trời đang mưa."
+
 msgid "It rhymes your name with something you'd rather not repeat. Every tavern on the road knows it."
 msgstr "Nó gieo vần tên bạn với một thứ bạn thà không nhắc lại. Quán rượu nào dọc đường cũng thuộc."
 
 msgid "It seems to be disbanded. Some say otherwise."
 msgstr "Có vẻ nó đã giải tán. Có người nói khác."
+
+msgid "It snows here."
+msgstr "Ở đây tuyết đang rơi."
 
 msgid "It takes months to dig it out again."
 msgstr "Phải mất nhiều tháng để đào lại."
@@ -3487,6 +3502,9 @@ msgstr "Thiếu"
 msgid "Missing Person"
 msgstr "Người mất tích"
 
+msgid "Mitsukiven and Feiourm drew the original world map. On top of it, AI was used to change its layers, for the seasons and above all for the transition between them."
+msgstr "Mitsukiven và Feiourm đã vẽ bản đồ thế giới gốc. Trên nền đó, AI được dùng để thay đổi các lớp của bản đồ, cho các mùa và trên hết là cho sự chuyển tiếp giữa các mùa."
+
 msgid "Mm? Oh, it's you. Lovely. Carry on."
 msgstr "Hửm? À, bạn đấy à. Tốt lắm. Cứ tiếp tục đi."
 
@@ -3996,6 +4014,9 @@ msgstr[0] "{n} thị trấn"
 msgid "{n} year"
 msgid_plural "{n} years"
 msgstr[0] "{n} năm"
+
+msgid "{n} ºC"
+msgstr "{n} ºC"
 
 msgid "{n}B"
 msgstr "{n}B"
@@ -4570,6 +4591,9 @@ msgstr "Những cuộc đột kích vào đầm lầy. Nửa Sanbi mời họ u�
 msgid "Raids on your offices, and towns a battalion closed."
 msgstr "Các cuộc khám xét văn phòng của bạn, và những thị trấn bị tiểu đoàn đóng cửa."
 
+msgid "Rain"
+msgstr "Mưa"
+
 msgid "Ran away"
 msgstr "Bỏ trốn"
 
@@ -5143,6 +5167,9 @@ msgstr "Gia tộc nhỏ"
 msgid "Small, old and in your way."
 msgstr "Nhỏ, già và đang chắn đường bạn."
 
+msgid "Snow"
+msgstr "Tuyết"
+
 msgid "Soft heart"
 msgstr "Mềm lòng"
 
@@ -5304,6 +5331,9 @@ msgstr "Tự gửi, giữ lại"
 
 msgid "Stored with Forway"
 msgstr "Gửi ở Forway"
+
+msgid "Storm"
+msgstr "Bão"
 
 msgid "Straight from the shell"
 msgstr "Thẳng từ trong vỏ"
@@ -5896,6 +5926,9 @@ msgstr "Cửa tiệm bỏ trống. Người khác có thể mở ở đây."
 msgid "The sign over their door says one name. The book says yours."
 msgstr "Tấm biển trên cửa ghi một cái tên. Cuốn sổ ghi tên bạn."
 
+msgid "The sky is clear here."
+msgstr "Ở đây trời quang đãng."
+
 msgid "The steward chose"
 msgstr "Quản gia đã chọn"
 
@@ -5989,6 +6022,9 @@ msgstr "Các làng trong vùng theo thành phố gần nhất có quản gia. B�
 msgid "The Walking Heart stone, then every road between Forway and Sanbi."
 msgstr "Viên đá Walking Heart, rồi tới mọi con đường giữa Forway và Sanbi."
 
+msgid "The weather comes with the date. It only changes how the towns look, never what people owe."
+msgstr "Thời tiết đi theo ngày tháng. Nó chỉ thay đổi vẻ ngoài của các thị trấn, không bao giờ thay đổi số nợ của mọi người."
+
 msgid "The wells are low"
 msgstr "Giếng cạn dần"
 
@@ -6061,8 +6097,17 @@ msgstr "Khi đó họ mua bán hàng của vùng mình cho bạn."
 msgid "There and back"
 msgstr "Đi và về"
 
+msgid "There are clouds here, and it stays dry."
+msgstr "Ở đây có mây, nhưng trời vẫn khô ráo."
+
+msgid "There is a storm here."
+msgstr "Ở đây đang có bão."
+
 msgid "There is an office of yours in every region, and a clean page with your name on it in every embassy. Everyone owes you something. Nobody has noticed that it's everyone."
 msgstr "Vùng nào cũng có văn phòng của bạn, và đại sứ quán nào cũng có một trang sạch sẽ mang tên bạn. Ai cũng nợ bạn điều gì đó. Chẳng ai để ý rằng đó là tất cả mọi người."
+
+msgid "There is fog here."
+msgstr "Ở đây có sương mù."
 
 msgid "There is less of it than this share of what people need. Only for goods with a steady price."
 msgstr "Có ít hơn tỷ lệ này so với nhu cầu của mọi người. Chỉ dành cho hàng có giá ổn định."
