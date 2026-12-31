@@ -103,6 +103,10 @@
   "en": "Want a language added?",
   "t": "อยากให้เพิ่มภาษาไหม?"
  },
+ "d36b766919a1": {
+  "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/privacy/\">Privacy policy</a>. <a href=\"/terms/\">Terms of service</a>.",
+  "t": "สร้างขึ้นด้วยความช่วยเหลือของ AI จากผลงานต้นฉบับของผู้เขียน: <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/AI-DISCLOSURE.md\">การเปิดเผยการใช้ AI</a> <a href=\"/privacy/\">นโยบายความเป็นส่วนตัว</a> <a href=\"/terms/\">ข้อกำหนดในการให้บริการ</a>"
+ },
  "d5636c56abfd": {
   "en": "On iPhone or iPad: tap Share, then Add to Home Screen.",
   "t": "บน iPhone หรือ iPad: แตะแชร์ แล้วเพิ่มไปยังหน้าจอโฮม"
@@ -110,10 +114,6 @@
  "e5f79aa13bd5": {
   "en": "Install app",
   "t": "ติดตั้งแอป"
- },
- "e61fca88d4aa": {
-  "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/The-Lenders-of-Vraki/privacy/\">Privacy policy</a>. <a href=\"/The-Lenders-of-Vraki/terms/\">Terms of service</a>.",
-  "t": "สร้างขึ้นด้วยความช่วยเหลือของ AI จากผลงานต้นฉบับของผู้เขียน: <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/AI-DISCLOSURE.md\">การเปิดเผยการใช้ AI</a> <a href=\"/The-Lenders-of-Vraki/privacy/\">นโยบายความเป็นส่วนตัว</a> <a href=\"/The-Lenders-of-Vraki/terms/\">ข้อกำหนดในการให้บริการ</a>"
  },
  "f8c94a3b4b1e": {
   "en": "What it is",

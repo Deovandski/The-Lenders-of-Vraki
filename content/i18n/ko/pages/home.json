@@ -111,10 +111,6 @@
   "en": "The most money, if you chase it. Every extra month you sell makes the debt bigger and the region angrier.",
   "t": "쫓아다닐 각오만 있다면 돈을 가장 많이 법니다. 연장을 한 달 팔 때마다 빚은 커지고 지역은 더 분노합니다."
  },
- "60dd41bffc85": {
-  "en": "Read the whole <a href=\"/The-Lenders-of-Vraki/privacy/\">privacy policy</a> and the <a href=\"/The-Lenders-of-Vraki/terms/\">terms of service</a>.",
-  "t": "<a href=\"/The-Lenders-of-Vraki/privacy/\">개인정보 처리방침</a>과 <a href=\"/The-Lenders-of-Vraki/terms/\">서비스 약관</a> 전문을 읽어 보세요."
- },
  "616b3a6fd860": {
   "en": "Sinoi the Fisherman",
   "t": "Sinoi the Fisherman"
@@ -198,6 +194,10 @@
  "b45b21f3a79a": {
   "en": "Game over",
   "t": "게임 오버"
+ },
+ "bb90eb346b70": {
+  "en": "Read the whole <a href=\"/privacy/\">privacy policy</a> and the <a href=\"/terms/\">terms of service</a>.",
+  "t": "<a href=\"/privacy/\">개인정보 처리방침</a>과 <a href=\"/terms/\">서비스 약관</a> 전문을 읽어 보세요."
  },
  "c37036249be4": {
   "en": "One shop per borrower, on the town's real streets.",

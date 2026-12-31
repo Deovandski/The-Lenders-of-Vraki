@@ -4,7 +4,7 @@ This is the privacy policy of The Lenders of Vraki, the game and its website. Bo
 
 ## The website
 
-The [website](https://deovandski.github.io/The-Lenders-of-Vraki/) has no cookies, no analytics and no ads. Everything on it runs in your browser; nothing you type is sent anywhere. The site is hosted on GitHub Pages, so [GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement) sees your IP address when it sends you the page.
+The [website](https://lenders.husbandoutworld.com/) has no cookies, no analytics and no ads. Everything on it runs in your browser; nothing you type is sent anywhere. The site is hosted on GitHub Pages, so [GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement) sees your IP address when it sends you the page.
 
 The Settings menu (the gear, top right) saves your Language and Text size choices in your browser's local storage, under the key `The-Lenders-of-Vraki-site`, so they are remembered next time. They never leave your device; clearing the site's data removes them.
 

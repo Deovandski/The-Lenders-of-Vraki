@@ -3,10 +3,6 @@
   "en": "Privacy policy · The Lenders of Vraki",
   "t": "Chính sách quyền riêng tư · The Lenders of Vraki"
  },
- "065869c7d25c": {
-  "en": "The <a href=\"https://deovandski.github.io/The-Lenders-of-Vraki/\">website</a> has no cookies, no analytics and no ads. Everything on it runs in your browser; nothing you type is sent anywhere. The site is hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page.",
-  "t": "<a href=\"https://deovandski.github.io/The-Lenders-of-Vraki/\">Trang web</a> không có cookie, không có phân tích và không có quảng cáo. Mọi thứ trên đó chạy trong trình duyệt của bạn; không có gì bạn gõ bị gửi đi đâu cả. Trang được lưu trữ trên GitHub Pages, nên <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> thấy địa chỉ IP của bạn khi gửi trang cho bạn."
- },
  "24d634781853": {
   "en": "<strong>One save:</strong> press Delete next to it under Saves.",
   "t": "<strong>Một bản lưu:</strong> nhấn Xóa bên cạnh nó trong mục Bản lưu."
@@ -46,6 +42,10 @@
  "68609740f73f": {
   "en": "This is the privacy policy of The Lenders of Vraki, the game and its website. Both are made by Deovandski Skibinski Junior (“Deovandski”). <strong>Neither one collects anything about you.</strong> Last changed on December 26, 2026.",
   "t": "Đây là chính sách quyền riêng tư của The Lenders of Vraki, gồm trò chơi và trang web của nó. Cả hai đều do Deovandski Skibinski Junior (“Deovandski”) làm ra. <strong>Cả hai đều không thu thập bất cứ điều gì về bạn.</strong> Thay đổi lần cuối ngày 26 tháng 12 năm 2026."
+ },
+ "7b9613d7acba": {
+  "en": "The <a href=\"https://lenders.husbandoutworld.com/\">website</a> has no cookies, no analytics and no ads. Everything on it runs in your browser; nothing you type is sent anywhere. The site is hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page.",
+  "t": "<a href=\"https://lenders.husbandoutworld.com/\">Trang web</a> không có cookie, không có phân tích và không có quảng cáo. Mọi thứ trên đó chạy trong trình duyệt của bạn; không có gì bạn gõ bị gửi đi đâu cả. Trang được lưu trữ trên GitHub Pages, nên <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> thấy địa chỉ IP của bạn khi gửi trang cho bạn."
  },
  "7ceacdcaab4c": {
   "en": "Privacy policy",

@@ -46,6 +46,18 @@ jobs:
           key: astro-${{ runner.os }}-${{ github.sha }}
           restore-keys: astro-${{ runner.os }}-
 
+      # Where GitHub serves the site: the custom domain under Settings > Pages, or /The-Lenders-of-Vraki/ on github.io
+      # without one. It goes into the build copy only, so the links, the styles and the game are right in both. After
+      # changing the custom domain, run this workflow again.
+      - uses: actions/configure-pages@v6
+        id: address
+      - name: The site's address
+        env:
+          ADDRESS: ${{ steps.address.outputs.origin }}${{ steps.address.outputs.base_path }}
+        run: |
+          node tools/address.ts "$ADDRESS"
+          echo "Building for $(node tools/address.ts)" | tee -a "$GITHUB_STEP_SUMMARY"
+
       - name: Build the site in every language
         env:
           REPO_NAME: ${{ github.event.repository.name }}
@@ -88,8 +100,6 @@ jobs:
           mb=$(du -sm _site | cut -f1)
           echo "Deploying ${mb} MB (GitHub Pages limit: 1024 MB)." | tee -a "$GITHUB_STEP_SUMMARY"
           if [ "$mb" -gt 800 ]; then echo "::warning::The site is ${mb} MB, close to GitHub Pages' 1 GB limit. See 'Building and deploying' in CLAUDE.md."; fi
-
-      - uses: actions/configure-pages@v6
 
       - uses: actions/upload-pages-artifact@v5
         with:
