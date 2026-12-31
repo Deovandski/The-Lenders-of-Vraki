@@ -16,9 +16,11 @@
 //
 // Store layout (content/i18n/<lang>/)
 //   meta.json         the language's name, <html lang>, direction and the banner
-//   glossary.json     how names and recurring terms are written in this language (read by whoever translates)
 //   _shared.json      segments in the header, footer and Settings dialog, and any on 5+ pages
 //   pages/<page>.json everything else, one file per page: {"<hash>": {"en": "<English HTML>", "t": "<translation>"}}
+//
+// The rules for translating and how each name is spelled are vraki-atlas's, never kept here (tools/translation-rules.ts);
+// `todo` writes their addresses into the work file.
 //
 // Command line (run `npx astro build` first; `npm run build` does both)
 //   node tools/i18n.ts build                         dist/ -> _site/ with every language
@@ -36,6 +38,7 @@ import http from 'node:http';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseHTML } from 'linkedom';
+import { whereToLook } from './translation-rules.ts';
 
 type Doc = ReturnType<typeof parseHTML>['document'];
 type El = Element;
@@ -378,9 +381,9 @@ function cmdTodo(args: Args): void {
   }
   const work = {
     lang,
-    glossary: `content/i18n/${lang}/glossary.json`,
-    rules: 'Translate "en" into "t". Keep every HTML tag and attribute exactly (only translate visible text and alt/title/aria-label text). ' +
-      'Write names as glossary.json says. Leave "t" empty to skip.',
+    ...whereToLook(lang),
+    how: 'Read "rules" first. Translate "en" into "t". Keep every HTML tag and attribute exactly (only translate visible text and alt/title/aria-label text). ' +
+      'Write names as "glossary" says. Leave "t" empty to skip.',
     items,
   };
   process.stdout.write(JSON.stringify(work, null, 1) + '\n');

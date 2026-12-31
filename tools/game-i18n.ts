@@ -17,11 +17,13 @@
 // - A .po holds only what's translated, sorted by its English, and no notes: a change to the English never touches it.
 // - In a work file, "t" is the translation, or a list with one form for each plural form of the language.
 // - {name} is filled in by the game. A translation may put it anywhere, but has to have it.
-// - Names HusbandOutWorld's glossary already spells never show up here (game/world/names.json). For the others, write a
-//   coined name as the glossary's rule says, and add it to that glossary: it wins as soon as it has the name.
+// - The rules for translating and how each name is spelled are vraki-atlas's (tools/translation-rules.ts), and `todo` writes
+//   their addresses into the work file. A place its glossary spells never shows up here (game/world/names.json). Write any
+//   other as those rules say, and add it to that glossary: it wins as soon as it has the name.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { whereToLook } from './translation-rules.ts';
 
 interface Text { en: string; many?: string; notes: string[]; from: string[]; name: boolean }
 interface Language { id: string; name: string; locale: string; plural: string; font: string; done: number }
@@ -104,7 +106,7 @@ function collect(): Map<string, Text> {
   scripts(add);
   // vraki-atlas may not have its rules for adventurers yet.
   for (const [file, fields] of Object.entries(FIELDS)) if (file !== 'game/world/adventurers.json' || fs.existsSync(path.join(ROOT, file))) data(json(file), file, fields, add);
-  for (const name of (json('game/world/names.json') as { all: string[] }).all) add(name, 'game/world/names.json', "a name from the World Lore: write it as HusbandOutWorld's glossary would", undefined, true);
+  for (const name of (json('game/world/names.json') as { all: string[] }).all) add(name, 'game/world/names.json', "a name from the World Lore: write it as the rules say", undefined, true);
   return texts;
 }
 
@@ -241,7 +243,7 @@ function todo(texts: Map<string, Text>): void {
     if (items.length && n > most) break;
     items.push({ en: t.en, ...(t.many === undefined ? {} : { many: t.many }), note: [...t.notes, `(${t.from.join(', ')})`].join(' '), t: t.many === undefined ? '' : Array.from({ length: forms(l) }, () => '') });
   }
-  console.log(JSON.stringify({ lang: l.id, plural: l.plural, items }, null, 1));
+  console.log(JSON.stringify({ lang: l.id, plural: l.plural, ...whereToLook(l.id), items }, null, 1));
 }
 
 function apply(texts: Map<string, Text>, file: string): void {

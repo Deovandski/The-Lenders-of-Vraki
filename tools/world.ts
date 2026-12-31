@@ -3,7 +3,7 @@
 //
 //   node tools/world.ts                             the newest commits on GitHub
 //   node tools/world.ts --lore ../HusbandOutWorld   a clone on this computer, as it is right now
-//   node tools/world.ts --atlas ../vraki-atlas      the same for the map's data, the faction history and the people
+//   node tools/world.ts --atlas ../vraki-atlas      the same for the map's data, the faction history, the people and the names
 //
 // This repository never keeps a second copy of the map, the zones or the city layouts (CLAUDE.md, "The white paper"),
 // so a border, a town or a layout that Deovandski changes is in the game at its next build:
@@ -29,7 +29,7 @@
 //                  content/seasons/, unchanged. Without them the map stays in summer
 //   weather/       the weather of every day and the light way to show it, from vraki-atlas's weather/, unchanged. Without
 //                  light.json there, the game has no weather
-//   names.json     how each language spells the names the game shows, from HusbandOutWorld's glossaries
+//   names.json     how each language spells the names the game shows, from vraki-atlas's translations/
 //   index.json     which commits all of it came from
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
@@ -38,6 +38,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { gunzipSync } from 'node:zlib';
 import sharp from 'sharp';
+import { speller, type Glossary, type Rules } from './translation-rules.ts';
 import { townPicture, WANTED, type Layout, type TownPicture } from './town-views.ts';
 
 type Point = [number, number];
@@ -113,8 +114,8 @@ function paintZones(zones: Zone[], width: number, height: number): Buffer {
   return out;
 }
 
-const lore = source(LORE, value('--lore'), ['/content/city-views/layouts/', '/content/seasons/', ...WANTED, '/content/i18n/*/glossary.json']);
-const atlas = source(ATLAS, value('--atlas'), ['/world/world-map.json', '/world/zones.json', '/world/calendar.json', '/world/travel.json', '/drafts/factions.json', '/people/made/', '/people/adventurers.json', '/shops/shops.json', '/trade/trade.json', '/people/faces.vpfc.gz', '/people/faces-check.json', '/people/faces-check-citizens.json', '/weather/']);
+const lore = source(LORE, value('--lore'), ['/content/city-views/layouts/', '/content/seasons/', ...WANTED]);
+const atlas = source(ATLAS, value('--atlas'), ['/world/world-map.json', '/world/zones.json', '/world/calendar.json', '/world/travel.json', '/drafts/factions.json', '/people/made/', '/people/adventurers.json', '/shops/shops.json', '/trade/trade.json', '/people/faces.vpfc.gz', '/people/faces-check.json', '/people/faces-check-citizens.json', '/weather/', '/translations/rules.json', '/translations/glossary/']);
 const mapFile = atlas.read('world/world-map.json'), zonesFile = atlas.read('world/zones.json');
 const map = JSON.parse(mapFile.toString('utf8')) as { size: Point; scale: { km_per_px: number }; pictures: { plain: string }; places: Place[]; circles: { id: number; x: number; y: number }[]; danger: { places: Record<string, Levels>; circles: Record<string, Levels> }; routes: { from: string; to: string; ids: number[] }[]; economy: { id: string; name: string; color: string }[] };
 const zones = (JSON.parse(zonesFile.toString('utf8')) as { zones: Zone[] }).zones;
@@ -304,20 +305,19 @@ for (const { id } of towns) if (!views[id]) console.warn(`::warning::${id} has n
 fs.writeFileSync(path.join(OUT, 'world.json'), JSON.stringify({ ...world, views }));
 fs.copyFileSync(path.join(ROOT, 'data', 'backers.json'), path.join(OUT, 'backers.json'));
 
-// How each language spells those names (HusbandOutWorld's glossaries). A name that isn't in one yet can be translated with
-// the game's own words (tools/game-i18n.ts), and the glossary wins as soon as it has it.
+// How each language spells those names (vraki-atlas's translations/). A name that isn't in a glossary yet can be translated
+// with the game's own words (tools/game-i18n.ts), and the glossary wins as soon as it has it.
 const { languages } = JSON.parse(fs.readFileSync(path.join(ROOT, 'game', 'data', 'languages.json'), 'utf8')) as { languages: { id: string }[] };
 const { backers } = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'backers.json'), 'utf8')) as { backers: { name: string; ruling: string }[] };
 const shown = [...new Set([
   'Forway', ...towns.map((t) => t.name), ...map.economy.flatMap((r) => [r.name, r.name.replace(/ Region$/, '')]), ...calendar.months.map((m) => m.name),
   ...factions.factions.filter((f) => kept.has(f.id)).map((f) => f.name), ...backers.filter((b) => b.ruling === 'approved').map((b) => b.name), ...goods,
 ])].sort();
-const names: Record<string, Record<string, string>> = {};
+const names: Record<string, Record<string, string>> = {}, townNames = new Set(towns.map((t) => t.name));
+const rules = JSON.parse(atlas.read('translations/rules.json').toString('utf8')) as Rules;
 for (const { id } of languages.filter((l) => l.id !== 'en')) {
-  const g = JSON.parse(lore.read(`content/i18n/${id}/glossary.json`).toString('utf8')) as Record<'names' | 'landmarks' | 'terms', Record<string, string> | undefined>;
-  const all = { ...g.terms, ...g.landmarks, ...g.names };
-  // Some have a note behind them: "PPs (Latin letters in every language, …)".
-  names[id] = Object.fromEntries(shown.filter((n) => all[n]).map((n) => [n, n.includes('(') ? all[n] : all[n].replace(/ \(.*\)$/, '')]));
+  const spell = speller(rules, id, JSON.parse(atlas.read(`translations/glossary/${id}.json`).toString('utf8')) as Glossary);
+  names[id] = Object.fromEntries(shown.flatMap((n) => { const t = spell(n, townNames.has(n)); return t ? [[n, t]] : []; }));
 }
 fs.writeFileSync(path.join(OUT, 'names.json'), JSON.stringify({ all: shown, ...names }));
 fs.writeFileSync(path.join(OUT, 'index.json'), `${JSON.stringify({ lore: lore.commit, atlas: atlas.commit }, null, 1)}\n`);

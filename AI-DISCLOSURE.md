@@ -33,8 +33,8 @@ Modeled on the questions in IBM's [AI Attribution Toolkit](https://www.research.
 | [assets/](assets) | The template's README banner, supplied by Deovandski (not used here yet). | Converted from PNG to JPEG by the AI (same size, metadata removed); the picture is unchanged. |
 | [public/icons/](public/icons) | Rendered from `public/icon.svg`, a copy of the game's icon. | The icon is drawn in code by the AI, and stands in until Deovandski decides on the art. |
 | [public/link-preview.jpg](public/link-preview.jpg) | The website's night town and title, from [tools/hero_art.py](tools/hero_art.py). | Drawn in code by the AI. |
-| [game/i18n](game/i18n) | The game's English. Place names are spelled as in HusbandOutWorld's glossaries. | **Translated by the AI**, text by text. |
-| [content/i18n](content/i18n) | The website's English. | **Translated by the AI**, segment by segment. Name spellings in each `glossary.json` follow the author's rule (by sound, never translated) and match HusbandOutWorld's. |
+| [game/i18n](game/i18n) | The game's English. Place names are spelled as in Vraki Atlas's glossaries. | **Translated by the AI**, text by text. |
+| [content/i18n](content/i18n) | The website's English. | **Translated by the AI**, segment by segment. The rules and the spelling of names are [Vraki Atlas's](https://atlas.husbandoutworld.com/translations/), shared by all of Deovandski's #HusbandOutWorld projects. |
 | [.github/](.github) | The workflows of Deovandski's other repositories. | Written by the AI. |
 | [README.md](README.md), [CLAUDE.md](CLAUDE.md), [docs/](docs), [PRIVACY.md](PRIVACY.md), [TERMS.md](TERMS.md), [SECURITY.md](SECURITY.md), this page | Patterns from Deovandski's other repositories. | Written by the AI, from [Deovandski-repo-template](https://github.com/Deovandski/Deovandski-repo-template). |
 
