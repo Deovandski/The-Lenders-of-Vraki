@@ -25,6 +25,10 @@ const FLIGHT := 0.55
 ## and in a town, where there's most to look past.
 const SHADOW := Vector2(0.4, 0.55)
 const REACH := 30.0
+## Room around the office and the shops when a town is gone into: for the signs
+## over the roofs, and a little at the other sides.
+const ROOM_ABOVE := 30.0
+const ROOM := 6.0
 
 var overlay := "none"
 var chosen := ""
@@ -164,12 +168,57 @@ func pin(t: Dictionary) -> Vector2:
 	return _towns.spot(t.id, 0) if _open(t.id) else Vector2(t.x, t.y)
 
 
+## How to look at a town from inside: it fills the view, and the house's office
+## and shops there are all in sight. Where they don't fit, the shops are, and
+## where those don't either, as many as a thumb can still tell apart. {at, k}.
+func _framing(town: String) -> Dictionary:
+	if not _towns.has(town):
+		return {"at": _town_at(town, NEAREST_ZOOM), "k": NEAREST_ZOOM}
+	var k := maxf(_towns.filling(town, size), _towns.least(town))
+	var middle := _town_at(town, k)
+	var room := size - Vector2(ROOM * 2.0, ROOM_ABOVE + ROOM)
+	var stands := _stands(town)
+	# As near to the middle of the town as leaves them in sight.
+	for which: Array in stands:
+		var all := _towns.ground(town, which)
+		var fits := minf(k, minf(room.x / all.size.x, room.y / all.size.y))
+		if fits < _towns.least(town):
+			continue
+		var from := all.end + (Vector2(ROOM, ROOM) - size / 2.0) / fits
+		var to := all.position + (size / 2.0 - Vector2(ROOM, ROOM_ABOVE)) / fits
+		return {"at": middle.clamp(from, to.max(from)), "k": fits}
+	if stands.is_empty():
+		return {"at": middle, "k": k}
+	var close := maxf(_towns.least(town), _towns.nearest(town) * TownLayer.DOT_INSIDE / TownLayer.DOT)
+	return {"at": middle, "k": minf(k, close)}
+
+
+## What should be in sight in a town: the office with the shops that are open,
+## or else those shops. Nothing where the house has no office.
+func _stands(town: String) -> Array:
+	if not Game.g.towns.has(town):
+		return []
+	var shops := range(1, mini((Game.g.towns[town].shops as Array).size(), (_towns._views[town].spots as Array).size() - 1) + 1)
+	return [[0] + shops, shops] if not shops.is_empty() else [[0]]
+
+
 ## Glides into a town until it fills the view.
 func fly_to(town: String) -> void:
 	if _open(town) and _towns.area(town).has_point(_at) and _flight.is_empty():
 		return
-	var k := _towns.filling(town, size) if _towns.has(town) else NEAREST_ZOOM
-	fly(_town_at(town, k), k)
+	var to := _framing(town)
+	fly(to.at, to.k)
+
+
+## The map got shorter over a town: what the house has there comes back into
+## sight.
+func settle(town: String) -> void:
+	if not _open(town) or not _towns.area(town).has_point(_at) or not _flight.is_empty() or not Game.g.towns.has(town):
+		return
+	var seen := Rect2(to_world(Vector2(ROOM, ROOM_ABOVE)), (size - Vector2(ROOM * 2.0, ROOM_ABOVE + ROOM)) / _k)
+	if not seen.grow(1.0 / _k).encloses(_towns.ground(town, _stands(town)[0])):
+		var to := _framing(town)
+		fly(to.at, to.k)
 
 
 ## The same, at once.
@@ -223,7 +272,7 @@ func step(closer: bool) -> void:
 	var near := _nearest_town(from.at, size.length() * 0.35 / float(from.k))
 	if near == "" or k < TownLayer.SHOWS.city.y:
 		fly(from.at, minf(k, maxf(NEAREST_ZOOM, float(from.k))))
-	elif _towns.wide(near, k) > TownLayer.OPENS.y * 0.8 and float(from.k) < _towns.filling(near, size) * 0.95:
+	elif _towns.wide(near, k) > TownLayer.OPENS.y * 0.8 and float(from.k) < float(_framing(near).k) * 0.95:
 		fly_to(near)
 	else:
 		k = minf(k, _towns.nearest(near))

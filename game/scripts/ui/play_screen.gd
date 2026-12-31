@@ -67,10 +67,11 @@ func _ready() -> void:
 	var home: String = Game.g.towns.keys()[0]
 	_pages.town.show_town(home)
 	show_tab("town" if _wide else "map")
+	# With the guide's card there, if it's wanted: it takes some of the map's room.
+	refresh()
 	_fit()
 	# A house starts in its first town. The world is what's around it.
 	map.enter(home)
-	refresh()
 	if House.waiting(Game.g):
 		show_waiting()
 
@@ -197,7 +198,9 @@ func _make_tabs() -> void:
 	for id: String in TABS:
 		var b := Ui.button("", func() -> void:
 			Sound.play("page")
-			show_tab(id), Ui.NIGHT)
+			show_tab(id)
+			if id == "town" and not _wide:
+				map.settle(_pages.town.town), Ui.NIGHT)
 		b.size_flags_vertical = SIZE_EXPAND_FILL
 		b.tooltip_text = tab_name(id)
 		_tabs.add_child(b)
@@ -474,6 +477,8 @@ func show_town(id: String) -> void:
 	show_tab("town")
 	if Game.g.towns.has(id):
 		map.fly_to(id)
+		if not _wide:
+			map.settle(id)
 	else:
 		map.go_to(id)
 
