@@ -3,10 +3,6 @@
   "en": "Privacy policy · The Lenders of Vraki",
   "t": "سياسة الخصوصية · The Lenders of Vraki"
  },
- "065869c7d25c": {
-  "en": "The <a href=\"https://deovandski.github.io/The-Lenders-of-Vraki/\">website</a> has no cookies, no analytics and no ads. Everything on it runs in your browser; nothing you type is sent anywhere. The site is hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page.",
-  "t": "لا يستخدم <a href=\"https://deovandski.github.io/The-Lenders-of-Vraki/\">الموقع</a> ملفات تعريف الارتباط ولا أدوات تحليل ولا إعلانات. كل ما فيه يعمل داخل متصفحك، ولا يُرسل أي شيء تكتبه إلى أي مكان. الموقع مستضاف على GitHub Pages، لذا يرى <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> عنوان IP الخاص بك عندما يرسل إليك الصفحة."
- },
  "24d634781853": {
   "en": "<strong>One save:</strong> press Delete next to it under Saves.",
   "t": "<strong>حفظ واحد:</strong> اضغط «حذف» بجانبه في قسم «الحفظ»."
@@ -46,6 +42,10 @@
  "68609740f73f": {
   "en": "This is the privacy policy of The Lenders of Vraki, the game and its website. Both are made by Deovandski Skibinski Junior (“Deovandski”). <strong>Neither one collects anything about you.</strong> Last changed on December 26, 2026.",
   "t": "هذه سياسة الخصوصية الخاصة بـ The Lenders of Vraki، اللعبة وموقعها. كلاهما من صنع Deovandski Skibinski Junior («Deovandski»). <strong>لا يجمع أيٌّ منهما أي شيء عنك.</strong> آخر تغيير: 26 ديسمبر 2026."
+ },
+ "7b9613d7acba": {
+  "en": "The <a href=\"https://lenders.husbandoutworld.com/\">website</a> has no cookies, no analytics and no ads. Everything on it runs in your browser; nothing you type is sent anywhere. The site is hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page.",
+  "t": "لا يستخدم <a href=\"https://lenders.husbandoutworld.com/\">الموقع</a> ملفات تعريف الارتباط ولا أدوات تحليل ولا إعلانات. كل ما فيه يعمل داخل متصفحك، ولا يُرسل أي شيء تكتبه إلى أي مكان. الموقع مستضاف على GitHub Pages، لذا يرى <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> عنوان IP الخاص بك عندما يرسل إليك الصفحة."
  },
  "7ceacdcaab4c": {
   "en": "Privacy policy",

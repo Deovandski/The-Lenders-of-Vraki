@@ -18,10 +18,10 @@ export const THEME_COLOR = '#16121c';
  *  src/scripts/settings.ts both read it. */
 export const STORAGE_KEY = 'The-Lenders-of-Vraki-site';
 
-/** The base path without a trailing slash: "/The-Lenders-of-Vraki", or "" at a domain root. */
+/** The base path without a trailing slash: "" at a domain root, or "/<repo>" on github.io. */
 export const BASE = (config.base || '').replace(/\/$/, '');
 
-/** A link inside the site: url('debug/') -> "/The-Lenders-of-Vraki/debug/". tools/i18n.ts moves these into each language. */
+/** A link inside the site: url('debug/') -> "/debug/", after the base path if there is one. tools/i18n.ts moves these into each language. */
 export function url(path = ''): string {
   return `${BASE}/${path.replace(/^\//, '')}`;
 }

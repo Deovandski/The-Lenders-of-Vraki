@@ -32,7 +32,7 @@ A store such as Google Play has terms of its own, and they apply too.
 
 ## Privacy
 
-The game collects nothing about you. The [privacy policy](https://deovandski.github.io/The-Lenders-of-Vraki/privacy/) says what stays on your device.
+The game collects nothing about you. The [privacy policy](https://lenders.husbandoutworld.com/privacy/) says what stays on your device.
 
 ## Changes and translations
 

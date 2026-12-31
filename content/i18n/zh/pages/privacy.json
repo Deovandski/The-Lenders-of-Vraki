@@ -3,10 +3,6 @@
   "en": "Privacy policy · The Lenders of Vraki",
   "t": "隐私政策 · The Lenders of Vraki"
  },
- "065869c7d25c": {
-  "en": "The <a href=\"https://deovandski.github.io/The-Lenders-of-Vraki/\">website</a> has no cookies, no analytics and no ads. Everything on it runs in your browser; nothing you type is sent anywhere. The site is hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page.",
-  "t": "<a href=\"https://deovandski.github.io/The-Lenders-of-Vraki/\">网站</a>没有 Cookie、没有统计分析，也没有广告。上面的一切都在你的浏览器里运行；你输入的任何内容都不会发送到任何地方。网站托管在 GitHub Pages 上，因此 <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> 在向你发送页面时会看到你的 IP 地址。"
- },
  "24d634781853": {
   "en": "<strong>One save:</strong> press Delete next to it under Saves.",
   "t": "<strong>单个存档：</strong>在“存档”里按它旁边的“删除”。"
@@ -46,6 +42,10 @@
  "68609740f73f": {
   "en": "This is the privacy policy of The Lenders of Vraki, the game and its website. Both are made by Deovandski Skibinski Junior (“Deovandski”). <strong>Neither one collects anything about you.</strong> Last changed on December 26, 2026.",
   "t": "这是 The Lenders of Vraki（游戏及其网站）的隐私政策。两者都由 Deovandski Skibinski Junior（“Deovandski”）制作。<strong>两者都不收集任何关于你的信息。</strong>最后更改于 2026 年 12 月 26 日。"
+ },
+ "7b9613d7acba": {
+  "en": "The <a href=\"https://lenders.husbandoutworld.com/\">website</a> has no cookies, no analytics and no ads. Everything on it runs in your browser; nothing you type is sent anywhere. The site is hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page.",
+  "t": "<a href=\"https://lenders.husbandoutworld.com/\">网站</a>没有 Cookie、没有统计分析，也没有广告。上面的一切都在你的浏览器里运行；你输入的任何内容都不会发送到任何地方。网站托管在 GitHub Pages 上，因此 <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> 在向你发送页面时会看到你的 IP 地址。"
  },
  "7ceacdcaab4c": {
   "en": "Privacy policy",

@@ -103,6 +103,10 @@
   "en": "Want a language added?",
   "t": "추가하고 싶은 언어가 있나요?"
  },
+ "d36b766919a1": {
+  "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/privacy/\">Privacy policy</a>. <a href=\"/terms/\">Terms of service</a>.",
+  "t": "작가의 원작을 바탕으로 AI의 도움을 받아 만들었습니다: <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/AI-DISCLOSURE.md\">AI 공개</a>. <a href=\"/privacy/\">개인정보 처리방침</a>. <a href=\"/terms/\">서비스 약관</a>."
+ },
  "d5636c56abfd": {
   "en": "On iPhone or iPad: tap Share, then Add to Home Screen.",
   "t": "iPhone이나 iPad에서는: 공유를 누른 뒤 홈 화면에 추가."
@@ -110,10 +114,6 @@
  "e5f79aa13bd5": {
   "en": "Install app",
   "t": "앱 설치"
- },
- "e61fca88d4aa": {
-  "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/The-Lenders-of-Vraki/privacy/\">Privacy policy</a>. <a href=\"/The-Lenders-of-Vraki/terms/\">Terms of service</a>.",
-  "t": "작가의 원작을 바탕으로 AI의 도움을 받아 만들었습니다: <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/AI-DISCLOSURE.md\">AI 공개</a>. <a href=\"/The-Lenders-of-Vraki/privacy/\">개인정보 처리방침</a>. <a href=\"/The-Lenders-of-Vraki/terms/\">서비스 약관</a>."
  },
  "f8c94a3b4b1e": {
   "en": "What it is",

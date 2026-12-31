@@ -7,6 +7,10 @@
   "en": "Your rights stay yours",
   "t": "आपके अधिकार आपके ही रहते हैं"
  },
+ "2be35d51fbf7": {
+  "en": "The game collects nothing about you. The <a href=\"https://lenders.husbandoutworld.com/privacy/\">privacy policy</a> says what stays on your device.",
+  "t": "गेम आपके बारे में कुछ भी इकट्ठा नहीं करता। आपके डिवाइस पर क्या रहता है, यह <a href=\"https://lenders.husbandoutworld.com/privacy/\">निजता नीति</a> बताती है।"
+ },
  "3a2370285fb1": {
   "en": "If you got it from a store",
   "t": "अगर आपने इसे किसी स्टोर से लिया है"
@@ -62,10 +66,6 @@
  "db31da578aa1": {
   "en": "Play it as much as you like. The code is open source, and the <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/LICENSE\">MIT license</a> says what you may do with it. That license doesn’t cover the #HusbandOutWorld series, its world, its lore, its artwork or its names. Those keep their own terms, which are at the end of the same page.",
   "t": "जितना चाहें खेलें। कोड ओपन सोर्स है, और <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/blob/main/LICENSE\">MIT लाइसेंस</a> बताता है कि आप उसके साथ क्या कर सकते हैं। वह लाइसेंस #HusbandOutWorld सीरीज़, उसकी दुनिया, उसकी कथा-पृष्ठभूमि, उसकी कलाकृतियों या उसके नामों पर लागू नहीं होता। उनकी अपनी शर्तें हैं, जो उसी पेज के अंत में हैं।"
- },
- "de2a5dad3fc5": {
-  "en": "The game collects nothing about you. The <a href=\"https://deovandski.github.io/The-Lenders-of-Vraki/privacy/\">privacy policy</a> says what stays on your device.",
-  "t": "गेम आपके बारे में कुछ भी इकट्ठा नहीं करता। आपके डिवाइस पर क्या रहता है, यह <a href=\"https://deovandski.github.io/The-Lenders-of-Vraki/privacy/\">निजता नीति</a> बताती है।"
  },
  "f6cc21ec1f6b": {
   "en": "Your saves are on your device and nowhere else. If you lose the device or clear its data, nobody can bring them back. “Move a save to another device”, under Saves, gives you a copy to keep.",

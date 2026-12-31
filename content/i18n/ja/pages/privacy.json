@@ -3,10 +3,6 @@
   "en": "Privacy policy · The Lenders of Vraki",
   "t": "プライバシーポリシー · The Lenders of Vraki"
  },
- "065869c7d25c": {
-  "en": "The <a href=\"https://deovandski.github.io/The-Lenders-of-Vraki/\">website</a> has no cookies, no analytics and no ads. Everything on it runs in your browser; nothing you type is sent anywhere. The site is hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page.",
-  "t": "この<a href=\"https://deovandski.github.io/The-Lenders-of-Vraki/\">ウェブサイト</a>には Cookie も解析もなく、広告もありません。すべてあなたのブラウザの中で動き、入力した内容がどこかへ送信されることはありません。GitHub Pages でホストしているため、ページを送るときに <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> があなたの IP アドレスを知ることになります。"
- },
  "24d634781853": {
   "en": "<strong>One save:</strong> press Delete next to it under Saves.",
   "t": "<strong>セーブを1つだけ：</strong>「セーブ」で、そのセーブの横の「削除」を押します。"
@@ -46,6 +42,10 @@
  "68609740f73f": {
   "en": "This is the privacy policy of The Lenders of Vraki, the game and its website. Both are made by Deovandski Skibinski Junior (“Deovandski”). <strong>Neither one collects anything about you.</strong> Last changed on December 26, 2026.",
   "t": "これは The Lenders of Vraki のゲームとウェブサイトのプライバシーポリシーです。どちらも Deovandski Skibinski Junior（以下「Deovandski」）が制作しています。<strong>どちらも、あなたに関する情報を一切収集しません。</strong>最終変更日：2026年12月26日。"
+ },
+ "7b9613d7acba": {
+  "en": "The <a href=\"https://lenders.husbandoutworld.com/\">website</a> has no cookies, no analytics and no ads. Everything on it runs in your browser; nothing you type is sent anywhere. The site is hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page.",
+  "t": "この<a href=\"https://lenders.husbandoutworld.com/\">ウェブサイト</a>には Cookie も解析もなく、広告もありません。すべてあなたのブラウザの中で動き、入力した内容がどこかへ送信されることはありません。GitHub Pages でホストしているため、ページを送るときに <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> があなたの IP アドレスを知ることになります。"
  },
  "7ceacdcaab4c": {
   "en": "Privacy policy",
