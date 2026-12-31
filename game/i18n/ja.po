@@ -218,6 +218,9 @@ msgstr "クルロでの襲撃がしくじり、サンビは酒をおごるのを
 msgid "A rival bought a verdict against you. Two shops are theirs now, and they've closed them."
 msgstr "商売敵があなたに不利な判決を買った。店が2軒そいつのものになり、もう閉められている。"
 
+msgid "A rival takes no part of what you earn. {n} days after the day it's due they come by. If there isn't enough, they leave with what there is and with borrowers of yours, for a year, and they remember it."
+msgstr "商売敵は稼ぎから何も取らない。期日の{n}日後にやって来る。金が足りなければ、あるだけ持っていき、借り手も一年のあいだ連れていく。そしてそれを忘れない。"
+
 msgid "A rounding error"
 msgstr "端数の間違い"
 
@@ -389,6 +392,9 @@ msgstr "わかった"
 msgid "All the quests"
 msgstr "すべての課題"
 
+msgid "All you will ever pay back for this loan, however long it takes."
+msgstr "どれだけ長引いても、この借入で返す額はこれが上限。"
+
 msgid "Almost 80 years on the road and never revived once. Forway raised its revival fees that year."
 msgstr "ほぼ80年旅をして、蘇生は一度もなし。その年、フォーウェイは蘇生の料金を上げた。"
 
@@ -549,6 +555,9 @@ msgstr "最大の広がり。フォーウェイは罰金を科し、彼らは魚
 msgid "At its worst, with adventurers after its head."
 msgstr "最悪の時期。冒険者に首を狙われている。"
 
+msgid "At most"
+msgstr "最大で"
+
 msgid "At the gathering, every year"
 msgstr "会合で、毎年"
 
@@ -569,6 +578,9 @@ msgstr "戻る"
 
 msgid "Back among the living. They rest, and then take the next quest to pay you."
 msgstr "生者の世界に帰ってきた。ひと休みしたら、次の依頼を受けてあなたに返す。"
+
+msgid "Back in 30 days"
+msgstr "30日後に返済"
 
 msgid "Back the clerks"
 msgstr "事務員の肩を持つ"
@@ -711,14 +723,26 @@ msgstr "遺体発見"
 msgid "Book"
 msgstr "帳簿"
 
+msgid "Borrow"
+msgstr "借りる"
+
 msgid "Borrow from Forway"
 msgstr "フォーウェイから借りる"
+
+msgid "Borrow from them"
+msgstr "この相手から借りる"
+
+msgid "Borrow money"
+msgstr "金を借りる"
 
 msgid "Borrow {money} from Forway to pay Forway"
 msgstr "フォーウェイに払うため、フォーウェイから{money}借りる"
 
 msgid "Borrowed from Forway"
 msgstr "フォーウェイの金"
+
+msgid "Borrowed from rivals"
+msgstr "商売敵から借入"
 
 msgid "Borrowed from six lenders for one quest and never came back. All six still have the contract."
 msgstr "一つの依頼のために六人の金貸しから借り、二度と戻らなかった。六人とも、まだ契約書を持っている。"
@@ -878,6 +902,9 @@ msgstr "年ごと"
 
 msgid "by you"
 msgstr "手動"
+
+msgid "Called in"
+msgstr "取り立て"
 
 msgid "Calm down"
 msgstr "しずめる"
@@ -1643,6 +1670,12 @@ msgstr "フラットランドの盗賊一族"
 msgid "Flatland's bandit guilds"
 msgstr "フラットランドの盗賊ギルド"
 
+msgid "Focus shadow on the map: off"
+msgstr "地図の強調用の影：オフ"
+
+msgid "Focus shadow on the map: on"
+msgstr "地図の強調用の影：オン"
+
 msgid "Fog"
 msgstr "霧"
 
@@ -1822,6 +1855,9 @@ msgstr "フォーウェイは押しつけるのをやめ、代わりに金を払
 
 msgid "Forway takes it out of what you store with it. What's missing after that is called in, and any of it that's left after the next council finishes the house for good."
 msgstr "フォーウェイが預けた金から取る。足りない分は取り立てられ、次の評議会のあとに少しでも残っていれば、家は完全に終わる。"
+
+msgid "Forway takes its part of what you earn until it's paid, and never asks for more than {n} times the loan. A council calls it in once it's a year old: then Forway takes nine tenths, and what's left after one more council ends the house."
+msgstr "フォーウェイは返し終えるまで稼ぎの一部を取るが、合わせて借りた額の{n}倍を超えて求めることはない。一年たつと評議会で取り立てになる。そうなると十分の九を取られ、さらに次の評議会のあとにも残っていれば、家は終わる。"
 
 msgid "Forway takes nine tenths"
 msgstr "フォーウェイが十分の九を取る"
@@ -2669,6 +2705,9 @@ msgstr "今日が1390年なら、{house}の結末は：{ending}"
 
 msgid "If any of the debt is left after the next council, the house is finished, and it's a final end."
 msgstr "次の評議会のあとに借金が少しでも残っていれば、家は終わる。本当の終わりだ。"
+
+msgid "If the loan isn't paid back at this council, Forway calls it in and takes nine tenths of what you earn."
+msgstr "この評議会までに借入を返さなければ、フォーウェイが取り立てに入り、稼ぎの十分の九を取る。"
 
 msgid "If you sell"
 msgstr "売れば"
@@ -3772,11 +3811,20 @@ msgstr "あなたに怒っている人はどこにもいない。"
 msgid "Nobody is asking now. Adventurers walk into your offices by themselves."
 msgstr "今は誰も頼みに来ていない。冒険者は自分から貸付所に入ってくる。"
 
+msgid "Nobody is left at {rival} to ask for what you borrowed. How sad."
+msgstr "{rival}のところには、あなたの借りを取り立てる者がもう誰もいない。なんとも悲しい話だ。"
+
 msgid "Nobody left to carry the name"
 msgstr "名を継ぐ者なし"
 
 msgid "Nobody lends forever. When they stop by themselves, you get half back of what you paid for your part of the business."
 msgstr "いつまでも貸し続ける者はいない。自分からやめるときは、持ち分に払った額の半分が戻る。"
+
+msgid "Nobody owes the house anything, and there isn't enough for a loan."
+msgstr "誰も家に借りがなく、貸付をするだけの金もない。"
+
+msgid "Nobody owes you anything, and there isn't enough for a loan. Borrow from Forway or a rival, or lend the little that's left."
+msgstr "誰もあなたに借りがなく、貸付をするだけの金もない。フォーウェイか商売敵から借りるか、残ったわずかな金を貸すこと。"
 
 msgid "Nobody talks"
 msgstr "誰もしゃべらない"
@@ -3804,6 +3852,9 @@ msgstr "ふつう"
 
 msgid "Northpoint"
 msgstr "ノースポイント"
+
+msgid "Not enough for a loan"
+msgstr "貸付には金が足りない"
 
 msgid "Not enough money for a loan of {money}"
 msgstr "{money}の貸付には金が足りない"
@@ -3847,11 +3898,17 @@ msgstr "何も起きなかった"
 msgid "Nothing left to fight. The brewers go back to work under the new Alcohol Leader."
 msgstr "もう戦う相手がいない。醸造家たちは新しい酒の長のもとで仕事に戻る。"
 
+msgid "Nothing left to lend"
+msgstr "貸す金が残っていない"
+
 msgid "Nothing personal. It's never personal. That's the point."
 msgstr "個人的な恨みはない。いつだってない。そこが肝心だ。"
 
 msgid "Nothing saved yet. The game saves itself at every council, and you can save as often as you like."
 msgstr "まだ何も保存していない。評議会のたびに自動で保存され、好きなだけ自分でも保存できる。"
+
+msgid "Nothing to lend"
+msgstr "貸す金がない"
 
 msgid "Nothing to pay"
 msgstr "払うものはない"
@@ -4120,6 +4177,9 @@ msgstr "命令する人と、命令が好きな人"
 msgid "One knock, or one shop taken, and they turn on you."
 msgstr "一度でもドアを叩くか店を取り上げれば、敵に回る。"
 
+msgid "One loan from Forway and one from a rival is all you can have at a time."
+msgstr "一度に借りられるのは、フォーウェイからひとつ、商売敵からひとつまで。"
+
 msgid "One nation"
 msgstr "ひとつの国"
 
@@ -4249,6 +4309,9 @@ msgstr "{raids}を超えると、手入れがあるかもしれない。{exile}�
 msgid "Owed to Forway"
 msgstr "フォーウェイへの借り"
 
+msgid "Owed to rivals"
+msgstr "商売敵への借り"
+
 msgid "Owes"
 msgstr "借り"
 
@@ -4278,6 +4341,9 @@ msgstr "返済済み"
 
 msgid "Paid back to Forway"
 msgstr "フォーウェイへ返済"
+
+msgid "Paid back to rivals"
+msgstr "商売敵へ返済"
 
 msgid "Paid for the revivals of strangers with borrowed money, and owed half of Triangle City for it."
 msgstr "借りた金で見知らぬ人々の蘇生代を払い、そのせいでトライアングル・シティの半分に借りを作った。"
@@ -4679,6 +4745,10 @@ msgstr "{rival}が休戦を破った。ただの紙切れだったらしい。"
 msgid "{rival} came by in {town} to talk about the windows. It cost {money}, and the windows are fine."
 msgstr "{rival}が{town}にやって来て、窓の話をした。{money}かかった。窓は無事だ。"
 
+msgid "{rival} came for their money. They took {money}, and a borrower of yours in {town} for a year."
+msgid_plural "{rival} came for their money. They took {money}, and {n} of your borrowers for a year. {town} watched from the windows."
+msgstr[0] "{rival}が金を取り立てに来た。{money}と、借り手{n}人を一年のあいだ持っていった。{town}の人々は窓から見ていた。"
+
 msgid "{rival} closed the book in {town} for the last time. The queue at your door is a little longer."
 msgstr "{rival}が{town}で最後の帳簿を閉じた。あなたの店先の列が少し伸びた。"
 
@@ -4694,6 +4764,9 @@ msgstr "{rival}は終わった。{town}の看板は昼前に下ろされた。"
 
 msgid "{rival} know somebody everywhere. For a year, new offices are cheaper."
 msgstr "{rival}はどこにでも知り合いがいる。一年のあいだ、新しい貸付所が安くなる。"
+
+msgid "{rival} lent you {money}. In thirty days they want {back} back. They shook your hand, and kept hold of it for a while."
+msgstr "{rival}が{money}を貸してくれた。三十日後に{back}を返せという。握手をしたら、しばらく手を放してくれなかった。"
 
 msgid "{rival} lent {other} a hand. Nobody has said what it cost."
 msgstr "{rival}が{other}に手を貸した。いくらかかったのかは、誰も言わない。"
@@ -4721,6 +4794,9 @@ msgstr "{rival}が{region}じゅうであなたの噂を広めた。いくつか
 
 msgid "{rival} told you which page Forway doesn't read. The next bill will be smaller."
 msgstr "{rival}が、フォーウェイの読まないページを教えてくれた。次の請求は減る。"
+
+msgid "{rival} wanted their loan back, and there wasn't enough. They took {money}, and borrowers of yours for what was missing. Those shops are theirs for a year. That settles it: you owe them nothing now. They won't forget it, though."
+msgstr "{rival}が貸した金を返せと言ってきたが、足りなかった。{money}を持っていき、足りない分は借り手で取った。その店は一年のあいだ相手のもの。これで片はついた。もう何の借りもない。ただし、相手は忘れない。"
 
 msgid "{rival} works for you now. The sign in {town} stays, and the money doesn't."
 msgstr "{rival}は、いまやあなたのために働く。{town}の看板は残り、金は残らない。"
@@ -5320,6 +5396,9 @@ msgstr "この家の写しを1390年へ"
 msgid "Take it out"
 msgstr "外す"
 
+msgid "Take it out of Forway"
+msgstr "フォーウェイから引き出す"
+
 msgid "Take it, take it! We'll talk about it later."
 msgstr "いいから、取っときな！話はまた今度だ。"
 
@@ -5536,8 +5615,14 @@ msgstr "取り立て屋は、金はドアの前にあると言う。事務員は
 msgid "The contract with the baron goes bad. Kozaku and two others start robbing the baron's family."
 msgstr "男爵との契約がこじれる。コザクとほか二人が、男爵の一族を襲い始める。"
 
+msgid "The council came, and the loan from Forway wasn't paid back. Forway called it in: {money}."
+msgstr "評議会が来たが、フォーウェイからの借入は返されていなかった。フォーウェイが取り立てる：{money}。"
+
 msgid "The council of {year}"
 msgstr "{year}年の評議会"
+
+msgid "The day they come by for it. If there isn't enough, they take what there is, and borrowers of yours for a year."
+msgstr "取り立てに来る日。金が足りなければ、あるだけ持っていき、借り手も一年のあいだ連れていく。"
 
 msgid "The day this loan has to be paid back."
 msgstr "この貸付を返さなければならない日。"
@@ -5698,11 +5783,8 @@ msgstr "この言語の文字をダウンロードできなかった"
 msgid "The loan"
 msgstr "貸付"
 
-msgid "The loan from Forway has grown past anything it was. Forway called the debt in: {money}."
-msgstr "フォーウェイからの借入が、かつてないほどふくらんだ。フォーウェイが借金を取り立てる：{money}。"
-
-msgid "The loan from Forway has grown past anything it was. You owe {money}. Until it's paid, Forway takes nine tenths of everything you earn. If any of it is still owed after the next council, the house is finished, and it's a final end."
-msgstr "フォーウェイからの借入が、かつてないほどふくらんだ。借りは{money}。返し終えるまで、フォーウェイが稼ぎの十分の九を取る。次の評議会のあとにも残っていれば、家は終わる。やり直しはきかない。"
+msgid "The loan from Forway is more than a year old, and it isn't paid back. You owe {money}. Until it's paid, Forway takes nine tenths of everything you earn. If any of it is still owed after the next council, the house is finished, and it's a final end."
+msgstr "フォーウェイからの借入は一年を過ぎても返されていない。借りは{money}。返し終えるまで、フォーウェイが稼ぎの十分の九を取る。次の評議会のあとにも残っていれば、家は終わる。やり直しはきかない。"
 
 msgid "The most a region can take: shark terms, every extension, and the shop when nobody pays. It lets go before Forway comes."
 msgstr "地域が耐えられるぎりぎりまで。高利貸しの条件、ありったけの延長、だれも払わなければ店。フォーウェイが来る前に手を放す。"
@@ -6043,6 +6125,9 @@ msgstr "人々に必要な量の、この割合より多くある。安定価格
 msgid "There is too little of it. The price stays, and Forway pays this much on top, out of tax money, to whoever brings some."
 msgstr "品が足りない。値段は変わらず、持ってきた者にはフォーウェイが税金からこれだけ上乗せして払う。"
 
+msgid "There isn't enough for a loan, and nobody owes you any. Borrow from Forway or a rival, and lend that."
+msgstr "貸付をする金が足りず、誰もあなたに借りがない。フォーウェイか商売敵から借りて、それを貸そう。"
+
 msgid "There isn't enough of it for everybody, so nobody may put it in their barns today."
 msgstr "全員に行きわたる量がないので、今日は誰も倉に入れられない。"
 
@@ -6091,6 +6176,9 @@ msgstr "先回りしないと、延滞した借り手を買い占められる。
 msgid "They call in favors you can't refuse. From about 1220 they work in the open, so everyone knows whose money you use."
 msgstr "断れない頼みごとを持ちかけてくる。1220年ごろからは表立って動くので、誰の金を使っているか誰もが知っている。"
 
+msgid "They came for it"
+msgstr "取り立てが来た"
+
 msgid "They can't pay for another month."
 msgstr "もうひと月分を払えない。"
 
@@ -6102,6 +6190,9 @@ msgstr "商売敵の盗賊を片づけ、その場で取り立てる。縄張り
 
 msgid "They closed for good. Without you, they would have lasted longer."
 msgstr "永遠に店じまいした。あなたがいなければ、もっと長くもっていた。"
+
+msgid "They come"
+msgstr "取り立てに来る"
 
 msgid "They didn't pay on the day. What they owe keeps growing for a while, and in the end they leave town with it."
 msgstr "期日に払わなかった。借りはしばらくふくらみ続け、しまいには金ごと町を出ていく。"
@@ -6126,6 +6217,9 @@ msgstr "ばれる"
 
 msgid "They found out who sent it."
 msgstr "誰が送ったのか、突き止められた。"
+
+msgid "They had to come for their money."
+msgstr "相手は自分で金を取りに来るはめになった。"
 
 msgid "They have a quest, a map, and no money for rope. They offer you a part of whatever is at the end of it."
 msgstr "依頼があり、地図があり、縄を買う金がない。その先に何があろうと、分け前をくれるという。"
@@ -6379,6 +6473,9 @@ msgstr "トダメ"
 msgid "Today"
 msgstr "今日"
 
+msgid "Today {rival} wants {money} back, and it isn't there. They'll come for it in {days} days."
+msgstr "今日、{rival}が{money}を返せと言ってきたが、金がない。{days}日後に取り立てに来る。"
+
 msgid "Today's price where it's made, against the usual one."
 msgstr "産地での今日の値段を、いつもの値段と比べたもの。"
 
@@ -6586,6 +6683,9 @@ msgstr "{date}まで。"
 msgid "Up before the sun. Less of your money is lost."
 msgstr "日の出より早く起きる。失う金が減る。"
 
+msgid "Use the money for the bill"
+msgstr "請求の金を使う"
+
 msgid "Use the quiet"
 msgstr "この静けさを生かす"
 
@@ -6724,6 +6824,9 @@ msgstr "友人の評"
 msgid "What goods and your clients' grants brought, and what was lost on goods."
 msgstr "品と客の許可がもたらした額と、品で失った額。"
 
+msgid "What if you can't pay it back?"
+msgstr "返せなかったら？"
+
 msgid "What ire does"
 msgstr "怒りの影響"
 
@@ -6813,6 +6916,15 @@ msgstr "トレリデメでの稼ぎは蜂起まで預けられ、そのとき何
 
 msgid "What you have out on loan, in gold, and the five biggest of the other lenders."
 msgstr "金色があなたの貸している額。あとは、ほかの金貸しの上位五人。"
+
+msgid "What you owe"
+msgstr "借りている金"
+
+msgid "What you owe them"
+msgstr "この相手への借り"
+
+msgid "What you owe them on the day. Pay it back sooner, and it's less."
+msgstr "期日に返す額。早く返せば、それだけ少なくなる。"
 
 msgid "What you told Forway made them weaker than they'd have been without you."
 msgstr "あなたがフォーウェイに話したことで、あなたがいない場合より弱くなっている。"
@@ -7081,6 +7193,12 @@ msgstr "手紙に答える"
 msgid "You begin with this many times the usual money."
 msgstr "ふつうの何倍の金で始まるか。"
 
+msgid "You borrowed from another lender. They come for it a few days after the day it's due."
+msgstr "ほかの貸し手から金を借りた。期日の数日後に取り立てに来る。"
+
+msgid "You borrowed from them, and they got it back."
+msgstr "あなたは金を借り、相手はそれを返してもらった。"
+
 msgid "You both lend in the same towns."
 msgstr "お互い同じ町で貸している。"
 
@@ -7146,6 +7264,9 @@ msgstr "留守の間も働いていた家に戻る"
 
 msgid "You cross the desert for free, and rivals pay or stay out."
 msgstr "あなたは砂漠をただで渡れる。商売敵は払うか、入れないかだ。"
+
+msgid "You didn't pay"
+msgstr "返さなかった"
 
 msgid "You do the running. I'll do the resting."
 msgstr "走るのは君。休むのは私。"
@@ -7246,11 +7367,17 @@ msgstr "{who}に暇を出した。{town}には執事がいない。"
 msgid "You never need the market. The house does well without it, and nothing here goes wrong while you don't look."
 msgstr "市場は使わなくてもいい。なくても家はうまくいくし、見ていないあいだに困ったことは何も起きない。"
 
+msgid "You owe"
+msgstr "借りがある"
+
 msgid "You owe Forway"
 msgstr "フォーウェイへの借り"
 
 msgid "You owe Forway for a loan of its own. It grows every day, and takes a share of what you earn until it's paid."
 msgstr "フォーウェイ自身から借りた金がある。毎日ふくらみ、返し終えるまで稼ぎの一部を取っていく。"
+
+msgid "You owe {who}"
+msgstr "{who}への借り"
 
 msgid "You own a part of their business, and they liked the price."
 msgstr "相手の商売の一部を持っていて、相手はその値段に満足している。"
@@ -7258,8 +7385,14 @@ msgstr "相手の商売の一部を持っていて、相手はその値段に満
 msgid "You own all of their business. It pays you every month, buys your late loans at the full price, and does nothing against you."
 msgstr "商売はまるごとあなたのもの。毎月あなたに払い、遅れた貸付を満額で買い取り、あなたには何もしてこない。"
 
+msgid "You paid back"
+msgstr "返した"
+
 msgid "You paid for something they wanted."
 msgstr "この人の望みに、あなたが金を出した。"
+
+msgid "You paid {rival} back: {money}. They counted it twice, and looked almost disappointed."
+msgstr "{rival}に{money}を返した。相手は二度数えて、どこかがっかりしたようだった。"
 
 msgid "You run a guild that lends money. It's the year {year}. Loans run for thirty days, and a day is a second."
 msgstr "あなたは金を貸すギルドを営む。今は{year}年。貸付は三十日で、一日は一秒だ。"

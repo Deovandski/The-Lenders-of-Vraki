@@ -218,6 +218,9 @@ msgstr "การบุกครั้งหนึ่งในครูโรพ
 msgid "A rival bought a verdict against you. Two shops are theirs now, and they've closed them."
 msgstr "คู่แข่งซื้อคำตัดสินเล่นงานคุณ ตอนนี้ร้านสองแห่งเป็นของพวกเขา และพวกเขาปิดมันไปแล้ว"
 
+msgid "A rival takes no part of what you earn. {n} days after the day it's due they come by. If there isn't enough, they leave with what there is and with borrowers of yours, for a year, and they remember it."
+msgstr "คู่แข่งไม่หักอะไรจากสิ่งที่คุณหาได้ {n} วันหลังวันครบกำหนด พวกเขาจะแวะมา ถ้าเงินไม่พอ พวกเขาจะเอาเท่าที่มี และเอาผู้กู้ของคุณไปหนึ่งปี และพวกเขาจะจำไว้"
+
 msgid "A rounding error"
 msgstr "ปัดเศษผิด"
 
@@ -389,6 +392,9 @@ msgstr "โอเค"
 msgid "All the quests"
 msgstr "ภารกิจทั้งหมด"
 
+msgid "All you will ever pay back for this loan, however long it takes."
+msgstr "ทั้งหมดที่คุณจะต้องจ่ายคืนสำหรับเงินกู้ก้อนนี้ ไม่ว่าจะนานแค่ไหน"
+
 msgid "Almost 80 years on the road and never revived once. Forway raised its revival fees that year."
 msgstr "อยู่บนถนนเกือบ 80 ปีโดยไม่เคยถูกชุบชีวิตสักครั้ง ปีนั้นฟอร์เวย์ขึ้นค่าชุบชีวิต"
 
@@ -549,6 +555,9 @@ msgstr "แผ่กว้างที่สุด ฟอร์เวย์ป�
 msgid "At its worst, with adventurers after its head."
 msgstr "ช่วงที่เลวร้ายที่สุด มีนักผจญภัยตามล่าหัว"
 
+msgid "At most"
+msgstr "มากที่สุด"
+
 msgid "At the gathering, every year"
 msgstr "ที่การประชุม ทุกปี"
 
@@ -569,6 +578,9 @@ msgstr "ย้อนกลับ"
 
 msgid "Back among the living. They rest, and then take the next quest to pay you."
 msgstr "กลับมาอยู่กับคนเป็นแล้ว พักก่อน แล้วจะรับภารกิจถัดไปเพื่อจ่ายคืนคุณ"
+
+msgid "Back in 30 days"
+msgstr "คืนใน 30 วัน"
 
 msgid "Back the clerks"
 msgstr "เข้าข้างเสมียน"
@@ -708,14 +720,26 @@ msgstr "พบร่างแล้ว"
 msgid "Book"
 msgstr "สมุด"
 
+msgid "Borrow"
+msgstr "กู้"
+
 msgid "Borrow from Forway"
 msgstr "กู้จากฟอร์เวย์"
+
+msgid "Borrow from them"
+msgstr "กู้จากพวกเขา"
+
+msgid "Borrow money"
+msgstr "กู้เงิน"
 
 msgid "Borrow {money} from Forway to pay Forway"
 msgstr "กู้ {money} จากฟอร์เวย์มาจ่ายฟอร์เวย์"
 
 msgid "Borrowed from Forway"
 msgstr "กู้จากฟอร์เวย์"
+
+msgid "Borrowed from rivals"
+msgstr "กู้จากคู่แข่ง"
 
 msgid "Borrowed from six lenders for one quest and never came back. All six still have the contract."
 msgstr "กู้เงินจากเจ้าหนี้หกคนเพื่อภารกิจเดียวแล้วไม่เคยกลับมา ทั้งหกยังเก็บสัญญาไว้"
@@ -869,6 +893,9 @@ msgstr "รายปี"
 
 msgid "by you"
 msgstr "โดยคุณ"
+
+msgid "Called in"
+msgstr "เรียกคืน"
 
 msgid "Calm down"
 msgstr "ทำให้สงบ"
@@ -1625,6 +1652,12 @@ msgstr "ตระกูลโจรแห่งแฟลตแลนด์"
 msgid "Flatland's bandit guilds"
 msgstr "กิลด์โจรของแฟลตแลนด์"
 
+msgid "Focus shadow on the map: off"
+msgstr "เงาเน้นจุดสนใจบนแผนที่: ปิด"
+
+msgid "Focus shadow on the map: on"
+msgstr "เงาเน้นจุดสนใจบนแผนที่: เปิด"
+
 msgid "Fog"
 msgstr "หมอก"
 
@@ -1798,6 +1831,9 @@ msgstr "ฟอร์เวย์เลิกบีบ แล้วจ่าย�
 
 msgid "Forway takes it out of what you store with it. What's missing after that is called in, and any of it that's left after the next council finishes the house for good."
 msgstr "ฟอร์เวย์หักจากเงินที่คุณฝากไว้ ส่วนที่ยังขาดจะถูกทวง และถ้ายังเหลืออยู่หลังสภาครั้งหน้า ตระกูลก็จบสิ้นถาวร"
+
+msgid "Forway takes its part of what you earn until it's paid, and never asks for more than {n} times the loan. A council calls it in once it's a year old: then Forway takes nine tenths, and what's left after one more council ends the house."
+msgstr "ฟอร์เวย์หักส่วนหนึ่งของสิ่งที่คุณหาได้จนกว่าจะจ่ายหมด และไม่เคยเรียกรวมเกิน {n} เท่าของเงินกู้ เมื่อเงินกู้ครบหนึ่งปี สภาจะเรียกหนี้คืน จากนั้นฟอร์เวย์หักเก้าในสิบ และถ้ายังเหลือหนี้หลังสภาอีกหนึ่งครั้ง ตระกูลก็จบสิ้น"
 
 msgid "Forway takes nine tenths"
 msgstr "ฟอร์เวย์หักเก้าในสิบ"
@@ -2639,6 +2675,9 @@ msgstr "ถ้าปี 1390 มาถึงวันนี้ {house} จะไ
 
 msgid "If any of the debt is left after the next council, the house is finished, and it's a final end."
 msgstr "ถ้าหนี้ยังเหลืออยู่หลังสภาครั้งหน้า ตระกูลก็จบ และจบจริงๆ"
+
+msgid "If the loan isn't paid back at this council, Forway calls it in and takes nine tenths of what you earn."
+msgstr "ถ้ายังไม่คืนเงินกู้ในสภาครั้งนี้ ฟอร์เวย์จะเรียกหนี้คืนและหักเก้าในสิบของสิ่งที่คุณหาได้"
 
 msgid "If you sell"
 msgstr "ถ้าคุณขาย"
@@ -3730,11 +3769,20 @@ msgstr "ไม่มีใครโกรธคุณเลยสักที่
 msgid "Nobody is asking now. Adventurers walk into your offices by themselves."
 msgstr "ตอนนี้ไม่มีใครมาขอ นักผจญภัยเดินเข้าสำนักงานของคุณเอง"
 
+msgid "Nobody is left at {rival} to ask for what you borrowed. How sad."
+msgstr "ฝั่ง {rival} ไม่เหลือใครมาทวงเงินที่คุณกู้ไว้แล้ว น่าเศร้าจริง ๆ"
+
 msgid "Nobody left to carry the name"
 msgstr "ไม่เหลือใครสืบทอดชื่อ"
 
 msgid "Nobody lends forever. When they stop by themselves, you get half back of what you paid for your part of the business."
 msgstr "ไม่มีใครปล่อยกู้ไปตลอดกาล เมื่อพวกเขาเลิกเอง คุณจะได้คืนครึ่งหนึ่งของเงินที่จ่ายไปสำหรับส่วนของคุณ"
+
+msgid "Nobody owes the house anything, and there isn't enough for a loan."
+msgstr "ไม่มีใครเป็นหนี้ตระกูล และเงินก็ไม่พอปล่อยกู้"
+
+msgid "Nobody owes you anything, and there isn't enough for a loan. Borrow from Forway or a rival, or lend the little that's left."
+msgstr "ไม่มีใครเป็นหนี้คุณ และเงินก็ไม่พอปล่อยกู้ กู้จากฟอร์เวย์หรือคู่แข่ง หรือปล่อยกู้เงินน้อยนิดที่เหลืออยู่"
 
 msgid "Nobody talks"
 msgstr "ไม่มีใครปริปาก"
@@ -3759,6 +3807,9 @@ msgstr "วันนี้ไม่มีผู้กู้คนอื่นข
 
 msgid "Normal"
 msgstr "ธรรมดา"
+
+msgid "Not enough for a loan"
+msgstr "เงินไม่พอปล่อยกู้"
 
 msgid "Not enough money for a loan of {money}"
 msgstr "เงินไม่พอสำหรับเงินกู้ {money}"
@@ -3802,11 +3853,17 @@ msgstr "ไม่มีอะไรเกิดขึ้น"
 msgid "Nothing left to fight. The brewers go back to work under the new Alcohol Leader."
 msgstr "ไม่เหลืออะไรให้สู้ คนต้มเหล้ากลับไปทำงานใต้ผู้นำฝ่ายแอลกอฮอล์คนใหม่"
 
+msgid "Nothing left to lend"
+msgstr "ไม่เหลือเงินปล่อยกู้"
+
 msgid "Nothing personal. It's never personal. That's the point."
 msgstr "ไม่ใช่เรื่องส่วนตัว ไม่เคยเป็นเรื่องส่วนตัว นั่นแหละประเด็น"
 
 msgid "Nothing saved yet. The game saves itself at every council, and you can save as often as you like."
 msgstr "ยังไม่มีอะไรบันทึกไว้ เกมบันทึกเองทุกครั้งที่มีสภา และคุณบันทึกเองบ่อยแค่ไหนก็ได้"
+
+msgid "Nothing to lend"
+msgstr "ไม่มีเงินปล่อยกู้"
 
 msgid "Nothing to pay"
 msgstr "ไม่มีอะไรต้องจ่าย"
@@ -4072,6 +4129,9 @@ msgstr "คนหนึ่งสั่ง อีกคนชอบถูกส�
 msgid "One knock, or one shop taken, and they turn on you."
 msgstr "เคาะประตูครั้งเดียว หรือยึดร้านเดียว แล้วพวกเขาจะหันมาเล่นงานคุณ"
 
+msgid "One loan from Forway and one from a rival is all you can have at a time."
+msgstr "คุณมีเงินกู้ได้พร้อมกันแค่จากฟอร์เวย์หนึ่งก้อนและจากคู่แข่งหนึ่งก้อน"
+
 msgid "One nation"
 msgstr "ชาติเดียว"
 
@@ -4198,6 +4258,9 @@ msgstr "เกิน {raids} อาจถูกบุก ถึง {exile} ภ�
 msgid "Owed to Forway"
 msgstr "เป็นหนี้ฟอร์เวย์"
 
+msgid "Owed to rivals"
+msgstr "หนี้ที่ติดคู่แข่ง"
+
 msgid "Owes"
 msgstr "เป็นหนี้"
 
@@ -4227,6 +4290,9 @@ msgstr "จ่ายคืนแล้ว"
 
 msgid "Paid back to Forway"
 msgstr "คืนให้ฟอร์เวย์"
+
+msgid "Paid back to rivals"
+msgstr "คืนให้คู่แข่ง"
 
 msgid "Paid for the revivals of strangers with borrowed money, and owed half of Triangle City for it."
 msgstr "จ่ายค่าชุบชีวิตให้คนแปลกหน้าด้วยเงินกู้ จนเป็นหนี้คนครึ่งเมืองไทรแองเกิล"
@@ -4625,6 +4691,10 @@ msgstr "{rival} ผิดสัญญาพักรบ ที่แท้ก็
 msgid "{rival} came by in {town} to talk about the windows. It cost {money}, and the windows are fine."
 msgstr "{rival} แวะมาที่{town}เพื่อคุยเรื่องหน้าต่าง เสียไป {money} และหน้าต่างยังดีอยู่"
 
+msgid "{rival} came for their money. They took {money}, and a borrower of yours in {town} for a year."
+msgid_plural "{rival} came for their money. They took {money}, and {n} of your borrowers for a year. {town} watched from the windows."
+msgstr[0] "{rival} มาทวงเงิน พวกเขาเอาไป {money} และเอาผู้กู้ของคุณไป {n} คนเป็นเวลาหนึ่งปี ชาว{town}มองดูจากหน้าต่าง"
+
 msgid "{rival} closed the book in {town} for the last time. The queue at your door is a little longer."
 msgstr "{rival} ปิดสมุดใน{town}เป็นครั้งสุดท้าย แถวหน้าประตูของคุณยาวขึ้นนิดหน่อย"
 
@@ -4640,6 +4710,9 @@ msgstr "{rival} จบแล้ว ป้ายใน{town}ถูกปลดก
 
 msgid "{rival} know somebody everywhere. For a year, new offices are cheaper."
 msgstr "{rival} รู้จักคนไปทุกที่ ตลอดหนึ่งปีสำนักงานใหม่จะถูกลง"
+
+msgid "{rival} lent you {money}. In thirty days they want {back} back. They shook your hand, and kept hold of it for a while."
+msgstr "{rival} ให้คุณกู้ {money} อีกสามสิบวันต้องคืน {back} ตอนจับมือกัน อีกฝ่ายไม่ยอมปล่อยมืออยู่พักหนึ่ง"
 
 msgid "{rival} lent {other} a hand. Nobody has said what it cost."
 msgstr "{rival} ยื่นมือช่วย {other} ยังไม่มีใครบอกว่าแลกกับอะไร"
@@ -4667,6 +4740,9 @@ msgstr "{rival} เล่าเรื่องคุณไปทั่ว{region
 
 msgid "{rival} told you which page Forway doesn't read. The next bill will be smaller."
 msgstr "{rival} บอกคุณว่าหน้าไหนที่ฟอร์เวย์ไม่อ่าน บิลหน้าจะเล็กลง"
+
+msgid "{rival} wanted their loan back, and there wasn't enough. They took {money}, and borrowers of yours for what was missing. Those shops are theirs for a year. That settles it: you owe them nothing now. They won't forget it, though."
+msgstr "{rival} อยากได้เงินกู้คืน แต่เงินไม่พอ พวกเขาเอาไป {money} และเอาผู้กู้ของคุณไปแทนส่วนที่ขาด ร้านเหล่านั้นเป็นของพวกเขาหนึ่งปี ถือว่าหายกัน ตอนนี้คุณไม่ได้เป็นหนี้อะไรพวกเขาแล้ว แต่พวกเขาจะไม่ลืมเรื่องนี้"
 
 msgid "{rival} works for you now. The sign in {town} stays, and the money doesn't."
 msgstr "{rival} ทำงานให้คุณแล้ว ป้ายใน{town}ยังอยู่ แต่เงินไม่อยู่"
@@ -5260,6 +5336,9 @@ msgstr "พาสำเนาของตระกูลนี้ไปปี 13
 msgid "Take it out"
 msgstr "เอาออก"
 
+msgid "Take it out of Forway"
+msgstr "ถอนจากฟอร์เวย์"
+
 msgid "Take it, take it! We'll talk about it later."
 msgstr "เอาไปเถอะ เอาไปเถอะ! ไว้ค่อยคุยกันทีหลัง"
 
@@ -5476,8 +5555,14 @@ msgstr "คนเก็บเงินบอกว่าเงินอยู่
 msgid "The contract with the baron goes bad. Kozaku and two others start robbing the baron's family."
 msgstr "สัญญากับบารอนพังไม่เป็นท่า โคซากุกับอีกสองคนเริ่มปล้นครอบครัวของบารอน"
 
+msgid "The council came, and the loan from Forway wasn't paid back. Forway called it in: {money}."
+msgstr "ถึงเวลาสภาแล้ว แต่เงินกู้จากฟอร์เวย์ยังไม่ได้คืน ฟอร์เวย์เรียกหนี้คืน: {money}"
+
 msgid "The council of {year}"
 msgstr "สภาปี {year}"
+
+msgid "The day they come by for it. If there isn't enough, they take what there is, and borrowers of yours for a year."
+msgstr "วันที่พวกเขาจะแวะมาทวงเงิน ถ้าเงินไม่พอ พวกเขาจะเอาเท่าที่มี และเอาผู้กู้ของคุณไปหนึ่งปี"
 
 msgid "The day this loan has to be paid back."
 msgstr "วันที่ต้องจ่ายเงินกู้ก้อนนี้คืน"
@@ -5638,11 +5723,8 @@ msgstr "ดาวน์โหลดตัวอักษรของภาษา
 msgid "The loan"
 msgstr "เงินกู้ก้อนนี้"
 
-msgid "The loan from Forway has grown past anything it was. Forway called the debt in: {money}."
-msgstr "เงินกู้จากฟอร์เวย์พอกพูนเกินกว่าที่เคยเป็น ฟอร์เวย์เรียกหนี้คืน: {money}"
-
-msgid "The loan from Forway has grown past anything it was. You owe {money}. Until it's paid, Forway takes nine tenths of everything you earn. If any of it is still owed after the next council, the house is finished, and it's a final end."
-msgstr "เงินกู้จากฟอร์เวย์พอกพูนเกินกว่าที่เคยเป็น คุณเป็นหนี้ {money} จนกว่าจะจ่ายหมด ฟอร์เวย์จะหักเก้าในสิบของทุกอย่างที่คุณหาได้ ถ้ายังเหลือหนี้หลังสภาครั้งหน้า ตระกูลนี้จบสิ้น และเป็นจุดจบถาวร"
+msgid "The loan from Forway is more than a year old, and it isn't paid back. You owe {money}. Until it's paid, Forway takes nine tenths of everything you earn. If any of it is still owed after the next council, the house is finished, and it's a final end."
+msgstr "เงินกู้จากฟอร์เวย์ค้างมานานเกินหนึ่งปีแล้วและยังไม่ได้คืน คุณเป็นหนี้ {money} จนกว่าจะจ่ายหมด ฟอร์เวย์จะหักเก้าในสิบของทุกอย่างที่คุณหาได้ ถ้ายังเหลือหนี้หลังสภาครั้งหน้า ตระกูลนี้จบสิ้น และเป็นจุดจบถาวร"
 
 msgid "The most a region can take: shark terms, every extension, and the shop when nobody pays. It lets go before Forway comes."
 msgstr "มากที่สุดเท่าที่ภูมิภาคจะทนได้ เงื่อนไขหน้าเลือด ขยายเวลาทุกครั้ง และยึดร้านเมื่อไม่มีใครจ่าย ปล่อยมือก่อนที่ฟอร์เวย์จะมา"
@@ -5983,6 +6065,9 @@ msgstr "มีมากกว่าสัดส่วนนี้ของที
 msgid "There is too little of it. The price stays, and Forway pays this much on top, out of tax money, to whoever brings some."
 msgstr "มันมีน้อยเกินไป ราคาคงเดิม และฟอร์เวย์จ่ายเพิ่มเท่านี้จากเงินภาษี ให้ใครก็ตามที่นำมันมา"
 
+msgid "There isn't enough for a loan, and nobody owes you any. Borrow from Forway or a rival, and lend that."
+msgstr "เงินไม่พอปล่อยกู้ และไม่มีใครเป็นหนี้คุณ กู้จากฟอร์เวย์หรือคู่แข่ง แล้วเอาเงินนั้นไปปล่อยกู้"
+
 msgid "There isn't enough of it for everybody, so nobody may put it in their barns today."
 msgstr "มีไม่พอสำหรับทุกคน วันนี้จึงไม่มีใครเก็บมันเข้ายุ้งได้"
 
@@ -6031,6 +6116,9 @@ msgstr "พวกเขากว้านซื้อผู้กู้ที่
 msgid "They call in favors you can't refuse. From about 1220 they work in the open, so everyone knows whose money you use."
 msgstr "พวกเขาทวงบุญคุณที่คุณปฏิเสธไม่ได้ ตั้งแต่ราวปี 1220 พวกเขาทำอย่างเปิดเผย ทุกคนจึงรู้ว่าคุณใช้เงินใคร"
 
+msgid "They came for it"
+msgstr "พวกเขามาทวงแล้ว"
+
 msgid "They can't pay for another month."
 msgstr "พวกเขาจ่ายค่าเวลาอีกหนึ่งเดือนไม่ไหว"
 
@@ -6042,6 +6130,9 @@ msgstr "พวกเขากวาดล้างโจรคู่แข่ง
 
 msgid "They closed for good. Without you, they would have lasted longer."
 msgstr "พวกเขาปิดกิจการถาวร ถ้าไม่มีคุณ พวกเขาคงอยู่ได้นานกว่านี้"
+
+msgid "They come"
+msgstr "มาทวงเงิน"
 
 msgid "They didn't pay on the day. What they owe keeps growing for a while, and in the end they leave town with it."
 msgstr "ถึงวันแล้วไม่จ่าย หนี้จะโตต่อไปอีกพัก แล้วสุดท้ายก็หอบเงินหนีออกจากเมือง"
@@ -6066,6 +6157,9 @@ msgstr "เขาจับได้"
 
 msgid "They found out who sent it."
 msgstr "เขารู้แล้วว่าใครส่งมา"
+
+msgid "They had to come for their money."
+msgstr "พวกเขาต้องมาทวงเงินด้วยตัวเอง"
 
 msgid "They have a quest, a map, and no money for rope. They offer you a part of whatever is at the end of it."
 msgstr "พวกเขามีภารกิจ มีแผนที่ แต่ไม่มีเงินซื้อเชือก พวกเขาเสนอส่วนแบ่งจากอะไรก็ตามที่อยู่ปลายทาง"
@@ -6310,6 +6404,9 @@ msgstr "ให้ฟอร์เวย์"
 msgid "Today"
 msgstr "วันนี้"
 
+msgid "Today {rival} wants {money} back, and it isn't there. They'll come for it in {days} days."
+msgstr "วันนี้ {rival} อยากได้ {money} คืน แต่เงินไม่มี อีก {days} วันพวกเขาจะมาทวง"
+
 msgid "Today's price where it's made, against the usual one."
 msgstr "ราคาวันนี้ที่แหล่งผลิต เทียบกับราคาปกติ"
 
@@ -6490,6 +6587,9 @@ msgstr "จนถึง {date}"
 msgid "Up before the sun. Less of your money is lost."
 msgstr "ตื่นก่อนตะวัน เงินของคุณหายน้อยลง"
 
+msgid "Use the money for the bill"
+msgstr "ใช้เงินที่กันไว้จ่ายบิล"
+
 msgid "Use the quiet"
 msgstr "ใช้ความเงียบให้เป็นประโยชน์"
 
@@ -6628,6 +6728,9 @@ msgstr "เพื่อนว่าอย่างไร"
 msgid "What goods and your clients' grants brought, and what was lost on goods."
 msgstr "เงินที่สินค้าและใบอนุญาตของลูกค้าทำได้ และเงินที่เสียไปกับสินค้า"
 
+msgid "What if you can't pay it back?"
+msgstr "ถ้าคืนไม่ไหวจะเป็นอย่างไร"
+
 msgid "What ire does"
 msgstr "ความโกรธมีผลอย่างไร"
 
@@ -6717,6 +6820,15 @@ msgstr "เงินที่คุณหาได้ในโทเลอริ
 
 msgid "What you have out on loan, in gold, and the five biggest of the other lenders."
 msgstr "เงินที่คุณปล่อยกู้อยู่เป็นสีทอง และเจ้าหนี้อื่นที่ใหญ่ที่สุดห้าราย"
+
+msgid "What you owe"
+msgstr "หนี้ของคุณ"
+
+msgid "What you owe them"
+msgstr "หนี้ที่คุณติดพวกเขา"
+
+msgid "What you owe them on the day. Pay it back sooner, and it's less."
+msgstr "ยอดที่คุณต้องคืนพวกเขาในวันครบกำหนด ถ้าคืนเร็วกว่านั้น ยอดก็น้อยลง"
 
 msgid "What you told Forway made them weaker than they'd have been without you."
 msgstr "สิ่งที่คุณบอกฟอร์เวย์ทำให้พวกเขาอ่อนแอกว่าที่จะเป็นถ้าไม่มีคุณ"
@@ -6982,6 +7094,12 @@ msgstr "คุณตอบจดหมาย"
 msgid "You begin with this many times the usual money."
 msgstr "คุณเริ่มด้วยเงินกี่เท่าของปกติ"
 
+msgid "You borrowed from another lender. They come for it a few days after the day it's due."
+msgstr "คุณกู้เงินจากผู้ปล่อยกู้รายอื่น พวกเขาจะมาทวงไม่กี่วันหลังวันครบกำหนด"
+
+msgid "You borrowed from them, and they got it back."
+msgstr "คุณกู้เงินจากพวกเขา และพวกเขาได้เงินคืน"
+
 msgid "You both lend in the same towns."
 msgstr "คุณทั้งสองปล่อยกู้ในเมืองเดียวกัน"
 
@@ -7047,6 +7165,9 @@ msgstr "คุณกลับมาหาตระกูลที่ทำงา
 
 msgid "You cross the desert for free, and rivals pay or stay out."
 msgstr "คุณข้ามทะเลทรายฟรี ส่วนคู่แข่งต้องจ่ายหรืออยู่ข้างนอก"
+
+msgid "You didn't pay"
+msgstr "คุณไม่คืนเงิน"
 
 msgid "You do the running. I'll do the resting."
 msgstr "คุณวิ่งไป ผมจะพักเอง"
@@ -7147,11 +7268,17 @@ msgstr "คุณให้ {who} ออก {town}ไม่มีผู้ดู�
 msgid "You never need the market. The house does well without it, and nothing here goes wrong while you don't look."
 msgstr "คุณไม่จำเป็นต้องใช้ตลาดเลย ตระกูลอยู่ได้ดีโดยไม่มีมัน และที่นี่จะไม่มีอะไรผิดพลาดตอนที่คุณไม่ได้ดู"
 
+msgid "You owe"
+msgstr "คุณเป็นหนี้"
+
 msgid "You owe Forway"
 msgstr "คุณเป็นหนี้ฟอร์เวย์"
 
 msgid "You owe Forway for a loan of its own. It grows every day, and takes a share of what you earn until it's paid."
 msgstr "คุณเป็นหนี้เงินกู้ของฟอร์เวย์เอง มันโตขึ้นทุกวัน และหักส่วนหนึ่งของที่คุณหาได้จนกว่าจะจ่ายหมด"
+
+msgid "You owe {who}"
+msgstr "คุณเป็นหนี้ {who}"
 
 msgid "You own a part of their business, and they liked the price."
 msgstr "คุณเป็นเจ้าของกิจการของพวกเขาส่วนหนึ่ง และพวกเขาก็พอใจกับราคา"
@@ -7159,8 +7286,14 @@ msgstr "คุณเป็นเจ้าของกิจการของพ
 msgid "You own all of their business. It pays you every month, buys your late loans at the full price, and does nothing against you."
 msgstr "กิจการทั้งหมดเป็นของคุณ จ่ายเงินให้คุณทุกเดือน ซื้อเงินกู้ที่ค้างชำระของคุณเต็มราคา และไม่ทำอะไรเป็นศัตรูกับคุณ"
 
+msgid "You paid back"
+msgstr "คุณคืนเงินแล้ว"
+
 msgid "You paid for something they wanted."
 msgstr "คุณออกเงินให้สิ่งที่เขาอยากได้"
+
+msgid "You paid {rival} back: {money}. They counted it twice, and looked almost disappointed."
+msgstr "คุณคืนเงินให้ {rival} แล้ว: {money} อีกฝ่ายนับเงินสองรอบ และดูเกือบจะผิดหวัง"
 
 msgid "You run a guild that lends money. It's the year {year}. Loans run for thirty days, and a day is a second."
 msgstr "คุณบริหารกิลด์ที่ปล่อยกู้ ตอนนี้คือปี {year} เงินกู้มีอายุสามสิบวัน และหนึ่งวันคือหนึ่งวินาที"

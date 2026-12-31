@@ -218,6 +218,9 @@ msgstr "在克鲁罗的一次突袭出了岔子，桑比不再请喝酒了。"
 msgid "A rival bought a verdict against you. Two shops are theirs now, and they've closed them."
 msgstr "一个对手买了一份对你不利的判决。两家店现在归他们，而且已经被关掉了。"
 
+msgid "A rival takes no part of what you earn. {n} days after the day it's due they come by. If there isn't enough, they leave with what there is and with borrowers of yours, for a year, and they remember it."
+msgstr "对手不从你的收入里抽成。到期 {n} 天后，他们会上门。钱不够的话，他们有多少拿多少，再带走你的几个借款人，为期一年，而且会记在心里。"
+
 msgid "A rounding error"
 msgstr "四舍五入的误差"
 
@@ -389,6 +392,9 @@ msgstr "好的"
 msgid "All the quests"
 msgstr "所有任务"
 
+msgid "All you will ever pay back for this loan, however long it takes."
+msgstr "这笔借款你总共要还的上限，不管拖多久。"
+
 msgid "Almost 80 years on the road and never revived once. Forway raised its revival fees that year."
 msgstr "在路上将近 80 年，一次都没复活过。那一年福威涨了复活费。"
 
@@ -549,6 +555,9 @@ msgstr "最广的时候。福威罚他们的款，他们用鱼交罚款。"
 msgid "At its worst, with adventurers after its head."
 msgstr "最糟的时候，冒险者正追着要它的脑袋。"
 
+msgid "At most"
+msgstr "最多"
+
 msgid "At the gathering, every year"
 msgstr "聚会上，每年"
 
@@ -569,6 +578,9 @@ msgstr "返回"
 
 msgid "Back among the living. They rest, and then take the next quest to pay you."
 msgstr "回到活人中间了。他们先休息，再接下一个任务来还你的钱。"
+
+msgid "Back in 30 days"
+msgstr "30 天后还"
 
 msgid "Back the clerks"
 msgstr "支持职员"
@@ -711,14 +723,26 @@ msgstr "找到遗体"
 msgid "Book"
 msgstr "账本"
 
+msgid "Borrow"
+msgstr "借钱"
+
 msgid "Borrow from Forway"
 msgstr "向福威借钱"
+
+msgid "Borrow from them"
+msgstr "向他们借钱"
+
+msgid "Borrow money"
+msgstr "借钱"
 
 msgid "Borrow {money} from Forway to pay Forway"
 msgstr "向福威借 {money} 来付给福威"
 
 msgid "Borrowed from Forway"
 msgstr "向福威借的"
+
+msgid "Borrowed from rivals"
+msgstr "向对手借的"
 
 msgid "Borrowed from six lenders for one quest and never came back. All six still have the contract."
 msgstr "为一个任务向六家放贷人借了钱，再也没回来。六家都还留着契约。"
@@ -872,6 +896,9 @@ msgstr "按年"
 
 msgid "by you"
 msgstr "由你保存"
+
+msgid "Called in"
+msgstr "催收"
 
 msgid "Calm down"
 msgstr "安抚"
@@ -1628,6 +1655,12 @@ msgstr "弗拉特兰的强盗家族"
 msgid "Flatland's bandit guilds"
 msgstr "弗拉特兰的强盗公会"
 
+msgid "Focus shadow on the map: off"
+msgstr "地图聚焦阴影：关"
+
+msgid "Focus shadow on the map: on"
+msgstr "地图聚焦阴影：开"
+
 msgid "Fog"
 msgstr "雾"
 
@@ -1801,6 +1834,9 @@ msgstr "福威不再硬推，改为付钱请猎人当冒险者。"
 
 msgid "Forway takes it out of what you store with it. What's missing after that is called in, and any of it that's left after the next council finishes the house for good."
 msgstr "福威从你存在它那里的钱中扣。不够的部分会来追讨，如果下次议会之后还有剩余，家族就彻底完了。"
+
+msgid "Forway takes its part of what you earn until it's paid, and never asks for more than {n} times the loan. A council calls it in once it's a year old: then Forway takes nine tenths, and what's left after one more council ends the house."
+msgstr "在还清之前，福威从你的收入里抽走一部分，但总共要的绝不超过借款的 {n} 倍。借款满一年后，议会就会催收：那时福威拿走十分之九，再过一次议会还有剩，家族就完了。"
 
 msgid "Forway takes nine tenths"
 msgstr "福威拿走十分之九"
@@ -2642,6 +2678,9 @@ msgstr "如果今天就到 1390 年，{house}会得到：{ending}"
 
 msgid "If any of the debt is left after the next council, the house is finished, and it's a final end."
 msgstr "如果下次议会之后债还有剩余，家族就完了，而且是真正的完了。"
+
+msgid "If the loan isn't paid back at this council, Forway calls it in and takes nine tenths of what you earn."
+msgstr "如果这次议会时借款还没还清，福威就会催收，并拿走你收入的十分之九。"
 
 msgid "If you sell"
 msgstr "如果卖掉"
@@ -3733,11 +3772,20 @@ msgstr "哪里都没有人对你生气。"
 msgid "Nobody is asking now. Adventurers walk into your offices by themselves."
 msgstr "现在没人来借。冒险者会自己走进你的放贷所。"
 
+msgid "Nobody is left at {rival} to ask for what you borrowed. How sad."
+msgstr "{rival}那边已经没人来讨你借的钱了。真叫人难过。"
+
 msgid "Nobody left to carry the name"
 msgstr "再没有人继承这个名字"
 
 msgid "Nobody lends forever. When they stop by themselves, you get half back of what you paid for your part of the business."
 msgstr "没有人能永远放贷。等他们自己收手时，你能拿回当初为那一份生意所付的一半。"
+
+msgid "Nobody owes the house anything, and there isn't enough for a loan."
+msgstr "没人欠家族的钱，剩下的钱也不够放一笔贷款。"
+
+msgid "Nobody owes you anything, and there isn't enough for a loan. Borrow from Forway or a rival, or lend the little that's left."
+msgstr "没人欠你的钱，剩下的钱也不够放一笔贷款。向福威或对手借钱，或者把剩下的那点钱借出去。"
 
 msgid "Nobody talks"
 msgstr "没人开口"
@@ -3762,6 +3810,9 @@ msgstr "今天你的其他借款人里没有人靠它为生。"
 
 msgid "Normal"
 msgstr "普通"
+
+msgid "Not enough for a loan"
+msgstr "钱不够放一笔贷款"
 
 msgid "Not enough money for a loan of {money}"
 msgstr "钱不够放一笔 {money} 的贷款"
@@ -3805,11 +3856,17 @@ msgstr "什么也没发生"
 msgid "Nothing left to fight. The brewers go back to work under the new Alcohol Leader."
 msgstr "没什么可斗的了。酿酒人在新的酒领袖手下重新干活。"
 
+msgid "Nothing left to lend"
+msgstr "没钱可放贷了"
+
 msgid "Nothing personal. It's never personal. That's the point."
 msgstr "不是针对你。从来都不针对谁。这才是重点。"
 
 msgid "Nothing saved yet. The game saves itself at every council, and you can save as often as you like."
 msgstr "还没有存档。游戏会在每次议会时自动保存，你也可以随时保存。"
+
+msgid "Nothing to lend"
+msgstr "没钱可放贷"
 
 msgid "Nothing to pay"
 msgstr "不用付钱"
@@ -4078,6 +4135,9 @@ msgstr "一个下命令，另一个喜欢听命令"
 msgid "One knock, or one shop taken, and they turn on you."
 msgstr "敲一次门，或收走一家店，他们就会翻脸。"
 
+msgid "One loan from Forway and one from a rival is all you can have at a time."
+msgstr "同一时间，你最多只能有一笔福威的借款和一笔对手的借款。"
+
 msgid "One nation"
 msgstr "一个国家"
 
@@ -4204,6 +4264,9 @@ msgstr "超过 {raids}，可能会有突袭。到了 {exile}，该地区会在�
 msgid "Owed to Forway"
 msgstr "欠福威"
 
+msgid "Owed to rivals"
+msgstr "欠对手的钱"
+
 msgid "Owes"
 msgstr "欠"
 
@@ -4233,6 +4296,9 @@ msgstr "已还清"
 
 msgid "Paid back to Forway"
 msgstr "还给福威"
+
+msgid "Paid back to rivals"
+msgstr "还给对手"
 
 msgid "Paid for the revivals of strangers with borrowed money, and owed half of Triangle City for it."
 msgstr "用借来的钱替陌生人付复活费，为此欠了半个特赖安格尔城的债。"
@@ -4310,7 +4376,7 @@ msgid "Pay for their plans"
 msgstr "资助他们的计划"
 
 msgid "Pay it back"
-msgstr "还给她"
+msgstr "还钱"
 
 msgid "Pay it by then"
 msgstr "还清期限"
@@ -4631,6 +4697,10 @@ msgstr "{rival}撕毁了休战。原来那不过是张纸。"
 msgid "{rival} came by in {town} to talk about the windows. It cost {money}, and the windows are fine."
 msgstr "{rival}路过{town}，来聊聊窗户的事。花了 {money}，窗户都好好的。"
 
+msgid "{rival} came for their money. They took {money}, and a borrower of yours in {town} for a year."
+msgid_plural "{rival} came for their money. They took {money}, and {n} of your borrowers for a year. {town} watched from the windows."
+msgstr[0] "{rival}上门来收钱，拿走了 {money}，还带走了你的 {n} 个借款人，为期一年。{town}的人都在窗后看着。"
+
 msgid "{rival} closed the book in {town} for the last time. The queue at your door is a little longer."
 msgstr "{rival}最后一次合上了{town}的账本。你门口的队伍长了一点。"
 
@@ -4646,6 +4716,9 @@ msgstr "{rival}完了。{town}的招牌还没到午饭时间就摘下来了。"
 
 msgid "{rival} know somebody everywhere. For a year, new offices are cheaper."
 msgstr "{rival}到处都有熟人。一年之内，开新放贷所更便宜。"
+
+msgid "{rival} lent you {money}. In thirty days they want {back} back. They shook your hand, and kept hold of it for a while."
+msgstr "{rival}借给你 {money}。三十天后要你还 {back}。握手的时候，对方好一会儿没松开。"
 
 msgid "{rival} lent {other} a hand. Nobody has said what it cost."
 msgstr "{rival}帮了{other}一把。谁也没说代价是什么。"
@@ -4673,6 +4746,9 @@ msgstr "{rival}在{region}到处讲你的故事。有几个是真的。"
 
 msgid "{rival} told you which page Forway doesn't read. The next bill will be smaller."
 msgstr "{rival}告诉了你福威不看哪一页。下一张账单会小一些。"
+
+msgid "{rival} wanted their loan back, and there wasn't enough. They took {money}, and borrowers of yours for what was missing. Those shops are theirs for a year. That settles it: you owe them nothing now. They won't forget it, though."
+msgstr "{rival}要收回借款，可是钱不够。他们拿走了 {money}，不够的部分就用你的借款人来抵。那些店铺归他们一年。这笔账就此了结：你现在什么都不欠他们了。不过，他们不会忘记。"
 
 msgid "{rival} works for you now. The sign in {town} stays, and the money doesn't."
 msgstr "{rival}现在为你干活。{town}的招牌留着，钱可不留。"
@@ -5266,6 +5342,9 @@ msgstr "把这个家族的副本带到 1390 年"
 msgid "Take it out"
 msgstr "拿掉"
 
+msgid "Take it out of Forway"
+msgstr "从福威取出来"
+
 msgid "Take it, take it! We'll talk about it later."
 msgstr "拿着，拿着！这个以后再说。"
 
@@ -5482,8 +5561,14 @@ msgstr "收账人说钱在门口。职员说钱在账本里。他们已经不一
 msgid "The contract with the baron goes bad. Kozaku and two others start robbing the baron's family."
 msgstr "和男爵的契约出了岔子。小作和另外两人开始抢劫男爵一家。"
 
+msgid "The council came, and the loan from Forway wasn't paid back. Forway called it in: {money}."
+msgstr "议会到了，向福威借的钱还没还清。福威催收债务：{money}。"
+
 msgid "The council of {year}"
 msgstr "{year} 年的议会"
+
+msgid "The day they come by for it. If there isn't enough, they take what there is, and borrowers of yours for a year."
+msgstr "他们上门收钱的日子。钱不够的话，他们有多少拿多少，再带走你的几个借款人，为期一年。"
 
 msgid "The day this loan has to be paid back."
 msgstr "这笔贷款必须还清的日子。"
@@ -5644,11 +5729,8 @@ msgstr "无法下载这种语言的字体"
 msgid "The loan"
 msgstr "这笔贷款"
 
-msgid "The loan from Forway has grown past anything it was. Forway called the debt in: {money}."
-msgstr "向福威借的钱涨得比以往任何时候都多。福威催收债务：{money}。"
-
-msgid "The loan from Forway has grown past anything it was. You owe {money}. Until it's paid, Forway takes nine tenths of everything you earn. If any of it is still owed after the next council, the house is finished, and it's a final end."
-msgstr "向福威借的钱涨得比以往任何时候都多。你欠 {money}。在还清之前，福威拿走你全部收入的十分之九。如果下次议会之后还有欠款，家族就完了，而且是最终结局。"
+msgid "The loan from Forway is more than a year old, and it isn't paid back. You owe {money}. Until it's paid, Forway takes nine tenths of everything you earn. If any of it is still owed after the next council, the house is finished, and it's a final end."
+msgstr "向福威借的钱已经超过一年，还没还清。你欠 {money}。在还清之前，福威拿走你全部收入的十分之九。如果下次议会之后还有欠款，家族就完了，而且是最终结局。"
 
 msgid "The most a region can take: shark terms, every extension, and the shop when nobody pays. It lets go before Forway comes."
 msgstr "一个地区能承受的极限：高利贷条件、每一次延期，没人付钱就收店铺。它会在福威来之前松手。"
@@ -5989,6 +6071,9 @@ msgstr "它的数量多于人们所需的这个比例。只用于稳定价格的
 msgid "There is too little of it. The price stays, and Forway pays this much on top, out of tax money, to whoever brings some."
 msgstr "它太少了。价格不变，谁运来一些，福威就用税款额外付给谁这么多。"
 
+msgid "There isn't enough for a loan, and nobody owes you any. Borrow from Forway or a rival, and lend that."
+msgstr "钱不够放一笔贷款，也没人欠你的钱。向福威或对手借钱，再把它放出去。"
+
 msgid "There isn't enough of it for everybody, so nobody may put it in their barns today."
 msgstr "它不够所有人用，所以今天谁也不能把它放进谷仓。"
 
@@ -6037,6 +6122,9 @@ msgstr "除非你先到一步，否则他们会买走你逾期的借款人。"
 msgid "They call in favors you can't refuse. From about 1220 they work in the open, so everyone knows whose money you use."
 msgstr "他们会来讨你无法拒绝的人情。大约从 1220 年起，他们公开行事，所以人人都知道你用的是谁的钱。"
 
+msgid "They came for it"
+msgstr "他们上门来收了"
+
 msgid "They can't pay for another month."
 msgstr "他们付不起再宽限一个月的钱。"
 
@@ -6048,6 +6136,9 @@ msgstr "他们清除对手强盗，并立刻收账，地盘是所有派系里最
 
 msgid "They closed for good. Without you, they would have lasted longer."
 msgstr "他们永远关门了。没有你，他们本来能撑得更久。"
+
+msgid "They come"
+msgstr "上门收钱"
 
 msgid "They didn't pay on the day. What they owe keeps growing for a while, and in the end they leave town with it."
 msgstr "到了日子他们没还。欠款还会再涨一阵子，最后他们带着钱离开城镇。"
@@ -6072,6 +6163,9 @@ msgstr "他们会发现"
 
 msgid "They found out who sent it."
 msgstr "他们查出了是谁派来的。"
+
+msgid "They had to come for their money."
+msgstr "他们只好亲自上门来要钱。"
 
 msgid "They have a quest, a map, and no money for rope. They offer you a part of whatever is at the end of it."
 msgstr "他们有任务，有地图，就是没钱买绳子。不管尽头有什么，他们都愿意分你一份。"
@@ -6316,6 +6410,9 @@ msgstr "给福威"
 msgid "Today"
 msgstr "今天"
 
+msgid "Today {rival} wants {money} back, and it isn't there. They'll come for it in {days} days."
+msgstr "今天{rival}要收回 {money}，可你拿不出来。{days} 天后他们会上门来收。"
+
 msgid "Today's price where it's made, against the usual one."
 msgstr "今天在产地的价格，和平常的价格相比。"
 
@@ -6496,6 +6593,9 @@ msgstr "到{date}为止。"
 msgid "Up before the sun. Less of your money is lost."
 msgstr "比太阳起得还早。你的钱损耗更少。"
 
+msgid "Use the money for the bill"
+msgstr "动用付账单的钱"
+
 msgid "Use the quiet"
 msgstr "利用这份清静"
 
@@ -6634,6 +6734,9 @@ msgstr "朋友的话"
 msgid "What goods and your clients' grants brought, and what was lost on goods."
 msgstr "货物和你客户的许可带来了多少，以及货物上亏了多少。"
 
+msgid "What if you can't pay it back?"
+msgstr "还不上怎么办？"
+
 msgid "What ire does"
 msgstr "民怨有什么影响"
 
@@ -6723,6 +6826,15 @@ msgstr "你在托勒里德梅赚的钱会一直扣留到起义，然后翻好多
 
 msgid "What you have out on loan, in gold, and the five biggest of the other lenders."
 msgstr "金色是你借出去的钱，另外是其他放贷人中最大的五个。"
+
+msgid "What you owe"
+msgstr "你欠的钱"
+
+msgid "What you owe them"
+msgstr "你欠他们的"
+
+msgid "What you owe them on the day. Pay it back sooner, and it's less."
+msgstr "到期那天你欠他们的数目。提前还，就少一些。"
 
 msgid "What you told Forway made them weaker than they'd have been without you."
 msgstr "你告诉福威的话，让他们比没有你时更弱。"
@@ -6988,6 +7100,12 @@ msgstr "你回了一封信"
 msgid "You begin with this many times the usual money."
 msgstr "你一开始就有平常的这么多倍的钱。"
 
+msgid "You borrowed from another lender. They come for it a few days after the day it's due."
+msgstr "你向另一个放贷人借了钱。到期几天后，他们会上门来收。"
+
+msgid "You borrowed from them, and they got it back."
+msgstr "你向他们借了钱，他们也收回来了。"
+
 msgid "You both lend in the same towns."
 msgstr "你们俩在同样的城镇放贷。"
 
@@ -7053,6 +7171,9 @@ msgstr "你回来时，家族没有你也一直在运转"
 
 msgid "You cross the desert for free, and rivals pay or stay out."
 msgstr "你穿越沙漠免费，对手要么付钱，要么别进来。"
+
+msgid "You didn't pay"
+msgstr "你没还钱"
 
 msgid "You do the running. I'll do the resting."
 msgstr "你来跑。我来歇。"
@@ -7153,11 +7274,17 @@ msgstr "你辞退了{who}。{town}没有管家了。"
 msgid "You never need the market. The house does well without it, and nothing here goes wrong while you don't look."
 msgstr "你永远可以不用市场。没有它，家族也过得很好，你不看的时候，这里也不会出岔子。"
 
+msgid "You owe"
+msgstr "你欠着"
+
 msgid "You owe Forway"
 msgstr "你欠福威的"
 
 msgid "You owe Forway for a loan of its own. It grows every day, and takes a share of what you earn until it's paid."
 msgstr "你欠福威一笔它自己放的贷款。它每天都在涨，在还清之前拿走你一部分收入。"
+
+msgid "You owe {who}"
+msgstr "你欠{who}的"
 
 msgid "You own a part of their business, and they liked the price."
 msgstr "你拥有他们生意的一部分，而且他们很满意那个价钱。"
@@ -7165,8 +7292,14 @@ msgstr "你拥有他们生意的一部分，而且他们很满意那个价钱。
 msgid "You own all of their business. It pays you every month, buys your late loans at the full price, and does nothing against you."
 msgstr "他们的全部生意都归你。它每个月付钱给你，全价买下你的逾期贷款，也不做任何跟你作对的事。"
 
+msgid "You paid back"
+msgstr "你还了钱"
+
 msgid "You paid for something they wanted."
 msgstr "你替他们想要的东西付了钱。"
+
+msgid "You paid {rival} back: {money}. They counted it twice, and looked almost disappointed."
+msgstr "你还给了{rival} {money}。对方数了两遍，看起来几乎有点失望。"
 
 msgid "You run a guild that lends money. It's the year {year}. Loans run for thirty days, and a day is a second."
 msgstr "你经营一个放贷的公会。现在是 {year} 年。贷款为期三十天，一天就是一秒。"

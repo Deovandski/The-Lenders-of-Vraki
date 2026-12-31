@@ -15,10 +15,6 @@
   "en": "<strong>Stats for nerds.</strong> The debug page (Settings › DEBUG, <code>/debug/</code>) shows what your browser tells the page about itself: browser and device, screen, storage use, connection, page timings. It reads this only to show it to you on that page. Nothing is saved and nothing is sent anywhere; the page only asks this website for its build file (<code>stats.json</code>) and times three small requests to it.",
   "t": "<strong>전문가용 통계.</strong> 디버그 페이지(설정 › DEBUG, <code>/debug/</code>)는 브라우저가 페이지에 알려 주는 자기 정보를 보여 줍니다: 브라우저와 기기, 화면, 저장 공간 사용량, 연결, 페이지 로딩 시간. 이 정보는 그 페이지에서 보여 주기 위해서만 읽습니다. 아무것도 저장하거나 보내지 않으며, 페이지는 이 웹사이트에 빌드 파일(<code>stats.json</code>)만 요청하고 그 파일에 작은 요청을 세 번 보내 시간을 잽니다."
  },
- "408db1132fe2": {
-  "en": "The game keeps your saves, your achievements and your settings (language, text size, sound volume, Dev Mode, and whether you closed or finished the guide for new players) on your device: in the browser’s storage (IndexedDB) when you play in a browser, or in the game’s own folder when it’s installed on a computer or a phone. It has no account, no ads and no analytics, and it sends nothing anywhere. In a browser, picking Chinese, Japanese, Korean, Arabic, Thai or Hindi downloads that language’s letters from this same website, and opening an office in a new region downloads the names of the (made-up) people who live there. “Move a save to another device” gives you your save as text to copy yourself, and “Export” under a list of gambits does the same with that list. The game reads what you copied elsewhere only when you press “Paste” there, and only to show you the gambits in it. The Privacy policy and Terms of service buttons in the game’s Settings open this website in your browser.",
-  "t": "게임은 여러분의 저장, 업적, 설정(언어, 글자 크기, 소리 크기, 개발자 모드, 새 플레이어를 위한 안내를 닫았거나 끝냈는지 여부)을 여러분의 기기에 보관합니다. 브라우저에서 플레이하면 브라우저의 저장소(IndexedDB)에, 컴퓨터나 휴대전화에 설치하면 게임 자체 폴더에 보관합니다. 계정도, 광고도, 분석도 없으며 어디로도 아무것도 보내지 않습니다. 브라우저에서 중국어, 일본어, 한국어, 아랍어, 태국어, 힌디어를 고르면 그 언어의 글자를 바로 이 웹사이트에서 내려받고, 새 지역에 사무소를 열면 그곳에 사는 (지어낸) 사람들의 이름을 내려받습니다. “저장을 다른 기기로 옮기기”는 저장을 직접 복사할 수 있는 텍스트로 보여 주며, 갬빗 목록 아래의 “내보내기”도 그 목록을 똑같이 보여 줍니다. 게임은 여러분이 그곳에서 “붙여넣기”를 누를 때만 다른 곳에서 복사한 내용을 읽으며, 그 안의 갬빗을 보여 주는 데에만 씁니다. 게임 설정의 개인정보 처리방침 버튼과 서비스 약관 버튼은 여러분의 브라우저에서 이 웹사이트를 엽니다."
- },
  "47f7c5e212cb": {
   "en": "<strong>Everything, in a browser:</strong> clear this website’s data in your browser’s settings.",
   "t": "<strong>전부, 브라우저에서:</strong> 브라우저 설정에서 이 웹사이트의 데이터를 지우세요."
@@ -58,6 +54,10 @@
  "94cb534736ad": {
   "en": "The game",
   "t": "게임"
+ },
+ "980e9391fd6a": {
+  "en": "The game keeps your saves, your achievements and your settings (language, text size, sound volume, the focus shadow on the map, Dev Mode, and whether you closed or finished the guide for new players) on your device: in the browser’s storage (IndexedDB) when you play in a browser, or in the game’s own folder when it’s installed on a computer or a phone. It has no account, no ads and no analytics, and it sends nothing anywhere. In a browser, picking Chinese, Japanese, Korean, Arabic, Thai or Hindi downloads that language’s letters from this same website, and opening an office in a new region downloads the names of the (made-up) people who live there. “Move a save to another device” gives you your save as text to copy yourself, and “Export” under a list of gambits does the same with that list. The game reads what you copied elsewhere only when you press “Paste” there, and only to show you the gambits in it. The Privacy policy and Terms of service buttons in the game’s Settings open this website in your browser.",
+  "t": "게임은 여러분의 저장, 업적, 설정(언어, 글자 크기, 소리 크기, 지도의 강조 그림자, 개발자 모드, 새 플레이어를 위한 안내를 닫았거나 끝냈는지 여부)을 여러분의 기기에 보관합니다. 브라우저에서 플레이하면 브라우저의 저장소(IndexedDB)에, 컴퓨터나 휴대전화에 설치하면 게임 자체 폴더에 보관합니다. 계정도, 광고도, 분석도 없으며 어디로도 아무것도 보내지 않습니다. 브라우저에서 중국어, 일본어, 한국어, 아랍어, 태국어, 힌디어를 고르면 그 언어의 글자를 바로 이 웹사이트에서 내려받고, 새 지역에 사무소를 열면 그곳에 사는 (지어낸) 사람들의 이름을 내려받습니다. “저장을 다른 기기로 옮기기”는 저장을 직접 복사할 수 있는 텍스트로 보여 주며, 갬빗 목록 아래의 “내보내기”도 그 목록을 똑같이 보여 줍니다. 게임은 여러분이 그곳에서 “붙여넣기”를 누를 때만 다른 곳에서 복사한 내용을 읽으며, 그 안의 갬빗을 보여 주는 데에만 씁니다. 게임 설정의 개인정보 처리방침 버튼과 서비스 약관 버튼은 여러분의 브라우저에서 이 웹사이트를 엽니다."
  },
  "9a1fc1731f62": {
   "en": "Questions",

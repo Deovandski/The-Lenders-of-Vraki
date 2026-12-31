@@ -218,6 +218,9 @@ msgstr "Một cuộc đột kích hỏng bét ở Cruro, và Sanbi thôi mời r
 msgid "A rival bought a verdict against you. Two shops are theirs now, and they've closed them."
 msgstr "Một đối thủ mua phán quyết chống lại bạn. Hai cửa tiệm giờ là của họ, và họ đã đóng cửa cả hai."
 
+msgid "A rival takes no part of what you earn. {n} days after the day it's due they come by. If there isn't enough, they leave with what there is and with borrowers of yours, for a year, and they remember it."
+msgstr "Đối thủ không lấy phần nào trong thu nhập của bạn. {n} ngày sau hạn trả, họ ghé qua. Nếu tiền không đủ, họ ra về với những gì có và với người vay của bạn, trong một năm, và họ sẽ nhớ chuyện đó."
+
 msgid "A rounding error"
 msgstr "Một lỗi làm tròn"
 
@@ -395,6 +398,9 @@ msgstr "Được rồi"
 msgid "All the quests"
 msgstr "Mọi nhiệm vụ"
 
+msgid "All you will ever pay back for this loan, however long it takes."
+msgstr "Tất cả những gì bạn sẽ phải trả cho khoản vay này, dù kéo dài bao lâu."
+
 msgid "Almost 80 years on the road and never revived once. Forway raised its revival fees that year."
 msgstr "Gần 80 năm trên đường mà chưa từng phải hồi sinh. Năm đó Forway tăng phí hồi sinh."
 
@@ -558,6 +564,9 @@ msgstr "Lúc rộng nhất. Forway phạt họ, và họ nộp phạt bằng cá
 msgid "At its worst, with adventurers after its head."
 msgstr "Lúc tồi tệ nhất, với các nhà mạo hiểm săn đầu nó."
 
+msgid "At most"
+msgstr "Nhiều nhất"
+
 msgid "At the gathering, every year"
 msgstr "Ở cuộc họp mặt, hằng năm"
 
@@ -578,6 +587,9 @@ msgstr "Quay lại"
 
 msgid "Back among the living. They rest, and then take the next quest to pay you."
 msgstr "Trở lại với người sống. Họ nghỉ ngơi, rồi nhận nhiệm vụ tiếp theo để trả bạn."
+
+msgid "Back in 30 days"
+msgstr "Trả sau 30 ngày"
 
 msgid "Back the clerks"
 msgstr "Đứng về phía thư ký"
@@ -738,14 +750,26 @@ msgstr "Tìm thấy xác"
 msgid "Book"
 msgstr "Sách"
 
+msgid "Borrow"
+msgstr "Vay"
+
 msgid "Borrow from Forway"
 msgstr "Vay của Forway"
+
+msgid "Borrow from them"
+msgstr "Vay của họ"
+
+msgid "Borrow money"
+msgstr "Vay tiền"
 
 msgid "Borrow {money} from Forway to pay Forway"
 msgstr "Vay {money} của Forway để trả Forway"
 
 msgid "Borrowed from Forway"
 msgstr "Vay của Forway"
+
+msgid "Borrowed from rivals"
+msgstr "Vay của đối thủ"
 
 msgid "Borrowed from six lenders for one quest and never came back. All six still have the contract."
 msgstr "Đã vay của sáu chủ nợ cho một nhiệm vụ rồi không bao giờ trở về. Cả sáu vẫn còn giữ hợp đồng."
@@ -905,6 +929,9 @@ msgstr "theo năm"
 
 msgid "by you"
 msgstr "do bạn"
+
+msgid "Called in"
+msgstr "Bị đòi"
 
 msgid "Calm down"
 msgstr "Xoa dịu"
@@ -1703,6 +1730,12 @@ msgstr "Các gia đình cướp Flatland"
 msgid "Flatland's bandit guilds"
 msgstr "Các hội cướp của Flatland"
 
+msgid "Focus shadow on the map: off"
+msgstr "Bóng làm nổi trên bản đồ: tắt"
+
+msgid "Focus shadow on the map: on"
+msgstr "Bóng làm nổi trên bản đồ: bật"
+
 msgid "Fog"
 msgstr "Sương mù"
 
@@ -1882,6 +1915,9 @@ msgstr "Forway thôi ép và thay vào đó trả tiền cho thợ săn làm nh�
 
 msgid "Forway takes it out of what you store with it. What's missing after that is called in, and any of it that's left after the next council finishes the house for good."
 msgstr "Forway lấy từ số tiền bạn gửi ở đó. Phần còn thiếu sẽ bị đòi, và nếu sau hội đồng tới vẫn còn nợ, gia tộc chấm dứt hẳn."
+
+msgid "Forway takes its part of what you earn until it's paid, and never asks for more than {n} times the loan. A council calls it in once it's a year old: then Forway takes nine tenths, and what's left after one more council ends the house."
+msgstr "Forway lấy phần của mình trong thu nhập của bạn cho tới khi trả hết, và không bao giờ đòi quá {n} lần khoản vay. Khi khoản vay được một năm, hội đồng sẽ đòi nợ: lúc đó Forway lấy chín phần mười, và nếu sau một hội đồng nữa vẫn còn nợ, gia tộc chấm dứt."
 
 msgid "Forway takes nine tenths"
 msgstr "Forway lấy chín phần mười"
@@ -2741,6 +2777,9 @@ msgstr "Nếu hôm nay là năm 1390, {house} sẽ nhận: {ending}"
 
 msgid "If any of the debt is left after the next council, the house is finished, and it's a final end."
 msgstr "Nếu sau hội đồng tới vẫn còn nợ, gia tộc chấm dứt, và đó là kết thúc hẳn."
+
+msgid "If the loan isn't paid back at this council, Forway calls it in and takes nine tenths of what you earn."
+msgstr "Nếu tới hội đồng này khoản vay vẫn chưa trả, Forway sẽ đòi nợ và lấy chín phần mười thu nhập của bạn."
 
 msgid "If you sell"
 msgstr "Nếu bạn bán"
@@ -3859,11 +3898,20 @@ msgstr "Không ai giận bạn ở bất cứ đâu."
 msgid "Nobody is asking now. Adventurers walk into your offices by themselves."
 msgstr "Hiện không ai hỏi vay. Mạo hiểm giả tự bước vào văn phòng của bạn."
 
+msgid "Nobody is left at {rival} to ask for what you borrowed. How sad."
+msgstr "Phía {rival} chẳng còn ai để đòi số tiền bạn đã vay. Buồn làm sao."
+
 msgid "Nobody left to carry the name"
 msgstr "Không còn ai mang cái tên này"
 
 msgid "Nobody lends forever. When they stop by themselves, you get half back of what you paid for your part of the business."
 msgstr "Không ai cho vay mãi mãi. Khi họ tự ngừng, bạn nhận lại một nửa số tiền đã trả cho phần của mình."
+
+msgid "Nobody owes the house anything, and there isn't enough for a loan."
+msgstr "Không ai nợ gia tộc gì cả, và tiền không đủ cho một khoản vay."
+
+msgid "Nobody owes you anything, and there isn't enough for a loan. Borrow from Forway or a rival, or lend the little that's left."
+msgstr "Không ai nợ bạn gì cả, và tiền không đủ cho một khoản vay. Hãy vay của Forway hoặc một đối thủ, hoặc cho vay chút ít còn lại."
 
 msgid "Nobody talks"
 msgstr "Không ai hé răng"
@@ -3891,6 +3939,9 @@ msgstr "Thường"
 
 msgid "Northpoint"
 msgstr "Northpoint"
+
+msgid "Not enough for a loan"
+msgstr "Không đủ cho một khoản vay"
 
 msgid "Not enough money for a loan of {money}"
 msgstr "Không đủ tiền cho khoản vay {money}"
@@ -3934,11 +3985,17 @@ msgstr "Chẳng có gì xảy ra"
 msgid "Nothing left to fight. The brewers go back to work under the new Alcohol Leader."
 msgstr "Chẳng còn gì để chống. Dân ủ bia trở lại làm việc dưới Lãnh đạo Rượu mới."
 
+msgid "Nothing left to lend"
+msgstr "Không còn gì để cho vay"
+
 msgid "Nothing personal. It's never personal. That's the point."
 msgstr "Không có gì riêng tư. Chẳng bao giờ là chuyện riêng tư. Ý là thế đấy."
 
 msgid "Nothing saved yet. The game saves itself at every council, and you can save as often as you like."
 msgstr "Chưa lưu gì. Trò chơi tự lưu ở mỗi hội đồng, và bạn có thể lưu bao nhiêu lần tùy thích."
+
+msgid "Nothing to lend"
+msgstr "Không có tiền cho vay"
 
 msgid "Nothing to pay"
 msgstr "Không có gì phải trả"
@@ -4210,6 +4267,9 @@ msgstr "Người này ra lệnh, người kia thích nghe lệnh"
 msgid "One knock, or one shop taken, and they turn on you."
 msgstr "Một lần gõ cửa, hoặc một cửa tiệm bị lấy, là họ quay lưng với bạn."
 
+msgid "One loan from Forway and one from a rival is all you can have at a time."
+msgstr "Mỗi lúc bạn chỉ có thể có một khoản vay từ Forway và một khoản từ đối thủ."
+
 msgid "One nation"
 msgstr "Một quốc gia"
 
@@ -4339,6 +4399,9 @@ msgstr "Trên {raids}, có thể bị khám xét. Ở mức {exile}, vùng đó 
 msgid "Owed to Forway"
 msgstr "Nợ Forway"
 
+msgid "Owed to rivals"
+msgstr "Nợ đối thủ"
+
 msgid "Owes"
 msgstr "Nợ"
 
@@ -4368,6 +4431,9 @@ msgstr "Đã trả lại"
 
 msgid "Paid back to Forway"
 msgstr "Trả lại Forway"
+
+msgid "Paid back to rivals"
+msgstr "Trả lại đối thủ"
 
 msgid "Paid for the revivals of strangers with borrowed money, and owed half of Triangle City for it."
 msgstr "Đã trả tiền hồi sinh cho người lạ bằng tiền đi vay, và vì thế mắc nợ nửa Triangle City."
@@ -4778,6 +4844,10 @@ msgstr "{rival} đã phá đình chiến. Hóa ra nó chỉ là tờ giấy."
 msgid "{rival} came by in {town} to talk about the windows. It cost {money}, and the windows are fine."
 msgstr "{rival} ghé {town} để nói chuyện về mấy cái cửa sổ. Tốn {money}, và mấy cái cửa sổ vẫn ổn."
 
+msgid "{rival} came for their money. They took {money}, and a borrower of yours in {town} for a year."
+msgid_plural "{rival} came for their money. They took {money}, and {n} of your borrowers for a year. {town} watched from the windows."
+msgstr[0] "{rival} đến lấy tiền. Họ lấy {money}, và {n} người vay của bạn trong một năm. {town} đứng nhìn từ cửa sổ."
+
 msgid "{rival} closed the book in {town} for the last time. The queue at your door is a little longer."
 msgstr "{rival} đóng sổ ở {town} lần cuối. Hàng người trước cửa bạn dài thêm một chút."
 
@@ -4793,6 +4863,9 @@ msgstr "{rival} đã hết thời. Tấm biển ở {town} bị gỡ xuống tr�
 
 msgid "{rival} know somebody everywhere. For a year, new offices are cheaper."
 msgstr "{rival} quen người ở khắp nơi. Trong một năm, văn phòng mới rẻ hơn."
+
+msgid "{rival} lent you {money}. In thirty days they want {back} back. They shook your hand, and kept hold of it for a while."
+msgstr "{rival} cho bạn vay {money}. Ba mươi ngày nữa phải trả {back}. Hai bên bắt tay, và tay bạn bị giữ lại một lúc."
 
 msgid "{rival} lent {other} a hand. Nobody has said what it cost."
 msgstr "{rival} đã giúp {other} một tay. Chưa ai nói việc đó tốn bao nhiêu."
@@ -4820,6 +4893,9 @@ msgstr "{rival} kể chuyện về bạn khắp {region}. Vài chuyện là th�
 
 msgid "{rival} told you which page Forway doesn't read. The next bill will be smaller."
 msgstr "{rival} mách bạn Forway không đọc trang nào. Hóa đơn tới sẽ nhỏ hơn."
+
+msgid "{rival} wanted their loan back, and there wasn't enough. They took {money}, and borrowers of yours for what was missing. Those shops are theirs for a year. That settles it: you owe them nothing now. They won't forget it, though."
+msgstr "{rival} muốn lấy lại khoản cho vay, và tiền không đủ. Họ lấy {money}, và lấy người vay của bạn bù cho phần còn thiếu. Những cửa tiệm đó là của họ trong một năm. Vậy là xong: giờ bạn không nợ họ gì nữa. Nhưng họ sẽ không quên đâu."
 
 msgid "{rival} works for you now. The sign in {town} stays, and the money doesn't."
 msgstr "{rival} giờ làm việc cho bạn. Tấm biển ở {town} ở lại, còn tiền thì không."
@@ -5431,6 +5507,9 @@ msgstr "Đưa một bản sao gia tộc này tới 1390"
 msgid "Take it out"
 msgstr "Bỏ ra"
 
+msgid "Take it out of Forway"
+msgstr "Rút khỏi Forway"
+
 msgid "Take it, take it! We'll talk about it later."
 msgstr "Cầm đi, cầm đi! Chuyện đó ta nói sau."
 
@@ -5653,8 +5732,14 @@ msgstr "Người đòi nợ bảo tiền nằm ở cánh cửa. Thư ký bảo t
 msgid "The contract with the baron goes bad. Kozaku and two others start robbing the baron's family."
 msgstr "Hợp đồng với nam tước đổ bể. Kozaku và hai người khác bắt đầu cướp của gia đình nam tước."
 
+msgid "The council came, and the loan from Forway wasn't paid back. Forway called it in: {money}."
+msgstr "Hội đồng đã tới, và khoản vay từ Forway vẫn chưa trả. Forway đòi nợ: {money}."
+
 msgid "The council of {year}"
 msgstr "Hội đồng năm {year}"
+
+msgid "The day they come by for it. If there isn't enough, they take what there is, and borrowers of yours for a year."
+msgstr "Ngày họ ghé qua lấy tiền. Nếu không đủ, họ lấy những gì có, và cả người vay của bạn trong một năm."
 
 msgid "The day this loan has to be paid back."
 msgstr "Ngày phải trả khoản vay này."
@@ -5815,11 +5900,8 @@ msgstr "Không tải được bộ chữ cho ngôn ngữ này"
 msgid "The loan"
 msgstr "Khoản vay"
 
-msgid "The loan from Forway has grown past anything it was. Forway called the debt in: {money}."
-msgstr "Khoản vay từ Forway đã phình to hơn mọi mức trước đây. Forway đòi nợ: {money}."
-
-msgid "The loan from Forway has grown past anything it was. You owe {money}. Until it's paid, Forway takes nine tenths of everything you earn. If any of it is still owed after the next council, the house is finished, and it's a final end."
-msgstr "Khoản vay từ Forway đã phình to hơn mọi mức trước đây. Bạn nợ {money}. Cho tới khi trả hết, Forway lấy chín phần mười mọi thu nhập của bạn. Nếu sau hội đồng tới vẫn còn nợ, gia tộc chấm dứt, và đó là kết thúc thật sự."
+msgid "The loan from Forway is more than a year old, and it isn't paid back. You owe {money}. Until it's paid, Forway takes nine tenths of everything you earn. If any of it is still owed after the next council, the house is finished, and it's a final end."
+msgstr "Khoản vay từ Forway đã hơn một năm mà vẫn chưa trả. Bạn nợ {money}. Cho tới khi trả hết, Forway lấy chín phần mười mọi thu nhập của bạn. Nếu sau hội đồng tới vẫn còn nợ, gia tộc chấm dứt, và đó là kết thúc thật sự."
 
 msgid "The most a region can take: shark terms, every extension, and the shop when nobody pays. It lets go before Forway comes."
 msgstr "Hết mức một vùng chịu nổi: điều kiện cắt cổ, mọi lần gia hạn, và cửa tiệm khi không ai trả. Buông ra trước khi Forway tới."
@@ -6160,6 +6242,9 @@ msgstr "Có nhiều hơn tỷ lệ này so với nhu cầu của mọi người.
 msgid "There is too little of it. The price stays, and Forway pays this much on top, out of tax money, to whoever brings some."
 msgstr "Có quá ít. Giá giữ nguyên, và Forway trả thêm chừng này, bằng tiền thuế, cho ai mang hàng đến."
 
+msgid "There isn't enough for a loan, and nobody owes you any. Borrow from Forway or a rival, and lend that."
+msgstr "Tiền không đủ cho một khoản vay, và không ai nợ bạn. Hãy vay của Forway hoặc một đối thủ, rồi cho vay số tiền đó."
+
 msgid "There isn't enough of it for everybody, so nobody may put it in their barns today."
 msgstr "Không đủ cho tất cả mọi người, nên hôm nay không ai được cất nó vào kho."
 
@@ -6208,6 +6293,9 @@ msgstr "Họ mua hết người vay trễ hạn của bạn trừ khi bạn tớ
 msgid "They call in favors you can't refuse. From about 1220 they work in the open, so everyone knows whose money you use."
 msgstr "Họ đòi những ân huệ bạn không thể từ chối. Từ khoảng 1220 họ làm việc công khai, nên ai cũng biết bạn dùng tiền của ai."
 
+msgid "They came for it"
+msgstr "Họ đã đến lấy"
+
 msgid "They can't pay for another month."
 msgstr "Họ không trả nổi thêm một tháng."
 
@@ -6219,6 +6307,9 @@ msgstr "Họ dẹp bọn cướp đối thủ và thu nợ ngay lập tức, tr�
 
 msgid "They closed for good. Without you, they would have lasted longer."
 msgstr "Họ đóng cửa vĩnh viễn. Không có bạn, họ đã trụ được lâu hơn."
+
+msgid "They come"
+msgstr "Họ đến"
 
 msgid "They didn't pay on the day. What they owe keeps growing for a while, and in the end they leave town with it."
 msgstr "Họ không trả đúng ngày. Món nợ còn lớn thêm một thời gian, và cuối cùng họ rời thị trấn cùng với nó."
@@ -6243,6 +6334,9 @@ msgstr "Họ phát hiện"
 
 msgid "They found out who sent it."
 msgstr "Họ đã tìm ra ai gửi."
+
+msgid "They had to come for their money."
+msgstr "Họ phải tự đến lấy tiền của mình."
 
 msgid "They have a quest, a map, and no money for rope. They offer you a part of whatever is at the end of it."
 msgstr "Họ có một nhiệm vụ, một tấm bản đồ, và không có tiền mua dây thừng. Họ mời bạn một phần của bất cứ thứ gì ở cuối đường."
@@ -6496,6 +6590,9 @@ msgstr "Todame"
 msgid "Today"
 msgstr "Hôm nay"
 
+msgid "Today {rival} wants {money} back, and it isn't there. They'll come for it in {days} days."
+msgstr "Hôm nay {rival} muốn lấy lại {money}, mà tiền thì không có. {days} ngày nữa họ sẽ đến lấy."
+
 msgid "Today's price where it's made, against the usual one."
 msgstr "Giá hôm nay ở nơi làm ra, so với giá thường."
 
@@ -6715,6 +6812,9 @@ msgstr "Tới {date}."
 msgid "Up before the sun. Less of your money is lost."
 msgstr "Dậy trước mặt trời. Tiền của bạn mất ít hơn."
 
+msgid "Use the money for the bill"
+msgstr "Dùng tiền trả hóa đơn"
+
 msgid "Use the quiet"
 msgstr "Tận dụng lúc yên ắng"
 
@@ -6856,6 +6956,9 @@ msgstr "Lời bạn bè"
 msgid "What goods and your clients' grants brought, and what was lost on goods."
 msgstr "Hàng hóa và giấy phép của khách hàng mang về bao nhiêu, và mất bao nhiêu vì hàng hóa."
 
+msgid "What if you can't pay it back?"
+msgstr "Nếu bạn không trả nổi thì sao?"
+
 msgid "What ire does"
 msgstr "Phẫn nộ gây ra điều gì"
 
@@ -6945,6 +7048,15 @@ msgstr "Những gì bạn kiếm ở Tolerideme được giữ lại tới cuộ
 
 msgid "What you have out on loan, in gold, and the five biggest of the other lenders."
 msgstr "Số tiền bạn đang cho vay, màu vàng, và năm chủ nợ khác lớn nhất."
+
+msgid "What you owe"
+msgstr "Bạn đang nợ gì"
+
+msgid "What you owe them"
+msgstr "Số tiền bạn nợ họ"
+
+msgid "What you owe them on the day. Pay it back sooner, and it's less."
+msgstr "Số tiền bạn nợ họ vào ngày đó. Trả sớm hơn thì ít hơn."
 
 msgid "What you told Forway made them weaker than they'd have been without you."
 msgstr "Những gì bạn kể với Forway khiến họ yếu hơn so với khi không có bạn."
@@ -7219,6 +7331,12 @@ msgstr "Bạn trả lời một lá thư"
 msgid "You begin with this many times the usual money."
 msgstr "Bạn bắt đầu với gấp chừng này lần số tiền thông thường."
 
+msgid "You borrowed from another lender. They come for it a few days after the day it's due."
+msgstr "Bạn đã vay của một người cho vay khác. Họ sẽ đến lấy vài ngày sau hạn trả."
+
+msgid "You borrowed from them, and they got it back."
+msgstr "Bạn đã vay của họ, và họ đã nhận lại tiền."
+
 msgid "You both lend in the same towns."
 msgstr "Hai bên cùng cho vay ở những thị trấn giống nhau."
 
@@ -7284,6 +7402,9 @@ msgstr "Bạn trở lại với gia tộc đã làm việc không có bạn"
 
 msgid "You cross the desert for free, and rivals pay or stay out."
 msgstr "Bạn băng sa mạc miễn phí, còn đối thủ thì trả tiền hoặc ở ngoài."
+
+msgid "You didn't pay"
+msgstr "Bạn không trả"
 
 msgid "You do the running. I'll do the resting."
 msgstr "Bạn cứ chạy. Tôi lo phần nghỉ."
@@ -7384,11 +7505,17 @@ msgstr "Bạn đã cho {who} nghỉ việc. {town} không có quản gia."
 msgid "You never need the market. The house does well without it, and nothing here goes wrong while you don't look."
 msgstr "Bạn không bao giờ bắt buộc phải dùng chợ. Gia tộc vẫn ổn khi thiếu nó, và ở đây không gì hỏng trong lúc bạn không nhìn."
 
+msgid "You owe"
+msgstr "Bạn đang nợ"
+
 msgid "You owe Forway"
 msgstr "Bạn nợ Forway"
 
 msgid "You owe Forway for a loan of its own. It grows every day, and takes a share of what you earn until it's paid."
 msgstr "Bạn nợ Forway một khoản vay của chính nó. Nó lớn lên mỗi ngày, và lấy một phần thu nhập của bạn tới khi trả hết."
+
+msgid "You owe {who}"
+msgstr "Bạn nợ {who}"
 
 msgid "You own a part of their business, and they liked the price."
 msgstr "Bạn sở hữu một phần việc làm ăn của họ, và họ thích cái giá đó."
@@ -7396,8 +7523,14 @@ msgstr "Bạn sở hữu một phần việc làm ăn của họ, và họ thíc
 msgid "You own all of their business. It pays you every month, buys your late loans at the full price, and does nothing against you."
 msgstr "Toàn bộ việc làm ăn của họ là của bạn. Nó trả tiền cho bạn hằng tháng, mua các khoản vay trễ hạn của bạn với giá đầy đủ, và không làm gì chống lại bạn."
 
+msgid "You paid back"
+msgstr "Bạn đã trả"
+
 msgid "You paid for something they wanted."
 msgstr "Bạn đã trả tiền cho thứ họ muốn."
+
+msgid "You paid {rival} back: {money}. They counted it twice, and looked almost disappointed."
+msgstr "Bạn đã trả nợ cho {rival}: {money}. Tiền được đếm hai lần, với vẻ gần như thất vọng."
 
 msgid "You run a guild that lends money. It's the year {year}. Loans run for thirty days, and a day is a second."
 msgstr "Bạn điều hành một hội cho vay tiền. Đây là năm {year}. Khoản vay kéo dài ba mươi ngày, và một ngày là một giây."

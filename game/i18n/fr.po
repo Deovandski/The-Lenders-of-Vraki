@@ -219,6 +219,9 @@ msgstr "Un raid tourne mal à Cruro, et Sanbi arrête de payer à boire."
 msgid "A rival bought a verdict against you. Two shops are theirs now, and they've closed them."
 msgstr "Un rival a acheté un verdict contre toi. Deux boutiques sont à lui maintenant, et il les a fermées."
 
+msgid "A rival takes no part of what you earn. {n} days after the day it's due they come by. If there isn't enough, they leave with what there is and with borrowers of yours, for a year, and they remember it."
+msgstr "Un rival ne prend rien sur ce que tu gagnes. {n} jours après l’échéance, ils passent te voir. S’il n’y a pas assez, ils repartent avec ce qu’il y a et avec des emprunteurs à toi, pour un an, et ils s’en souviennent."
+
 msgid "A rounding error"
 msgstr "Une erreur d’arrondi"
 
@@ -396,6 +399,9 @@ msgstr "D’accord"
 msgid "All the quests"
 msgstr "Toutes les quêtes"
 
+msgid "All you will ever pay back for this loan, however long it takes."
+msgstr "Tout ce que tu rembourseras pour ce prêt, même si cela prend longtemps."
+
 msgid "Almost 80 years on the road and never revived once. Forway raised its revival fees that year."
 msgstr "Presque 80 ans sur les routes, et pas une seule réanimation. Cette année-là, Forway en a augmenté le tarif."
 
@@ -560,6 +566,9 @@ msgstr "Au plus large de son étendue. Forway leur met des amendes, et ils les p
 msgid "At its worst, with adventurers after its head."
 msgstr "Au pire de sa forme, avec des aventuriers qui veulent sa tête."
 
+msgid "At most"
+msgstr "Au plus"
+
 msgid "At the gathering, every year"
 msgstr "À l’assemblée, chaque année"
 
@@ -580,6 +589,9 @@ msgstr "Retour"
 
 msgid "Back among the living. They rest, and then take the next quest to pay you."
 msgstr "De retour parmi les vivants. Un peu de repos, puis la prochaine quête pour te payer."
+
+msgid "Back in 30 days"
+msgstr "À rendre dans 30 jours"
 
 msgid "Back the clerks"
 msgstr "Soutenir les commis"
@@ -725,14 +737,26 @@ msgstr "Corps retrouvé"
 msgid "Book"
 msgstr "Livre"
 
+msgid "Borrow"
+msgstr "Emprunter"
+
 msgid "Borrow from Forway"
 msgstr "Emprunter à Forway"
+
+msgid "Borrow from them"
+msgstr "Leur emprunter de l’argent"
+
+msgid "Borrow money"
+msgstr "Emprunter de l’argent"
 
 msgid "Borrow {money} from Forway to pay Forway"
 msgstr "Emprunter {money} à Forway pour payer Forway"
 
 msgid "Borrowed from Forway"
 msgstr "Emprunté à Forway"
+
+msgid "Borrowed from rivals"
+msgstr "Emprunté à des rivaux"
 
 msgid "Borrowed from six lenders for one quest and never came back. All six still have the contract."
 msgstr "A emprunté à six prêteurs pour une seule mission, et n’a plus jamais donné signe de vie. Les six ont encore le contrat."
@@ -889,6 +913,9 @@ msgstr "par an"
 
 msgid "by you"
 msgstr "par toi"
+
+msgid "Called in"
+msgstr "Réclamé"
 
 msgid "Calm down"
 msgstr "Apaiser"
@@ -1686,6 +1713,12 @@ msgstr "Familles de bandits de Flatland"
 msgid "Flatland's bandit guilds"
 msgstr "Guildes de bandits de Flatland"
 
+msgid "Focus shadow on the map: off"
+msgstr "Ombre de mise en valeur sur la carte : désactivée"
+
+msgid "Focus shadow on the map: on"
+msgstr "Ombre de mise en valeur sur la carte : activée"
+
 msgid "Fog"
 msgstr "Brouillard"
 
@@ -1865,6 +1898,9 @@ msgstr "Forway arrête d’insister et paie plutôt des chasseurs pour devenir a
 
 msgid "Forway takes it out of what you store with it. What's missing after that is called in, and any of it that's left after the next council finishes the house for good."
 msgstr "Forway le prend sur ce que tu déposes chez lui. Ce qui manque ensuite est réclamé, et s’il en reste après le prochain conseil, la maison est finie pour de bon."
+
+msgid "Forway takes its part of what you earn until it's paid, and never asks for more than {n} times the loan. A council calls it in once it's a year old: then Forway takes nine tenths, and what's left after one more council ends the house."
+msgstr "Forway prend sa part de ce que tu gagnes jusqu’au remboursement, et ne demande jamais plus de {n} fois le prêt. Quand il a un an, un conseil le réclame : Forway prend alors neuf dixièmes, et ce qui reste après un conseil de plus met fin à la maison."
 
 msgid "Forway takes nine tenths"
 msgstr "Forway prend neuf dixièmes"
@@ -2728,6 +2764,9 @@ msgstr "Si 1390 arrivait aujourd’hui, {house} aurait : {ending}"
 
 msgid "If any of the debt is left after the next council, the house is finished, and it's a final end."
 msgstr "S’il reste une partie de la dette après le prochain conseil, la maison est finie, et c’est une fin définitive."
+
+msgid "If the loan isn't paid back at this council, Forway calls it in and takes nine tenths of what you earn."
+msgstr "Si le prêt n’est pas remboursé à ce conseil, Forway le réclame et prend neuf dixièmes de ce que tu gagnes."
 
 msgid "If you sell"
 msgstr "Si tu vends"
@@ -3850,11 +3889,20 @@ msgstr "Personne n’est en colère contre toi, nulle part."
 msgid "Nobody is asking now. Adventurers walk into your offices by themselves."
 msgstr "Personne ne demande rien pour l’instant. Les aventuriers viennent d’eux-mêmes à tes bureaux."
 
+msgid "Nobody is left at {rival} to ask for what you borrowed. How sad."
+msgstr "Chez {rival}, il ne reste personne pour réclamer ce que tu as emprunté. Que c’est triste."
+
 msgid "Nobody left to carry the name"
 msgstr "Plus personne pour porter le nom"
 
 msgid "Nobody lends forever. When they stop by themselves, you get half back of what you paid for your part of the business."
 msgstr "Personne ne prête pour toujours. Le jour où ils arrêtent d’eux-mêmes, tu récupères la moitié de ce que tu as payé pour ta part de l’affaire."
+
+msgid "Nobody owes the house anything, and there isn't enough for a loan."
+msgstr "Personne ne doit rien à la maison, et il n’y a pas assez pour un prêt."
+
+msgid "Nobody owes you anything, and there isn't enough for a loan. Borrow from Forway or a rival, or lend the little that's left."
+msgstr "Personne ne te doit rien, et il n’y a pas assez pour un prêt. Emprunte à Forway ou à un rival, ou prête le peu qui reste."
 
 msgid "Nobody talks"
 msgstr "Personne ne parle"
@@ -3882,6 +3930,9 @@ msgstr "Normal"
 
 msgid "Northpoint"
 msgstr "Northpoint"
+
+msgid "Not enough for a loan"
+msgstr "Pas assez pour un prêt"
 
 msgid "Not enough money for a loan of {money}"
 msgstr "Pas assez d’argent pour un prêt de {money}"
@@ -3925,11 +3976,17 @@ msgstr "Il ne s’est rien passé"
 msgid "Nothing left to fight. The brewers go back to work under the new Alcohol Leader."
 msgstr "Plus rien à combattre. Les brasseurs se remettent au travail sous le nouvel Alcohol Leader."
 
+msgid "Nothing left to lend"
+msgstr "Plus rien à prêter"
+
 msgid "Nothing personal. It's never personal. That's the point."
 msgstr "Rien de personnel. Ce n’est jamais personnel. C’est le principe."
 
 msgid "Nothing saved yet. The game saves itself at every council, and you can save as often as you like."
 msgstr "Rien de sauvegardé pour l’instant. Le jeu se sauvegarde tout seul à chaque conseil, et tu peux sauvegarder aussi souvent que tu veux."
+
+msgid "Nothing to lend"
+msgstr "Rien à prêter"
 
 msgid "Nothing to pay"
 msgstr "Rien à payer"
@@ -4213,6 +4270,9 @@ msgstr "L’un donne des ordres, l’autre aime ça"
 msgid "One knock, or one shop taken, and they turn on you."
 msgstr "Un coup à la porte, ou une boutique prise, et ils se retournent contre toi."
 
+msgid "One loan from Forway and one from a rival is all you can have at a time."
+msgstr "Un prêt de Forway et un prêt d’un rival : tu ne peux pas en avoir plus à la fois."
+
 msgid "One nation"
 msgstr "Une seule nation"
 
@@ -4342,6 +4402,9 @@ msgstr "Au-dessus de {raids}, il peut y avoir des descentes. À {exile}, la rég
 msgid "Owed to Forway"
 msgstr "Dû à Forway"
 
+msgid "Owed to rivals"
+msgstr "Dû à des rivaux"
+
 msgid "Owes"
 msgstr "Doit"
 
@@ -4371,6 +4434,9 @@ msgstr "Remboursé"
 
 msgid "Paid back to Forway"
 msgstr "Remboursé à Forway"
+
+msgid "Paid back to rivals"
+msgstr "Remboursé à des rivaux"
 
 msgid "Paid for the revivals of strangers with borrowed money, and owed half of Triangle City for it."
 msgstr "A payé la réanimation d’inconnus avec de l’argent emprunté, et devait pour ça de l’argent à la moitié de Triangle City."
@@ -4785,6 +4851,11 @@ msgstr "{rival} a rompu la trêve. Ce n’était que du papier, apparemment."
 msgid "{rival} came by in {town} to talk about the windows. It cost {money}, and the windows are fine."
 msgstr "{rival} est passé à {town} pour parler des fenêtres. Ça a coûté {money}, et les fenêtres vont bien."
 
+msgid "{rival} came for their money. They took {money}, and a borrower of yours in {town} for a year."
+msgid_plural "{rival} came for their money. They took {money}, and {n} of your borrowers for a year. {town} watched from the windows."
+msgstr[0] "{rival} a envoyé chercher son argent, et a pris {money} et un emprunteur à toi à {town} pour un an."
+msgstr[1] "{rival} a envoyé chercher son argent, et a pris {money} et {n} de tes emprunteurs pour un an. {town} regardait depuis les fenêtres."
+
 msgid "{rival} closed the book in {town} for the last time. The queue at your door is a little longer."
 msgstr "{rival} a refermé le livre à {town} pour la dernière fois. La queue devant ta porte s’allonge un peu."
 
@@ -4801,6 +4872,9 @@ msgstr "{rival} : c’est fini. L’enseigne de {town} était décrochée avant
 
 msgid "{rival} know somebody everywhere. For a year, new offices are cheaper."
 msgstr "{rival} : ils connaissent quelqu’un partout. Pendant un an, les nouveaux bureaux sont moins chers."
+
+msgid "{rival} lent you {money}. In thirty days they want {back} back. They shook your hand, and kept hold of it for a while."
+msgstr "{rival} t’a prêté {money}. Dans trente jours, il faudra rendre {back}. Vous vous êtes serré la main, et la tienne n’a pas été lâchée tout de suite."
 
 msgid "{rival} lent {other} a hand. Nobody has said what it cost."
 msgstr "{rival} a donné un coup de main à {other}. Personne n’a dit ce que ça a coûté."
@@ -4828,6 +4902,9 @@ msgstr "{rival} a raconté des histoires sur toi partout ({region}). Certaines s
 
 msgid "{rival} told you which page Forway doesn't read. The next bill will be smaller."
 msgstr "{rival} t’a dit quelle page Forway ne lit pas. La prochaine facture sera plus petite."
+
+msgid "{rival} wanted their loan back, and there wasn't enough. They took {money}, and borrowers of yours for what was missing. Those shops are theirs for a year. That settles it: you owe them nothing now. They won't forget it, though."
+msgstr "{rival} voulait récupérer son prêt, et il n’y avait pas assez. Ils ont pris {money}, et des emprunteurs à toi pour ce qui manquait. Ces boutiques sont à eux pour un an. L’affaire est réglée : tu ne leur dois plus rien. Mais ils ne l’oublieront pas."
 
 msgid "{rival} works for you now. The sign in {town} stays, and the money doesn't."
 msgstr "{rival} travaille maintenant pour toi. L’enseigne à {town} reste, l’argent non."
@@ -5440,6 +5517,9 @@ msgstr "Emmener une copie de cette maison en 1390"
 msgid "Take it out"
 msgstr "Retirer"
 
+msgid "Take it out of Forway"
+msgstr "Le retirer de Forway"
+
 msgid "Take it, take it! We'll talk about it later."
 msgstr "Prends, prends ! On en parlera plus tard."
 
@@ -5662,8 +5742,14 @@ msgstr "Les encaisseurs disent que l’argent est à la porte. Les commis disent
 msgid "The contract with the baron goes bad. Kozaku and two others start robbing the baron's family."
 msgstr "Le contrat avec le baron tourne mal. Kozaku et deux autres se mettent à voler la famille du baron."
 
+msgid "The council came, and the loan from Forway wasn't paid back. Forway called it in: {money}."
+msgstr "Le conseil est arrivé, et le prêt de Forway n’était pas remboursé. Forway a réclamé la dette : {money}."
+
 msgid "The council of {year}"
 msgstr "Le conseil de {year}"
+
+msgid "The day they come by for it. If there isn't enough, they take what there is, and borrowers of yours for a year."
+msgstr "Le jour où ils passent le chercher. S’il n’y a pas assez, ils prennent ce qu’il y a, et des emprunteurs à toi pour un an."
 
 msgid "The day this loan has to be paid back."
 msgstr "Le jour où ce prêt doit être remboursé."
@@ -5824,11 +5910,8 @@ msgstr "Les lettres de cette langue n’ont pas pu être téléchargées"
 msgid "The loan"
 msgstr "Le prêt"
 
-msgid "The loan from Forway has grown past anything it was. Forway called the debt in: {money}."
-msgstr "Le prêt de Forway a dépassé tout ce qu’il était. Forway a réclamé la dette : {money}."
-
-msgid "The loan from Forway has grown past anything it was. You owe {money}. Until it's paid, Forway takes nine tenths of everything you earn. If any of it is still owed after the next council, the house is finished, and it's a final end."
-msgstr "Le prêt de Forway a dépassé tout ce qu’il était. Tu dois {money}. Jusqu’au remboursement, Forway prend neuf dixièmes de tout ce que tu gagnes. S’il en reste à payer après le prochain conseil, la maison est finie, et c’est une fin définitive."
+msgid "The loan from Forway is more than a year old, and it isn't paid back. You owe {money}. Until it's paid, Forway takes nine tenths of everything you earn. If any of it is still owed after the next council, the house is finished, and it's a final end."
+msgstr "Le prêt de Forway a plus d’un an, et il n’est pas remboursé. Tu dois {money}. Jusqu’au remboursement, Forway prend neuf dixièmes de tout ce que tu gagnes. S’il en reste à payer après le prochain conseil, la maison est finie, et c’est une fin définitive."
 
 msgid "The most a region can take: shark terms, every extension, and the shop when nobody pays. It lets go before Forway comes."
 msgstr "Le maximum qu’une région supporte : conditions d’usurier, tous les délais, et la boutique quand personne ne paie. Ça relâche avant l’arrivée de Forway."
@@ -6169,6 +6252,9 @@ msgstr "Il y en a plus que cette part de ce qu’il faut aux gens. Seulement pou
 msgid "There is too little of it. The price stays, and Forway pays this much on top, out of tax money, to whoever brings some."
 msgstr "Il y en a trop peu. Le prix ne bouge pas, et Forway paie ce supplément, avec l’argent des impôts, à qui en apporte."
 
+msgid "There isn't enough for a loan, and nobody owes you any. Borrow from Forway or a rival, and lend that."
+msgstr "Il n’y a pas assez pour un prêt, et personne ne te doit rien. Emprunte à Forway ou à un rival, et prête cet argent."
+
 msgid "There isn't enough of it for everybody, so nobody may put it in their barns today."
 msgstr "Il n’y en a pas assez pour tout le monde, alors personne ne peut en mettre dans ses granges aujourd’hui."
 
@@ -6217,6 +6303,9 @@ msgstr "Ils rachètent tes emprunteurs en retard, sauf si tu arrives le premier.
 msgid "They call in favors you can't refuse. From about 1220 they work in the open, so everyone knows whose money you use."
 msgstr "Ils réclament des faveurs que tu ne peux pas refuser. À partir de 1220 environ, ils agissent au grand jour, alors tout le monde sait à qui est l’argent que tu utilises."
 
+msgid "They came for it"
+msgstr "Ils sont venus le chercher"
+
 msgid "They can't pay for another month."
 msgstr "Ils ne peuvent pas payer un mois de plus."
 
@@ -6228,6 +6317,9 @@ msgstr "Ils éliminent les bandits rivaux et encaissent tout de suite, sur le te
 
 msgid "They closed for good. Without you, they would have lasted longer."
 msgstr "Fermé pour de bon. Sans toi, ça aurait duré plus longtemps."
+
+msgid "They come"
+msgstr "Ils viennent"
 
 msgid "They didn't pay on the day. What they owe keeps growing for a while, and in the end they leave town with it."
 msgstr "Le jour dit, rien n’a été payé. La dette grossit encore un moment, et à la fin ils quittent la ville avec."
@@ -6252,6 +6344,9 @@ msgstr "Se fait savoir"
 
 msgid "They found out who sent it."
 msgstr "Ils ont découvert qui les avait envoyés."
+
+msgid "They had to come for their money."
+msgstr "Ils ont dû venir chercher leur argent."
 
 msgid "They have a quest, a map, and no money for rope. They offer you a part of whatever is at the end of it."
 msgstr "Ils ont une quête, une carte, et pas d’argent pour la corde. Ils t’offrent une part de ce qu’il y a au bout."
@@ -6505,6 +6600,9 @@ msgstr "Todame"
 msgid "Today"
 msgstr "Aujourd’hui"
 
+msgid "Today {rival} wants {money} back, and it isn't there. They'll come for it in {days} days."
+msgstr "Aujourd’hui, {rival} veut récupérer {money}, et l’argent n’est pas là. Dans {days} jours, ils viendront le chercher."
+
 msgid "Today's price where it's made, against the usual one."
 msgstr "Le prix d’aujourd’hui là où c’est produit, comparé au prix habituel."
 
@@ -6721,6 +6819,9 @@ msgstr "Jusqu’au {date}."
 msgid "Up before the sun. Less of your money is lost."
 msgstr "Debout avant le soleil. Tu perds moins d’argent."
 
+msgid "Use the money for the bill"
+msgstr "Utiliser l’argent de la facture"
+
 msgid "Use the quiet"
 msgstr "Profiter du calme"
 
@@ -6862,6 +6963,9 @@ msgstr "Ce que disent les amis"
 msgid "What goods and your clients' grants brought, and what was lost on goods."
 msgstr "Ce que les marchandises et les droits de tes clients ont rapporté, et ce qui a été perdu en marchandises."
 
+msgid "What if you can't pay it back?"
+msgstr "Et si tu ne peux pas rembourser ?"
+
 msgid "What ire does"
 msgstr "Ce que fait la colère"
 
@@ -6951,6 +7055,15 @@ msgstr "Ce que tu gagnes à Tolerideme est retenu jusqu’au soulèvement, puis 
 
 msgid "What you have out on loan, in gold, and the five biggest of the other lenders."
 msgstr "Ce que tu as prêté, en doré, et les cinq plus gros des autres prêteurs."
+
+msgid "What you owe"
+msgstr "Ce que tu dois"
+
+msgid "What you owe them"
+msgstr "Ce que tu leur dois"
+
+msgid "What you owe them on the day. Pay it back sooner, and it's less."
+msgstr "Ce que tu leur devras ce jour-là. Si tu rembourses plus tôt, c’est moins."
 
 msgid "What you told Forway made them weaker than they'd have been without you."
 msgstr "Ce que tu as dit à Forway les a rendus plus faibles qu’ils ne l’auraient été sans toi."
@@ -7228,6 +7341,12 @@ msgstr "Tu réponds à une lettre"
 msgid "You begin with this many times the usual money."
 msgstr "Tu commences avec autant de fois la somme habituelle."
 
+msgid "You borrowed from another lender. They come for it a few days after the day it's due."
+msgstr "Tu as emprunté à un autre prêteur. Ils viennent le chercher quelques jours après l’échéance."
+
+msgid "You borrowed from them, and they got it back."
+msgstr "Tu leur as emprunté de l’argent, et ils l’ont récupéré."
+
 msgid "You both lend in the same towns."
 msgstr "Vous prêtez tous les deux dans les mêmes villes."
 
@@ -7293,6 +7412,9 @@ msgstr "Tu retrouves une maison qui a travaillé sans toi"
 
 msgid "You cross the desert for free, and rivals pay or stay out."
 msgstr "Tu traverses le désert gratuitement, et tes rivaux paient ou restent dehors."
+
+msgid "You didn't pay"
+msgstr "Tu n’as pas payé"
 
 msgid "You do the running. I'll do the resting."
 msgstr "Toi, tu cours. Moi, je me repose."
@@ -7393,11 +7515,17 @@ msgstr "Tu as laissé partir {who}. {town} n’a plus d’intendant."
 msgid "You never need the market. The house does well without it, and nothing here goes wrong while you don't look."
 msgstr "Tu n’as jamais besoin du marché. La maison s’en sort bien sans lui, et rien ne tourne mal ici pendant que tu ne regardes pas."
 
+msgid "You owe"
+msgstr "Tu dois"
+
 msgid "You owe Forway"
 msgstr "Tu dois à Forway"
 
 msgid "You owe Forway for a loan of its own. It grows every day, and takes a share of what you earn until it's paid."
 msgstr "Tu dois à Forway un prêt à lui. Il grossit chaque jour, et prend une part de ce que tu gagnes jusqu’à ce qu’il soit payé."
+
+msgid "You owe {who}"
+msgstr "Tu dois à {who}"
 
 msgid "You own a part of their business, and they liked the price."
 msgstr "Tu possèdes une part de leur affaire, et le prix leur a plu."
@@ -7405,8 +7533,14 @@ msgstr "Tu possèdes une part de leur affaire, et le prix leur a plu."
 msgid "You own all of their business. It pays you every month, buys your late loans at the full price, and does nothing against you."
 msgstr "Toute leur affaire est à toi. Elle te paie chaque mois, rachète tes prêts en retard au prix fort, et ne fait rien contre toi."
 
+msgid "You paid back"
+msgstr "Tu as remboursé"
+
 msgid "You paid for something they wanted."
 msgstr "Tu as payé pour quelque chose qu’ils voulaient."
+
+msgid "You paid {rival} back: {money}. They counted it twice, and looked almost disappointed."
+msgstr "Tu as remboursé {rival} : {money}. L’argent a été compté deux fois, presque avec déception."
 
 msgid "You run a guild that lends money. It's the year {year}. Loans run for thirty days, and a day is a second."
 msgstr "Tu diriges une guilde qui prête de l’argent. On est en {year}. Les prêts durent trente jours, et un jour dure une seconde."
