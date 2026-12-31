@@ -66,6 +66,34 @@ static func do_chip(r: Dictionary) -> Chip:
 	return Chip.of({"icon": a.icon, "name": Words.of(a.name), "about": Words.of(a.about), "color": color(r)})
 
 
+static func way_chip(way: Dictionary) -> Chip:
+	return Chip.of({"icon": way.icon, "name": Words.of(way.name), "about": Words.of(way.about), "tone": "warn"})
+
+
+## One line of a list: its place, when, what, and why it isn't at work. `more`
+## is what else to say about one that could be.
+static func line(g: Dictionary, seat: String, list: Array, i: int, more: Array = [], open := false) -> Control:
+	var r: Dictionary = list[i]
+	var on: bool = not r.get("off", false)
+	var chips: Array = [when_chip(r), do_chip(r)]
+	if not on:
+		chips.append(Chip.make("gambit-off"))
+	elif Gambits.never(list, i):
+		chips.append(Chip.make("gambit-never"))
+	elif not Gambits.taught(g, seat, Gambits.kind(r)):
+		chips.append(Chip.make("gambit-untaught"))
+	else:
+		chips += more
+	for c: Chip in chips:
+		c.quiet()
+	var place := Ui.label(str(i + 1), 17, Ui.GOLD if on else Ui.DIM, "bold")
+	place.custom_minimum_size.x = 16
+	var card := Ui.card([Ui.row([place, Chip.row(chips)])], Ui.ROOM, Ui.GOLD if open else Ui.EDGE)
+	if not on:
+		card.modulate.a = 0.6
+	return card
+
+
 ## Each kind of decision has its colour, and terms have their own.
 static func color(r: Dictionary) -> Color:
 	if r["do"] in Lending.TERMS:
