@@ -20,6 +20,7 @@
     "game:i18n": "node tools/game-i18n.ts",
     "game:sounds": "node tools/sounds.ts",
     "game:web": "node tools/web-game.ts",
+    "site:screens": "node tools/screens.ts",
     "photos:strip-gps": "node tools/strip-gps.ts"
   },
   "dependencies": {

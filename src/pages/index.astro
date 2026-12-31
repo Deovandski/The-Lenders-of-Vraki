@@ -7,17 +7,17 @@ import { LINKS, REPO_URL, SITE_DESCRIPTION, SITE_NAME, url } from '../lib/site';
 import economy from '../../game/data/economy.json';
 import regions from '../../game/data/regions.json';
 
-// The game's own screens, taken with game/tests/shots.tscn (a phone, 720 x 1560). Taken again when the screens change.
+// The game's own screens, taken by tools/screens.ts (a phone, 720 x 1560). Taken again when the screens change.
 const files = import.meta.glob<ImageMetadata>('../assets/screens/*.webp', { eager: true, import: 'default' });
 const SCREENS = [
-  { id: 'map', name: 'Your business', line: 'An office in every town that will have you.', alt: 'The world map with lending offices as pins, each with how many loans are ready and how many are late, and a button that collects 36 of them' },
-  { id: 'town', name: 'A town', line: 'One shop per borrower, on the town\'s real streets.', alt: 'Flatland from above, drawn from its real layout: the office in the middle, a shop for each borrower, and what each one owes' },
-  { id: 'late', name: 'Late', line: 'Another month, a knock on the door, or their shop.', alt: 'A late loan in Blood: another month for a price, a knock on the door, taking the shop, or forgiving it' },
-  { id: 'council', name: 'The council', line: 'Every five years: one bill, one bigger question.', alt: 'The council of 745: Forway\'s bill is settled, and a letter asks what to do with the pearls that borrowers\' children send you' },
-  { id: 'forway', name: 'Forway', line: 'It wants its share, and it counts the complaints.', alt: 'The Forway page: the bill so far, how angry each region is, and how many have signed for your exile' },
+  { id: 'map', name: 'Your business', line: 'An office in every town that will have you.', alt: 'The world map with lending offices as pins, each with how many loans are ready and how many are late, and a button that collects from all of them' },
+  { id: 'town', name: 'A town', line: 'One shop per borrower, on the town\'s real streets.', alt: 'Flatland from above, drawn from its real layout: the office, a shop for each borrower, and what the late ones owe' },
+  { id: 'late', name: 'Late', line: 'Another month, a knock on the door, or their shop.', alt: 'A late loan in Endlessfog, and who owes it: another month for a price, a knock on the door, taking the shop, or forgiving it' },
+  { id: 'council', name: 'The council', line: 'Every five years: one bill, one bigger question.', alt: 'The council of 745: Forway\'s bill is settled, and a letter asks whether to back the clerks or the collectors' },
+  { id: 'forway', name: 'Forway', line: 'It wants its share, and it counts the complaints.', alt: 'The Forway page: your influence at five courts, how angry each region is, and how many have signed for your exile' },
   { id: 'factions', name: 'Factions', line: 'They rise, spread and fall while you count.', alt: 'The world map coloured by which faction holds each part of it in 741' },
-  { id: 'house', name: 'Your house', line: 'Who stands behind you, and what people call you.', alt: 'The house page: the second generation, backed by Gut Bucket, with a name between shark and fair' },
-  { id: 'over', name: 'Game over', line: 'Final. Your saves are still there.', alt: 'A game over: Exile to Hifuna, after 45 years and 26 offices' },
+  { id: 'house', name: 'Your house', line: 'Who stands behind you, and what people call you.', alt: 'The house page: the second generation, backed by Wet Bottoms, with a name between shark and fair' },
+  { id: 'over', name: 'Game over', line: 'Final. Your saves are still there.', alt: 'A game over: Exile to Hifuna, after 45 years and 28 offices' },
 ];
 const screens = await Promise.all(SCREENS.map(async (s) => {
   const src = files[`../assets/screens/${s.id}.webp`];
