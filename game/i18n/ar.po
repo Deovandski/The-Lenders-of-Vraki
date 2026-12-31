@@ -223,6 +223,9 @@ msgstr "تفشل غارة في كرورو، فتكفّ سانبي عن شراء 
 msgid "A rival bought a verdict against you. Two shops are theirs now, and they've closed them."
 msgstr "اشترى منافس حكمًا ضدك. صار متجران لهم الآن، وقد أغلقوهما."
 
+msgid "A rival takes no part of what you earn. {n} days after the day it's due they come by. If there isn't enough, they leave with what there is and with borrowers of yours, for a year, and they remember it."
+msgstr "المنافس لا يأخذ شيئًا مما تكسبه. بعد {n} أيام من موعد السداد يأتون إليك. إن لم يكفِ المال، غادروا بالموجود وبمقترضين من عندك لمدة سنة، ولن ينسوا ذلك."
+
 msgid "A rounding error"
 msgstr "خطأ في التقريب"
 
@@ -394,6 +397,9 @@ msgstr "حسنًا"
 msgid "All the quests"
 msgstr "كل المهام"
 
+msgid "All you will ever pay back for this loan, however long it takes."
+msgstr "كل ما ستسدده يومًا عن هذا القرض، مهما طال الوقت."
+
 msgid "Almost 80 years on the road and never revived once. Forway raised its revival fees that year."
 msgstr "قرابة 80 عامًا على الطريق بلا إحياء واحد. وفي ذلك العام رفعت فورواي رسوم الإحياء."
 
@@ -559,6 +565,9 @@ msgstr "في أوسع انتشار لها. تغرّمهم فورواي، فيد�
 msgid "At its worst, with adventurers after its head."
 msgstr "في أسوأ أحوالها، والمغامرون يطلبون رأسها."
 
+msgid "At most"
+msgstr "كحد أقصى"
+
 msgid "At the gathering, every year"
 msgstr "في الاجتماع، كل سنة"
 
@@ -579,6 +588,9 @@ msgstr "رجوع"
 
 msgid "Back among the living. They rest, and then take the next quest to pay you."
 msgstr "عاد بين الأحياء. يستريح، ثم يأخذ المهمة التالية ليدفع لك."
+
+msgid "Back in 30 days"
+msgstr "السداد بعد 30 يومًا"
 
 msgid "Back the clerks"
 msgstr "ساند الكتبة"
@@ -718,14 +730,26 @@ msgstr "عُثر على الجثة"
 msgid "Book"
 msgstr "الدفتر"
 
+msgid "Borrow"
+msgstr "اقترض"
+
 msgid "Borrow from Forway"
 msgstr "اقترض من فورواي"
+
+msgid "Borrow from them"
+msgstr "اقترض منهم"
+
+msgid "Borrow money"
+msgstr "اقتراض المال"
 
 msgid "Borrow {money} from Forway to pay Forway"
 msgstr "اقترض {money} من فورواي لتدفع لفورواي"
 
 msgid "Borrowed from Forway"
 msgstr "مقترض من فورواي"
+
+msgid "Borrowed from rivals"
+msgstr "قروض من المنافسين"
 
 msgid "Borrowed from six lenders for one quest and never came back. All six still have the contract."
 msgstr "اقتراض من ستة مُقرضين لمهمة واحدة، بلا عودة. وما زال العقد لدى الستة جميعًا."
@@ -879,6 +903,9 @@ msgstr "بالسنة"
 
 msgid "by you"
 msgstr "منك"
+
+msgid "Called in"
+msgstr "المطالبة"
 
 msgid "Calm down"
 msgstr "التهدئة"
@@ -1645,6 +1672,12 @@ msgstr "عائلات اللصوص في فلاتلاند"
 msgid "Flatland's bandit guilds"
 msgstr "نقابات اللصوص في فلاتلاند"
 
+msgid "Focus shadow on the map: off"
+msgstr "ظل التركيز على الخريطة: متوقف"
+
+msgid "Focus shadow on the map: on"
+msgstr "ظل التركيز على الخريطة: مفعّل"
+
 msgid "Fog"
 msgstr "ضباب"
 
@@ -1818,6 +1851,9 @@ msgstr "تكفّ فورواي عن الضغط، وتدفع للصيادين لي
 
 msgid "Forway takes it out of what you store with it. What's missing after that is called in, and any of it that's left after the next council finishes the house for good."
 msgstr "تأخذه فورواي مما تودعه لديها. ويُطالَب بما ينقص بعد ذلك، وإن بقي منه شيء بعد المجلس التالي، انتهت العائلة نهائيًا."
+
+msgid "Forway takes its part of what you earn until it's paid, and never asks for more than {n} times the loan. A council calls it in once it's a year old: then Forway takes nine tenths, and what's left after one more council ends the house."
+msgstr "تأخذ فورواي حصتها مما تكسبه حتى يُسدَّد القرض، ولا تطلب أبدًا أكثر من قيمة القرض مضروبة في {n}. وبعد أن يمرّ عليه عام، يطالب به المجلس: عندها تأخذ فورواي تسعة أعشار، وما يبقى بعد مجلس آخر ينهي العائلة."
 
 msgid "Forway takes nine tenths"
 msgstr "فورواي تأخذ تسعة أعشار"
@@ -2664,6 +2700,9 @@ msgstr "لو جاء عام 1390 اليوم، لكان نصيب {house}: {ending}
 
 msgid "If any of the debt is left after the next council, the house is finished, and it's a final end."
 msgstr "إن بقي شيء من الدين بعد المجلس التالي، انتهت العائلة، وهي نهاية لا رجعة فيها."
+
+msgid "If the loan isn't paid back at this council, Forway calls it in and takes nine tenths of what you earn."
+msgstr "إن لم يُسدَّد القرض عند هذا المجلس، تطالب به فورواي وتأخذ تسعة أعشار ما تكسبه."
 
 msgid "If you sell"
 msgstr "إن بعت"
@@ -3775,11 +3814,20 @@ msgstr "لا أحد غاضب منك في أي مكان."
 msgid "Nobody is asking now. Adventurers walk into your offices by themselves."
 msgstr "لا أحد يطلب الآن. المغامرون يدخلون مكاتبك من تلقاء أنفسهم."
 
+msgid "Nobody is left at {rival} to ask for what you borrowed. How sad."
+msgstr "{rival}: لم يبقَ عندهم من يطالبك بما اقترضته. يا للحزن."
+
 msgid "Nobody left to carry the name"
 msgstr "لم يبقَ من يحمل الاسم"
 
 msgid "Nobody lends forever. When they stop by themselves, you get half back of what you paid for your part of the business."
 msgstr "لا أحد يُقرض إلى الأبد. حين يتوقفون من تلقاء أنفسهم، تسترد نصف ما دفعته مقابل نصيبك من التجارة."
+
+msgid "Nobody owes the house anything, and there isn't enough for a loan."
+msgstr "لا أحد مدين للعائلة بشيء، والمال لا يكفي لقرض."
+
+msgid "Nobody owes you anything, and there isn't enough for a loan. Borrow from Forway or a rival, or lend the little that's left."
+msgstr "لا أحد مدين لك بشيء، والمال لا يكفي لقرض. اقترض من فورواي أو من منافس، أو أقرض القليل الباقي."
 
 msgid "Nobody talks"
 msgstr "لا أحد يتكلم"
@@ -3804,6 +3852,9 @@ msgstr "لا أحد من مقترضيك الآخرين يعيش منها الي�
 
 msgid "Normal"
 msgstr "عادي"
+
+msgid "Not enough for a loan"
+msgstr "المال لا يكفي لقرض"
 
 msgid "Not enough money for a loan of {money}"
 msgstr "المال لا يكفي لقرض بقيمة {money}"
@@ -3847,11 +3898,17 @@ msgstr "لم يحدث شيء"
 msgid "Nothing left to fight. The brewers go back to work under the new Alcohol Leader."
 msgstr "لم يبقَ ما يُقاتَل. يعود صانعو الخمر إلى العمل تحت قائد الكحول الجديد."
 
+msgid "Nothing left to lend"
+msgstr "لم يبقَ مال للإقراض"
+
 msgid "Nothing personal. It's never personal. That's the point."
 msgstr "لا شيء شخصيًا. لا يكون شخصيًا أبدًا. هذا هو المغزى."
 
 msgid "Nothing saved yet. The game saves itself at every council, and you can save as often as you like."
 msgstr "لا شيء محفوظ بعد. تحفظ اللعبة نفسها في كل مجلس، ويمكنك الحفظ متى شئت."
+
+msgid "Nothing to lend"
+msgstr "لا مال للإقراض"
 
 msgid "Nothing to pay"
 msgstr "لا شيء تدفعه"
@@ -4177,6 +4234,9 @@ msgstr "أحدهما يأمر، والآخر يحب الأوامر"
 msgid "One knock, or one shop taken, and they turn on you."
 msgstr "طرقة واحدة، أو متجر واحد مأخوذ، وينقلبون عليك."
 
+msgid "One loan from Forway and one from a rival is all you can have at a time."
+msgstr "قرض واحد من فورواي وواحد من منافس هو كل ما يمكنك أخذه في الوقت نفسه."
+
 msgid "One nation"
 msgstr "أمة واحدة"
 
@@ -4303,6 +4363,9 @@ msgstr "فوق {raids} قد تأتي المداهمات. وعند {exile} توق
 msgid "Owed to Forway"
 msgstr "مستحق لفورواي"
 
+msgid "Owed to rivals"
+msgstr "ديون للمنافسين"
+
 msgid "Owes"
 msgstr "عليه"
 
@@ -4332,6 +4395,9 @@ msgstr "مُسدَّد"
 
 msgid "Paid back to Forway"
 msgstr "سُدّد لفورواي"
+
+msgid "Paid back to rivals"
+msgstr "سُدّد للمنافسين"
 
 msgid "Paid for the revivals of strangers with borrowed money, and owed half of Triangle City for it."
 msgstr "دفع ثمن إحياء غرباء بمال مقترض، ودين لنصف مدينة ترايانغل بسبب ذلك."
@@ -4735,6 +4801,15 @@ msgstr "{rival}: كُسرت الهدنة. يبدو أنها كانت مجرد و
 msgid "{rival} came by in {town} to talk about the windows. It cost {money}, and the windows are fine."
 msgstr "{rival}: زيارة في {town} للحديث عن النوافذ. كلّفك ذلك {money}، والنوافذ بخير."
 
+msgid "{rival} came for their money. They took {money}, and a borrower of yours in {town} for a year."
+msgid_plural "{rival} came for their money. They took {money}, and {n} of your borrowers for a year. {town} watched from the windows."
+msgstr[0] "{rival}: جاؤوا لأخذ مالهم. أخذوا {money}، ولم يأخذوا أحدًا من مقترضيك في {town}."
+msgstr[1] "{rival}: جاؤوا لأخذ مالهم. أخذوا {money}، ومعه أحد مقترضيك في {town} لمدة سنة."
+msgstr[2] "{rival}: جاؤوا لأخذ مالهم. أخذوا {money}، ومعه اثنين من مقترضيك لمدة سنة. وكان أهل {town} يتفرجون من النوافذ."
+msgstr[3] "{rival}: جاؤوا لأخذ مالهم. أخذوا {money}، ومعه {n} من مقترضيك لمدة سنة. وكان أهل {town} يتفرجون من النوافذ."
+msgstr[4] "{rival}: جاؤوا لأخذ مالهم. أخذوا {money}، ومعه {n} من مقترضيك لمدة سنة. وكان أهل {town} يتفرجون من النوافذ."
+msgstr[5] "{rival}: جاؤوا لأخذ مالهم. أخذوا {money}، ومعه {n} من مقترضيك لمدة سنة. وكان أهل {town} يتفرجون من النوافذ."
+
 msgid "{rival} closed the book in {town} for the last time. The queue at your door is a little longer."
 msgstr "{rival}: أُغلق الدفتر في {town} للمرة الأخيرة. طال الطابور عند بابك قليلًا."
 
@@ -4755,6 +4830,9 @@ msgstr "{rival}: انتهى الأمر. أُنزلت اللافتة في {town} 
 
 msgid "{rival} know somebody everywhere. For a year, new offices are cheaper."
 msgstr "{rival}: لهم معارف في كل مكان. لمدة سنة، المكاتب الجديدة أرخص."
+
+msgid "{rival} lent you {money}. In thirty days they want {back} back. They shook your hand, and kept hold of it for a while."
+msgstr "{rival}: أقرضوك {money}. بعد ثلاثين يومًا يريدون {back}. صافحوك، ولم يتركوا يدك إلا بعد حين."
 
 msgid "{rival} lent {other} a hand. Nobody has said what it cost."
 msgstr "مدّ {rival} يد العون إلى {other}. لم يقل أحد كم كلّف ذلك."
@@ -4782,6 +4860,9 @@ msgstr "{rival}: حكايات عنك في كل أنحاء {region}. بعضها �
 
 msgid "{rival} told you which page Forway doesn't read. The next bill will be smaller."
 msgstr "{rival}: صرت تعرف أي صفحة لا تقرؤها فورواي. ستكون الفاتورة التالية أصغر."
+
+msgid "{rival} wanted their loan back, and there wasn't enough. They took {money}, and borrowers of yours for what was missing. Those shops are theirs for a year. That settles it: you owe them nothing now. They won't forget it, though."
+msgstr "{rival}: أرادوا استعادة قرضهم، ولم يكفِ المال. أخذوا {money}، وأخذوا مقترضين من عندك مقابل ما نقص. تلك المتاجر لهم لمدة سنة. بهذا سُوّي الأمر: لم تعد مدينًا لهم بشيء. لكنهم لن ينسوا ذلك."
 
 msgid "{rival} works for you now. The sign in {town} stays, and the money doesn't."
 msgstr "{rival}: العمل لحسابك من الآن. تبقى اللافتة في {town}، ولا يبقى المال."
@@ -5380,6 +5461,9 @@ msgstr "انقل نسخة من هذه العائلة إلى 1390"
 msgid "Take it out"
 msgstr "أزلها"
 
+msgid "Take it out of Forway"
+msgstr "اسحبه من فورواي"
+
 msgid "Take it, take it! We'll talk about it later."
 msgstr "خذها، خذها! سنتحدث عنها لاحقًا."
 
@@ -5596,8 +5680,14 @@ msgstr "يقول المحصّلون إن المال عند الباب. ويقو�
 msgid "The contract with the baron goes bad. Kozaku and two others start robbing the baron's family."
 msgstr "يفسد العقد مع البارون. يبدأ كوزاكو واثنان آخران بسلب عائلة البارون."
 
+msgid "The council came, and the loan from Forway wasn't paid back. Forway called it in: {money}."
+msgstr "حلّ المجلس، ولم يُسدَّد قرض فورواي. طالبت فورواي بالدين: {money}."
+
 msgid "The council of {year}"
 msgstr "مجلس سنة {year}"
+
+msgid "The day they come by for it. If there isn't enough, they take what there is, and borrowers of yours for a year."
+msgstr "اليوم الذي يأتون فيه لأخذ المال. إن لم يكفِ، أخذوا الموجود، وأخذوا معه مقترضين من عندك لمدة سنة."
 
 msgid "The day this loan has to be paid back."
 msgstr "اليوم الذي يجب أن يُسدَّد فيه هذا القرض."
@@ -5758,11 +5848,8 @@ msgstr "تعذّر تنزيل حروف هذه اللغة"
 msgid "The loan"
 msgstr "القرض"
 
-msgid "The loan from Forway has grown past anything it was. Forway called the debt in: {money}."
-msgstr "كبر قرض فورواي أكثر من أي وقت مضى. طالبت فورواي بالدين: {money}."
-
-msgid "The loan from Forway has grown past anything it was. You owe {money}. Until it's paid, Forway takes nine tenths of everything you earn. If any of it is still owed after the next council, the house is finished, and it's a final end."
-msgstr "كبر قرض فورواي أكثر من أي وقت مضى. أنت مدين بـ{money}. حتى يُسدَّد ذلك، تأخذ فورواي تسعة أعشار كل ما تكسبه. إن بقي منه شيء بعد المجلس التالي، انتهت العائلة، وهي نهاية لا رجعة فيها."
+msgid "The loan from Forway is more than a year old, and it isn't paid back. You owe {money}. Until it's paid, Forway takes nine tenths of everything you earn. If any of it is still owed after the next council, the house is finished, and it's a final end."
+msgstr "مضى على قرض فورواي أكثر من سنة، ولم يُسدَّد. أنت مدين بـ{money}. حتى يُسدَّد ذلك، تأخذ فورواي تسعة أعشار كل ما تكسبه. إن بقي منه شيء بعد المجلس التالي، انتهت العائلة، وهي نهاية لا رجعة فيها."
 
 msgid "The most a region can take: shark terms, every extension, and the shop when nobody pays. It lets go before Forway comes."
 msgstr "أقصى ما تحتمله المنطقة: شروط المرابين، وكل تمديد، والمتجر حين لا يدفع أحد. وترخي قبل أن تأتي فورواي."
@@ -6103,6 +6190,9 @@ msgstr "الموجود منها أكثر من هذه النسبة مما يحت�
 msgid "There is too little of it. The price stays, and Forway pays this much on top, out of tax money, to whoever brings some."
 msgstr "الموجود منها قليل جدًا. السعر لا يتغير، وتدفع فورواي هذا القدر فوقه، من أموال الضرائب، لمن يجلب منها."
 
+msgid "There isn't enough for a loan, and nobody owes you any. Borrow from Forway or a rival, and lend that."
+msgstr "المال لا يكفي لقرض، ولا أحد مدين لك. اقترض من فورواي أو من منافس، وأقرض ما اقترضته."
+
 msgid "There isn't enough of it for everybody, so nobody may put it in their barns today."
 msgstr "لا يوجد منها ما يكفي الجميع، لذلك لا يُسمح لأحد بوضعها في مخازنه اليوم."
 
@@ -6151,6 +6241,9 @@ msgstr "يشترون مقترضيك المتأخرين ما لم تصل قبله
 msgid "They call in favors you can't refuse. From about 1220 they work in the open, so everyone knows whose money you use."
 msgstr "يطلبون خدمات لا يمكنك رفضها. ومنذ نحو سنة 1220 يعملون في العلن، فيعرف الجميع مال من تستخدم."
 
+msgid "They came for it"
+msgstr "جاؤوا لأخذه"
+
 msgid "They can't pay for another month."
 msgstr "لا يستطيعون دفع ثمن شهر آخر."
 
@@ -6162,6 +6255,9 @@ msgstr "يزيلون اللصوص المنافسين ويحصّلون فورًا
 
 msgid "They closed for good. Without you, they would have lasted longer."
 msgstr "أغلقوا إلى الأبد. لولاك لداموا أطول."
+
+msgid "They come"
+msgstr "يأتون"
 
 msgid "They didn't pay on the day. What they owe keeps growing for a while, and in the end they leave town with it."
 msgstr "لم يدفع في الموعد. يظل ما عليه يكبر مدة، وفي النهاية يغادر البلدة به."
@@ -6186,6 +6282,9 @@ msgstr "ينكشف الأمر"
 
 msgid "They found out who sent it."
 msgstr "انكشف من أرسلها."
+
+msgid "They had to come for their money."
+msgstr "اضطروا إلى المجيء لأخذ مالهم."
 
 msgid "They have a quest, a map, and no money for rope. They offer you a part of whatever is at the end of it."
 msgstr "لديهم مهمة وخريطة، ولا مال لديهم لشراء حبل. يعرضون عليك جزءًا مما ينتظر في آخرها، أيًّا كان."
@@ -6430,6 +6529,9 @@ msgstr "إلى فورواي"
 msgid "Today"
 msgstr "اليوم"
 
+msgid "Today {rival} wants {money} back, and it isn't there. They'll come for it in {days} days."
+msgstr "{rival}: اليوم يريدون استعادة {money}، والمال غير موجود. سيأتون لأخذه بعد {days} أيام."
+
 msgid "Today's price where it's made, against the usual one."
 msgstr "سعر اليوم حيث تُصنع، مقارنة بالسعر المعتاد."
 
@@ -6610,6 +6712,9 @@ msgstr "حتى {date}."
 msgid "Up before the sun. Less of your money is lost."
 msgstr "يستيقظ قبل الشمس. يضيع من مالك أقل."
 
+msgid "Use the money for the bill"
+msgstr "استخدم مال الفاتورة"
+
 msgid "Use the quiet"
 msgstr "استغلّ الهدوء"
 
@@ -6748,6 +6853,9 @@ msgstr "كلام الأصدقاء"
 msgid "What goods and your clients' grants brought, and what was lost on goods."
 msgstr "ما جلبته السلع ورخص زبائنك، وما ضاع في السلع."
 
+msgid "What if you can't pay it back?"
+msgstr "ماذا لو لم تستطع السداد؟"
+
 msgid "What ire does"
 msgstr "ما يفعله الغضب"
 
@@ -6837,6 +6945,15 @@ msgstr "ما تكسبه في توليريديمي يُحجز حتى الانتف
 
 msgid "What you have out on loan, in gold, and the five biggest of the other lenders."
 msgstr "ما لك من قروض قائمة، بالذهبي، وأكبر خمسة من المُقرضين الآخرين."
+
+msgid "What you owe"
+msgstr "ما عليك من ديون"
+
+msgid "What you owe them"
+msgstr "ما تدين به لهم"
+
+msgid "What you owe them on the day. Pay it back sooner, and it's less."
+msgstr "ما ستدين لهم به في ذلك اليوم. إن سددته قبل ذلك، كان أقل."
 
 msgid "What you told Forway made them weaker than they'd have been without you."
 msgstr "جعلهم ما قلته لفورواي أضعف مما كانوا سيكونون من دونك."
@@ -7102,6 +7219,12 @@ msgstr "تردّ على رسالة"
 msgid "You begin with this many times the usual money."
 msgstr "تبدأ بهذا العدد من أضعاف المال المعتاد."
 
+msgid "You borrowed from another lender. They come for it a few days after the day it's due."
+msgstr "اقترضت من مُقرض آخر. سيأتون لأخذ المال بعد أيام قليلة من موعد السداد."
+
+msgid "You borrowed from them, and they got it back."
+msgstr "اقترضت منهم، واستعادوا مالهم."
+
 msgid "You both lend in the same towns."
 msgstr "كلاكما يُقرض في البلدات نفسها."
 
@@ -7167,6 +7290,9 @@ msgstr "تعود إلى عائلة عملت من دونك"
 
 msgid "You cross the desert for free, and rivals pay or stay out."
 msgstr "تعبر الصحراء مجانًا، والمنافسون يدفعون أو يبقون خارجها."
+
+msgid "You didn't pay"
+msgstr "لم تسدد"
 
 msgid "You do the running. I'll do the resting."
 msgstr "أنت تركض. وأنا أستريح."
@@ -7267,11 +7393,17 @@ msgstr "أنهيت خدمة {who}. {town} بلا وكيل."
 msgid "You never need the market. The house does well without it, and nothing here goes wrong while you don't look."
 msgstr "لا تحتاج إلى السوق أبدًا. العائلة بخير من دونها، ولا يسوء شيء هنا وأنت لا تنظر."
 
+msgid "You owe"
+msgstr "عليك دين"
+
 msgid "You owe Forway"
 msgstr "أنت مدين لفورواي"
 
 msgid "You owe Forway for a loan of its own. It grows every day, and takes a share of what you earn until it's paid."
 msgstr "أنت مدين لفورواي بقرض منها. يكبر كل يوم، ويأخذ نسبة مما تكسبه حتى يُسدَّد."
+
+msgid "You owe {who}"
+msgstr "أنت مدين إلى {who}"
 
 msgid "You own a part of their business, and they liked the price."
 msgstr "تملك جزءًا من تجارتهم، وقد أعجبهم السعر."
@@ -7279,8 +7411,14 @@ msgstr "تملك جزءًا من تجارتهم، وقد أعجبهم السعر
 msgid "You own all of their business. It pays you every month, buys your late loans at the full price, and does nothing against you."
 msgstr "تملك تجارتهم كلها. تدفع لك كل شهر، وتشتري قروضك المتأخرة بسعرها الكامل، ولا تفعل شيئًا ضدك."
 
+msgid "You paid back"
+msgstr "سددت الدين"
+
 msgid "You paid for something they wanted."
 msgstr "دفعت ثمن شيء كان يريده."
+
+msgid "You paid {rival} back: {money}. They counted it twice, and looked almost disappointed."
+msgstr "سددت دينك إلى {rival}: {money}. عدّوا المال مرتين، وكادت تبدو عليهم خيبة الأمل."
 
 msgid "You run a guild that lends money. It's the year {year}. Loans run for thirty days, and a day is a second."
 msgstr "تدير نقابة تُقرض المال. إنها سنة {year}. تدوم القروض ثلاثين يومًا، واليوم ثانية."

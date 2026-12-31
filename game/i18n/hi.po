@@ -219,6 +219,9 @@ msgstr "क्रूरो में एक धावा बिगड़ जा�
 msgid "A rival bought a verdict against you. Two shops are theirs now, and they've closed them."
 msgstr "एक प्रतिद्वंद्वी ने आपके ख़िलाफ़ फ़ैसला ख़रीदा। दो दुकानें अब उनकी हैं, और उन्होंने वे बंद कर दी हैं।"
 
+msgid "A rival takes no part of what you earn. {n} days after the day it's due they come by. If there isn't enough, they leave with what there is and with borrowers of yours, for a year, and they remember it."
+msgstr "प्रतिद्वंद्वी आपकी कमाई में से कोई हिस्सा नहीं लेता। चुकाने के दिन के {n} दिन बाद वे आते हैं। पैसा कम पड़ा, तो जो है वह ले जाते हैं, और एक साल के लिए आपके क़र्ज़दार भी, और वे इसे याद रखते हैं।"
+
 msgid "A rounding error"
 msgstr "जोड़ की छोटी-सी भूल"
 
@@ -390,6 +393,9 @@ msgstr "ठीक है"
 msgid "All the quests"
 msgstr "सारे काम"
 
+msgid "All you will ever pay back for this loan, however long it takes."
+msgstr "इस क़र्ज़ के लिए आप कुल इतना ही लौटाएँगे, चाहे कितना भी समय लगे।"
+
 msgid "Almost 80 years on the road and never revived once. Forway raised its revival fees that year."
 msgstr "क़रीब 80 साल सड़क पर और एक बार भी पुनर्जीवन नहीं। उसी साल फ़ॉरवे ने उसका शुल्क बढ़ा दिया।"
 
@@ -551,6 +557,9 @@ msgstr "सबसे ज़्यादा फैला हुआ। फ़ॉ�
 msgid "At its worst, with adventurers after its head."
 msgstr "अपने सबसे बुरे दौर में, साहसी उसके सिर के पीछे।"
 
+msgid "At most"
+msgstr "ज़्यादा से ज़्यादा"
+
 msgid "At the gathering, every year"
 msgstr "सभा में, हर साल"
 
@@ -571,6 +580,9 @@ msgstr "वापस"
 
 msgid "Back among the living. They rest, and then take the next quest to pay you."
 msgstr "ज़िंदों के बीच वापसी। थोड़ा आराम, फिर आपका पैसा चुकाने को अगला मिशन।"
+
+msgid "Back in 30 days"
+msgstr "30 दिन में वापसी"
 
 msgid "Back the clerks"
 msgstr "मुंशियों का साथ दें"
@@ -707,14 +719,26 @@ msgstr "शव मिला"
 msgid "Book"
 msgstr "बही"
 
+msgid "Borrow"
+msgstr "क़र्ज़ लें"
+
 msgid "Borrow from Forway"
 msgstr "फ़ॉरवे से क़र्ज़ लें"
+
+msgid "Borrow from them"
+msgstr "इनसे क़र्ज़ लें"
+
+msgid "Borrow money"
+msgstr "पैसा उधार लें"
 
 msgid "Borrow {money} from Forway to pay Forway"
 msgstr "फ़ॉरवे को चुकाने के लिए फ़ॉरवे से {money} उधार लें"
 
 msgid "Borrowed from Forway"
 msgstr "फ़ॉरवे से लिया"
+
+msgid "Borrowed from rivals"
+msgstr "प्रतिद्वंद्वी से लिया"
 
 msgid "Borrowed from six lenders for one quest and never came back. All six still have the contract."
 msgstr "एक मिशन के लिए छह साहूकारों से उधार लिया और फिर कभी वापसी नहीं। छहों के पास अनुबंध अब भी है।"
@@ -868,6 +892,9 @@ msgstr "सालवार"
 
 msgid "by you"
 msgstr "आपने"
+
+msgid "Called in"
+msgstr "वसूली"
 
 msgid "Calm down"
 msgstr "शांत करना"
@@ -1626,6 +1653,12 @@ msgstr "फ़्लैटलैंड के डाकू परिवार"
 msgid "Flatland's bandit guilds"
 msgstr "फ़्लैटलैंड की डाकू गिल्डें"
 
+msgid "Focus shadow on the map: off"
+msgstr "नक़्शे पर फ़ोकस छाया: बंद"
+
+msgid "Focus shadow on the map: on"
+msgstr "नक़्शे पर फ़ोकस छाया: चालू"
+
 msgid "Fog"
 msgstr "कोहरा"
 
@@ -1799,6 +1832,9 @@ msgstr "फ़ॉरवे ज़ोर देना छोड़ देता �
 
 msgid "Forway takes it out of what you store with it. What's missing after that is called in, and any of it that's left after the next council finishes the house for good."
 msgstr "फ़ॉरवे इसे आपके जमा पैसे में से लेता है। उसके बाद जो कम पड़े, वह वापस माँगा जाता है, और अगली परिषद के बाद उसमें से कुछ भी बचा, तो घराना हमेशा के लिए ख़त्म।"
+
+msgid "Forway takes its part of what you earn until it's paid, and never asks for more than {n} times the loan. A council calls it in once it's a year old: then Forway takes nine tenths, and what's left after one more council ends the house."
+msgstr "चुकने तक फ़ॉरवे आपकी कमाई का अपना हिस्सा लेता है, और कुल मिलाकर क़र्ज़ के {n} गुने से ज़्यादा कभी नहीं माँगता। एक साल पुराना होने पर परिषद में उसकी वसूली शुरू होती है: तब फ़ॉरवे दस में से नौ हिस्से लेता है, और एक और परिषद के बाद भी कुछ बचा, तो घराना ख़त्म।"
 
 msgid "Forway takes nine tenths"
 msgstr "फ़ॉरवे दस में से नौ हिस्से लेता है"
@@ -2641,6 +2677,9 @@ msgstr "अगर आज 1390 आ जाए, तो {house} को मिले�
 
 msgid "If any of the debt is left after the next council, the house is finished, and it's a final end."
 msgstr "अगली परिषद के बाद क़र्ज़ का कुछ भी बचा, तो घराना ख़त्म, और यह सचमुच का अंत है।"
+
+msgid "If the loan isn't paid back at this council, Forway calls it in and takes nine tenths of what you earn."
+msgstr "अगर इस परिषद तक क़र्ज़ नहीं चुकाया गया, तो फ़ॉरवे उसकी वसूली शुरू करता है और आपकी कमाई के दस में से नौ हिस्से लेता है।"
 
 msgid "If you sell"
 msgstr "अगर बेचें"
@@ -3736,11 +3775,20 @@ msgstr "कहीं कोई आपसे नाराज़ नहीं ह�
 msgid "Nobody is asking now. Adventurers walk into your offices by themselves."
 msgstr "अभी कोई माँगने नहीं आया। साहसी अपने-आप आपके दफ़्तरों में आते हैं।"
 
+msgid "Nobody is left at {rival} to ask for what you borrowed. How sad."
+msgstr "{rival} के यहाँ अब कोई नहीं बचा जो आपसे क़र्ज़ वापस माँगे। कितने दुख की बात है।"
+
 msgid "Nobody left to carry the name"
 msgstr "नाम आगे बढ़ाने वाला कोई नहीं बचा"
 
 msgid "Nobody lends forever. When they stop by themselves, you get half back of what you paid for your part of the business."
 msgstr "कोई हमेशा उधार नहीं देता। जब वे ख़ुद बंद करते हैं, तो कारोबार के अपने हिस्से के लिए आपने जो दिया था, उसका आधा वापस मिलता है।"
+
+msgid "Nobody owes the house anything, and there isn't enough for a loan."
+msgstr "किसी पर घराने का कुछ बकाया नहीं, और एक क़र्ज़ देने जितना पैसा भी नहीं है।"
+
+msgid "Nobody owes you anything, and there isn't enough for a loan. Borrow from Forway or a rival, or lend the little that's left."
+msgstr "किसी पर आपका कुछ बकाया नहीं, और एक क़र्ज़ देने जितना पैसा भी नहीं है। फ़ॉरवे या किसी प्रतिद्वंद्वी से क़र्ज़ लें, या जो थोड़ा बचा है वही उधार दें।"
 
 msgid "Nobody talks"
 msgstr "कोई मुँह नहीं खोलता"
@@ -3765,6 +3813,9 @@ msgstr "आज आपका कोई और क़र्ज़दार इस�
 
 msgid "Normal"
 msgstr "सामान्य"
+
+msgid "Not enough for a loan"
+msgstr "क़र्ज़ देने जितना पैसा नहीं"
 
 msgid "Not enough money for a loan of {money}"
 msgstr "{money} के क़र्ज़ के लिए पैसा काफ़ी नहीं"
@@ -3808,11 +3859,17 @@ msgstr "कुछ नहीं हुआ"
 msgid "Nothing left to fight. The brewers go back to work under the new Alcohol Leader."
 msgstr "लड़ने को कुछ नहीं बचा। शराब बनाने वाले नए अल्कोहल लीडर के नीचे काम पर लौट जाते हैं।"
 
+msgid "Nothing left to lend"
+msgstr "उधार देने को कुछ नहीं बचा"
+
 msgid "Nothing personal. It's never personal. That's the point."
 msgstr "कुछ निजी नहीं। कभी निजी नहीं होता। बात ही यही है।"
 
 msgid "Nothing saved yet. The game saves itself at every council, and you can save as often as you like."
 msgstr "अभी कुछ सहेजा नहीं गया। खेल हर परिषद पर ख़ुद सहेजता है, और आप जितनी बार चाहें सहेज सकते हैं।"
+
+msgid "Nothing to lend"
+msgstr "देने को पैसा नहीं"
 
 msgid "Nothing to pay"
 msgstr "कुछ नहीं चुकाना"
@@ -4090,6 +4147,9 @@ msgstr "एक हुक्म देता है, दूसरे को ह�
 msgid "One knock, or one shop taken, and they turn on you."
 msgstr "एक दस्तक, या एक दुकान ली, और वे आपके ख़िलाफ़ हो जाते हैं।"
 
+msgid "One loan from Forway and one from a rival is all you can have at a time."
+msgstr "एक समय में आप फ़ॉरवे से एक और किसी प्रतिद्वंद्वी से एक ही क़र्ज़ ले सकते हैं।"
+
 msgid "One nation"
 msgstr "एक राष्ट्र"
 
@@ -4216,6 +4276,9 @@ msgstr "{raids} से ऊपर छापे पड़ सकते हैं�
 msgid "Owed to Forway"
 msgstr "फ़ॉरवे का बकाया"
 
+msgid "Owed to rivals"
+msgstr "प्रतिद्वंद्वियों का बकाया"
+
 msgid "Owes"
 msgstr "बकाया"
 
@@ -4245,6 +4308,9 @@ msgstr "चुकाया गया"
 
 msgid "Paid back to Forway"
 msgstr "फ़ॉरवे को चुकाया"
+
+msgid "Paid back to rivals"
+msgstr "प्रतिद्वंद्वी को चुकाया"
 
 msgid "Paid for the revivals of strangers with borrowed money, and owed half of Triangle City for it."
 msgstr "उधार के पैसे से अजनबियों को पुनर्जीवन दिलाया, और इसके लिए आधी ट्राइएंगल सिटी का क़र्ज़ चढ़ा लिया।"
@@ -4644,6 +4710,11 @@ msgstr "{rival} ने सुलह तोड़ दी। लगता है �
 msgid "{rival} came by in {town} to talk about the windows. It cost {money}, and the windows are fine."
 msgstr "{rival} ने {town} आकर खिड़कियों की बात की। {money} लगे, और खिड़कियाँ सलामत हैं।"
 
+msgid "{rival} came for their money. They took {money}, and a borrower of yours in {town} for a year."
+msgid_plural "{rival} came for their money. They took {money}, and {n} of your borrowers for a year. {town} watched from the windows."
+msgstr[0] "{rival} के लोग अपना पैसा लेने आए। वे {money} ले गए, और एक साल के लिए {town} का आपका एक क़र्ज़दार भी।"
+msgstr[1] "{rival} के लोग अपना पैसा लेने आए। वे {money} ले गए, और एक साल के लिए आपके {n} क़र्ज़दार भी। {town} खिड़कियों से देखता रहा।"
+
 msgid "{rival} closed the book in {town} for the last time. The queue at your door is a little longer."
 msgstr "{rival} ने {town} में आख़िरी बार बही बंद की। आपके दरवाज़े की क़तार थोड़ी लंबी हो गई।"
 
@@ -4660,6 +4731,9 @@ msgstr "{rival} का खेल ख़त्म। {town} का बोर्�
 
 msgid "{rival} know somebody everywhere. For a year, new offices are cheaper."
 msgstr "{rival} की हर जगह जान-पहचान है। एक साल तक नए दफ़्तर सस्ते हैं।"
+
+msgid "{rival} lent you {money}. In thirty days they want {back} back. They shook your hand, and kept hold of it for a while."
+msgstr "{rival} ने आपको {money} उधार दिए। तीस दिन में {back} वापस चाहिए। हाथ मिलाया, और कुछ देर तक छोड़ा नहीं।"
 
 msgid "{rival} lent {other} a hand. Nobody has said what it cost."
 msgstr "{rival} ने {other} की मदद की। क़ीमत क्या थी, किसी ने नहीं बताया।"
@@ -4687,6 +4761,9 @@ msgstr "{rival} ने पूरे {region} में आपके क़िस
 
 msgid "{rival} told you which page Forway doesn't read. The next bill will be smaller."
 msgstr "{rival} ने आपको बताया कि फ़ॉरवे कौन-सा पन्ना नहीं पढ़ता। अगला बिल छोटा होगा।"
+
+msgid "{rival} wanted their loan back, and there wasn't enough. They took {money}, and borrowers of yours for what was missing. Those shops are theirs for a year. That settles it: you owe them nothing now. They won't forget it, though."
+msgstr "{rival} को अपना क़र्ज़ वापस चाहिए था, और पैसा कम पड़ गया। वे {money} ले गए, और जो कम था उसके बदले आपके क़र्ज़दार। वे दुकानें एक साल के लिए उनकी हैं। हिसाब बराबर: अब आप पर उनका कुछ बकाया नहीं। पर वे इसे भूलेंगे नहीं।"
 
 msgid "{rival} works for you now. The sign in {town} stays, and the money doesn't."
 msgstr "{rival} अब आपके लिए काम करते हैं। {town} का बोर्ड वहीं रहता है, पैसा नहीं।"
@@ -5281,6 +5358,9 @@ msgstr "इस घराने की एक नक़ल 1390 तक ले ज
 msgid "Take it out"
 msgstr "हटा दें"
 
+msgid "Take it out of Forway"
+msgstr "फ़ॉरवे से निकालें"
+
 msgid "Take it, take it! We'll talk about it later."
 msgstr "लो, लो! इसकी बात बाद में करेंगे।"
 
@@ -5497,8 +5577,14 @@ msgstr "वसूलीदार कहते हैं कि पैसा द�
 msgid "The contract with the baron goes bad. Kozaku and two others start robbing the baron's family."
 msgstr "बैरन से हुआ अनुबंध बिगड़ जाता है। कोज़ाकु और दो और लोग बैरन के परिवार को लूटने लगते हैं।"
 
+msgid "The council came, and the loan from Forway wasn't paid back. Forway called it in: {money}."
+msgstr "परिषद आ गई, और फ़ॉरवे का क़र्ज़ नहीं चुकाया गया था। फ़ॉरवे ने क़र्ज़ की वसूली शुरू की: {money}।"
+
 msgid "The council of {year}"
 msgstr "{year} की परिषद"
+
+msgid "The day they come by for it. If there isn't enough, they take what there is, and borrowers of yours for a year."
+msgstr "वह दिन जब वे पैसा लेने आएँगे। पैसा कम पड़ा, तो जो है वह ले जाएँगे, और एक साल के लिए आपके क़र्ज़दार भी।"
 
 msgid "The day this loan has to be paid back."
 msgstr "वह दिन जब यह क़र्ज़ चुकाना है।"
@@ -5659,11 +5745,8 @@ msgstr "इस भाषा के अक्षर डाउनलोड नह�
 msgid "The loan"
 msgstr "यह क़र्ज़"
 
-msgid "The loan from Forway has grown past anything it was. Forway called the debt in: {money}."
-msgstr "फ़ॉरवे का उधार पहले से कहीं ज़्यादा बढ़ गया है। फ़ॉरवे ने क़र्ज़ की वसूली शुरू की: {money}।"
-
-msgid "The loan from Forway has grown past anything it was. You owe {money}. Until it's paid, Forway takes nine tenths of everything you earn. If any of it is still owed after the next council, the house is finished, and it's a final end."
-msgstr "फ़ॉरवे का उधार पहले से कहीं ज़्यादा बढ़ गया है। आप पर {money} बकाया है। चुकने तक फ़ॉरवे आपकी हर कमाई के दस में से नौ हिस्से लेता है। अगली परिषद के बाद भी कुछ बकाया रहा, तो घराना ख़त्म, और यह आख़िरी अंत है।"
+msgid "The loan from Forway is more than a year old, and it isn't paid back. You owe {money}. Until it's paid, Forway takes nine tenths of everything you earn. If any of it is still owed after the next council, the house is finished, and it's a final end."
+msgstr "फ़ॉरवे का क़र्ज़ एक साल से ज़्यादा पुराना है, और चुकाया नहीं गया। आप पर {money} बकाया है। चुकने तक फ़ॉरवे आपकी हर कमाई के दस में से नौ हिस्से लेता है। अगली परिषद के बाद भी कुछ बकाया रहा, तो घराना ख़त्म, और यह आख़िरी अंत है।"
 
 msgid "The most a region can take: shark terms, every extension, and the shop when nobody pays. It lets go before Forway comes."
 msgstr "एक इलाक़ा जितना सह सके, उतना: सूदख़ोर शर्तें, हर मोहलत, और कोई न दे तो दुकान। फ़ॉरवे के आने से पहले यह ढील दे देती है।"
@@ -6004,6 +6087,9 @@ msgstr "लोगों की ज़रूरत के इस हिस्स�
 msgid "There is too little of it. The price stays, and Forway pays this much on top, out of tax money, to whoever brings some."
 msgstr "यह बहुत कम है। दाम वही रहता है, और जो इसे लाए, उसे फ़ॉरवे कर के पैसे से ऊपर से इतना और देता है।"
 
+msgid "There isn't enough for a loan, and nobody owes you any. Borrow from Forway or a rival, and lend that."
+msgstr "एक क़र्ज़ देने जितना पैसा नहीं है, और किसी पर आपका बकाया भी नहीं। फ़ॉरवे या किसी प्रतिद्वंद्वी से क़र्ज़ लें, और वही उधार दें।"
+
 msgid "There isn't enough of it for everybody, so nobody may put it in their barns today."
 msgstr "यह सबके लिए काफ़ी नहीं है, इसलिए आज कोई इसे अपने खलिहानों में नहीं रख सकता।"
 
@@ -6052,6 +6138,9 @@ msgstr "आप पहले न पहुँचे तो वे आपके �
 msgid "They call in favors you can't refuse. From about 1220 they work in the open, so everyone knows whose money you use."
 msgstr "वे ऐसे एहसान वसूलते हैं जिन्हें आप टाल नहीं सकते। क़रीब 1220 से वे खुलेआम काम करते हैं, इसलिए सब जानते हैं कि आप किसका पैसा इस्तेमाल करते हैं।"
 
+msgid "They came for it"
+msgstr "वे पैसा लेने आ गए"
+
 msgid "They can't pay for another month."
 msgstr "वे एक और महीने का पैसा नहीं दे सकते।"
 
@@ -6063,6 +6152,9 @@ msgstr "वे प्रतिद्वंद्वी डाकुओं का
 
 msgid "They closed for good. Without you, they would have lasted longer."
 msgstr "वे हमेशा के लिए बंद हो गए। आपके बिना वे ज़्यादा टिकते।"
+
+msgid "They come"
+msgstr "वे आएँगे"
 
 msgid "They didn't pay on the day. What they owe keeps growing for a while, and in the end they leave town with it."
 msgstr "तय दिन पर नहीं चुकाया। बकाया कुछ समय और बढ़ता है, और आख़िर में वे उसे लेकर क़स्बा छोड़ देते हैं।"
@@ -6087,6 +6179,9 @@ msgstr "उन्हें पता चले"
 
 msgid "They found out who sent it."
 msgstr "उन्हें पता चल गया कि किसने भेजी।"
+
+msgid "They had to come for their money."
+msgstr "उन्हें अपने पैसे के लिए ख़ुद आना पड़ा।"
 
 msgid "They have a quest, a map, and no money for rope. They offer you a part of whatever is at the end of it."
 msgstr "उनके पास एक मिशन है, एक नक़्शा है, और रस्सी के पैसे नहीं हैं। आख़िर में जो भी मिले, उसमें से वे आपको हिस्सा देने को तैयार हैं।"
@@ -6331,6 +6426,9 @@ msgstr "फ़ॉरवे को"
 msgid "Today"
 msgstr "आज"
 
+msgid "Today {rival} wants {money} back, and it isn't there. They'll come for it in {days} days."
+msgstr "आज {rival} को {money} वापस चाहिए, और पैसा है नहीं। {days} दिन में वे इसे लेने आएँगे।"
+
 msgid "Today's price where it's made, against the usual one."
 msgstr "जहाँ यह बनता है वहाँ का आज का दाम, आम दाम के मुक़ाबले।"
 
@@ -6511,6 +6609,9 @@ msgstr "{date} तक।"
 msgid "Up before the sun. Less of your money is lost."
 msgstr "सूरज से पहले उठना। आपका कम पैसा डूबता है।"
 
+msgid "Use the money for the bill"
+msgstr "बिल का पैसा इस्तेमाल करें"
+
 msgid "Use the quiet"
 msgstr "शांति का फ़ायदा उठाएँ"
 
@@ -6649,6 +6750,9 @@ msgstr "दोस्तों की राय"
 msgid "What goods and your clients' grants brought, and what was lost on goods."
 msgstr "माल और आपके ग्राहकों के परवानों ने क्या दिया, और माल में क्या गया।"
 
+msgid "What if you can't pay it back?"
+msgstr "अगर आप चुका न पाएँ तो?"
+
 msgid "What ire does"
 msgstr "ग़ुस्सा क्या करता है"
 
@@ -6738,6 +6842,15 @@ msgstr "टॉलरिडीम की आपकी कमाई बग़ा�
 
 msgid "What you have out on loan, in gold, and the five biggest of the other lenders."
 msgstr "आपका उधार दिया पैसा, सुनहरे रंग में, और बाक़ी साहूकारों में सबसे बड़े पाँच।"
+
+msgid "What you owe"
+msgstr "आप पर कितना क़र्ज़ है"
+
+msgid "What you owe them"
+msgstr "आप पर इनका क़र्ज़"
+
+msgid "What you owe them on the day. Pay it back sooner, and it's less."
+msgstr "उस दिन आपको इन्हें इतना लौटाना है। पहले चुकाएँ, तो कम लगेगा।"
 
 msgid "What you told Forway made them weaker than they'd have been without you."
 msgstr "आपने फ़ॉरवे को जो बताया, उसने उन्हें उससे कमज़ोर बना दिया, जितने वे आपके बिना होते।"
@@ -7003,6 +7116,12 @@ msgstr "आप एक चिट्ठी का जवाब देते है
 msgid "You begin with this many times the usual money."
 msgstr "आप आम से इतने गुना पैसे के साथ शुरू करते हैं।"
 
+msgid "You borrowed from another lender. They come for it a few days after the day it's due."
+msgstr "आपने किसी और साहूकार से क़र्ज़ लिया है। चुकाने के दिन के कुछ दिन बाद वे उसे लेने आते हैं।"
+
+msgid "You borrowed from them, and they got it back."
+msgstr "आपने उनसे क़र्ज़ लिया, और उन्हें वह वापस मिल गया।"
+
 msgid "You both lend in the same towns."
 msgstr "आप दोनों एक ही क़स्बों में क़र्ज़ देते हैं।"
 
@@ -7068,6 +7187,9 @@ msgstr "आप ऐसे घराने में लौटते हैं ज
 
 msgid "You cross the desert for free, and rivals pay or stay out."
 msgstr "आप रेगिस्तान मुफ़्त में पार करते हैं, और प्रतिद्वंद्वी पैसे दें या बाहर रहें।"
+
+msgid "You didn't pay"
+msgstr "आपने नहीं चुकाया"
 
 msgid "You do the running. I'll do the resting."
 msgstr "दौड़ना आप करो। आराम मैं करूँगा।"
@@ -7168,11 +7290,17 @@ msgstr "आपने {who} को विदा किया। {town} में 
 msgid "You never need the market. The house does well without it, and nothing here goes wrong while you don't look."
 msgstr "बाज़ार की ज़रूरत आपको कभी नहीं पड़ती। घराना इसके बिना भी ठीक चलता है, और आपके न देखने पर यहाँ कुछ नहीं बिगड़ता।"
 
+msgid "You owe"
+msgstr "आप पर क़र्ज़"
+
 msgid "You owe Forway"
 msgstr "आप पर फ़ॉरवे का क़र्ज़ है"
 
 msgid "You owe Forway for a loan of its own. It grows every day, and takes a share of what you earn until it's paid."
 msgstr "आप पर फ़ॉरवे का अपना दिया एक क़र्ज़ है। वह रोज़ बढ़ता है, और चुकने तक आपकी कमाई का हिस्सा लेता है।"
+
+msgid "You owe {who}"
+msgstr "आप पर {who} का क़र्ज़ है"
 
 msgid "You own a part of their business, and they liked the price."
 msgstr "उनके कारोबार का एक हिस्सा आपका है, और उन्हें दाम पसंद आया।"
@@ -7180,8 +7308,14 @@ msgstr "उनके कारोबार का एक हिस्सा आ�
 msgid "You own all of their business. It pays you every month, buys your late loans at the full price, and does nothing against you."
 msgstr "उनका पूरा कारोबार आपका है। वह हर महीने आपको पैसा देता है, आपके देर वाले क़र्ज़ पूरे दाम पर ख़रीदता है, और आपके ख़िलाफ़ कुछ नहीं करता।"
 
+msgid "You paid back"
+msgstr "आपने चुका दिया"
+
 msgid "You paid for something they wanted."
 msgstr "आपने उनकी चाही किसी चीज़ का पैसा दिया।"
+
+msgid "You paid {rival} back: {money}. They counted it twice, and looked almost disappointed."
+msgstr "आपने {rival} का क़र्ज़ चुका दिया: {money}। पैसा दो बार गिना गया, और चेहरे पर लगभग निराशा थी।"
 
 msgid "You run a guild that lends money. It's the year {year}. Loans run for thirty days, and a day is a second."
 msgstr "आप एक गिल्ड चलाते हैं जो क़र्ज़ देती है। साल {year} है। क़र्ज़ तीस दिन के होते हैं, और एक दिन एक सेकंड का।"

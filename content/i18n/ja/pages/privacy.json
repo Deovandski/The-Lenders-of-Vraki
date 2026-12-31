@@ -15,10 +15,6 @@
   "en": "<strong>Stats for nerds.</strong> The debug page (Settings › DEBUG, <code>/debug/</code>) shows what your browser tells the page about itself: browser and device, screen, storage use, connection, page timings. It reads this only to show it to you on that page. Nothing is saved and nothing is sent anywhere; the page only asks this website for its build file (<code>stats.json</code>) and times three small requests to it.",
   "t": "<strong>詳細統計情報。</strong>デバッグページ（設定 › DEBUG、<code>/debug/</code>）は、ブラウザがページに伝える自身の情報を表示します：ブラウザと端末、画面、ストレージの使用量、接続、ページの読み込み時間。これらはそのページであなたに見せるためだけに読み取ります。何も保存されず、どこにも送信されません。ページがこのウェブサイトに求めるのはビルド情報のファイル（<code>stats.json</code>）だけで、それへの小さなリクエストを3回送って時間を計ります。"
  },
- "408db1132fe2": {
-  "en": "The game keeps your saves, your achievements and your settings (language, text size, sound volume, Dev Mode, and whether you closed or finished the guide for new players) on your device: in the browser’s storage (IndexedDB) when you play in a browser, or in the game’s own folder when it’s installed on a computer or a phone. It has no account, no ads and no analytics, and it sends nothing anywhere. In a browser, picking Chinese, Japanese, Korean, Arabic, Thai or Hindi downloads that language’s letters from this same website, and opening an office in a new region downloads the names of the (made-up) people who live there. “Move a save to another device” gives you your save as text to copy yourself, and “Export” under a list of gambits does the same with that list. The game reads what you copied elsewhere only when you press “Paste” there, and only to show you the gambits in it. The Privacy policy and Terms of service buttons in the game’s Settings open this website in your browser.",
-  "t": "ゲームは、セーブ、実績、設定（言語、文字サイズ、音量、開発者モード、新しいプレイヤー向けの案内を閉じたか終えたか）をあなたの端末に保存します。ブラウザで遊ぶ場合はブラウザのストレージ（IndexedDB）に、パソコンやスマートフォンにインストールした場合はゲーム自身のフォルダに保存します。アカウントも広告も解析もなく、どこにも何も送信しません。ブラウザで中国語、日本語、韓国語、アラビア語、タイ語、ヒンディー語を選ぶと、その言語の文字をこのウェブサイトからダウンロードします。また、新しい地域に貸付所を開くと、そこに住む（架空の）人々の名前をダウンロードします。「セーブを別の端末に移す」を使うと、セーブが文字列として表示され、自分でコピーできます。ガンビットの一覧の下にある「書き出す」も、その一覧について同じことをします。ほかの場所でコピーした内容をゲームが読み取るのは、そこで「貼り付け」を押したときだけで、中にあるガンビットを見せるためだけです。ゲームの設定にある「プライバシーポリシー」と「利用規約」のボタンは、このウェブサイトをブラウザで開きます。"
- },
  "47f7c5e212cb": {
   "en": "<strong>Everything, in a browser:</strong> clear this website’s data in your browser’s settings.",
   "t": "<strong>すべて（ブラウザの場合）：</strong>ブラウザの設定で、このウェブサイトのデータを消去します。"
@@ -58,6 +54,10 @@
  "94cb534736ad": {
   "en": "The game",
   "t": "ゲーム"
+ },
+ "980e9391fd6a": {
+  "en": "The game keeps your saves, your achievements and your settings (language, text size, sound volume, the focus shadow on the map, Dev Mode, and whether you closed or finished the guide for new players) on your device: in the browser’s storage (IndexedDB) when you play in a browser, or in the game’s own folder when it’s installed on a computer or a phone. It has no account, no ads and no analytics, and it sends nothing anywhere. In a browser, picking Chinese, Japanese, Korean, Arabic, Thai or Hindi downloads that language’s letters from this same website, and opening an office in a new region downloads the names of the (made-up) people who live there. “Move a save to another device” gives you your save as text to copy yourself, and “Export” under a list of gambits does the same with that list. The game reads what you copied elsewhere only when you press “Paste” there, and only to show you the gambits in it. The Privacy policy and Terms of service buttons in the game’s Settings open this website in your browser.",
+  "t": "ゲームは、セーブ、実績、設定（言語、文字サイズ、音量、地図の強調用の影、開発者モード、新しいプレイヤー向けの案内を閉じたか終えたか）をあなたの端末に保存します。ブラウザで遊ぶ場合はブラウザのストレージ（IndexedDB）に、パソコンやスマートフォンにインストールした場合はゲーム自身のフォルダに保存します。アカウントも広告も解析もなく、どこにも何も送信しません。ブラウザで中国語、日本語、韓国語、アラビア語、タイ語、ヒンディー語を選ぶと、その言語の文字をこのウェブサイトからダウンロードします。また、新しい地域に貸付所を開くと、そこに住む（架空の）人々の名前をダウンロードします。「セーブを別の端末に移す」を使うと、セーブが文字列として表示され、自分でコピーできます。ガンビットの一覧の下にある「書き出す」も、その一覧について同じことをします。ほかの場所でコピーした内容をゲームが読み取るのは、そこで「貼り付け」を押したときだけで、中にあるガンビットを見せるためだけです。ゲームの設定にある「プライバシーポリシー」と「利用規約」のボタンは、このウェブサイトをブラウザで開きます。"
  },
  "9a1fc1731f62": {
   "en": "Questions",

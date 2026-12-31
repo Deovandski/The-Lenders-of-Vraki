@@ -218,6 +218,9 @@ msgstr "크루로에서 습격이 틀어지고, 산비는 더는 술을 사 주�
 msgid "A rival bought a verdict against you. Two shops are theirs now, and they've closed them."
 msgstr "경쟁자가 당신에게 불리한 판결을 샀다. 가게 두 곳이 이제 그들 것이고, 벌써 문을 닫았다."
 
+msgid "A rival takes no part of what you earn. {n} days after the day it's due they come by. If there isn't enough, they leave with what there is and with borrowers of yours, for a year, and they remember it."
+msgstr "경쟁자는 당신이 버는 돈에서 떼어 가지 않는다. 갚는 날이 지나고 {n}일 뒤에 찾아온다. 돈이 모자라면 있는 만큼 가져가고, 당신의 채무자들도 1년 동안 데려간다. 그리고 그 일을 기억한다."
+
 msgid "A rounding error"
 msgstr "반올림 실수"
 
@@ -389,6 +392,9 @@ msgstr "알겠다"
 msgid "All the quests"
 msgstr "모든 과제"
 
+msgid "All you will ever pay back for this loan, however long it takes."
+msgstr "아무리 오래 걸려도 이 돈을 빌린 대가로 갚을 금액은 이것이 전부다."
+
 msgid "Almost 80 years on the road and never revived once. Forway raised its revival fees that year."
 msgstr "거의 80년을 길에서 보내고 한 번도 부활하지 않았다. 그해 포웨이는 부활비를 올렸다."
 
@@ -549,6 +555,9 @@ msgstr "가장 넓게 퍼졌을 때. 포웨이가 벌금을 물리자, 벌금을
 msgid "At its worst, with adventurers after its head."
 msgstr "가장 나쁠 때. 모험가들이 그 목을 노린다."
 
+msgid "At most"
+msgstr "최대"
+
 msgid "At the gathering, every year"
 msgstr "연례 회의에서, 해마다"
 
@@ -569,6 +578,9 @@ msgstr "뒤로"
 
 msgid "Back among the living. They rest, and then take the next quest to pay you."
 msgstr "산 사람들 곁으로 돌아왔다. 쉬고 나서 다음 의뢰를 맡아 당신에게 갚는다."
+
+msgid "Back in 30 days"
+msgstr "30일 뒤 상환"
 
 msgid "Back the clerks"
 msgstr "서기 편들기"
@@ -711,14 +723,26 @@ msgstr "시신 발견"
 msgid "Book"
 msgstr "장부"
 
+msgid "Borrow"
+msgstr "빌리기"
+
 msgid "Borrow from Forway"
 msgstr "포웨이에서 빌리기"
+
+msgid "Borrow from them"
+msgstr "그들에게서 빌리기"
+
+msgid "Borrow money"
+msgstr "돈 빌리기"
 
 msgid "Borrow {money} from Forway to pay Forway"
 msgstr "포웨이에 낼 돈 {money} 포웨이에서 빌리기"
 
 msgid "Borrowed from Forway"
 msgstr "포웨이에서 빌림"
+
+msgid "Borrowed from rivals"
+msgstr "경쟁자에게 빌림"
 
 msgid "Borrowed from six lenders for one quest and never came back. All six still have the contract."
 msgstr "의뢰 하나를 위해 대부업자 여섯에게 돈을 빌리고 영영 돌아오지 않았다. 여섯 모두 아직 계약서를 갖고 있다."
@@ -878,6 +902,9 @@ msgstr "연도별"
 
 msgid "by you"
 msgstr "직접"
+
+msgid "Called in"
+msgstr "회수"
 
 msgid "Calm down"
 msgstr "달래기"
@@ -1640,6 +1667,12 @@ msgstr "플랫랜드의 산적 가문들"
 msgid "Flatland's bandit guilds"
 msgstr "플랫랜드의 산적 길드들"
 
+msgid "Focus shadow on the map: off"
+msgstr "지도의 강조 그림자: 끔"
+
+msgid "Focus shadow on the map: on"
+msgstr "지도의 강조 그림자: 켬"
+
 msgid "Fog"
 msgstr "안개"
 
@@ -1819,6 +1852,9 @@ msgstr "포웨이는 밀어붙이기를 그만두고, 대신 돈을 주고 사�
 
 msgid "Forway takes it out of what you store with it. What's missing after that is called in, and any of it that's left after the next council finishes the house for good."
 msgstr "포웨이가 당신이 맡긴 돈에서 가져간다. 모자란 만큼은 독촉하고, 다음 평의회 뒤에도 남아 있으면 가문은 완전히 끝난다."
+
+msgid "Forway takes its part of what you earn until it's paid, and never asks for more than {n} times the loan. A council calls it in once it's a year old: then Forway takes nine tenths, and what's left after one more council ends the house."
+msgstr "포웨이는 다 갚을 때까지 당신이 버는 돈의 일부를 가져가지만, 모두 합쳐 빌린 돈의 {n}배를 넘게 요구하지는 않는다. 빌린 지 1년이 지나면 평의회에서 회수에 나선다. 그때부터 포웨이가 10분의 9를 가져가고, 평의회가 한 번 더 지나도 빚이 남아 있으면 가문은 끝난다."
 
 msgid "Forway takes nine tenths"
 msgstr "포웨이가 10분의 9를 가져간다"
@@ -2663,6 +2699,9 @@ msgstr "오늘이 1390년이라면 {house}의 결말: {ending}"
 
 msgid "If any of the debt is left after the next council, the house is finished, and it's a final end."
 msgstr "다음 평의회 뒤에도 빚이 남아 있으면 가문은 끝난다. 정말로 끝이다."
+
+msgid "If the loan isn't paid back at this council, Forway calls it in and takes nine tenths of what you earn."
+msgstr "이번 평의회까지 빌린 돈을 갚지 않으면, 포웨이가 회수에 나서 버는 돈의 10분의 9를 가져간다."
 
 msgid "If you sell"
 msgstr "판다면"
@@ -3760,11 +3799,20 @@ msgstr "어디에도 당신에게 분노한 사람이 없다."
 msgid "Nobody is asking now. Adventurers walk into your offices by themselves."
 msgstr "지금은 부탁하는 사람이 없다. 모험가들은 알아서 당신의 사무소로 걸어 들어온다."
 
+msgid "Nobody is left at {rival} to ask for what you borrowed. How sad."
+msgstr "{rival} 쪽에는 당신이 빌린 돈을 달라고 할 사람이 아무도 남지 않았다. 참 슬픈 일이다."
+
 msgid "Nobody left to carry the name"
 msgstr "이름을 이을 사람이 없다"
 
 msgid "Nobody lends forever. When they stop by themselves, you get half back of what you paid for your part of the business."
 msgstr "영원히 돈을 빌려주는 사람은 없다. 스스로 그만두면, 당신 몫에 낸 돈의 절반을 돌려받는다."
+
+msgid "Nobody owes the house anything, and there isn't enough for a loan."
+msgstr "가문에 빚진 사람이 아무도 없고, 대출을 할 만큼의 돈도 없다."
+
+msgid "Nobody owes you anything, and there isn't enough for a loan. Borrow from Forway or a rival, or lend the little that's left."
+msgstr "당신에게 빚진 사람이 아무도 없고, 대출을 할 만큼의 돈도 없다. 포웨이나 경쟁자에게서 빌리거나, 남은 얼마라도 빌려줘라."
 
 msgid "Nobody talks"
 msgstr "아무도 입을 열지 않는다"
@@ -3792,6 +3840,9 @@ msgstr "보통"
 
 msgid "Northpoint"
 msgstr "노스포인트"
+
+msgid "Not enough for a loan"
+msgstr "대출할 돈이 모자람"
 
 msgid "Not enough money for a loan of {money}"
 msgstr "{money} 빌려줄 돈이 모자란다"
@@ -3835,11 +3886,17 @@ msgstr "아무 일도 없었다"
 msgid "Nothing left to fight. The brewers go back to work under the new Alcohol Leader."
 msgstr "더는 싸울 상대가 없다. 양조업자들은 새 술 지도자 밑에서 일터로 돌아간다."
 
+msgid "Nothing left to lend"
+msgstr "빌려줄 돈이 없음"
+
 msgid "Nothing personal. It's never personal. That's the point."
 msgstr "개인적인 감정은 없네. 늘 없지. 그게 핵심이야."
 
 msgid "Nothing saved yet. The game saves itself at every council, and you can save as often as you like."
 msgstr "아직 저장한 게 없다. 평의회 때마다 게임이 알아서 저장하고, 원하는 만큼 직접 저장할 수도 있다."
+
+msgid "Nothing to lend"
+msgstr "빌려줄 돈 없음"
 
 msgid "Nothing to pay"
 msgstr "낼 돈 없음"
@@ -4108,6 +4165,9 @@ msgstr "한쪽은 명령하고, 한쪽은 명령을 좋아한다"
 msgid "One knock, or one shop taken, and they turn on you."
 msgstr "문을 한 번 두드리거나 가게 하나만 빼앗아도 등을 돌린다."
 
+msgid "One loan from Forway and one from a rival is all you can have at a time."
+msgstr "한 번에 빌릴 수 있는 것은 포웨이에서 하나, 경쟁자에게서 하나까지다."
+
 msgid "One nation"
 msgstr "하나의 나라"
 
@@ -4237,6 +4297,9 @@ msgstr "{raids} 넘으면 급습이 올 수 있다. {exile} 되면 그 지역이
 msgid "Owed to Forway"
 msgstr "포웨이에 진 빚"
 
+msgid "Owed to rivals"
+msgstr "경쟁자에게 진 빚"
+
 msgid "Owes"
 msgstr "빚"
 
@@ -4266,6 +4329,9 @@ msgstr "상환됨"
 
 msgid "Paid back to Forway"
 msgstr "포웨이에 상환"
+
+msgid "Paid back to rivals"
+msgstr "경쟁자에게 상환"
 
 msgid "Paid for the revivals of strangers with borrowed money, and owed half of Triangle City for it."
 msgstr "빌린 돈으로 낯선 사람들의 부활비를 냈고, 그 때문에 트라이앵글 시의 절반에 빚을 졌다."
@@ -4667,6 +4733,10 @@ msgstr "{rival}: 휴전을 깼다. 종이 한 장일 뿐이었나 보다."
 msgid "{rival} came by in {town} to talk about the windows. It cost {money}, and the windows are fine."
 msgstr "{rival}: {town}에 들러 창문 이야기를 했다. {money} 들었고, 창문은 멀쩡하다."
 
+msgid "{rival} came for their money. They took {money}, and a borrower of yours in {town} for a year."
+msgid_plural "{rival} came for their money. They took {money}, and {n} of your borrowers for a year. {town} watched from the windows."
+msgstr[0] "{rival}: 돈을 받으러 왔다. {money} 가져가고, 당신의 채무자 {n}명도 1년 동안 데려갔다. {town} 사람들이 창가에서 지켜보았다."
+
 msgid "{rival} closed the book in {town} for the last time. The queue at your door is a little longer."
 msgstr "{rival}: {town}에서 마지막으로 장부를 덮었다. 당신 문 앞의 줄이 조금 길어졌다."
 
@@ -4682,6 +4752,9 @@ msgstr "{rival}: 끝장났다. {town}의 간판은 점심 전에 내려졌다."
 
 msgid "{rival} know somebody everywhere. For a year, new offices are cheaper."
 msgstr "{rival}: 어디에나 아는 사람이 있다. 1년 동안 새 사무소가 싸진다."
+
+msgid "{rival} lent you {money}. In thirty days they want {back} back. They shook your hand, and kept hold of it for a while."
+msgstr "{rival}: 당신에게 {money} 빌려줌. 30일 뒤에 {back} 갚아야 한다. 악수를 하더니 한동안 손을 놓아주지 않았다."
 
 msgid "{rival} lent {other} a hand. Nobody has said what it cost."
 msgstr "{rival}: {other}에게 도움의 손길을 내밀었다. 대가가 뭐였는지는 아무도 말하지 않는다."
@@ -4709,6 +4782,9 @@ msgstr "{rival}: {region} 곳곳에 당신 이야기를 퍼뜨렸다. 몇 개는
 
 msgid "{rival} told you which page Forway doesn't read. The next bill will be smaller."
 msgstr "{rival}: 포웨이가 읽지 않는 쪽이 어디인지 알려 주었다. 다음 청구서가 작아진다."
+
+msgid "{rival} wanted their loan back, and there wasn't enough. They took {money}, and borrowers of yours for what was missing. Those shops are theirs for a year. That settles it: you owe them nothing now. They won't forget it, though."
+msgstr "{rival}에게 빌린 돈을 갚을 날이 지났는데, 돈이 모자랐다. 그들은 {money} 가져가고, 모자란 만큼은 당신의 채무자들로 받아 갔다. 그 가게들은 1년 동안 그들 것이다. 이걸로 끝났다. 이제 그들에게 진 빚은 없다. 하지만 그들은 잊지 않을 것이다."
 
 msgid "{rival} works for you now. The sign in {town} stays, and the money doesn't."
 msgstr "{rival}: 이제 당신을 위해 일한다. {town}의 간판은 남고, 돈은 남지 않는다."
@@ -5308,6 +5384,9 @@ msgstr "이 가문의 사본을 1390년으로"
 msgid "Take it out"
 msgstr "빼기"
 
+msgid "Take it out of Forway"
+msgstr "포웨이에서 찾기"
+
 msgid "Take it, take it! We'll talk about it later."
 msgstr "받아, 받아! 얘기는 나중에 하자고."
 
@@ -5524,8 +5603,14 @@ msgstr "수금원들은 돈이 문 앞에 있다고 한다. 서기들은 장부 
 msgid "The contract with the baron goes bad. Kozaku and two others start robbing the baron's family."
 msgstr "남작과 맺은 계약이 틀어진다. 고자쿠와 다른 두 명이 남작의 가족을 털기 시작한다."
 
+msgid "The council came, and the loan from Forway wasn't paid back. Forway called it in: {money}."
+msgstr "평의회가 왔는데, 포웨이에서 빌린 돈을 갚지 않았다. 포웨이가 빚을 회수한다: {money}."
+
 msgid "The council of {year}"
 msgstr "{year}년의 평의회"
+
+msgid "The day they come by for it. If there isn't enough, they take what there is, and borrowers of yours for a year."
+msgstr "그들이 돈을 받으러 오는 날. 돈이 모자라면 있는 만큼 가져가고, 당신의 채무자들도 1년 동안 데려간다."
 
 msgid "The day this loan has to be paid back."
 msgstr "이 대출을 갚아야 하는 날."
@@ -5686,11 +5771,8 @@ msgstr "이 언어의 글자를 내려받지 못했다"
 msgid "The loan"
 msgstr "대출금"
 
-msgid "The loan from Forway has grown past anything it was. Forway called the debt in: {money}."
-msgstr "포웨이에서 빌린 돈이 어느 때보다도 크게 불어났다. 포웨이가 빚을 회수한다: {money}."
-
-msgid "The loan from Forway has grown past anything it was. You owe {money}. Until it's paid, Forway takes nine tenths of everything you earn. If any of it is still owed after the next council, the house is finished, and it's a final end."
-msgstr "포웨이에서 빌린 돈이 어느 때보다도 크게 불어났다. 빚은 {money}. 다 갚을 때까지 포웨이가 버는 돈의 10분의 9를 모두 가져간다. 다음 평의회 뒤에도 빚이 남아 있으면 가문은 끝나고, 되돌릴 수 없다."
+msgid "The loan from Forway is more than a year old, and it isn't paid back. You owe {money}. Until it's paid, Forway takes nine tenths of everything you earn. If any of it is still owed after the next council, the house is finished, and it's a final end."
+msgstr "포웨이에서 빌린 돈이 1년이 넘도록 그대로다. 빚은 {money}. 다 갚을 때까지 포웨이가 버는 돈의 10분의 9를 모두 가져간다. 다음 평의회 뒤에도 빚이 남아 있으면 가문은 끝나고, 되돌릴 수 없다."
 
 msgid "The most a region can take: shark terms, every extension, and the shop when nobody pays. It lets go before Forway comes."
 msgstr "지역이 견딜 수 있는 한계까지. 사채 조건, 모든 연장, 아무도 안 내면 가게까지. 포웨이가 오기 전에 놓아준다."
@@ -6031,6 +6113,9 @@ msgstr "사람들에게 필요한 양의 이 비율보다 많이 있다. 고정 
 msgid "There is too little of it. The price stays, and Forway pays this much on top, out of tax money, to whoever brings some."
 msgstr "물건이 너무 적다. 값은 그대로이고, 가져오는 사람에게 포웨이가 세금으로 이만큼 더 얹어 준다."
 
+msgid "There isn't enough for a loan, and nobody owes you any. Borrow from Forway or a rival, and lend that."
+msgstr "대출을 할 돈이 모자라고, 당신에게 빚진 사람도 없다. 포웨이나 경쟁자에게서 빌려, 그 돈을 빌려줘라."
+
 msgid "There isn't enough of it for everybody, so nobody may put it in their barns today."
 msgstr "모두에게 돌아갈 만큼 없어서, 오늘은 아무도 창고에 넣을 수 없다."
 
@@ -6079,6 +6164,9 @@ msgstr "당신이 먼저 움직이지 않으면 연체한 채무자들을 사들
 msgid "They call in favors you can't refuse. From about 1220 they work in the open, so everyone knows whose money you use."
 msgstr "거절할 수 없는 부탁을 해 온다. 1220년 무렵부터는 드러내 놓고 일하므로, 당신이 누구의 돈을 쓰는지 모두가 안다."
 
+msgid "They came for it"
+msgstr "그들이 받으러 왔다"
+
 msgid "They can't pay for another month."
 msgstr "한 달을 더 살 돈이 없다."
 
@@ -6090,6 +6178,9 @@ msgstr "경쟁 산적들을 치우고 그 자리에서 거둔다. 구역은 모�
 
 msgid "They closed for good. Without you, they would have lasted longer."
 msgstr "영영 문을 닫았다. 당신이 없었다면 더 오래갔을 것이다."
+
+msgid "They come"
+msgstr "받으러 옴"
 
 msgid "They didn't pay on the day. What they owe keeps growing for a while, and in the end they leave town with it."
 msgstr "만기에 갚지 않았다. 빚은 한동안 더 불어나고, 결국 그 돈을 들고 마을을 떠난다."
@@ -6114,6 +6205,9 @@ msgstr "들통날 확률"
 
 msgid "They found out who sent it."
 msgstr "누가 보냈는지 들통났다."
+
+msgid "They had to come for their money."
+msgstr "그들이 직접 돈을 받으러 와야 했다."
 
 msgid "They have a quest, a map, and no money for rope. They offer you a part of whatever is at the end of it."
 msgstr "의뢰도 있고 지도도 있는데 밧줄 살 돈이 없다. 그 끝에 무엇이 있든 한몫 떼어 주겠다고 한다."
@@ -6367,6 +6461,9 @@ msgstr "토다메"
 msgid "Today"
 msgstr "오늘"
 
+msgid "Today {rival} wants {money} back, and it isn't there. They'll come for it in {days} days."
+msgstr "{rival}: 오늘이 {money} 갚는 날인데, 돈이 없다. {days}일 뒤에 받으러 온다."
+
 msgid "Today's price where it's made, against the usual one."
 msgstr "만드는 곳의 오늘 값을 평소 값과 견준 것."
 
@@ -6580,6 +6677,9 @@ msgstr "{date}까지."
 msgid "Up before the sun. Less of your money is lost."
 msgstr "해보다 먼저 일어난다. 당신의 돈을 덜 잃는다."
 
+msgid "Use the money for the bill"
+msgstr "청구서 낼 돈 쓰기"
+
 msgid "Use the quiet"
 msgstr "조용한 틈 이용하기"
 
@@ -6721,6 +6821,9 @@ msgstr "친구들의 말"
 msgid "What goods and your clients' grants brought, and what was lost on goods."
 msgstr "물건과 고객의 허가가 가져온 돈과, 물건으로 잃은 돈."
 
+msgid "What if you can't pay it back?"
+msgstr "못 갚으면 어떻게 될까?"
+
 msgid "What ire does"
 msgstr "분노가 하는 일"
 
@@ -6810,6 +6913,15 @@ msgstr "톨레리데메에서 버는 돈은 봉기 때까지 묶여 있다가, �
 
 msgid "What you have out on loan, in gold, and the five biggest of the other lenders."
 msgstr "금색은 당신이 빌려준 돈, 나머지는 다른 대부업자 가운데 가장 큰 다섯."
+
+msgid "What you owe"
+msgstr "내가 진 빚"
+
+msgid "What you owe them"
+msgstr "그들에게 진 빚"
+
+msgid "What you owe them on the day. Pay it back sooner, and it's less."
+msgstr "갚는 날에 그들에게 줄 돈. 더 일찍 갚으면 줄어든다."
 
 msgid "What you told Forway made them weaker than they'd have been without you."
 msgstr "당신이 포웨이에 한 말 때문에, 당신이 없을 때보다 약해졌다."
@@ -7078,6 +7190,12 @@ msgstr "편지에 답한다"
 msgid "You begin with this many times the usual money."
 msgstr "보통의 몇 배 돈으로 시작하는지."
 
+msgid "You borrowed from another lender. They come for it a few days after the day it's due."
+msgstr "다른 대부업자에게서 돈을 빌렸다. 갚는 날이 지나고 며칠 뒤에 받으러 온다."
+
+msgid "You borrowed from them, and they got it back."
+msgstr "당신이 그들에게서 돈을 빌렸고, 그들은 돌려받았다."
+
 msgid "You both lend in the same towns."
 msgstr "둘이 같은 마을에서 빌려준다."
 
@@ -7143,6 +7261,9 @@ msgstr "당신 없이도 일한 가문으로 돌아온다"
 
 msgid "You cross the desert for free, and rivals pay or stay out."
 msgstr "당신은 사막을 공짜로 건너고, 경쟁자는 돈을 내거나 들어오지 못한다."
+
+msgid "You didn't pay"
+msgstr "빚을 안 갚음"
 
 msgid "You do the running. I'll do the resting."
 msgstr "뛰는 건 자네가 해. 쉬는 건 내가 할게."
@@ -7243,11 +7364,17 @@ msgstr "{who}: 당신이 내보냈다. {town}에는 집사가 없다."
 msgid "You never need the market. The house does well without it, and nothing here goes wrong while you don't look."
 msgstr "시장은 없어도 된다. 가문은 시장 없이도 잘 굴러가고, 보지 않는 동안 여기서 잘못되는 일은 없다."
 
+msgid "You owe"
+msgstr "진 빚"
+
 msgid "You owe Forway"
 msgstr "포웨이에 진 빚"
 
 msgid "You owe Forway for a loan of its own. It grows every day, and takes a share of what you earn until it's paid."
 msgstr "포웨이에게 직접 빌린 돈이 있다. 날마다 불어나며, 다 갚을 때까지 버는 돈의 일부를 가져간다."
+
+msgid "You owe {who}"
+msgstr "{who}에게 진 빚"
 
 msgid "You own a part of their business, and they liked the price."
 msgstr "당신은 그들의 사업 일부를 갖고 있고, 그들은 그 값이 마음에 들었다."
@@ -7255,8 +7382,14 @@ msgstr "당신은 그들의 사업 일부를 갖고 있고, 그들은 그 값이
 msgid "You own all of their business. It pays you every month, buys your late loans at the full price, and does nothing against you."
 msgstr "사업이 통째로 당신 것이다. 매달 돈을 내고, 연체된 대출을 제값에 사 주며, 당신에게 맞서지 않는다."
 
+msgid "You paid back"
+msgstr "빚을 갚음"
+
 msgid "You paid for something they wanted."
 msgstr "바라던 일에 당신이 돈을 냈다."
+
+msgid "You paid {rival} back: {money}. They counted it twice, and looked almost disappointed."
+msgstr "{rival}에게 빚을 갚았다: {money}. 돈을 두 번 세더니, 거의 실망한 얼굴이었다."
 
 msgid "You run a guild that lends money. It's the year {year}. Loans run for thirty days, and a day is a second."
 msgstr "당신은 돈을 빌려주는 길드를 운영한다. 때는 {year}년. 대출 기간은 30일, 하루는 1초다."
