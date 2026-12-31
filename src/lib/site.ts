@@ -52,7 +52,7 @@ export const LINKS = {
   series: 'https://www.husbandoutworld.com/',
   lore: 'https://github.com/Deovandski/HusbandOutWorld',
   campaign: 'https://github.com/Deovandski/Vraki-West-March-Campaign-D-D',
-  sinoi: 'https://deovandski.github.io/Sinoi-the-fisherman/',
+  sinoi: 'https://sinoi.husbandoutworld.com/',
   amazon: 'https://www.amazon.com/dp/B0BT5XM4QC',
   whitePaper: `${REPO_URL}/blob/main/docs/white-paper/README.md`,
   ai: `${REPO_URL}/blob/main/AI-DISCLOSURE.md`,
