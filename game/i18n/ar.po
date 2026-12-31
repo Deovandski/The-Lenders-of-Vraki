@@ -1498,6 +1498,12 @@ msgstr "مغامرون سابقون غاضبون من رسوم الإحياء ف
 msgid "Exile to Hifuna"
 msgstr "النفي إلى هيفونا"
 
+msgid "Export"
+msgstr "تصدير"
+
+msgid "Export gambits"
+msgstr "تصدير المناورات"
+
 msgid "Extensions from"
 msgstr "التمديدات من"
 
@@ -1972,8 +1978,14 @@ msgstr "أبعد"
 msgid "Gambit"
 msgstr "مناورة"
 
+msgid "Gambits"
+msgstr "المناورات"
+
 msgid "Gambits for {town}"
 msgstr "مناورات {town}"
+
+msgid "Gambits imported"
+msgstr "تم استيراد المناورات"
 
 msgid "Game over"
 msgstr "انتهت اللعبة"
@@ -2656,6 +2668,15 @@ msgstr "إن بقي شيء من الدين بعد المجلس التالي، ا
 msgid "If you sell"
 msgstr "إن بعت"
 
+msgid "Import"
+msgstr "استيراد"
+
+msgid "Import gambits"
+msgstr "استيراد المناورات"
+
+msgid "Import gambits for {town}"
+msgstr "استيراد مناورات إلى {town}"
+
 msgid "Improving an office is a third cheaper for five years."
 msgstr "تحسين المكاتب أرخص بمقدار الثلث لخمس سنوات."
 
@@ -3096,6 +3117,9 @@ msgstr "قيادة الفرقة التي سوّت بروكن تيب بالأرض
 
 msgid "Led the second burning of the Blue Wozens' den, and found Kozaku's chair still warm."
 msgstr "قيادة الإحراق الثاني لوكر بلو ووزنز، والعثور على كرسي كوزاكو وهو ما زال دافئًا."
+
+msgid "Left out"
+msgstr "مستبعدة"
 
 msgid "Left to no heir"
 msgstr "بلا وريث"
@@ -4351,8 +4375,14 @@ msgstr "سلّم الدفتر"
 msgid "Past their time"
 msgstr "بعد زمانهم"
 
+msgid "Paste"
+msgstr "لصق"
+
 msgid "Paste a save here"
 msgstr "الصق حفظًا هنا"
+
+msgid "Paste gambits here"
+msgstr "الصق المناورات هنا"
 
 msgid "patient"
 msgstr "صبور"
@@ -4632,6 +4662,9 @@ msgstr "أعياد ميلاد لا تُنسى"
 
 msgid "Renew the grant"
 msgstr "جدّد الرخصة"
+
+msgid "Replaces your list"
+msgstr "تحلّ محلّ قائمتك"
 
 msgid "Return a year"
 msgstr "العائد السنوي"
@@ -4950,6 +4983,9 @@ msgstr "أرسل الوريث للتحصيل"
 
 msgid "Send them back"
 msgstr "أعِده إلى مُرسله"
+
+msgid "Send this text to anybody. They press Import on their own page of gambits."
+msgstr "أرسل هذا النص إلى من تشاء. يضغط «استيراد» في صفحة المناورات عنده."
 
 msgid "Send trouble"
 msgstr "أرسل المتاعب"
@@ -5575,6 +5611,9 @@ msgstr "كانت المنضدة أعلى منه"
 msgid "The end"
 msgstr "النهاية"
 
+msgid "The end of this text is missing. Copy all of it, up to the word \"end\"."
+msgstr "نهاية هذا النص ناقصة. انسخه كله، حتى كلمة «end»."
+
 msgid "The end, in 1390"
 msgstr "النهاية، في سنة 1390"
 
@@ -6043,6 +6082,9 @@ msgstr "ذهابًا وإيابًا"
 msgid "There are clouds here, and it stays dry."
 msgstr "توجد غيوم هنا، لكن لا مطر."
 
+msgid "There are no gambits in this text."
+msgstr "لا توجد مناورات في هذا النص."
+
 msgid "There is a storm here."
 msgstr "توجد عاصفة هنا."
 
@@ -6078,6 +6120,9 @@ msgstr "هناك فطيرة. الفطيرة في الفاتورة."
 
 msgid "These are the house's gambits. Change one here, and this city gets a list of its own."
 msgstr "هذه مناورات العائلة. غيّر واحدة هنا، فتصير لهذه المدينة قائمة خاصة بها."
+
+msgid "These gambits come from a newer version of the game."
+msgstr "هذه المناورات من نسخة أحدث من اللعبة."
 
 msgid "These regions have the comparative advantage: Forway lets them make it for all of Vraki. Everybody else pays for the way."
 msgstr "لهذه المناطق الأفضلية النسبية: تسمح لها فورواي بصنعها لكل فراكي. وكل من سواها يدفع ثمن الطريق."
@@ -6328,6 +6373,9 @@ msgstr "هذه المنطقة لا توقّع أبدًا على نفيك، مه�
 msgid "This save can't be opened"
 msgstr "لا يمكن فتح هذا الحفظ"
 
+msgid "This version of the game doesn't know these gambits, or the list has no room for them."
+msgstr "لا تعرف هذه النسخة من اللعبة هذه المناورات، أو لا مكان لها في القائمة."
+
 msgid "This year so far"
 msgstr "هذه السنة حتى الآن"
 
@@ -6564,6 +6612,9 @@ msgstr "يستيقظ قبل الشمس. يضيع من مالك أقل."
 
 msgid "Use the quiet"
 msgstr "استغلّ الهدوء"
+
+msgid "Use these gambits"
+msgstr "استخدم هذه المناورات"
 
 msgid "Usual"
 msgstr "المعتاد"
@@ -7096,6 +7147,9 @@ msgstr "لا يمكنك أن تبيع متأخرًا شهرًا آخر."
 msgid "You can't take a late borrower's shop."
 msgstr "لا يمكنك أن تأخذ متجر مقترض متأخر."
 
+msgid "You changed the gambits of this strategy here. These take their place, and yours are gone. Export yours first if you want to keep them."
+msgstr "غيّرتَ مناورات هذه الاستراتيجية هنا. ستحلّ هذه محلّها، وتضيع مناوراتك. صدّر مناوراتك أولًا إن أردت الاحتفاظ بها."
+
 msgid "You changed the gambits of this strategy. The game keeps your list, also while you try another strategy."
 msgstr "غيّرتَ مناورات هذه الاستراتيجية. تحتفظ اللعبة بقائمتك، حتى وأنت تجرّب استراتيجية أخرى."
 
@@ -7230,6 +7284,9 @@ msgstr "دفعت ثمن شيء كان يريده."
 
 msgid "You run a guild that lends money. It's the year {year}. Loans run for thirty days, and a day is a second."
 msgstr "تدير نقابة تُقرض المال. إنها سنة {year}. تدوم القروض ثلاثين يومًا، واليوم ثانية."
+
+msgid "You see what's in it first. Nothing changes until you use it."
+msgstr "ترى ما فيها أولًا. لا يتغيّر شيء حتى تستخدمها."
 
 msgid "You sell another month"
 msgstr "تبيع شهرًا آخر"

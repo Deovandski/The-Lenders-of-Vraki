@@ -1529,6 +1529,12 @@ msgstr "Mantan petualang yang marah atas biaya penghidupan kembali Forway. Setel
 msgid "Exile to Hifuna"
 msgstr "Pengasingan ke Hifuna"
 
+msgid "Export"
+msgstr "Ekspor"
+
+msgid "Export gambits"
+msgstr "Ekspor gambit"
+
 msgid "Extensions from"
 msgstr "Perpanjangan mulai"
 
@@ -2033,8 +2039,14 @@ msgstr "Lebih jauh"
 msgid "Gambit"
 msgstr "Gambit"
 
+msgid "Gambits"
+msgstr "Gambit"
+
 msgid "Gambits for {town}"
 msgstr "Gambit untuk {town}"
+
+msgid "Gambits imported"
+msgstr "Gambit sudah diimpor"
 
 msgid "Game over"
 msgstr "Permainan berakhir"
@@ -2721,6 +2733,15 @@ msgstr "Kalau masih ada utang tersisa setelah sidang berikutnya, keluarga tamat,
 msgid "If you sell"
 msgstr "Kalau dijual"
 
+msgid "Import"
+msgstr "Impor"
+
+msgid "Import gambits"
+msgstr "Impor gambit"
+
+msgid "Import gambits for {town}"
+msgstr "Impor gambit untuk {town}"
+
 msgid "Improving an office is a third cheaper for five years."
 msgstr "Meningkatkan kantor sepertiga lebih murah selama lima tahun."
 
@@ -3152,6 +3173,9 @@ msgstr "Memimpin rombongan yang meratakan Broken Tip, dan tak pernah membicaraka
 
 msgid "Led the second burning of the Blue Wozens' den, and found Kozaku's chair still warm."
 msgstr "Memimpin pembakaran kedua sarang Blue Wozens, dan mendapati kursi Kozaku masih hangat."
+
+msgid "Left out"
+msgstr "Tidak ikut"
 
 msgid "Left to no heir"
 msgstr "Tanpa penerus"
@@ -4372,8 +4396,14 @@ msgstr "Oper bukunya"
 msgid "Past their time"
 msgstr "Lewat masanya"
 
+msgid "Paste"
+msgstr "Tempel"
+
 msgid "Paste a save here"
 msgstr "Tempel simpanan di sini"
+
+msgid "Paste gambits here"
+msgstr "Tempel gambit di sini"
 
 msgid "patient"
 msgstr "sabar"
@@ -4662,6 +4692,9 @@ msgstr "Ulang tahun yang diingat"
 
 msgid "Renew the grant"
 msgstr "Perpanjang izinnya"
+
+msgid "Replaces your list"
+msgstr "Mengganti daftarmu"
 
 msgid "Return a year"
 msgstr "Hasil per tahun"
@@ -4982,6 +5015,9 @@ msgstr "Kirim pewaris keluar menagih"
 
 msgid "Send them back"
 msgstr "Kirim balik mereka"
+
+msgid "Send this text to anybody. They press Import on their own page of gambits."
+msgstr "Kirim teks ini ke siapa saja. Mereka menekan Impor di halaman gambit mereka sendiri."
 
 msgid "Send trouble"
 msgstr "Kirim masalah"
@@ -5611,6 +5647,9 @@ msgstr "Mejanya terlalu tinggi untuknya"
 msgid "The end"
 msgstr "Tamat"
 
+msgid "The end of this text is missing. Copy all of it, up to the word \"end\"."
+msgstr "Bagian akhir teks ini tidak ada. Salin semuanya, sampai kata “end”."
+
 msgid "The end, in 1390"
 msgstr "Akhirnya, tahun 1390"
 
@@ -6079,6 +6118,9 @@ msgstr "Pergi pulang"
 msgid "There are clouds here, and it stays dry."
 msgstr "Di sini berawan, tapi tidak hujan."
 
+msgid "There are no gambits in this text."
+msgstr "Tidak ada gambit di teks ini."
+
 msgid "There is a storm here."
 msgstr "Di sini ada badai."
 
@@ -6114,6 +6156,9 @@ msgstr "Ada pai. Painya masuk tagihan."
 
 msgid "These are the house's gambits. Change one here, and this city gets a list of its own."
 msgstr "Ini gambit keluarga. Ubah satu di sini, dan kota ini punya daftarnya sendiri."
+
+msgid "These gambits come from a newer version of the game."
+msgstr "Gambit ini berasal dari versi game yang lebih baru."
 
 msgid "These regions have the comparative advantage: Forway lets them make it for all of Vraki. Everybody else pays for the way."
 msgstr "Wilayah-wilayah ini punya keunggulan komparatif: Forway mengizinkan mereka membuatnya untuk seluruh Vraki. Yang lain membayar ongkos jalannya."
@@ -6363,6 +6408,9 @@ msgstr "Wilayah ini tidak pernah menandatangani pengasinganmu, semarah apa pun."
 
 msgid "This save can't be opened"
 msgstr "Simpanan ini tidak bisa dibuka"
+
+msgid "This version of the game doesn't know these gambits, or the list has no room for them."
+msgstr "Versi game ini tidak mengenal gambit ini, atau tidak ada tempat untuknya di daftar."
 
 msgid "This year so far"
 msgstr "Tahun ini sejauh ini"
@@ -6648,6 +6696,9 @@ msgstr "Bangun sebelum matahari. Lebih sedikit uangmu yang hilang."
 
 msgid "Use the quiet"
 msgstr "Manfaatkan ketenangannya"
+
+msgid "Use these gambits"
+msgstr "Pakai gambit ini"
 
 msgid "Usual"
 msgstr "Biasa"
@@ -7192,6 +7243,9 @@ msgstr "Kamu tidak bisa menjual sebulan lagi pada peminjam yang terlambat."
 msgid "You can't take a late borrower's shop."
 msgstr "Kamu tidak bisa mengambil toko peminjam yang terlambat."
 
+msgid "You changed the gambits of this strategy here. These take their place, and yours are gone. Export yours first if you want to keep them."
+msgstr "Kamu sudah mengubah gambit strategi ini di sini. Gambit ini menggantikannya, dan gambitmu hilang. Ekspor dulu gambitmu kalau mau menyimpannya."
+
 msgid "You changed the gambits of this strategy. The game keeps your list, also while you try another strategy."
 msgstr "Kamu mengubah gambit strategi ini. Permainan menyimpan daftarmu, juga saat kamu mencoba strategi lain."
 
@@ -7326,6 +7380,9 @@ msgstr "Kamu membayar sesuatu yang mereka inginkan."
 
 msgid "You run a guild that lends money. It's the year {year}. Loans run for thirty days, and a day is a second."
 msgstr "Kamu menjalankan gilda yang meminjamkan uang. Sekarang tahun {year}. Pinjaman berlangsung tiga puluh hari, dan satu hari adalah satu detik."
+
+msgid "You see what's in it first. Nothing changes until you use it."
+msgstr "Kamu melihat isinya dulu. Tidak ada yang berubah sampai kamu memakainya."
 
 msgid "You sell another month"
 msgstr "Kamu menjual sebulan lagi"

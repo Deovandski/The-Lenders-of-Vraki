@@ -1478,6 +1478,12 @@ msgstr "อดีตนักผจญภัยที่โกรธค่าช
 msgid "Exile to Hifuna"
 msgstr "เนรเทศไปฮิฟูนา"
 
+msgid "Export"
+msgstr "ส่งออก"
+
+msgid "Export gambits"
+msgstr "ส่งออกแกมบิต"
+
 msgid "Extensions from"
 msgstr "ขยายเวลาตั้งแต่"
 
@@ -1952,8 +1958,14 @@ msgstr "ไกลออกไป"
 msgid "Gambit"
 msgstr "แกมบิต"
 
+msgid "Gambits"
+msgstr "แกมบิต"
+
 msgid "Gambits for {town}"
 msgstr "แกมบิตสำหรับ{town}"
+
+msgid "Gambits imported"
+msgstr "นำเข้าแกมบิตแล้ว"
 
 msgid "Game over"
 msgstr "จบเกม"
@@ -2631,6 +2643,15 @@ msgstr "ถ้าหนี้ยังเหลืออยู่หลังส
 msgid "If you sell"
 msgstr "ถ้าคุณขาย"
 
+msgid "Import"
+msgstr "นำเข้า"
+
+msgid "Import gambits"
+msgstr "นำเข้าแกมบิต"
+
+msgid "Import gambits for {town}"
+msgstr "นำเข้าแกมบิตสำหรับ{town}"
+
 msgid "Improving an office is a third cheaper for five years."
 msgstr "ปรับปรุงสำนักงานถูกลงหนึ่งในสามเป็นเวลาห้าปี"
 
@@ -3056,6 +3077,9 @@ msgstr "นำคณะที่ถล่มโบรเคนทิปจนร
 
 msgid "Led the second burning of the Blue Wozens' den, and found Kozaku's chair still warm."
 msgstr "นำการเผารังบลูโวเซนครั้งที่สอง และพบว่าเก้าอี้ของโคซากุยังอุ่นอยู่"
+
+msgid "Left out"
+msgstr "ถูกตัดออก"
 
 msgid "Left to no heir"
 msgstr "ไร้ทายาท"
@@ -4246,8 +4270,14 @@ msgstr "ส่งต่อสมุด"
 msgid "Past their time"
 msgstr "เลยยุคของตัวเอง"
 
+msgid "Paste"
+msgstr "วาง"
+
 msgid "Paste a save here"
 msgstr "วางเซฟที่นี่"
+
+msgid "Paste gambits here"
+msgstr "วางแกมบิตที่นี่"
 
 msgid "patient"
 msgstr "อดทน"
@@ -4527,6 +4557,9 @@ msgstr "จำวันเกิดได้"
 
 msgid "Renew the grant"
 msgstr "ต่อใบอนุญาต"
+
+msgid "Replaces your list"
+msgstr "แทนที่รายการของคุณ"
 
 msgid "Return a year"
 msgstr "ผลตอบแทนต่อปี"
@@ -4835,6 +4868,9 @@ msgstr "ส่งทายาทออกไปเก็บเงิน"
 
 msgid "Send them back"
 msgstr "ส่งคืนเจ้าของ"
+
+msgid "Send this text to anybody. They press Import on their own page of gambits."
+msgstr "ส่งข้อความนี้ให้ใครก็ได้ แล้วให้เขากด “นำเข้า” ในหน้าแกมบิตของเขาเอง"
 
 msgid "Send trouble"
 msgstr "ส่งเรื่องวุ่น"
@@ -5455,6 +5491,9 @@ msgstr "โต๊ะสูงเกินไปสำหรับเขา"
 msgid "The end"
 msgstr "จุดจบ"
 
+msgid "The end of this text is missing. Copy all of it, up to the word \"end\"."
+msgstr "ข้อความนี้ขาดตอนท้าย คัดลอกมาทั้งหมดจนถึงคำว่า “end”"
+
 msgid "The end, in 1390"
 msgstr "ตอนจบ ในปี 1390"
 
@@ -5923,6 +5962,9 @@ msgstr "ไปและกลับ"
 msgid "There are clouds here, and it stays dry."
 msgstr "ที่นี่มีเมฆ แต่ฝนไม่ตก"
 
+msgid "There are no gambits in this text."
+msgstr "ไม่มีแกมบิตในข้อความนี้"
+
 msgid "There is a storm here."
 msgstr "ที่นี่มีพายุ"
 
@@ -5958,6 +6000,9 @@ msgstr "มีพายให้กิน ค่าพายอยู่ใน�
 
 msgid "These are the house's gambits. Change one here, and this city gets a list of its own."
 msgstr "นี่คือแกมบิตของตระกูล แก้ข้อหนึ่งที่นี่ แล้วเมืองนี้จะมีรายการของตัวเอง"
+
+msgid "These gambits come from a newer version of the game."
+msgstr "แกมบิตเหล่านี้มาจากเกมเวอร์ชันที่ใหม่กว่า"
 
 msgid "These regions have the comparative advantage: Forway lets them make it for all of Vraki. Everybody else pays for the way."
 msgstr "ภูมิภาคเหล่านี้มีความได้เปรียบโดยเปรียบเทียบ ฟอร์เวย์ให้พวกเขาทำสำหรับทั้งวรากี ที่อื่นๆ ต้องจ่ายค่าเดินทาง"
@@ -6208,6 +6253,9 @@ msgstr "ภูมิภาคนี้ไม่มีวันลงนามเ
 msgid "This save can't be opened"
 msgstr "เปิดเซฟนี้ไม่ได้"
 
+msgid "This version of the game doesn't know these gambits, or the list has no room for them."
+msgstr "เกมเวอร์ชันนี้ไม่รู้จักแกมบิตเหล่านี้ หรือรายการไม่มีที่ว่างพอ"
+
 msgid "This year so far"
 msgstr "ปีนี้จนถึงตอนนี้"
 
@@ -6444,6 +6492,9 @@ msgstr "ตื่นก่อนตะวัน เงินของคุณ�
 
 msgid "Use the quiet"
 msgstr "ใช้ความเงียบให้เป็นประโยชน์"
+
+msgid "Use these gambits"
+msgstr "ใช้แกมบิตเหล่านี้"
 
 msgid "Usual"
 msgstr "ปกติ"
@@ -6976,6 +7027,9 @@ msgstr "คุณขายเวลาอีกหนึ่งเดือนใ
 msgid "You can't take a late borrower's shop."
 msgstr "คุณยึดร้านของผู้กู้ที่ค้างชำระไม่ได้"
 
+msgid "You changed the gambits of this strategy here. These take their place, and yours are gone. Export yours first if you want to keep them."
+msgstr "คุณแก้แกมบิตของกลยุทธ์นี้ไว้ที่นี่ แกมบิตชุดนี้จะเข้ามาแทน และของคุณจะหายไป ถ้าอยากเก็บไว้ ให้ส่งออกของคุณก่อน"
+
 msgid "You changed the gambits of this strategy. The game keeps your list, also while you try another strategy."
 msgstr "คุณแก้แกมบิตของกลยุทธ์นี้ เกมจะเก็บรายการของคุณไว้ แม้ตอนที่คุณลองกลยุทธ์อื่น"
 
@@ -7110,6 +7164,9 @@ msgstr "คุณออกเงินให้สิ่งที่เขาอ
 
 msgid "You run a guild that lends money. It's the year {year}. Loans run for thirty days, and a day is a second."
 msgstr "คุณบริหารกิลด์ที่ปล่อยกู้ ตอนนี้คือปี {year} เงินกู้มีอายุสามสิบวัน และหนึ่งวันคือหนึ่งวินาที"
+
+msgid "You see what's in it first. Nothing changes until you use it."
+msgstr "คุณจะเห็นก่อนว่ามีอะไรอยู่ข้างใน ไม่มีอะไรเปลี่ยนจนกว่าคุณจะใช้"
 
 msgid "You sell another month"
 msgstr "คุณขายเวลาอีกหนึ่งเดือน"

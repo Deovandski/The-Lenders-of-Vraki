@@ -1524,6 +1524,12 @@ msgstr "D’anciens aventuriers furieux des frais de réanimation de Forway. Apr
 msgid "Exile to Hifuna"
 msgstr "L’exil à Hifuna"
 
+msgid "Export"
+msgstr "Exporter"
+
+msgid "Export gambits"
+msgstr "Exporter des gambits"
+
 msgid "Extensions from"
 msgstr "Délais à partir de"
 
@@ -2028,8 +2034,14 @@ msgstr "Plus loin"
 msgid "Gambit"
 msgstr "Gambit"
 
+msgid "Gambits"
+msgstr "Gambits"
+
 msgid "Gambits for {town}"
 msgstr "Gambits pour {town}"
+
+msgid "Gambits imported"
+msgstr "Gambits importés"
 
 msgid "Game over"
 msgstr "Partie terminée"
@@ -2720,6 +2732,15 @@ msgstr "S’il reste une partie de la dette après le prochain conseil, la maiso
 msgid "If you sell"
 msgstr "Si tu vends"
 
+msgid "Import"
+msgstr "Importer"
+
+msgid "Import gambits"
+msgstr "Importer des gambits"
+
+msgid "Import gambits for {town}"
+msgstr "Importer des gambits pour {town}"
+
 msgid "Improving an office is a third cheaper for five years."
 msgstr "Améliorer un bureau coûte un tiers de moins pendant cinq ans."
 
@@ -3154,6 +3175,9 @@ msgstr "A mené le groupe qui a rasé Broken Tip, et n’en a plus jamais parlé
 
 msgid "Led the second burning of the Blue Wozens' den, and found Kozaku's chair still warm."
 msgstr "A mené le second incendie du repaire des Blue Wozens, et trouvé la chaise de Kozaku encore chaude."
+
+msgid "Left out"
+msgstr "Écartés"
 
 msgid "Left to no heir"
 msgstr "Sans héritier"
@@ -4390,8 +4414,14 @@ msgstr "Passe le livre"
 msgid "Past their time"
 msgstr "Au-delà de leur temps"
 
+msgid "Paste"
+msgstr "Coller"
+
 msgid "Paste a save here"
 msgstr "Colle une sauvegarde ici"
+
+msgid "Paste gambits here"
+msgstr "Colle des gambits ici"
 
 msgid "patient"
 msgstr "patient"
@@ -4683,6 +4713,9 @@ msgstr "Anniversaires retenus"
 
 msgid "Renew the grant"
 msgstr "Renouveler le droit"
+
+msgid "Replaces your list"
+msgstr "Remplace ta liste"
 
 msgid "Return a year"
 msgstr "Rendement annuel"
@@ -5008,6 +5041,9 @@ msgstr "Envoyer l’héritier encaisser"
 
 msgid "Send them back"
 msgstr "Les renvoyer"
+
+msgid "Send this text to anybody. They press Import on their own page of gambits."
+msgstr "Envoie ce texte à qui tu veux. L’autre personne appuie sur « Importer » sur sa propre page de gambits."
 
 msgid "Send trouble"
 msgstr "Envoyer des ennuis"
@@ -5641,6 +5677,9 @@ msgstr "Le bureau était trop haut pour lui"
 msgid "The end"
 msgstr "La fin"
 
+msgid "The end of this text is missing. Copy all of it, up to the word \"end\"."
+msgstr "Il manque la fin de ce texte. Copie-le en entier, jusqu’au mot « end »."
+
 msgid "The end, in 1390"
 msgstr "La fin, en 1390"
 
@@ -6109,6 +6148,9 @@ msgstr "Aller-retour"
 msgid "There are clouds here, and it stays dry."
 msgstr "Il y a des nuages ici, mais il ne pleut pas."
 
+msgid "There are no gambits in this text."
+msgstr "Il n’y a pas de gambits dans ce texte."
+
 msgid "There is a storm here."
 msgstr "Il y a une tempête ici."
 
@@ -6144,6 +6186,9 @@ msgstr "Il y a de la tarte. La tarte est sur l’addition."
 
 msgid "These are the house's gambits. Change one here, and this city gets a list of its own."
 msgstr "Ce sont les gambits de la maison. Changes-en un ici, et cette ville a sa propre liste."
+
+msgid "These gambits come from a newer version of the game."
+msgstr "Ces gambits viennent d’une version plus récente du jeu."
 
 msgid "These regions have the comparative advantage: Forway lets them make it for all of Vraki. Everybody else pays for the way."
 msgstr "Ces régions ont l’avantage comparatif : Forway les laisse en produire pour tout Vraki. Tous les autres paient le trajet."
@@ -6393,6 +6438,9 @@ msgstr "Cette région ne signe jamais pour ton exil, même très en colère."
 
 msgid "This save can't be opened"
 msgstr "Impossible d’ouvrir cette sauvegarde"
+
+msgid "This version of the game doesn't know these gambits, or the list has no room for them."
+msgstr "Cette version du jeu ne connaît pas ces gambits, ou la liste n’a pas de place pour eux."
 
 msgid "This year so far"
 msgstr "Cette année"
@@ -6675,6 +6723,9 @@ msgstr "Debout avant le soleil. Tu perds moins d’argent."
 
 msgid "Use the quiet"
 msgstr "Profiter du calme"
+
+msgid "Use these gambits"
+msgstr "Utiliser ces gambits"
 
 msgid "Usual"
 msgstr "Habituel"
@@ -7222,6 +7273,9 @@ msgstr "Tu ne peux pas vendre un mois de plus à un emprunteur en retard."
 msgid "You can't take a late borrower's shop."
 msgstr "Tu ne peux pas prendre la boutique d’un emprunteur en retard."
 
+msgid "You changed the gambits of this strategy here. These take their place, and yours are gone. Export yours first if you want to keep them."
+msgstr "Tu as changé les gambits de cette stratégie ici. Ceux-ci prennent leur place, et les tiens disparaissent. Exporte d’abord les tiens si tu veux les garder."
+
 msgid "You changed the gambits of this strategy. The game keeps your list, also while you try another strategy."
 msgstr "Tu as changé les gambits de cette stratégie. Le jeu garde ta liste, même si tu essaies une autre stratégie."
 
@@ -7356,6 +7410,9 @@ msgstr "Tu as payé pour quelque chose qu’ils voulaient."
 
 msgid "You run a guild that lends money. It's the year {year}. Loans run for thirty days, and a day is a second."
 msgstr "Tu diriges une guilde qui prête de l’argent. On est en {year}. Les prêts durent trente jours, et un jour dure une seconde."
+
+msgid "You see what's in it first. Nothing changes until you use it."
+msgstr "Tu vois d’abord ce qu’il contient. Rien ne change tant que tu ne l’utilises pas."
 
 msgid "You sell another month"
 msgstr "Tu vends un mois de plus"
