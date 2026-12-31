@@ -22,6 +22,7 @@ static func step(g: Dictionary) -> bool:
 				Lending.run(g, id)
 			g.next = mini(int(g.next), int(t.next))
 	Adventurers.day(g)
+	Debts.day(g)
 	if day % 30 == 0:
 		_month(g)
 	var of_year := day % VrakiDate.YEAR

@@ -308,6 +308,11 @@ static func house(g: Dictionary) -> Array:
 			out += _region(g, r.id, Vraki.region_short(r.id))
 	if float(f.loan) > 0.0:
 		out.append({"kind": "forway-loan", "value": Words.percent(float(Forway.rules().loan.takes))})
+	var debt := Debts.now(g)
+	if not debt.is_empty():
+		out.append({"kind": "rival-debt", "value": Rivals.name_of(str(debt.who)), "until": Debts.comes(g)})
+	if Debts.dry(g):
+		out.append({"kind": "nothing-to-lend"})
 	for m: Dictionary in g.mods:
 		out += of_mods(m, {"until": int(m.until)})
 	for r: Dictionary in Vraki.regions():

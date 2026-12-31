@@ -1,11 +1,11 @@
 class_name ForwaySheet
 extends Sheet
-## Forway: the bill, the ire, the signatures and its loan.
+## Forway: the bill, the ire, the signatures and its loan (BorrowCard).
 
 
 func shape() -> Variant:
 	var f: Dictionary = Game.g.forway
-	return [f.called_in, Effects.house(Game.g).map(func(e: Dictionary) -> String: return str(e.kind) + str(e.get("value", ""))), float(f.loan) > 0.0, f.signatures, f.aside, Game.g.towns.keys().map(func(id: String) -> String: return Vraki.town(id).region).reduce(func(a: Array, r: String) -> Array: return a if r in a else a + [r], []), VrakiDate.year(int(Game.g.day))]
+	return [f.called_in, Effects.house(Game.g).map(func(e: Dictionary) -> String: return str(e.kind) + str(e.get("value", ""))), f.signatures, f.aside, Game.g.towns.keys().map(func(id: String) -> String: return Vraki.town(id).region).reduce(func(a: Array, r: String) -> Array: return a if r in a else a + [r], []), VrakiDate.year(int(Game.g.day))]
 
 
 func build() -> void:
@@ -30,7 +30,7 @@ func build() -> void:
 	add_child(CourtsCard.new())
 	_ire()
 	_signatures()
-	_loan()
+	add_child(BorrowCard.make("forway"))
 
 
 func _aside() -> Act:
@@ -73,33 +73,3 @@ func _signatures() -> void:
 	for i in need:
 		row.add_child(Glyph.of("pen", 20.0, Ui.BAD if i < n else Ui.EDGE))
 	add_child(Ui.card([row]))
-
-
-func _loan() -> void:
-	var f: Dictionary = Game.g.forway
-	var numbers := {"rate": Words.percent(float(Forway.rules().loan.rate)), "takes": Words.percent(float(Forway.rules().loan.takes))}
-	if float(f.loan) > 0.0:
-		var b := Act.make(Words.say("Pay it back"), func() -> void:
-			Sound.play("paid")
-			Game.act(func() -> void: Forway.pay_loan(Game.g)), [], Ui.RAISED, "coins")
-		live(func() -> void:
-			var pays := minf(float(Game.g.forway.loan), float(Game.g.money))
-			b.show_marks([{"pearls": pays, "value": Ui.short(pays)}])
-			b.disabled = float(Game.g.money) < 1.0
-			b.queue_redraw())
-		add_child(Ui.card([Ui.row([Ui.text(Words.say("You owe Forway"), 14, Ui.DIM), money(func() -> float: return float(Game.g.forway.loan), 18, Ui.BAD)]),
-			_loan_chips(numbers), b]))
-	elif not f.called_in:
-		var b := Act.make(Words.say("Borrow from Forway"), func() -> void:
-			Sound.play("gift")
-			Game.act(func() -> void: Forway.borrow(Game.g)), [], Ui.RAISED, "tower")
-		live(func() -> void:
-			var offer := Forway.loan_offer(Game.g)
-			b.show_marks([{"pearls": offer, "value": Balls.change(offer)}]))
-		add_child(Ui.card([b, _loan_chips(numbers)]))
-
-
-## What Forway's own loan costs.
-func _loan_chips(numbers: Dictionary) -> HFlowContainer:
-	var about := Words.say("{rate} a day, and {takes} of what you earn until it's paid. You know how this works.", numbers)
-	return Chip.rows([{"kind": "interest", "value": numbers.rate, "tone": "bad", "about": about}, {"kind": "takes", "value": numbers.takes, "about": about}])

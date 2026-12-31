@@ -2,7 +2,7 @@
 	"_about": [
 		"The guide through the first months of a new house: small quests, one after another (scripts/sim/tutorial.gd says when each is done, scripts/ui/guide.gd shows them). That there is one, up to the first steward and a little time doing nothing, and that an X closes it, is Deovandski's. The quests and their words are Game, and proposed.",
 		"'quests' come in this order. 'text' is one or two short sentences, because it has to fit over the map on a phone. 'by_itself' replaces it where people bring the money to the door (fair terms).",
-		"'side' is a quest that comes up when it happens, and may never.",
+		"'side' are quests that come up when it happens, and may never: 'late' the first time somebody doesn't pay, 'broke' whenever nothing is lent and there isn't enough for a loan.",
 		"'idle_days': how long the house works without the player before the guide says goodbye.",
 		"'goodbye' is the letter at the end: what it says, and what comes next.",
 		"An id is in people's saves: never rename one."
@@ -17,7 +17,10 @@
 		{"id": "steward", "icon": "hat", "name": "Your first steward", "text": "Somebody from town to lend, collect and chase late loans for you. Save up. You don't need a clerk first."},
 		{"id": "idle", "icon": "moon", "name": "Do nothing", "text": "Your steward has the keys. Watch for a minute, or put the game away. The money comes in either way."}
 	],
-	"side": {"id": "late", "icon": "warning", "name": "Somebody didn't pay", "text": "Press the shop with the red sign. Every button shows what it brings in and what it costs you."},
+	"side": [
+		{"id": "broke", "icon": "warning", "name": "Nothing to lend", "text": "There isn't enough for a loan, and nobody owes you any. Borrow from Forway or a rival, and lend that."},
+		{"id": "late", "icon": "warning", "name": "Somebody didn't pay", "text": "Press the shop with the red sign. Every button shows what it brings in and what it costs you."}
+	],
 	"goodbye": {
 		"title": "They don't need you anymore",
 		"text": "Not every day, anyway. You can do as much by hand as you like, or hand it over town by town.",

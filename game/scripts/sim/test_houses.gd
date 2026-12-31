@@ -16,7 +16,7 @@ const DAYS := 10
 
 ## The ones that aren't about an ending.
 static func moments() -> Array:
-	return ["guide", "council", "heir", "signature", "called-in", "rich"]
+	return ["guide", "broke", "council", "heir", "signature", "called-in", "rich"]
 
 
 ## {} for an id there's no house for.
@@ -69,6 +69,16 @@ static func build(id: String) -> Dictionary:
 		# ---- the rest
 		"guide":
 			g = House.new_game(Words.say("Test house"), "flatland-bandit-families", 7)
+			Tutorial.begin(g, true)
+		"broke":
+			# What Deovandski's own house looked like on 2026-12-31: 345 Pearls, and nobody owed it any.
+			g = House.new_game(Words.say("Test house"), "tolerideme-farm-villages", 7)
+			g.day = VrakiDate.start_of(701) + 71
+			g.next = int(g.day) + 1
+			for t: Dictionary in g.towns.values():
+				t.next = int(g.day) + 1
+			g.money = 45.0
+			g.erase("ledger")
 			Tutorial.begin(g, true)
 		"council":
 			g = _house("sundeaths-pharaoh", VrakiDate.start_of(745), _towns(4))
@@ -123,6 +133,8 @@ static func at_the_end(from: Dictionary) -> Dictionary:
 	# What the rivals think of the house is weighed as it is today, too.
 	for m: Dictionary in Rivals.of(g).past:
 		m.d = int(m.d) + skipped
+	Rivals.of(g).erase("debt")
+	g.forway.signed = int(g.forway.get("signed", 0)) + skipped
 	Rivals.of(g).trouble.clear()
 	for t: Dictionary in g.towns.values():
 		t.next = int(g.day) + 1

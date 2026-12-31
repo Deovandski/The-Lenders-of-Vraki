@@ -89,6 +89,11 @@ From the borrowers in the game:
 61. **Is a steady trade worth waiting for?** ([27](27-dual-economy.md)) A good chance comes about once in twenty years for each of the six, and can't lose much.
 62. **Should moving goods get dearer over the centuries too?** ([27](27-dual-economy.md)) Their usual price is the same in 700 and in 1390 now, while the steady ones go up by a tenth every hundred years.
 
+## Borrowing for the house
+
+65. **Do the two loans feel different enough, and is each worth taking?** ([28](28-borrowing.md)) Forway takes 70% of what you earn, up to twice the loan. A shark wants all of it after thirty days, about twice the loan from somebody who's wary of you.
+66. **May a shark who isn't paid take up to half of your borrowers for a year?** ([28](28-borrowing.md)) The debt is over then.
+
 ## Seasons and weather
 
 63. **Do five days for a sign, and signs only over cities and kingdoms, feel right?** ([08](08-world-map.md)) Villages could have one too when one is close.

@@ -4,7 +4,7 @@
 		"Lore (World Lore, Embassies & Guilds > Banking Services): a loan runs 30 days and grows every day; Forway asks 3% a day; sharks 4% to 5.5% by region; another month costs a fifth of what is owed, then two fifths, three fifths and four fifths; seized belongings count at half their worth.",
 		"'terms': 'rate' a day (0 means the region's own shark rate), 'size' how much of a shop's usual loan people dare to take, 'pays' the share who pay on time in a calm town, 'by_itself' true when people bring the money to the office with nobody sent for it, 'extensions' how many extra months they may buy (-1 is no limit), 'standing' where the family's name drifts to (100 is fair, -100 a shark), by 'standing_drift' a month.",
 		"'towns': a town has a set number of borrowers and a loan size it can carry (white paper 01, 'The money math'). Both come from its population on the world map; a village has none there, so 'village_pop' stands in.",
-		"'office': each level opens a borrower until the town is full and makes loans bigger ('per_level', and 'double_at' doubles them). 'cost' grows by 'cost_growth' a level; opening costs more with every office ('open_growth') and with distance.",
+		"'office': a new one has 'first_borrowers', who together borrow what 'as_if' of them would, so the first loans are small. Each level opens a borrower until the town is full and makes loans bigger ('per_level', and 'double_at' doubles them). 'cost' grows by 'cost_growth' a level; opening costs more with every office ('open_growth') and with distance.",
 		"'strain' is how deep a town is in debt, as a share of what it earns. At 50% Forway sends a battalion (Lore, the Prosperity Treaty, Section #5): the office is lost for 'closed_years'. 'gain' turns profit past 'free' into strain, spread over the town's borrowers; 'recovers' a day.",
 		"'loyalty' (0 to 1) grows where loans are fair and makes them bigger.",
 		"'late': a late loan keeps growing up to 'most' times what was owed on the day, and the borrower flees after 'flees_after' days. 'knock' is the share of the debt one knock on the door brings in.",
@@ -28,7 +28,8 @@
 		"most_borrowers": 12
 	},
 	"office": {
-		"first_borrowers": 2,
+		"first_borrowers": 4,
+		"as_if": 2,
 		"per_level": 0.25,
 		"double_at": [10, 20, 30, 40, 50],
 		"village_levels": 20,

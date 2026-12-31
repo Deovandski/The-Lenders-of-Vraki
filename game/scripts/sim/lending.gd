@@ -48,13 +48,29 @@ static func level_factor(level: int) -> float:
 
 ## A usual loan in a town, before the terms: the size profits are measured by.
 static func unit(g: Dictionary, id: String) -> float:
-	return float(Vraki.town(id).size) * level_factor(int(g.towns[id].level)) * float(g.renown) * Mods.mult(g, "size", id)
+	var level := int(g.towns[id].level)
+	return float(Vraki.town(id).size) * level_factor(level) * young(id, level) * float(g.renown) * Mods.mult(g, "size", id)
+
+
+## A young office lends less to each and has more borrowers for it: together they get what `as_if` of them would. So
+## one that doesn't pay is no disaster (Deovandski, 2026-12-31: "start with lesser loans"). 1 once the town is full.
+static func young(id: String, level: int) -> float:
+	var o: Dictionary = eco().office
+	return minf(float(Vraki.town(id).borrowers), float(o.as_if) + level - 1) / open_shops(id, level)
 
 
 static func loan_size(g: Dictionary, id: String, terms := "") -> float:
 	var t: Dictionary = g.towns[id]
 	var loyal := 1.0 + float(t.loyalty) * float(eco().loyalty.size)
 	return roundf(unit(g, id) * float(eco().terms[terms if terms != "" else t.terms].size) * loyal)
+
+
+## What the next borrower gets. With nothing lent anywhere and too little for a loan, all there is: a house can always
+## lend its last Pearls, so it never just sits there.
+static func next_loan(g: Dictionary, id: String) -> float:
+	var size := loan_size(g, id)
+	var free := floorf(free_money(g))
+	return free if free < size and lent_out(g) < 1.0 else size
 
 
 static func open_shops(id: String, level: int) -> int:
@@ -250,8 +266,8 @@ static func lend(g: Dictionary, id: String, i: int) -> bool:
 	var s: Dictionary = t.shops[i]
 	if s.s != "idle":
 		return false
-	var size := loan_size(g, id)
-	if not _spend(g, size, "out:lent"):
+	var size := next_loan(g, id)
+	if size < 1.0 or not _spend(g, size, "out:lent"):
 		return false
 	Ledger.add(g, "n:lent", 1)
 	Borrowers.look(g, id, i)   # they may have died since the last one

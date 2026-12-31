@@ -6,7 +6,7 @@ extends Control
 ## Which quest is on is Tutorial's; what it knows of the screen is all here.
 
 ## The ids of the quests about a piece of the Town page (TownSheet.spots).
-const ON_PAGE := ["terms", "bigger", "steward"]
+const ON_PAGE := ["terms", "bigger", "steward", "broke"]
 const WIDE := 350.0
 
 var screen: PlayScreen
@@ -75,7 +75,7 @@ func _build() -> void:
 	if _id == "":
 		return
 	var q := Tutorial.about(_id)
-	var urgent: bool = _id == str(Tutorial.data().side.id)
+	var urgent := Tutorial.side(_id)
 	var color := Ui.BAD if urgent else Ui.GOLD
 	var head := Ui.row([Glyph.of(q.icon, 17.0, color), Ui.text(Words.of(q.name), 15, color, "bold")], 6)
 	if not urgent:
@@ -169,7 +169,7 @@ func show_me() -> void:
 		var what: Variant = screen._pages.town.spots.get(_id)
 		if is_instance_valid(what):
 			(screen._panel.get_node("town") as ScrollContainer).ensure_control_visible(what)
-	elif _id == str(Tutorial.data().side.id):
+	elif _id == "late":
 		var at := Tutorial.late(g)
 		if not at.is_empty():
 			screen.show_town(at[0])
@@ -182,7 +182,7 @@ func show_me() -> void:
 ## The card about a late loan goes to the top of what's left of a phone's page,
 ## or its buttons are out of sight.
 func bring_late() -> void:
-	if _id != str(Tutorial.data().side.id) or screen._wide:
+	if _id != "late" or screen._wide:
 		return
 	await get_tree().process_frame
 	var what: Variant = screen._pages.town.spots.get("late")

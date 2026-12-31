@@ -43,7 +43,7 @@ func shape() -> Variant:
 	var t: Dictionary = Game.g.towns.get(town, {})
 	if t.is_empty():
 		return [town, Lending.can_open(Game.g, town)]
-	return [town, t.terms, t.clerk, Effects.town(Game.g, town).map(func(e: Dictionary) -> String: return e.kind), VrakiDate.year(int(Game.g.day)), _shop, (t.shops as Array).size(), t.shops[_shop].s if _shop >= 0 and _shop < t.shops.size() else "", BorrowerCard.shape(t.shops[_shop]) if _shop >= 0 and _shop < t.shops.size() else [], int(t.level) >= int(Vraki.town(town).levels), Game.g.backer, Rivals.in_town(Game.g, town).map(func(id: String) -> String: return id + Rivals.stance(Game.g, id)), StewardCard.shape(Game.g, town)]
+	return [town, t.terms, t.clerk, Effects.town(Game.g, town).map(func(e: Dictionary) -> String: return e.kind), VrakiDate.year(int(Game.g.day)), _shop, (t.shops as Array).size(), t.shops[_shop].s if _shop >= 0 and _shop < t.shops.size() else "", BorrowerCard.shape(t.shops[_shop]) if _shop >= 0 and _shop < t.shops.size() else [], int(t.level) >= int(Vraki.town(town).levels), Game.g.backer, Rivals.in_town(Game.g, town).map(func(id: String) -> String: return id + Rivals.stance(Game.g, id)), StewardCard.shape(Game.g, town), _borrows()]
 
 
 func build() -> void:
@@ -150,6 +150,10 @@ func _office() -> void:
 		_shop_card()
 	spots.lend = _all_button()
 	add_child(spots.lend)
+	if _borrows() > 0:
+		# i18n: A button. It opens what the house owes to others, and what it could borrow from them
+		spots.broke = Act.make(Words.say("What you owe") if _borrows() == 1 else Words.say("Borrow money"), func() -> void: _borrow(), [], Ui.RAISED, "coins")
+		add_child(spots.broke)
 	var place := Vraki.town(town)
 	var row := Ui.row([])
 	if int(Game.g.towns[town].level) < int(place.levels):
@@ -178,6 +182,18 @@ func _office() -> void:
 	add_child(Ui.button(Words.say("Who borrows here"), func() -> void: BorrowersList.open(self, town)))
 
 
+## 2 when somebody here waits for a loan and there isn't enough for it, 1 when the house has a debt, or 0.
+func _borrows() -> int:
+	var g := Game.g
+	if _count("idle") > 0 and Lending.free_money(g) < Lending.loan_size(g, town):
+		return 2
+	return 1 if float(g.forway.loan) > 0.0 or not Debts.now(g).is_empty() else 0
+
+
+func _borrow() -> void:
+	BorrowCard.open(get_tree().current_scene)
+
+
 ## Collects what's ready, or lends to whoever isn't borrowing.
 func _all_button() -> Act:
 	var b := Act.make("", func() -> void: Game.act(func() -> void:
@@ -194,8 +210,10 @@ func _all_button() -> Act:
 	live(func() -> void:
 		var ready_ := _count("ready")
 		var idle := _count("idle")
-		var size_ := Lending.loan_size(Game.g, town)
-		b.disabled = ready_ == 0 and (idle == 0 or Lending.free_money(Game.g) < size_)
+		var size_ := Lending.next_loan(Game.g, town)
+		if size_ >= 1.0 and size_ < Lending.loan_size(Game.g, town):
+			idle = mini(idle, 1)   # the last there is goes to one of them
+		b.disabled = ready_ == 0 and (idle == 0 or size_ < 1.0 or Lending.free_money(Game.g) < size_)
 		if ready_ > 0:
 			var waits := 0.0
 			for s: Dictionary in Game.g.towns[town].shops:
@@ -313,7 +331,9 @@ func press(i: int) -> bool:
 					if Lending.lend(Game.g, town, i):
 						Sound.play("lend")
 					else:
-						Toasts.say(Words.say("Not enough money for a loan of {money}", {"money": Balls.words(Lending.loan_size(Game.g, town))}), Ui.BAD))
+						Toasts.say(Words.say("Not enough money for a loan of {money}", {"money": Balls.words(Lending.loan_size(Game.g, town))}), Ui.BAD)
+						if Debts.dry(Game.g):
+							_borrow())
 			_:
 				Sound.play("tap")
 				_shop = -1 if chosen == i else i

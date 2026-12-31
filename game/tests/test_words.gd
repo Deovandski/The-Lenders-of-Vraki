@@ -68,7 +68,7 @@ func _names() -> void:
 ## after a save.
 func _book() -> void:
 	var said: Dictionary = Db.data("news")
-	var values := {"town": "sanbi", "region": "sanbi", "money": 170.0, "backer": "triangle-lovers", "rival": "genzo", "other": "walter", "trouble": "bard", "n": 3, "need": 4, "house": "The {n} House", "question": "drought", "answer": "drought/0", "who": "Amie Tobame", "relative": "Tess", "before": "Tess Tobame", "kept": 20.0, "year": 1015, "good": "iron", "event": "mine-shut"}
+	var values := {"back": 900.0, "days": 10, "town": "sanbi", "region": "sanbi", "money": 170.0, "backer": "triangle-lovers", "rival": "genzo", "other": "walter", "trouble": "bard", "n": 3, "need": 4, "house": "The {n} House", "question": "drought", "answer": "drought/0", "who": "Amie Tobame", "relative": "Tess", "before": "Tess Tobame", "kept": 20.0, "year": 1015, "good": "iron", "event": "mine-shut"}
 	var g := House.new_game("The {n} House", "flatland-bandit-families", 3)
 	# The book keeps the last 80, so the first ones are read right away.
 	var first := []
