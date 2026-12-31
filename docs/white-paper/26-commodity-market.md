@@ -14,7 +14,7 @@
 
 ## What comes from the Atlas
 
-[Its Trade page](https://deovandski.github.io/vraki-atlas/trade/) lists 18 goods, such as iron, copper, black honey, beer and tastyleaf leaves: the price, the season, who makes them, and which regions have the advantage. It also says what the way between two regions costs, and what the law allows. The Prosperity Treaty (Lore, Section 6) gives a region the right to make a good for all of Vraki, for five years, with a ceiling price and a quota. The game copies none of it: change it there, and the next build has it.
+[Its Trade page](https://atlas.husbandoutworld.com/trade/) lists 18 goods, such as iron, copper, black honey, beer and tastyleaf leaves: the price, the season, who makes them, and which regions have the advantage. It also says what the way between two regions costs, and what the law allows. The Prosperity Treaty (Lore, Section 6) gives a region the right to make a good for all of Vraki, for five years, with a ceiling price and a quota. The game copies none of it: change it there, and the next build has it.
 
 ## A price
 
