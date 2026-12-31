@@ -21,6 +21,9 @@ const OVERLAYS := ["none", "ire", "factions", "rivals", "influence"]
 ## close as the town's picture allows.
 const NEAREST_ZOOM := 1.6
 const FLIGHT := 0.55
+## How dark the focus shadow is: from afar, where the seasons should still show,
+## and in a town, where there's most to look past.
+const SHADOW := Vector2(0.4, 0.55)
 const REACH := 30.0
 
 var overlay := "none"
@@ -35,6 +38,7 @@ var _k := 0.0
 var _at := Vector2.ZERO   # the world point in the middle of the view
 var _ground := Control.new()
 var _picture := SeasonMap.new()
+var _shadow := ColorRect.new()
 var _zones := TextureRect.new()
 var _pins := Control.new()
 var _towns := TownLayer.new()
@@ -56,6 +60,13 @@ func _ready() -> void:
 	_ground.mouse_filter = MOUSE_FILTER_IGNORE
 	_fill(_picture)
 	_ground.add_child(_towns)
+	# Over the pictures, and under everything the game puts on them.
+	_ground.add_child(_shadow)
+	_shadow.size = _world
+	_shadow.color = Ui.NIGHT
+	_shadow.mouse_filter = MOUSE_FILTER_IGNORE
+	add_to_group("map")
+	show_focus(focused())
 	_zones.texture = load("res://world/zones.png")
 	_fill(_zones)
 	_zones.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
@@ -102,6 +113,7 @@ func look(at: Vector2, zoom: float) -> void:
 	_ground.scale = Vector2(_k, _k)
 	_ground.position = size / 2.0 - _at * _k
 	_towns.look(Rect2(_at - half, half * 2.0), _k)
+	_shadow.modulate.a = lerpf(SHADOW.x, SHADOW.y, smoothstep(TownLayer.SHOWS.city.x, TownLayer.SHOWS.city.y, _k))
 	_pins.queue_redraw()
 
 
@@ -386,6 +398,25 @@ func _under(spot: Vector2) -> Array:
 			if _towns.seen(t) > 0.5 and _towns.open(t) < 0.5 and _towns.area(t).grow(-_towns.area(t).size.y * 0.15).has_point(to_world(spot)):
 				id = t
 	return [] if id == "" else [id, -1]
+
+
+# ---------------------------------------------------------------- the focus shadow
+
+## Whether the pictures lie in a shadow, so that what the game puts on them
+## stands out (Deovandski, 2026-12-31). A setting of the device, on until
+## somebody turns it off.
+static func focused() -> bool:
+	return bool(Saves.settings().get("focus", true))
+
+
+## Every map on the screen follows: Settings lies over the game.
+static func set_focus(tree: SceneTree, on: bool) -> void:
+	Saves.set_setting("focus", on)
+	tree.call_group("map", "show_focus", on)
+
+
+func show_focus(on: bool) -> void:
+	_shadow.visible = on
 
 
 # ---------------------------------------------------------------- the overlay

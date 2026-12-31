@@ -106,6 +106,11 @@ static func _fill_settings(m: Modal) -> void:
 			Sound.play("collect")
 			_fill_settings(m), Ui.GOLD if on else Ui.RAISED, Ui.INK if on else Ui.INK_LIGHT))
 	m.body.add_child(loud)
+	var focus := MapView.focused()
+	# i18n: A switch: a shadow over the map's picture, so that the player's offices and shops stand out
+	m.body.add_child(Ui.button(Words.say("Focus shadow on the map: on") if focus else Words.say("Focus shadow on the map: off"), func() -> void:
+		MapView.set_focus(m.get_tree(), not focus)
+		_fill_settings(m)))
 	var dev: bool = Saves.settings().get("dev", false)
 	m.body.add_child(Ui.button(Words.say("Dev Mode: on") if dev else Words.say("Dev Mode: off"), func() -> void:
 		Saves.set_setting("dev", not dev)

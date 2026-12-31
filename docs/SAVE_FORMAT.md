@@ -10,7 +10,7 @@ A saved game is one JSON object: the whole state the rules work on (`g` in `game
 | `user://saves/<time>-<id>.json` | A save the player made. As many as they like |
 | `user://saves/auto-<time>-<id>.json` | Made by the game at every council. The newest three are kept |
 | `user://achievements.json` | What was earned on this device, across every game |
-| `user://settings.json` | Language, text size, how loud the sounds are, Dev Mode, and whether the guide for new players was closed or finished |
+| `user://settings.json` | Language, text size, how loud the sounds are, whether the map has its focus shadow, Dev Mode, and whether the guide for new players was closed or finished |
 
 In a browser, `user://` is the browser's own storage (IndexedDB). Files are written to a `.tmp` first and then renamed, so a crash never leaves half a save.
 
