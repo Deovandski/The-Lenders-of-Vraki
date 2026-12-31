@@ -10,6 +10,7 @@ extends RefCounted
 ##   from    the day it began
 ##   held    true when the clock was stopped for it
 ##   dealt   how many late loans had been dealt with when it began
+##   broke   true once the house had nothing left to lend
 ##   chose   true once the player pressed any of the terms
 ##   idle    the day there was a steward, and `earned` the lifetime's money then
 ##
@@ -28,9 +29,7 @@ static func quests() -> Array:
 
 
 static func about(id: String) -> Dictionary:
-	if id == str(data().side.id):
-		return data().side
-	for q: Dictionary in quests():
+	for q: Dictionary in data().side + quests():
 		if q.id == id:
 			return q
 	return {}
@@ -105,7 +104,14 @@ static func met(g: Dictionary, id: String) -> bool:
 			return int(g.day) >= int(g.guide.get("idle", g.day)) + int(data().idle_days)
 		"late":
 			return _dealt(g) > int(g.guide.dealt)
+		"broke":
+			return g.guide.get("broke", false) and not Debts.dry(g)
 	return true
+
+
+## A quest that only comes up when something goes wrong.
+static func side(id: String) -> bool:
+	return data().side.any(func(q: Dictionary) -> bool: return q.id == id)
 
 
 ## Ticks off what is done, in order. Says which are new.
@@ -114,10 +120,12 @@ static func look(g: Dictionary) -> Array:
 	if not on(g):
 		return fresh
 	var done: Array = g.guide.done
-	var side := str(data().side.id)
-	if not side in done and met(g, side):
-		done.append(side)
-		fresh.append(side)
+	if Debts.dry(g):
+		g.guide.broke = true
+	for q: Dictionary in data().side:
+		if not q.id in done and met(g, q.id):
+			done.append(q.id)
+			fresh.append(q.id)
 	for q: Dictionary in quests():
 		if q.id in done or not fits(g, q.id):
 			continue
@@ -131,13 +139,15 @@ static func look(g: Dictionary) -> Array:
 	return fresh
 
 
-## The quest that is on: the first late loan before anything else. "" when
-## everything is done.
+## The quest that is on: a house with nothing to lend and the first late loan
+## before anything else. "" when everything is done.
 static func now(g: Dictionary) -> String:
 	if not on(g):
 		return ""
-	if not late(g).is_empty() and not data().side.id in g.guide.done:
-		return data().side.id
+	if Debts.dry(g):
+		return "broke"
+	if not late(g).is_empty() and not "late" in g.guide.done:
+		return "late"
 	for q: Dictionary in quests():
 		if not q.id in g.guide.done and fits(g, q.id):
 			return q.id

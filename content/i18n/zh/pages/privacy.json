@@ -15,6 +15,10 @@
   "en": "<strong>Stats for nerds.</strong> The debug page (Settings › DEBUG, <code>/debug/</code>) shows what your browser tells the page about itself: browser and device, screen, storage use, connection, page timings. It reads this only to show it to you on that page. Nothing is saved and nothing is sent anywhere; the page only asks this website for its build file (<code>stats.json</code>) and times three small requests to it.",
   "t": "<strong>详细统计信息。</strong>调试页面（设置 › DEBUG，<code>/debug/</code>）会显示你的浏览器向页面透露的关于它自己的信息：浏览器和设备、屏幕、存储用量、网络连接、页面加载耗时。它读取这些信息只是为了在该页面上展示给你看。不会保存任何内容，也不会发送到任何地方；该页面只会向本网站请求它的构建文件（<code>stats.json</code>），并对它发出三个小请求来计时。"
  },
+ "408db1132fe2": {
+  "en": "The game keeps your saves, your achievements and your settings (language, text size, sound volume, Dev Mode, and whether you closed or finished the guide for new players) on your device: in the browser’s storage (IndexedDB) when you play in a browser, or in the game’s own folder when it’s installed on a computer or a phone. It has no account, no ads and no analytics, and it sends nothing anywhere. In a browser, picking Chinese, Japanese, Korean, Arabic, Thai or Hindi downloads that language’s letters from this same website, and opening an office in a new region downloads the names of the (made-up) people who live there. “Move a save to another device” gives you your save as text to copy yourself, and “Export” under a list of gambits does the same with that list. The game reads what you copied elsewhere only when you press “Paste” there, and only to show you the gambits in it. The Privacy policy and Terms of service buttons in the game’s Settings open this website in your browser.",
+  "t": "游戏把你的存档、成就和设置（语言、文字大小、音量、开发者模式，以及你是否关闭或完成了新玩家指引）保存在你的设备上：在浏览器里玩时，存放在浏览器的存储空间（IndexedDB）里；安装在电脑或手机上时，存放在游戏自己的文件夹里。游戏没有账号、没有广告、没有统计分析，也不会向任何地方发送任何内容。在浏览器里选择中文、日语、韩语、阿拉伯语、泰语或印地语时，会从本网站下载该语言的字体；在一个新地区开设放贷所时，会下载住在那里的（虚构）居民的名字。“把存档移到另一台设备”会把你的存档以文字形式给你，由你自己复制；战策清单下面的“导出”对那份清单也是一样。只有当你在那里按下“粘贴”时，游戏才会读取你在别处复制的内容，而且只是为了给你看其中的战策。游戏设置里的“隐私政策”和“服务条款”按钮会在你的浏览器中打开本网站。"
+ },
  "47f7c5e212cb": {
   "en": "<strong>Everything, in a browser:</strong> clear this website’s data in your browser’s settings.",
   "t": "<strong>全部内容（浏览器）：</strong>在浏览器的设置里清除本网站的数据。"
@@ -38,10 +42,6 @@
  "66964266c55b": {
   "en": "The website",
   "t": "网站"
- },
- "68609740f73f": {
-  "en": "This is the privacy policy of The Lenders of Vraki, the game and its website. Both are made by Deovandski Skibinski Junior (“Deovandski”). <strong>Neither one collects anything about you.</strong> Last changed on December 26, 2026.",
-  "t": "这是 The Lenders of Vraki（游戏及其网站）的隐私政策。两者都由 Deovandski Skibinski Junior（“Deovandski”）制作。<strong>两者都不收集任何关于你的信息。</strong>最后更改于 2026 年 12 月 26 日。"
  },
  "7b9613d7acba": {
   "en": "The <a href=\"https://lenders.husbandoutworld.com/\">website</a> has no cookies, no analytics and no ads. Everything on it runs in your browser; nothing you type is sent anywhere. The site is hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page.",
@@ -67,10 +67,6 @@
   "en": "Write to <a href=\"mailto:Deovandski@outlook.com\">Deovandski@outlook.com</a>, or open an <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">issue</a> on GitHub, where everybody can read it. If you write an email, Deovandski sees your address and what you wrote. He uses them only to answer you, and deletes them if you ask.",
   "t": "请写信至 <a href=\"mailto:Deovandski@outlook.com\">Deovandski@outlook.com</a>，或在 GitHub 上提交 <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">issue</a>，那里的内容所有人都能看到。如果你写电子邮件，Deovandski 会看到你的地址和你写的内容。他只会用它们来回复你，并会在你要求时删除。"
  },
- "d13e71795c4e": {
-  "en": "The game keeps your saves, your achievements and your settings (language, text size, sound volume, Dev Mode, and whether you closed or finished the guide for new players) on your device: in the browser’s storage (IndexedDB) when you play in a browser, or in the game’s own folder when it’s installed on a computer or a phone. It has no account, no ads and no analytics, and it sends nothing anywhere. In a browser, picking Chinese, Japanese, Korean, Arabic, Thai or Hindi downloads that language’s letters from this same website, and opening an office in a new region downloads the names of the (made-up) people who live there. “Move a save to another device” gives you your save as text to copy yourself. The Privacy policy and Terms of service buttons in the game’s Settings open this website in your browser.",
-  "t": "游戏把你的存档、成就和设置（语言、文字大小、音量、开发者模式，以及你是否关闭或完成了新玩家指引）保存在你的设备上：在浏览器里玩时，存放在浏览器的存储空间（IndexedDB）里；安装在电脑或手机上时，存放在游戏自己的文件夹里。游戏没有账号、没有广告、没有统计分析，也不会向任何地方发送任何内容。在浏览器里选择中文、日语、韩语、阿拉伯语、泰语或印地语时，会从本网站下载该语言的字体；在一个新地区开设放贷所时，会下载住在那里的（虚构）居民的名字。“把存档移到另一台设备”会把你的存档以文字形式给你，由你自己复制。游戏设置里的“隐私政策”和“服务条款”按钮会在你的浏览器中打开本网站。"
- },
  "d79f3c256bf6": {
   "en": "What The Lenders of Vraki keeps on your device, how to delete it, and who to ask. The game and its website collect nothing about you.",
   "t": "The Lenders of Vraki 在你的设备上保存什么、如何删除，以及有问题该问谁。游戏及其网站不收集任何关于你的信息。"
@@ -78,6 +74,10 @@
  "d93b0c7975f0": {
   "en": "When this policy changes, the date at the top changes too. <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/commits/main/PRIVACY.md\">Every older version</a> stays on GitHub.",
   "t": "本政策更改时，顶部的日期也会随之更改。<a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/commits/main/PRIVACY.md\">每个旧版本</a>都保留在 GitHub 上。"
+ },
+ "dd8b9c465477": {
+  "en": "This is the privacy policy of The Lenders of Vraki, the game and its website. Both are made by Deovandski Skibinski Junior (“Deovandski”). <strong>Neither one collects anything about you.</strong> Last changed on December 31, 2026.",
+  "t": "这是 The Lenders of Vraki（游戏及其网站）的隐私政策。两者都由 Deovandski Skibinski Junior（“Deovandski”）制作。<strong>两者都不收集任何关于你的信息。</strong>最后更改于 2026 年 12 月 31 日。"
  },
  "f8473f103076": {
   "en": "How long it’s kept, and how to delete it",

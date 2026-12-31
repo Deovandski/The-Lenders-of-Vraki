@@ -15,14 +15,14 @@ Drafted December 24, 2026, with the first playable version. **All proposed** unl
 ## A town
 
 - **Its population decides** how many people borrow and how much each can carry. A village has no population on the map, so one number stands in for all of them.
-- **An office has levels.** Each brings a borrower until the town is full, and makes loans bigger. Every tenth level doubles them.
+- **An office has levels.** Each brings a borrower until the town is full, and makes loans bigger. Every tenth level doubles them. A new office has four borrowers with small loans, so one that goes wrong is no disaster ([28](28-borrowing.md)).
 - **Offices cost more** with each one you open and with distance from your nearest.
 - **Debt:** profit past what a town can bear piles up as debt and drains away slowly. At half of what the town earns, Forway sends a battalion (Lore, the treaty's Section #5). The office is lost, and the town is closed to you for ten years.
 
 ## Forway
 
 - **The bill** is the treaty's tax on what you earned: a tenth in kingdoms, a fifth in cities, 15% in villages (Lore). Ire adds to it. It's due at every council, and the game puts the money aside unless you turn that off.
-- **Its loan to you** is 3% a day and takes 70% of what you earn until it's paid (Lore).
+- **Its loan to you** is 3% a day and takes 70% of what you earn until it's paid (Lore), and it never costs more than twice what you borrowed. Rivals lend too: [chapter 28](28-borrowing.md).
 - **Unpaid,** the debt is called in and Forway takes nine tenths of everything (Lore). Still owing at the next council ends the house.
 - **Money can be stored with Forway,** and influence bought there and in the kingdoms: [chapter 21](21-money-and-influence.md).
 

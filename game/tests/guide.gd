@@ -33,6 +33,7 @@ func _ready() -> void:
 	await _through()
 	await _closed()
 	await _again()
+	await _broke()
 	_clean()
 	print("GUIDE OK" if _bad == 0 else "GUIDE FAILED (%d)" % _bad)
 	get_tree().quit(1 if _bad > 0 else 0)
@@ -214,6 +215,29 @@ func _again() -> void:
 	_check(_guide()._id == "lend" and Game.paused, "Dev Mode has a house with it")
 	Game.leave_guide()
 	_check(Saves.settings().guide == "", "where closing it isn't remembered")
+	Game.close()
+	await _frames()
+
+
+## Nothing in the chest and nobody who owes: the ring goes to the button that opens who lends to the house.
+func _broke() -> void:
+	Game.try_out(TestHouses.build("broke"))
+	await _frames(60)
+	var s: PlayScreen = _main.screen
+	_check(_guide()._id == "broke", "with nothing to lend the guide says so")
+	_guide().show_me()
+	await _frames(12)
+	_points("broke")
+	(s._pages.town.spots.broke as Act).pressed.emit()
+	await _frames()
+	_check(_modals().size() == 1, "and the button opens who lends to the house")
+	var borrow: Array = _modals()[0].find_children("*", "Act", true, false)
+	borrow[0].pressed.emit()
+	await _frames()
+	_modals()[0].close()
+	await _frames()
+	_check(float(Game.g.forway.loan) > 0.0 and _guide()._id == "lend", "and after borrowing the guide goes on")
+	Game.leave_guide()
 	Game.close()
 	await _frames()
 

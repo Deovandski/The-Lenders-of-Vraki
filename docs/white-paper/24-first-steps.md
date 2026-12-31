@@ -25,6 +25,7 @@ Everything below is how Claude did it, so it's **proposed**.
 | 6 | **Your first steward** | Somebody runs the first town |
 | 7 | **Do nothing** | 60 days passed since, with the game open or away |
 | | **Somebody didn't pay** | Comes in between when a loan is late, and goes when it's dealt with |
+| | **Nothing to lend** | Comes in between when nobody owes the house anything and there isn't enough for a loan. Goes once there is ([28](28-borrowing.md)) |
 
 - **The order isn't forced.** Whoever hires a steward first has that one ticked off already.
 - **A quest that can't be done is left out.** The Tolerideme farm villages only allow fair terms, so there are six.

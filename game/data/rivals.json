@@ -9,6 +9,7 @@
 		"'prices' are shares of what the house earned in a year.",
 		"'sway': what you do to a faction stays. 'fund' and 'told' are steps of its strength, 0 to 3. From 'outlives' on, it keeps ground it would have lost, and is still there after its own history ends.",
 		"'shares': buying a rival up, a quarter at a time. The whole is worth 'size' times what they have out on loan, or 'year' of what your own house earns in a year for each step of their strength, whichever is more. It pays itself back in 'years', before the price goes up: 'stance' is how much more they ask, and 'each' what everybody adds for each one you own already. From 'quiet_from' quarters on they do nothing against you, 'fund' is what money put into their business adds to their strength, and 'back' the share of the price you get back when they stop by themselves. 'offices' is what an office of theirs costs when you close them, as a share of opening one.",
+		"'lends' (Deovandski, 2026-12-31: \"allow borrowing from Forway, rivals\"; the numbers are Game and proposed): a shark lends to the house itself, for 'days' (Lore: thirty). By stance, 'rate' is the part of its region's own rate a day it asks, and 'size' how much, in loans for every borrower you have, never under 'least'. 'waits' days after the day they come for it. What's missing they take in borrowers, for 'takes_days'. 'shown' is how many of them the list offers.",
 		"'minds': two traits, and the tastes, of every faction. Their history stays the Atlas's."
 	],
 	"stances": [
@@ -36,7 +37,16 @@
 	"month": {"chance": 0.22, "quiet_days": 730, "faction": 0.5, "far": 0.5, "breaks_word": 0.06},
 	"does": {"poach_days": 240, "whisper": 5, "speak": -6, "visit_days": 120, "tip": 0.04, "page": -0.04, "shakedown": 0.02, "purse": 0.02, "customers": 0.06, "trouble_days": 365, "clerk_stops": 0.35, "mod_years": 1, "guard": 0.85, "doors": 0.8},
 	"prices": {"least": 60, "gift": 0.04, "truce": 0.06, "trouble": 0.05, "fund": 0.08, "pay_off": 0.02, "send_back": 0.04},
-	"player": {"gift_waits": 360, "fund_waits": 720, "tell_waits": 1080, "trouble_waits": 90, "truce_years": 5, "truce_from": -40, "trouble": 0.24, "trouble_dull": 0.4, "trouble_old": 0.5, "joke_years": 10, "caught": 0.5, "tell": 0.45, "tell_ire": -3, "sent_back": 0.28},
+	"player": {"gift_waits": 360, "fund_waits": 720, "repaid_waits": 360, "tell_waits": 1080, "trouble_waits": 90, "truce_years": 5, "truce_from": -40, "trouble": 0.24, "trouble_dull": 0.4, "trouble_old": 0.5, "joke_years": 10, "caught": 0.5, "tell": 0.45, "tell_ire": -3, "sent_back": 0.28},
+	"lends": {
+		"days": 30,
+		"waits": 10,
+		"least": 200,
+		"shown": 3,
+		"rate": {"yours": 0.2, "friend": 0.2, "friendly": 0.35, "wary": 0.5, "unfriendly": 0.75, "enemy": 1.0},
+		"size": {"yours": 1.5, "friend": 1.5, "friendly": 1.25, "wary": 1.0, "unfriendly": 0.75, "enemy": 0.5},
+		"takes_days": 360
+	},
 	"late": {"yours": 1.0, "friend": 1.0, "friendly": 0.8, "wary": 0.5, "unfriendly": 0.4, "enemy": 0.25},
 	"tastes": {
 		"big": {"min_towns": 15},
@@ -57,10 +67,12 @@
 		"gift": {"points": 22, "years": 6},
 		"liar": {"points": -12, "years": 10},
 		"partner": {"points": 8, "years": 10},
+		"repaid": {"points": 7, "years": 5},
 		"teller": {"points": -7, "years": 5},
 		"told": {"points": -34, "years": 12},
 		"trouble": {"points": -24, "years": 8},
-		"truce": {"points": 12, "years": 5}
+		"truce": {"points": 12, "years": 5},
+		"unpaid": {"points": -18, "years": 8}
 	},
 	"traits": {
 		"ambitious": {"bold": 1.3, "nature": -5},

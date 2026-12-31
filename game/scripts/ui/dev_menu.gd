@@ -164,6 +164,8 @@ static func moment_words(id: String) -> Array:
 	match id:
 		"guide":
 			return [Words.say("The first day"), Words.say("A new house with the guide, from the first loan to the first steward.")]
+		"broke":
+			return [Words.say("Nothing left to lend"), Words.say("Nobody owes the house anything, and there isn't enough for a loan.")]
 		"council":
 			return [Words.say("Before a council"), Words.say("Ten days to go, with enough money for the bill.")]
 		"heir":

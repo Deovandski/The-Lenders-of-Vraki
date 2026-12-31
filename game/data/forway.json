@@ -6,7 +6,7 @@
 		"'raid': over 'from', every month each region may be raided.",
 		"'signature': the Forway Law exiles the gravest criminals to Hifuna when at least four authorities approve. At each gathering a region at 'at' or more signs; when all are under 'clears', one signature is taken back.",
 		"'bribe' costs this share of what you earned since the last council, times 'grows' for every bribe this generation, and takes 'calms' off every region.",
-		"'loan' (Lore): 3% a day and 70% of what you earn until it's paid. Its size is Game: a share of what a month brings in.",
+		"'loan' (Lore): 3% a day and 70% of what you earn until it's paid. The rest is Game: it is 'months' of earnings, but never less than a loan for every borrower or 'least'; what is paid and owed together never gets past 'most' times what was borrowed; and a council calls it in once it is 'years' old.",
 		"'vault' (Lore): money stored with Forway earns 'rate' a month, with no fee and no limit, and is back in the house 'days' later. Game: the interest is paid on 'pays_on_years' of earnings at most, the steward leaves 'steward_keeps' months of earnings in the house, and storing by itself starts after 'keep_after' days.",
 		"'thieves' (Game): money in the house past 'months' of earnings may be stolen, at a 'chance' a month after 'after' days: they get away with 'takes' of it.",
 		"'called_in' (Lore): Forway takes 90% of everything earned until the debt is paid. In the game it has to be paid by the next council."
@@ -16,7 +16,7 @@
 	"raid": {"from": 60, "chance": 0.004, "takes": 0.5, "calms": 8},
 	"signature": {"at": 80, "clears": 50, "exile": 4},
 	"bribe": {"share": 0.15, "grows": 1.35, "calms": 45, "least": 200},
-	"loan": {"rate": 0.03, "takes": 0.7, "months": 3, "least": 300, "bad_at": 3.0},
+	"loan": {"rate": 0.03, "takes": 0.7, "months": 3, "least": 300, "most": 2.0, "years": 1},
 	"called_in": {"takes": 0.9},
 	"vault": {"rate": 0.005, "days": 2, "pays_on_years": 2, "steward_keeps": 6, "keep_after": 60},
 	"thieves": {"months": 6, "chance": 0.015, "takes": 0.15, "after": 365},

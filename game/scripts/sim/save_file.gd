@@ -54,6 +54,10 @@ static func checked(g: Dictionary) -> Dictionary:
 	if (g.towns as Dictionary).is_empty() and g.get("over", "") == "":
 		return {}
 	Mods.dirty()
+	# A young office has had more borrowers since 2026-12-31, for smaller loans.
+	for id: String in g.towns:
+		if (g.towns[id].shops as Array).size() < Lending.open_shops(id, int(g.towns[id].level)):
+			Lending.fill(g, id)
 	Gambits.check(g)
 	Ledger.of(g)
 	return g

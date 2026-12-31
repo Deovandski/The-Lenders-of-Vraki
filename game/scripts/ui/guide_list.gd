@@ -14,10 +14,10 @@ static func open(over: Control) -> Modal:
 	for q: Dictionary in Tutorial.quests():
 		if Tutorial.fits(g, q.id):
 			m.body.add_child(_line(q, q.id in done, q.id == now, not on))
-	# Only somebody's late loan brings this one up.
-	var side: Dictionary = Tutorial.data().side
-	if not on or now == side.id or side.id in done:
-		m.body.add_child(_line(side, side.id in done, now == side.id, not on))
+	# Only something that goes wrong brings these up.
+	for side: Dictionary in Tutorial.data().side:
+		if not on or now == side.id or side.id in done:
+			m.body.add_child(_line(side, side.id in done and now != side.id, now == side.id, not on))
 	if on:
 		m.body.add_child(Ui.row([
 			Ui.button(Words.say("Close the guide"), func() -> void:

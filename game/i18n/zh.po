@@ -1481,6 +1481,12 @@ msgstr "对福威复活费心怀愤怒的前冒险者。复活之后，福威会
 msgid "Exile to Hifuna"
 msgstr "流放希富纳"
 
+msgid "Export"
+msgstr "导出"
+
+msgid "Export gambits"
+msgstr "导出战策"
+
 msgid "Extensions from"
 msgstr "延期达到"
 
@@ -1955,8 +1961,14 @@ msgstr "缩小"
 msgid "Gambit"
 msgstr "战策"
 
+msgid "Gambits"
+msgstr "战策"
+
 msgid "Gambits for {town}"
 msgstr "{town}的战策"
+
+msgid "Gambits imported"
+msgstr "战策已导入"
 
 msgid "Game over"
 msgstr "游戏结束"
@@ -2634,6 +2646,15 @@ msgstr "如果下次议会之后债还有剩余，家族就完了，而且是真
 msgid "If you sell"
 msgstr "如果卖掉"
 
+msgid "Import"
+msgstr "导入"
+
+msgid "Import gambits"
+msgstr "导入战策"
+
+msgid "Import gambits for {town}"
+msgstr "为{town}导入战策"
+
 msgid "Improving an office is a third cheaper for five years."
 msgstr "五年内升级放贷所便宜三分之一。"
 
@@ -3059,6 +3080,9 @@ msgstr "带队踏平了布罗肯蒂普，之后再也没提过。"
 
 msgid "Led the second burning of the Blue Wozens' den, and found Kozaku's chair still warm."
 msgstr "带队第二次烧掉布卢沃增斯的老巢，发现小作的椅子还是热的。"
+
+msgid "Left out"
+msgstr "略去"
 
 msgid "Left to no heir"
 msgstr "后继无人"
@@ -4252,8 +4276,14 @@ msgstr "把账本传下去"
 msgid "Past their time"
 msgstr "过了时候"
 
+msgid "Paste"
+msgstr "粘贴"
+
 msgid "Paste a save here"
 msgstr "在这里粘贴存档"
+
+msgid "Paste gambits here"
+msgstr "在这里粘贴战策"
 
 msgid "patient"
 msgstr "耐心"
@@ -4533,6 +4563,9 @@ msgstr "记得生日"
 
 msgid "Renew the grant"
 msgstr "续期许可"
+
+msgid "Replaces your list"
+msgstr "替换你的清单"
 
 msgid "Return a year"
 msgstr "每年回报"
@@ -4841,6 +4874,9 @@ msgstr "派继承人出去收账"
 
 msgid "Send them back"
 msgstr "送回去"
+
+msgid "Send this text to anybody. They press Import on their own page of gambits."
+msgstr "把这段文字发给任何人。对方在自己的战策页面上按“导入”。"
 
 msgid "Send trouble"
 msgstr "找麻烦"
@@ -5461,6 +5497,9 @@ msgstr "那张桌子对他来说太高了"
 msgid "The end"
 msgstr "终局"
 
+msgid "The end of this text is missing. Copy all of it, up to the word \"end\"."
+msgstr "这段文字缺了结尾。请全部复制，直到“end”这个词为止。"
+
 msgid "The end, in 1390"
 msgstr "结局，1390 年"
 
@@ -5929,6 +5968,9 @@ msgstr "一去一回"
 msgid "There are clouds here, and it stays dry."
 msgstr "这里有云，但不下雨。"
 
+msgid "There are no gambits in this text."
+msgstr "这段文字里没有战策。"
+
 msgid "There is a storm here."
 msgstr "这里有风暴。"
 
@@ -5964,6 +6006,9 @@ msgstr "有馅饼。馅饼算在账单上。"
 
 msgid "These are the house's gambits. Change one here, and this city gets a list of its own."
 msgstr "这些是家族的战策。在这里改一条，这座城市就有自己的清单。"
+
+msgid "These gambits come from a newer version of the game."
+msgstr "这些战策来自更新版本的游戏。"
 
 msgid "These regions have the comparative advantage: Forway lets them make it for all of Vraki. Everybody else pays for the way."
 msgstr "这些地区有比较优势：福威让它们为整个弗拉基生产。别处的人都得付运费。"
@@ -6214,6 +6259,9 @@ msgstr "这个地区不管多愤怒，都不会签你的流放令。"
 msgid "This save can't be opened"
 msgstr "无法打开这个存档"
 
+msgid "This version of the game doesn't know these gambits, or the list has no room for them."
+msgstr "这个版本的游戏不认识这些战策，或者清单里放不下了。"
+
 msgid "This year so far"
 msgstr "今年到目前为止"
 
@@ -6450,6 +6498,9 @@ msgstr "比太阳起得还早。你的钱损耗更少。"
 
 msgid "Use the quiet"
 msgstr "利用这份清静"
+
+msgid "Use these gambits"
+msgstr "使用这些战策"
 
 msgid "Usual"
 msgstr "平常"
@@ -6982,6 +7033,9 @@ msgstr "你不能再卖一个月给逾期的借款人。"
 msgid "You can't take a late borrower's shop."
 msgstr "你不能收走逾期借款人的店铺。"
 
+msgid "You changed the gambits of this strategy here. These take their place, and yours are gone. Export yours first if you want to keep them."
+msgstr "你在这里改动过这个策略的战策。这些会取而代之，你的就没了。想留着，就先导出你的。"
+
 msgid "You changed the gambits of this strategy. The game keeps your list, also while you try another strategy."
 msgstr "你改动了这个策略的战策。游戏会留着你的清单，你试别的策略时也一样。"
 
@@ -7116,6 +7170,9 @@ msgstr "你替他们想要的东西付了钱。"
 
 msgid "You run a guild that lends money. It's the year {year}. Loans run for thirty days, and a day is a second."
 msgstr "你经营一个放贷的公会。现在是 {year} 年。贷款为期三十天，一天就是一秒。"
+
+msgid "You see what's in it first. Nothing changes until you use it."
+msgstr "你会先看到里面有什么。在你使用之前，什么都不会变。"
 
 msgid "You sell another month"
 msgstr "你又卖出一个月"

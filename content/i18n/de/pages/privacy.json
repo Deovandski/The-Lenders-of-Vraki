@@ -15,6 +15,10 @@
   "en": "<strong>Stats for nerds.</strong> The debug page (Settings › DEBUG, <code>/debug/</code>) shows what your browser tells the page about itself: browser and device, screen, storage use, connection, page timings. It reads this only to show it to you on that page. Nothing is saved and nothing is sent anywhere; the page only asks this website for its build file (<code>stats.json</code>) and times three small requests to it.",
   "t": "<strong>Statistiken für Nerds.</strong> Die Debug-Seite (Einstellungen › DEBUG, <code>/debug/</code>) zeigt, was dein Browser der Seite über sich selbst verrät: Browser und Gerät, Bildschirm, Speichernutzung, Verbindung, Ladezeiten. Sie liest das nur, um es dir auf dieser Seite zu zeigen. Nichts wird gespeichert und nichts wird gesendet; die Seite fragt diese Website nur nach ihrer Build-Datei (<code>stats.json</code>) und misst drei kleine Anfragen daran."
  },
+ "408db1132fe2": {
+  "en": "The game keeps your saves, your achievements and your settings (language, text size, sound volume, Dev Mode, and whether you closed or finished the guide for new players) on your device: in the browser’s storage (IndexedDB) when you play in a browser, or in the game’s own folder when it’s installed on a computer or a phone. It has no account, no ads and no analytics, and it sends nothing anywhere. In a browser, picking Chinese, Japanese, Korean, Arabic, Thai or Hindi downloads that language’s letters from this same website, and opening an office in a new region downloads the names of the (made-up) people who live there. “Move a save to another device” gives you your save as text to copy yourself, and “Export” under a list of gambits does the same with that list. The game reads what you copied elsewhere only when you press “Paste” there, and only to show you the gambits in it. The Privacy policy and Terms of service buttons in the game’s Settings open this website in your browser.",
+  "t": "Das Spiel speichert deine Spielstände, deine Erfolge und deine Einstellungen (Sprache, Textgröße, Lautstärke, Dev-Modus und ob du die Anleitung für neue Spieler geschlossen oder beendet hast) auf deinem Gerät: im Speicher des Browsers (IndexedDB), wenn du im Browser spielst, oder im eigenen Ordner des Spiels, wenn es auf einem Computer oder Handy installiert ist. Es hat kein Konto, keine Werbung und keine Analyse, und es sendet nichts irgendwohin. Wenn du im Browser Chinesisch, Japanisch, Koreanisch, Arabisch, Thai oder Hindi wählst, werden die Schriftzeichen dieser Sprache von eben dieser Website heruntergeladen, und wenn du in einer neuen Region ein Büro eröffnest, die Namen der (erfundenen) Menschen, die dort leben. „Einen Spielstand auf ein anderes Gerät bringen“ gibt dir deinen Spielstand als Text, den du selbst kopierst, und „Exportieren“ unter einer Liste von Gambits macht dasselbe mit dieser Liste. Was du anderswo kopiert hast, liest das Spiel nur, wenn du dort auf „Einfügen“ drückst, und nur, um dir die Gambits darin zu zeigen. Die Knöpfe „Datenschutzerklärung“ und „Nutzungsbedingungen“ in den Einstellungen des Spiels öffnen diese Website in deinem Browser."
+ },
  "47f7c5e212cb": {
   "en": "<strong>Everything, in a browser:</strong> clear this website’s data in your browser’s settings.",
   "t": "<strong>Alles, in einem Browser:</strong> Lösch die Daten dieser Website in den Einstellungen deines Browsers."
@@ -38,10 +42,6 @@
  "66964266c55b": {
   "en": "The website",
   "t": "Die Website"
- },
- "68609740f73f": {
-  "en": "This is the privacy policy of The Lenders of Vraki, the game and its website. Both are made by Deovandski Skibinski Junior (“Deovandski”). <strong>Neither one collects anything about you.</strong> Last changed on December 26, 2026.",
-  "t": "Dies ist die Datenschutzerklärung von The Lenders of Vraki, dem Spiel und seiner Website. Beide stammen von Deovandski Skibinski Junior („Deovandski“). <strong>Keines von beiden erfasst etwas über dich.</strong> Zuletzt geändert am 26. Dezember 2026."
  },
  "7b9613d7acba": {
   "en": "The <a href=\"https://lenders.husbandoutworld.com/\">website</a> has no cookies, no analytics and no ads. Everything on it runs in your browser; nothing you type is sent anywhere. The site is hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page.",
@@ -67,10 +67,6 @@
   "en": "Write to <a href=\"mailto:Deovandski@outlook.com\">Deovandski@outlook.com</a>, or open an <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">issue</a> on GitHub, where everybody can read it. If you write an email, Deovandski sees your address and what you wrote. He uses them only to answer you, and deletes them if you ask.",
   "t": "Schreib an <a href=\"mailto:Deovandski@outlook.com\">Deovandski@outlook.com</a> oder eröffne ein <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/issues\">Issue</a> auf GitHub, wo es alle lesen können. Wenn du eine E-Mail schreibst, sieht Deovandski deine Adresse und was du geschrieben hast. Er verwendet beides nur, um dir zu antworten, und löscht es, wenn du darum bittest."
  },
- "d13e71795c4e": {
-  "en": "The game keeps your saves, your achievements and your settings (language, text size, sound volume, Dev Mode, and whether you closed or finished the guide for new players) on your device: in the browser’s storage (IndexedDB) when you play in a browser, or in the game’s own folder when it’s installed on a computer or a phone. It has no account, no ads and no analytics, and it sends nothing anywhere. In a browser, picking Chinese, Japanese, Korean, Arabic, Thai or Hindi downloads that language’s letters from this same website, and opening an office in a new region downloads the names of the (made-up) people who live there. “Move a save to another device” gives you your save as text to copy yourself. The Privacy policy and Terms of service buttons in the game’s Settings open this website in your browser.",
-  "t": "Das Spiel speichert deine Spielstände, deine Erfolge und deine Einstellungen (Sprache, Textgröße, Lautstärke, Dev-Modus und ob du die Anleitung für neue Spieler geschlossen oder beendet hast) auf deinem Gerät: im Speicher des Browsers (IndexedDB), wenn du im Browser spielst, oder im eigenen Ordner des Spiels, wenn es auf einem Computer oder Handy installiert ist. Es hat kein Konto, keine Werbung und keine Analyse, und es sendet nichts irgendwohin. Wenn du im Browser Chinesisch, Japanisch, Koreanisch, Arabisch, Thai oder Hindi wählst, werden die Schriftzeichen dieser Sprache von eben dieser Website heruntergeladen, und wenn du in einer neuen Region ein Büro eröffnest, die Namen der (erfundenen) Menschen, die dort leben. „Einen Spielstand auf ein anderes Gerät bringen“ gibt dir deinen Spielstand als Text, den du selbst kopierst. Die Knöpfe „Datenschutzerklärung“ und „Nutzungsbedingungen“ in den Einstellungen des Spiels öffnen diese Website in deinem Browser."
- },
  "d79f3c256bf6": {
   "en": "What The Lenders of Vraki keeps on your device, how to delete it, and who to ask. The game and its website collect nothing about you.",
   "t": "Was The Lenders of Vraki auf deinem Gerät speichert, wie du es löschst und wen du fragen kannst. Das Spiel und seine Website erfassen nichts über dich."
@@ -78,6 +74,10 @@
  "d93b0c7975f0": {
   "en": "When this policy changes, the date at the top changes too. <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/commits/main/PRIVACY.md\">Every older version</a> stays on GitHub.",
   "t": "Wenn sich diese Datenschutzerklärung ändert, ändert sich auch das Datum oben. <a href=\"https://github.com/Deovandski/The-Lenders-of-Vraki/commits/main/PRIVACY.md\">Jede ältere Fassung</a> bleibt auf GitHub."
+ },
+ "dd8b9c465477": {
+  "en": "This is the privacy policy of The Lenders of Vraki, the game and its website. Both are made by Deovandski Skibinski Junior (“Deovandski”). <strong>Neither one collects anything about you.</strong> Last changed on December 31, 2026.",
+  "t": "Dies ist die Datenschutzerklärung von The Lenders of Vraki, dem Spiel und seiner Website. Beide stammen von Deovandski Skibinski Junior („Deovandski“). <strong>Keines von beiden erfasst etwas über dich.</strong> Zuletzt geändert am 31. Dezember 2026."
  },
  "f8473f103076": {
   "en": "How long it’s kept, and how to delete it",

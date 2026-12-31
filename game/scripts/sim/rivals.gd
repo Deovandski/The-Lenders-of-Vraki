@@ -30,6 +30,7 @@ extends RefCounted
 ##            otherwise than the Atlas says
 ##   got      what your quarters brought in: [this year, last year]
 ##   stake    shark -> {n: quarters of its business you own, paid: for all of them}
+##   debt     what the house borrowed from one of them (debts.gd)
 ##   ties     "a|b" -> how far two of them moved from how they started
 
 static var _by_id := {}

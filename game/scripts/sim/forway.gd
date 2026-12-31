@@ -9,7 +9,7 @@ static func rules() -> Dictionary:
 
 
 static func new_state() -> Dictionary:
-	return {"base": {}, "extra": 0.0, "aside": true, "arrears": 0.0, "called_in": false, "signatures": 0, "bribes": 0, "loan": 0.0, "borrowed": 0.0, "owes": 0.0, "last_bill": 0.0}
+	return {"base": {}, "extra": 0.0, "aside": true, "arrears": 0.0, "called_in": false, "signatures": 0, "bribes": 0, "loan": 0.0, "borrowed": 0.0, "paid": 0.0, "signed": 0, "owes": 0.0, "last_bill": 0.0}
 
 
 ## Profit comes in: Forway's share is counted, and taken at once when the
@@ -29,6 +29,7 @@ static func earn(g: Dictionary, profit: float, region: String, tax: float) -> vo
 	elif float(f.loan) > 0.0:
 		var taken := minf(float(f.loan), profit * float(rules().loan.takes))
 		f.loan = float(f.loan) - taken
+		f.paid = float(f.get("paid", 0.0)) + taken
 		kept -= taken
 		Ledger.add(g, "out:loan", taken)
 		if float(f.loan) < 1.0:
@@ -92,14 +93,9 @@ static func month(g: Dictionary) -> void:
 	for region: String in g.ire:
 		g.ire[region] = maxf(0.0, ire(g, region) * (1.0 - float(rules().ire.fades) * 30.0 * Mods.mult(g, "calm")))
 	if float(f.loan) > 0.0:
-		f.loan = float(f.loan) * pow(1.0 + float(rules().loan.rate), 30)
-		if float(f.loan) >= float(f.borrowed) * float(rules().loan.bad_at) * 4.0 and not f.called_in:
-			var missing := float(f.loan) - Vault.seize(g, float(f.loan), "out:loan")
-			f.loan = 0.0
-			if missing >= 1.0:
-				call_in(g, missing, "called-in-loan")
-			else:
-				News.add(g, "forway", "stash-pays")
+		# It stops growing once twice the loan is owed and paid together.
+		var most := maxf(0.0, float(f.borrowed) * float(rules().loan.most) - float(f.get("paid", 0.0)))
+		f.loan = minf(most, float(f.loan) * pow(1.0 + float(rules().loan.rate), 30))
 	var raid: Dictionary = rules().raid
 	for region: String in g.ire:
 		var over := ire(g, region) - float(raid.from)
@@ -197,6 +193,30 @@ static func _settle(g: Dictionary, missing: float) -> void:
 		House.lose(g, "debt")
 	else:
 		call_in(g, missing, "called-in-bill")
+	_loan_due(g)
+
+
+## A loan that is older than a year at a council is called in: first out of what the house stored with Forway.
+static func _loan_due(g: Dictionary) -> void:
+	var f: Dictionary = g.forway
+	if float(f.loan) <= 0.0 or g.over != "" or int(g.day) < called_in_from(g):
+		return
+	var missing := float(f.loan) - Vault.pay(g, float(f.loan), "out:loan")
+	f.loan = 0.0
+	if missing >= 1.0:
+		call_in(g, missing, "called-in-loan")
+	else:
+		News.add(g, "good", "loan-paid")
+
+
+## The first day on which a council calls the loan in.
+static func called_in_from(g: Dictionary) -> int:
+	return int(g.forway.get("signed", 0)) + int(rules().loan.years) * VrakiDate.YEAR
+
+
+## The council that calls it in.
+static func loan_until(g: Dictionary) -> int:
+	return VrakiDate.next_council(maxi(int(g.day), called_in_from(g) - 1))
 
 
 ## `why`: "called-in-bill" or "called-in-loan" (data/news.json).
@@ -228,8 +248,9 @@ static func bribe(g: Dictionary) -> bool:
 
 # ---------------------------------------------------------------- loans, both ways
 
+## A few months of earnings, and never less than a loan for every borrower: what it takes to get going again.
 static func loan_offer(g: Dictionary) -> float:
-	return roundf(maxf(float(rules().loan.least), Sim.monthly(g) * float(rules().loan.months)))
+	return roundf(maxf(maxf(float(rules().loan.least), Debts.round_of_loans(g)), Sim.monthly(g) * float(rules().loan.months)))
 
 
 static func can_borrow(g: Dictionary) -> bool:
@@ -242,6 +263,8 @@ static func borrow(g: Dictionary) -> bool:
 	var amount := loan_offer(g)
 	g.forway.loan = amount
 	g.forway.borrowed = amount
+	g.forway.paid = 0.0
+	g.forway.signed = int(g.day)
 	g.money = float(g.money) + amount
 	Ledger.add(g, "in:borrowed", amount)
 	News.add(g, "forway", "loan-signed", {"money": amount, "n": roundi(float(rules().loan.takes) * 100)})
@@ -251,6 +274,7 @@ static func borrow(g: Dictionary) -> bool:
 static func pay_loan(g: Dictionary) -> bool:
 	var paid := minf(float(g.forway.loan), float(g.money))
 	g.forway.loan = float(g.forway.loan) - paid
+	g.forway.paid = float(g.forway.get("paid", 0.0)) + paid
 	g.money = float(g.money) - paid
 	Ledger.add(g, "out:loan", paid)
 	return float(g.forway.loan) <= 0.0
