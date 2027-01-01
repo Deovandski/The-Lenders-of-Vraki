@@ -58,6 +58,6 @@ await Promise.all(Array.from({ length: Math.max(2, Math.min(os.cpus().length, te
   }
 }));
 console.log(failed ? `${failed} of ${tests.length} failed.` : `All ${tests.length} passed.`);
-// How many passed, for the badge at the top of README.md (the job "badge" in .github/workflows/ci.yml).
+// How many passed, for the badge at the top of README.md (the job "badges" in .github/workflows/ci.yml).
 if (process.env.GITHUB_OUTPUT && !named.length) fs.appendFileSync(process.env.GITHUB_OUTPUT, `passed=${tests.length - failed}/${tests.length}\n`);
 process.exit(failed ? 1 : 0);

@@ -64,7 +64,6 @@ In [game/](game/), laid out like Sinoi the Fisherman. [Chapter 15](docs/white-pa
 - **The towns lie on the world map** (`scripts/map/`): `town_layer.gd` shows Vraki Atlas's picture of each as the player zooms in, and `tools/town-views.ts` says where it lies and where the office and the shops stand: at the Atlas's own shops (its `shops/shops.json`), and picked among the houses only where a town has too few. Never draw a town in the game: change it in the Atlas. The browser fetches the pictures one by one (`Beside.fetch`), so they stay out of the export.
 - **The focus shadow** ([white paper 08](docs/white-paper/08-world-map.md); Deovandski, 2026-12-31: "add a shadow mask layer and then plop the items the game does on top"): `_shadow` in `scripts/map/map_view.gd`. A picture goes under it, and whatever the game itself puts on the map goes over it. A new thing on the map has to be readable with it on and off.
 - **Test it:** `npm run game:test` (about 20 seconds). After changing a number, also `npm run game:test -- --full`, which plays all 690 years three times.
-- **The tests badge in README.md** says how many of those tests passed on `main`, and is drawn again after each merge (the `badge` job in `ci.yml`). The script is [Repo-Badges](https://github.com/Deovandski/Repo-Badges), shared by every repo, and the picture is on the `badges` branch, so never delete it. There is no coverage badge, because Godot can't measure coverage and the website has no tests. Add one when it has.
 - **Look at it:** `game/tests/shots.tscn` takes a picture of every screen, on a phone and in landscape; its first lines say how.
 - **Rival sharks:** who they are is `game/data/sharks.json`, how they behave is `game/data/rivals.json`, and `scripts/sim/rivals.gd` is the rules (white paper 19). What the player does to a shark or a faction stays for that whole game (`_move()`, `_sway()`), and only what they do to each other fades (`_drift()`). Ask `Rivals.holders()` and `factions_in()`, never `Vraki`'s, about who stands where in a game, and `Backers.stands()` about who can back a house. `Rivals.others()` leaves out the ones the player owns. Anything that changes a mood is a reason the player can see (`why-…` in `chips.json`). After changing a `look` or the order in `sharks.json`, run `python3 tools/shark_portraits.py`. None of them ever goes into the World Lore.
 - **Dev Mode** (`scripts/ui/dev_menu.gd`, after Sinoi's) shows every ending and plays up to it in a test house (`scripts/sim/test_houses.gd`), which never touches the player's own. **A new ending or game over gets a test house**; `test_dev.gd` fails without one. What an ending asks for has one source, `House.needs()`.
@@ -159,9 +158,14 @@ Run it after `npm run build` and before opening a PR. The same rules as the Deov
 
 ## Before every PR
 1. `npm run check`: TypeScript, `.astro` files and content schemas. Fix every error; don't silence one with `any` or `@ts-ignore` unless you say why in a comment.
-2. `npm run build`: Astro builds `dist/`, then `tools/i18n.ts` writes `_site/` with every language.
+2. `npm test`: the website's own tests, every `tools/test-*.ts`. Then `npm run build`: Astro builds `dist/`, then `tools/i18n.ts` writes `_site/` with every language.
 3. `npm run preview` serves `_site/` at the base path, like GitHub Pages. Look at the changed pages in English and at least one translated language (Arabic for layout changes) at desktop (1280px) and phone (390px) widths.
 4. `npm run perf`: every page against its budget (see Performance). When the change touches pages, put the numbers in the PR.
+
+**The badges in README.md** are drawn again after each merge (the `badges` job in `ci.yml`).
+- "tests" is how many of the game's tests (`npm run game:test`) and the website's (`npm test`) passed.
+- "typescript coverage" is how much of `src/` and `tools/` the website's tests run. A file no test touches counts as 0%. It says nothing about the game, because Godot can't measure that. `npm run test:report` measures it on your computer, and the run's summary lists the files that need tests first.
+- The script is [Repo-Badges](https://github.com/Deovandski/Repo-Badges), shared by every repo and kept nowhere else. The pictures are on the `badges` branch, so never delete it.
 
 ## Where things go
 | You want to… | Do this |

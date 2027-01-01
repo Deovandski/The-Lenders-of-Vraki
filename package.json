@@ -10,6 +10,8 @@
   "scripts": {
     "dev": "astro dev",
     "check": "astro sync && tsc --noEmit --runExternalCode",
+    "test": "node --test \"tools/test-*.ts\"",
+    "test:report": "node --test --experimental-test-coverage --test-coverage-include=\"**/tools/*.ts\" --test-coverage-include=\"**/src/**/*.ts\" --test-coverage-exclude=\"**/node_modules/**\" --test-reporter=spec --test-reporter-destination=stdout --test-reporter=junit --test-reporter-destination=tests.xml --test-reporter=lcov --test-reporter-destination=coverage.lcov \"tools/test-*.ts\"",
     "build": "astro build && node tools/prune-originals.ts && node tools/i18n.ts build && node tools/llms.ts && node tools/stats.ts",
     "preview": "node tools/i18n.ts serve",
     "perf": "node tools/perf-budget.ts",
