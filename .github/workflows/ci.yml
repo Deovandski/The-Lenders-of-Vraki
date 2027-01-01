@@ -73,6 +73,8 @@ jobs:
   godot:
     name: Godot (checked download, only when there's a Godot project)
     runs-on: ubuntu-latest
+    outputs:
+      tests: ${{ steps.tests.outputs.passed }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -120,6 +122,7 @@ jobs:
           npm ci
           node tools/world.ts
       - name: The Godot project imports, and the game's tests pass
+        id: tests
         if: steps.project.outputs.found == 'true'
         run: node tools/game-tests.ts
       # A text nobody can translate or a broken translation fails. How much is translated is only reported.
@@ -128,6 +131,25 @@ jobs:
         run: |
           node tools/game-i18n.ts --check
           node tools/game-i18n.ts status | sed 's/$/  /' | tee -a "$GITHUB_STEP_SUMMARY"
+
+  # The tests badge at the top of README.md, drawn again after each merge, also when a test failed: then it says so. The
+  # only job here that may write, and only to the "badges" branch. The action is shared by all of Deovandski's repos.
+  # No coverage badge: Godot can't measure how much of the game's code ran, and the website has no tests of its own.
+  badge:
+    name: Tests badge for the README
+    needs: godot
+    if: ${{ !cancelled() && github.event_name == 'push' && needs.godot.outputs.tests != '' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    concurrency:
+      group: badge
+    steps:
+      - uses: actions/checkout@v7
+      - uses: Deovandski/Repo-Badges@main
+        with:
+          tests: ${{ needs.godot.outputs.tests }}
 
   white-paper:
     name: White paper (ideas log, links and backers)
