@@ -1,5 +1,7 @@
 # The Lenders of Vraki
 
+[![Tests](https://raw.githubusercontent.com/Deovandski/The-Lenders-of-Vraki/badges/tests.svg)](https://github.com/Deovandski/The-Lenders-of-Vraki/actions/workflows/ci.yml) [![TypeScript coverage](https://raw.githubusercontent.com/Deovandski/The-Lenders-of-Vraki/badges/coverage.svg)](https://github.com/Deovandski/The-Lenders-of-Vraki/actions/workflows/ci.yml)
+
 An idle game about lending money across seven centuries of the [#HusbandOutWorld](https://www.husbandoutworld.com/) world. You run a guild of lenders from 700 to 1390 A.G.: lend fairly and grow slowly, or pile on the debt and draw ire, while factions rise and fall around you and Forway wants its share. It has an ending, and you can lose.
 
 <p>

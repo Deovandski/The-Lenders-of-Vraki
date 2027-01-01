@@ -158,9 +158,14 @@ Run it after `npm run build` and before opening a PR. The same rules as the Deov
 
 ## Before every PR
 1. `npm run check`: TypeScript, `.astro` files and content schemas. Fix every error; don't silence one with `any` or `@ts-ignore` unless you say why in a comment.
-2. `npm run build`: Astro builds `dist/`, then `tools/i18n.ts` writes `_site/` with every language.
+2. `npm test`: the website's own tests, every `tools/test-*.ts`. Then `npm run build`: Astro builds `dist/`, then `tools/i18n.ts` writes `_site/` with every language.
 3. `npm run preview` serves `_site/` at the base path, like GitHub Pages. Look at the changed pages in English and at least one translated language (Arabic for layout changes) at desktop (1280px) and phone (390px) widths.
 4. `npm run perf`: every page against its budget (see Performance). When the change touches pages, put the numbers in the PR.
+
+**The badges in README.md** are drawn again after each merge (the `badges` job in `ci.yml`).
+- "tests" is how many of the game's tests (`npm run game:test`) and the website's (`npm test`) passed.
+- "typescript coverage" is how much of `src/` and `tools/` the website's tests run. A file no test touches counts as 0%. It says nothing about the game, because Godot can't measure that. `npm run test:report` measures it on your computer, and the run's summary lists the files that need tests first.
+- The script is [Repo-Badges](https://github.com/Deovandski/Repo-Badges), shared by every repo and kept nowhere else. The pictures are on the `badges` branch, so never delete it.
 
 ## Where things go
 | You want to… | Do this |

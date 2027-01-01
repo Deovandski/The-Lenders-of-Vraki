@@ -31,6 +31,18 @@ jobs:
           restore-keys: astro-${{ runner.os }}-
       - name: Type check (TypeScript, .astro files, content schemas)
         run: npm run check
+      # The website's own tests (npm test), and how much of the TypeScript they run.
+      - name: Tests (tools/test-*.ts)
+        run: npm run test:report
+      - name: Keep the results for the badges
+        if: ${{ !cancelled() && github.event_name == 'push' }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: test-results
+          path: |
+            tests.xml
+            coverage.lcov
+          retention-days: 5
       - name: Build the site in every language
         run: npm run build
       # What each page costs a visitor (perf-budget.json; CLAUDE.md › Performance). It only reports: over budget warns.
@@ -73,6 +85,8 @@ jobs:
   godot:
     name: Godot (checked download, only when there's a Godot project)
     runs-on: ubuntu-latest
+    outputs:
+      tests: ${{ steps.tests.outputs.passed }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -120,6 +134,7 @@ jobs:
           npm ci
           node tools/world.ts
       - name: The Godot project imports, and the game's tests pass
+        id: tests
         if: steps.project.outputs.found == 'true'
         run: node tools/game-tests.ts
       # A text nobody can translate or a broken translation fails. How much is translated is only reported.
@@ -128,6 +143,37 @@ jobs:
         run: |
           node tools/game-i18n.ts --check
           node tools/game-i18n.ts status | sed 's/$/  /' | tee -a "$GITHUB_STEP_SUMMARY"
+
+  # The two badges at the top of README.md, drawn again after each merge, also when a test failed: then they say so. The
+  # only job here that may write, and only to the "badges" branch. The action is shared by all of Deovandski's repos.
+  # "tests" is the game's and the website's together. The coverage is the TypeScript's alone (the website and the tools),
+  # and its label says so, because Godot can't measure how much of the game's code ran.
+  badges:
+    name: Badges for the README
+    needs: [site, godot]
+    if: ${{ !cancelled() && github.event_name == 'push' && needs.godot.outputs.tests != '' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    concurrency:
+      group: badges
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          name: test-results
+      - uses: Deovandski/Repo-Badges@main
+        with:
+          tests: |
+            tests.xml
+            ${{ needs.godot.outputs.tests }}
+          coverage: coverage.lcov
+          coverage-label: typescript coverage
+          source: |
+            src/**/*.ts
+            tools/*.ts
+            !tools/test-*.ts
 
   white-paper:
     name: White paper (ideas log, links and backers)
