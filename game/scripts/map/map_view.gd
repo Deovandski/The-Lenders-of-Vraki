@@ -29,6 +29,9 @@ const REACH := 30.0
 ## over the roofs, and a little at the other sides.
 const ROOM_ABOVE := 30.0
 const ROOM := 6.0
+## Around a town's name: to the side of the screen, and for the weather's sign.
+const EDGE := 3.0
+const SIGN := 26.0
 
 var overlay := "none"
 var chosen := ""
@@ -621,14 +624,23 @@ func _name(at: Vector2, words: String, px: int, color: Color) -> void:
 
 ## The name of the town one is in, over its office.
 func _plate(at: Vector2, town: String) -> void:
-	var f := Ui.font("bold")
-	var words := Vraki.town_name(town)
-	var w := f.get_string_size(words, HORIZONTAL_ALIGNMENT_LEFT, -1, 14).x
 	var now := Skies.of(town)
+	var r := _plate_box(at, town, not now.is_empty())
 	if not now.is_empty():
-		Skies.sky().chip(_pins, now.kind, at + Vector2(-w / 2.0 - 20.0, -10.0))
-	_pins.draw_style_box(Ui.box(Color(Ui.NIGHT, 0.88), 5, Ui.GOLD, 1, 0), Rect2(at.x - w / 2.0 - 7.0, at.y - 20.0, w + 14.0, 20.0))
-	_pins.draw_string(f, at + Vector2(-w / 2.0, -5.0), words, HORIZONTAL_ALIGNMENT_LEFT, -1, 14, Color.WHITE)
+		Skies.sky().chip(_pins, now.kind, r.position + Vector2(-13.0, 10.0))
+	_pins.draw_style_box(Ui.box(Color(Ui.NIGHT, 0.88), 5, Ui.GOLD, 1, 0), r)
+	_pins.draw_string(Ui.font("bold"), r.position + Vector2(7.0, 15.0), Vraki.town_name(town), HORIZONTAL_ALIGNMENT_LEFT, -1, 14, Color.WHITE)
+
+
+## Where that name goes, with its bottom in the middle at `at`. By the side of
+## the screen it moves over to stay whole, but never off its office. `weather`
+## leaves room for the sign on its left.
+func _plate_box(at: Vector2, town: String, weather: bool) -> Rect2:
+	var wide := Ui.font("bold").get_string_size(Vraki.town_name(town), HORIZONTAL_ALIGNMENT_LEFT, -1, 14).x + 14.0
+	var left := at.x - wide / 2.0
+	var least := EDGE + (SIGN if weather else 0.0)
+	var whole := clampf(left, least, maxf(least, size.x - EDGE - wide))
+	return Rect2(clampf(whole, left - wide / 2.0, left + wide / 2.0), at.y - 20.0, wide, 20.0)
 
 
 ## The weather over every city and kingdom: a sign, and nothing that moves

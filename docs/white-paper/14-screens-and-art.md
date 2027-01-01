@@ -35,7 +35,7 @@ How it's done is proposed:
 - **Lending and collecting happen there:** press a shop to lend, and press it once it can pay to collect. A late one opens on the Town page, with what can be done about it.
 - **Getting around:** pinch, the wheel, a double press, or the + and − buttons. The + goes into the town that's nearest. Picking a town in a list flies to it.
 - **A new house starts inside its first town,** where the first loan is made.
-- **Going into a town shows the office and the shops that are open,** also on a phone, where the town's page takes half of the map. The map goes a little further back for that when it has to. A few towns are too wide for it on a small phone, such as Cruro.
+- **Going into a town shows the office and the shops that are open,** also on a phone, where the town's page takes half of the map. The map goes a little further back for that when it has to. A few towns are too wide for it on a small phone, such as Cruro. By the side of the screen, a town's name moves over to stay whole.
 - **Zoomed in with no town in sight,** the map drifts back out until it's sharp again. It's one painting, and a blur that close.
 - **Somebody who asked their device for less motion** gets there at once, without the flight.
 - **Sundeath** shows its walls from afar and its streets close up. Gandew shows its three terraces.

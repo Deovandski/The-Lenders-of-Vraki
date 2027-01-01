@@ -34,6 +34,7 @@ func _ready() -> void:
 	_focus()
 	_phone(home)
 	await _in_sight(home)
+	_name_whole(home)
 	Saves.clear_now()
 	print("MAP OK" if _bad.is_empty() else "MAP FAILED (%d)" % _bad.size())
 	get_tree().quit(0 if _bad.is_empty() else 1)
@@ -176,6 +177,17 @@ func _in_sight(home: String) -> void:
 				cut[tab].append(id)
 	for tab: String in cut:
 		_check(not home in cut[tab] and (cut[tab] as Array).size() * 10 <= all, "a phone shows the office and the first shops of a town (%s), but for %s" % [tab, cut[tab]])
+
+
+## By the side of the screen, a town's name moves over to stay whole, its
+## weather sign too. It goes out of sight with its office.
+func _name_whole(home: String) -> void:
+	for weather: bool in [false, true]:
+		var sign_ := 24.0 if weather else 0.0
+		var box := func(x: float) -> Rect2: return _map._plate_box(Vector2(x, 300.0), home, weather).grow_individual(sign_, 0, 0, 0)
+		_check(box.call(_map.size.x - 8.0).end.x <= _map.size.x and box.call(24.0 + sign_).position.x >= 0.0, "a name by the side of the screen is whole")
+		_check(box.call(-200.0).end.x < 0.0 and box.call(_map.size.x + 200.0).position.x > _map.size.x, "and leaves with its office")
+	_check(is_equal_approx(_map._plate_box(Vector2(180.0, 300.0), home, true).get_center().x, 180.0), "and is over the middle of it elsewhere")
 
 
 ## The first shop, wherever it is by now: the map gets shorter on a phone when
