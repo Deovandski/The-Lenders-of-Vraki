@@ -144,7 +144,7 @@ jobs:
           node tools/game-i18n.ts --check
           node tools/game-i18n.ts status | sed 's/$/  /' | tee -a "$GITHUB_STEP_SUMMARY"
 
-  # The two badges at the top of README.md, drawn again after each merge, also when a test failed: then they say so. The
+  # The badges at the top of README.md, drawn again after each merge, also when a test failed: then they say so. The
   # only job here that may write, and only to the "badges" branch. The action is shared by all of Deovandski's repos.
   # "tests" is the game's and the website's together. The coverage is the TypeScript's alone (the website and the tools),
   # and its label says so, because Godot can't measure how much of the game's code ran.
@@ -165,6 +165,7 @@ jobs:
           name: test-results
       - uses: Deovandski/Repo-Badges@main
         with:
+          group: The Lenders of Vraki
           tests: |
             tests.xml
             ${{ needs.godot.outputs.tests }}

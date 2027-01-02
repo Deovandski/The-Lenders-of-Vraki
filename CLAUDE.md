@@ -163,6 +163,7 @@ Run it after `npm run build` and before opening a PR. The same rules as the Deov
 4. `npm run perf`: every page against its budget (see Performance). When the change touches pages, put the numbers in the PR.
 
 **The badges in README.md** are drawn again after each merge (the `badges` job in `ci.yml`).
+- "group" is the Claude project that looks after this repository (`group:` in `ci.yml`).
 - "tests" is how many of the game's tests (`npm run game:test`) and the website's (`npm test`) passed.
 - "typescript coverage" is how much of `src/` and `tools/` the website's tests run. A file no test touches counts as 0%. It says nothing about the game, because Godot can't measure that. `npm run test:report` measures it on your computer, and the run's summary lists the files that need tests first.
 - The script is [Repo-Badges](https://github.com/Deovandski/Repo-Badges), shared by every repo and kept nowhere else. The pictures are on the `badges` branch, so never delete it.
